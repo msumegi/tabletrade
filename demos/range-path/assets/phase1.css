@@ -234,3 +234,48 @@
     page-break-inside: avoid;
   }
 }
+
+/* Phase 2: 3-Course Bundle Picker & Council Partner Portal */
+.p2-bundle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.65rem;
+  margin: 0.9rem 0 1.1rem;
+}
+.p2-bundle-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.7rem 0.85rem;
+  background: #ffffff;
+  border: 1px solid #d5ccb9;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.p2-bundle-opt input {
+  margin-top: 0.2rem;
+}
+.p2-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.5rem;
+}
+.p2-kpi {
+  background: #fffdf8;
+  border: 1px solid #dcd4c3;
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+}
+.p2-kpi-label {
+  display: block;
+  font-size: 0.85rem;
+  color: #4c463c;
+  margin-bottom: 0.25rem;
+}
+.p2-kpi-value {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #123c2e;
+}

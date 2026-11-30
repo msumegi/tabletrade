@@ -38,24 +38,54 @@ export async function createStripeCheckoutSession({
   stripeSecretKey,
   baseUrl,
   user,
+  orderType = "single",
   course,
+  bundleCourses = [],
+  amountCents,
   currency = "cad",
+  councilSlug = "",
 }) {
   const params = new URLSearchParams();
   params.set("mode", "payment");
   params.set("customer_email", user.email);
-  params.set("success_url", `${baseUrl}/my-courses/?checkout=success&course=${encodeURIComponent(course.slug)}`);
-  params.set("cancel_url", `${baseUrl}/courses/${encodeURIComponent(course.slug)}/?checkout=cancelled`);
-  params.set("line_items[0][quantity]", "1");
-  params.set("line_items[0][price_data][currency]", currency.toLowerCase());
-  params.set("line_items[0][price_data][unit_amount]", String(course.priceCents));
-  params.set("line_items[0][price_data][product_data][name]", `${course.title} — LearnHere`);
-  params.set(
-    "line_items[0][price_data][product_data][description]",
-    "Self-paced Canadian online course (non-credit, not accredited). Operated by Range Road Technologies."
-  );
+
+  if (orderType === "bundle") {
+    const slugs = bundleCourses.map((c) => c.slug);
+    const titles = bundleCourses.map((c) => c.shortTitle || c.title).join(", ");
+    params.set("success_url", `${baseUrl}/my-courses/?checkout=success&bundle=1`);
+    params.set("cancel_url", `${baseUrl}/pricing/?checkout=cancelled`);
+    params.set("line_items[0][quantity]", "1");
+    params.set("line_items[0][price_data][currency]", currency.toLowerCase());
+    params.set("line_items[0][price_data][unit_amount]", String(amountCents));
+    params.set("line_items[0][price_data][product_data][name]", "LearnHere 3-Course Job-Ready Bundle");
+    params.set(
+      "line_items[0][price_data][product_data][description]",
+      `Includes: ${titles}. Self-paced Canadian non-credit courses (not accredited).`
+    );
+    params.set("metadata[order_type]", "bundle");
+    params.set("metadata[course_slugs]", slugs.join(","));
+  } else {
+    params.set(
+      "success_url",
+      `${baseUrl}/my-courses/?checkout=success&course=${encodeURIComponent(course.slug)}`
+    );
+    params.set("cancel_url", `${baseUrl}/courses/${encodeURIComponent(course.slug)}/?checkout=cancelled`);
+    params.set("line_items[0][quantity]", "1");
+    params.set("line_items[0][price_data][currency]", currency.toLowerCase());
+    params.set("line_items[0][price_data][unit_amount]", String(amountCents ?? course.priceCents));
+    params.set("line_items[0][price_data][product_data][name]", `${course.title} — LearnHere`);
+    params.set(
+      "line_items[0][price_data][product_data][description]",
+      "Self-paced Canadian online course (non-credit, not accredited). Operated by Range Road Technologies."
+    );
+    params.set("metadata[order_type]", "single");
+    params.set("metadata[course_slug]", course.slug);
+  }
+
   params.set("metadata[user_id]", String(user.id));
-  params.set("metadata[course_slug]", course.slug);
+  if (councilSlug) {
+    params.set("metadata[council_slug]", councilSlug);
+  }
 
   const res = await fetch("https://api.stripe.com/v1/checkout/sessions", {
     method: "POST",
@@ -82,48 +112,85 @@ export function generateReceiptNumber() {
 
 export function recordPaidOrderAndEnrollment(
   db,
-  { userId, courseSlug, courseTitle, amountCents, currency, stripeSessionId, paymentMode }
+  {
+    userId,
+    orderType = "single",
+    courseSlug,
+    courseTitle,
+    courseSlugs = null,
+    amountCents,
+    currency,
+    stripeSessionId,
+    paymentMode,
+    councilSlug = null,
+    councilCutCents = 0,
+  }
 ) {
+  const slugsToEnroll =
+    Array.isArray(courseSlugs) && courseSlugs.length ? courseSlugs : [courseSlug];
+
   const existing = db
     .prepare("SELECT id, receipt_number FROM orders WHERE stripe_session_id = ?")
     .get(stripeSessionId);
   if (existing) {
-    db.prepare(
-      `INSERT OR IGNORE INTO enrollments (user_id, course_slug, order_id, enrolled_at)
-       VALUES (?, ?, ?, ?)`
-    ).run(userId, courseSlug, existing.id, new Date().toISOString());
-    return { orderId: existing.id, receiptNumber: existing.receipt_number, alreadyRecorded: true };
+    const now = new Date().toISOString();
+    for (const s of slugsToEnroll) {
+      db.prepare(
+        `INSERT OR IGNORE INTO enrollments (user_id, course_slug, order_id, enrolled_at, council_slug)
+         VALUES (?, ?, ?, ?, ?)`
+      ).run(userId, s, existing.id, now, councilSlug || null);
+    }
+    return {
+      orderId: existing.id,
+      receiptNumber: existing.receipt_number,
+      enrolledCourses: slugsToEnroll,
+      alreadyRecorded: true,
+    };
   }
 
   const now = new Date().toISOString();
   const receiptNumber = generateReceiptNumber();
+  const bundleJson = orderType === "bundle" ? JSON.stringify(slugsToEnroll) : null;
+
   const info = db
     .prepare(
       `INSERT INTO orders
-        (receipt_number, user_id, course_slug, course_title, amount_cents, currency, stripe_session_id, payment_mode, status, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'paid', ?)`
+        (receipt_number, user_id, course_slug, course_title, amount_cents, currency, stripe_session_id,
+         payment_mode, status, created_at, order_type, bundle_courses_json, council_slug, council_cut_cents)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'paid', ?, ?, ?, ?, ?)`
     )
     .run(
       receiptNumber,
       userId,
-      courseSlug,
+      orderType === "bundle" ? "bundle-3" : courseSlug,
       courseTitle,
       amountCents,
       currency.toUpperCase(),
       stripeSessionId,
       paymentMode,
-      now
+      now,
+      orderType,
+      bundleJson,
+      councilSlug || null,
+      councilSlug ? councilCutCents : 0
     );
 
   const orderId = Number(info.lastInsertRowid);
-  db.prepare(
-    `INSERT OR IGNORE INTO enrollments (user_id, course_slug, order_id, enrolled_at)
-     VALUES (?, ?, ?, ?)`
-  ).run(userId, courseSlug, orderId, now);
+  for (const s of slugsToEnroll) {
+    db.prepare(
+      `INSERT OR IGNORE INTO enrollments (user_id, course_slug, order_id, enrolled_at, council_slug)
+       VALUES (?, ?, ?, ?, ?)`
+    ).run(userId, s, orderId, now, councilSlug || null);
+  }
 
   db.prepare(
     `UPDATE checkout_sessions SET status = 'completed', completed_at = ? WHERE session_id = ?`
   ).run(now, stripeSessionId);
 
-  return { orderId, receiptNumber, alreadyRecorded: false };
+  return {
+    orderId,
+    receiptNumber,
+    enrolledCourses: slugsToEnroll,
+    alreadyRecorded: false,
+  };
 }

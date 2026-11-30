@@ -83,7 +83,8 @@
         var statusEl = document.querySelector('[data-enrol-status="' + slug + '"]');
         btn.disabled = true;
         try {
-          var res = await api("POST", "/api/checkout/create-session", { courseSlug: slug });
+          var councilRef = btn.getAttribute("data-council-ref") || "";
+          var res = await api("POST", "/api/checkout/create-session", { courseSlug: slug, councilSlug: councilRef || undefined });
           if (res.status === 401) {
             var next = encodeURIComponent(location.pathname);
             location.href = siteRoot() + "account/?next=" + next + "&enrol=" + encodeURIComponent(slug);
@@ -308,7 +309,7 @@
     detailsEl.innerHTML =
       "<p><strong>Course:</strong> " + esc(d.courseTitle) + "</p>" +
       "<p><strong>Learner account:</strong> " + esc(d.learnerEmail) + "</p>" +
-      "<p><strong>Total:</strong> " + formatCad(d.amountCents) + " " + esc(d.currency) + " (local test mode — no real charge)</p>";
+      (d.councilName ? "<p><strong>Community partner credited:</strong> " + esc(d.councilName) + "</p>" : "") + "<p><strong>Total:</strong> " + formatCad(d.amountCents) + " " + esc(d.currency) + " (local test mode — no real charge)</p>";
 
     if (payBtn) {
       payBtn.hidden = false;
@@ -485,6 +486,135 @@
     if (initial) lookup(initial);
   }
 
+
+  function initBundleCheckout() {
+    var box = document.querySelector("[data-phase2-bundle]");
+    if (!box) return;
+    var form = box.querySelector("#p2-bundle-form");
+    var statusEl = box.querySelector("[data-bundle-status]");
+    if (!form) return;
+    form.addEventListener("submit", async function (ev) {
+      ev.preventDefault();
+      var picked = Array.from(form.querySelectorAll('input[name="bundleCourse"]:checked')).map(function (el) {
+        return el.value;
+      });
+      if (picked.length !== 3) {
+        setStatus(statusEl, "Please select exactly 3 flagship courses (currently " + picked.length + " selected).", "warn");
+        return;
+      }
+      var councilRef = box.getAttribute("data-council-ref") || "";
+      var res = await api("POST", "/api/checkout/create-bundle-session", {
+        courseSlugs: picked,
+        councilSlug: councilRef || undefined,
+      });
+      if (res.status === 401) {
+        location.href = siteRoot() + "account/?next=" + encodeURIComponent(location.pathname);
+        return;
+      }
+      if (!res.ok) {
+        setStatus(statusEl, (res.data && res.data.error) || "Could not start bundle checkout.", "error");
+        return;
+      }
+      if (res.data && res.data.url) location.href = res.data.url;
+    });
+  }
+
+  async function initCouncilPortal() {
+    var rootEl = document.querySelector("[data-phase2-council-portal]");
+    if (!rootEl) return;
+    var statusEl = rootEl.querySelector("[data-council-status]");
+    var bodyEl = rootEl.querySelector("[data-council-body]");
+
+    var me = await api("GET", "/api/council/my").catch(function () {
+      return { ok: false, status: 0, data: null };
+    });
+    if (me.status === 401) {
+      bodyEl.innerHTML =
+        '<div class="p1-panel"><h2>Sign in to the Council Partner Portal</h2><p>Council coordinators sign in with their LearnHere partner account to view attributed enrolments, completions, and monthly CAD payouts.</p><a class="btn" href="../account/?next=/council/">Sign in</a></div>';
+      return;
+    }
+    if (!me.ok || !me.data) {
+      setStatus(statusEl, "Could not load Council Partner Portal.", "error");
+      return;
+    }
+
+    var councils = me.data.councils || [];
+    if (!councils.length) {
+      var devHtml = me.data.devMode
+        ? '<div class="p1-status is-warn"><strong>Local QA test mode:</strong> Grant this account read-only preview access to a council below to inspect the portal.</div>' +
+          '<p><button type="button" class="btn" data-dev-grant="paintearth">Preview Paintearth CALP</button> ' +
+          '<button type="button" class="btn btn-secondary" data-dev-grant="stettler">Preview Stettler</button> ' +
+          '<button type="button" class="btn btn-secondary" data-dev-grant="castor">Preview Castor</button></p>'
+        : "";
+      bodyEl.innerHTML =
+        '<div class="p1-panel"><h2>No council assigned yet</h2><p>Your account (' + esc(me.data.user.email) + ') does not have partner access to a council yet. Contact <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> to link your council.</p>' + devHtml + "</div>";
+      bodyEl.querySelectorAll("[data-dev-grant]").forEach(function (btn) {
+        btn.addEventListener("click", async function () {
+          await api("POST", "/api/council/dev-grant", { councilSlug: btn.getAttribute("data-dev-grant") });
+          location.reload();
+        });
+      });
+      return;
+    }
+
+    async function loadDashboard(slug) {
+      var res = await api("GET", "/api/council/" + encodeURIComponent(slug) + "/dashboard");
+      if (!res.ok || !res.data) {
+        setStatus(statusEl, (res.data && res.data.error) || "Could not load council dashboard.", "error");
+        return;
+      }
+      var d = res.data;
+      var s = d.summary;
+      var c = d.council;
+      var switcher = councils.length > 1
+        ? '<p><strong>Switch council:</strong> ' + councils.map(function (item) {
+            return '<button type="button" class="btn btn-secondary" data-switch-council="' + esc(item.slug) + '">' + esc(item.shortName) + "</button>";
+          }).join(" ") + "</p>"
+        : "";
+      var ledgerRows = d.monthlyLedger.length
+        ? d.monthlyLedger.map(function (m) {
+            return "<tr><td>" + esc(m.month) + "</td><td>" + m.orderCount + " (" + m.singleOrders + " single, " + m.bundleOrders + " bundle)</td><td>" + formatCad(m.grossCents) + "</td><td><strong>" + formatCad(m.payoutCents) + "</strong></td><td>" + esc(m.status) + "</td></tr>";
+          }).join("")
+        : '<tr><td colspan="5">No attributed paid sales recorded yet.</td></tr>';
+      var enrollRows = d.enrollments.length
+        ? d.enrollments.map(function (e) {
+            var certCell = e.certId
+              ? '<a href="../verify/?id=' + encodeURIComponent(e.certId) + '"><code>' + esc(e.certId) + "</code> (" + esc(e.scorePercent) + "%)</a>"
+              : "In progress";
+            return "<tr><td>" + esc(e.learnerName) + "</td><td>" + esc(e.courseSlug) + "</td><td>" + formatDate(e.enrolledAt) + "</td><td>" + certCell + "</td></tr>";
+          }).join("")
+        : '<tr><td colspan="4">No attributed enrolments yet.</td></tr>';
+
+      bodyEl.innerHTML =
+        switcher +
+        '<section class="p1-enrol-box">' +
+        '<span class="p1-badge">Read-only Partner Dashboard</span>' +
+        "<h2>" + esc(c.name) + "</h2>" +
+        "<p><strong>Branded storefront &amp; referral link:</strong> <a href="" + esc(c.storefrontPath) + ""><code>" + esc(c.storefrontPath) + "</code></a> · <strong>Configured revenue share:</strong> " + formatCad(c.singleCutCents) + " per single course / " + formatCad(c.bundleCutCents) + " per 3-course bundle</p>" +
+        "</section>" +
+        '<div class="p2-kpi-grid">' +
+        '<div class="p2-kpi"><span class="p2-kpi-label">Attributed orders</span><span class="p2-kpi-value">' + s.attributedOrders + "</span></div>" +
+        '<div class="p2-kpi"><span class="p2-kpi-label">Course enrolments</span><span class="p2-kpi-value">' + s.attributedEnrollments + "</span></div>" +
+        '<div class="p2-kpi"><span class="p2-kpi-label">Verified completions</span><span class="p2-kpi-value">' + s.completions + "</span></div>" +
+        '<div class="p2-kpi"><span class="p2-kpi-label">Gross CAD sales</span><span class="p2-kpi-value">' + formatCad(s.grossCents) + "</span></div>" +
+        '<div class="p2-kpi"><span class="p2-kpi-label">Council payout earned</span><span class="p2-kpi-value">' + formatCad(s.totalPayoutCents) + "</span></div>" +
+        "</div>" +
+        '<section><h2>Monthly payout ledger</h2>' +
+        '<p><a class="btn btn-secondary" href="/api/council/' + encodeURIComponent(c.slug) + '/ledger.csv">Download monthly ledger CSV</a></p>' +
+        '<table class="p1-compare"><thead><tr><th>Month</th><th>Orders</th><th>Gross CAD</th><th>Council payout</th><th>Status</th></tr></thead><tbody>' + ledgerRows + "</tbody></table></section>" +
+        '<section><h2>Attributed enrolments &amp; completions</h2>' +
+        '<table class="p1-compare"><thead><tr><th>Learner</th><th>Course</th><th>Enrolled</th><th>Certificate</th></tr></thead><tbody>' + enrollRows + "</tbody></table></section>";
+
+      bodyEl.querySelectorAll("[data-switch-council]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          loadDashboard(btn.getAttribute("data-switch-council"));
+        });
+      });
+    }
+
+    loadDashboard(councils[0].slug);
+  }
+
   document.addEventListener("DOMContentLoaded", async function () {
     var user = await initNav();
     bindEnrolButtons();
@@ -494,5 +624,7 @@
     initServerExam();
     initCertificatePage();
     initVerifyPage();
+    initBundleCheckout();
+    initCouncilPortal();
   });
 })();
