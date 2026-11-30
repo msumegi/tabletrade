@@ -351,6 +351,9 @@ class Diagram:
     def _word_count_label(self):
         texts = []
         def collect(page):
+            for key in ("title", "header", "footer"):
+                if page.get(key):
+                    texts.append(str(page[key]))
             for line in page.get("lines") or []:
                 texts.append(str(line.get("text") or ""))
             for row in page.get("table") or []:
@@ -561,20 +564,47 @@ class Diagram:
         self.anchors["nav"] = (0, top, w, h)
 
     def callouts(self):
+        self._badge_used = []
         for i, c in enumerate(self.spec.get("callouts", []), 1):
             target = c["target"]
             if target not in self.anchors:
                 raise KeyError(f"callout target {target!r} not drawn in figure {self.spec.get('id')}")
             x, y, w, h = self.anchors[target]
             self.add(f'<rect x="{x - 3}" y="{y - 3}" width="{w + 6}" height="{h + 6}" fill="none" stroke="{HILITE}" stroke-width="3" rx="4"/>')
-            dx, dy = c.get("badge", (max(16, x - 16), y + 4))
-            if "badge" not in c:
-                # keep badges off the page text: left of the target, or right if too tight
-                if x >= 28:
-                    dx, dy = x - 16, y + min(h, 14)
-                else:
-                    dx, dy = min(W - 16, x + w + 16), y + min(h, 14)
-            dx = min(max(dx, 16), W - 16)
+            # Place numbered badges just OUTSIDE the target box so they never cover the label.
+            # Prefer the top-left corner above the highlight; try other outside corners if needed.
+            def _ok(px, py, used):
+                if px < 14 or py < 14 or px > W - 14 or py > self.max_y + 200:
+                    return False
+                return all((px - ux) ** 2 + (py - uy) ** 2 > 22 ** 2 for ux, uy in used)
+            used = getattr(self, "_badge_used", [])
+            if "badge" in c:
+                dx, dy = c["badge"]
+            else:
+                cands = [
+                    (x - 2, y - 13),
+                    (x + w + 2, y - 13),
+                    (x - 2, y + h + 13),
+                    (x + w + 2, y + h + 13),
+                    (x + w / 2, y - 14),
+                    (x + w / 2, y + h + 14),
+                    (x - 14, y + h / 2),
+                    (x + w + 14, y + h / 2),
+                ]
+                dx, dy = cands[0]
+                for cand in cands:
+                    if _ok(cand[0], cand[1], used):
+                        dx, dy = cand
+                        break
+            dx = min(max(dx, 14), W - 14)
+            dy = max(14, dy)
+            used.append((dx, dy))
+            self._badge_used = used
+            # short leader if the badge sits clearly away from the box
+            if dx < x - 8 or dx > x + w + 8 or dy < y - 8 or dy > y + h + 8:
+                cx = min(max(dx, x), x + w)
+                cy = min(max(dy, y), y + h)
+                self.add(f'<line x1="{dx}" y1="{dy}" x2="{cx}" y2="{cy}" stroke="{HILITE}" stroke-width="1.25"/>')
             self.add(f'<circle cx="{dx}" cy="{dy}" r="11.5" fill="{HILITE}" stroke="#FFFFFF" stroke-width="2"/>')
             self.add(t(dx, dy + 5, c.get("n", i), 13.5, "#FFFFFF", "700", "middle"))
 
