@@ -49,8 +49,9 @@
   "player": {
     "outcomes": [],
     "youNeed": [],
-    "hoursLabel": "About 20–24 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice.",
-    "readAloud": true
+    "hoursLabel": "About 8 hours in total: 10 lessons of about 43 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
+    "readAloud": true,
+    "estimatedMinutes": 479
   },
   "finalExam": {
     "passMark": 0.7,
@@ -983,15 +984,15 @@
       ],
       "sources": [
         {
-          "label": "Job Bank, *Find a job*",
+          "label": "Job Bank, “Find a job”",
           "url": "https://www.jobbank.gc.ca/findajob"
         },
         {
-          "label": "alis, *Look for Work* (includes Alberta Supports 1-877-644-9992)",
+          "label": "alis, “Look for Work” (includes Alberta Supports 1-877-644-9992)",
           "url": "https://alis.alberta.ca/look-for-work/"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         },
         {
@@ -1418,15 +1419,15 @@
       ],
       "sources": [
         {
-          "label": "Job Bank, *Find a job*",
+          "label": "Job Bank, “Find a job”",
           "url": "https://www.jobbank.gc.ca/findajob"
         },
         {
-          "label": "alis, *Look for Work*",
+          "label": "alis, “Look for Work”",
           "url": "https://alis.alberta.ca/look-for-work/"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         },
         {
@@ -1831,7 +1832,7 @@
           "url": "https://www.jobbank.gc.ca/findajob"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         }
       ],
@@ -1941,7 +1942,7 @@
             },
             {
               "id": "C",
-              "text": "The posting uses the word *centre*"
+              "text": "The posting uses the word “centre”"
             },
             {
               "id": "D",
@@ -2151,7 +2152,7 @@
           "url": "https://alis.alberta.ca/look-for-work/resumes-and-references/how-to-write-a-great-resume"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         }
       ],
@@ -2472,15 +2473,15 @@
           "url": "https://alis.alberta.ca/look-for-work/resumes-and-references/how-to-write-a-great-resume"
         },
         {
-          "label": "Job Bank, *Find a job*",
+          "label": "Job Bank, “Find a job”",
           "url": "https://www.jobbank.gc.ca/findajob"
         },
         {
-          "label": "Job Bank, *Stand out to employers*",
+          "label": "Job Bank, “Stand out to employers”",
           "url": "https://www.jobbank.gc.ca/career-planning/resources/stand-out"
         },
         {
-          "label": "Job Bank, *Resume Builder*",
+          "label": "Job Bank, “Resume Builder”",
           "url": "https://www.jobbank.gc.ca/findajob/resume-builder"
         }
       ],
@@ -2869,7 +2870,7 @@
           "url": "https://www.jobbank.gc.ca/findajob/resources/apply-for-jobs"
         },
         {
-          "label": "Job Bank, *Stand out to employers*",
+          "label": "Job Bank, “Stand out to employers”",
           "url": "https://www.jobbank.gc.ca/career-planning/resources/stand-out"
         },
         {
@@ -3222,19 +3223,19 @@
       ],
       "sources": [
         {
-          "label": "Job Bank, *Find a job*",
+          "label": "Job Bank, “Find a job”",
           "url": "https://www.jobbank.gc.ca/findajob"
         },
         {
-          "label": "Job Bank, *Create a Job Bank account*",
+          "label": "Job Bank, “Create a Job Bank account”",
           "url": "https://www.jobbank.gc.ca/reg/instructions"
         },
         {
-          "label": "Job Bank, *Resume Builder*",
+          "label": "Job Bank, “Resume Builder”",
           "url": "https://www.jobbank.gc.ca/findajob/resume-builder"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         },
         {
@@ -3588,11 +3589,11 @@
       ],
       "sources": [
         {
-          "label": "Job Bank, *Find a job* (interview section)",
+          "label": "Job Bank, “Find a job” (interview section)",
           "url": "https://www.jobbank.gc.ca/findajob"
         },
         {
-          "label": "Job Bank, *Stand out to employers*",
+          "label": "Job Bank, “Stand out to employers”",
           "url": "https://www.jobbank.gc.ca/career-planning/resources/stand-out"
         },
         {
@@ -3600,7 +3601,7 @@
           "url": "https://alis.alberta.ca/tools-and-resources/questions-and-answers/i-have-a-job-interview-how-do-i-prepare/"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         }
       ],
@@ -3947,7 +3948,7 @@
       ],
       "sources": [
         {
-          "label": "alis, *What to Do After an Interview*",
+          "label": "alis, “What to Do After an Interview”",
           "url": "https://alis.alberta.ca/look-for-work/interviews-and-offers/what-to-do-after-an-interview/"
         },
         {
@@ -3955,7 +3956,7 @@
           "url": "https://alis.alberta.ca/tools-and-resources/questions-and-answers/i-have-a-job-interview-how-do-i-prepare/"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         }
       ],
@@ -4272,7 +4273,7 @@
             },
             {
               "type": "prose",
-              "html": "<p>### What to build</p>\n<ol><li>Open <code>Job-Search-Sample-Posting-Sample-Only.txt</code> and your master-skills worksheet.</li><li>Draft the resume from <code>Job-Search-Resume-Outline.txt</code> (or Job Bank’s Resume Builder if you choose to use a real account — never paste a SIN into this course).</li><li>Draft the cover email as in Lesson 6.</li><li>Compare your pages with the model answer above. Tick “I tried this.”</li></ol>\n<p>### Self-check / model answer</p>\n<p>&lt;details&gt; &lt;summary&gt;Show the model answer&lt;/summary&gt;</p>\n<ul><li>One resume, 1–2 pages, for this sample job only.</li><li>Honest keywords from the posting (greet, tables/events, weekend reliability) and no invented certificates.</li><li>A short cover email with subject, three parts, and the resume mentioned as an attachment.</li><li>Clear file names; no SIN or password.</li><li>Marked sample only — not sent to a real office.</li></ul>\n<p>&lt;/details&gt;</p>"
+              "html": "<h3>What to build</h3>\n<ol><li>Open <code>Job-Search-Sample-Posting-Sample-Only.txt</code> and your master-skills worksheet.</li><li>Draft the resume from <code>Job-Search-Resume-Outline.txt</code> (or Job Bank’s Resume Builder if you choose to use a real account — never paste a SIN into this course).</li><li>Draft the cover email as in Lesson 6.</li><li>Compare your pages with the model answer above. Tick “I tried this.”</li></ol>\n<h3>Self-check / model answer</h3>\n<p>&lt;details&gt; &lt;summary&gt;Show the model answer&lt;/summary&gt;</p>\n<ul><li>One resume, 1–2 pages, for this sample job only.</li><li>Honest keywords from the posting (greet, tables/events, weekend reliability) and no invented certificates.</li><li>A short cover email with subject, three parts, and the resume mentioned as an attachment.</li><li>Clear file names; no SIN or password.</li><li>Marked sample only — not sent to a real office.</li></ul>\n<p>&lt;/details&gt;</p>"
             }
           ]
         }
@@ -4283,7 +4284,7 @@
           "url": "https://alis.alberta.ca/look-for-work/interviews-and-offers/consider-these-factors-before-accepting-a-job-offer/"
         },
         {
-          "label": "alis, *Work Search Basics*",
+          "label": "alis, “Work Search Basics”",
           "url": "https://alis.alberta.ca/look-for-work/find-work/work-search-basics/"
         },
         {

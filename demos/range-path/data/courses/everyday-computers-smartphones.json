@@ -41,8 +41,9 @@
   "player": {
     "outcomes": [],
     "youNeed": [],
-    "hoursLabel": "About 20–24 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice.",
-    "readAloud": true
+    "hoursLabel": "About 8.2 hours in total: 10 lessons of about 45 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
+    "readAloud": true,
+    "estimatedMinutes": 492
   },
   "finalExam": {
     "passMark": 0.7,
@@ -968,7 +969,7 @@
       ],
       "sources": [
         {
-          "label": "Government of Canada, Skills for Success, *Learn about the Skills*",
+          "label": "Government of Canada, Skills for Success, “Learn about the Skills”",
           "url": "https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/understanding-individuals.html"
         },
         {
@@ -976,15 +977,15 @@
           "url": "https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html"
         },
         {
-          "label": "Get Cyber Safe, *Phones and tablets*",
+          "label": "Get Cyber Safe, “Phones and tablets”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/phones-and-tablets"
         },
         {
-          "label": "Apple Support, *Find settings on iPhone*",
+          "label": "Apple Support, “Find settings on iPhone”",
           "url": "https://support.apple.com/guide/iphone/find-settings-iph079e1fe9d/ios"
         },
         {
-          "label": "Microsoft Support, *Exploring Windows Settings*",
+          "label": "Microsoft Support, “Exploring Windows Settings”",
           "url": "https://support.microsoft.com/en-us/windows/experience/exploring-windows-settings"
         }
       ],
@@ -1339,19 +1340,19 @@
           "url": "https://support.google.com/android/answer/9079129?hl=en"
         },
         {
-          "label": "Apple Support, *Set a passcode on iPhone*",
+          "label": "Apple Support, “Set a passcode on iPhone”",
           "url": "https://support.apple.com/guide/iphone/set-up-a-passcode-iph14a867ae/ios"
         },
         {
-          "label": "Microsoft Support, *User Account Access in Windows*",
+          "label": "Microsoft Support, “User Account Access in Windows”",
           "url": "https://support.microsoft.com/en-us/accounts-billing/security/user-account-access-in-windows"
         },
         {
-          "label": "Get Cyber Safe, *Laptops and computers*",
+          "label": "Get Cyber Safe, “Laptops and computers”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/laptops-and-computers"
         },
         {
-          "label": "Get Cyber Safe, *Phones and tablets*",
+          "label": "Get Cyber Safe, “Phones and tablets”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/phones-and-tablets"
         },
         {
@@ -1708,11 +1709,11 @@
           "url": "https://support.apple.com/guide/iphone/learn-basic-gestures-iph75e97af9b/ios"
         },
         {
-          "label": "Microsoft Support, *Keyboard shortcuts in Windows*",
+          "label": "Microsoft Support, “Keyboard shortcuts in Windows”",
           "url": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
         },
         {
-          "label": "Microsoft Support, *File Explorer in Windows* (also used in Lesson 4)",
+          "label": "Microsoft Support, “File Explorer in Windows” (also used in Lesson 4)",
           "url": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows"
         }
       ],
@@ -2092,7 +2093,7 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *File Explorer in Windows*",
+          "label": "Microsoft Support, “File Explorer in Windows”",
           "url": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows"
         },
         {
@@ -2487,7 +2488,7 @@
           "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows"
         },
         {
-          "label": "Get Cyber Safe, *Public Wi-Fi*",
+          "label": "Get Cyber Safe, “Public Wi-Fi”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-connections/public-wi-fi"
         }
       ],
@@ -2850,7 +2851,7 @@
           "url": "https://support.google.com/googleplay/answer/113409?hl=en"
         },
         {
-          "label": "Google Play Help, *How to update apps on Android*",
+          "label": "Google Play Help, “How to update apps on Android”",
           "url": "https://support.google.com/googleplay/answer/113412?hl=en"
         },
         {
@@ -2862,15 +2863,15 @@
           "url": "https://support.google.com/android/answer/7680439?hl=en"
         },
         {
-          "label": "Apple Support, *Update your iPhone or iPad*",
+          "label": "Apple Support, “Update your iPhone or iPad”",
           "url": "https://support.apple.com/en-us/118575"
         },
         {
-          "label": "Microsoft Support, *Install Windows Updates*",
+          "label": "Microsoft Support, “Install Windows Updates”",
           "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/install-windows-updates"
         },
         {
-          "label": "Get Cyber Safe, *Phones and tablets*",
+          "label": "Get Cyber Safe, “Phones and tablets”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/phones-and-tablets"
         },
         {
@@ -3255,7 +3256,7 @@
           "url": "https://support.google.com/chrome/answer/95617?hl=en"
         },
         {
-          "label": "Get Cyber Safe, *Public Wi-Fi*",
+          "label": "Get Cyber Safe, “Public Wi-Fi”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-connections/public-wi-fi"
         },
         {
@@ -3602,7 +3603,7 @@
           "url": "https://support.google.com/mail/answer/9259768?hl=en"
         },
         {
-          "label": "Get Cyber Safe, *Phones and tablets*",
+          "label": "Get Cyber Safe, “Phones and tablets”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/phones-and-tablets"
         },
         {
@@ -3950,11 +3951,11 @@
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-accounts/passphrases-passwords-and-pins"
         },
         {
-          "label": "Get Cyber Safe, *Laptops and computers*",
+          "label": "Get Cyber Safe, “Laptops and computers”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/laptops-and-computers"
         },
         {
-          "label": "Get Cyber Safe, *Phones and tablets*",
+          "label": "Get Cyber Safe, “Phones and tablets”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/phones-and-tablets"
         }
       ],
@@ -4290,19 +4291,19 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Keyboard shortcuts in Windows*",
+          "label": "Microsoft Support, “Keyboard shortcuts in Windows”",
           "url": "https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec"
         },
         {
-          "label": "Microsoft Support, *User Account Access in Windows*",
+          "label": "Microsoft Support, “User Account Access in Windows”",
           "url": "https://support.microsoft.com/en-us/accounts-billing/security/user-account-access-in-windows"
         },
         {
-          "label": "Get Cyber Safe, *Phones and tablets*",
+          "label": "Get Cyber Safe, “Phones and tablets”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-devices/phones-and-tablets"
         },
         {
-          "label": "Get Cyber Safe, *Public Wi-Fi*",
+          "label": "Get Cyber Safe, “Public Wi-Fi”",
           "url": "https://www.getcybersafe.gc.ca/en/secure-your-connections/public-wi-fi"
         }
       ],

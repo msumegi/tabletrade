@@ -7,12 +7,12 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#123c2e">
   <meta name="application-name" content="LearnHere">
-  <meta name="description" content="AutoSum, AVERAGE, and checking that the answer makes sense">
-  <title>Lesson 6 — AutoSum, AVERAGE, and checking that the answer makes sense · LearnHere</title>
+  <meta name="description" content="Copy formulas and lock a cell with $">
+  <title>Lesson 6 — Copy formulas and lock a cell with $ · LearnHere</title>
   <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-basics-canada/lesson-6/">
   <meta property="og:site_name" content="LearnHere">
-  <meta property="og:title" content="Lesson 6 — AutoSum, AVERAGE, and checking that the answer makes sense · LearnHere">
-  <meta property="og:description" content="AutoSum, AVERAGE, and checking that the answer makes sense">
+  <meta property="og:title" content="Lesson 6 — Copy formulas and lock a cell with $ · LearnHere">
+  <meta property="og:description" content="Copy formulas and lock a cell with $">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-basics-canada/lesson-6/">
   <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
@@ -41,183 +41,209 @@
   <main id="main">
     <div class="wrap">
 <p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Basics (Canada)</a><span class="crumb-here">Lesson 6</span></p>
-<p class="step-label">Lesson 6 of 10 · about 15 min to read</p>
-<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="10" aria-valuenow="6" aria-label="Lesson 6 of 10"><span style="width:60%"></span></div>
-<h1>AutoSum, AVERAGE, and checking that the answer makes sense</h1>
+<p class="step-label">Lesson 6 of 14 · about 65 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="6" aria-label="Lesson 6 of 14"><span style="width:43%"></span></div>
+<h1>Copy formulas and lock a cell with $</h1>
 <div class="section-picker">
-  <p class="section-now">Section <span data-section-now>1</span> of 7</p>
-  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-chapter-1-autosum-a-fast-way-to-add-a-column-or-">Previous section</a> <a class="btn" data-section-next href="#section-chapter-2-average-typical-value-of-a-group-of-nu">Next section</a></p>
+  <p class="section-now">Section <span data-section-now>1</span> of 8</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-fill-formulas">Previous section</a> <a class="btn" data-section-next href="#section-relative">Next section</a></p>
   <details>
     <summary>Sections in this lesson</summary>
-    <ol><li><a href="#section-chapter-1-autosum-a-fast-way-to-add-a-column-or-" data-section-link="1">AutoSum — a fast way to add a column or row</a> <span class="meta">3 min</span></li><li><a href="#section-chapter-2-average-typical-value-of-a-group-of-nu" data-section-link="2">AVERAGE — typical value of a group of numbers</a> <span class="meta">2 min</span></li><li><a href="#section-chapter-3-check-that-the-answer-makes-sense" data-section-link="3">Check that the answer makes sense</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1-total-the-sample-week" data-section-link="4">Worked example 1. Total the sample week</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-2-average-the-sample-week-includi" data-section-link="5">Worked example 2. Average the sample week — including days off</a> <span class="meta">2 min</span></li><li><a href="#section-try-it" data-section-link="6">Try it</a> <span class="meta">2 min</span></li><li><a href="#section-optional-discussion-council-study-group" data-section-link="7">Optional discussion (council study group)</a> <span class="meta">2 min</span></li></ol>
+    <ol><li><a href="#section-fill-formulas" data-section-link="1">Copy a formula down a column</a> <span class="meta">2 min</span></li><li><a href="#section-relative" data-section-link="2">Why the formula changes as it moves</a> <span class="meta">2 min</span></li><li><a href="#section-absolute" data-section-link="3">Lock a cell with dollar signs</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="4">Common copy mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-input-cells" data-section-link="5">Put fixed numbers where people can see them</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="6">Worked example 1. Pay for arena staff</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="7">Worked example 2. Mileage claims with one rate cell</a> <span class="meta">6 min</span></li><li><a href="#section-self-check" data-section-link="8">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
 <p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
-<section class="lesson-section longform reading" id="section-chapter-1-autosum-a-fast-way-to-add-a-column-or-">
-  <h2>AutoSum — a fast way to add a column or row</h2>
-  <p class="meta">About 3 minutes to read, plus a short practice.</p>
+<section class="lesson-section longform reading" id="section-fill-formulas">
+  <h2>Copy a formula down a column</h2>
+  <p class="meta">About 2 minutes.</p>
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
-  <div class="block" data-block="prose"><p>When numbers are already in a column or a row, Microsoft offers AutoSum so you do not have to type <code>=B2+B3+B4+...</code> by hand. The basic-tasks page says:</p>
-<ol><li>Select the cell to the right of, or below, the numbers you want to add.</li><li>Click the <strong>Home</strong> tab, and then click <strong>AutoSum</strong> in the Editing group.</li><li>AutoSum adds the numbers and shows the result in the cell you selected.</li></ol>
-<p>The simple-formula page gives the same idea and adds that AutoSum is also on the <strong>Formulas</strong> tab. When you select AutoSum, Excel enters a formula that uses the <strong>SUM</strong> function and highlights the cells it plans to total. You press Enter (Windows) or Return (Mac) to accept. On Windows, Microsoft also lists the shortcut Alt+= , which inserts SUM.</p>
-<p>To total a column, select the cell immediately below the last number. To total a row, select the cell immediately to the right. On the Hours sheet, that means clicking B9 (under Sunday's hours) and using AutoSum. With the sample data, Excel should propose something like <code>=SUM(B2:B8)</code>. After you press Enter, the result is 25.5 hours (6+4+7.5+0+5+3+0).</p>
-<p>Look at the proposed range before you press Enter. If AutoSum highlighted the wrong cells — for example if it included a label — drag to correct the selection or edit the range in the formula bar, then press Enter. The colon in <code>B2:B8</code> means “from B2 through B8.”</p></div>
-<section class="block block-sim" data-block="simulation" data-sim="excel-autosum" id="excel-autosum">
-  <h3>Add a column with AutoSum</h3>
+  <div class="block" data-block="prose"><p>Most lists need the same formula on every row. A staff list needs hours times rate on each line. You do not have to type it again and again. Write it once, then copy it.</p><p>The quickest way is the <strong>fill handle</strong>, the small square at the lower right of the active cell. You used it for days of the week in Lesson 2.</p><ol><li>Write the formula in the first row, such as <code>=B2*C2</code> in D2.</li><li>Click D2.</li><li>Drag the fill handle down to the last row.</li></ol><p>There is a faster trick. <strong>Double-click</strong> the fill handle. Excel fills down as far as the list next to it goes. This works well on long lists.</p><p>You can also copy and paste. Click D2, press <kbd>Ctrl</kbd>+<kbd>C</kbd>, select D3 to D6, and press <kbd>Ctrl</kbd>+<kbd>V</kbd>. On a Mac, use <kbd>Command</kbd>+<kbd>C</kbd> and <kbd>Command</kbd>+<kbd>V</kbd>.</p></div>
+<section class="block block-sim" data-block="simulation" data-sim="excel-fill-down" id="excel-fill-down">
+  <h3>Fill a formula down</h3>
   <p class="caption">Practice screen — not the real Excel.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-excel-fill-down">Skip the practice screen</a></p>
   <div class="practice-window">
       <div class="pw-bar"><strong>Excel</strong></div>
-      <div class="pw-ribbon" role="toolbar"><button type="button" class="btn btn-secondary" data-hotspot="enter">Enter</button><button type="button" class="btn btn-secondary" data-hotspot="autosum">AutoSum</button></div>
-      <div class="formula-bar"><span data-name-box>A1</span><span data-formula-input></span></div>
-      <div class="sheet-scroll"><table class="sheet"><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr><tr><th>1</th><td data-cell="A1"><button type="button" data-hotspot="A1" aria-label="Cell A1"><span data-cell-value>Day</span></button></td><td data-cell="B1"><button type="button" data-hotspot="B1" aria-label="Cell B1"><span data-cell-value>Hours</span></button></td><td data-cell="C1"><button type="button" data-hotspot="C1" aria-label="Cell C1"><span data-cell-value></span></button></td><td data-cell="D1"><button type="button" data-hotspot="D1" aria-label="Cell D1"><span data-cell-value></span></button></td><td data-cell="E1"><button type="button" data-hotspot="E1" aria-label="Cell E1"><span data-cell-value></span></button></td></tr><tr><th>2</th><td data-cell="A2"><button type="button" data-hotspot="A2" aria-label="Cell A2"><span data-cell-value>Mon</span></button></td><td data-cell="B2"><button type="button" data-hotspot="B2" aria-label="Cell B2"><span data-cell-value>6</span></button></td><td data-cell="C2"><button type="button" data-hotspot="C2" aria-label="Cell C2"><span data-cell-value></span></button></td><td data-cell="D2"><button type="button" data-hotspot="D2" aria-label="Cell D2"><span data-cell-value></span></button></td><td data-cell="E2"><button type="button" data-hotspot="E2" aria-label="Cell E2"><span data-cell-value></span></button></td></tr><tr><th>3</th><td data-cell="A3"><button type="button" data-hotspot="A3" aria-label="Cell A3"><span data-cell-value>Tue</span></button></td><td data-cell="B3"><button type="button" data-hotspot="B3" aria-label="Cell B3"><span data-cell-value>4</span></button></td><td data-cell="C3"><button type="button" data-hotspot="C3" aria-label="Cell C3"><span data-cell-value></span></button></td><td data-cell="D3"><button type="button" data-hotspot="D3" aria-label="Cell D3"><span data-cell-value></span></button></td><td data-cell="E3"><button type="button" data-hotspot="E3" aria-label="Cell E3"><span data-cell-value></span></button></td></tr><tr><th>4</th><td data-cell="A4"><button type="button" data-hotspot="A4" aria-label="Cell A4"><span data-cell-value>Wed</span></button></td><td data-cell="B4"><button type="button" data-hotspot="B4" aria-label="Cell B4"><span data-cell-value>7.5</span></button></td><td data-cell="C4"><button type="button" data-hotspot="C4" aria-label="Cell C4"><span data-cell-value></span></button></td><td data-cell="D4"><button type="button" data-hotspot="D4" aria-label="Cell D4"><span data-cell-value></span></button></td><td data-cell="E4"><button type="button" data-hotspot="E4" aria-label="Cell E4"><span data-cell-value></span></button></td></tr><tr><th>5</th><td data-cell="A5"><button type="button" data-hotspot="A5" aria-label="Cell A5"><span data-cell-value>Thu</span></button></td><td data-cell="B5"><button type="button" data-hotspot="B5" aria-label="Cell B5"><span data-cell-value>0</span></button></td><td data-cell="C5"><button type="button" data-hotspot="C5" aria-label="Cell C5"><span data-cell-value></span></button></td><td data-cell="D5"><button type="button" data-hotspot="D5" aria-label="Cell D5"><span data-cell-value></span></button></td><td data-cell="E5"><button type="button" data-hotspot="E5" aria-label="Cell E5"><span data-cell-value></span></button></td></tr><tr><th>6</th><td data-cell="A6"><button type="button" data-hotspot="A6" aria-label="Cell A6"><span data-cell-value>Fri</span></button></td><td data-cell="B6"><button type="button" data-hotspot="B6" aria-label="Cell B6"><span data-cell-value>5</span></button></td><td data-cell="C6"><button type="button" data-hotspot="C6" aria-label="Cell C6"><span data-cell-value></span></button></td><td data-cell="D6"><button type="button" data-hotspot="D6" aria-label="Cell D6"><span data-cell-value></span></button></td><td data-cell="E6"><button type="button" data-hotspot="E6" aria-label="Cell E6"><span data-cell-value></span></button></td></tr><tr><th>7</th><td data-cell="A7"><button type="button" data-hotspot="A7" aria-label="Cell A7"><span data-cell-value>Sat</span></button></td><td data-cell="B7"><button type="button" data-hotspot="B7" aria-label="Cell B7"><span data-cell-value>3</span></button></td><td data-cell="C7"><button type="button" data-hotspot="C7" aria-label="Cell C7"><span data-cell-value></span></button></td><td data-cell="D7"><button type="button" data-hotspot="D7" aria-label="Cell D7"><span data-cell-value></span></button></td><td data-cell="E7"><button type="button" data-hotspot="E7" aria-label="Cell E7"><span data-cell-value></span></button></td></tr><tr><th>8</th><td data-cell="A8"><button type="button" data-hotspot="A8" aria-label="Cell A8"><span data-cell-value>Sun</span></button></td><td data-cell="B8"><button type="button" data-hotspot="B8" aria-label="Cell B8"><span data-cell-value>0</span></button></td><td data-cell="C8"><button type="button" data-hotspot="C8" aria-label="Cell C8"><span data-cell-value></span></button></td><td data-cell="D8"><button type="button" data-hotspot="D8" aria-label="Cell D8"><span data-cell-value></span></button></td><td data-cell="E8"><button type="button" data-hotspot="E8" aria-label="Cell E8"><span data-cell-value></span></button></td></tr><tr><th>9</th><td data-cell="A9"><button type="button" data-hotspot="A9" aria-label="Cell A9"><span data-cell-value>Total</span></button></td><td data-cell="B9"><button type="button" data-hotspot="B9" aria-label="Cell B9"><span data-cell-value></span></button></td><td data-cell="C9"><button type="button" data-hotspot="C9" aria-label="Cell C9"><span data-cell-value></span></button></td><td data-cell="D9"><button type="button" data-hotspot="D9" aria-label="Cell D9"><span data-cell-value></span></button></td><td data-cell="E9"><button type="button" data-hotspot="E9" aria-label="Cell E9"><span data-cell-value></span></button></td></tr></table></div>
+      <div class="pw-ribbon" role="toolbar" data-sim-menu><button type="button" class="btn btn-secondary" data-hotspot="D15">Cell D15</button><button type="button" class="btn btn-secondary" data-hotspot="handle">Fill handle</button></div>
+      <div class="pw-scroll">
+        
+      </div>
       <p class="pw-status" data-sim-status></p>
     </div>
   <p data-sim-prompt></p>
   <p class="feedback" data-sim-feedback role="status"></p>
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
-  <script type="application/json" class="sim-key">{"id":"excel-autosum","kind":"sheet","steps":[{"id":"s1","prompt":"Tap cell B9, just under Sunday’s hours.","pass":"Good. AutoSum usually sits on the cell under a column of numbers.","fail":"That is not B9. B9 is the empty total cell under the seven day rows.","correct":["B9"]},{"id":"s2","prompt":"On the Home tab, tap AutoSum in the Editing group (Formulas > AutoSum is another official path).","pass":"Excel inserts =SUM(B2:B8) and highlights B2:B8.","fail":"AutoSum is on the Home tab, in the Editing group — usually toward the right of the ribbon.","correct":["autosum"]},{"id":"s3","prompt":"Check that the highlight covers B2:B8, not the header in B1, then tap Enter.","pass":"B9 displays 25.5 and the formula bar shows =SUM(B2:B8). This is a formula, not a hand-typed 25.5. On Windows, Alt+= also inserts SUM.","fail":"Look at the highlighted range, then tap Enter to accept AutoSum.","correct":["enter"]}],"values":{"A1":"Day","B1":"Hours","A2":"Mon","B2":"6","A3":"Tue","B3":"4","A4":"Wed","B4":"7.5","A5":"Thu","B5":"0","A6":"Fri","B6":"5","A7":"Sat","B7":"3","A8":"Sun","B8":"0","A9":"Total"},"start":"A1","finish":{"cell":"B9","value":"25.5","formula":"=SUM(B2:B8)"}}</script>
+  <script type="application/json" class="sim-key">{"id":"excel-fill-down","kind":"excel","steps":[{"id":"s1","prompt":"Tap cell D15, which already shows 20.","pass":"D15 is active. The formula bar shows =C15*2.","fail":"Tap D15 — the cell that already has the formula.","correct":["D15"]},{"id":"s2","prompt":"Drag the fill handle (the small square at the corner of D15) down through D17.","pass":"D16 shows 40 (=C16*2) and D17 shows 60 (=C17*2). If the handle is missing on Windows, File > Options > Advanced can enable it, or select D15:D17 and use Home > Fill > Down.","fail":"Use the tiny square at the bottom-right corner of D15 and drag down to D17.","correct":["handle"]}],"values":{},"start":"A1"}</script>
 </section>
-<div class="block" data-block="prose"></div>
+<span id="after-excel-fill-down" class="sim-after" tabindex="-1"></span>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="chapter-1-autosum-a-fast-way-to-add-a-column-or-" data-lesson="6">Mark this section as read</button>
-    <a class="btn" href="#section-chapter-2-average-typical-value-of-a-group-of-nu" data-read-section="chapter-1-autosum-a-fast-way-to-add-a-column-or-" data-lesson="6">Next section</a>
+    <button type="button" class="btn" data-read-section="fill-formulas" data-lesson="6">Mark this section as read</button>
+    <a class="btn" href="#section-relative" data-read-section="fill-formulas" data-lesson="6">Next section</a>
   </p>
-  <p class="meta" data-section-status="excel-basics-canada:6:chapter-1-autosum-a-fast-way-to-add-a-column-or-">Not read yet.</p>
+  <p class="meta" data-section-status="excel-basics-canada:6:fill-formulas">Not read yet.</p>
 </section>
-<section class="lesson-section longform reading" id="section-chapter-2-average-typical-value-of-a-group-of-nu">
-  <h2>AVERAGE — typical value of a group of numbers</h2>
-  <p class="meta">About 2 minutes to read, plus a short practice.</p>
+<section class="lesson-section longform reading" id="section-relative">
+  <h2>Why the formula changes as it moves</h2>
+  <p class="meta">About 2 minutes.</p>
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
-  <div class="block" data-block="prose"><p>Excel can also calculate an average (the mean): add the numbers, then divide by how many numbers were included. Microsoft's “Calculate an average” page shows this path:</p>
-<ol><li>Select the cells you want to average, *or* select the cell where the average should appear.</li><li>On the <strong>Formulas</strong> tab, select the arrow next to <strong>AutoSum</strong>, and then select <strong>Average</strong>.</li></ol>
-<p>When you create the average in its own cell, the formula bar shows a function that looks like <code>=AVERAGE(A2:A7)</code> in Microsoft's sample. On the Hours sheet, click B11 (leaving a blank row under the total is fine) or another empty cell, choose Formulas &gt; AutoSum arrow &gt; Average, and check that the range points at the hours, <code>B2:B8</code>, not at the total in B9. If AutoSum's average includes the total, the answer will be too high. Edit the range so it covers only the days.</p>
-<p>With the sample hours 6, 4, 7.5, 0, 5, 3, and 0, the average is 25.5 ÷ 7, which is about 3.64 hours per day if every listed day counts — including Thursday and Sunday as zeros. That is mathematically correct for “average of the seven recorded days.” It is not the same as “average of only the days I worked.” If you need the second meaning, you would average only the working days (or leave days off out of the sheet). This course does not teach extra functions that ignore certain values. What it teaches is to read the range inside AVERAGE and know which cells are included.</p>
-<p>You can also type <code>=AVERAGE(B2:B8)</code> yourself, the same way you typed <code>=SUM(B2:B8)</code>. Starting with <code>=</code> and using a colon range is the same habit as Lesson 5, with a function name added. Microsoft's overview of formulas shows that pattern: type <code>=</code>, a function name, <code>(</code>, the range, then <code>)</code>.</p>
-</div>
-  <p class="actions">
-    <a class="btn btn-secondary" href="#section-chapter-1-autosum-a-fast-way-to-add-a-column-or-">Previous section</a>
-    <button type="button" class="btn" data-read-section="chapter-2-average-typical-value-of-a-group-of-nu" data-lesson="6">Mark this section as read</button>
-    <a class="btn" href="#section-chapter-3-check-that-the-answer-makes-sense" data-read-section="chapter-2-average-typical-value-of-a-group-of-nu" data-lesson="6">Next section</a>
-  </p>
-  <p class="meta" data-section-status="excel-basics-canada:6:chapter-2-average-typical-value-of-a-group-of-nu">Not read yet.</p>
-</section>
-<section class="lesson-section longform reading" id="section-chapter-3-check-that-the-answer-makes-sense">
-  <h2>Check that the answer makes sense</h2>
-  <p class="meta">About 2 minutes to read, plus a short practice.</p>
-  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
-  <div class="block" data-block="prose"><p>A formula will calculate exactly what you asked — even if you asked for the wrong range. Skills for Success describe Numeracy as including interpreting and evaluating information, and they give this kind of check: see whether the answer is of the expected size. That habit belongs beside AutoSum and AVERAGE, not after a mistake has already been shared.</p>
-<p>Before you accept 25.5 as the week's hours, estimate. Monday through Saturday without a calculator is roughly 6 + 4 + 8 + 0 + 5 + 3 + 0, which is about 26. 25.5 is close, so it is plausible. If AutoSum showed 255 or 7.5, something would be wrong: a decimal in the wrong place, a range that grabbed the wrong cells, or a number typed as text.</p>
-<p>Checks that catch many everyday mistakes:</p>
-<ul><li>Read the formula bar. Does <code>=SUM(B2:B8)</code> start at the first day and stop before the total cell?</li><li>Compare SUM to a rough mental total.</li><li>Remember that zeros count in both SUM and AVERAGE. They do not change the sum, but they do pull an average down.</li><li>If a total looks like a date, the cell may have the wrong number format (Lesson 4). Set it back to Number or General.</li><li>If SUM ignores a number, that number may have been typed as text (<code>6 hours</code>). Type a plain number instead.</li></ul>
-<p>Do not type over a formula result with a number you calculated by hand unless you intend to remove the formula. If you type <code>25.5</code> into B9, the cell will no longer update when Friday's hours change.</p></div>
-<figure class="block block-figure" data-block="annotatedImage" id="excel-sum-formula-bar">
-  <div class="stage"><svg viewBox="0 0 360 220" role="img" width="100%"><rect width="360" height="220" fill="#fffdf8"/>
-      <rect x="16" y="12" width="328" height="28" fill="#fff" stroke="#123c2e"/>
-      <text x="28" y="31" font-size="14" fill="#1b1914">=SUM(B2:B8)</text>
-      <text x="40" y="64" font-size="13" fill="#1b1914">A</text><text x="110" y="64" font-size="13" fill="#1b1914">B</text>
-      <text x="24" y="88" font-size="13" fill="#1b1914">2 Mon</text><text x="110" y="88" font-size="13" fill="#1b1914">6</text>
-      <text x="24" y="110" font-size="13" fill="#1b1914">3 Tue</text><text x="110" y="110" font-size="13" fill="#1b1914">4</text>
-      <text x="24" y="132" font-size="13" fill="#1b1914">4 Wed</text><text x="110" y="132" font-size="13" fill="#1b1914">7.5</text>
-      <text x="24" y="176" font-size="13" fill="#1b1914">9 Total</text><text x="100" y="176" font-size="13" fill="#1b1914">25.5</text>
-      <circle cx="330" cy="26" r="11" fill="#123c2e"/><text x="330" y="30" text-anchor="middle" fill="#fff" font-size="12" font-family="Georgia, serif">1</text><circle cx="160" cy="176" r="11" fill="#123c2e"/><text x="160" y="180" text-anchor="middle" fill="#fff" font-size="12" font-family="Georgia, serif">2</text><circle cx="200" cy="110" r="11" fill="#123c2e"/><text x="200" y="114" text-anchor="middle" fill="#fff" font-size="12" font-family="Georgia, serif">3</text></svg></div>
-  <p class="caption">A practice Hours sheet. Cell B9 is selected. The formula bar shows =SUM(B2:B8). The grid shows 25.5.</p>
-  <figcaption><ol class="callouts"><li>Formula bar shows =SUM(B2:B8)</li><li>B9 sits under the column of hours</li><li>The colon means from B2 through B8</li></ol></figcaption>
+  <div class="block" data-block="prose"><p>Click D3 after you fill down. The formula bar shows <code>=B3*C3</code>, not <code>=B2*C2</code>. Excel changed the row number for you. Click D4 and you see <code>=B4*C4</code>.</p><p>This is called a <strong>relative reference</strong>. The formula does not really remember "B2". It remembers "the cell two columns to my left, on my row". When the formula moves down one row, its cells move down one row too. Most of the time, this is exactly what you want.</p><p>If you copy a formula to the right, the column letters change instead. <code>=B2*C2</code> copied one cell right becomes <code>=C2*D2</code>.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l6-relative">
+  <div class="figure-scroll"><img src="../../../media/excel-basics-canada/l6-relative.svg" alt="Drawing of a small price list. D2 was filled down. Cell D3 is selected and the formula bar shows =B3*C3, not =B2*C2." loading="lazy" decoding="async"></div>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">After you fill down, each row's formula points at its own row.</p><ol class="callouts"><li><img class="figure-crop" src="../../../media/excel-basics-canada/l6-relative-part1.svg" alt="" loading="lazy" decoding="async"><span>Click D3, one row below the first formula.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l6-relative-part2.svg" alt="" loading="lazy" decoding="async"><span>The formula bar shows =B3*C3. Excel moved the row number down by one.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-basics-canada/l6-relative.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
-<form class="block block-instant" data-block="check" data-check="excel-autosum-where" id="excel-autosum-where">
-  <fieldset class="q"><legend>To total a column with AutoSum, first select:</legend><label class="option"><input type="radio" name="excel-autosum-where" value="A"> <span>The cell immediately below the numbers</span></label><label class="option"><input type="radio" name="excel-autosum-where" value="B"> <span>The File tab</span></label><label class="option"><input type="radio" name="excel-autosum-where" value="C"> <span>The header cell at the top of the column</span></label></fieldset>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-fill-formulas">Previous section</a>
+    <button type="button" class="btn" data-read-section="relative" data-lesson="6">Mark this section as read</button>
+    <a class="btn" href="#section-absolute" data-read-section="relative" data-lesson="6">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:6:relative">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-absolute">
+  <h2>Lock a cell with dollar signs</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Sometimes one cell should not move. Say the GST rate of 5% is in cell F1. Every row needs price times F1. If you write <code>=B2*F1</code> and fill down, the next row gets <code>=B3*F2</code>. But F2 is empty, so the GST shows 0. That is wrong.</p><p>To lock F1, add dollar signs: <code>=B2*$F$1</code>. The $ before F locks the column. The $ before 1 locks the row. This is called an <strong>absolute reference</strong>. Now every row uses F1.</p><p>You do not have to type the dollar signs. Click on F1 inside the formula, in the cell or the formula bar, and press <kbd>F4</kbd>. Excel adds both dollar signs. On a Mac, press <kbd>Command</kbd>+<kbd>T</kbd>. Press it again to cycle through other choices, such as F$1, which locks only the row.</p><p>The dollar sign here has nothing to do with money. It is just Excel's lock sign.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l6-absolute">
+  <div class="figure-scroll"><img src="../../../media/excel-basics-canada/l6-absolute.svg" alt="Drawing of a GST list. The formula bar shows =B2*$F$1. Cell F1 holds the 5 percent rate. The fill handle on C2 is marked for dragging down." loading="lazy" decoding="async"></div>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">The dollar signs lock F1, so every row uses the same GST rate.</p><ol class="callouts"><li><img class="figure-crop" src="../../../media/excel-basics-canada/l6-absolute-part1.svg" alt="" loading="lazy" decoding="async"><span>The formula =B2*$F$1. B2 can change as you fill down. $F$1 cannot.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l6-absolute-part2.svg" alt="" loading="lazy" decoding="async"><span>The GST rate lives in one cell, F1.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l6-absolute-part3.svg" alt="" loading="lazy" decoding="async"><span>Drag the fill handle down to copy the formula.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-basics-canada/l6-absolute.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+<div class="block" data-block="prose"><p>Why put the rate in its own cell at all? Because rates change. If the GST rate ever changes, you change one cell and every row updates. If you typed 0.05 into 50 formulas, you would need to fix all 50.</p></div>
+<form class="block block-instant" data-block="check" data-check="l6-check-lock" id="l6-check-lock">
+  <fieldset class="q"><legend>You fill =B2*$F$1 down to row 3. What is the formula in row 3?</legend><label class="option"><input type="radio" name="l6-check-lock" value="A"> <span>=B2*$F$1</span></label><label class="option"><input type="radio" name="l6-check-lock" value="B"> <span>=B3*$F$2</span></label><label class="option"><input type="radio" name="l6-check-lock" value="C"> <span>=B3*$F$1</span></label></fieldset>
   <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
   <p class="feedback" role="status" hidden></p>
-  <script type="application/json" class="check-key">{"answer":"A","explain":"Microsoft says to select the cell to the right or below the numbers, then use AutoSum. Check the highlighted range before you press Enter."}</script>
+  <script type="application/json" class="check-key">{"hash":"4bc23d6ea0c8d33a9e9e0ed0","sealed":"f65715f0aa704221f42fff0ea9c6f0680d84220decf16b2df8ebbb64e72232a8daa8a245d98710f51d399a14561453a3ba9899cc15f635286b8173f8230a5698d5f1a2784f7ba1d6","course":"excel-basics-canada","qid":"l6-check-lock"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-chapter-2-average-typical-value-of-a-group-of-nu">Previous section</a>
-    <button type="button" class="btn" data-read-section="chapter-3-check-that-the-answer-makes-sense" data-lesson="6">Mark this section as read</button>
-    <a class="btn" href="#section-worked-example-1-total-the-sample-week" data-read-section="chapter-3-check-that-the-answer-makes-sense" data-lesson="6">Next section</a>
+    <a class="btn btn-secondary" href="#section-relative">Previous section</a>
+    <button type="button" class="btn" data-read-section="absolute" data-lesson="6">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="absolute" data-lesson="6">Next section</a>
   </p>
-  <p class="meta" data-section-status="excel-basics-canada:6:chapter-3-check-that-the-answer-makes-sense">Not read yet.</p>
+  <p class="meta" data-section-status="excel-basics-canada:6:absolute">Not read yet.</p>
 </section>
-<section class="lesson-section longform reading" id="section-worked-example-1-total-the-sample-week">
-  <h2>Worked example 1. Total the sample week</h2>
-  <p class="meta">About 2 minutes to read, plus a short practice.</p>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common copy mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
-  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. Total the sample week</h3>
-      <p class="block-label">Problem</p><div class="block-body"><p>On the Hours sheet, click B9.</p></div>
-      <p class="block-label">Steps</p><ol><li>Use Home > AutoSum (or Formulas > AutoSum).</li><li>Confirm =SUM(B2:B8) and press Enter.</li><li>The sample total is 25.5 .</li><li>Check: 6+4=10, plus 7.5 is 17.5, plus 0 is 17.5, plus 5 is 22.5, plus 3 is 25.5, plus 0 is 25.5.</li></ol>
-      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The formula and the hand check agree.</p></div>
+  <div class="block" data-block="prose"><ul><li><strong>Every row shows the same answer.</strong> You locked too much, such as $B$2. Only lock the cell that should stay the same, such as the rate.</li><li><strong>Rows below the first show 0.</strong> You forgot to lock the rate cell. Change F1 to $F$1 in the first row, then fill down again.</li><li><strong>The fill went too far.</strong> Press Ctrl+Z, then drag again and stop at the last row of your list.</li><li><strong>Double-click did not fill.</strong> The column beside it has a gap. Drag the fill handle instead.</li></ul><p>A quick check: click two or three cells down the column and read each formula in the formula bar. The relative parts should change. The locked part should not.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-absolute">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="6">Mark this section as read</button>
+    <a class="btn" href="#section-input-cells" data-read-section="mistakes" data-lesson="6">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:6:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-input-cells">
+  <h2>Put fixed numbers where people can see them</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>In this lesson you locked a cell with dollar signs. That works best when the number you lock sits in a clear, labelled place.</p><p>Think about a mileage claim. The rate per kilometre is the same for every trip. So put it in one cell near the top, with a label beside it. For example, A1 says Rate per km and B1 holds the rate. Every trip formula then points at <code>$B$1</code>.</p><p>This has three good results:</p><ul><li>When the rate changes next year, you change one cell. Every trip updates.</li><li>Anyone who opens the sheet can see the rate. Nothing is hidden inside a formula.</li><li>You are less likely to type the rate wrong in one row.</li></ul><p>Some people colour these cells light yellow. It is a simple sign that says: you may change this number. Lesson 12 shows how to lock every other cell, so only the yellow ones can change.</p><p><strong>A fast way to add dollar signs.</strong> Click in the formula on the cell address, such as B1. On Windows, press <kbd>F4</kbd>. Excel adds both dollar signs for you: <code>$B$1</code>. On some laptops you need to hold the <kbd>Fn</kbd> key too. On a Mac, press <kbd>Command</kbd>+<kbd>T</kbd>.</p><p><strong>Fill down fast.</strong> Select the cell with the formula and the empty cells below it. Press <kbd>Ctrl</kbd>+<kbd>D</kbd>. Excel copies the formula down, just like dragging the fill handle.</p><p><strong>Check the copies.</strong> After you copy a formula down, click a cell near the bottom. Read the formula bar. The row numbers should match that row. The locked cell should stay the same. You can also click <strong>Formulas &gt; Show Formulas</strong> to see every formula at once and read down the column.</p><p>If a copied formula shows 0 or a strange answer, the most common cause is a missing dollar sign. The locked cell has slid down to an empty cell. Add the dollar signs to the first formula and copy it again.</p><p>Keep one rule in mind: a number that never changes from row to row belongs in its own cell, with a label, and with dollar signs when you point at it.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="input-cells" data-lesson="6">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="input-cells" data-lesson="6">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:6:input-cells">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. Pay for arena staff</h2>
+  <p class="meta">About 6 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. Pay for arena staff</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>The arena has five casual staff. Each has their own hours and rate. You need the pay for each person and the total.</p></div>
+      <p class="block-label">Steps</p><ol><li>Open lesson-06-practice.xlsx and click the Arena staff tab.</li><li>Click D2 and type =B2*C2 then press Enter. Sam's pay shows 204.</li><li>Click D2 again and double-click the fill handle. D3 to D6 fill in.</li><li>Look at D7. It already holds =SUM(D2:D6), so it adds up the five pay amounts.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">D7 shows 901.5, so the total pay is CA$901.50. Each row used its own hours and rate, so relative references were right here. These are sample numbers, not payroll advice.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-chapter-3-check-that-the-answer-makes-sense">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1-total-the-sample-week" data-lesson="6">Mark this section as read</button>
-    <a class="btn" href="#section-worked-example-2-average-the-sample-week-includi" data-read-section="worked-example-1-total-the-sample-week" data-lesson="6">Next section</a>
+    <a class="btn btn-secondary" href="#section-input-cells">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="6">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="6">Next section</a>
   </p>
-  <p class="meta" data-section-status="excel-basics-canada:6:worked-example-1-total-the-sample-week">Not read yet.</p>
+  <p class="meta" data-section-status="excel-basics-canada:6:worked-example-1">Not read yet.</p>
 </section>
-<section class="lesson-section longform reading" id="section-worked-example-2-average-the-sample-week-includi">
-  <h2>Worked example 2. Average the sample week — including days off</h2>
-  <p class="meta">About 2 minutes to read, plus a short practice.</p>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. Mileage claims with one rate cell</h2>
+  <p class="meta">About 6 minutes.</p>
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
-  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Average the sample week — including days off</h3>
-      <p class="block-label">Problem</p><div class="block-body"><p>Click an empty cell under the Hours sheet (for example B11) and choose Formulas > the arrow next to AutoSum > Average.</p></div>
-      <p class="block-label">Steps</p><ol><li>Set the range to B2:B8 if Excel did not.</li></ol>
-      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The sample average is 25.5 ÷ 7 ≈ 3.64 .</p></div>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Mileage claims with one rate cell</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>Your volunteer group pays a sample rate of CA$0.55 a kilometre. The rate is in F1. You need the claim for three trips.</p></div>
+      <p class="block-label">Steps</p><ol><li>Click the Mileage tab.</li><li>Click C2 and type =B2*$F$1 then press Enter. It shows 66.</li><li>Drag the fill handle from C2 down to C4.</li><li>Click C4. The formula bar shows =B4*$F$1. The rate cell stayed locked.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The claims are CA$66.00, CA$24.75 and CA$48.40. If the board changes the rate, you change F1 only.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1-total-the-sample-week">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2-average-the-sample-week-includi" data-lesson="6">Mark this section as read</button>
-    <a class="btn" href="#section-try-it" data-read-section="worked-example-2-average-the-sample-week-includi" data-lesson="6">Next section</a>
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="6">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="6">Next section</a>
   </p>
-  <p class="meta" data-section-status="excel-basics-canada:6:worked-example-2-average-the-sample-week-includi">Not read yet.</p>
+  <p class="meta" data-section-status="excel-basics-canada:6:worked-example-2">Not read yet.</p>
 </section>
-<section class="lesson-section longform reading" id="section-try-it">
-  <h2>Try it</h2>
-  <p class="meta">About 2 minutes to read, plus a short practice.</p>
-  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
-  <div class="block" data-block="prose"><ol><li>Put <code>=SUM(B2:B8)</code> in Hours B9 (AutoSum is the fastest path) and confirm 25.5.</li><li>Put <code>=SUM(C2:C6)</code> in Household C7 and confirm 158.78.</li><li>Put <code>=AVERAGE(B2:B8)</code> in an empty Hours cell and confirm a value near 3.64.</li><li>Change Friday (B6) from 5 to 5.5 and watch the total update to 26. Then put B6 back to 5 so the sample file stays correct.</li><li>Read each formula in the formula bar and say out loud which cells it includes.</li></ol></div>
-  <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2-average-the-sample-week-includi">Previous section</a>
-    <button type="button" class="btn" data-read-section="try-it" data-lesson="6">Mark this section as read</button>
-    <a class="btn" href="#section-optional-discussion-council-study-group" data-read-section="try-it" data-lesson="6">Next section</a>
-  </p>
-  <p class="meta" data-section-status="excel-basics-canada:6:try-it">Not read yet.</p>
-</section>
-<section class="lesson-section longform reading" id="section-optional-discussion-council-study-group">
-  <h2>Optional discussion (council study group)</h2>
-  <p class="meta">About 2 minutes to read, plus a short practice.</p>
-  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
-  <div class="block" data-block="prose"><p>When would you report a week's average including days off, and when would that number be misleading? Who needs to know which days you included?</p></div>
-<aside class="cheat-sheet block" data-block="cheatSheet" id="excel-l6-sheet"><h2>AutoSum and AVERAGE — take-home steps</h2><ul><li>AutoSum usually goes in the cell under a column of numbers</li><li>Home &gt; AutoSum (Editing group), or Formulas &gt; AutoSum</li><li>AutoSum writes a SUM formula such as =SUM(B2:B8)</li><li>Formulas tab &gt; arrow next to AutoSum &gt; Average writes AVERAGE</li><li>Check the highlighted range before you press Enter</li><li>Zeros do not change a sum, but they pull an average down</li><li>Compare the result with a rough mental estimate</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
-  <p class="actions">
-    <a class="btn btn-secondary" href="#section-try-it">Previous section</a>
-    <button type="button" class="btn" data-read-section="optional-discussion-council-study-group" data-lesson="6">Mark this section as read</button>
-    
-  </p>
-  <p class="meta" data-section-status="excel-basics-canada:6:optional-discussion-council-study-group">Not read yet.</p>
-</section>
-
-<section class="block block-assignment" data-block="assignment" data-block-id="self-check-6" id="self-check-6">
+<section class="lesson-section longform reading" id="section-self-check">
   <h2>Self-check</h2>
-  <p class="block-prompt">Try this before you open the sample answer.</p>
-  <div class="block-body"><ol><li>Where do you click first when you want AutoSum to total a column?</li><li>What formula does AutoSum usually write for Hours B2:B8?</li><li>Why can AVERAGE(B2:B8) look “too small” on a week that includes days off?</li><li>Name one way to check that 25.5 is a sensible total.</li></ol></div>
-  <p class="actions"><button type="button" class="btn" data-assignment-done="self-check-6">I tried this</button></p>
-  <p class="block-status" data-assignment-status="self-check-6">Not marked done yet.</p>
-  <aside class="block block-check" data-block="check">
-  <p class="block-prompt">The sample answer stays closed until you open it.</p>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>What does double-clicking the fill handle do?</li><li>Explain relative and absolute references in your own words.</li><li>What does F4 do while you edit a formula?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
   <details>
     <summary>Show a sample answer</summary>
-    <div class="block-body"><ol><li>Click the empty cell immediately below the column of numbers (B9 on the Hours sheet), or to the right if you are totalling a row.</li><li><code>=SUM(B2:B8)</code>.</li><li>Zeros for Thursday and Sunday are included. They do not change the sum, but they increase how many numbers AVERAGE divides by, so the average per listed day is lower than the average of working days only.</li><li>Add roughly in your head (about 26) and compare; or add the column in small groups (6+4+7.5=17.5, and so on). Also read the range in the formula bar.</li></ol></div>
+    <div class="block-body"><ol><li>It copies the formula down as far as the list beside it goes.</li><li>A relative reference moves when you copy the formula. An absolute reference, with $ signs, stays on the same cell.</li><li>It adds dollar signs to the cell reference you are on, so it is locked.</li></ol></div>
   </details>
 </aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l6-cheat"><h2>Copy formulas and lock a cell with $</h2><ul><li>Write a formula once, then drag or double-click the fill handle.</li><li>Relative references, such as B2, move when copied.</li><li>Absolute references, such as $F$1, stay put.</li><li>F4 adds the $ signs on Windows. Command+T on a Mac.</li><li>Put rates, such as GST, in their own cell and point at it.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="6">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:6:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in Excel. Windows, Mac, and Excel for the web can look different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-basics-canada/lesson-06-practice.xlsx" download="lesson-06-practice.xlsx">Practice file: lesson-06-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7.4 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-basics-canada/lesson-06-answers.xlsx" download="lesson-06-answers.xlsx">Answer file: lesson-06-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7.5 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l6-tryit" id="l6-tryit">
+  <h2>Try it: GST on a rental list</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open lesson-06-practice.xlsx and click the GST tab. The GST rate (5%) is in F1.</p><ol><li>In C2, write a formula that multiplies the price in B2 by the rate in F1. Lock F1.</li><li>Fill C2 down to C7.</li><li>In D2, add the price and the GST. Fill down to D7.</li><li>Read the totals in row 8. They are already set up.</li></ol></div>
+  <form class="tryit-form" data-tryit="l6-tryit" data-course="excel-basics-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l6-tryit-1">GST in C2 (CA$)</label>
+    <input id="f-l6-tryit-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l6-tryit-1" data-hash="c5c9957c52380a03090b75b5" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l6-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l6-tryit-2">Total GST in C8 (CA$)</label>
+    <input id="f-l6-tryit-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l6-tryit-2" data-hash="6e16aa40240d6e65a3e37541" data-numeric="1" data-tol="0.01">
+    <span class="tryit-mark" data-tryit-mark="l6-tryit-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l6-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l6-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l6-more" id="l6-more">
+  <h2>Practice more: Fundraiser orders with one GST cell</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>The GST rate is typed once, in B1. Every row points at it with $B$1, so one change updates the whole form.</p><ol><li>Open lesson-06-more-practice.xlsx and click the Orders tab.</li><li>In D4, type =B4*C4. In E4, type =D4*$B$1. In F4, type =D4+E4.</li><li>Select D4:F4 and drag the fill handle down to row 11.</li><li>In F12, type =SUM(F4:F11).</li><li>Change B1 to 13%. That is the HST rate in Ontario. Read F12. Then change B1 back to 5%.</li></ol><p>Type the answers you see.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-basics-canada/lesson-06-more-practice.xlsx" download="lesson-06-more-practice.xlsx">Practice file: lesson-06-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 6 KB</span></li><li data-extra-solved="l6-more" hidden><a class="btn" href="../../../practice/excel-basics-canada/lesson-06-more-answers.xlsx" download="lesson-06-more-answers.xlsx">Answer file: lesson-06-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 6 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l6-more" data-extra="1" data-course="excel-basics-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l6-more-1">GST on the toques in E7 (CA$)</label>
+    <input id="f-l6-more-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l6-more-1" data-hash="e0d0015803e2a118fc3a8462" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l6-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l6-more-2">Total in F12 with 5% GST (CA$)</label>
+    <input id="f-l6-more-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l6-more-2" data-hash="98b1bd5605b234ff7e727162" data-numeric="1" data-tol="0.01">
+    <span class="tryit-mark" data-tryit-mark="l6-more-2" role="status"></span></p><p class="tryit-field"><label for="f-l6-more-3">Total in F12 with 13% HST (CA$)</label>
+    <input id="f-l6-more-3" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l6-more-3" data-hash="874baac9dfc9d4239cc1e0f5" data-numeric="1" data-tol="0.01">
+    <span class="tryit-mark" data-tryit-mark="l6-more-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l6-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here when every answer is right. It is not locked. Try the task first.</p>
 </section>
 
 <h2>Official sources</h2>
 <p>These links open official sites in a new tab.</p>
 <ul class="sources">
-<li><a href="https://support.microsoft.com/en-us/excel/basic-tasks-in-excel" target="_blank" rel="noopener noreferrer">Microsoft Support, *Basic tasks in Excel* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/excel/create-a-simple-formula-in-excel" target="_blank" rel="noopener noreferrer">Microsoft Support, *Create a simple formula in Excel* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/excel/calculate-an-average" target="_blank" rel="noopener noreferrer">Microsoft Support, *Calculate an average* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/excel/get-started/overview-of-formulas-in-excel" target="_blank" rel="noopener noreferrer">Microsoft Support, *Overview of formulas in Excel* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/understanding-individuals.html" target="_blank" rel="noopener noreferrer">Government of Canada, Skills for Success, *Learn about the Skills* (Numeracy) <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/fill-a-formula-down-into-adjacent-cells" target="_blank" rel="noopener noreferrer">Microsoft Support, Fill a formula down into adjacent cells <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/switch-between-relative-and-absolute-references" target="_blank" rel="noopener noreferrer">Microsoft Support, Switch between relative and absolute references <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/get-started/overview-of-formulas-in-excel" target="_blank" rel="noopener noreferrer">Microsoft Support, Overview of formulas in Excel <span>(opens in a new tab)</span></a></li>
 </ul>
 <div class="actions">
   <a class="btn" href="quiz/">Take the quiz</a>

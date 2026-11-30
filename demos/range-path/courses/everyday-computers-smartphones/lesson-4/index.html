@@ -81,6 +81,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="phones-file-explorer" id="phones-file-explorer">
   <h3>Find Documents in File Explorer (practice computer)</h3>
   <p class="caption">Practice screen — not the real computer.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-phones-file-explorer">Skip the practice screen</a></p>
   <div class="practice-window">
       <div class="pw-bar"><strong>computer</strong></div>
       <div class="pw-ribbon" role="toolbar" data-sim-menu><button type="button" class="btn btn-secondary" data-hotspot="explorer">File Explorer</button><button type="button" class="btn btn-secondary" data-hotspot="documents">Documents</button><button type="button" class="btn btn-secondary" data-hotspot="search">Search</button></div>
@@ -94,6 +95,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"phones-file-explorer","kind":"computer","steps":[{"id":"s1","prompt":"Open File Explorer. On a real PC you can click its taskbar icon or press Windows key + E.","pass":"File Explorer opens at Home (Quick access).","fail":"Look for the folder icon on the practice taskbar.","correct":["explorer"]},{"id":"s2","prompt":"Select Documents in the left pane.","pass":"You are looking inside Documents — a usual place for notes you write.","fail":"Documents is one of the known folders Microsoft lists on the left.","correct":["documents"]},{"id":"s3","prompt":"Select the search box so you could look for a name such as practice-note.","pass":"Search from File Explorer Home can find a file when you remember part of the name.","fail":"The search box is usually near the top of File Explorer.","correct":["search"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-phones-file-explorer" class="sim-after" tabindex="-1"></span>
 <div class="block" data-block="prose"></div>
   <p class="actions">
     <a class="btn btn-secondary" href="#section-chapter-1-what-a-file-is-and-what-a-folder-is">Previous section</a>
@@ -186,6 +188,7 @@
 <section class="block block-assignment" data-block="assignment" data-block-id="self-check-4" id="self-check-4">
   <h2>Self-check</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block-body"><ol><li>Name two official ways to open File Explorer on Windows.</li><li>What do Cut and then Paste do, according to Microsoft?</li><li>Where does Google say you can usually find files on an Android phone?</li></ol></div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="self-check-4">I tried this</button></p>
   <p class="block-status" data-assignment-status="self-check-4">Not marked done yet.</p>
@@ -198,11 +201,12 @@
 </aside>
 </section>
 
+
 <h2>Official sources</h2>
 <p>These links open official sites in a new tab.</p>
 <ul class="sources">
-<li><a href="https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows" target="_blank" rel="noopener noreferrer">Microsoft Support, *File Explorer in Windows* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.google.com/android/answer/9110661?hl=en" target="_blank" rel="noopener noreferrer">Google Android Help, *Find &amp; delete files on Android* <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows" target="_blank" rel="noopener noreferrer">Microsoft Support, “File Explorer in Windows” <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.google.com/android/answer/9110661?hl=en" target="_blank" rel="noopener noreferrer">Google Android Help, <em>Find &amp; delete files on Android</em> <span>(opens in a new tab)</span></a></li>
 </ul>
 <div class="actions">
   <a class="btn" href="quiz/">Take the quiz</a>

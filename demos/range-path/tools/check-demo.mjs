@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /** Check the built LearnHere demo: links, quizzes, disclaimer, noindex. */
 import fs from "fs";
+import crypto from "crypto";
 import path from "path";
 import { fileURLToPath } from "url";
 
@@ -68,6 +69,15 @@ registry.courses.forEach((entry) => {
     return;
   }
   const course = JSON.parse(fs.readFileSync(file, "utf8"));
+  // Courses built by course-kit ship hashed answers. Work out the letter so the same checks still run.
+  const unhash = (question) => {
+    if (!question.answerHash) return question;
+    const hits = (question.choices || []).filter((choice) =>
+      crypto.createHash("sha256").update(course.slug + "|" + question.id + "|" + String(choice.id).toUpperCase()).digest("hex").slice(0, 24) === question.answerHash
+    );
+    return Object.assign({}, question, { answer: hits.length === 1 ? hits[0].id : "?" });
+  };
+  (course.lessons || []).forEach((lesson) => { if (lesson.quiz) lesson.quiz = lesson.quiz.map(unhash); });
   if (!fs.existsSync(path.join(root, "courses", entry.slug, "index.html"))) {
     errors.push("Missing course page " + entry.slug);
   }
@@ -88,7 +98,9 @@ registry.courses.forEach((entry) => {
       }
     });
   });
-  const finals = course.finalExam && course.finalExam.questions
+  const finals = course.finalExam && course.finalExam.bank && course.finalExam.bank.length
+    ? course.finalExam.bank.map(unhash)
+    : course.finalExam && course.finalExam.questions && course.finalExam.questions.length
     ? course.finalExam.questions
     : course.finalQuiz && course.finalQuiz.questions
       ? course.finalQuiz.questions
@@ -155,6 +167,24 @@ walk(path.join(root, "assets"))
     const source = fs.readFileSync(file, "utf8");
     if (source.includes("localStorage")) errors.push(path.relative(root, file) + " touches localStorage");
   });
+
+// Hours must agree everywhere: course page and certificate (course JSON) and the staff/funder sample store.
+{
+  const store = JSON.parse(fs.readFileSync(path.join(root, "data", "demo-store.json"), "utf8"));
+  const seed = fs.readFileSync(path.join(root, "assets", "demo-seed.js"), "utf8");
+  (store.courseAssignments || []).forEach((row) => {
+    const file = path.join(root, "data", "courses", row.courseId + ".json");
+    if (!fs.existsSync(file)) return;
+    const course = JSON.parse(fs.readFileSync(file, "utf8"));
+    const minutes = course.player && course.player.estimatedMinutes;
+    if (typeof minutes !== "number") return;
+    const shown = /About ([\d.]+) hours/.exec((course.player && course.player.hoursLabel) || "");
+    const hours = shown ? Number(shown[1]) : Math.round((minutes / 60) * 10) / 10;
+    if (row.statedCourseHours !== hours) errors.push(`demo-store.json ${row.courseId}: statedCourseHours ${row.statedCourseHours}, course page says ${hours} (run hours.py --sync-demo)`);
+    if (/20.24 hours|about 16 hours/.test(row.statedHoursNote || "")) errors.push(`demo-store.json ${row.courseId}: stale hours note`);
+  });
+  if (/20.24 hours|"statedCourseHours":22\b/.test(seed)) errors.push("assets/demo-seed.js has stale hours (rebuild pages after hours.py --sync-demo)");
+}
 
 if (errors.length) {
   errors.forEach((error) => console.error(error));

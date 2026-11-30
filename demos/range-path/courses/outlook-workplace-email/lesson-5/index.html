@@ -98,6 +98,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="outlook-folder-flag" id="outlook-folder-flag">
   <h3>Create a folder and flag a message (practice screen)</h3>
   <p class="caption">Practice screen — not the real Outlook.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-outlook-folder-flag">Skip the practice screen</a></p>
   <div class="practice-window" data-app="outlook">
       <div class="pw-bar"><strong data-app-title>Outlook</strong> <span data-doc-name></span></div>
       <div class="pw-ribbon" role="toolbar"><button type="button" class="btn btn-secondary" data-hotspot="newfolder">New Folder</button><button type="button" class="btn btn-secondary" data-hotspot="msg">Saturday hall setup</button><button type="button" class="btn btn-secondary" data-hotspot="move">Move</button><button type="button" class="btn btn-secondary" data-hotspot="flag">Flag</button></div>
@@ -112,6 +113,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"outlook-folder-flag","kind":"outlook","steps":[{"id":"s1","prompt":"In the folder pane, open the menu that creates a folder (right-click your account or Inbox, then choose New Folder or Create new folder).","pass":"Name the folder something clear, such as Saturday market, then press Enter.","fail":"The new-folder command sits on the right-click or More options menu in the folder pane.","correct":["newfolder"]},{"id":"s2","prompt":"Select Jordan’s Saturday hall setup message in the list.","pass":"The message is selected.","fail":"Click the message you want to file.","correct":["msg"]},{"id":"s3","prompt":"Choose Move and pick the Saturday market folder (dragging the message onto the folder also works on a real computer).","pass":"On a full screen you would then pick the folder name. Filing is not the same as deleting.","fail":"Move sits in the Move group on the ribbon.","correct":["move"]},{"id":"s4","prompt":"Select the flag icon so this message becomes a to-do item.","pass":"Microsoft says the flag turns red. Right-click the flag later if you want a reminder.","fail":"The flag icon sits on the message in the list.","correct":["flag"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-outlook-folder-flag" class="sim-after" tabindex="-1"></span>
 <form class="block block-instant" data-block="check" data-check="outlook-search-from" id="outlook-search-from">
   <fieldset class="q"><legend>You remember who sent a message but not which folder you filed it in. A careful search is to:</legend><label class="option"><input type="radio" name="outlook-search-from" value="A"> <span>Type from: and the sender’s address in the search box at the top of the Outlook window</span></label><label class="option"><input type="radio" name="outlook-search-from" value="B"> <span>Create twenty empty folders and hope the message appears in one of them</span></label><label class="option"><input type="radio" name="outlook-search-from" value="C"> <span>Delete Sent Items so search has fewer places to look</span></label></fieldset>
   <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
@@ -186,6 +188,7 @@
 <section class="block block-assignment" data-block="assignment" data-block-id="self-check-5" id="self-check-5">
   <h2>Self-check</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block-body"><p>How do you make a folder and file a message? How do you flag a follow-up? How do you search by sender?</p></div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="self-check-5">I tried this</button></p>
   <p class="block-status" data-assignment-status="self-check-5">Not marked done yet.</p>
@@ -197,6 +200,7 @@
   </details>
 </aside>
 </section>
+
 
 
 <div class="actions">

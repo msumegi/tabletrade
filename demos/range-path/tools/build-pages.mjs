@@ -9,7 +9,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { renderBlocks } from "./blocks.mjs";
+import { renderBlocks, md, mdHtml } from "./blocks.mjs";
 
 const demoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://rangeroadtech.com/demos/range-path/";
@@ -184,7 +184,7 @@ function sourceList(sources) {
     .filter((source) => /^https?:\/\//i.test(source.url))
     .map(
       (source) =>
-        `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.label)} <span>(opens in a new tab)</span></a></li>`
+        `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${md(source.label)} <span>(opens in a new tab)</span></a></li>`
     )
     .join("\n");
   if (!items) return "";
@@ -202,13 +202,23 @@ function quizForm({ course, part, partId, questions, nextUrl, nextLabel, certUrl
       const choices = question.choices
         .map(
           (choice) =>
-            `<label class="option"><input type="radio" name="${name}" value="${esc(choice.id)}"> <span>${esc(choice.text)}</span></label>`
+            `<label class="option"><input type="radio" name="${name}" value="${esc(choice.id)}"> <span>${md(choice.text)}</span></label>`
         )
         .join("\n");
-      const explain = question.explain ? `<p class="explain" hidden>${esc(question.explain)}</p>` : `<p class="explain" hidden></p>`;
+      if (question.answerHash) {
+        // Hashed answer: the right choice and its explanation are not in the page as plain text.
+        return `<li class="q" data-qid="${esc(question.id)}" data-hash="${esc(question.answerHash)}" data-sealed="${esc(question.sealed || "")}">
+      <fieldset>
+        <legend>${md(question.prompt)}</legend>
+        ${choices}
+      </fieldset>
+      <p class="explain" hidden></p>
+    </li>`;
+      }
+      const explain = question.explain ? `<p class="explain" hidden>${md(question.explain)}</p>` : `<p class="explain" hidden></p>`;
       return `<li class="q" data-answer="${esc(question.answer)}">
       <fieldset>
-        <legend>${esc(question.prompt)}</legend>
+        <legend>${md(question.prompt)}</legend>
         ${choices}
       </fieldset>
       ${explain}
@@ -289,7 +299,7 @@ function filesBlock(files) {
     return `<li${gated}><a class="btn" href="${esc(file.href)}" download="${esc(saveAs)}">${esc(label)}</a> <span class="meta">${esc(file.kind || "File")} · ${formatBytes(file.bytes || 0)}</span></li>`;
   };
   return `<h2>Practice files</h2>
-<p>Download a practice file and open it in Excel. Windows, Mac, and Excel for the web can look different. A solved file stays closed until you tick “I tried this” on the practice.</p>
+<p>Download a practice file and open it in Excel. Windows, Mac, and Excel for the web can look different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
 <ul class="file-list">${starters.map(item).join("")}${solved.map(item).join("")}</ul>`;
 }
 
@@ -299,6 +309,9 @@ function isCapstone(section) {
 
 function shareMinutes(lesson) {
   const sections = lesson.sections || [];
+  if (sections.length && sections.every((section) => typeof section.minutes === "number" && section.minutes > 0) && lesson.minutesBreakdown) {
+    return sections.map((section) => Object.assign({}, section));
+  }
   const reading = sections.filter((section) => !isCapstone(section));
   const total = lesson.minutes || reading.length || 1;
   const count = reading.length || 1;
@@ -318,7 +331,7 @@ function sectionedLesson(course, lesson, number) {
   const sections = timed
     .map((section, index) => {
       const blocks = section.blocks && section.blocks.length ? section.blocks : [{ type: "prose", html: section.html || "" }];
-      const rendered = renderBlocks(blocks, { lessonNumber: number });
+      const rendered = renderBlocks(blocks, { lessonNumber: number, slug: course.slug });
       rendered.unknown.forEach((type) => {
         console.warn(course.slug + " lesson " + number + ": no renderer for block type " + type);
       });
@@ -326,7 +339,7 @@ function sectionedLesson(course, lesson, number) {
       const next = timed[index + 1];
       return `<section class="lesson-section longform reading" id="section-${esc(section.id)}">
   <h2>${esc(section.title)}</h2>
-  <p class="meta">${section.capstone ? "About " + section.minutes + " minutes of practice." : "About " + (section.minutes || 0) + " " + (section.minutes === 1 ? "minute" : "minutes") + " to read, plus a short practice."}</p>
+  <p class="meta">${section.capstone ? "About " + section.minutes + " minutes of practice." : "About " + (section.minutes || 0) + " " + (section.minutes === 1 ? "minute" : "minutes") + (lesson.minutesBreakdown ? "." : " to read, plus a short practice.")}</p>
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   ${rendered.html}
   <p class="actions">
@@ -339,14 +352,15 @@ function sectionedLesson(course, lesson, number) {
     })
     .join("\n");
   const assignment = lesson.assignment
-    ? renderBlocks([Object.assign({ type: "assignment" }, lesson.assignment)], { lessonNumber: number }).html
+    ? renderBlocks([Object.assign({ type: "assignment" }, lesson.assignment)], { lessonNumber: number, slug: course.slug }).html
     : "";
   return `${sectionNav(timed)}
 <p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
 ${sections}
 ${filesBlock(lesson.files)}
 ${assignment}
-${lesson.cheatSheet ? renderBlocks([{ type: "cheatSheet", ...lesson.cheatSheet }], { lessonNumber: number }).html : ""}`;
+${lesson.practiceMore ? renderBlocks([Object.assign({ type: "assignment" }, lesson.practiceMore)], { lessonNumber: number, slug: course.slug }).html : ""}
+${lesson.cheatSheet ? renderBlocks([{ type: "cheatSheet", ...lesson.cheatSheet }], { lessonNumber: number, slug: course.slug }).html : ""}`;
 }
 
 function syllabusExtras(course, passLabel) {
@@ -366,7 +380,7 @@ function syllabusExtras(course, passLabel) {
   const included = {
     practiceFile: practiceLabel[course.slug] || "a practice workbook",
     checks: "in-lesson checks",
-    assignment: "a practice task in each ready lesson",
+    assignment: "a practice task in every lesson",
     cheatSheets: "a cheat sheet you can print",
     final: "a " + passLabel + " final with " + attempts + " attempts",
     sampleCertificate: "a sample certificate"
@@ -377,17 +391,143 @@ function syllabusExtras(course, passLabel) {
   <p>You do not need a password or a payment to open these lessons. Your place is saved on this device only.</p>
   ${(course.player && course.player.hoursLabel) ? `<p><strong>${esc(course.player.hoursLabel)}</strong></p>` : hours ? `<p><strong>About ${hours} hours</strong> for the ${course.lessons.length} lessons (estimate).</p>` : ""}
   ${includeLine ? `<h3>What's included</h3><p>${esc(includeLine)}.</p>` : ""}
+  ${course.player && course.player.version === 3 ? `<p><a class="btn btn-secondary" href="study-plan/">Printable study plan and checklist</a> A weekly pace with a box to tick for every part.</p>` : ""}
+  ${course.projects && course.projects.projects && course.projects.projects.length ? `<p><a class="btn btn-secondary" href="projects/">${course.projects.projects.length} longer projects</a> Real jobs that use many lessons at once, with files and answers you can check.</p>` : ""}
   ${(course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet"))) ? `<p><a href="cheat-sheet/">Print the course cheat sheet</a>. You can also save that page as a PDF from the print dialog.</p>` : ""}
   ${outcomes ? `<h3>Learning outcomes</h3><ul class="check">${outcomes}</ul>` : ""}
+  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with a typical Intro to Excel 365 syllabus</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.ed2go)}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
+  ${course.player && course.player.screensNote ? `<p class="meta">${md(course.player.screensNote)}</p>` : ""}
   ${need ? `<h3>What you need</h3><ul class="check">${need}</ul>` : ""}
   <h3>Final exam and certificate</h3>
-  <p>The final exam covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It stays locked until you pass, and it is not an accredited credential.</p>
-  <p class="actions"><button type="button" class="btn btn-secondary" data-reset-course="${esc(course.slug)}">Reset my progress for this course</button></p>
+  <p>The final exam covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. Attempts are counted on this device only, and resetting your lesson progress does not give them back. There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It stays locked until you pass, and it is not an accredited credential.${course.finalExam && course.finalExam.bank ? " For now it is a demo certificate: the exam is marked on this device, not on a server." : ""}</p>
+  <p class="actions"><button type="button" class="btn btn-secondary" data-reset-course="${esc(course.slug)}" aria-expanded="false" aria-controls="reset-confirm">Reset my progress for this course</button></p>
+  <div id="reset-confirm" class="reset-confirm" hidden>
+    <p><strong>Clear your lesson progress on this device?</strong> This clears the sections you marked as read, your quiz scores and your practice ticks for this course. Your exam attempts and any certificate you earned stay.</p>
+    <p class="actions"><button type="button" class="btn" data-reset-yes>Yes, clear my lesson progress</button> <button type="button" class="btn btn-secondary" data-reset-no>Cancel</button></p>
+  </div>
   <p id="reset-status" role="status"></p>
 </section>`;
 }
 
+
+// Printable study plan: a weekly pace built from the calculated lesson minutes, plus a checklist
+// of every required part. Ticks fill in from progress saved on this device.
+function weeklyPlan(course, budget = 150) {
+  const weeks = [];
+  let cur = { items: [], minutes: 0 };
+  course.lessons.forEach((lesson, index) => {
+    const m = lesson.minutes || 45;
+    if (cur.items.length && cur.minutes + m > budget) { weeks.push(cur); cur = { items: [], minutes: 0 }; }
+    cur.items.push({ kind: "lesson", n: index + 1, lesson, minutes: m });
+    cur.minutes += m;
+  });
+  ((course.projects && course.projects.projects) || []).forEach((pr) => {
+    if (cur.items.length && cur.minutes + pr.minutes > budget) { weeks.push(cur); cur = { items: [], minutes: 0 }; }
+    cur.items.push({ kind: "project", project: pr, minutes: pr.minutes });
+    cur.minutes += pr.minutes;
+  });
+  const examMin = Math.ceil(((course.finalExam && course.finalExam.draw) || 30) * 1.5);
+  if (cur.minutes + examMin > budget + 30) { weeks.push(cur); cur = { items: [], minutes: 0 }; }
+  cur.items.push({ kind: "exam", minutes: examMin });
+  cur.minutes += examMin;
+  weeks.push(cur);
+  return weeks;
+}
+
+function studyPlanPage(course, navLabel) {
+  const weeks = weeklyPlan(course);
+  const total = weeks.reduce((sum, w) => sum + w.minutes, 0);
+  const fmt = (m) => (m >= 60 ? Math.floor(m / 60) + " h " + (m % 60 ? (m % 60) + " min" : "") : m + " min").trim();
+  const box = (id, label, extra = "") => `<li><label class="plan-check"><input type="checkbox" data-plan-item="${esc(id)}" ${extra}> <span>${label}</span></label></li>`;
+  const weekRows = weeks.map((w, i) => `<tr><th scope="row">Week ${i + 1}</th><td data-label="What to do">${w.items.map((it) => it.kind === "exam" ? "Final exam" : it.kind === "project" ? esc(it.project.title) : "Lesson " + it.n + ": " + esc(it.lesson.title)).join("<br>")}</td><td data-label="Time">about ${fmt(w.minutes)}</td><td class="plan-date" data-label="Target date" aria-label="Write your target date"></td></tr>`).join("");
+  const lessonLists = weeks.map((w, i) => `<section class="plan-week"><h2>Week ${i + 1} <span class="meta">about ${fmt(w.minutes)}</span></h2>${w.items.map((it) => {
+    if (it.kind === "exam") return `<h3>Final exam</h3><ul class="plan-list">${box("exam", "Take the final exam (" + ((course.finalExam && course.finalExam.draw) || 30) + " questions, about " + it.minutes + " min, pass at 70%)", `data-plan-exam="1"`)}</ul>`;
+    if (it.kind === "project") return `<h3><a href="../projects/#${esc(it.project.id)}">${esc(it.project.title)}</a> <span class="meta">about ${it.minutes} min</span></h3><ul class="plan-list">${box("P:" + it.project.id, "Project done: every answer right", `data-plan-extra="${esc(it.project.id)}"`)}</ul>`;
+    const L = it.lesson;
+    const items = (L.sections || []).filter((sec) => !sec.optional).map((sec) => box("L" + it.n + ":" + sec.id, "Read: " + esc(sec.title), `data-plan-lesson="${it.n}" data-plan-section="${esc(sec.id)}"`)).join("");
+    const tryIt = L.assignment ? box("L" + it.n + ":tryit", "Try it: " + esc(L.assignment.title || "practice task"), `data-plan-lesson="${it.n}" data-plan-assignment="1"`) : "";
+    const quiz = L.quiz && L.quiz.length ? box("L" + it.n + ":quiz", "Lesson " + it.n + " quiz (" + L.quiz.length + " questions)", `data-plan-lesson="${it.n}" data-plan-quiz="1"`) : "";
+    const more = L.practiceMore ? box("L" + it.n + ":more", esc(L.practiceMore.title) + " (about " + L.practiceMore.minutes + " min)", `data-plan-extra="${esc(L.practiceMore.id)}"`) : "";
+    return `<h3><a href="../lesson-${it.n}/">Lesson ${it.n}. ${esc(L.title)}</a> <span class="meta">about ${it.minutes} min</span></h3><ul class="plan-list">${items}${tryIt}${more}${quiz}</ul>`;
+  }).join("")}</section>`).join("\n");
+  const main = `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">Study plan</span></p>
+<h1>Study plan and checklist</h1>
+<p>A steady pace for ${esc(course.title)}: about ${fmt(Math.round(total / weeks.length / 5) * 5)} a week for ${weeks.length} weeks, about ${fmt(total)} in total. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like. Two lessons a week suits most people.</p>
+<p>Ticks fill in by themselves for parts you have finished on this device. On paper, tick the boxes yourself and write a target date for each week.</p>
+<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button> <a class="btn btn-secondary" href="../">Back to the course</a></p>
+<p data-plan-summary class="meta" aria-live="polite"></p>
+<h2>Weekly pace</h2>
+<div class="table-wrap"><table class="syllabus-map plan-table"><thead><tr><th scope="col">Week</th><th scope="col">What to do</th><th scope="col">Time</th><th scope="col">Target date</th></tr></thead><tbody>${weekRows}</tbody></table></div>
+${lessonLists}
+<p class="meta">Tip: if a week is busy, do one section a day. Each section takes about 2 to 10 minutes.</p>`;
+  return page({
+    depth: 3,
+    title: branded("Study plan — " + course.title),
+    description: "A printable weekly study plan and checklist for " + course.title + ".",
+    canonical: "courses/" + course.slug + "/study-plan/",
+    nav: lessonNav("../../../", "../", navLabel),
+    courseId: course.slug,
+    main,
+  });
+}
+
+function projectsPage(course, navLabel) {
+  const pj = course.projects;
+  const blocks = pj.projects.map((pr) => renderBlocks([Object.assign({ type: "assignment" }, pr)], { lessonNumber: 0, slug: course.slug }).html).join("\n");
+  const sources = (pj.sources || []).map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}<span class="visually-hidden"> (opens in a new tab)</span></a></li>`).join("");
+  const total = pj.projects.reduce((sum, pr) => sum + pr.minutes, 0);
+  const main = `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">Projects</span></p>
+<h1>${esc(pj.title || "Projects")}</h1>
+<p class="meta">${pj.projects.length} projects, about ${total} minutes in total.</p>
+${pj.intro || ""}
+<ul>${pj.projects.map((pr) => `<li><a href="#${esc(pr.id)}">${esc(pr.title)}</a> <span class="meta">about ${pr.minutes} min</span></li>`).join("")}</ul>
+${blocks}
+<h2>Sources</h2>
+<ul class="sources">${sources}</ul>
+<p class="actions"><a class="btn btn-secondary" href="../">Back to the course</a> <a class="btn btn-secondary" href="../study-plan/">Study plan</a></p>`;
+  return page({
+    depth: 3,
+    title: branded("Projects — " + course.title),
+    description: "Longer practice projects for " + course.title + ".",
+    canonical: "courses/" + course.slug + "/projects/",
+    nav: lessonNav("../../../", "../", navLabel),
+    courseId: course.slug,
+    main,
+  });
+}
+
+function examBankPage(course, passLabel, need, total) {
+  const exam = course.finalExam;
+  const bank = exam.bank.map((q) => ({ id: q.id, lesson: q.lesson, prompt: q.prompt, choices: q.choices, hash: q.answerHash, topic: q.topic, review: q.review }));
+  const attemptLimit = exam.attemptLimit || 2;
+  return `<p id="exam-attempts" class="meta">Attempts remaining: ${attemptLimit} of ${attemptLimit}.</p>
+<div id="exam-used" hidden>
+  <h2 data-exam-used-title>No attempts left</h2>
+  <p data-exam-used-copy>You have used every attempt. Ask council staff if you should have another try.</p>
+  <p><a class="btn" href="../">Back to the syllabus</a></p>
+</div>
+<div id="exam-locked">
+  <h2>Finish the lessons first</h2>
+  <p>This exam stays closed until the required sections, lesson quizzes, and practice tasks are done. The pass mark is ${passLabel} (at least ${need} of ${total}). The demo certificate stays locked until you pass.</p>
+  <div data-exam-remaining></div>
+  <p><a class="btn" href="../">Back to the syllabus</a></p>
+</div>
+<div id="exam-open" hidden>
+  <p>Each attempt draws ${total} questions from a bank of ${bank.length}, with at least ${exam.perLessonMin || 2} from every lesson. One question at a time. You can go back, then review your answers before you submit. After you submit, you see which questions you got right and which lessons to review. This exam allows ${attemptLimit} attempts. There is no timer.</p>
+  <p class="meta">Demo grading: the exam is marked in your browser and the score is kept on this device. Answers are stored as codes, not as plain text. The codes stop casual peeking, not determined cheating. Grading on a server with learner accounts is planned before certificates are official.</p>
+  <form data-exam data-exam-bank data-course="${esc(course.slug)}" data-pass="${exam.passMark || 0.7}" data-attempts="${attemptLimit}" data-draw="${total}" data-per-lesson="${exam.perLessonMin || 2}">
+    <p data-exam-progress>Question 1 of ${total}</p>
+    <div data-exam-questions></div>
+    <div data-exam-review hidden></div>
+    <p class="actions"><button type="button" class="btn btn-secondary" data-exam-back>Back</button> <button type="button" class="btn" data-exam-next>Next</button> <button type="submit" class="btn" data-exam-submit hidden>Submit exam</button></p>
+    <div class="quiz-result" aria-live="polite"></div>
+  </form>
+</div>
+<script type="application/json" id="exam-bank">${JSON.stringify(bank).replace(/</g, "\\u003c")}</script>`;
+}
+
 function examPage(course, passLabel, need, total) {
+  if (course.finalExam.bank && course.finalExam.bank.length) return examBankPage(course, passLabel, need, total);
   const questions = course.finalExam.questions || [];
   const key = questions.map((question) => ({
     answer: question.answer,
@@ -399,10 +539,10 @@ function examPage(course, passLabel, need, total) {
       const choices = (question.choices || [])
         .map(
           (choice) =>
-            `<label class="option"><input type="radio" name="e${index}" value="${esc(choice.id)}"> <span>${esc(choice.text)}</span></label>`
+            `<label class="option"><input type="radio" name="e${index}" value="${esc(choice.id)}"> <span>${md(choice.text)}</span></label>`
         )
         .join("");
-      return `<fieldset class="q exam-q" data-exam-q="${index}" ${index ? "hidden" : ""}><legend>${esc(question.prompt)}</legend>${choices}</fieldset>`;
+      return `<fieldset class="q exam-q" data-exam-q="${index}" ${index ? "hidden" : ""}><legend>${md(question.prompt)}</legend>${choices}</fieldset>`;
     })
     .join("");
   const attemptLimit = course.finalExam.attemptLimit || 2;
@@ -449,8 +589,9 @@ function buildCoursePages(course, entry, passMark) {
     ? course.introHtml
     : `<p class="lede">${esc(summary)}</p>${course.player && course.player.outcomes && course.player.outcomes.length ? "" : course.goals && course.goals !== summary ? "\n<p>" + esc(course.goals) + "</p>" : ""}`;
 
-  const examMode = Boolean(course.finalExam && course.finalExam.questions && course.finalExam.questions.length);
-  const finalCountShown = examMode ? course.finalExam.questions.length : finalCount;
+  const hasBank = Boolean(course.finalExam && course.finalExam.bank && course.finalExam.bank.length);
+  const examMode = hasBank || Boolean(course.finalExam && course.finalExam.questions && course.finalExam.questions.length);
+  const finalCountShown = hasBank ? course.finalExam.draw || 30 : examMode ? course.finalExam.questions.length : finalCount;
   const needShown = neededCorrect(finalCountShown, examMode && course.finalExam.passMark ? course.finalExam.passMark : passMark);
   const lessonItems = course.lessons
     .map((lesson, index) => {
@@ -473,6 +614,7 @@ function buildCoursePages(course, entry, passMark) {
 <div class="syllabus-top">
 <div>
 <h1>${esc(course.title)}</h1>
+${course.shortGuide ? `<p class="step-label">Short guide · ${course.lessons.length} short lessons · ${courseHours(course) || "under 1 hour"}. Not yet a full course.</p>` : ""}
 ${intro}
 <p class="actions"><a class="btn" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Start lesson 1</a></p>
 <p class="progress-line"><span>Your progress</span><span data-pct="${esc(slug)}">0% done</span></p><div class="bar" data-bar="${esc(slug)}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span style="width:0%"></span></div>
@@ -513,7 +655,7 @@ ${planScript}`;
     const body = sheets
       .map(
         (sheet) =>
-          `<section><h2>Lesson ${sheet.lesson}. ${esc(sheet.title)}</h2><ul>${sheet.items.map((item) => "<li>" + esc(item) + "</li>").join("")}</ul></section>`
+          `<section><h2>Lesson ${sheet.lesson}. ${esc(sheet.title)}</h2><ul>${sheet.items.map((item) => "<li>" + md(item) + "</li>").join("")}</ul></section>`
       )
       .join("\n");
     write(
@@ -530,6 +672,11 @@ ${planScript}`;
     );
   }
 
+  if (course.player && course.player.version === 3) {
+    write(path.join(dir, "study-plan", "index.html"), studyPlanPage(course, navLabel));
+    if (course.projects && course.projects.projects && course.projects.projects.length) write(path.join(dir, "projects", "index.html"), projectsPage(course, navLabel));
+  }
+
   course.lessons.forEach((lesson, index) => {
     const number = index + 1;
     const width = Math.round((number / count) * 100);
@@ -537,7 +684,7 @@ ${planScript}`;
       ? sectionedLesson(course, lesson, number)
       : `<div class="prose">${lesson.html || ""}</div>`;
     const lessonMain = `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">Lesson ${number}</span></p>
-<p class="step-label">Lesson ${number} of ${count}${lesson.minutes ? " · about " + lesson.minutes + " min to read" : ""}</p>
+<p class="step-label">Lesson ${number} of ${count}${lesson.minutes ? " · about " + lesson.minutes + (lesson.minutesBreakdown ? " min with practice and quiz" : " min to read") : ""}</p>
 <div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="${count}" aria-valuenow="${number}" aria-label="Lesson ${number} of ${count}"><span style="width:${width}%"></span></div>
 <h1>${esc(lesson.title)}</h1>
 ${lessonBody}
@@ -621,10 +768,23 @@ ${planScript}`;
   );
 }
 
+function courseHours(course) {
+  const minutes = course.player && course.player.estimatedMinutes;
+  if (!minutes) return "";
+  const h = minutes / 60;
+  if (minutes < 55) return "about " + Math.round(minutes / 5) * 5 + " minutes";
+  return "about " + (Math.round(h * 10) / 10).toString() + " hours";
+}
+
 function lessonMeta(course) {
   const ready = course.lessons.length;
-  const exam = course.finalExam && course.finalExam.questions ? course.finalExam.questions.length + "-question final" : "final quiz";
-  return ready + " lessons · " + exam + " · certificate at 70%";
+  const fe = course.finalExam;
+  const exam = fe && fe.bank && fe.bank.length
+    ? (fe.draw || 30) + "-question final from a " + fe.bank.length + "-question bank"
+    : fe && fe.questions ? fe.questions.length + "-question final" : "final quiz";
+  const hours = courseHours(course);
+  const kind = course.shortGuide ? "Short guide · " : "";
+  return kind + ready + (course.shortGuide ? " short lessons" : " lessons") + " · " + exam + (hours ? " · " + hours : "") + " · certificate at 70%";
 }
 
 function homeCard(course) {
@@ -800,11 +960,12 @@ function main() {
       fs.rmSync(path.join(coursesDir, entry.name), { recursive: true, force: true });
     }
   });
+  courses.forEach(({ entry, course }) => { course.shortGuide = Boolean(entry.shortGuide); });
   courses.forEach(({ entry, course }) => buildCoursePages(course, entry, passMark));
 
   const featured = courses.filter(({ entry }) => entry.featured !== false && !entry.extra);
-  const mainCourses = courses.filter(({ entry }) => !entry.extra);
-  const extras = courses.filter(({ entry }) => entry.extra);
+  const mainCourses = courses.filter(({ entry }) => !entry.extra && !entry.shortGuide);
+  const extras = courses.filter(({ entry }) => entry.extra || entry.shortGuide);
 
   const homeFile = path.join(demoRoot, "index.html");
   let home = fs.readFileSync(homeFile, "utf8");
@@ -819,8 +980,8 @@ function main() {
   let catalogueHtml = fs.readFileSync(catalogueFile, "utf8");
   catalogueHtml = replaceMarked(catalogueHtml, "catalogue", mainCourses.map(({ course }) => catalogueCard(course)).join("\n"));
   const extraHtml = extras.length
-    ? `<h2 class="section">Demo extra</h2>
-<p>Still in this demo, after the main courses. Not featured on the home page.</p>
+    ? `<h2 class="section" id="short-guides">Short guides</h2>
+<p>Short guides take under an hour each: 5 short lessons with quizzes and a short final quiz. They are not full courses yet. Each one is due to be rebuilt to the full-course standard.</p>
 <div class="cards cols-3">
 ${extras.map(({ course }) => catalogueCard(course)).join("\n")}
 </div>`

@@ -100,6 +100,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="outlook-reply" id="outlook-reply">
   <h3>Reply to one person (practice screen)</h3>
   <p class="caption">Practice screen — not the real Outlook.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-outlook-reply">Skip the practice screen</a></p>
   <div class="practice-window" data-app="outlook">
       <div class="pw-bar"><strong data-app-title>Outlook</strong> <span data-doc-name></span></div>
       <div class="pw-ribbon" role="toolbar"><button type="button" class="btn btn-secondary" data-hotspot="reply">Reply</button><button type="button" class="btn btn-secondary" data-hotspot="replyall">Reply All</button><button type="button" class="btn btn-secondary" data-hotspot="forward">Forward</button><button type="button" class="btn btn-secondary" data-hotspot="send">Send</button></div>
@@ -118,6 +119,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"outlook-reply","kind":"outlook","steps":[{"id":"s1","prompt":"Jordan’s Saturday hall setup note is open. You want to answer only Jordan. Select Reply — not Reply All.","pass":"Reply addresses only the original sender. Attachments are not included.","fail":"Reply is for the original sender only. Reply All would include everyone on To and Cc.","correct":["reply"]},{"id":"s2","prompt":"Write your short answer, then choose Send.","pass":"Only Jordan receives this reply.","fail":"Send delivers the reply.","correct":["send"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-outlook-reply" class="sim-after" tabindex="-1"></span>
 <section class="block" data-block="branch" data-branch="outlook-reply-all-choice" data-start="q1" id="outlook-reply-all-choice"><div data-branch-node="q1" hidden><p>Jordan wrote to Alex, Priya, and Sam, and copied Morgan, asking who can bring extra chairs. Your answer is “I can bring two chairs.” What should you choose?</p><div class="actions"><button type="button" class="btn branch-choice" data-next="yes">Reply All, because the whole group needs to know who is bringing chairs</button><button type="button" class="btn branch-choice" data-next="nohide">Reply only to Jordan, and leave the rest of the team guessing</button><button type="button" class="btn branch-choice" data-next="noremove">Reply All to the whole group only to ask to be taken off the list</button></div></div><div data-branch-node="yes" hidden><p>Yes. Microsoft says to use Reply All when everyone on To and Cc needs your reply. A chair count helps the whole planning group.</p><div class="actions"></div></div><div data-branch-node="nohide" hidden><p>That answer would hide useful information. If the group is planning chairs together, they need the count. Save Reply for a private question about your own shift.</p><div class="actions"></div></div><div data-branch-node="noremove" hidden><p>Microsoft says not to Reply All to a distribution list or contact group asking to be removed — ever. Ask the list owner or an administrator instead.</p><div class="actions"></div></div><p class="actions"><button type="button" class="btn btn-secondary" data-branch-back>Back</button></p></section>
 <form class="block block-instant" data-block="check" data-check="outlook-bcc-manager" id="outlook-bcc-manager">
   <fieldset class="q"><legend>You want a manager to see a sensitive message without the other recipients knowing. Microsoft’s writing-advice page says you should:</legend><label class="option"><input type="radio" name="outlook-bcc-manager" value="A"> <span>Send the message, then forward the sent copy to the manager</span></label><label class="option"><input type="radio" name="outlook-bcc-manager" value="B"> <span>Secretly put the manager in Bcc and hope they never reply</span></label><label class="option"><input type="radio" name="outlook-bcc-manager" value="C"> <span>Put the manager on To and everyone else on Bcc so the manager looks like the only reader</span></label></fieldset>
@@ -193,6 +195,7 @@
 <section class="block block-assignment" data-block="assignment" data-block-id="self-check-3" id="self-check-3">
   <h2>Self-check</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block-body"><p>When do you choose Reply, Reply All, or Forward? Where do To, Cc, and Bcc belong? What should you do instead of secretly Bccing a manager?</p></div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="self-check-3">I tried this</button></p>
   <p class="block-status" data-assignment-status="self-check-3">Not marked done yet.</p>
@@ -204,6 +207,7 @@
   </details>
 </aside>
 </section>
+
 
 
 <div class="actions">

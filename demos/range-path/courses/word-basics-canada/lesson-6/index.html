@@ -106,6 +106,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="word-page-number" id="word-page-number">
   <h3>Add a page number (practice Word)</h3>
   <p class="caption">Practice screen — not the real Word.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-word-page-number">Skip the practice screen</a></p>
   <div class="practice-window" data-app="word">
       <div class="pw-bar"><strong data-app-title>Word</strong> <span data-doc-name>Document1</span></div>
       <div class="pw-ribbon" role="toolbar"><button type="button" class="btn btn-secondary" data-hotspot="header">Header area</button><button type="button" class="btn btn-secondary" data-hotspot="pnum">Page Numbering</button><button type="button" class="btn btn-secondary" data-hotspot="current">Current Position</button></div>
@@ -127,6 +128,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"word-page-number","kind":"word","steps":[{"id":"s1","prompt":"Double-click in the header area at the top of the page.","pass":"The header is open for editing.","fail":"The thin strip at the top of the page is the header.","correct":["header"]},{"id":"s2","prompt":"On the Insert tab, select Page Numbering (some screens say Page Number).","pass":"Microsoft’s Windows steps then say to select Current Position and a style.","fail":"Look for Page Numbering or Page Number on the Insert tab.","correct":["pnum"]},{"id":"s3","prompt":"Select Current Position, then a simple style.","pass":"A page number appears where the cursor is. Close the header when you are done (Esc or Close Header and Footer).","fail":"Choose Current Position so the number lands where you clicked.","correct":["current"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-word-page-number" class="sim-after" tabindex="-1"></span>
 <form class="block block-instant" data-block="check" data-check="word-header-caution" id="word-header-caution">
   <fieldset class="q"><legend>Microsoft’s accessibility guide says important information should:</legend><label class="option"><input type="radio" name="word-header-caution" value="A"> <span>Also live in the body of the document, not only in a header or footer</span></label><label class="option"><input type="radio" name="word-header-caution" value="B"> <span>Be written only in the header so nobody else can find it</span></label><label class="option"><input type="radio" name="word-header-caution" value="C"> <span>Be placed only in the file name, not on the page</span></label></fieldset>
   <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
@@ -202,6 +204,7 @@
 <section class="block block-assignment" data-block="assignment" data-block-id="self-check-6" id="self-check-6">
   <h2>Self-check</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block-body"><ol><li>What is Word’s automatic margin, according to Microsoft?</li><li>How do you insert a header?</li><li>Why should the real title also sit in the body of the page?</li></ol></div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="self-check-6">I tried this</button></p>
   <p class="block-status" data-assignment-status="self-check-6">Not marked done yet.</p>
@@ -214,13 +217,14 @@
 </aside>
 </section>
 
+
 <h2>Official sources</h2>
 <p>These links open official sites in a new tab.</p>
 <ul class="sources">
-<li><a href="https://support.microsoft.com/en-us/word/training/change-margins" target="_blank" rel="noopener noreferrer">Microsoft Support, *Change margins* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/office/insert-a-header-or-footer-b87ee4df-abc1-41f8-995b-b39f6d99c7ed" target="_blank" rel="noopener noreferrer">Microsoft Support, *Insert a header or footer* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/word/add-page-numbers-to-a-header-or-footer-in-word" target="_blank" rel="noopener noreferrer">Microsoft Support, *Add page numbers to a header or footer in Word* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities" target="_blank" rel="noopener noreferrer">Microsoft Support, *Make your Word documents accessible to people with disabilities* <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/word/training/change-margins" target="_blank" rel="noopener noreferrer">Microsoft Support, “Change margins” <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/insert-a-header-or-footer-b87ee4df-abc1-41f8-995b-b39f6d99c7ed" target="_blank" rel="noopener noreferrer">Microsoft Support, “Insert a header or footer” <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/word/add-page-numbers-to-a-header-or-footer-in-word" target="_blank" rel="noopener noreferrer">Microsoft Support, <em>Add page numbers to a header or footer in Word</em> <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities" target="_blank" rel="noopener noreferrer">Microsoft Support, <em>Make your Word documents accessible to people with disabilities</em> <span>(opens in a new tab)</span></a></li>
 </ul>
 <div class="actions">
   <a class="btn" href="quiz/">Take the quiz</a>

@@ -64,6 +64,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="word-print-preview" id="word-print-preview">
   <h3>Preview the page before you print (practice Word)</h3>
   <p class="caption">Practice screen — not the real Word.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-word-print-preview">Skip the practice screen</a></p>
   <div class="practice-window" data-app="word">
       <div class="pw-bar"><strong data-app-title>Word</strong> <span data-doc-name>Document1</span></div>
       <div class="pw-ribbon" role="toolbar"><button type="button" class="btn btn-secondary" data-hotspot="file">File</button><button type="button" class="btn btn-secondary" data-hotspot="print">Print</button><button type="button" class="btn btn-secondary" data-hotspot="previewok">Print</button></div>
@@ -85,6 +86,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"word-print-preview","kind":"word","steps":[{"id":"s1","prompt":"Select the File tab.","pass":"Print lives on the File tab, not on Home.","fail":"Open File first.","correct":["file"]},{"id":"s2","prompt":"Select Print to open the preview.","pass":"Microsoft says File > Print shows a preview of how the layout will look when printed.","fail":"Choose Print on the File tab.","correct":["print"]},{"id":"s3","prompt":"Look at the preview. If the page looks right and staff agree, you could select Print. If something is cut off, go back and fix the document first.","pass":"Review the settings, then print only when the preview and the staff say it is okay. A paper copy does not replace saving the file.","fail":"Use the preview pane to check the page.","correct":["previewok"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-word-print-preview" class="sim-after" tabindex="-1"></span>
 <div class="block" data-block="prose"></div>
   <p class="actions">
     
@@ -104,6 +106,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="word-save-pdf" id="word-save-pdf">
   <h3>Save the document as a PDF (practice Word)</h3>
   <p class="caption">Practice screen — not the real Word.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-word-save-pdf">Skip the practice screen</a></p>
   <div class="practice-window" data-app="word">
       <div class="pw-bar"><strong data-app-title>Word</strong> <span data-doc-name>Document1</span></div>
       <div class="pw-ribbon" role="toolbar"><button type="button" class="btn btn-secondary" data-hotspot="savecopy">Save a Copy</button><button type="button" class="btn btn-secondary" data-hotspot="browse">Browse</button><button type="button" class="btn btn-secondary" data-hotspot="pdf">PDF (*.pdf)</button></div>
@@ -125,6 +128,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"word-save-pdf","kind":"word","steps":[{"id":"s1","prompt":"Select the File tab, then Save a Copy (or Save As if the file is new).","pass":"Microsoft says to use Save a Copy if the file was saved before, or Save As / Save a Copy if it is unsaved.","fail":"Look under File for Save a Copy or Save As.","correct":["savecopy"]},{"id":"s2","prompt":"Select Browse and pick a practice folder such as Documents.","pass":"Choose a location you can find again.","fail":"Browse lets you pick the folder.","correct":["browse"]},{"id":"s3","prompt":"In the file-type list, select PDF, then select Save.","pass":"A PDF is useful for sharing or printing. It does not guarantee that nobody can edit the file (Microsoft).","fail":"Choose PDF in the drop-down, then Save.","correct":["pdf"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-word-save-pdf" class="sim-after" tabindex="-1"></span>
 <div class="block" data-block="prose"></div>
   <p class="actions">
     <a class="btn btn-secondary" href="#section-chapter-1-preview-before-you-spend-paper">Previous section</a>
@@ -225,9 +229,9 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>This capstone sits after Lesson 10. It pulls the course together: you finish <strong>one</strong> page — the letter starter or the notice starter — with Canadian spelling, a heading style, a short list, and a PDF export.</p>
 <p><strong>This is not legal, career, or immigration advice, not a real booking, and not a real community event.</strong> Use the sample text we wrote. Do not type a Social Insurance Number, a password, a real bank number, or anyone else’s private details.</p></div>
-<div class="block" data-block="prose"><p>### What to build</p>
-<ol><li>Open <strong>either</strong> <code>Word-Basics-Letter-Starter-Sample-Only.docx</code> <strong>or</strong> <code>Word-Basics-Notice-Template-Sample-Only.docx</code>.</li><li>File &gt; Save As (or Save a Copy) with a name such as <code>yourname-hall-letter-practice.docx</code> or <code>yourname-centre-notice-practice.docx</code>.</li><li>Apply <strong>Heading 1</strong> (or Title) to the real title in the body. On the notice, that is “Saturday market at the community centre.” On the letter, add a short title such as “Hall booking question” if you need one.</li><li>Replace placeholders such as <code>[Your name]</code> with practice words. Do not use real private numbers.</li><li>Format a short list (Home &gt; Bullets or Numbering). The notice already has a “Bring” list; the letter can turn two questions into a numbered list.</li><li>Review &gt; Language &gt; Set Proofing Language and look for a Canadian English option if it appears. Read suggestions. Keep *centre*, *colour*, *cheque*, and *practise* (verb) / *practice* (noun).</li><li>Optional extras from earlier lessons: Normal margins; a short header that repeats a label while the real title stays in the body; a tiny table with Header row; a picture with one or two sentences of alt text.</li><li>File &gt; Print to preview. Fix and save if something is cut off.</li><li>File &gt; Save a Copy or Save As → Browse → <strong>PDF</strong> → Save. If you see Options, leave <strong>Document structure tags for accessibility</strong> selected. Do not add a password on a shared computer.</li><li>Print only if staff agree. Keep both the Word file and the PDF.</li></ol>
-<p>### Self-check / model answer</p>
+<div class="block" data-block="prose"><h3>What to build</h3>
+<ol><li>Open <strong>either</strong> <code>Word-Basics-Letter-Starter-Sample-Only.docx</code> <strong>or</strong> <code>Word-Basics-Notice-Template-Sample-Only.docx</code>.</li><li>File &gt; Save As (or Save a Copy) with a name such as <code>yourname-hall-letter-practice.docx</code> or <code>yourname-centre-notice-practice.docx</code>.</li><li>Apply <strong>Heading 1</strong> (or Title) to the real title in the body. On the notice, that is “Saturday market at the community centre.” On the letter, add a short title such as “Hall booking question” if you need one.</li><li>Replace placeholders such as <code>[Your name]</code> with practice words. Do not use real private numbers.</li><li>Format a short list (Home &gt; Bullets or Numbering). The notice already has a “Bring” list; the letter can turn two questions into a numbered list.</li><li>Review &gt; Language &gt; Set Proofing Language and look for a Canadian English option if it appears. Read suggestions. Keep <em>centre</em>, <em>colour</em>, <em>cheque</em>, and <em>practise</em> (verb) / <em>practice</em> (noun).</li><li>Optional extras from earlier lessons: Normal margins; a short header that repeats a label while the real title stays in the body; a tiny table with Header row; a picture with one or two sentences of alt text.</li><li>File &gt; Print to preview. Fix and save if something is cut off.</li><li>File &gt; Save a Copy or Save As → Browse → <strong>PDF</strong> → Save. If you see Options, leave <strong>Document structure tags for accessibility</strong> selected. Do not add a password on a shared computer.</li><li>Print only if staff agree. Keep both the Word file and the PDF.</li></ol>
+<h3>Self-check / model answer</h3>
 <p>&lt;details&gt; &lt;summary&gt;Show the model answer&lt;/summary&gt;</p>
 <ul><li>One finished page (letter <strong>or</strong> notice), saved under a clear name.</li><li>The title in the body uses a heading style.</li><li>A short list is formatted as bullets or numbers.</li><li>Canadian spellings are kept; leftover <code>[placeholders]</code> are gone.</li><li>A PDF export exists beside the Word file.</li><li>No SIN, password, or other private number appears.</li><li>If a header was added, the important title is still in the body.</li><li>The page is clearly sample practice, not a real booking or event.</li></ul>
 <p>&lt;/details&gt;</p></div>
@@ -242,6 +246,7 @@
 <section class="block block-assignment" data-block="assignment" data-block-id="word-capstone" id="word-capstone">
   <h2>A one-page letter or community notice (sample only)</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block-body"><p>Finish either the letter starter or the notice starter as one page. Use Canadian spelling. This is practice only — not legal advice, not a real booking, and not a real event.</p><ol><li>Open the letter starter or the notice starter and save a copy with a clear name such as yourname-hall-letter-practice.docx</li><li>Apply a heading style (Heading 1 or Title) to the real title in the body of the page</li><li>Replace placeholder lines with practice words — no SIN, password, or other private numbers</li><li>Format a short bullet or numbered list</li><li>Set proofing to a Canadian English option if it appears, and keep centre, colour, cheque, and practise/practice</li><li>Optional: Normal margins, a short header that does not replace the body title, a tiny table with a header row, or a picture with alt text</li><li>Preview with File &gt; Print and fix anything that looks wrong</li><li>Export a PDF (File &gt; Save a Copy or Save As, choose PDF, Save) and keep the Word file too</li><li>Print only if staff agree</li></ol></div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="word-capstone">I tried this</button></p>
   <p class="block-status" data-assignment-status="word-capstone">Not marked done yet.</p>
@@ -254,11 +259,12 @@
 </aside>
 </section>
 
+
 <h2>Official sources</h2>
 <p>These links open official sites in a new tab.</p>
 <ul class="sources">
-<li><a href="https://support.microsoft.com/en-us/word/word-for-new-users" target="_blank" rel="noopener noreferrer">Microsoft Support, *Word for new users* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps" target="_blank" rel="noopener noreferrer">Microsoft Support, *Save or convert to PDF or XPS in Office Desktop apps* <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/word/word-for-new-users" target="_blank" rel="noopener noreferrer">Microsoft Support, “Word for new users” <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps" target="_blank" rel="noopener noreferrer">Microsoft Support, <em>Save or convert to PDF or XPS in Office Desktop apps</em> <span>(opens in a new tab)</span></a></li>
 </ul>
 <div class="actions">
   <a class="btn" href="quiz/">Take the quiz</a>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="Next steps: loan payments and lookups">
+  <title>Lesson 14 — Next steps: loan payments and lookups · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-basics-canada/lesson-14/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 14 — Next steps: loan payments and lookups · LearnHere">
+  <meta property="og:description" content="Next steps: loan payments and lookups">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-basics-canada/lesson-14/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie in Edson, Alberta">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-basics-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Basics (Canada)</a><span class="crumb-here">Lesson 14</span></p>
+<p class="step-label">Lesson 14 of 14 · about 75 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="14" aria-label="Lesson 14 of 14"><span style="width:100%"></span></div>
+<h1>Next steps: loan payments and lookups</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 10</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-pmt">Previous section</a> <a class="btn" data-section-next href="#section-total-cost">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-pmt" data-section-link="1">Work out a loan payment with PMT</a> <span class="meta">2 min</span></li><li><a href="#section-total-cost" data-section-link="2">See what a loan really costs</a> <span class="meta">2 min</span></li><li><a href="#section-xlookup" data-section-link="3">Look up a price with XLOOKUP</a> <span class="meta">2 min</span></li><li><a href="#section-vlookup" data-section-link="4">VLOOKUP for older Excel</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="5">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-before-you-sign" data-section-link="6">Use PMT wisely before you sign a loan</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="7">Worked example 1. Compare a 4-year and a 5-year truck loan</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="8">Worked example 2. Price a hall booking from the list</a> <span class="meta">5 min</span></li><li><a href="#section-review" data-section-link="9">Spaced review: the whole course</a> <span class="meta">2 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-pmt">
+  <h2>Work out a loan payment with PMT</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Say the farm needs a used truck. The dealer offers a loan. Before you sign, you want to know the monthly payment. Excel can work it out with the <strong>PMT</strong> function. PMT is short for payment.</p><p>PMT needs three things, in this order:</p><ol><li>The <strong>rate</strong> for each payment. Loans quote a yearly rate, so for monthly payments you divide it by 12.</li><li>The <strong>number of payments</strong>. A 5-year loan paid monthly has 60 payments.</li><li>The <strong>amount borrowed</strong>. Put a minus sign in front of it. That tells Excel the money comes to you now and goes out later, so the payment shows as a positive number.</li></ol><p>On the Truck loan sheet, B2 holds CA$24,000, B3 holds 6.9% and B4 holds 60. In B5, type <code>=PMT(B3/12,B4,-B2)</code> and press <kbd>Enter</kbd>. B5 shows CA$474.10. That is the monthly payment.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l14-pmt">
+  <div class="figure-scroll"><img src="../../../media/excel-basics-canada/l14-pmt.svg" alt="Drawing of a sample truck loan. Financial on the Formulas tab is marked 1. The formula bar, marked 2, shows =PMT(B3/12,B4,-B2). Cell B5, marked 3, shows a monthly payment of 474 dollars and 10 cents." loading="lazy" decoding="async"></div>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">PMT works out a loan payment. Divide the yearly rate by 12 for monthly payments.</p><ol class="callouts"><li><img class="figure-crop" src="../../../media/excel-basics-canada/l14-pmt-part1.svg" alt="" loading="lazy" decoding="async"><span>Formulas &gt; Financial lists PMT. You can also just type it.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l14-pmt-part2.svg" alt="" loading="lazy" decoding="async"><span>=PMT(B3/12,B4,-B2): rate per month, number of payments, amount borrowed.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l14-pmt-part3.svg" alt="" loading="lazy" decoding="async"><span>B5 shows about CA$474.10 a month. This is an estimate. A lender's number can differ.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-basics-canada/l14-pmt.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+<div class="block" data-block="prose"><p>This is a good estimate, not a quote. A lender may add fees, insurance or a different way of counting days. Most fixed-rate mortgages in Canada work out interest twice a year, not every month, so this simple formula will be a little off for a mortgage. For a mortgage, use the Government of Canada mortgage calculator listed in the sources.</p></div>
+<form class="block block-instant" data-block="check" data-check="l14-check-rate" id="l14-check-rate">
+  <fieldset class="q"><legend>A loan has a yearly rate in B3 and is paid every month. What should the rate part of PMT be?</legend><label class="option"><input type="radio" name="l14-check-rate" value="A"> <span>B3*12</span></label><label class="option"><input type="radio" name="l14-check-rate" value="B"> <span>B3/12</span></label><label class="option"><input type="radio" name="l14-check-rate" value="C"> <span>B3</span></label><label class="option"><input type="radio" name="l14-check-rate" value="D"> <span>B3/60</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"d5f5d1afde5165b240489a7f","sealed":"a4e47a22adabfdf1eef80f0ef246beea3a10a075a0984af07f5017e1916e748d60a9b688a3dcc275b59c099a579aa0c368439aebcf8597f28141f837b4134491834dec54f6b8e63f76652313ca47351bb5d923c5defe7712bd665c58b6a36c96c2ed53a330df6ab346","course":"excel-basics-canada","qid":"l14-check-rate"}</script>
+</form>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="pmt" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-total-cost" data-read-section="pmt" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:pmt">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-total-cost">
+  <h2>See what a loan really costs</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>The payment is only part of the story. To see the full cost, multiply the payment by the number of payments. Then take away the amount you borrowed. What is left is the interest.</p><p>For the truck, type <code>=B5*B4</code> in B7. It shows about CA$28,445.84. That is everything you pay back. In B8, type <code>=B7-B2</code>. It shows about CA$4,445.84 of interest.</p><p>A shorter loan has a bigger payment but costs less in total. On the Compare sheet, the same truck loan is set up for 4 years and 5 years side by side. Change only the number of payments and watch the payment and the interest change. This is a fair way to compare two offers: keep everything the same except one thing.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-pmt">Previous section</a>
+    <button type="button" class="btn" data-read-section="total-cost" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-xlookup" data-read-section="total-cost" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:total-cost">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-xlookup">
+  <h2>Look up a price with XLOOKUP</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>A <strong>lookup</strong> finds a word in a list and brings back the value next to it. Think of a price list. You know the item, and you want its price.</p><p>On the Price list sheet, column A holds hall rental items and column B holds their prices. E2 is where you type the item you want. In F2, type <code>=XLOOKUP(E2,A2:A7,B2:B7)</code>. That means: find what is in E2 in the items A2 to A7, then give back the matching price from B2 to B7.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l14-xlookup">
+  <div class="figure-scroll"><img src="../../../media/excel-basics-canada/l14-xlookup.svg" alt="Drawing of a hall rental price list. E2 holds Projector. The formula bar shows =XLOOKUP(E2,A2:A7,B2:B7). F2 shows 25 dollars." loading="lazy" decoding="async"></div>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">XLOOKUP finds a word in one column and brings back the value beside it.</p><ol class="callouts"><li><img class="figure-crop" src="../../../media/excel-basics-canada/l14-xlookup-part1.svg" alt="" loading="lazy" decoding="async"><span>Type what you want to find in E2, such as Projector.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l14-xlookup-part2.svg" alt="" loading="lazy" decoding="async"><span>=XLOOKUP(E2,A2:A7,B2:B7): find E2 in the item list, give back the price.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l14-xlookup-part3.svg" alt="" loading="lazy" decoding="async"><span>F2 shows CA$25.00. Change E2 to Stage and F2 shows CA$60.00.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-basics-canada/l14-xlookup.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+<div class="block" data-block="prose"><p>Change E2 to Stage and F2 changes to CA$60.00. You never have to scroll the list.</p><p>If Excel cannot find the item, it shows <code>#N/A</code>. You can add a fourth part to show a friendlier message: <code>=XLOOKUP(E2,A2:A7,B2:B7,"Not on list")</code>.</p><p>XLOOKUP works in Excel for Microsoft 365, Excel 2021 and later, and Excel for the web. Older copies of Excel do not have it.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-total-cost">Previous section</a>
+    <button type="button" class="btn" data-read-section="xlookup" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-vlookup" data-read-section="xlookup" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:xlookup">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-vlookup">
+  <h2>VLOOKUP for older Excel</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>If your copy of Excel says it does not know XLOOKUP, use <strong>VLOOKUP</strong>. It does the same job in a slightly older way. Type <code>=VLOOKUP(E2,A2:B7,2,FALSE)</code>.</p><ul><li>E2 is what to find.</li><li>A2:B7 is the whole table. The item you search for must be in its first column.</li><li>2 means bring back the value from the second column of that table.</li><li>FALSE means find an exact match. Always type FALSE. Without it, VLOOKUP may give a close match, which is often the wrong price.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-xlookup">Previous section</a>
+    <button type="button" class="btn" data-read-section="vlookup" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="vlookup" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:vlookup">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>The payment is huge.</strong> You forgot to divide the yearly rate by 12. Check the formula has B3/12.</li><li><strong>The payment is tiny.</strong> You typed years, such as 5, instead of months, such as 60.</li><li><strong>The payment shows in red or with a minus sign.</strong> Put a minus sign before the amount borrowed: -B2.</li><li><strong>The lookup shows #N/A.</strong> Check the spelling. An extra space at the end of a word also stops a match.</li><li><strong>VLOOKUP gives the wrong price.</strong> Add FALSE at the end, so it only takes an exact match.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-vlookup">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-before-you-sign" data-read-section="mistakes" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-before-you-sign">
+  <h2>Use PMT wisely before you sign a loan</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>PMT is a great way to compare loans. But it gives an estimate, not a promise. Here is how to use it well.</p><p><strong>Check how often you pay.</strong> PMT in this lesson works out a monthly payment. Some lenders offer payments every two weeks. To compare fairly, ask each lender for the payment and the number of payments, or work out the yearly total for each offer: a monthly payment times 12, or a two-week payment times 26.</p><p><strong>Ask about fees.</strong> A loan can have fees on top of the interest, such as a set-up fee. Add those fees to the total cost in your sheet. Then compare the real totals, not just the payments.</p><p><strong>Look at the total, not only the payment.</strong> A longer loan has a lower payment. That looks good. But you pay interest for more months, so the total cost is higher. Your sheet from this lesson shows both. Always look at both.</p><p><strong>Try a few what-ifs.</strong> Put the rate, the years and the amount in their own cells. Then change them one at a time. What if the rate is 1% higher? What if you put down CA$2,000 more? Your sheet answers in a second.</p><p><strong>Use the official calculators too.</strong> The Financial Consumer Agency of Canada has free calculators, such as its mortgage calculator. It is listed in the sources. Use them to check your sheet. If the two answers are far apart, look for a mistake in your formula.</p><p><strong>Lookups: check which one you have.</strong> XLOOKUP works in Microsoft 365 and Excel 2021 or newer. It does not work in Excel 2019 or older. If someone with older Excel opens your file, they see an error. If you share files with people who have older Excel, use VLOOKUP instead.</p><p><strong>Keep lookup lists tidy.</strong> A lookup only finds an exact match. A price list with "Hall " (with a space at the end) will not match "Hall". Keep one row per item, check the spelling, and avoid extra spaces.</p><p>These skills are a good next step. With PMT and a lookup, you can build sheets that answer real questions for your family or your group.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="before-you-sign" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="before-you-sign" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:before-you-sign">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. Compare a 4-year and a 5-year truck loan</h2>
+  <p class="meta">About 6 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. Compare a 4-year and a 5-year truck loan</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>The dealer offers CA$24,000 at 6.9% over 4 years or 5 years. Which costs less in total, and by how much?</p></div>
+      <p class="block-label">Steps</p><ol><li>Open lesson-14-practice.xlsx and click the Compare tab. Column B is the 4-year loan and column C is the 5-year loan.</li><li>In B5, type =PMT(B3/12,B4,-B2). Fill it right to C5.</li><li>In B6, type =B5*B4-B2 for the interest. Fill it right to C6.</li><li>Read the two rows and do a rough check: the shorter loan should cost less interest.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The 4-year payment is about CA$573.60 a month with about CA$3,532.66 interest. The 5-year payment is about CA$474.10 with about CA$4,445.84 interest. The 4-year loan costs about CA$913 less in total, but each payment is about CA$100 higher.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-before-you-sign">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. Price a hall booking from the list</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Price a hall booking from the list</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>The Castor hall committee needs the price of a coffee urn for a booking, without searching the list by eye.</p></div>
+      <p class="block-label">Steps</p><ol><li>Click the Price list tab.</li><li>Type Coffee urn in E2.</li><li>In F2, type =XLOOKUP(E2,A2:A7,B2:B7) and press Enter.</li><li>Then try VLOOKUP in F3: =VLOOKUP(E2,A2:B7,2,FALSE).</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">Both F2 and F3 show CA$15.00. If you change E2 to Chair, both change to CA$1.50.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-review" data-read-section="worked-example-2" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-review">
+  <h2>Spaced review: the whole course</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>This last review mixes the whole course. It is good practice before the final exam.</p></div>
+<form class="block block-instant" data-block="check" data-check="r14-1" id="r14-1">
+  <fieldset class="q"><legend>What does =IF(D2&gt;=C2,&quot;Paid&quot;,&quot;Owing&quot;) show when D2 is 120 and C2 is 300?</legend><label class="option"><input type="radio" name="r14-1" value="A"> <span>Owing</span></label><label class="option"><input type="radio" name="r14-1" value="B"> <span>Paid</span></label><label class="option"><input type="radio" name="r14-1" value="C"> <span>An error</span></label><label class="option"><input type="radio" name="r14-1" value="D"> <span>120</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"e537d029897f9e6641fedb42","sealed":"298cc422d4c874026487813f30b15c3bdd8937e04a0da7f9669d6cd1d16e006ed542781d7d786cf3dfc059c89e333a2eea68b92263a9a7c2c22cb2e8b277e0f88a4342199d29886876ca9f74","course":"excel-basics-canada","qid":"r14-1"}</script>
+</form>
+<form class="block block-instant" data-block="check" data-check="r14-2" id="r14-2">
+  <fieldset class="q"><legend>Which formula counts the cells in E2:E16 that say Owing?</legend><label class="option"><input type="radio" name="r14-2" value="A"> <span>=COUNT(E2:E16)</span></label><label class="option"><input type="radio" name="r14-2" value="B"> <span>=SUMIF(E2:E16,&quot;Owing&quot;)</span></label><label class="option"><input type="radio" name="r14-2" value="C"> <span>=IF(E2:E16,&quot;Owing&quot;)</span></label><label class="option"><input type="radio" name="r14-2" value="D"> <span>=COUNTIF(E2:E16,&quot;Owing&quot;)</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"7aedb4c9b4067994341dfc6e","sealed":"b1e605b36990166d6e4a1f46d88a42efc683f4efa60c5ecb65584e4bd531549fd6a0150b6c20d3dfecceff","course":"excel-basics-canada","qid":"r14-2"}</script>
+</form>
+<form class="block block-instant" data-block="check" data-check="r14-3" id="r14-3">
+  <fieldset class="q"><legend>Why use =ROUND(D2*0.05,2) for GST?</legend><label class="option"><input type="radio" name="r14-3" value="A"> <span>It rounds to the cent</span></label><label class="option"><input type="radio" name="r14-3" value="B"> <span>It makes the cell bold</span></label><label class="option"><input type="radio" name="r14-3" value="C"> <span>It makes the GST bigger</span></label><label class="option"><input type="radio" name="r14-3" value="D"> <span>It takes the GST off</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"e499fbf0454d01df32f287dc","sealed":"d194a8e411f77fc414b81a1a15c0c1073260d6b2452d402339ea1575db2803ddd21c13876c676936400f5ce9051db9a0810b138f4674dbc4552204a313dbebf0d28d3cbf93b158503fc7de61ca479f","course":"excel-basics-canada","qid":"r14-3"}</script>
+</form>
+<form class="block block-instant" data-block="check" data-check="r14-4" id="r14-4">
+  <fieldset class="q"><legend>What stops a person typing 25 in a cell meant for 1 to 20?</legend><label class="option"><input type="radio" name="r14-4" value="A"> <span>Bold text</span></label><label class="option"><input type="radio" name="r14-4" value="B"> <span>Data validation</span></label><label class="option"><input type="radio" name="r14-4" value="C"> <span>Protect Sheet</span></label><label class="option"><input type="radio" name="r14-4" value="D"> <span>A note</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"36518f94ac531f1ce0782be0","sealed":"52a7cf6b1c2007cb2d9785b14cff0603c41954d90bf24a839bf538dbbf5151dc24226a42b9501b98d125df7d12fc5104d722ed042c21ab2b8206e3cd72556cfe622a282ae53c77405fe20ffebe649a56bde3121a75adf1ec19d63b02be588957f63a247513","course":"excel-basics-canada","qid":"r14-4"}</script>
+</form>
+<form class="block block-instant" data-block="check" data-check="r14-5" id="r14-5">
+  <fieldset class="q"><legend>What should you check for before you email a file?</legend><label class="option"><input type="radio" name="r14-5" value="A"> <span>Hidden sheets and private details</span></label><label class="option"><input type="radio" name="r14-5" value="B"> <span>The zoom</span></label><label class="option"><input type="radio" name="r14-5" value="C"> <span>The tab colours</span></label><label class="option"><input type="radio" name="r14-5" value="D"> <span>The font size</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"65d244fc5c7fe38909037999","sealed":"92b2974845d2285d3c5156ea79d4865a8c9308ce6ae13c4539461602b36f695d94cf1bb81a36cc9c3baf96c18c7b826472294f75b6c37d8daa59d9bc9a1d5d484a","course":"excel-basics-canada","qid":"r14-5"}</script>
+</form>
+<form class="block block-instant" data-block="check" data-check="r14-6" id="r14-6">
+  <fieldset class="q"><legend>A loan is for 5 years. You pay once a month. How many payments is that?</legend><label class="option"><input type="radio" name="r14-6" value="A"> <span>5</span></label><label class="option"><input type="radio" name="r14-6" value="B"> <span>365</span></label><label class="option"><input type="radio" name="r14-6" value="C"> <span>12</span></label><label class="option"><input type="radio" name="r14-6" value="D"> <span>60</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"b84b00f6d8ee4c98857edcd7","sealed":"2e5c0c459d481f857179314d331ba4d7b1b9b02dcc2acc4a38f6e67730d0a10ffdd4aa90009a13","course":"excel-basics-canada","qid":"r14-6"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="review" data-lesson="14">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="review" data-lesson="14">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:review">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>Why do you put a minus sign in front of the amount borrowed in PMT?</li><li>Why is the PMT answer only an estimate for a real loan?</li><li>When would you use VLOOKUP instead of XLOOKUP?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>So Excel shows the payment as a positive number. The money comes to you now and goes out later.</li><li>Lenders may add fees or insurance, and mortgages in Canada often work out interest twice a year. Ask the lender for the exact number.</li><li>When your copy of Excel is older and does not have XLOOKUP. Always end VLOOKUP with FALSE.</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l14-cheat"><h2>Next steps: loan payments and lookups</h2><ul><li>Monthly payment: =PMT(yearly rate/12, number of months, -amount).</li><li>Total paid: payment times number of payments. Interest: total paid minus amount borrowed.</li><li>Compare loans by changing one thing at a time.</li><li>=XLOOKUP(what, where to look, what to bring back).</li><li>=VLOOKUP(what, table, column number, FALSE). The search column must be first.</li><li>#N/A means no match. Check spelling and extra spaces.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-review">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="14">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:14:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in Excel. Windows, Mac, and Excel for the web can look different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-basics-canada/lesson-14-practice.xlsx" download="lesson-14-practice.xlsx">Practice file: lesson-14-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 8.1 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-basics-canada/lesson-14-answers.xlsx" download="lesson-14-answers.xlsx">Answer file: lesson-14-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 8.3 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l14-tryit" id="l14-tryit">
+  <h2>Try it: A tractor loan and a price check</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open lesson-14-practice.xlsx and click the Tractor tab. A used tractor costs CA$18,500. The loan is 7.49% a year over 48 monthly payments.</p><ol><li>In B5, use PMT to work out the monthly payment.</li><li>In B6, work out the total interest: the payment times the number of payments, minus the amount borrowed.</li><li>Click the Price list tab. Type Sound system in E2 and use XLOOKUP in F2 to find its price.</li></ol><p>Type the answers you see.</p></div>
+  <form class="tryit-form" data-tryit="l14-tryit" data-course="excel-basics-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l14-tryit-1">Monthly payment in B5 (CA$)</label>
+    <input id="f-l14-tryit-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l14-tryit-1" data-hash="481d6352dbc1c1dbe9bacd4f" data-numeric="1" data-tol="0.01">
+    <span class="tryit-mark" data-tryit-mark="l14-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l14-tryit-2">Total interest in B6 (CA$)</label>
+    <input id="f-l14-tryit-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l14-tryit-2" data-hash="d0805c19744f2c911c5915cb" data-numeric="1" data-tol="0.2">
+    <span class="tryit-mark" data-tryit-mark="l14-tryit-2" role="status"></span></p><p class="tryit-field"><label for="f-l14-tryit-3">Price of the sound system (CA$)</label>
+    <input id="f-l14-tryit-3" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l14-tryit-3" data-hash="c978fb8a3d62b1a98e1e6edc" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l14-tryit-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l14-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l14-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l14-more" id="l14-more">
+  <h2>Practice more: Three loan offers</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>A lower rate is not always the cheapest loan. A fee can change the answer. Each offer is CA$15,000 over 60 monthly payments.</p><ol><li>Open lesson-14-more-practice.xlsx and click the Offers tab. B is the yearly rate and C is a one-time fee.</li><li>In D2, type =PMT(B2/12,60,-15000). Fill down to D4.</li><li>In E2, type =D2*60-15000+C2 for the interest plus the fee. Fill down to E4.</li><li>H2 says Dealer. In H3, use =XLOOKUP(H2,A2:A4,B2:B4) to bring back its rate. In older Excel, use =VLOOKUP(H2,A2:B4,2,FALSE).</li><li>Compare column E. The smallest number is the cheapest offer.</li></ol><p>Type the answers you see.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-basics-canada/lesson-14-more-practice.xlsx" download="lesson-14-more-practice.xlsx">Practice file: lesson-14-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 6 KB</span></li><li data-extra-solved="l14-more" hidden><a class="btn" href="../../../practice/excel-basics-canada/lesson-14-more-answers.xlsx" download="lesson-14-more-answers.xlsx">Answer file: lesson-14-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 6 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l14-more" data-extra="1" data-course="excel-basics-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l14-more-1">Credit union payment in D2 (CA$)</label>
+    <input id="f-l14-more-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l14-more-1" data-hash="d5700bff45825eb590e29a6b" data-numeric="1" data-tol="0.01">
+    <span class="tryit-mark" data-tryit-mark="l14-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l14-more-2">Dealer interest plus fee in E4 (CA$)</label>
+    <input id="f-l14-more-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l14-more-2" data-hash="0e875af71202224dfc24c64d" data-numeric="1" data-tol="0.01">
+    <span class="tryit-mark" data-tryit-mark="l14-more-2" role="status"></span></p><p class="tryit-field"><label for="f-l14-more-3">Lender with the cheapest total</label>
+    <input id="f-l14-more-3" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l14-more-3" data-hash="a4888ad202265b0c1ec096eb" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l14-more-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l14-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here when every answer is right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-ca/excel/functions/pmt-function" target="_blank" rel="noopener noreferrer">Microsoft Support, PMT function <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/functions/xlookup-function" target="_blank" rel="noopener noreferrer">Microsoft Support, XLOOKUP function <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/functions/vlookup-function" target="_blank" rel="noopener noreferrer">Microsoft Support, VLOOKUP function <span>(opens in a new tab)</span></a></li>
+<li><a href="https://www.canada.ca/en/services/finance/tools.html" target="_blank" rel="noopener noreferrer">Government of Canada, Financial tools and calculators (mortgage and loan calculators, as of November 2026) <span>(opens in a new tab)</span></a></li>
+<li><a href="https://itools-ioutils.fcac-acfc.gc.ca/mc-ch/mccalc-chcalc-eng.aspx" target="_blank" rel="noopener noreferrer">Financial Consumer Agency of Canada, Mortgage calculator (as of November 2026) <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../privacy/">Privacy</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+</body>
+</html>

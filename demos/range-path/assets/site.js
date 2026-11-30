@@ -440,6 +440,31 @@
       item.scrollIntoView({ block: "start" });
       return;
     }
+    if (item.hasAttribute("data-hash")) {
+      // Hashed question: the page does not hold the answer in plain text.
+      // A wrong first pick counts as wrong, then the learner can try again to unlock the explanation.
+      var hashed = window.LHAnswers.matchesChoice(courseId, item.getAttribute("data-qid"), chosen.value, item.getAttribute("data-hash"));
+      var tries = Number(item.getAttribute("data-tries") || "0") + 1;
+      item.setAttribute("data-tries", String(tries));
+      if (tries === 1 && hashed) correct += 1;
+      if (!hashed) {
+        box.className = "feedback is-bad";
+        box.textContent = "Not quite. " + (tries === 1 ? "This one counts as wrong in your score. " : "") + "Have another look and pick again to see why.";
+        chosen.checked = false;
+        chosen.disabled = true;
+        return;
+      }
+      var why = window.LHAnswers.unseal(item.getAttribute("data-sealed"), courseId, item.getAttribute("data-qid"), chosen.value);
+      box.className = "feedback is-good";
+      box.textContent = (tries === 1 ? "That's right. " : "Yes, that's the right answer. ") + why;
+      item.querySelectorAll("input").forEach(function (input) { input.disabled = true; });
+      item.setAttribute("data-locked", "true");
+      checkBtn.hidden = true;
+      nextBtn.hidden = false;
+      nextBtn.textContent = index === items.length - 1 ? "See my score" : "Next question";
+      nextBtn.focus();
+      return;
+    }
     var answer = item.getAttribute("data-answer");
     var explainEl = item.querySelector(".explain");
     var explain = explainEl ? explainEl.textContent.trim() : "";
@@ -689,9 +714,9 @@
     }
 
     function studyHours(label) {
-      var match = String(label || "").match(/About\s+[0-9]+(?:[–-][0-9]+)?\s+hours/i);
+      var match = String(label || "").match(/About\s+[0-9]+(?:\.[0-9])?(?:[–-][0-9]+)?\s+(?:hours|minutes)/i);
       if (!match) return "";
-      return match[0].replace(/hours/i, "hours of study");
+      return match[0].replace(/(hours|minutes)/i, "$1 of study (calculated estimate)");
     }
 
     function showLogo(src) {
@@ -744,7 +769,8 @@
       if (hoursOut) hoursOut.textContent = hoursText;
       var demo = /(?:\?|&)demo=1(?:&|$)/.test(window.location.search) || Boolean(data.example);
       if (sheet) sheet.classList.toggle("is-sample", demo);
-      if (sampleFlag) sampleFlag.hidden = !demo;
+      // Every certificate says Demo until exams are marked on a server with learner accounts.
+      if (sampleFlag) { sampleFlag.hidden = false; sampleFlag.textContent = demo ? "Demo certificate · Sample data" : "Demo certificate"; }
       var watermark = document.querySelector("#cert-watermark");
       if (watermark) watermark.hidden = !demo;
       var pageTitle = (title || "Course") + " certificate · LearnHere";
@@ -753,7 +779,7 @@
       var heading = document.querySelector("#cert-page-title");
       if (heading) heading.textContent = demo ? "Sample certificate" : (title || "Course") + " certificate";
       showLogo(data.councilLogo || "");
-      if (state && fin) state.textContent = "Recorded on this device after a final quiz of " + fin.percent + "%. Still a sample. Not accredited.";
+      if (state && fin) state.textContent = "Demo certificate. Recorded on this device after a final of " + fin.percent + "%. The exam was marked in this browser, not on a server, so this is a sample. Not accredited.";
       if (learner) data.learnerName = learner.value.trim();
       if (council) data.councilName = council.value.trim();
       if (issuer) data.issuerName = issuer.value.trim();
@@ -1075,14 +1101,39 @@
     }
     var reset = document.querySelector("[data-reset-course]");
     if (reset) {
+      var confirmBox = document.getElementById("reset-confirm");
+      var status = document.getElementById("reset-status");
+      var yes = confirmBox && confirmBox.querySelector("[data-reset-yes]");
+      var no = confirmBox && confirmBox.querySelector("[data-reset-no]");
+      function closeConfirm() {
+        if (confirmBox) confirmBox.hidden = true;
+        reset.setAttribute("aria-expanded", "false");
+      }
       reset.addEventListener("click", function () {
+        // Ask first. Nothing is cleared until the learner presses Yes.
+        if (!confirmBox) return;
+        if (status) status.textContent = "";
+        confirmBox.hidden = false;
+        reset.setAttribute("aria-expanded", "true");
+        if (yes) yes.focus();
+      });
+      if (no) no.addEventListener("click", function () {
+        closeConfirm();
+        if (status) status.textContent = "Nothing was cleared.";
+        reset.focus();
+      });
+      if (yes) yes.addEventListener("click", function () {
         var api = store();
         var user = api && api.getSessionUser();
-        if (!api || !user) return;
+        closeConfirm();
+        if (!api || !user) {
+          if (status) status.textContent = "Nothing to clear: no learner is signed in on this device.";
+          return;
+        }
         api.resetCourseProgress(user.id, reset.getAttribute("data-reset-course"));
-        var status = document.getElementById("reset-status");
-        if (status) status.textContent = "Progress for this course was cleared on this device.";
+        if (status) status.textContent = "Your lesson progress for this course was cleared on this device. Your exam attempts and any certificate are kept.";
         paintProgress();
+        reset.focus();
       });
     }
   }
@@ -1169,6 +1220,113 @@
     show(current());
     window.addEventListener("scroll", function () { show(current()); }, { passive: true });
     window.addEventListener("hashchange", function () { show(current()); });
+  }
+
+  function inlineCode(parent, text) {
+    String(text || "").split("`").forEach(function (part, index) {
+      if (!part) return;
+      if (index % 2) {
+        var code = document.createElement("code");
+        code.textContent = part;
+        parent.appendChild(code);
+      } else {
+        parent.appendChild(document.createTextNode(part.replace(/\*\*(.+?)\*\*/g, "$1")));
+      }
+    });
+  }
+
+  function shuffled(list) {
+    var copy = list.slice();
+    for (var i = copy.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = copy[i]; copy[i] = copy[j]; copy[j] = t;
+    }
+    return copy;
+  }
+
+  function drawExam(form, id) {
+    var bank = [];
+    try { bank = JSON.parse(document.getElementById("exam-bank").textContent); } catch (err) { bank = []; }
+    var draw = Number(form.getAttribute("data-draw")) || 30;
+    var perLesson = Number(form.getAttribute("data-per-lesson")) || 2;
+    var picked = null;
+    var storeKey = "lh-exam-draw:" + id;
+    try {
+      var savedIds = JSON.parse(window.sessionStorage.getItem(storeKey) || "null");
+      if (savedIds && savedIds.length === Math.min(draw, bank.length)) {
+        var byId = {};
+        bank.forEach(function (q) { byId[q.id] = q; });
+        picked = savedIds.map(function (qid) { return byId[qid]; }).filter(Boolean);
+        if (picked.length !== savedIds.length) picked = null;
+      }
+    } catch (err) { picked = null; }
+    if (!picked) {
+      var groups = {};
+      bank.forEach(function (q) { (groups[q.lesson] = groups[q.lesson] || []).push(q); });
+      picked = [];
+      var rest = [];
+      Object.keys(groups).forEach(function (lesson) {
+        var mixed = shuffled(groups[lesson]);
+        picked = picked.concat(mixed.slice(0, perLesson));
+        rest = rest.concat(mixed.slice(perLesson));
+      });
+      picked = picked.concat(shuffled(rest).slice(0, Math.max(0, draw - picked.length)));
+      picked = shuffled(picked).slice(0, draw);
+      try { window.sessionStorage.setItem(storeKey, JSON.stringify(picked.map(function (q) { return q.id; }))); } catch (err) { /* ignore */ }
+    }
+    var holder = form.querySelector("[data-exam-questions]");
+    holder.textContent = "";
+    picked.forEach(function (q, index) {
+      var fs = document.createElement("fieldset");
+      fs.className = "q";
+      fs.setAttribute("data-exam-q", String(index));
+      var legend = document.createElement("legend");
+      inlineCode(legend, (index + 1) + ". " + q.prompt);
+      fs.appendChild(legend);
+      q.choices.forEach(function (choice) {
+        var label = document.createElement("label");
+        label.className = "option";
+        var input = document.createElement("input");
+        input.type = "radio";
+        input.name = "e" + index;
+        input.value = choice.id;
+        var span = document.createElement("span");
+        inlineCode(span, choice.text);
+        label.appendChild(input);
+        label.appendChild(document.createTextNode(" "));
+        label.appendChild(span);
+        fs.appendChild(label);
+      });
+      holder.appendChild(fs);
+    });
+    var progress = form.querySelector("[data-exam-progress]");
+    if (progress) progress.textContent = "Question 1 of " + picked.length;
+    return picked.map(function (q) { return { id: q.id, hash: q.hash, topic: q.topic, review: q.review, lesson: q.lesson }; });
+  }
+
+
+  function setupStudyPlan() {
+    var boxes = document.querySelectorAll("[data-plan-item]");
+    if (!boxes.length) return;
+    var gate = document.querySelector("[data-course-gate]");
+    var id = gate ? gate.getAttribute("data-course-gate") : "";
+    var data = load();
+    var course = (data.courses && data.courses[id]) || { lessons: {} };
+    var done = 0;
+    boxes.forEach(function (box) {
+      var on = false;
+      var n = box.getAttribute("data-plan-lesson");
+      var row = n ? lessonRow(data, id, n) : {};
+      if (box.hasAttribute("data-plan-section")) on = sectionRead(row, box.getAttribute("data-plan-section"));
+      else if (box.hasAttribute("data-plan-assignment")) on = Boolean(row.assignment);
+      else if (box.hasAttribute("data-plan-quiz")) on = Boolean(row.done);
+      else if (box.hasAttribute("data-plan-exam")) on = Boolean(course.final && course.final.passed);
+      else if (box.hasAttribute("data-plan-extra")) on = Boolean(course.extra && course.extra[box.getAttribute("data-plan-extra")]);
+      // Paper-friendly: the learner may tick boxes too; saved ticks from progress cannot be unticked here.
+      if (on) { box.checked = true; box.disabled = true; done += 1; }
+    });
+    var summary = document.querySelector("[data-plan-summary]");
+    if (summary) summary.textContent = done + " of " + boxes.length + " parts done on this device.";
   }
 
   function setupExam() {
@@ -1266,12 +1424,20 @@
     if (locked) locked.hidden = true;
     if (open) open.hidden = false;
     if (attemptNoteEarly) attemptNoteEarly.hidden = false;
-    setupExamPager(form);
-    var keyNode = document.getElementById("exam-key");
     var key = [];
-    try { key = JSON.parse(keyNode.textContent); } catch (err) { key = []; }
+    if (form.hasAttribute("data-exam-bank")) {
+      key = drawExam(form, id);
+    } else {
+      var keyNode = document.getElementById("exam-key");
+      try { key = JSON.parse(keyNode.textContent); } catch (err) { key = []; }
+    }
+    setupExamPager(form);
+    var scored = false; // score each drawn exam once, however many times Submit is tapped
+    var submitButton = form.querySelector("[data-exam-submit]");
+    var backButton = form.querySelector("[data-exam-back]");
     form.addEventListener("submit", function (event) {
       event.preventDefault();
+      if (scored) return;
       var correct = 0;
       var missed = [];
       var unanswered = false;
@@ -1281,7 +1447,9 @@
           unanswered = true;
           return;
         }
-        if (chosen.value === item.answer) correct += 1;
+        var right = item.hash ? window.LHAnswers.matchesChoice(id, item.id, chosen.value, item.hash) : chosen.value === item.answer;
+        item.right = right;
+        if (right) correct += 1;
         else missed.push(item);
       });
       var live = form.querySelector(".quiz-result");
@@ -1301,8 +1469,13 @@
         live.textContent = "No attempts left. Ask council staff to reset the exam.";
         return;
       }
+      scored = true;
+      if (submitButton) { submitButton.disabled = true; submitButton.hidden = true; }
+      if (backButton) { backButton.disabled = true; backButton.hidden = true; }
+      Array.prototype.forEach.call(form.querySelectorAll("input"), function (input) { input.disabled = true; });
       var at = new Date().toISOString();
-      attempts.push({ at: at, correct: correct, total: total, percent: pct, passed: passed });
+      attempts.push({ at: at, correct: correct, total: total, percent: pct, passed: passed, questions: key.map(function (item) { return item.id || ""; }) });
+      try { window.sessionStorage.removeItem("lh-exam-draw:" + id); } catch (err) { /* ignore */ }
       course.final = {
         correct: correct,
         total: total,
@@ -1334,7 +1507,12 @@
           return span ? span.textContent : value;
         }
         var li = document.createElement("li");
-        li.textContent = "You chose: " + words(chosen && chosen.value) + ". Correct answer: " + words(item.answer) + ".";
+        if (item.hash) {
+          // Bank exam: show right or not right and the lesson to review, not the answer itself.
+          li.textContent = (question && question.querySelector("legend") ? question.querySelector("legend").textContent : "Question " + (index + 1)) + " You chose: " + words(chosen && chosen.value) + ". " + (item.right ? "Right." : "Not right. Review " + (item.topic || "this lesson") + ".");
+        } else {
+          li.textContent = "You chose: " + words(chosen && chosen.value) + ". Correct answer: " + words(item.answer) + ".";
+        }
         answers.appendChild(li);
       });
       var topics = document.createElement("div");
@@ -1370,7 +1548,7 @@
         var again = document.createElement("button");
         again.type = "button";
         again.className = "btn btn-secondary";
-        again.textContent = "Try the exam again";
+        again.textContent = "Start attempt " + (attempts.length + 1) + " of " + limit;
         again.addEventListener("click", function () { window.location.reload(); });
         actions.appendChild(again);
       }
@@ -1783,6 +1961,7 @@
   setupPlayer();
   setupSectionPicker();
   setupExam();
+  setupStudyPlan();
   focusCertificate();
   setupQuiz();
   setupWalkthrough();

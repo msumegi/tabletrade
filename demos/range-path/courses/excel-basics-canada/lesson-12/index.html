@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="Build a simple form and template">
+  <title>Lesson 12 — Build a simple form and template · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-basics-canada/lesson-12/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 12 — Build a simple form and template · LearnHere">
+  <meta property="og:description" content="Build a simple form and template">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-basics-canada/lesson-12/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie in Edson, Alberta">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-basics-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Basics (Canada)</a><span class="crumb-here">Lesson 12</span></p>
+<p class="step-label">Lesson 12 of 14 · about 73 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="12" aria-label="Lesson 12 of 14"><span style="width:86%"></span></div>
+<h1>Build a simple form and template</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 7</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-form-design">Previous section</a> <a class="btn" data-section-next href="#section-validation">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-form-design" data-section-link="1">Design a form people can fill in</a> <span class="meta">2 min</span></li><li><a href="#section-validation" data-section-link="2">Drop-down lists and number rules</a> <span class="meta">2 min</span></li><li><a href="#section-protect-and-template" data-section-link="3">Protect the form and save it as a template</a> <span class="meta">2 min</span></li><li><a href="#section-test-the-form" data-section-link="4">Test your form like a stranger would</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="5">Worked example 1. A payment method drop-down</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="6">Worked example 2. Lock the invoice and keep a clean copy</a> <span class="meta">6 min</span></li><li><a href="#section-self-check" data-section-link="7">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-form-design">
+  <h2>Design a form people can fill in</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>A <strong>form</strong> in Excel is a sheet that someone fills in, such as an invoice, an order sheet or a sign-up form. A good form is easy to fill in and hard to break.</p><p>Follow these simple rules:</p><ul><li>Put labels on the left and the space to type on the right.</li><li>Shade the cells people should type in, such as pale yellow. Say so at the top: Type in the yellow cells.</li><li>Keep formulas in cells nobody needs to touch, such as Subtotal, GST and Total.</li><li>Put lists of choices on their own sheet, such as a sheet called Lists.</li><li>Keep it to one screen if you can.</li></ul><p>The practice invoice for this lesson follows these rules. Bill to, Invoice date, Payment method and the Qty column are yellow. Amount, Subtotal, GST and Total are formulas.</p><p>A note on GST: the sample invoice adds 5% GST. Not every group must charge it. Most small businesses do not have to register while their taxable sales stay at CA$30,000 or less over four calendar quarters in a row. For charities and other public service bodies, such as many non-profit societies, the limit is CA$50,000. Charities also have a second test, based on gross revenue of CA$250,000. One rule is the same for everyone: if you go over the limit in a single quarter, you charge GST starting with the sale that put you over. Check the CRA page "When to register for and start charging the GST/HST" in the sources before you add GST to a real invoice.</p></div>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="form-design" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-validation" data-read-section="form-design" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:12:form-design">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-validation">
+  <h2>Drop-down lists and number rules</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p><strong>Data Validation</strong> controls what people can type in a cell. It catches mistakes before they happen.</p><p>To make a <strong>drop-down list</strong>:</p><ol><li>Type the choices in a column on the Lists sheet, such as Cash, Cheque, E-transfer and Debit in A2 to A5.</li><li>Go back to the form and click the cell, such as B5.</li><li>Go to <strong>Data &gt; Data Validation</strong>.</li><li>In <strong>Allow</strong>, pick <strong>List</strong>.</li><li>Click in <strong>Source</strong>, then go to the Lists sheet and select A2 to A5. It shows <code>=Lists!$A$2:$A$5</code>.</li><li>Make sure <strong>In-cell dropdown</strong> is ticked, and click OK.</li></ol><p>Now B5 has a small arrow. People pick from the list instead of typing. That stops spellings like etransfer, E transfer and email money.</p><p>To allow only <strong>whole numbers</strong>, pick <strong>Whole number</strong> in Allow. Set Between, 0 and 24. On the <strong>Input Message</strong> tab, type a hint such as Type a number of hours. On the <strong>Error Alert</strong> tab, type what to say if someone types something else.</p><p>Excel for the web and Mac have Data &gt; Data Validation too.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l12-validation">
+  <div class="figure-scroll"><img src="../../../media/excel-basics-canada/l12-validation.svg" alt="Drawing of the Data Validation dialog box. Allow is set to List, and Source is =Lists!$A$2:$A$5. The OK button is marked." loading="lazy" decoding="async"></div>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">A List rule turns a cell into a drop-down menu.</p><ol class="callouts"><li><img class="figure-crop" src="../../../media/excel-basics-canada/l12-validation-part1.svg" alt="" loading="lazy" decoding="async"><span>Data &gt; Data Validation.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l12-validation-part2.svg" alt="" loading="lazy" decoding="async"><span>Allow: List.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l12-validation-part3.svg" alt="" loading="lazy" decoding="async"><span>Source: the cells that hold the choices.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l12-validation-part4.svg" alt="" loading="lazy" decoding="async"><span>OK.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-basics-canada/l12-validation.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-form-design">Previous section</a>
+    <button type="button" class="btn" data-read-section="validation" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-protect-and-template" data-read-section="validation" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:12:validation">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-protect-and-template">
+  <h2>Protect the form and save it as a template</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p><strong>Protect Sheet</strong> stops people from changing the formulas by mistake. Every cell starts out locked, but the lock does nothing until you protect the sheet. So first unlock the cells people should type in.</p><ol><li>Select the yellow cells. Hold <kbd>Ctrl</kbd> to select cells that are not side by side.</li><li>Right-click and choose <strong>Format Cells</strong>. On the <strong>Protection</strong> tab, untick <strong>Locked</strong>. Click OK.</li><li>Go to <strong>Review &gt; Protect Sheet</strong>. You can add a password, but you do not have to. If you add one, store it somewhere safe. Excel cannot get it back for you. Click OK.</li></ol><p>Now people can type in the yellow cells, but Excel stops changes to the formulas. To make changes yourself, go to <strong>Review &gt; Unprotect Sheet</strong>.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l12-protect">
+  <div class="figure-scroll"><img src="../../../media/excel-basics-canada/l12-protect.svg" alt="Drawing of the Review tab with Protect Sheet marked. The Qty cell C8 holds 5." loading="lazy" decoding="async"></div>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Protect Sheet stops changes to locked cells. Unlock the input cells first.</p><ol class="callouts"><li><img class="figure-crop" src="../../../media/excel-basics-canada/l12-protect-part1.svg" alt="" loading="lazy" decoding="async"><span>Click the Review tab.</span></li><li><img class="figure-crop" src="../../../media/excel-basics-canada/l12-protect-part2.svg" alt="" loading="lazy" decoding="async"><span>Click Protect Sheet. A password is optional. If you add one, write it down somewhere safe.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-basics-canada/l12-protect.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+<div class="block" data-block="prose"><p>A <strong>template</strong> is a starting file you use again and again. When you open a template, Excel makes a new copy. The template stays clean for next time.</p><ul><li>To <strong>use</strong> a built-in template, go to <strong>File &gt; New</strong>. Search for invoice, budget or calendar. Pick one and click Create.</li><li>To <strong>save your own</strong>, set up the form with no customer details. Go to <strong>File &gt; Save As</strong>, then choose <strong>Excel Template (.xltx)</strong> in the file type list. Excel saves it in your templates folder. Next time, it shows under File &gt; New, in the Personal list.</li></ul></div>
+<form class="block block-instant" data-block="check" data-check="l12-check-lock" id="l12-check-lock">
+  <fieldset class="q"><legend>You protect a sheet, but nobody can type in the yellow cells. What did you forget?</legend><label class="option"><input type="radio" name="l12-check-lock" value="A"> <span>To save as a template</span></label><label class="option"><input type="radio" name="l12-check-lock" value="B"> <span>To add a password</span></label><label class="option"><input type="radio" name="l12-check-lock" value="C"> <span>To untick Locked for the yellow cells before protecting</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"1e3fb7e26d00af13164996de","sealed":"c8b8c33a0e2822432c3274d67cc7829fd9b346a7ce61b39d4b7affb377478283748d5c74638d0e9d3ef86437bb90db498dc01a83abae72b40ea669ba19b6257b0fdb0615a6b70bbe882f1205d8788e8d9cc89b94df8bdf8a3c590eb90e53c3710a2e02fee2f631e7242a6f0d6a8401898777af","course":"excel-basics-canada","qid":"l12-check-lock"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-validation">Previous section</a>
+    <button type="button" class="btn" data-read-section="protect-and-template" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-test-the-form" data-read-section="protect-and-template" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:12:protect-and-template">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-test-the-form">
+  <h2>Test your form like a stranger would</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>You know how your form works, because you built it. The people who fill it in do not. So test it the way a stranger would.</p><p><strong>Ask someone to try it.</strong> Give the form to a friend or a co-worker. Do not explain it. Watch where they get stuck. If they ask, "What goes here?", that cell needs a clearer label or an input message.</p><p><strong>Try to break it.</strong> Type the wrong things on purpose:</p><ul><li>Type text in a number cell.</li><li>Type a minus number in a quantity cell.</li><li>Type a date in the wrong format.</li><li>Leave a required cell blank.</li></ul><p>Your data validation rules should stop the first three, with a clear error message. If the message says something vague, edit it. A good message says what to do, such as "Type a whole number from 1 to 50."</p><p><strong>Write helpful input messages.</strong> In <strong>Data &gt; Data Validation</strong>, the Input Message tab shows a small note when someone clicks the cell. Keep it to one short sentence, such as "Pick how the person paid."</p><p><strong>Check the tab order.</strong> When a sheet is protected, pressing <kbd>Tab</kbd> jumps only between the unlocked cells. Press Tab through the form from the top. Does it go in a sensible order? If not, it may help to move the fields so they run top to bottom.</p><p><strong>Choose a password with care.</strong> You can protect a sheet with no password. That stops mistakes, but anyone can turn it off. A password stops people changing it on purpose. But if you forget the password, Excel cannot get it back. If you use one, write it down and store it somewhere safe, such as with the club's other records.</p><p><strong>Keep the template clean.</strong> Save the empty form as a template, as you learned. Each time someone needs a new one, they start from the template. That way nobody types over last month's invoice by mistake.</p><p>A form that a stranger can fill in correctly on the first try saves you time every week.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-protect-and-template">Previous section</a>
+    <button type="button" class="btn" data-read-section="test-the-form" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="test-the-form" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:12:test-the-form">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. A payment method drop-down</h2>
+  <p class="meta">About 6 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. A payment method drop-down</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>People type the payment method in different ways, which makes the list hard to sort.</p></div>
+      <p class="block-label">Steps</p><ol><li>Open lesson-12-practice.xlsx. The Lists sheet already has Cash, Cheque, E-transfer and Debit in A2 to A5.</li><li>On the Invoice sheet, click B5.</li><li>Data &gt; Data Validation. Allow: List. Source: select A2 to A5 on the Lists sheet.</li><li>Click OK. Click the arrow on B5 and pick E-transfer.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">B5 now only accepts the four choices, all spelled the same way. A treasurer can now filter payments by method in one click.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-test-the-form">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:12:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. Lock the invoice and keep a clean copy</h2>
+  <p class="meta">About 6 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Lock the invoice and keep a clean copy</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>The hall booker wants staff to fill in invoices without breaking the GST formula.</p></div>
+      <p class="block-label">Steps</p><ol><li>Select B3, B4, B5 and C8 to C10, the yellow cells.</li><li>Format Cells &gt; Protection &gt; untick Locked &gt; OK.</li><li>Review &gt; Protect Sheet &gt; OK.</li><li>Try to type in D14. Excel shows a message that the cell is protected.</li><li>Clear the yellow cells, then File &gt; Save As &gt; Excel Template (.xltx), named hall-invoice.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">Staff can fill in only the yellow cells. Each time they start from File &gt; New &gt; Personal &gt; hall-invoice, they get a clean copy.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:12:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>Why put input cells in a different colour?</li><li>What two steps make sure people can type only in the input cells?</li><li>What is the difference between a template and a normal workbook?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>So people know where to type and leave the formulas alone.</li><li>Unlock the input cells in Format Cells &gt; Protection, then Review &gt; Protect Sheet.</li><li>Opening a template makes a new copy, so the template itself stays clean. A normal workbook opens the file itself.</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l12-cheat"><h2>Build a simple form and template</h2><ul><li>Labels left, yellow input cells right, formulas locked.</li><li>Data &gt; Data Validation &gt; Allow: List &gt; Source: the choices.</li><li>Whole number rule: Allow: Whole number, Between 0 and 24.</li><li>Format Cells &gt; Protection &gt; untick Locked, then Review &gt; Protect Sheet.</li><li>File &gt; New for built-in templates. Save As &gt; Excel Template (.xltx) for your own.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="12">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-basics-canada:12:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in Excel. Windows, Mac, and Excel for the web can look different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-basics-canada/lesson-12-practice.xlsx" download="lesson-12-practice.xlsx">Practice file: lesson-12-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 6.7 KB</span></li><li><a class="btn" href="../../../practice/excel-basics-canada/lesson-12-invoice-template.xltx" download="lesson-12-invoice-template.xltx">Practice file: lesson-12-invoice-template.xltx</a> <span class="meta">Excel workbook (.xlsx) · 6.1 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-basics-canada/lesson-12-answers.xlsx" download="lesson-12-answers.xlsx">Answer file: lesson-12-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7.1 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l12-tryit" id="l12-tryit">
+  <h2>Try it: Fill in a hall invoice</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open lesson-12-practice.xlsx and click the Invoice tab.</p><ol><li>Type Castor Curling Club in Bill to and today's date in Invoice date.</li><li>Type these quantities in the yellow Qty cells: 5 hours of hall rental, 1 tables and chairs set-up, 1 kitchen use.</li><li>Add a drop-down list to B5 from the Lists sheet, and pick E-transfer.</li><li>Unlock the yellow cells and protect the sheet.</li><li>Read the subtotal and total.</li></ol></div>
+  <form class="tryit-form" data-tryit="l12-tryit" data-course="excel-basics-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l12-tryit-1">Subtotal in D12 (CA$)</label>
+    <input id="f-l12-tryit-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l12-tryit-1" data-hash="67ad7d6e6c08500ef0d10f6a" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l12-tryit-2">Total with GST in D14 (CA$)</label>
+    <input id="f-l12-tryit-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l12-tryit-2" data-hash="900693c8d1ad6a8c08194acf" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-tryit-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l12-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l12-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l12-more" id="l12-more">
+  <h2>Practice more: Check an order form</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Data validation can find wrong entries that are already in a sheet, not just stop new ones.</p><ol><li>Open lesson-12-more-practice.xlsx and click the Order tab.</li><li>Select B2:B11. Click Data &gt; Data Validation. Allow Whole number, between 1 and 20. Click OK.</li><li>Click the arrow next to Data Validation and click Circle Invalid Data. Count the circles. Note the row of the first one.</li><li>Fix each circled cell to the nearest allowed number. Below 1 becomes 1. Above 20 becomes 20.</li><li>Read the total in B12. Then protect the sheet with Review &gt; Protect Sheet.</li></ol><p>Type the answers you see.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-basics-canada/lesson-12-more-practice.xlsx" download="lesson-12-more-practice.xlsx">Practice file: lesson-12-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 6 KB</span></li><li data-extra-solved="l12-more" hidden><a class="btn" href="../../../practice/excel-basics-canada/lesson-12-more-answers.xlsx" download="lesson-12-more-answers.xlsx">Answer file: lesson-12-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 6 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l12-more" data-extra="1" data-course="excel-basics-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l12-more-1">Number of circled cells</label>
+    <input id="f-l12-more-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l12-more-1" data-hash="b1a91e3127e2fe8d3a0dda9a" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l12-more-2">Row number of the first circle</label>
+    <input id="f-l12-more-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l12-more-2" data-hash="57e288e688c08883feb56e17" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-more-2" role="status"></span></p><p class="tryit-field"><label for="f-l12-more-3">Total in B12 after the fixes</label>
+    <input id="f-l12-more-3" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l12-more-3" data-hash="43fadd1174a42b32e87d9520" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-more-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l12-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here when every answer is right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-ca/excel/get-started/create-a-drop-down-list" target="_blank" rel="noopener noreferrer">Microsoft Support, Create a drop-down list <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/get-started/apply-data-validation-to-cells" target="_blank" rel="noopener noreferrer">Microsoft Support, Apply data validation to cells <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/protect-a-worksheet" target="_blank" rel="noopener noreferrer">Microsoft Support, Protect a worksheet <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-ca/excel/save-a-workbook-as-a-template" target="_blank" rel="noopener noreferrer">Microsoft Support, Save a workbook as a template <span>(opens in a new tab)</span></a></li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html" target="_blank" rel="noopener noreferrer">Canada Revenue Agency, Charge and collect the GST/HST (as of November 2026) <span>(opens in a new tab)</span></a></li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html" target="_blank" rel="noopener noreferrer">Canada Revenue Agency, When to register for and start charging the GST/HST (as of November 2026) <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../privacy/">Privacy</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+</body>
+</html>

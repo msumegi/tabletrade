@@ -49,8 +49,9 @@
   "player": {
     "outcomes": [],
     "youNeed": [],
-    "hoursLabel": "About 20–24 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice.",
-    "readAloud": true
+    "hoursLabel": "About 8.3 hours in total: 10 lessons of about 45 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
+    "readAloud": true,
+    "estimatedMinutes": 499
   },
   "finalExam": {
     "passMark": 0.7,
@@ -583,11 +584,11 @@
         "review": "../lesson-7/#section-chapter-1-word-can-only-check-the-language-it-is"
       },
       {
-        "prompt": "*Practise* and *practice* in Canadian English are used as:",
+        "prompt": "“Practise” and “practice” in Canadian English are used as:",
         "choices": [
           {
             "id": "A",
-            "text": "*practise* as a verb and *practice* as a noun"
+            "text": "“practise” as a verb and “practice” as a noun"
           },
           {
             "id": "B",
@@ -1042,7 +1043,7 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Word for new users*",
+          "label": "Microsoft Support, “Word for new users”",
           "url": "https://support.microsoft.com/en-us/word/word-for-new-users"
         },
         {
@@ -1400,7 +1401,7 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Word for new users*",
+          "label": "Microsoft Support, “Word for new users”",
           "url": "https://support.microsoft.com/en-us/word/word-for-new-users"
         },
         {
@@ -1781,7 +1782,7 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Word for new users*",
+          "label": "Microsoft Support, “Word for new users”",
           "url": "https://support.microsoft.com/en-us/word/word-for-new-users"
         }
       ],
@@ -1970,7 +1971,7 @@
           "blocks": [
             {
               "type": "prose",
-              "html": "<p>Lists help a reader scan. Microsoft’s list help says you can start a numbered list by typing <strong>1</strong>, a period (.), a space, and some text — Word then starts the numbered list for you. Type ***** and a space before your text, and Word makes a bulleted list. To finish the list, press Enter until the bullets or numbering switch off.</p>\n<p>You can also turn existing lines into a list: select the text, then go to <strong>Home &gt; Bullets</strong> or <strong>Home &gt; Numbering</strong>. A down arrow beside those buttons shows other bullet styles and numbering formats.</p>\n<p>Microsoft’s accessibility guide asks you not to drop a plain paragraph without a bullet or number into the middle of a list, because some screen readers may then miscount the items. Keep a list together, then press Enter until it ends, then write the next ordinary paragraph.</p>\n<p>A short “bring” list on a notice, or three steps in a letter, is enough practice. You do not need nested lists or fancy symbols in this course. After the list ends, click in the next ordinary paragraph and keep writing as usual. If bullets will not switch off, press Enter a second time, as Microsoft describes, until the list marker disappears. Save when the list looks the way you want. A numbered list is handy for steps that happen in order; a bulleted list is handy when the items are just a set, such as things to bring.</p>"
+              "html": "<p>Lists help a reader scan. Microsoft’s list help says you can start a numbered list by typing <strong>1</strong>, a period (.), a space, and some text — Word then starts the numbered list for you. Type <code>*</code> and a space before your text, and Word makes a bulleted list. To finish the list, press Enter until the bullets or numbering switch off.</p>\n<p>You can also turn existing lines into a list: select the text, then go to <strong>Home &gt; Bullets</strong> or <strong>Home &gt; Numbering</strong>. A down arrow beside those buttons shows other bullet styles and numbering formats.</p>\n<p>Microsoft’s accessibility guide asks you not to drop a plain paragraph without a bullet or number into the middle of a list, because some screen readers may then miscount the items. Keep a list together, then press Enter until it ends, then write the next ordinary paragraph.</p>\n<p>A short “bring” list on a notice, or three steps in a letter, is enough practice. You do not need nested lists or fancy symbols in this course. After the list ends, click in the next ordinary paragraph and keep writing as usual. If bullets will not switch off, press Enter a second time, as Microsoft describes, until the list marker disappears. Save when the list looks the way you want. A numbered list is handy for steps that happen in order; a bulleted list is handy when the items are just a set, such as things to bring.</p>"
             },
             {
               "type": "order",
@@ -2178,7 +2179,7 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Word for new users*",
+          "label": "Microsoft Support, “Word for new users”",
           "url": "https://support.microsoft.com/en-us/word/word-for-new-users"
         },
         {
@@ -2538,7 +2539,7 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Word for new users*",
+          "label": "Microsoft Support, “Word for new users”",
           "url": "https://support.microsoft.com/en-us/word/word-for-new-users"
         },
         {
@@ -2944,11 +2945,11 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Change margins*",
+          "label": "Microsoft Support, “Change margins”",
           "url": "https://support.microsoft.com/en-us/word/training/change-margins"
         },
         {
-          "label": "Microsoft Support, *Insert a header or footer*",
+          "label": "Microsoft Support, “Insert a header or footer”",
           "url": "https://support.microsoft.com/en-us/office/insert-a-header-or-footer-b87ee4df-abc1-41f8-995b-b39f6d99c7ed"
         },
         {
@@ -3255,12 +3256,12 @@
         },
         {
           "id": "worked-example-1-a-notice-that-uses-centre-and-c",
-          "title": "Worked example 1. A notice that uses *centre* and *colour*",
+          "title": "Worked example 1. A notice that uses “centre” and “colour”",
           "minutes": 4,
           "blocks": [
             {
               "type": "workedExample",
-              "title": "Worked example 1. A notice that uses *centre* and *colour*",
+              "title": "Worked example 1. A notice that uses “centre” and “colour”",
               "html": "",
               "problem": "Noah writes “community centre” and “colourful cup” in the notice file, selects the whole page, and opens Review > Language > Set Proofing Language.",
               "steps": [
@@ -4089,7 +4090,7 @@
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Word for new users*",
+          "label": "Microsoft Support, “Word for new users”",
           "url": "https://support.microsoft.com/en-us/word/word-for-new-users"
         },
         {
@@ -4582,14 +4583,14 @@
             },
             {
               "type": "prose",
-              "html": "<p>### What to build</p>\n<ol><li>Open <strong>either</strong> <code>Word-Basics-Letter-Starter-Sample-Only.docx</code> <strong>or</strong> <code>Word-Basics-Notice-Template-Sample-Only.docx</code>.</li><li>File &gt; Save As (or Save a Copy) with a name such as <code>yourname-hall-letter-practice.docx</code> or <code>yourname-centre-notice-practice.docx</code>.</li><li>Apply <strong>Heading 1</strong> (or Title) to the real title in the body. On the notice, that is “Saturday market at the community centre.” On the letter, add a short title such as “Hall booking question” if you need one.</li><li>Replace placeholders such as <code>[Your name]</code> with practice words. Do not use real private numbers.</li><li>Format a short list (Home &gt; Bullets or Numbering). The notice already has a “Bring” list; the letter can turn two questions into a numbered list.</li><li>Review &gt; Language &gt; Set Proofing Language and look for a Canadian English option if it appears. Read suggestions. Keep *centre*, *colour*, *cheque*, and *practise* (verb) / *practice* (noun).</li><li>Optional extras from earlier lessons: Normal margins; a short header that repeats a label while the real title stays in the body; a tiny table with Header row; a picture with one or two sentences of alt text.</li><li>File &gt; Print to preview. Fix and save if something is cut off.</li><li>File &gt; Save a Copy or Save As → Browse → <strong>PDF</strong> → Save. If you see Options, leave <strong>Document structure tags for accessibility</strong> selected. Do not add a password on a shared computer.</li><li>Print only if staff agree. Keep both the Word file and the PDF.</li></ol>\n<p>### Self-check / model answer</p>\n<p>&lt;details&gt; &lt;summary&gt;Show the model answer&lt;/summary&gt;</p>\n<ul><li>One finished page (letter <strong>or</strong> notice), saved under a clear name.</li><li>The title in the body uses a heading style.</li><li>A short list is formatted as bullets or numbers.</li><li>Canadian spellings are kept; leftover <code>[placeholders]</code> are gone.</li><li>A PDF export exists beside the Word file.</li><li>No SIN, password, or other private number appears.</li><li>If a header was added, the important title is still in the body.</li><li>The page is clearly sample practice, not a real booking or event.</li></ul>\n<p>&lt;/details&gt;</p>"
+              "html": "<h3>What to build</h3>\n<ol><li>Open <strong>either</strong> <code>Word-Basics-Letter-Starter-Sample-Only.docx</code> <strong>or</strong> <code>Word-Basics-Notice-Template-Sample-Only.docx</code>.</li><li>File &gt; Save As (or Save a Copy) with a name such as <code>yourname-hall-letter-practice.docx</code> or <code>yourname-centre-notice-practice.docx</code>.</li><li>Apply <strong>Heading 1</strong> (or Title) to the real title in the body. On the notice, that is “Saturday market at the community centre.” On the letter, add a short title such as “Hall booking question” if you need one.</li><li>Replace placeholders such as <code>[Your name]</code> with practice words. Do not use real private numbers.</li><li>Format a short list (Home &gt; Bullets or Numbering). The notice already has a “Bring” list; the letter can turn two questions into a numbered list.</li><li>Review &gt; Language &gt; Set Proofing Language and look for a Canadian English option if it appears. Read suggestions. Keep *centre*, *colour*, *cheque*, and *practise* (verb) / *practice* (noun).</li><li>Optional extras from earlier lessons: Normal margins; a short header that repeats a label while the real title stays in the body; a tiny table with Header row; a picture with one or two sentences of alt text.</li><li>File &gt; Print to preview. Fix and save if something is cut off.</li><li>File &gt; Save a Copy or Save As → Browse → <strong>PDF</strong> → Save. If you see Options, leave <strong>Document structure tags for accessibility</strong> selected. Do not add a password on a shared computer.</li><li>Print only if staff agree. Keep both the Word file and the PDF.</li></ol>\n<h3>Self-check / model answer</h3>\n<p>&lt;details&gt; &lt;summary&gt;Show the model answer&lt;/summary&gt;</p>\n<ul><li>One finished page (letter <strong>or</strong> notice), saved under a clear name.</li><li>The title in the body uses a heading style.</li><li>A short list is formatted as bullets or numbers.</li><li>Canadian spellings are kept; leftover <code>[placeholders]</code> are gone.</li><li>A PDF export exists beside the Word file.</li><li>No SIN, password, or other private number appears.</li><li>If a header was added, the important title is still in the body.</li><li>The page is clearly sample practice, not a real booking or event.</li></ul>\n<p>&lt;/details&gt;</p>"
             }
           ]
         }
       ],
       "sources": [
         {
-          "label": "Microsoft Support, *Word for new users*",
+          "label": "Microsoft Support, “Word for new users”",
           "url": "https://support.microsoft.com/en-us/word/word-for-new-users"
         },
         {

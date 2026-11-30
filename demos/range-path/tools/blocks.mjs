@@ -13,26 +13,112 @@ export function esc(value) {
     .replace(/"/g, "&quot;");
 }
 
+/**
+ * Escape plain text, then turn leftover author Markdown into HTML:
+ * `code` -> <code>, **bold** -> <strong>, *Title* -> <em>.
+ * Used for every plain-text field (questions, choices, labels, cheat sheets)
+ * so stray Markdown marks never show to learners.
+ */
+export function md(value) {
+  return esc(value)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[\s(“"'—–-])\*([^*\s][^*]*?)\*(?=[\s).,;:!?”"'—–-]|$)/g, "$1<em>$2</em>");
+}
+
+/** Same clean-up for HTML fields: only touches text between tags, never inside <code>. */
+export function mdHtml(html) {
+  if (!html) return "";
+  let inCode = 0;
+  return String(html).split(/(<[^>]+>)/).map((part) => {
+    if (part.startsWith("<")) {
+      if (/^<code\b/i.test(part)) inCode += 1;
+      if (/^<\/code>/i.test(part)) inCode = Math.max(0, inCode - 1);
+      return part;
+    }
+    if (inCode) return part;
+    return part
+      .replace(/`([^`]+)`/g, "<code>$1</code>")
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/(^|[\s(“"'—–-])\*([^*\s][^*]*?)\*(?=[\s).,;:!?”"'—–-]|$)/g, "$1<em>$2</em>");
+  }).join("");
+}
+
 function prose(block) {
-  return `<div class="block" data-block="prose">${block.html || ""}</div>`;
+  return `<div class="block" data-block="prose">${mdHtml(block.html || "")}</div>`;
+}
+
+function figure(block) {
+  const crops = block.crops || [];
+  // On a phone each numbered part also gets its own close-up drawing, stacked with its step, so nothing needs sideways scrolling.
+  const steps = (block.steps || []).map((step, i) => "<li>" + (crops[i] ? `<img class="figure-crop" src="../../../${esc(crops[i])}" alt="" loading="lazy" decoding="async">` : "") + `<span>${md(String(step).replace(/^\d+\.\s*/, ""))}</span></li>`).join("");
+  const src = "../../../" + block.src;
+  return `<figure class="block block-figure block-illustration" data-block="figure" id="fig-${esc(block.id || "")}">
+  <div class="figure-scroll"><img src="${esc(src)}" alt="${esc(block.alt || "")}" loading="lazy" decoding="async"></div>
+  <figcaption><p class="figure-label">${esc(block.label || "Drawn to match Excel for Microsoft 365.")}</p><p class="caption">${md(block.caption || "")}</p>${steps ? `<ol class="callouts">${steps}</ol>` : ""}<p class="meta"><a class="zoom-link" href="${esc(src)}" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>`;
+}
+
+function tryIt(block, ctx) {
+  const id = block.id;
+  const fields = (block.answers || []).map((answer, index) => {
+    const fid = "f-" + answer.id;
+    return `<p class="tryit-field"><label for="${esc(fid)}">${md(answer.label)}</label>
+    <input id="${esc(fid)}" type="text" inputmode="${answer.numeric ? "decimal" : "text"}" autocomplete="off" data-tryit-input data-qid="${esc(answer.id)}" data-hash="${esc(answer.hash)}" data-numeric="${answer.numeric ? "1" : "0"}" data-tol="${answer.tolerance || 0}">
+    <span class="tryit-mark" data-tryit-mark="${esc(answer.id)}" role="status"></span></p>`;
+  }).join("");
+  if (block.extra) return extraPractice(block, ctx, fields);
+  return `<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="${esc(id)}" id="${esc(id)}">
+  <h2>${md(block.title || "Try it")}</h2>
+  ${readAloudButton()}
+  <div class="block-body">${mdHtml(block.instructions || "")}</div>
+  <form class="tryit-form" data-tryit="${esc(id)}" data-course="${esc(ctx.slug || "")}" novalidate>
+    <fieldset><legend>Your answers</legend>${fields}</fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="${esc(id)}">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="${esc(id)}">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>`;
+}
+
+function extraPractice(block, ctx, fields) {
+  const id = block.id;
+  const kb = (n) => (n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
+  const files = (block.files || []).map((f) => `<li${f.solved ? ` data-extra-solved="${esc(id)}" hidden` : ""}><a class="btn${f.solved ? "" : " btn-secondary"}" href="${esc(f.href)}" download="${esc(f.downloadName || f.name)}">${esc(f.label)}</a> <span class="meta">${esc(f.kind || "File")} · ${kb(f.bytes || 0)}</span></li>`).join("");
+  return `<section class="block block-tryit block-extra${block.project ? " block-project" : ""}" data-block="extra-practice" data-block-id="${esc(id)}" id="${esc(id)}">
+  <h2>${md(block.title || "Practice more")}</h2>
+  <p class="meta">About ${esc(block.minutes || 10)} minutes. ${block.project ? "A longer project." : "Harder than the Try it."} Extra practice: it does not change your certificate.</p>
+  ${readAloudButton()}
+  <div class="block-body">${mdHtml(block.instructions || "")}</div>
+  ${files ? `<ul class="file-list">${files}</ul>` : ""}
+  <form class="tryit-form" data-tryit="${esc(id)}" data-extra="1" data-course="${esc(ctx.slug || "")}" novalidate>
+    <fieldset><legend>Your answers</legend>${fields}</fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="${esc(id)}">Not finished yet.</p>
+  <p class="meta">The answer file shows here when every answer is right. It is not locked. Try the task first.</p>
+</section>`;
 }
 
 function example(block) {
   const steps = (block.steps || [])
-    .map((step) => "<li>" + esc(step) + "</li>")
+    .map((step) => "<li>" + md(step) + "</li>")
     .join("");
   return `<aside class="block block-example" data-block="example">
   <h3>${esc(block.title || "Worked example")}</h3>
   <p class="block-label">Problem</p>
-  <p>${esc(block.problem || "")}</p>
+  <p>${md(block.problem || "")}</p>
   <p class="block-label">Steps</p>
   <ol>${steps}</ol>
   <p class="block-label">Result</p>
-  <p class="result-line">${esc(block.result || "")}</p>
+  <p class="result-line">${md(block.result || "")}</p>
 </aside>`;
 }
 
 function assignment(block, ctx) {
+  if (block.kind === "tryIt") return tryIt(block, ctx);
   const id = block.id || "lesson-" + (ctx.lessonNumber || 1) + "-task";
   const tasks = (block.tasks || []).map((task) => "<li>" + esc(task) + "</li>").join("");
   const body = (block.instructions || block.html || "") + (tasks ? "<ol>" + tasks + "</ol>" : "");
@@ -40,21 +126,24 @@ function assignment(block, ctx) {
   return `<section class="block block-assignment" data-block="assignment" data-block-id="${esc(id)}" id="${esc(id)}">
   <h2>${esc(block.title || "Assignment")}</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
-  <div class="block-body">${body}</div>
+  ${readAloudButton()}
+  <div class="block-body">${mdHtml(body)}</div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="${esc(id)}">I tried this</button></p>
   <p class="block-status" data-assignment-status="${esc(id)}">Not marked done yet.</p>
   ${check({ title: "Show a sample answer", body: answer, prompt: "The sample answer stays closed until you open it." })}
 </section>`;
 }
 
-function check(block) {
+function check(block, ctx) {
   if (block.choices && block.choices.length) {
     const choices = block.choices
-      .map((choice) => `<label class="option"><input type="radio" name="${esc(block.id || "check")}" value="${esc(choice.id)}"> <span>${esc(choice.text)}</span></label>`)
+      .map((choice) => `<label class="option"><input type="radio" name="${esc(block.id || "check")}" value="${esc(choice.id)}"> <span>${md(choice.text)}</span></label>`)
       .join("");
-    const key = JSON.stringify({ answer: block.answer || "", explain: block.explain || "" });
+    const key = block.answerHash
+      ? JSON.stringify({ hash: block.answerHash, sealed: block.sealed || "", course: block.course || (ctx && ctx.slug) || "", qid: block.id || "" })
+      : JSON.stringify({ answer: block.answer || "", explain: block.explain || "" });
     return `<form class="block block-instant" data-block="check" data-check="${esc(block.id || "")}" id="${esc(block.id || "")}">
-  <fieldset class="q"><legend>${esc(block.prompt || "")}</legend>${choices}</fieldset>
+  <fieldset class="q"><legend>${md(block.prompt || "")}</legend>${choices}</fieldset>
   <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
   <p class="feedback" role="status" hidden></p>
   <script type="application/json" class="check-key">${key}</script>
@@ -62,10 +151,10 @@ function check(block) {
   }
   const body = block.body || block.html || "";
   return `<aside class="block block-check" data-block="check">
-  <p class="block-prompt">${esc(block.prompt || "Try it first.")}</p>
+  <p class="block-prompt">${md(block.prompt || "Try it first.")}</p>
   <details>
     <summary>${esc(block.title || "Show the check")}</summary>
-    <div class="block-body">${body}</div>
+    <div class="block-body">${mdHtml(body)}</div>
   </details>
 </aside>`;
 }
@@ -353,7 +442,7 @@ function sheetTable(rows) {
         .map((cell, c) => {
           if (r === 0 || c === 0) return `<th>${esc(cell)}</th>`;
           const ref = String.fromCharCode(64 + c) + r;
-          return `<td data-cell="${ref}"><button type="button" data-hotspot="${ref}" aria-label="Cell ${ref}"><span data-cell-value>${esc(cell)}</span></button></td>`;
+          return `<td data-cell="${ref}"><button type="button" data-hotspot="${ref}"><span class="visually-hidden">Cell ${ref}: </span><span data-cell-value>${esc(cell)}</span></button></td>`;
         })
         .join("");
       return `<tr>${cells}</tr>`;
@@ -557,12 +646,14 @@ function simulation(block) {
   return `<section class="block block-sim" data-block="simulation" data-sim="${esc(block.id || "")}" id="${esc(block.id || "")}">
   <h3>${esc(block.title || "Practice screen")}</h3>
   <p class="caption">${esc(caption)}</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-${esc(block.id || "sim")}">Skip the practice screen</a></p>
   ${stage}
   <p data-sim-prompt></p>
   <p class="feedback" data-sim-feedback role="status"></p>
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">${JSON.stringify(config)}</script>
-</section>`;
+</section>
+<span id="after-${esc(block.id || "sim")}" class="sim-after" tabindex="-1"></span>`;
 }
 
 function order(block) {
@@ -598,15 +689,15 @@ function workedExample(block) {
   const steps = block.steps || [];
   const result = block.result || "";
   if (problem || steps.length || result) {
-    const items = steps.map((step) => "<li>" + step + "</li>").join("");
+    const items = steps.map((step) => "<li>" + mdHtml(step) + "</li>").join("");
     return `<aside class="block block-example" data-block="workedExample"><h3>${esc(block.title || "Worked example")}</h3>
-      ${problem ? `<p class="block-label">Problem</p><div class="block-body"><p>${problem}</p></div>` : ""}
+      ${problem ? `<p class="block-label">Problem</p><div class="block-body"><p>${mdHtml(problem)}</p></div>` : ""}
       ${items ? `<p class="block-label">Steps</p><ol>${items}</ol>` : ""}
-      ${result ? `<p class="block-label">Result</p><div class="block-body"><p class="result-line">${result}</p></div>` : ""}
+      ${result ? `<p class="block-label">Result</p><div class="block-body"><p class="result-line">${mdHtml(result)}</p></div>` : ""}
     </aside>`;
   }
   if (block.html) {
-    return `<aside class="block block-example" data-block="workedExample"><h3>${esc(block.title || "Worked example")}</h3><div class="block-body">${block.html}</div></aside>`;
+    return `<aside class="block block-example" data-block="workedExample"><h3>${esc(block.title || "Worked example")}</h3><div class="block-body">${mdHtml(block.html)}</div></aside>`;
   }
   return example(block);
 }
@@ -616,7 +707,7 @@ function download(block) {
 }
 
 function cheatSheet(block) {
-  const items = (block.items || []).map((item) => "<li>" + esc(item) + "</li>").join("");
+  const items = (block.items || []).map((item) => "<li>" + md(item) + "</li>").join("");
   return `<aside class="cheat-sheet block" data-block="cheatSheet" id="${esc(block.id || "cheat-sheet")}"><h2>${esc(block.title || "Take-home steps")}</h2><ul>${items}</ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>`;
 }
 
@@ -626,6 +717,8 @@ function readAloudButton() {
 
 export const renderers = {
   prose,
+  figure,
+  tryIt,
   example,
   workedExample,
   assignment,

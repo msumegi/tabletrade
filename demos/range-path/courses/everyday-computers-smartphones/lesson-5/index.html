@@ -64,6 +64,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="phones-android-wifi" id="phones-android-wifi">
   <h3>Find a Wi-Fi network in Settings (practice phone)</h3>
   <p class="caption">Practice screen — not the real phone.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-phones-android-wifi">Skip the practice screen</a></p>
   <div class="practice-window">
       <div class="pw-bar"><strong>phone</strong></div>
       <div class="pw-ribbon" role="toolbar" data-sim-menu><button type="button" class="btn btn-secondary" data-hotspot="network">Network &amp; internet</button><button type="button" class="btn btn-secondary" data-hotspot="internet">Internet</button><button type="button" class="btn btn-secondary" data-hotspot="lockednet">TownLibrary (lock)</button></div>
@@ -77,6 +78,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"phones-android-wifi","kind":"phone","steps":[{"id":"s1","prompt":"Open Settings, then tap Network & internet.","pass":"Network & internet opens.","fail":"Look for Network & internet in the Settings list.","correct":["network"]},{"id":"s2","prompt":"Tap Internet.","pass":"A list of nearby networks appears.","fail":"Internet sits under Network & internet on many Android phones.","correct":["internet"]},{"id":"s3","prompt":"Tap the network that shows a lock icon. Stop there — do not type a real password on this practice screen.","pass":"Google says a lock icon means the network requires a password. On a real phone you would type it only in the real prompt.","fail":"Choose the row that shows a lock beside the name.","correct":["lockednet"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-phones-android-wifi" class="sim-after" tabindex="-1"></span>
 <div class="block" data-block="prose"></div>
   <p class="actions">
     
@@ -186,6 +188,7 @@
 <section class="block block-assignment" data-block="assignment" data-block-id="self-check-5" id="self-check-5">
   <h2>Self-check</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block-body"><ol><li>What does a lock icon mean on an Android Wi-Fi list?</li><li>What should you do before you join a public network whose name you are not sure of?</li><li>Name one task Get Cyber Safe says not to do on public Wi-Fi.</li></ol></div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="self-check-5">I tried this</button></p>
   <p class="block-status" data-assignment-status="self-check-5">Not marked done yet.</p>
@@ -198,12 +201,13 @@
 </aside>
 </section>
 
+
 <h2>Official sources</h2>
 <p>These links open official sites in a new tab.</p>
 <ul class="sources">
-<li><a href="https://support.google.com/android/answer/9075847?hl=en" target="_blank" rel="noopener noreferrer">Google Android Help, *Connect to Wi-Fi networks on your Android device* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows" target="_blank" rel="noopener noreferrer">Microsoft Support, *Connect to a Wi-Fi network in Windows* <span>(opens in a new tab)</span></a></li>
-<li><a href="https://www.getcybersafe.gc.ca/en/secure-your-connections/public-wi-fi" target="_blank" rel="noopener noreferrer">Get Cyber Safe, *Public Wi-Fi* <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.google.com/android/answer/9075847?hl=en" target="_blank" rel="noopener noreferrer">Google Android Help, <em>Connect to Wi-Fi networks on your Android device</em> <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/connect-to-a-wi-fi-network-in-windows" target="_blank" rel="noopener noreferrer">Microsoft Support, <em>Connect to a Wi-Fi network in Windows</em> <span>(opens in a new tab)</span></a></li>
+<li><a href="https://www.getcybersafe.gc.ca/en/secure-your-connections/public-wi-fi" target="_blank" rel="noopener noreferrer">Get Cyber Safe, “Public Wi-Fi” <span>(opens in a new tab)</span></a></li>
 </ul>
 <div class="actions">
   <a class="btn" href="quiz/">Take the quiz</a>

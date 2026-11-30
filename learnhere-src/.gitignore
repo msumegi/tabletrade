@@ -1,0 +1,4 @@
+__pycache__/
+# Course source holds the quiz/exam answers and the worked-answer workbooks. It lives in the
+# private folder (<private>/<slug>/content/), never in this repo, because GitHub Pages serves the repo root.
+content/

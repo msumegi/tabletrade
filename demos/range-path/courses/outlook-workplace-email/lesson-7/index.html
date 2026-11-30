@@ -99,6 +99,7 @@
 <section class="block block-sim" data-block="simulation" data-sim="outlook-new-appointment" id="outlook-new-appointment">
   <h3>Create a practice appointment (practice screen)</h3>
   <p class="caption">Practice screen — not the real Outlook.</p>
+  <p class="sim-skip"><a class="zoom-link" href="#after-outlook-new-appointment">Skip the practice screen</a></p>
   <div class="practice-window" data-app="outlook">
       <div class="pw-bar"><strong data-app-title>Outlook</strong> <span data-doc-name></span></div>
       <div class="pw-ribbon" role="toolbar"><button type="button" class="btn btn-secondary" data-hotspot="newappt">New Appointment</button><button type="button" class="btn btn-secondary" data-hotspot="newmtg">New Meeting</button><button type="button" class="btn btn-secondary" data-hotspot="title">Title</button><button type="button" class="btn btn-secondary" data-hotspot="reminder">Reminder</button><button type="button" class="btn btn-secondary" data-hotspot="save">Save</button></div>
@@ -110,6 +111,7 @@
   <p class="actions"><button type="button" class="btn btn-secondary" data-sim-show>Show me where</button></p>
   <script type="application/json" class="sim-key">{"id":"outlook-new-appointment","kind":"outlook","steps":[{"id":"s1","prompt":"You are in Calendar. Choose New Appointment — not New Meeting.","pass":"An appointment is time on your own calendar. Microsoft also lists Ctrl+Shift+A.","fail":"New Appointment is for time that does not invite other people.","correct":["newappt"]},{"id":"s2","prompt":"Select the title box and name the time clearly (for example, Review Saturday market notes).","pass":"A clear title is easier to find later than the word Busy.","fail":"The title sits near the top of the appointment form.","correct":["title"]},{"id":"s3","prompt":"Open the Reminder list and choose a time, such as 15 minutes before.","pass":"Microsoft says you can also choose None to turn a reminder off.","fail":"Reminder is a list on the appointment form.","correct":["reminder"]},{"id":"s4","prompt":"Save the appointment (you are not sending an invite).","pass":"The practice time should now appear on the calendar grid.","fail":"Look for a save control — an appointment does not need Send.","correct":["save"]}],"values":{},"start":"A1"}</script>
 </section>
+<span id="after-outlook-new-appointment" class="sim-after" tabindex="-1"></span>
 <section class="block" data-block="order" data-order="outlook-appointment-meeting-order" id="outlook-appointment-meeting-order">
   <h3>A coworker needs to join a short briefing, and you also want a private half hour to review your notes. Put the work in a sensible order.</h3>
   <ol data-order-list><li class="order-row" data-order-item="a"><span>Decide which block of time is only for you, and which block needs another person</span> <button type="button" class="btn btn-secondary" data-move="up">Move up</button> <button type="button" class="btn btn-secondary" data-move="down">Move down</button></li><li class="order-row" data-order-item="b"><span>Create an appointment (New Appointment) for your private review time</span> <button type="button" class="btn btn-secondary" data-move="up">Move up</button> <button type="button" class="btn btn-secondary" data-move="down">Move down</button></li><li class="order-row" data-order-item="c"><span>Create a meeting (New Meeting), invite the other person, and send the request</span> <button type="button" class="btn btn-secondary" data-move="up">Move up</button> <button type="button" class="btn btn-secondary" data-move="down">Move down</button></li><li class="order-row" data-order-item="d"><span>Watch your Inbox later for replies to the meeting request</span> <button type="button" class="btn btn-secondary" data-move="up">Move up</button> <button type="button" class="btn btn-secondary" data-move="down">Move down</button></li></ol>
@@ -192,6 +194,7 @@
 <section class="block block-assignment" data-block="assignment" data-block-id="self-check-7" id="self-check-7">
   <h2>Self-check</h2>
   <p class="block-prompt">Try this before you open the sample answer.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block-body"><p>When is a block of time an appointment, and when is it a meeting? Where do meeting replies arrive?</p></div>
   <p class="actions"><button type="button" class="btn" data-assignment-done="self-check-7">I tried this</button></p>
   <p class="block-status" data-assignment-status="self-check-7">Not marked done yet.</p>
@@ -203,6 +206,7 @@
   </details>
 </aside>
 </section>
+
 
 
 <div class="actions">

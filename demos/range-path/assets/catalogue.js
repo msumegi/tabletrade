@@ -16,7 +16,8 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": null,
+        "statedHours": 8.2,
+        "hoursLabel": "About 8.2 hours in total: 10 lessons of about 45 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
@@ -448,8 +449,7 @@ window.LEARNHERE = {
             "assignment": "phones-capstone",
             "quiz": true
           }
-        ],
-        "hoursLabel": "About 20–24 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice."
+        ]
       }
     },
     {
@@ -457,7 +457,7 @@ window.LEARNHERE = {
       "title": "Microsoft Excel Basics (Canada)",
       "shortTitle": "Excel basics",
       "navLabel": "Excel",
-      "lessons": 10,
+      "lessons": 14,
       "featured": true,
       "extra": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft Office Specialist certification, or tax, payroll, or financial advice.",
@@ -466,445 +466,682 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": null,
+        "statedHours": 18.8,
+        "hoursLabel": "About 18.8 hours in total: 14 lessons of about 68 minutes each, 3 longer projects (about 130 minutes), plus about 45 minutes for the final exam. That includes about 3 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
-            "title": "What a spreadsheet is for in everyday Canadian life",
+            "title": "Get to know Excel",
             "sections": [
               {
-                "id": "chapter-1-lists-you-already-keep",
-                "title": "Lists you already keep",
+                "id": "what-excel-is",
+                "title": "What Excel is for",
                 "optional": false
               },
               {
-                "id": "chapter-2-workbooks-sheets-and-cells",
-                "title": "Workbooks, sheets, and cells",
+                "id": "workbook-sheet-cell",
+                "title": "Workbook, sheet and cell",
                 "optional": false
               },
               {
-                "id": "chapter-3-what-this-course-will-teach-and-what-i",
-                "title": "What this course will teach — and what it will not",
+                "id": "window-parts",
+                "title": "The parts of the window",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-week-of-hall-hours-on-paper-v",
-                "title": "Worked example 1. A week of hall hours on paper vs in a sheet",
+                "id": "which-excel",
+                "title": "Which Excel you have, and where your files live",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-small-household-list-in-cad",
-                "title": "Worked example 2. A small household list in CAD",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a hall booking list",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Jump to a far cell and come back",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-1",
+            "assignment": "l1-tryit",
             "quiz": true
           },
           {
             "n": 2,
-            "title": "Open a workbook and move around the grid",
+            "title": "Enter, fix and save your data",
             "sections": [
               {
-                "id": "chapter-1-start-a-blank-workbook",
-                "title": "Start a blank workbook",
+                "id": "type-data",
+                "title": "Type text and numbers",
                 "optional": false
               },
               {
-                "id": "chapter-2-read-the-window-columns-rows-and-the-a",
-                "title": "Read the window: columns, rows, and the active cell",
+                "id": "dates",
+                "title": "Type dates the safe way",
                 "optional": false
               },
               {
-                "id": "chapter-3-move-from-cell-to-cell",
-                "title": "Move from cell to cell",
+                "id": "fix-and-autofill",
+                "title": "Fix mistakes and fill a series",
                 "optional": false
               },
               {
-                "id": "worked-example-1-find-one-note-on-the-hours-shee",
-                "title": "Worked example 1. Find one note on the Hours sheet",
+                "id": "save",
+                "title": "Save your work",
                 "optional": false
               },
               {
-                "id": "worked-example-2-start-blank-type-a-title-and-co",
-                "title": "Worked example 2. Start blank, type a title, and come back to A1",
+                "id": "text-or-number",
+                "title": "Is it a number or text?",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Start a volunteer sign-up list",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fill in a bonspiel schedule",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-2",
+            "assignment": "l2-tryit",
             "quiz": true
           },
           {
             "n": 3,
-            "title": "Enter text, numbers, and dates",
+            "title": "Change the layout of a sheet",
             "sections": [
               {
-                "id": "chapter-1-type-text-and-move-to-the-next-cell",
-                "title": "Type text and move to the next cell",
+                "id": "insert-delete",
+                "title": "Insert and delete rows and columns",
                 "optional": false
               },
               {
-                "id": "chapter-2-type-numbers-and-keep-units-in-the-hea",
-                "title": "Type numbers — and keep units in the header",
+                "id": "widths",
+                "title": "Make columns fit",
                 "optional": false
               },
               {
-                "id": "chapter-3-type-a-date-and-fix-a-mistake",
-                "title": "Type a date and fix a mistake",
+                "id": "hide-and-freeze",
+                "title": "Hide columns and freeze the top row",
                 "optional": false
               },
               {
-                "id": "worked-example-1-type-the-first-hours-row-on-the",
-                "title": "Worked example 1. Type the first Hours row on the Practice sheet",
+                "id": "plan-a-list",
+                "title": "Plan a list before you build it",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-sample-date-and-a-cad-amount",
-                "title": "Worked example 2. A sample date and a CAD amount",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Add an Email column to a member list",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Freeze the header on a long attendance list",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-3",
+            "assignment": "l3-tryit",
             "quiz": true
           },
           {
             "n": 4,
-            "title": "Format cells so a list is easy to read",
+            "title": "Write formulas that do the maths",
             "sections": [
               {
-                "id": "chapter-1-format-for-readers-not-for-decoration",
-                "title": "Format for readers — not for decoration",
+                "id": "equals",
+                "title": "Every formula starts with =",
                 "optional": false
               },
               {
-                "id": "chapter-2-borders-and-fill-colour",
-                "title": "Borders and fill colour",
+                "id": "cell-references",
+                "title": "Point at cells, not numbers",
                 "optional": false
               },
               {
-                "id": "chapter-3-number-formats-for-hours-and-canadian-",
-                "title": "Number formats for hours and Canadian dollars",
+                "id": "order",
+                "title": "Brackets and the order of maths",
                 "optional": false
               },
               {
-                "id": "worked-example-1-make-the-hours-list-easier-to-s",
-                "title": "Worked example 1. Make the Hours list easier to scan",
+                "id": "mistakes",
+                "title": "Common formula mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-show-household-amounts-as-money",
-                "title": "Worked example 2. Show household amounts as money",
+                "id": "check-and-tax",
+                "title": "Check your answer, and use the right tax rate",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Work out a fuel bill",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "worked-example-2",
+                "title": "Worked example 2. Profit from a bake sale",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-4",
+            "assignment": "l4-tryit",
             "quiz": true
           },
           {
             "n": 5,
-            "title": "Write a simple formula that starts with =",
+            "title": "Add up and compare with functions",
             "sections": [
               {
-                "id": "chapter-1-a-formula-always-starts-with",
-                "title": "A formula always starts with =",
+                "id": "what-a-function-is",
+                "title": "What a function is",
                 "optional": false
               },
               {
-                "id": "chapter-2-point-the-formula-at-other-cells",
-                "title": "Point the formula at other cells",
+                "id": "sum-and-autosum",
+                "title": "SUM and AutoSum",
                 "optional": false
               },
               {
-                "id": "chapter-3-multiply-and-divide-before-you-add-and",
-                "title": "Multiply and divide before you add and subtract",
+                "id": "average-count-min-max",
+                "title": "AVERAGE, COUNT, MIN and MAX",
                 "optional": false
               },
               {
-                "id": "worked-example-1-four-tiny-formulas-on-the-pract",
-                "title": "Worked example 1. Four tiny formulas on the Practice sheet",
+                "id": "mistakes",
+                "title": "Common function mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-add-three-days-then-test-5-2-3",
-                "title": "Worked example 2. Add three days, then test =5+2*3",
+                "id": "status-bar",
+                "title": "Quick answers from the status bar",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Total a grocery receipt with AutoSum",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "worked-example-2",
+                "title": "Worked example 2. How many bonspiel teams have paid?",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-5",
+            "assignment": "l5-tryit",
             "quiz": true
           },
           {
             "n": 6,
-            "title": "AutoSum, AVERAGE, and checking that the answer makes sense",
+            "title": "Copy formulas and lock a cell with $",
             "sections": [
               {
-                "id": "chapter-1-autosum-a-fast-way-to-add-a-column-or-",
-                "title": "AutoSum — a fast way to add a column or row",
+                "id": "fill-formulas",
+                "title": "Copy a formula down a column",
                 "optional": false
               },
               {
-                "id": "chapter-2-average-typical-value-of-a-group-of-nu",
-                "title": "AVERAGE — typical value of a group of numbers",
+                "id": "relative",
+                "title": "Why the formula changes as it moves",
                 "optional": false
               },
               {
-                "id": "chapter-3-check-that-the-answer-makes-sense",
-                "title": "Check that the answer makes sense",
+                "id": "absolute",
+                "title": "Lock a cell with dollar signs",
                 "optional": false
               },
               {
-                "id": "worked-example-1-total-the-sample-week",
-                "title": "Worked example 1. Total the sample week",
+                "id": "mistakes",
+                "title": "Common copy mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-average-the-sample-week-includi",
-                "title": "Worked example 2. Average the sample week — including days off",
+                "id": "input-cells",
+                "title": "Put fixed numbers where people can see them",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pay for arena staff",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "worked-example-2",
+                "title": "Worked example 2. Mileage claims with one rate cell",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-6",
+            "assignment": "l6-tryit",
             "quiz": true
           },
           {
             "n": 7,
-            "title": "Fill, copy, and when a cell reference should stay put",
+            "title": "Format cells so a sheet is easy to read",
             "sections": [
               {
-                "id": "chapter-1-fill-a-formula-into-the-cells-beside-i",
-                "title": "Fill a formula into the cells beside it",
+                "id": "why-format",
+                "title": "Format for the reader",
                 "optional": false
               },
               {
-                "id": "chapter-2-relative-references-move-with-the-form",
-                "title": "Relative references move with the formula",
+                "id": "number-formats",
+                "title": "Dollars, percentages and dates",
                 "optional": false
               },
               {
-                "id": "chapter-3-lock-a-cell-with-when-it-should-stay-p",
-                "title": "Lock a cell with $ when it should stay put",
+                "id": "borders-wrap-rules",
+                "title": "Borders, wrap text and highlight rules",
                 "optional": false
               },
               {
-                "id": "worked-example-1-double-each-amount-down-a-colum",
-                "title": "Worked example 1. Double each amount down a column",
+                "id": "look-not-value",
+                "title": "Formatting changes the look, not the number",
                 "optional": false
               },
               {
-                "id": "worked-example-2-multiply-by-one-sample-rate-tha",
-                "title": "Worked example 2. Multiply by one sample rate that must stay put",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Make a bake-sale price list clear",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fit a long note in one column",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-7",
+            "assignment": "l7-tryit",
             "quiz": true
           },
           {
             "n": 8,
-            "title": "Sort, filter, and a simple table",
+            "title": "Sort, filter and use tables",
             "sections": [
               {
-                "id": "chapter-1-sort-a-list-without-breaking-the-rows",
-                "title": "Sort a list without breaking the rows",
+                "id": "list-rules",
+                "title": "Set up a list Excel can work with",
                 "optional": false
               },
               {
-                "id": "chapter-2-filter-so-only-some-rows-show",
-                "title": "Filter so only some rows show",
+                "id": "sort",
+                "title": "Sort a list",
                 "optional": false
               },
               {
-                "id": "chapter-3-turn-the-list-into-a-simple-table",
-                "title": "Turn the list into a simple table",
+                "id": "filter",
+                "title": "Filter to show only some rows",
                 "optional": false
               },
               {
-                "id": "worked-example-1-sort-household-amounts-from-lar",
-                "title": "Worked example 1. Sort household amounts from largest to smallest",
+                "id": "tables",
+                "title": "Turn a list into an Excel table",
                 "optional": false
               },
               {
-                "id": "worked-example-2-filter-groceries-then-make-a-ta",
-                "title": "Worked example 2. Filter groceries, then make a table",
+                "id": "sort-safely",
+                "title": "Sort and filter without losing anything",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort bonspiel teams by skip name",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "worked-example-2",
+                "title": "Worked example 2. Show one store's receipts",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-8",
+            "assignment": "l8-tryit",
             "quiz": true
           },
           {
             "n": 9,
-            "title": "Make a basic chart",
+            "title": "Work with several sheets and workbooks",
             "sections": [
               {
-                "id": "chapter-1-choose-the-cells-and-a-simple-chart-ty",
-                "title": "Choose the cells — and a simple chart type",
+                "id": "manage-sheets",
+                "title": "Add, rename and move sheets",
                 "optional": false
               },
               {
-                "id": "chapter-2-insert-a-recommended-chart",
-                "title": "Insert a recommended chart",
+                "id": "refer-to-sheets",
+                "title": "Use a cell from another sheet",
                 "optional": false
               },
               {
-                "id": "chapter-3-another-official-path-quick-analysis",
-                "title": "Another official path: Quick Analysis",
+                "id": "grouping-and-workbooks",
+                "title": "Several sheets at once, and other workbooks",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-column-chart-of-the-sample-we",
-                "title": "Worked example 1. A column chart of the sample week",
+                "id": "mistakes",
+                "title": "Common multi-sheet mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-household-amounts-as-a-simple-p",
-                "title": "Worked example 2. Household amounts as a simple picture",
+                "id": "workbook-others-use",
+                "title": "Set up a workbook other people can use",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Set up three month sheets",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pull each month into a summary",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-9",
+            "assignment": "l9-tryit",
             "quiz": true
           },
           {
             "n": 10,
-            "title": "Save, print, and share without leaking private information",
+            "title": "Show numbers in a chart",
             "sections": [
               {
-                "id": "chapter-1-save-on-purpose-autorecovery-is-not-en",
-                "title": "Save on purpose — AutoRecovery is not enough",
+                "id": "pick-a-chart",
+                "title": "Pick the right kind of chart",
                 "optional": false
               },
               {
-                "id": "chapter-2-preview-print-or-export-a-pdf",
-                "title": "Preview, print, or export a PDF",
+                "id": "make-a-chart",
+                "title": "Make a chart in four steps",
                 "optional": false
               },
               {
-                "id": "chapter-3-share-less-than-you-think-you-need-to",
-                "title": "Share less than you think you need to",
+                "id": "label-a-chart",
+                "title": "Add titles and labels",
                 "optional": false
               },
               {
-                "id": "worked-example-1-save-then-preview-the-hours-she",
-                "title": "Worked example 1. Save, then preview the Hours sheet",
+                "id": "mistakes",
+                "title": "Common chart mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-export-a-pdf-and-check-it-for-e",
-                "title": "Worked example 2. Export a PDF and check it for extra details",
+                "id": "honest-charts",
+                "title": "Make a chart that tells the truth",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Calendars sold by each 4-H member",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "worked-example-2",
+                "title": "Worked example 2. Diesel price over six weeks",
+                "optional": false
               },
               {
-                "id": "capstone",
-                "title": "Capstone",
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Let Excel decide and round with IF, ROUND, COUNTIF and SUMIF",
+            "sections": [
+              {
+                "id": "if",
+                "title": "IF: one answer or another",
+                "optional": false
+              },
+              {
+                "id": "round",
+                "title": "ROUND: real rounding for money",
+                "optional": false
+              },
+              {
+                "id": "countif-sumif",
+                "title": "COUNTIF and SUMIF: count and add with a rule",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common IF and COUNTIF mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "plan-a-rule",
+                "title": "Plan the rule before you type it",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Round the GST on a receipt",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Bake sale totals by table",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Build a simple form and template",
+            "sections": [
+              {
+                "id": "form-design",
+                "title": "Design a form people can fill in",
+                "optional": false
+              },
+              {
+                "id": "validation",
+                "title": "Drop-down lists and number rules",
+                "optional": false
+              },
+              {
+                "id": "protect-and-template",
+                "title": "Protect the form and save it as a template",
+                "optional": false
+              },
+              {
+                "id": "test-the-form",
+                "title": "Test your form like a stranger would",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A payment method drop-down",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Lock the invoice and keep a clean copy",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Print, save as PDF and share safely",
+            "sections": [
+              {
+                "id": "preview",
+                "title": "Preview before you print",
+                "optional": false
+              },
+              {
+                "id": "page-setup",
+                "title": "Page setup for long lists",
+                "optional": false
+              },
+              {
+                "id": "pdf-and-share",
+                "title": "Save a PDF and check before you share",
+                "optional": false
+              },
+              {
+                "id": "share-privately",
+                "title": "Protect people's privacy when you share",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Print a long volunteer list with headers on every page",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Find what is hidden before you share",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
             "assignment": "excel-capstone",
             "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Next steps: loan payments and lookups",
+            "sections": [
+              {
+                "id": "pmt",
+                "title": "Work out a loan payment with PMT",
+                "optional": false
+              },
+              {
+                "id": "total-cost",
+                "title": "See what a loan really costs",
+                "optional": false
+              },
+              {
+                "id": "xlookup",
+                "title": "Look up a price with XLOOKUP",
+                "optional": false
+              },
+              {
+                "id": "vlookup",
+                "title": "VLOOKUP for older Excel",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "before-you-sign",
+                "title": "Use PMT wisely before you sign a loan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Compare a 4-year and a 5-year truck loan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Price a hall booking from the list",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: the whole course",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
           }
-        ],
-        "hoursLabel": "About 20–24 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice."
+        ]
       }
     },
     {
@@ -921,7 +1158,8 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": null,
+        "statedHours": 8.3,
+        "hoursLabel": "About 8.3 hours in total: 10 lessons of about 45 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
@@ -1202,7 +1440,7 @@ window.LEARNHERE = {
               },
               {
                 "id": "worked-example-1-a-notice-that-uses-centre-and-c",
-                "title": "Worked example 1. A notice that uses *centre* and *colour*",
+                "title": "Worked example 1. A notice that uses “centre” and “colour”",
                 "optional": false
               },
               {
@@ -1358,8 +1596,7 @@ window.LEARNHERE = {
             "assignment": "word-capstone",
             "quiz": true
           }
-        ],
-        "hoursLabel": "About 20–24 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice."
+        ]
       }
     },
     {
@@ -1376,7 +1613,8 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": null,
+        "statedHours": 8,
+        "hoursLabel": "About 8 hours in total: 10 lessons of about 43 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
@@ -1813,8 +2051,7 @@ window.LEARNHERE = {
             "assignment": "jobsearch-capstone",
             "quiz": true
           }
-        ],
-        "hoursLabel": "About 20–24 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice."
+        ]
       }
     },
     {
@@ -1831,7 +2068,8 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": null,
+        "statedHours": 7.1,
+        "hoursLabel": "About 7.1 hours in total: 8 lessons of about 48 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
@@ -2182,8 +2420,7 @@ window.LEARNHERE = {
             "assignment": "outlook-capstone",
             "quiz": true
           }
-        ],
-        "hoursLabel": "About 16 hours (estimate, including practice and the exam). Each lesson’s reading time is shorter; the rest is practice."
+        ]
       }
     },
     {

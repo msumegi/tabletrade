@@ -1,3 +1,75 @@
+/* LearnHere answer codes. Answers ship as short SHA-256 codes, not plain text.
+   This is a demo safeguard only: real grading belongs on a server. */
+(function () {
+  "use strict";
+  var K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  function utf8(str) { return Array.prototype.slice.call(new TextEncoder().encode(str)); }
+  function sha256(bytes) {
+    var H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    var l = bytes.length, msg = bytes.slice();
+    msg.push(0x80);
+    while (msg.length % 64 !== 56) msg.push(0);
+    var bits = l * 8;
+    for (var s = 7; s >= 0; s--) msg.push(s >= 4 ? 0 : (bits >>> (s * 8)) & 0xff);
+    var w = new Array(64);
+    for (var o = 0; o < msg.length; o += 64) {
+      for (var i = 0; i < 16; i++) w[i] = (msg[o + i * 4] << 24) | (msg[o + i * 4 + 1] << 16) | (msg[o + i * 4 + 2] << 8) | msg[o + i * 4 + 3];
+      for (i = 16; i < 64; i++) {
+        var a0 = w[i - 15], a1 = w[i - 2];
+        var s0 = ((a0 >>> 7) | (a0 << 25)) ^ ((a0 >>> 18) | (a0 << 14)) ^ (a0 >>> 3);
+        var s1 = ((a1 >>> 17) | (a1 << 15)) ^ ((a1 >>> 19) | (a1 << 13)) ^ (a1 >>> 10);
+        w[i] = (w[i - 16] + s0 + w[i - 7] + s1) | 0;
+      }
+      var a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+      for (i = 0; i < 64; i++) {
+        var S1 = ((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7));
+        var t1 = (h + S1 + ((e & f) ^ (~e & g)) + K[i] + w[i]) | 0;
+        var S0 = ((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10));
+        var t2 = (S0 + ((a & b) ^ (a & c) ^ (b & c))) | 0;
+        h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      H[0] = (H[0] + a) | 0; H[1] = (H[1] + b) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0;
+      H[4] = (H[4] + e) | 0; H[5] = (H[5] + f) | 0; H[6] = (H[6] + g) | 0; H[7] = (H[7] + h) | 0;
+    }
+    var out = [];
+    H.forEach(function (v) { out.push((v >>> 24) & 0xff, (v >>> 16) & 0xff, (v >>> 8) & 0xff, v & 0xff); });
+    return out;
+  }
+  function hex(bytes) { return bytes.map(function (b) { return (b < 16 ? "0" : "") + b.toString(16); }).join(""); }
+  function key(slug, qid, value) { return hex(sha256(utf8(slug + "|" + qid + "|" + value))); }
+  function code(slug, qid, value) { return key(slug, qid, value).slice(0, 24); }
+  function normChoice(v) { return String(v || "").trim().toUpperCase(); }
+  function normText(v) {
+    var s = String(v || "").trim().toLowerCase().replace(/[\s$,]/g, "").replace(/^ca(?=[-.\d])/, "");
+    if (s !== "" && !isNaN(Number(s))) return (Math.round(Number(s) * 100 + (Number(s) >= 0 ? 1e-9 : -1e-9)) / 100).toFixed(2);
+    return s;
+  }
+  function matchesChoice(slug, qid, value, hash) { return code(slug, qid, normChoice(value)) === hash; }
+  function matchesText(slug, qid, value, hash, tol) {
+    var n = normText(value);
+    if (code(slug, qid, n) === hash) return true;
+    var t = Number(tol || 0);
+    if (!t || isNaN(Number(n))) return false;
+    var base = Math.round(Number(n) * 100);
+    var steps = Math.round(t * 100);
+    for (var k = -steps; k <= steps; k++) {
+      if (code(slug, qid, ((base + k) / 100).toFixed(2)) === hash) return true;
+    }
+    return false;
+  }
+  function unseal(sealedHex, slug, qid, answer) {
+    if (!sealedHex) return "";
+    var k = key(slug, qid, normChoice(answer) + "|explain");
+    var data = [];
+    for (var i = 0; i < sealedHex.length; i += 2) data.push(parseInt(sealedHex.substr(i, 2), 16));
+    var stream = [];
+    for (var n = 0; stream.length < data.length; n++) stream = stream.concat(sha256(utf8(k + ":" + n)));
+    var out = new Uint8Array(data.map(function (b, j) { return b ^ stream[j]; }));
+    try { return new TextDecoder("utf-8", { fatal: true }).decode(out); } catch (err) { return ""; }
+  }
+  window.LHAnswers = { code: code, normText: normText, matchesChoice: matchesChoice, matchesText: matchesText, unseal: unseal };
+})();
+
 /* Interactive lesson blocks. Progress goes through LearnHereData. */
 (function () {
   "use strict";
@@ -62,31 +134,127 @@
     });
   }
 
+  var LISTEN_LABEL = "Listen to this section";
+  var LISTEN_HELP = "Read-aloud isn't working in this browser. Try Chrome or Edge, or your phone's own reader: Select to Speak on Android or Speak Screen on iPhone.";
+
+  function listenStatus(button) {
+    var note = button.parentNode && button.parentNode.querySelector(".listen-status");
+    if (!note) {
+      note = document.createElement("span");
+      note.className = "listen-status meta";
+      note.setAttribute("role", "status");
+      button.insertAdjacentElement("afterend", note);
+    }
+    return note;
+  }
+
+  function sectionText(button) {
+    var section = button.closest("section");
+    if (!section) return "";
+    // Read everything a learner can see in the section, except buttons, form controls and scripts.
+    var copy = section.cloneNode(true);
+    copy.querySelectorAll("button, input, select, textarea, script, style, [hidden], .visually-hidden, svg, .tryit-mark, .listen-status").forEach(function (node) { node.remove(); });
+    copy.querySelectorAll("img[alt]").forEach(function (img) {
+      img.replaceWith(document.createTextNode(" Picture: " + img.getAttribute("alt") + ". "));
+    });
+    copy.querySelectorAll("p, li, h2, h3, h4, legend, label, figcaption, td, th, dt, dd, summary").forEach(function (node) {
+      node.appendChild(document.createTextNode(". "));
+    });
+    return copy.textContent.replace(/\s+/g, " ").replace(/(\.\s*){2,}/g, ". ").trim();
+  }
+
   function setupListen() {
-    if (!window.speechSynthesis || typeof SpeechSynthesisUtterance !== "function") return;
-    document.querySelectorAll("[data-listen]").forEach(function (button) {
+    var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-listen]"));
+    if (!buttons.length) return;
+    var synth = window.speechSynthesis;
+    if (!synth || typeof SpeechSynthesisUtterance !== "function") {
+      // No speech at all: say so where the button would be, instead of leaving a gap.
+      buttons.forEach(function (button) {
+        button.hidden = true;
+        listenStatus(button).textContent = "Read-aloud isn't available in this browser. Try Chrome or Edge, or your phone's own reader: Select to Speak on Android or Speak Screen on iPhone.";
+      });
+      return;
+    }
+    function voices() {
+      try { return synth.getVoices() || []; } catch (err) { return []; }
+    }
+    function waitForVoices(done) {
+      if (voices().length) return done(voices());
+      var finished = false;
+      function finish() {
+        if (finished) return;
+        finished = true;
+        done(voices());
+      }
+      try { synth.addEventListener("voiceschanged", finish, { once: true }); } catch (err) { /* old browsers */ }
+      setTimeout(finish, 1200);
+    }
+    var current = null; // the button that is reading now
+    function resetButton(button) {
+      button.textContent = LISTEN_LABEL;
+      button.setAttribute("aria-pressed", "false");
+      button.disabled = false;
+      if (current === button) current = null;
+    }
+    function fail(button) {
+      try { synth.cancel(); } catch (err) { /* ignore */ }
+      resetButton(button);
+      listenStatus(button).textContent = LISTEN_HELP;
+    }
+    buttons.forEach(function (button) {
       button.hidden = false;
+      button.textContent = LISTEN_LABEL;
+      button.setAttribute("aria-pressed", "false");
       button.addEventListener("click", function () {
-        if (window.speechSynthesis.speaking) {
-          window.speechSynthesis.cancel();
-          button.textContent = "Listen to this section";
+        if (current === button) {
+          // "Stop" is only ever shown while the browser has really started speaking.
+          try { synth.cancel(); } catch (err) { /* ignore */ }
+          resetButton(button);
+          listenStatus(button).textContent = "Stopped.";
           return;
         }
-        var section = button.closest("section");
-        var bits = [];
-        if (section) {
-          var heading = section.querySelector("h2");
-          if (heading) bits.push(heading.textContent);
-          section.querySelectorAll("[data-block='prose'], .block-example, .caption, figcaption").forEach(function (node) {
-            bits.push(node.innerText);
-          });
-        }
-        var text = bits.join(" ");
-        var utter = new SpeechSynthesisUtterance(text);
-        utter.lang = "en-CA";
-        button.textContent = "Stop";
-        utter.onend = function () { button.textContent = "Listen to this section"; };
-        window.speechSynthesis.speak(utter);
+        if (current) { try { synth.cancel(); } catch (err) { /* ignore */ } resetButton(current); }
+        var note = listenStatus(button);
+        note.textContent = "Starting read-aloud…";
+        button.disabled = true;
+        waitForVoices(function (list) {
+          if (!list.length) { fail(button); return; }
+          var text = sectionText(button);
+          if (!text) { resetButton(button); note.textContent = "There is nothing to read in this section."; return; }
+          var utter = new SpeechSynthesisUtterance(text);
+          utter.lang = "en-CA";
+          var voice = list.filter(function (v) { return /^en-CA/i.test(v.lang); })[0] || list.filter(function (v) { return /^en/i.test(v.lang); })[0];
+          if (voice) utter.voice = voice;
+          var started = false;
+          var stopped = false;
+          utter.onstart = function () {
+            started = true;
+            current = button;
+            button.disabled = false;
+            button.textContent = "Stop";
+            button.setAttribute("aria-pressed", "true");
+            note.textContent = "Reading this section aloud.";
+          };
+          utter.onend = function () {
+            if (stopped) return;
+            stopped = true;
+            resetButton(button);
+            if (started) note.textContent = "Finished reading.";
+            else fail(button);
+          };
+          utter.onerror = function (event) {
+            if (stopped) return;
+            stopped = true;
+            var reason = event && event.error;
+            if (reason === "interrupted" || reason === "canceled") { resetButton(button); return; }
+            fail(button);
+          };
+          try { synth.cancel(); synth.speak(utter); } catch (err) { stopped = true; fail(button); return; }
+          // Some browsers accept the request and then stay silent. Never leave the learner guessing.
+          setTimeout(function () {
+            if (!started && !stopped && !synth.speaking) { stopped = true; fail(button); }
+          }, 2500);
+        });
       });
     });
   }
@@ -105,11 +273,84 @@
           live.textContent = "Choose an answer, then check it.";
           return;
         }
-        var ok = chosen.value === key.answer;
+        var ok;
+        var explain = key.explain || "";
+        if (key.hash) {
+          ok = window.LHAnswers.matchesChoice(key.course || courseId(), key.qid || form.getAttribute("data-check"), chosen.value, key.hash);
+          explain = ok ? window.LHAnswers.unseal(key.sealed, key.course || courseId(), key.qid || form.getAttribute("data-check"), chosen.value) : "Have another look at the section above, then try again.";
+        } else {
+          ok = chosen.value === key.answer;
+        }
         live.hidden = false;
         live.className = ok ? "feedback is-good" : "feedback is-bad";
-        live.textContent = (ok ? "That's right. " : "Not quite. ") + (key.explain || "");
+        live.textContent = (ok ? "That's right. " : "Not quite. ") + explain;
         if (ok) remember("check:" + form.getAttribute("data-check"), "check");
+      });
+    });
+  }
+
+  function showExtra(id) {
+    document.querySelectorAll('[data-extra-solved="' + id + '"]').forEach(function (n) { n.hidden = false; });
+    document.querySelectorAll('[data-extra-status="' + id + '"]').forEach(function (n) { n.textContent = "Finished on this device."; });
+  }
+  function view() {
+    var store = api();
+    var v = store && store.getLearnerView ? store.getLearnerView() : null;
+    if (!v || typeof v !== "object") return null;
+    v.courses = v.courses || {};
+    return v;
+  }
+  function markExtra(slug, id) {
+    remember("extra:" + id, "extra");
+    showExtra(id);
+  }
+  function extraDone(slug, id) {
+    var v = view();
+    return Boolean(v && v.courses[slug] && v.courses[slug].extra && v.courses[slug].extra[id]);
+  }
+  window.LHExtra = { done: extraDone };
+
+  function setupTryIt() {
+    document.querySelectorAll("[data-tryit][data-extra]").forEach(function (form) {
+      var slug = form.getAttribute("data-course") || courseId();
+      if (extraDone(slug, form.getAttribute("data-tryit"))) showExtra(form.getAttribute("data-tryit"));
+    });
+    document.querySelectorAll("[data-tryit]").forEach(function (form) {
+      var slug = form.getAttribute("data-course") || courseId();
+      var result = form.querySelector("[data-tryit-result]");
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var inputs = Array.prototype.slice.call(form.querySelectorAll("[data-tryit-input]"));
+        var right = 0, empty = 0, firstWrong = null;
+        inputs.forEach(function (input) {
+          var mark = form.querySelector('[data-tryit-mark="' + input.getAttribute("data-qid") + '"]');
+          var value = input.value.trim();
+          if (!value) {
+            empty += 1;
+            input.removeAttribute("aria-invalid");
+            if (mark) { mark.textContent = "Not answered yet"; mark.className = "tryit-mark"; }
+            return;
+          }
+          var ok = window.LHAnswers.matchesText(slug, input.getAttribute("data-qid"), value, input.getAttribute("data-hash"), input.getAttribute("data-tol"));
+          if (ok) right += 1; else if (!firstWrong) firstWrong = input;
+          input.setAttribute("aria-invalid", ok ? "false" : "true");
+          if (mark) { mark.textContent = ok ? "Correct" : "Not yet"; mark.className = "tryit-mark " + (ok ? "is-good" : "is-bad"); }
+        });
+        if (right === inputs.length && form.hasAttribute("data-extra")) {
+          result.className = "feedback is-good";
+          result.textContent = "All " + right + " answers are right. Well done. The answer file now shows below.";
+          markExtra(slug, form.getAttribute("data-tryit"));
+        } else if (right === inputs.length) {
+          result.className = "feedback is-good";
+          result.textContent = "All " + right + " answers are right. Well done. The answer file now shows in Practice files.";
+          var done = form.querySelector("[data-assignment-done]");
+          if (done) done.click();
+          remember("tryit:" + form.getAttribute("data-tryit"), "tryit");
+        } else {
+          result.className = "feedback is-bad";
+          result.textContent = right + " of " + inputs.length + " right" + (empty ? ", " + empty + " still empty" : "") + ". Check the steps again. Type numbers without the $ sign if you like.";
+          if (firstWrong) firstWrong.focus();
+        }
       });
     });
   }
@@ -488,6 +729,7 @@
 
   setupListen();
   setupChecks();
+  setupTryIt();
   setupSims();
   setupOrder();
   setupBranch();

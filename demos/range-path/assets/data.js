@@ -314,6 +314,9 @@
           view.lessons[assignLesson] = view.lessons[assignLesson] || {};
           view.lessons[assignLesson].assignment = row.status === "done";
           view.lessons[assignLesson].assignmentAt = row.at;
+        } else if (item.indexOf("extra:") === 0) {
+          view.extra = view.extra || {};
+          view.extra[item.slice(6)] = row.at || true;
         } else if (item === "exam:final") {
           view.final = {
             correct: row.detail && row.detail.correct,
@@ -399,17 +402,27 @@
       return store.progress[id];
     }
 
+    // Learner "Reset my progress": clears lesson progress only (sections read, quizzes, Try it, Practice more).
+    // Exam attempts (exam:final, exam:attempt:N) and any certificate are tracked separately and are KEPT.
+    // Only staff can clear exam attempts, with resetExamAttempts.
     function resetCourseProgress(learnerId, courseId) {
       var store = read();
+      var cleared = 0;
       Object.keys(store.progress).forEach(function (id) {
         var row = store.progress[id];
-        if (row.learnerId === learnerId && row.courseId === courseId) delete store.progress[id];
-      });
-      Object.keys(store.certificates).forEach(function (id) {
-        var row = store.certificates[id];
-        if (row.learnerId === learnerId && row.courseId === courseId) delete store.certificates[id];
+        if (row.learnerId !== learnerId || row.courseId !== courseId) return;
+        if (String(row.itemId || "").indexOf("exam:") === 0) return;
+        delete store.progress[id];
+        cleared += 1;
       });
       write();
+      return cleared;
+    }
+
+    function examAttemptsUsed(learnerId, courseId) {
+      var store = read();
+      var row = store.progress[progressKey(learnerId, courseId, "exam:final")];
+      return row && row.detail && row.detail.attempts ? row.detail.attempts.length : 0;
     }
 
     function issueCertificate(input, courseId, result) {
@@ -793,6 +806,10 @@
           }
         });
         if (course.final) {
+          // Attempts only ever go up from the learner side. A page can never hand back used attempts.
+          var storedFinal = read().progress[progressKey(user.id, courseId, "exam:final")];
+          var storedAttempts = (storedFinal && storedFinal.detail && storedFinal.detail.attempts) || [];
+          if ((course.final.attempts || []).length < storedAttempts.length) return;
           saveProgress({
             learnerId: user.id,
             courseId: courseId,
@@ -853,6 +870,7 @@
       listProgress: listProgress,
       saveProgress: saveProgress,
       resetCourseProgress: resetCourseProgress,
+      examAttemptsUsed: examAttemptsUsed,
       issueCertificate: issueCertificate,
       listCertificates: listCertificates,
       countActiveSeats: countActiveSeats,
