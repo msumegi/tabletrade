@@ -1,38 +1,54 @@
 [
   {
+    "slug": "sample-calp",
+    "name": "Sample Community Adult Learning Council (Preview)",
+    "shortName": "Sample CALP (Preview)",
+    "region": "Example Rural Alberta Community",
+    "tagline": "Example co-branded council storefront preview showing how Canadian adult learning councils can offer self-paced LearnHere courses in CAD.",
+    "websiteUrl": "https://learnhere.ca/",
+    "contactEmail": "help@learnhere.ca",
+    "cutCents": null,
+    "bundleCutCents": null,
+    "active": true,
+    "isDemo": true
+  },
+  {
     "slug": "paintearth",
     "name": "Paintearth Community Adult Learning Council",
     "shortName": "Paintearth CALP",
     "region": "Castor, Coronation, Halkirk & County of Paintearth, AB",
-    "tagline": "Practical Canadian online courses brought to you with Paintearth Community Adult Learning Council.",
-    "websiteUrl": "https://learnhere.ca/c/paintearth",
+    "tagline": "Practical Canadian online courses.",
+    "websiteUrl": "https://paintearthlearning.ca/",
     "contactEmail": "help@learnhere.ca",
     "cutCents": null,
     "bundleCutCents": null,
-    "active": true
+    "active": false,
+    "isDemo": false
   },
   {
     "slug": "stettler",
     "name": "Stettler Adult Learning Council",
     "shortName": "Stettler Adult Learning",
     "region": "Town & County of Stettler, AB",
-    "tagline": "Self-paced Canadian skills courses offered in partnership with Stettler Adult Learning Council.",
-    "websiteUrl": "https://learnhere.ca/c/stettler",
+    "tagline": "Practical Canadian online courses.",
+    "websiteUrl": "https://stettlerlearning.com/",
     "contactEmail": "help@learnhere.ca",
     "cutCents": null,
     "bundleCutCents": null,
-    "active": true
+    "active": false,
+    "isDemo": false
   },
   {
     "slug": "castor",
-    "name": "Castor & District Learning Partner",
-    "shortName": "Castor Learning",
-    "region": "Castor & District, AB",
-    "tagline": "Canadian online courses for rural adults in Castor and surrounding communities.",
-    "websiteUrl": "https://learnhere.ca/c/castor",
+    "name": "Castor Area Adult Learning",
+    "shortName": "Castor Adult Learning",
+    "region": "Castor & East-Central Alberta",
+    "tagline": "Practical Canadian online courses.",
+    "websiteUrl": "https://learnhere.ca/",
     "contactEmail": "help@learnhere.ca",
     "cutCents": null,
     "bundleCutCents": null,
-    "active": true
+    "active": false,
+    "isDemo": false
   }
 ]

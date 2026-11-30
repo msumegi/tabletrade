@@ -32,14 +32,24 @@
 
   function formatDate(iso) {
     if (!iso) return "";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return String(iso);
+    var months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    return d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
+  }
+
+  function safeNextPath(raw, fallback) {
+    var fb = fallback || "../my-courses/";
+    if (!raw || typeof raw !== "string") return fb;
+    var trimmed = raw.trim();
+    if (!trimmed.startsWith("/") || trimmed.startsWith("//") || trimmed.startsWith("/\\")) return fb;
+    if (/[\u0000-\u001F\u007F]/.test(trimmed)) return fb;
     try {
-      return new Date(iso).toLocaleDateString("en-CA", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-      });
+      var u = new URL(trimmed, window.location.origin);
+      if (u.origin !== window.location.origin) return fb;
+      return u.pathname + u.search + u.hash;
     } catch (e) {
-      return iso;
+      return fb;
     }
   }
 
@@ -115,7 +125,7 @@
     if (!rootEl) return;
 
     var params = new URLSearchParams(location.search);
-    var nextUrl = params.get("next") || "../my-courses/";
+    var nextUrl = safeNextPath(params.get("next"), "../my-courses/");
     var statusEl = rootEl.querySelector("[data-account-status]");
     var signedInBox = rootEl.querySelector("[data-signed-in-box]");
     var formsBox = rootEl.querySelector("[data-auth-forms]");
@@ -273,7 +283,7 @@
         ordersEl.innerHTML = "<p>No payment receipts on file yet.</p>";
       } else {
         ordersEl.innerHTML =
-          '<table class="p1-compare"><thead><tr><th>Receipt</th><th>Course</th><th>Amount</th><th>Date</th></tr></thead><tbody>' +
+          '<div class="p1-table-wrap" tabindex="0" role="region" aria-label="Data table"><table class="p1-compare"><thead><tr><th>Receipt</th><th>Course</th><th>Amount</th><th>Date</th></tr></thead><tbody>' +
           orders
             .map(function (o) {
               return (
@@ -284,7 +294,7 @@
               );
             })
             .join("") +
-          "</tbody></table>";
+          "</tbody></table></div>";
       }
     }
   }
@@ -342,6 +352,21 @@
       return;
     }
     if (res.status === 403) {
+      var code = res.data && res.data.code;
+      if (code === "LESSONS_INCOMPLETE") {
+        mount.innerHTML =
+          '<div class="p1-panel"><h2>Complete all lessons to unlock the final exam</h2><p>' +
+          esc(res.data.error || "Finish every lesson in this course before starting the final exam.") +
+          '</p><p><a class="btn" href="../">Return to course outline</a></p></div>';
+        return;
+      }
+      if (code === "ATTEMPT_LIMIT_REACHED") {
+        mount.innerHTML =
+          '<div class="p1-panel"><h2>Maximum exam attempts reached</h2><p>' +
+          esc(res.data.error || "You have used all available attempts for this exam.") +
+          '</p><p>Need help? Contact <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>.</p></div>';
+        return;
+      }
       mount.innerHTML =
         '<div class="p1-panel"><h2>Enrol to unlock the final exam</h2><p>Lesson 1 is open to preview. Enrol in this course (CA$189 CAD) to unlock all lessons, the server-graded final exam, and your verifiable completion certificate.</p><button class="btn" type="button" data-enrol-course="' +
         esc(slug) +
@@ -379,13 +404,40 @@
     var resultEl = mount.querySelector("[data-exam-result]");
     form.addEventListener("submit", async function (ev) {
       ev.preventDefault();
+      var submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn && submitBtn.disabled) return;
       var answers = {};
       res.data.questions.forEach(function (q) {
         var picked = form.querySelector('input[name="q_' + q.id + '"]:checked');
         if (picked) answers[q.id] = picked.value;
       });
-      var sub = await api("POST", "/api/courses/" + encodeURIComponent(slug) + "/exam/submit", { answers: answers });
+      var answeredCount = Object.keys(answers).length;
+      if (answeredCount < res.data.questions.length) {
+        var missing = res.data.questions.length - answeredCount;
+        if (!window.confirm("You have " + missing + " unanswered question" + (missing === 1 ? "" : "s") + ". Unanswered questions count as incorrect. Submit anyway?")) {
+          return;
+        }
+      }
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Grading exam...";
+      }
+      var sub;
+      try {
+        sub = await api("POST", "/api/courses/" + encodeURIComponent(slug) + "/exam/submit", { answers: answers });
+      } catch (e) {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit final exam";
+        }
+        setStatus(resultEl, "Could not reach grading server.", "error");
+        return;
+      }
       if (!sub.ok) {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Submit final exam";
+        }
         setStatus(resultEl, (sub.data && sub.data.error) || "Could not grade exam.", "error");
         return;
       }
@@ -399,9 +451,13 @@
           '<a href="../../../certificate/?id=' + encodeURIComponent(r.certificate.certId) + '">Open printable certificate</a> · ' +
           '<a href="../../../verify/?id=' + encodeURIComponent(r.certificate.certId) + '">Verify certificate</a>';
       } else {
+        var left = typeof r.attemptsRemaining === "number" ? r.attemptsRemaining : 0;
         resultEl.innerHTML =
           "<strong>Score: " + r.score + "/" + r.total + " (" + r.percent + "%).</strong> " +
-          "You need " + r.passMarkPercent + "% to pass. Review the lessons and try again whenever you are ready.";
+          "You need " + r.passMarkPercent + "% to pass. " +
+          (left > 0
+            ? "You have " + left + " attempt" + (left === 1 ? "" : "s") + " remaining — reload this page when you are ready to try again."
+            : "You have used all available attempts for this course. Contact help@learnhere.ca for support.");
       }
     });
   }
@@ -425,19 +481,24 @@
     var c = res.data;
     frame.innerHTML =
       '<section class="p1-cert-frame">' +
-      '<p class="p1-cert-org">LearnHere · Certificate of Completion</p>' +
-      "<h2>" + esc(c.courseTitle) + "</h2>" +
-      "<p>Awarded to</p>" +
-      '<div class="p1-cert-name">' + esc(c.learnerName) + "</div>" +
-      "<p>for completing all course lessons and passing the server-graded final examination.</p>" +
-      '<div class="p1-cert-meta">' +
-      "<div><strong>Certificate ID</strong><br><code>" + esc(c.certId) + "</code></div>" +
-      "<div><strong>Date issued</strong><br>" + formatDate(c.issuedAt) + "</div>" +
-      "<div><strong>Final exam score</strong><br>" + esc(c.scorePercent) + "%</div>" +
-      "<div><strong>Estimated study time</strong><br>" + esc(c.hoursLabel || "Self-paced") + "</div>" +
-      "</div>" +
-      '<p class="p1-cert-note">Non-credit completion certificate · Not accredited · Issued by ' + esc(c.issuer) + '. Verify anytime at <code>learnhere.ca/verify/?id=' + esc(c.certId) + "</code>.</p>" +
-      "</section>" +
+          '<div class="p1-cert-crest" aria-hidden="true"><svg viewBox="0 0 32 32" width="44" height="44"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg></div>' +
+          '<p class="p1-cert-org">LearnHere · Certificate of Completion</p>' +
+          "<h2>" + esc(c.courseTitle) + "</h2>" +
+          "<p>Awarded to</p>" +
+          '<p class="p1-cert-name">' + esc(c.learnerName) + "</p>" +
+          "<p>for completing all course lessons and passing the server-graded final examination.</p>" +
+          '<div class="p1-cert-meta">' +
+          "<div><strong>Certificate ID</strong><br><code>" + esc(c.certId) + "</code></div>" +
+          "<div><strong>Date issued</strong><br>" + esc(formatDate(c.issuedAt)) + "</div>" +
+          "<div><strong>Final exam score</strong><br>" + esc(c.scorePercent) + "%</div>" +
+          "<div><strong>Estimated study time</strong><br>" + esc(c.hoursLabel || "Self-paced") + "</div>" +
+          "</div>" +
+          '<div class="p1-cert-sig-row">' +
+          '<div class="p1-cert-sig"><span class="p1-cert-sig-line">Matthew Sumegi</span><span class="p1-cert-sig-role">Founder, Range Road Technologies</span></div>' +
+          '<div class="p1-cert-sig"><span class="p1-cert-sig-line">LearnHere (Canada)</span><span class="p1-cert-sig-role">Server-verified credential</span></div>' +
+          "</div>" +
+          '<p class="p1-cert-note">Non-credit completion certificate · Not accredited · Issued by LearnHere (operated by Range Road Technologies). Verify anytime at <code>learnhere.ca/verify/?id=' + esc(c.certId) + "</code>.</p>" +
+          "</section>" +
       '<p class="no-print"><button class="btn" type="button" onclick="window.print()">Print or save PDF</button> ' +
       '<a class="btn btn-secondary" href="../verify/?id=' + encodeURIComponent(c.certId) + '">Verification link</a></p>';
   }
@@ -541,10 +602,8 @@
     var councils = me.data.councils || [];
     if (!councils.length) {
       var devHtml = me.data.devMode
-        ? '<div class="p1-status is-warn"><strong>Local QA test mode:</strong> Grant this account read-only preview access to a council below to inspect the portal.</div>' +
-          '<p><button type="button" class="btn" data-dev-grant="paintearth">Preview Paintearth CALP</button> ' +
-          '<button type="button" class="btn btn-secondary" data-dev-grant="stettler">Preview Stettler</button> ' +
-          '<button type="button" class="btn btn-secondary" data-dev-grant="castor">Preview Castor</button></p>'
+        ? '<div class="p1-status is-warn"><strong>Local QA test mode:</strong> Grant this account read-only preview access to the example council storefront to inspect the portal.</div>' +
+          '<p><button type="button" class="btn" data-dev-grant="sample-calp">Preview Example Council Portal</button></p>'
         : "";
       bodyEl.innerHTML =
         '<div class="p1-panel"><h2>No council assigned yet</h2><p>Your account (' + esc(me.data.user.email) + ') does not have partner access to a council yet. Contact <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> to link your council.</p>' + devHtml + "</div>";
@@ -581,7 +640,7 @@
             var certCell = e.certId
               ? '<a href="../verify/?id=' + encodeURIComponent(e.certId) + '"><code>' + esc(e.certId) + "</code> (" + esc(e.scorePercent) + "%)</a>"
               : "In progress";
-            var prettyCourse = (e.courseTitle && !/^3-Course Bundle/i.test(e.courseTitle)) ? e.courseTitle : e.courseSlug.replace(/-/g, " ").replace(/\b\w/g, function (m) { return m.toUpperCase(); });
+            var prettyCourse = e.courseTitle || e.courseSlug;
             return "<tr><td>" + esc(e.learnerName) + "</td><td>" + esc(prettyCourse) + "</td><td>" + formatDate(e.enrolledAt) + "</td><td>" + certCell + "</td></tr>";
           }).join("")
         : '<tr><td colspan="4">No attributed enrolments yet.</td></tr>';
@@ -602,9 +661,9 @@
         "</div>" +
         '<section><h2>Monthly payout ledger</h2>' +
         '<p><a class="btn btn-secondary" href="/api/council/' + encodeURIComponent(c.slug) + '/ledger.csv">Download monthly ledger CSV</a></p>' +
-        '<table class="p1-compare"><thead><tr><th>Month</th><th>Orders</th><th>Gross CAD</th><th>Council payout</th><th>Status</th></tr></thead><tbody>' + ledgerRows + "</tbody></table></section>" +
+        '<div class="p1-table-wrap" tabindex="0" role="region" aria-label="Data table"><table class="p1-compare"><thead><tr><th>Month</th><th>Orders</th><th>Gross CAD</th><th>Council payout</th><th>Status</th></tr></thead><tbody>' + ledgerRows + "</tbody></table></div></section>" +
         '<section><h2>Attributed enrolments &amp; completions</h2>' +
-        '<table class="p1-compare"><thead><tr><th>Learner</th><th>Course</th><th>Enrolled</th><th>Certificate</th></tr></thead><tbody>' + enrollRows + "</tbody></table></section>";
+        '<div class="p1-table-wrap" tabindex="0" role="region" aria-label="Data table"><table class="p1-compare"><thead><tr><th>Learner</th><th>Course</th><th>Enrolled</th><th>Certificate</th></tr></thead><tbody>' + enrollRows + "</tbody></table></div></section>";
 
       bodyEl.querySelectorAll("[data-switch-council]").forEach(function (btn) {
         btn.addEventListener("click", function () {

@@ -314,3 +314,70 @@
     word-break: normal;
   }
 }
+
+/* QA Fixes: 884px nav overflow, focusable table scroll regions, upgraded certificate crest & signature */
+@media (max-width: 980px) and (min-width: 721px) {
+  header.site {
+    gap: 0.65rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  header.site .site-nav {
+    gap: 0.35rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  header.site .site-nav a {
+    padding: 0.35rem 0.5rem;
+    font-size: 0.92rem;
+  }
+}
+.p1-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 8px;
+}
+.p1-table-wrap:focus {
+  outline: 2px solid #123c2e;
+  outline-offset: 2px;
+}
+.p1-cert-crest {
+  margin: 0 auto 0.65rem;
+  display: flex;
+  justify-content: center;
+}
+.p1-cert-sig-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin: 1.75rem auto 0.75rem;
+  max-width: 34rem;
+  text-align: center;
+}
+.p1-cert-sig-line {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: #123c2e;
+  border-bottom: 1px solid #8a7f6b;
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+.p1-cert-sig-role {
+  display: block;
+  font-size: 0.82rem;
+  color: #4c463c;
+}
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.55in;
+  }
+  .p1-cert-frame {
+    padding: 2.5rem 2.25rem;
+    border: 4px double #123c2e;
+  }
+}

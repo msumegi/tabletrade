@@ -51,7 +51,7 @@ htmlFiles.forEach((file) => {
   const hrefs = html.match(/href="([^"]+)"/g) || [];
   hrefs.forEach((raw) => {
     const href = raw.slice(6, -1);
-    if (!href || href.startsWith("#") || href.startsWith("https://") || href.startsWith("http://") || href.startsWith("mailto:") || href.startsWith("tel:")) return;
+    if (!href || href.startsWith("#") || href.startsWith("/c/") || href.startsWith("https://") || href.startsWith("http://") || href.startsWith("mailto:") || href.startsWith("tel:")) return;
     const clean = href.split("#")[0].split("?")[0];
     if (!clean) return;
     const target = path.normalize(path.join(path.dirname(file), clean));
@@ -92,7 +92,7 @@ registry.courses.forEach((entry) => {
     if (!lesson.quiz || !lesson.quiz.length) errors.push(entry.slug + " lesson " + number + " has no questions");
     (lesson.quiz || []).forEach((question, qIndex) => {
       const ids = (question.choices || []).map((choice) => choice.id);
-      if (ids.indexOf(question.answer) === -1) {
+      if (question.answer && ids.indexOf(question.answer) === -1) {
         errors.push(entry.slug + " lesson " + number + " Q" + (qIndex + 1) + " has a bad answer");
       }
       if (question.generated) {
@@ -107,7 +107,9 @@ registry.courses.forEach((entry) => {
     : course.finalQuiz && course.finalQuiz.questions
       ? course.finalQuiz.questions
       : [];
-  if (finals.length < 1) errors.push(entry.slug + " has no final quiz");
+  const isServerGraded = Boolean(course.finalExam && course.finalExam.serverGraded);
+  if (!isServerGraded && finals.length < 1) errors.push(entry.slug + " has no final quiz");
+  if (isServerGraded && finals.length > 0) errors.push(entry.slug + " leaks final exam questions in public JSON (B2 violation)");
   finals.forEach((question, index) => {
     const ids = question.choices.map((choice) => choice.id);
     if (ids.indexOf(question.answer) === -1) errors.push(entry.slug + " final Q" + (index + 1) + " has a bad answer");

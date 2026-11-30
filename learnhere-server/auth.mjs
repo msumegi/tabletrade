@@ -4,6 +4,31 @@ const SESSION_DAYS = 14;
 const RESET_MINUTES = 30;
 export const SESSION_COOKIE = "lh_session";
 
+const COMMON_WEAK_PASSWORDS = new Set([
+  "password",
+  "password1",
+  "password123",
+  "12345678",
+  "123456789",
+  "1234567890",
+  "qwerty123",
+  "qwertyuiop",
+  "letmein123",
+  "learnhere",
+  "welcome123",
+]);
+
+const DUMMY_SALT = "00112233445566778899aabbccddeeff";
+
+export function isWeakPassword(password) {
+  const p = String(password || "");
+  if (p.length < 8) return "Password must be at least 8 characters.";
+  if (COMMON_WEAK_PASSWORDS.has(p.toLowerCase())) {
+    return "That password is too common. Please choose a stronger password.";
+  }
+  return null;
+}
+
 export function hashPassword(password, salt = crypto.randomBytes(16).toString("hex")) {
   const hash = crypto.scryptSync(String(password), salt, 64).toString("hex");
   return { salt, hash };
@@ -14,6 +39,10 @@ export function verifyPassword(password, salt, expectedHash) {
   const expected = Buffer.from(expectedHash, "hex");
   if (actual.length !== expected.length) return false;
   return crypto.timingSafeEqual(actual, expected);
+}
+
+export function dummyPasswordWork(password) {
+  crypto.scryptSync(String(password || "dummy"), DUMMY_SALT, 64);
 }
 
 export function hashToken(raw) {
@@ -121,8 +150,56 @@ export function consumeResetToken(db, rawToken, newPassword) {
     salt,
     row.user_id
   );
-  db.prepare("UPDATE password_resets SET used_at = ? WHERE token_hash = ?").run(now, hash);
+  // M5: Invalidate ALL outstanding reset tokens for this user (single-use + revoke older tokens)
+  db.prepare("UPDATE password_resets SET used_at = ? WHERE user_id = ? AND used_at IS NULL").run(
+    now,
+    row.user_id
+  );
   // Invalidate existing sessions after password reset
   db.prepare("DELETE FROM sessions WHERE user_id = ?").run(row.user_id);
   return true;
+}
+
+export async function sendPasswordResetEmail({ to, resetUrl, resendApiKey, emailFrom }) {
+  if (!resendApiKey || !emailFrom) {
+    return { sent: false, reason: "not_configured" };
+  }
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${resendApiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from: emailFrom,
+        to: [to],
+        subject: "Reset your LearnHere password",
+        text: `You requested a password reset for your LearnHere account.\n\nOpen this link within 30 minutes to set a new password:\n${resetUrl}\n\nIf you did not request this, you can safely ignore this email.`,
+      }),
+    });
+    return { sent: res.ok, reason: res.ok ? "ok" : `http_${res.status}` };
+  } catch (err) {
+    return { sent: false, reason: err.message || "network_error" };
+  }
+}
+
+export function createRateLimiter({ windowMs = 15 * 60 * 1000, maxAttempts = 10 } = {}) {
+  const hits = new Map();
+  return {
+    check(key) {
+      const now = Date.now();
+      const arr = (hits.get(key) || []).filter((t) => now - t < windowMs);
+      if (arr.length >= maxAttempts) {
+        hits.set(key, arr);
+        return false;
+      }
+      arr.push(now);
+      hits.set(key, arr);
+      return true;
+    },
+    reset(key) {
+      hits.delete(key);
+    },
+  };
 }

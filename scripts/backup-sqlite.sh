@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Safe online SQLite backup for LearnHere (works in WAL mode, zero sqlite3 CLI dependency).
+umask 077
 # Usage: LEARNHERE_DB_PATH=/data/learnhere.sqlite BACKUP_DIR=/backups ./scripts/backup-sqlite.sh
 set -euo pipefail
 

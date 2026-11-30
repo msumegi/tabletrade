@@ -55,7 +55,7 @@
     <div class="p1-grid-2">
       <section class="p1-panel">
         <h2>Sign in</h2>
-        <form id="p1-login-form" class="p1-form">
+        <form method="post" id="p1-login-form" class="p1-form">
           <label for="login-email">Email address</label>
           <input id="login-email" name="email" type="email" required autocomplete="email">
           <label for="login-pass">Password</label>
@@ -67,7 +67,7 @@
       <section class="p1-panel">
         <h2>Create an account</h2>
         <p class="meta">Use the full name you want printed on your completion certificates.</p>
-        <form id="p1-signup-form" class="p1-form">
+        <form method="post" id="p1-signup-form" class="p1-form">
           <label for="signup-name">Full name</label>
           <input id="signup-name" name="fullName" type="text" required autocomplete="name" minlength="2">
           <label for="signup-email">Email address</label>
@@ -82,13 +82,13 @@
     <details class="p1-panel">
       <summary><strong>Forgot your password?</strong></summary>
       <div class="p1-grid-2">
-        <form id="p1-reset-request-form" class="p1-form">
+        <form method="post" id="p1-reset-request-form" class="p1-form">
           <h3>Step 1: Request a reset</h3>
           <label for="reset-email">Account email</label>
           <input id="reset-email" name="email" type="email" required>
           <button class="btn btn-secondary" type="submit">Send reset link</button>
         </form>
-        <form id="p1-reset-confirm-form" class="p1-form">
+        <form method="post" id="p1-reset-confirm-form" class="p1-form">
           <h3>Step 2: Set a new password</h3>
           <label for="reset-token">Reset token</label>
           <input id="reset-token" name="token" type="text" required>
