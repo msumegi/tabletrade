@@ -1,4 +1,5 @@
 import { DatabaseSync } from "node:sqlite";
+import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 
@@ -17,6 +18,11 @@ export function openDatabase(dbPath) {
   db.exec("PRAGMA foreign_keys = ON;");
 
   db.exec(`
+    CREATE TABLE IF NOT EXISTS server_meta (
+      key TEXT PRIMARY KEY,
+      value TEXT NOT NULL
+    );
+
     CREATE TABLE IF NOT EXISTS users (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       email TEXT NOT NULL UNIQUE,
@@ -52,6 +58,7 @@ export function openDatabase(dbPath) {
       cut_cents INTEGER,
       bundle_cut_cents INTEGER,
       active INTEGER NOT NULL DEFAULT 1,
+      is_demo INTEGER NOT NULL DEFAULT 0,
       created_at TEXT NOT NULL
     );
 
@@ -108,6 +115,17 @@ export function openDatabase(dbPath) {
       PRIMARY KEY (user_id, course_slug, lesson_number)
     );
 
+    CREATE TABLE IF NOT EXISTS exam_sessions (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      course_slug TEXT NOT NULL,
+      attempt_number INTEGER NOT NULL,
+      question_ids_json TEXT NOT NULL,
+      status TEXT NOT NULL DEFAULT 'open',
+      created_at TEXT NOT NULL,
+      submitted_at TEXT
+    );
+
     CREATE TABLE IF NOT EXISTS exam_attempts (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
@@ -134,7 +152,7 @@ export function openDatabase(dbPath) {
     );
   `);
 
-  // Phase 2 safe additive columns (backward-compatible with Phase 1 DBs)
+  ensureColumn(db, "councils", "is_demo", "INTEGER NOT NULL DEFAULT 0");
   ensureColumn(db, "checkout_sessions", "order_type", "TEXT NOT NULL DEFAULT 'single'");
   ensureColumn(db, "checkout_sessions", "bundle_courses_json", "TEXT");
   ensureColumn(db, "checkout_sessions", "council_slug", "TEXT");
@@ -143,8 +161,19 @@ export function openDatabase(dbPath) {
   ensureColumn(db, "orders", "bundle_courses_json", "TEXT");
   ensureColumn(db, "orders", "council_slug", "TEXT");
   ensureColumn(db, "orders", "council_cut_cents", "INTEGER NOT NULL DEFAULT 0");
+  ensureColumn(db, "orders", "stripe_payment_intent", "TEXT");
+  ensureColumn(db, "orders", "refunded_at", "TEXT");
 
   ensureColumn(db, "enrollments", "council_slug", "TEXT");
 
   return db;
+}
+
+export function getOrCreateMetaSecret(db, key) {
+  const row = db.prepare("SELECT value FROM server_meta WHERE key = ?").get(key);
+  if (row && row.value) return row.value;
+  const generated = crypto.randomBytes(32).toString("hex");
+  db.prepare("INSERT OR IGNORE INTO server_meta (key, value) VALUES (?, ?)").run(key, generated);
+  const saved = db.prepare("SELECT value FROM server_meta WHERE key = ?").get(key);
+  return saved ? saved.value : generated;
 }

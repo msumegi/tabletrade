@@ -51,7 +51,7 @@ export async function createStripeCheckoutSession({
 
   if (orderType === "bundle") {
     const slugs = bundleCourses.map((c) => c.slug);
-    const titles = bundleCourses.map((c) => c.shortTitle || c.title).join(", ");
+    const titles = bundleCourses.map((c) => c.title).join(", ");
     params.set("success_url", `${baseUrl}/my-courses/?checkout=success&bundle=1`);
     params.set("cancel_url", `${baseUrl}/pricing/?checkout=cancelled`);
     params.set("line_items[0][quantity]", "1");
@@ -72,7 +72,7 @@ export async function createStripeCheckoutSession({
     params.set("cancel_url", `${baseUrl}/courses/${encodeURIComponent(course.slug)}/?checkout=cancelled`);
     params.set("line_items[0][quantity]", "1");
     params.set("line_items[0][price_data][currency]", currency.toLowerCase());
-    params.set("line_items[0][price_data][unit_amount]", String(amountCents ?? course.priceCents));
+    params.set("line_items[0][price_data][unit_amount]", String(amountCents));
     params.set("line_items[0][price_data][product_data][name]", `${course.title} — LearnHere`);
     params.set(
       "line_items[0][price_data][product_data][description]",
@@ -106,7 +106,7 @@ export async function createStripeCheckoutSession({
 export function generateReceiptNumber() {
   const d = new Date();
   const ymd = d.toISOString().slice(0, 10).replace(/-/g, "");
-  const rand = crypto.randomBytes(2).toString("hex").toUpperCase();
+  const rand = crypto.randomBytes(4).toString("hex").toUpperCase();
   return `LH-REC-${ymd}-${rand}`;
 }
 
@@ -121,6 +121,7 @@ export function recordPaidOrderAndEnrollment(
     amountCents,
     currency,
     stripeSessionId,
+    stripePaymentIntent = null,
     paymentMode,
     councilSlug = null,
     councilCutCents = 0,
@@ -156,8 +157,8 @@ export function recordPaidOrderAndEnrollment(
     .prepare(
       `INSERT INTO orders
         (receipt_number, user_id, course_slug, course_title, amount_cents, currency, stripe_session_id,
-         payment_mode, status, created_at, order_type, bundle_courses_json, council_slug, council_cut_cents)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'paid', ?, ?, ?, ?, ?)`
+         stripe_payment_intent, payment_mode, status, created_at, order_type, bundle_courses_json, council_slug, council_cut_cents)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'paid', ?, ?, ?, ?, ?)`
     )
     .run(
       receiptNumber,
@@ -167,6 +168,7 @@ export function recordPaidOrderAndEnrollment(
       amountCents,
       currency.toUpperCase(),
       stripeSessionId,
+      stripePaymentIntent || null,
       paymentMode,
       now,
       orderType,
@@ -183,14 +185,30 @@ export function recordPaidOrderAndEnrollment(
     ).run(userId, s, orderId, now, councilSlug || null);
   }
 
-  db.prepare(
-    `UPDATE checkout_sessions SET status = 'completed', completed_at = ? WHERE session_id = ?`
-  ).run(now, stripeSessionId);
+  return { orderId, receiptNumber, enrolledCourses: slugsToEnroll, alreadyRecorded: false };
+}
 
-  return {
-    orderId,
-    receiptNumber,
-    enrolledCourses: slugsToEnroll,
-    alreadyRecorded: false,
-  };
+/**
+ * M12: Refund clawback — marks order refunded, zeros council_cut_cents, and removes
+ * enrollments tied to that order.
+ */
+export function recordOrderRefund(db, { stripeSessionId = null, stripePaymentIntent = null, receiptNumber = null }) {
+  let order = null;
+  if (stripeSessionId) {
+    order = db.prepare("SELECT id, status FROM orders WHERE stripe_session_id = ?").get(stripeSessionId);
+  }
+  if (!order && stripePaymentIntent) {
+    order = db.prepare("SELECT id, status FROM orders WHERE stripe_payment_intent = ?").get(stripePaymentIntent);
+  }
+  if (!order && receiptNumber) {
+    order = db.prepare("SELECT id, status FROM orders WHERE receipt_number = ?").get(receiptNumber);
+  }
+  if (!order) return { refunded: false, reason: "order_not_found" };
+
+  const now = new Date().toISOString();
+  db.prepare(
+    "UPDATE orders SET status = 'refunded', council_cut_cents = 0, refunded_at = ? WHERE id = ?"
+  ).run(now, order.id);
+  db.prepare("DELETE FROM enrollments WHERE order_id = ?").run(order.id);
+  return { refunded: true, orderId: order.id };
 }
