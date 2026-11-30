@@ -78,6 +78,17 @@ RIBBON = {
     "Help": [("Help", ["Help", "Feedback"])],
     "Draw": [("Drawing", ["Draw", "Eraser", "Pens"])],
     "File": [],
+    "Table Design": [
+        ("Table Style Options", ["Header Row", "First Column", "Banded Rows", "Total Row"]),
+        ("Table Styles", ["Grid Table 1 Light", "List Table 1", "Plain Table"]),
+    ],
+    "Table Layout": [
+        ("Rows & Columns", ["Insert Above", "Insert Below", "Delete"]),
+        ("Merge", ["Merge Cells", "Split Cells"]),
+        ("Cell Size", ["AutoFit", "Distribute Rows", "Distribute Columns"]),
+        ("Alignment", ["Align Top", "Center", "Align Bottom"]),
+        ("Data", ["Sort", "Formula"]),
+    ],
 }
 
 
@@ -107,7 +118,12 @@ class Diagram:
         active = self.spec.get("tab", "Home")
         x = 8
         self.add(f'<rect x="0" y="{self.y}" width="{W}" height="34" fill="#F3F3F3"/>')
-        for name in TABS:
+        tab_names = list(TABS)
+        if active in ("Table Design", "Table Layout"):
+            # Contextual tabs appear after Layout in current Word 365
+            i = tab_names.index("Layout") + 1
+            tab_names[i:i] = ["Table Design", "Table Layout"]
+        for name in tab_names:
             tw = 10 + len(name) * 7.4
             if name == active:
                 self.add(f'<rect x="{x}" y="{self.y + 30}" width="{tw - 6}" height="3" fill="{SEL}"/>')
@@ -123,10 +139,10 @@ class Diagram:
         hl = set(self.spec.get("highlight", []))
         if only:
             groups = [g for g in groups if g[0] in only]
-        # Always keep a group if it holds a highlighted button, and put those first.
+        # Keep the official group order (do not move highlighted groups to the front).
         def has_hl(g):
             return any(b in hl for b in g[1])
-        groups = [g for g in groups if has_hl(g)] + [g for g in groups if not has_hl(g)]
+        # If the ribbon would overflow, drop unhighlighted groups from the end first.
         top = self.y
         h = 112
         self.add(f'<rect x="0" y="{top}" width="{W}" height="{h}" fill="#FFFFFF" stroke="{GRID}"/>')
@@ -180,16 +196,21 @@ class Diagram:
         mx = self.spec.get("rulerMargins", (90, W - 90))
         self.add(f'<rect x="0" y="{y}" width="{mx[0]}" height="22" fill="#E4E4E4"/>')
         self.add(f'<rect x="{mx[1]}" y="{y}" width="{W - mx[1]}" height="22" fill="#E4E4E4"/>')
-        for i, inch in enumerate(range(0, 8)):
-            x = mx[0] + i * 70
-            if x >= mx[1]:
+        # Canadian lessons use centimetres on the ruler (English (Canada)).
+        writable = max(40, mx[1] - mx[0])
+        px_per_cm = writable / 16.5  # Letter width 21.59 cm minus ~5.08 cm Normal margins
+        for cm_i in range(0, 17):
+            x = mx[0] + cm_i * px_per_cm
+            if x >= mx[1] - 2:
                 break
-            self.add(f'<line x1="{x}" y1="{y + 8}" x2="{x}" y2="{y + 22}" stroke="{MID}"/>')
-            self.add(t(x + 3, y + 14, str(inch), 10, MID))
+            long = (cm_i % 2 == 0)
+            self.add(f'<line x1="{x}" y1="{y + (6 if long else 12)}" x2="{x}" y2="{y + 22}" stroke="{MID}"/>')
+            if long:
+                self.add(t(x + 2, y + 13, str(cm_i), 9, MID))
         self.anchors["ruler"] = (0, y, W, 22)
-        # tab stop markers
+        # tab stop markers (values in cm)
         for ts in self.spec.get("tabStops", []):
-            tx = mx[0] + ts * 70
+            tx = mx[0] + float(ts) * px_per_cm
             self.add(f'<polygon points="{tx},{y + 20} {tx - 5},{y + 10} {tx + 5},{y + 10}" fill="{SEL}"/>')
             self.anchors.setdefault("tabstop", (tx - 6, y + 8, 12, 14))
         self.y = y + 22
@@ -271,8 +292,11 @@ class Diagram:
             px = x + pad + pic.get("dx", 0)
             self.add(f'<rect x="{px}" y="{yy}" width="{pw}" height="{ph}" fill="#D9E2F3" stroke="{SEL}"/>')
             self.add(t(px + pw / 2, yy + ph / 2, pic.get("label", "Picture"), 13, SEL, "600", "middle"))
-            if pic.get("alt"):
-                self.add(t(px, yy + ph + 14, "Alt: " + pic["alt"], 11, MID))
+            if pic.get("alt") and not (self.spec.get("panel") or {}).get("title") == "Alt Text":
+                shown = pic["alt"]
+                if len(shown) > 42:
+                    shown = shown[:40] + "…"
+                self.add(t(px, yy + ph + 14, "Alt: " + shown, 11, MID))
             self.anchors[prefix + "image"] = (px, yy, pw, ph)
             yy += ph + 20
         footer = page.get("footer") or self.spec.get("footer")
@@ -301,13 +325,18 @@ class Diagram:
             self._draw_page(16, y + 12, pw, ph, split.get("left", {}), prefix="left-")
             self._draw_page(16 + pw + 16, y + 12, pw, ph, split.get("right", {}), prefix="right-")
         elif pages and len(pages) >= 2:
-            pw, ph = 300, h - 24
-            self._draw_page(30, y + 12, pw, ph, pages[0], prefix="p1-")
-            self._draw_page(50 + pw, y + 20, pw, ph - 8, pages[1], prefix="p2-")
+            pane_w = (self.spec.get("panel") or {}).get("width", 220) if (self.spec.get("panel") or {}).get("kind") == "taskpane" else 0
+            nav_w = 168 if self.spec.get("nav") or self.spec.get("navSearch") is not None else 0
+            avail = W - 40 - nav_w - pane_w
+            pw, ph = min(300, (avail - 20) / 2), h - 24
+            self._draw_page(nav_w + 16, y + 12, pw, ph, pages[0], prefix="p1-")
+            self._draw_page(nav_w + 28 + pw, y + 20, pw, ph - 8, pages[1], prefix="p2-")
         else:
             page = self.spec.get("page") or (pages[0] if pages else {})
-            pw, ph = min(520, W - 80), h - 24
-            px = (W - pw) / 2
+            pane_w = (self.spec.get("panel") or {}).get("width", 220) if (self.spec.get("panel") or {}).get("kind") == "taskpane" else 0
+            nav_w = 168 if self.spec.get("nav") or self.spec.get("navSearch") is not None else 0
+            pw, ph = min(520, W - 80 - nav_w - pane_w), h - 24
+            px = nav_w + (W - nav_w - pane_w - pw) / 2
             self._draw_page(px, y + 12, pw, ph, page)
         # optional comment pane
         balloon = self.spec.get("commentPane")
@@ -319,12 +348,29 @@ class Diagram:
             self.anchors["comment-pane"] = (bx, by, bw, bh)
         self.y = y + h
 
+    def _word_count_label(self):
+        texts = []
+        def collect(page):
+            for line in page.get("lines") or []:
+                texts.append(str(line.get("text") or ""))
+            for row in page.get("table") or []:
+                texts.extend(str(c) for c in row)
+        page = self.spec.get("page")
+        if page:
+            collect(page)
+        for page in self.spec.get("pages") or []:
+            collect(page)
+        n = len([w for w in " ".join(texts).split() if w])
+        return f"{n} words"
+
     def status(self):
         y = self.y
         st = self.spec.get("status") or {}
         self.add(f'<rect x="0" y="{y}" width="{W}" height="28" fill="#F3F3F3" stroke="{GRID}"/>')
-        page = st.get("page", "Page 1 of 1")
-        words = st.get("words", "0 words")
+        pages = self.spec.get("pages") or []
+        default_page = "Page 1 of 2" if pages and len(pages) >= 2 else "Page 1 of 1"
+        page = st.get("page") or default_page
+        words = st.get("words") or self._word_count_label()
         lang = st.get("lang", "English (Canada)")
         zoom = st.get("zoom", "100%")
         self.add(t(12, y + 19, page, 12.5, DARK))
@@ -371,6 +417,88 @@ class Diagram:
                 self.anchors["button:" + b] = (196, yy - 20, bw, 34)
                 yy += 44
             return
+        kind = p.get("kind", "dialog")
+        # Floating Paste Options gallery (current Word 365): a compact icon row, not a dialog.
+        if kind == "paste-options":
+            x = p.get("x", 420)
+            top = p.get("top", 230)
+            options = p.get("options") or ["Keep Source Formatting", "Merge Formatting", "Keep Text Only", "Paste Special…"]
+            n = len(options)
+            cell_w, cell_h = 46, 44
+            w = 16 + n * cell_w
+            h = 64
+            self.max_y = max(self.max_y, top + h + 8)
+            self.add(f'<rect x="{x}" y="{top}" width="{w}" height="{h}" fill="#FFFFFF" stroke="{MID}" rx="3"/>')
+            self.add(t(x + 8, top + 14, "Paste Options", 10, MID))
+            for i, name in enumerate(options):
+                cx = x + 8 + i * cell_w
+                cy = top + 18
+                on = name == p.get("active") or (i == 0 and not p.get("active"))
+                fill = SEL if on else "#F3F3F7"
+                self.add(f'<rect x="{cx}" y="{cy}" width="40" height="36" fill="{fill}" stroke="{MID}" rx="3"/>')
+                # simple clipboard glyph
+                self.add(f'<rect x="{cx + 12}" y="{cy + 8}" width="16" height="18" fill="#FFFFFF" stroke="{"#FFFFFF" if on else MID}"/>')
+                self.anchors["paste:" + name] = (cx, cy, 40, 36)
+                self.anchors["button:" + name] = (cx, cy, 40, 36)
+            return
+        # Docked task panes (Alt Text, Accessibility) sit on the right, with no OK/Cancel footer.
+        if kind == "taskpane":
+            w = p.get("width", 220)
+            x = p.get("x", W - w)
+            top = p.get("top", 34 + 34 + (112 if self.spec.get("ribbon", True) else 0) + (22 if self.spec.get("ruler", True) else 0))
+            h = p.get("height") or max(200, self.y - top - 28)
+            self.max_y = max(self.max_y, top + h + 8)
+            self.add(f'<rect x="{x}" y="{top}" width="{w}" height="{h}" fill="#FAFAFA" stroke="{GRID}"/>')
+            self.add(t(x + 12, top + 22, p.get("title", ""), 14, DARK, "700"))
+            self.add(t(x + w - 16, top + 22, "×", 16, MID, "400", "middle"))
+            yy = top + 48
+            for row in p.get("rows", []):
+                label, value = row
+                self.add(t(x + 12, yy, label, 12, MID))
+                yy += 16
+                if value is not None:
+                    # wrap long alt text so it stays inside the pane
+                    box_h = 70 if len(str(value)) > 40 else 36
+                    self.add(f'<rect x="{x + 12}" y="{yy}" width="{w - 24}" height="{box_h}" fill="#FFFFFF" stroke="{LINE}"/>')
+                    text = str(value)
+                    # crude wrap
+                    words = text.split()
+                    lines, cur = [], ""
+                    max_ch = max(18, int((w - 36) / 7.2))
+                    for wd in words:
+                        trial = (cur + " " + wd).strip()
+                        if len(trial) > max_ch and cur:
+                            lines.append(cur)
+                            cur = wd
+                        else:
+                            cur = trial
+                    if cur:
+                        lines.append(cur)
+                    ly = yy + 16
+                    for ln in lines[:6]:
+                        self.add(t(x + 18, ly, ln, 12, DARK))
+                        ly += 14
+                    self.anchors["field:" + label] = (x + 12, yy, w - 24, box_h)
+                    yy += box_h + 14
+                else:
+                    yy += 8
+            for chk in p.get("checks", []):
+                on = bool(chk.get("on"))
+                self.add(f'<rect x="{x + 12}" y="{yy}" width="14" height="14" fill="{"#FFFFFF" if not on else SEL}" stroke="{MID}"/>')
+                if on:
+                    self.add(t(x + 19, yy + 12, "✓", 12, "#FFFFFF", "700", "middle"))
+                self.add(t(x + 32, yy + 12, chk.get("label", ""), 12, DARK))
+                self.anchors["check:" + chk.get("label", "")] = (x + 12, yy, w - 24, 18)
+                yy += 24
+            for b in p.get("buttons", []):
+                bw = min(w - 24, len(b) * 8.5 + 24)
+                self.add(f'<rect x="{x + 12}" y="{yy}" width="{bw}" height="28" rx="3" fill="#F3F3F7" stroke="{MID}"/>')
+                self.add(t(x + 12 + bw / 2, yy + 19, b, 12, DARK, "600", "middle"))
+                self.anchors["button:" + b] = (x + 12, yy, bw, 28)
+                yy += 36
+            self.anchors["panel"] = (x, top, w, h)
+            return
+        # Modal dialogs (Paragraph, Font, Replace, Page Setup, etc.)
         top = p.get("top", 160)
         h = p.get("height", 280)
         x = p.get("x", 160)
@@ -389,8 +517,11 @@ class Diagram:
                 self.add(t(x + w * 0.45 + 8, yy, value, 14))
                 self.anchors["field:" + label] = (x + w * 0.45, yy - 18, w * 0.5, 26)
             yy += 38
+        default_buttons = p.get("buttons")
+        if default_buttons is None:
+            default_buttons = ["OK", "Cancel"]
         bx = x + w - 14
-        for b in reversed(p.get("buttons", ["OK", "Cancel"])):
+        for b in reversed(default_buttons):
             bw = len(b) * 8.5 + 30
             bx -= bw
             self.add(f'<rect x="{bx}" y="{top + h - 46}" width="{bw}" height="32" rx="4" fill="{SEL if b in ("OK", "Replace All", "Replace", "Print") else "#F3F3F7"}" stroke="{MID}"/>')
@@ -399,20 +530,32 @@ class Diagram:
             bx -= 10
 
     def nav_pane(self):
-        nav = self.spec.get("nav")
-        if not nav:
+        nav = self.spec.get("nav") or []
+        search = self.spec.get("navSearch")
+        if not nav and search is None:
             return
         # starts below ribbon/ruler
         top = 34 + 34 + (112 if self.spec.get("ribbon", True) else 0)
+        if self.spec.get("ruler", True):
+            top += 22
         h = self.y - top - 28
-        w = 160
-        # shift? we draw over the left grey margin of the workspace
+        w = 168
         self.add(f'<rect x="0" y="{top}" width="{w}" height="{h}" fill="#FAFAFA" stroke="{GRID}"/>')
         self.add(t(12, top + 22, "Navigation", 14, DARK, "700"))
-        yy = top + 48
+        yy = top + 44
+        if search is not None:
+            self.add(f'<rect x="10" y="{yy}" width="{w - 20}" height="26" fill="#FFFFFF" stroke="{LINE}"/>')
+            self.add(t(16, yy + 18, search or "Search document", 12, DARK if search else MID))
+            self.anchors["navSearch"] = (10, yy, w - 20, 26)
+            yy += 34
+            if self.spec.get("navResults"):
+                self.add(t(16, yy, self.spec["navResults"], 11, MID))
+                self.anchors["navResults"] = (10, yy - 12, w - 20, 18)
+                yy += 20
         for i, item in enumerate(nav):
             on = item.get("on")
-            self.add(t(16, yy, item["text"], 13, SEL if on else DARK, "700" if item.get("level", 1) == 1 else "400"))
+            indent = 16 + 10 * (int(item.get("level", 1)) - 1)
+            self.add(t(indent, yy, item["text"], 13, SEL if on else DARK, "700" if item.get("level", 1) == 1 else "400"))
             self.anchors[f"nav:{i}"] = (8, yy - 14, w - 16, 20)
             yy += 24
         self.anchors["nav"] = (0, top, w, h)
@@ -424,7 +567,13 @@ class Diagram:
                 raise KeyError(f"callout target {target!r} not drawn in figure {self.spec.get('id')}")
             x, y, w, h = self.anchors[target]
             self.add(f'<rect x="{x - 3}" y="{y - 3}" width="{w + 6}" height="{h + 6}" fill="none" stroke="{HILITE}" stroke-width="3" rx="4"/>')
-            dx, dy = c.get("badge", (x + w, y))
+            dx, dy = c.get("badge", (max(16, x - 16), y + 4))
+            if "badge" not in c:
+                # keep badges off the page text: left of the target, or right if too tight
+                if x >= 28:
+                    dx, dy = x - 16, y + min(h, 14)
+                else:
+                    dx, dy = min(W - 16, x + w + 16), y + min(h, 14)
             dx = min(max(dx, 16), W - 16)
             self.add(f'<circle cx="{dx}" cy="{dy}" r="11.5" fill="{HILITE}" stroke="#FFFFFF" stroke-width="2"/>')
             self.add(t(dx, dy + 5, c.get("n", i), 13.5, "#FFFFFF", "700", "middle"))
