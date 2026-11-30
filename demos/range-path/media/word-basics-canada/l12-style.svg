@@ -3,40 +3,66 @@
 <rect x="0" y="34" width="720" height="34" fill="#F3F3F3"/>
 <text x="10" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">File</text>
 <text x="51.6" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Home</text>
-<rect x="91.2" y="64" width="48.400000000000006" height="3" fill="#2B579A"/>
-<text x="93.2" y="56" font-size="13.5" fill="#2B579A" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Insert</text>
+<text x="93.2" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Insert</text>
 <text x="149.60000000000002" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Draw</text>
 <text x="191.20000000000002" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Design</text>
 <text x="247.60000000000002" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Layout</text>
-<text x="304.0" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">References</text>
-<text x="390.0" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Mailings</text>
-<text x="461.2" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Review</text>
-<text x="517.6" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">View</text>
-<text x="559.2" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Help</text>
+<rect x="302.0" y="64" width="92.80000000000001" height="3" fill="#2B579A"/>
+<text x="304.0" y="56" font-size="13.5" fill="#2B579A" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Table Design</text>
+<text x="404.8" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Table Layout</text>
+<text x="505.6" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">References</text>
+<text x="591.6" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Mailings</text>
+<text x="662.8000000000001" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Review</text>
+<text x="719.2" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">View</text>
+<text x="760.8000000000001" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Help</text>
 <rect x="0" y="68" width="720" height="112" fill="#FFFFFF" stroke="#C8C8C8"/>
-<rect x="9" y="76" width="42.0" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
-<text x="13" y="92" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Table</text>
-<line x1="58.0" y1="76" x2="58.0" y2="172" stroke="#C8C8C8"/>
-<text x="32.0" y="170" font-size="11.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Tables</text>
+<rect x="9" y="76" width="86.80000000000001" height="22" rx="3" fill="#FFF1E6" stroke="#B34700" stroke-width="2.5"/>
+<text x="13" y="92" font-size="11.5" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Header Row</text>
+<rect x="9" y="102" width="86.80000000000001" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="13" y="118" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">First Column</text>
+<rect x="9" y="128" width="86.80000000000001" height="22" rx="3" fill="#FFF1E6" stroke="#B34700" stroke-width="2.5"/>
+<text x="13" y="144" font-size="11.5" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Banded Rows</text>
+<rect x="99.80000000000001" y="76" width="67.6" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="103.80000000000001" y="92" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Total Row</text>
+<line x1="174.4" y1="76" x2="174.4" y2="172" stroke="#C8C8C8"/>
+<text x="90.2" y="170" font-size="11.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Table Style Options</text>
+<rect x="181.4" y="76" width="125.19999999999999" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="185.4" y="92" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Grid Table 1 Light</text>
+<rect x="181.4" y="102" width="125.19999999999999" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="185.4" y="118" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">List Table 1</text>
+<rect x="181.4" y="128" width="125.19999999999999" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="185.4" y="144" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Plain Table</text>
+<line x1="313.6" y1="76" x2="313.6" y2="172" stroke="#C8C8C8"/>
+<text x="246.0" y="170" font-size="11.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Table Styles</text>
 <rect x="0" y="180" width="720" height="22" fill="#F7F7F7" stroke="#C8C8C8"/>
 <rect x="0" y="180" width="90" height="22" fill="#E4E4E4"/>
 <rect x="630" y="180" width="90" height="22" fill="#E4E4E4"/>
-<line x1="90" y1="188" x2="90" y2="202" stroke="#4A4A4A"/>
-<text x="93" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0</text>
-<line x1="160" y1="188" x2="160" y2="202" stroke="#4A4A4A"/>
-<text x="163" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">1</text>
-<line x1="230" y1="188" x2="230" y2="202" stroke="#4A4A4A"/>
-<text x="233" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">2</text>
-<line x1="300" y1="188" x2="300" y2="202" stroke="#4A4A4A"/>
-<text x="303" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">3</text>
-<line x1="370" y1="188" x2="370" y2="202" stroke="#4A4A4A"/>
-<text x="373" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4</text>
-<line x1="440" y1="188" x2="440" y2="202" stroke="#4A4A4A"/>
-<text x="443" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">5</text>
-<line x1="510" y1="188" x2="510" y2="202" stroke="#4A4A4A"/>
-<text x="513" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">6</text>
-<line x1="580" y1="188" x2="580" y2="202" stroke="#4A4A4A"/>
-<text x="583" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7</text>
+<line x1="90.0" y1="186" x2="90.0" y2="202" stroke="#4A4A4A"/>
+<text x="92.0" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0</text>
+<line x1="122.72727272727272" y1="192" x2="122.72727272727272" y2="202" stroke="#4A4A4A"/>
+<line x1="155.45454545454544" y1="186" x2="155.45454545454544" y2="202" stroke="#4A4A4A"/>
+<text x="157.45454545454544" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">2</text>
+<line x1="188.1818181818182" y1="192" x2="188.1818181818182" y2="202" stroke="#4A4A4A"/>
+<line x1="220.9090909090909" y1="186" x2="220.9090909090909" y2="202" stroke="#4A4A4A"/>
+<text x="222.9090909090909" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4</text>
+<line x1="253.63636363636363" y1="192" x2="253.63636363636363" y2="202" stroke="#4A4A4A"/>
+<line x1="286.3636363636364" y1="186" x2="286.3636363636364" y2="202" stroke="#4A4A4A"/>
+<text x="288.3636363636364" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">6</text>
+<line x1="319.0909090909091" y1="192" x2="319.0909090909091" y2="202" stroke="#4A4A4A"/>
+<line x1="351.8181818181818" y1="186" x2="351.8181818181818" y2="202" stroke="#4A4A4A"/>
+<text x="353.8181818181818" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">8</text>
+<line x1="384.54545454545456" y1="192" x2="384.54545454545456" y2="202" stroke="#4A4A4A"/>
+<line x1="417.27272727272725" y1="186" x2="417.27272727272725" y2="202" stroke="#4A4A4A"/>
+<text x="419.27272727272725" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">10</text>
+<line x1="450.0" y1="192" x2="450.0" y2="202" stroke="#4A4A4A"/>
+<line x1="482.72727272727275" y1="186" x2="482.72727272727275" y2="202" stroke="#4A4A4A"/>
+<text x="484.72727272727275" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12</text>
+<line x1="515.4545454545455" y1="192" x2="515.4545454545455" y2="202" stroke="#4A4A4A"/>
+<line x1="548.1818181818182" y1="186" x2="548.1818181818182" y2="202" stroke="#4A4A4A"/>
+<text x="550.1818181818182" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">14</text>
+<line x1="580.9090909090909" y1="192" x2="580.9090909090909" y2="202" stroke="#4A4A4A"/>
+<line x1="613.6363636363636" y1="186" x2="613.6363636363636" y2="202" stroke="#4A4A4A"/>
+<text x="615.6363636363636" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">16</text>
 <rect x="0" y="202" width="720" height="340" fill="#605E5C"/>
 <rect x="100.0" y="214" width="520" height="316" fill="#FFFFFF" stroke="#8A8A8A"/>
 <text x="128.0" y="252" font-size="20" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Ice rental times</text>
@@ -66,30 +92,15 @@
 <text x="482.0" y="328" font-size="12" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">120</text>
 <rect x="0" y="542" width="720" height="28" fill="#F3F3F3" stroke="#C8C8C8"/>
 <text x="12" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Page 1 of 1</text>
-<text x="150" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0 words</text>
+<text x="150" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">17 words</text>
 <text x="280" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">English (Canada)</text>
 <text x="704" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">100%</text>
-<rect x="404" y="204" width="280" height="210" fill="#000" opacity="0.18"/>
-<rect x="400" y="200" width="280" height="210" fill="#FFFFFF" stroke="#4A4A4A"/>
-<rect x="400" y="200" width="280" height="34" fill="#F3F3F3" stroke="#4A4A4A"/>
-<text x="412" y="223" font-size="15" fill="#1F1F1F" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Table Design</text>
-<text x="414" y="262" font-size="14" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Header Row</text>
-<rect x="526.0" y="244" width="140.0" height="26" fill="#FFF" stroke="#8A8A8A"/>
-<text x="534.0" y="262" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">On</text>
-<text x="414" y="300" font-size="14" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Banded Rows</text>
-<rect x="526.0" y="282" width="140.0" height="26" fill="#FFF" stroke="#8A8A8A"/>
-<text x="534.0" y="300" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">On</text>
-<text x="414" y="338" font-size="14" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Style</text>
-<rect x="526.0" y="320" width="140.0" height="26" fill="#FFF" stroke="#8A8A8A"/>
-<text x="534.0" y="338" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Grid Table 1 Light</text>
-<rect x="619.0" y="364" width="47.0" height="32" rx="4" fill="#2B579A" stroke="#4A4A4A"/>
-<text x="642.5" y="385" font-size="14.5" fill="#FFFFFF" font-weight="600" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">OK</text>
 <rect x="125.0" y="265" width="470" height="72" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
-<circle cx="592.0" cy="268" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
-<text x="592.0" y="273" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">1</text>
-<rect x="523.0" y="241" width="146.0" height="32" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
-<circle cx="666.0" cy="244" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
-<text x="666.0" y="249" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
-<rect x="523.0" y="279" width="146.0" height="32" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
-<circle cx="666.0" cy="282" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
-<text x="666.0" y="287" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3</text></svg>
+<circle cx="112.0" cy="282" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="112.0" y="287" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">1</text>
+<rect x="6" y="73" width="92.80000000000001" height="28" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
+<circle cx="111.80000000000001" cy="90" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="111.80000000000001" y="95" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
+<rect x="6" y="125" width="92.80000000000001" height="28" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
+<circle cx="111.80000000000001" cy="142" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="111.80000000000001" y="147" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3</text></svg>

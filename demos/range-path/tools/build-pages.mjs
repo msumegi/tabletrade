@@ -455,7 +455,9 @@ function studyPlanPage(course, navLabel) {
     if (it.kind === "project") return `<h3><a href="../projects/#${esc(it.project.id)}">${esc(it.project.title)}</a> <span class="meta">about ${it.minutes} min</span></h3><ul class="plan-list">${box("P:" + it.project.id, "Project done: every answer right", `data-plan-extra="${esc(it.project.id)}"`)}</ul>`;
     const L = it.lesson;
     const items = (L.sections || []).filter((sec) => !sec.optional).map((sec) => box("L" + it.n + ":" + sec.id, "Read: " + esc(sec.title), `data-plan-lesson="${it.n}" data-plan-section="${esc(sec.id)}"`)).join("");
-    const tryIt = L.assignment ? box("L" + it.n + ":tryit", "Try it: " + esc(L.assignment.title || "practice task"), `data-plan-lesson="${it.n}" data-plan-assignment="1"`) : "";
+    const rawTry = (L.assignment && L.assignment.title) || "practice task";
+    const tryTitle = rawTry.replace(/^Try it:\s*/i, "");
+    const tryIt = L.assignment ? box("L" + it.n + ":tryit", "Try it: " + esc(tryTitle), `data-plan-lesson="${it.n}" data-plan-assignment="1"`) : "";
     const quiz = L.quiz && L.quiz.length ? box("L" + it.n + ":quiz", "Lesson " + it.n + " quiz (" + L.quiz.length + " questions)", `data-plan-lesson="${it.n}" data-plan-quiz="1"`) : "";
     const more = L.practiceMore ? box("L" + it.n + ":more", esc(L.practiceMore.title) + " (about " + L.practiceMore.minutes + " min)", `data-plan-extra="${esc(L.practiceMore.id)}"`) : "";
     return `<h3><a href="../lesson-${it.n}/">Lesson ${it.n}. ${esc(L.title)}</a> <span class="meta">about ${it.minutes} min</span></h3><ul class="plan-list">${items}${tryIt}${more}${quiz}</ul>`;

@@ -59,12 +59,12 @@
   "youNeed": [
    "Word for Microsoft 365 on Windows or Mac, or Word for the web (free with a Microsoft account). A few steps differ on a Mac or the web. The lessons say where.",
    "A way to download and open .docx files.",
-   "Plan on about 2 hours a week for 9 weeks, or faster if you like. The exact total is on the course page, as a calculated estimate. That includes a harder Practice more task in every lesson, 4 spaced reviews and 3 longer projects. The printable study plan on the course page shows a weekly pace. You can stop after any section. Your place is saved on this device."
+   "Plan on about 2 hours a week for 8 weeks, or faster if you like. The exact total is on the course page, as a calculated estimate. That includes a harder Practice more task in every lesson, 4 spaced reviews and 3 longer projects. The printable study plan on the course page shows a weekly pace. You can stop after any section. Your place is saved on this device."
   ],
-  "hoursLabel": "About 17.6 hours in total: 14 lessons of about 62 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 2.9 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
-  "estimatedMinutes": 1055,
+  "hoursLabel": "About 17.6 hours in total: 14 lessons of about 63 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 2.9 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+  "estimatedMinutes": 1057,
   "minutesSplit": {
-   "lessons": 875,
+   "lessons": 877,
    "practiceMore": 174,
    "projects": 135,
    "exam": 45
@@ -237,7 +237,7 @@
     "choices": [
      {
       "id": "A",
-      "text": "Password files that cannot be printed"
+      "text": "PDF files only, never a Word document"
      },
      {
       "id": "B",
@@ -371,7 +371,7 @@
      },
      {
       "id": "B",
-      "text": "Email your password to yourself in plain text"
+      "text": "Write the password in a comment in the same file"
      },
      {
       "id": "C",
@@ -397,11 +397,11 @@
      },
      {
       "id": "B",
-      "text": "A music file"
+      "text": "A Word template (.dotx)"
      },
      {
       "id": "C",
-      "text": "A .zip of the printer"
+      "text": "A rich text (.rtf) copy"
      },
      {
       "id": "D",
@@ -423,7 +423,7 @@
      },
      {
       "id": "B",
-      "text": "The entire printer queue"
+      "text": "Every comment in the file"
      },
      {
       "id": "C",
@@ -731,7 +731,7 @@
     "choices": [
      {
       "id": "A",
-      "text": "Delete the whole document as the first fix"
+      "text": "Clear the tab stops from every paragraph as the first fix"
      },
      {
       "id": "B",
@@ -743,7 +743,7 @@
      },
      {
       "id": "D",
-      "text": "Add a password"
+      "text": "Change the style set"
      }
     ],
     "answerHash": "fbc86b2d48bfa1a7c298358b",
@@ -839,7 +839,7 @@
      },
      {
       "id": "B",
-      "text": "A password"
+      "text": "A footnote"
      },
      {
       "id": "C",
@@ -899,7 +899,7 @@
      },
      {
       "id": "D",
-      "text": "The Microsoft account password"
+      "text": "The file's Title in File > Info"
      }
     ],
     "answerHash": "0d59b8723498585e03fa16e6",
@@ -939,19 +939,19 @@
     "choices": [
      {
       "id": "A",
-      "text": "Half a metre"
+      "text": "1.27 cm on all sides, which is the Narrow setting"
      },
      {
       "id": "B",
-      "text": "Zero, with text at the edge of the page"
+      "text": "2.54 cm top and bottom and 1.91 cm left and right, which is the Moderate setting"
      },
      {
       "id": "C",
-      "text": "About 2.5 cm, or the Moderate setting"
+      "text": "About 2.54 cm on all sides, which is the Normal setting"
      },
      {
       "id": "D",
-      "text": "The same as a page border"
+      "text": "2.54 cm left and right and 1.91 cm top and bottom"
      }
     ],
     "answerHash": "2348d454b959320cff7f6f90",
@@ -1025,7 +1025,7 @@
      },
      {
       "id": "C",
-      "text": "Only the password"
+      "text": "Only the author's name"
      },
      {
       "id": "D",
@@ -1181,7 +1181,7 @@
      },
      {
       "id": "C",
-      "text": "Add a SIN to the footer, then print"
+      "text": "Add a private home address to the footer, then print"
      },
      {
       "id": "D",
@@ -1307,7 +1307,7 @@
      },
      {
       "id": "B",
-      "text": "Add a SIN to the footer"
+      "text": "Add a private home address to the footer"
      },
      {
       "id": "C",
@@ -1359,7 +1359,7 @@
      },
      {
       "id": "B",
-      "text": "Change the paper to A4"
+      "text": "Change the paper to Legal"
      },
      {
       "id": "C",
@@ -1411,7 +1411,7 @@
      },
      {
       "id": "B",
-      "text": "You want to delete the file"
+      "text": "You want to set English (Canada)"
      },
      {
       "id": "C",
@@ -1541,7 +1541,7 @@
      },
      {
       "id": "B",
-      "text": "Impossible in Word"
+      "text": "Only available in Word for the web, not in the desktop program"
      },
      {
       "id": "C",
@@ -1575,7 +1575,7 @@
      },
      {
       "id": "D",
-      "text": "Passwords"
+      "text": "Paper size"
      }
     ],
     "answerHash": "21bffd4d47ff4d7ab9b6c52f",
@@ -1589,7 +1589,7 @@
     "choices": [
      {
       "id": "A",
-      "text": "The file was encrypted"
+      "text": "The table was converted to a picture"
      },
      {
       "id": "B",
@@ -1701,7 +1701,7 @@
      },
      {
       "id": "C",
-      "text": "Encrypt the table"
+      "text": "Convert the table to a picture"
      },
      {
       "id": "D",
@@ -1749,7 +1749,7 @@
      },
      {
       "id": "B",
-      "text": "Canada has no tax agency"
+      "text": "Word cannot save a .docx letter"
      },
      {
       "id": "C",
@@ -1771,11 +1771,11 @@
     "choices": [
      {
       "id": "A",
-      "text": "A photo essay"
+      "text": "A one-page document with no headings or contact details"
      },
      {
       "id": "B",
-      "text": "At least five pages, with every job since childhood in equal detail"
+      "text": "At least five pages, with every role in equal detail, including unrelated work"
      },
      {
       "id": "C",
@@ -1797,7 +1797,7 @@
     "choices": [
      {
       "id": "A",
-      "text": "To whom it may still concern, followed by a photo"
+      "text": "To whom it may concern, with no job title and a photo of the applicant"
      },
      {
       "id": "B",
@@ -1805,11 +1805,11 @@
      },
      {
       "id": "C",
-      "text": "Hey!!!"
+      "text": "Hi there,"
      },
      {
       "id": "D",
-      "text": "A blank page with no greeting and a SIN"
+      "text": "No greeting at all, and a request for a Social Insurance Number"
      }
     ],
     "answerHash": "3e04491df7b75ccd3a4d780c",
@@ -1831,11 +1831,11 @@
      },
      {
       "id": "C",
-      "text": "Convert the file to an image and delete the .docx"
+      "text": "Remove your contact details before you send it"
      },
      {
       "id": "D",
-      "text": "Add a glow text effect to every heading"
+      "text": "Apply WordArt to every heading"
      }
     ],
     "answerHash": "ef81ec5aaa595201301b1a8f",
@@ -1879,7 +1879,7 @@
      },
      {
       "id": "B",
-      "text": "Add more glow"
+      "text": "Apply a second WordArt style on top of the first"
      },
      {
       "id": "C",
@@ -1887,7 +1887,7 @@
      },
      {
       "id": "D",
-      "text": "Delete the whole newsletter"
+      "text": "Convert the title to a table and delete the heading style"
      }
     ],
     "answerHash": "3bb3f8a74d3bd51d0a75c11e",
@@ -1981,7 +1981,7 @@
    "title": "Get to know Word",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 9.7,
+    "reading": 9.5,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -1992,7 +1992,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1460,
+    "teachingWords": 1426,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -2173,7 +2173,7 @@
         "Home is the tab you use most: font, lists and styles live there.",
         "View > Print Layout shows the page, header and footer.",
         "The status bar shows the page number, the word count and English (Canada).",
-        "Ctrl+Home jumps to the start. Ctrl+End jumps to the end. On a Mac, use Command.",
+        "Ctrl+Home jumps to the start. Ctrl+End jumps to the end. On a Mac, Command+Up Arrow jumps to the start of the document, and Command+Down Arrow jumps to the end.",
         "Heading 1 is on the Home tab, in the Styles group.",
         "Double-click the top of the page to type a header."
        ]
@@ -2323,7 +2323,7 @@
       },
       {
        "id": "B",
-       "text": "Share your password with the next person"
+       "text": "Leave the file unsaved on a shared computer"
       },
       {
        "id": "C",
@@ -2343,7 +2343,7 @@
      "href": "../../../practice/word-basics-canada/lesson-01-practice.docx",
      "name": "lesson-01-practice.docx",
      "downloadName": "lesson-01-practice.docx",
-     "bytes": 36880,
+     "bytes": 36893,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-01-practice.docx",
      "solved": false
@@ -2352,7 +2352,7 @@
      "href": "../../../practice/word-basics-canada/lesson-01-answers.docx",
      "name": "lesson-01-answers.docx",
      "downloadName": "lesson-01-answers.docx",
-     "bytes": 38017,
+     "bytes": 37496,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-01-answers.docx",
      "solved": true
@@ -2362,28 +2362,21 @@
     "id": "l1-tryit",
     "title": "Try it: Style the title and add a header",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-01-practice.docx.</p><ol><li>Click in the first line, Saturday supper.</li><li>On the Home tab, in the Styles group, click Heading 1.</li><li>Double-click near the top of the page to open the header, or click Insert, then Header, then a blank header.</li><li>Type Castor Community Hall. Click Close Header and Footer, or press Esc.</li><li>Click in the title again. Look at the Styles group. The selected style is the answer for the first two boxes.</li></ol><p>Type the answers you see. The answer file shows in Practice files after you tick “I tried this” or get every answer right.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph (the short title at the top).</li><li>Add a header. Type the hall name as it appears in the line that includes a street number. Use only the hall name, not the street.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
     "answers": [
      {
       "id": "l1-tryit-1",
-      "label": "First heading on the page",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "6cebd87eb4fac057ef1db72e"
-     },
-     {
-      "id": "l1-tryit-2",
-      "label": "Style of that heading",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "78d6293bd89de0dfe82f37a9"
-     },
-     {
-      "id": "l1-tryit-3",
       "label": "Text in the header",
       "numeric": false,
       "tolerance": 0,
-      "hash": "ae53ea82c31dc0a1d498d638"
+      "hash": "18804e5c67562c0b19c58c14"
+     },
+     {
+      "id": "l1-tryit-2",
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "ba1cc3bedc433dc40d24a729"
      }
     ]
    },
@@ -2392,21 +2385,21 @@
     "title": "Practice more: A longer ice notice",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>The arena has a longer notice with a title and two parts. This task gives you more practice with styles, a header and a footer.</p><ol><li>Open lesson-01-more-practice.docx.</li><li>Apply Heading 1 to the first line, Castor Arena ice times.</li><li>Apply Heading 2 to Public skating and to Minor hockey.</li><li>Add the header Castor Arena and the footer Winter 2026.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Apply Heading 2 to each short section title under the main title (there is more than one).</li><li>Add a header that uses only the first two words of the main title.</li><li>Add a footer that uses the season and year as they appear on the last line of the file.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l1-more-1",
-      "label": "First Heading 1",
+      "label": "Header text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "6942f0c3d39049de22154258"
+      "hash": "485372037e294246c558f154"
      },
      {
       "id": "l1-more-2",
-      "label": "First Heading 2",
+      "label": "Footer text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "be6a8bcc1784a27446fa6400"
+      "hash": "468c3ef706c2d2cd9c6478fc"
      },
      {
       "id": "l1-more-3",
@@ -2414,20 +2407,6 @@
       "numeric": true,
       "tolerance": 0,
       "hash": "af11b28ff91dc56ab0a58ceb"
-     },
-     {
-      "id": "l1-more-4",
-      "label": "Footer text",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "dc931d4f8ed2563ec2e0c38c"
-     },
-     {
-      "id": "l1-more-5",
-      "label": "Header text",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "f8904654e14143f294ce276c"
      }
     ],
     "minutes": 12,
@@ -2436,7 +2415,7 @@
       "href": "../../../practice/word-basics-canada/lesson-01-more-practice.docx",
       "name": "lesson-01-more-practice.docx",
       "downloadName": "lesson-01-more-practice.docx",
-      "bytes": 36830,
+      "bytes": 36853,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-01-more-practice.docx",
       "solved": false
@@ -2445,7 +2424,7 @@
       "href": "../../../practice/word-basics-canada/lesson-01-more-answers.docx",
       "name": "lesson-01-more-answers.docx",
       "downloadName": "lesson-01-more-answers.docx",
-      "bytes": 37966,
+      "bytes": 37992,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-01-more-answers.docx",
       "solved": true
@@ -2469,7 +2448,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1313,
+    "teachingWords": 1322,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -2674,7 +2653,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Forever in the printer"
+       "text": "Until you close Word, even if you have not saved"
       },
       {
        "id": "B",
@@ -2798,7 +2777,7 @@
       },
       {
        "id": "B",
-       "text": "Word emails you the password the next day, always"
+       "text": "Word stores the password in the document footer automatically"
       },
       {
        "id": "C",
@@ -2806,7 +2785,7 @@
       },
       {
        "id": "D",
-       "text": "The password is printed in the footer"
+       "text": "The password is stored in File > Info as the Title"
       }
      ],
      "answerHash": "a4d19ce457cf30eb5a032f91",
@@ -2818,7 +2797,7 @@
      "href": "../../../practice/word-basics-canada/lesson-02-practice.docx",
      "name": "lesson-02-practice.docx",
      "downloadName": "lesson-02-practice.docx",
-     "bytes": 36826,
+     "bytes": 36842,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-02-practice.docx",
      "solved": false
@@ -2827,7 +2806,7 @@
      "href": "../../../practice/word-basics-canada/lesson-02-answers.docx",
      "name": "lesson-02-answers.docx",
      "downloadName": "lesson-02-answers.docx",
-     "bytes": 36837,
+     "bytes": 37226,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-02-answers.docx",
      "solved": true
@@ -2835,60 +2814,60 @@
    ],
    "assignment": {
     "id": "l2-tryit",
-    "title": "Try it: Set the title and author",
+    "title": "Try it: Set the title, author, and Mark as Final",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-02-practice.docx.</p><ol><li>Click File, then Info.</li><li>Set the Title to Saturday supper notice.</li><li>Set the Author to Mona Gill.</li><li>Return to the page. The first line should still be the heading of the notice.</li></ol><p>Type the answers you see in File &gt; Info, and the heading on the page.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>In File &gt; Info, set the Title to the first heading, exactly as it appears.</li><li>Set the Author to the person named in the last paragraph (the name only).</li><li>Click File &gt; Info &gt; Protect Document &gt; Mark as Final. If Word asks, click OK.</li></ol><p>Type the answers you see in File &gt; Info after you make the changes.</p>",
     "answers": [
      {
       "id": "l2-tryit-1",
-      "label": "Title in File > Info",
+      "label": "Title in File Info",
       "numeric": false,
       "tolerance": 0,
-      "hash": "a3858f3ff3e4f5f484628d04"
+      "hash": "4553593f886c8acc3583efe1"
      },
      {
       "id": "l2-tryit-2",
-      "label": "Author in File > Info",
+      "label": "Author in File Info",
       "numeric": false,
       "tolerance": 0,
       "hash": "4db220d77ad7359e1032e314"
      },
      {
       "id": "l2-tryit-3",
-      "label": "First heading on the page",
+      "label": "Marked as final",
       "numeric": false,
       "tolerance": 0,
-      "hash": "48091e318055a88f295d154f"
+      "hash": "0887b342539ec1b467bc2ee8"
      }
     ]
    },
    "practiceMore": {
     "id": "l2-more",
-    "title": "Practice more: A letter with a title, author and header",
+    "title": "Practice more: File Info on a council letter",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A plain letter needs a clear File Info title, the right author, and a simple header.</p><ol><li>Open lesson-02-more-practice.docx.</li><li>In File &gt; Info, set the Title to Council enquiry letter and the Author to Jordan Lee.</li><li>Add the header Personal letterhead.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Set the Title in File &gt; Info to the first heading, exactly.</li><li>Set the Author to the person named in the last paragraph.</li><li>Mark the file as Final (File &gt; Info &gt; Protect Document &gt; Mark as Final).</li></ol><p>Type the answers you see in File &gt; Info after you make the changes.</p>",
     "answers": [
      {
       "id": "l2-more-1",
-      "label": "Title in File > Info",
+      "label": "Title in File Info",
       "numeric": false,
       "tolerance": 0,
       "hash": "a88fdf9c2b8854d7b9c1e630"
      },
      {
       "id": "l2-more-2",
-      "label": "Author in File > Info",
+      "label": "Author in File Info",
       "numeric": false,
       "tolerance": 0,
       "hash": "359c134bda59fa2e11c5dbff"
      },
      {
       "id": "l2-more-3",
-      "label": "Header text",
+      "label": "Marked as final",
       "numeric": false,
       "tolerance": 0,
-      "hash": "4ac8df01fc3af6af57aa990e"
+      "hash": "47598cc75ea6f7b16e6918b8"
      }
     ],
     "minutes": 12,
@@ -2897,7 +2876,7 @@
       "href": "../../../practice/word-basics-canada/lesson-02-more-practice.docx",
       "name": "lesson-02-more-practice.docx",
       "downloadName": "lesson-02-more-practice.docx",
-      "bytes": 36824,
+      "bytes": 36830,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-02-more-practice.docx",
       "solved": false
@@ -2906,7 +2885,7 @@
       "href": "../../../practice/word-basics-canada/lesson-02-more-answers.docx",
       "name": "lesson-02-more-answers.docx",
       "downloadName": "lesson-02-more-answers.docx",
-      "bytes": 37409,
+      "bytes": 37210,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-02-more-answers.docx",
       "solved": true
@@ -2919,7 +2898,7 @@
    "title": "Edit, find, and replace",
    "minutes": 60,
    "minutesBreakdown": {
-    "reading": 8.0,
+    "reading": 8.1,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -2930,7 +2909,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1206,
+    "teachingWords": 1209,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -2946,7 +2925,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Editing starts with picking the text you want to change. Click and drag to pick a word or a sentence. Double-click a word to pick that word. Triple-click to pick a whole paragraph. <kbd>Ctrl</kbd>+<kbd>A</kbd> picks everything in the file. Hold <kbd>Shift</kbd> and press an arrow key to grow the selection without the mouse.</p><p>Once text is picked, you can replace it by typing. You can also press <kbd>Delete</kbd> or <kbd>Backspace</kbd> to remove it. If you pick too much, click once to clear the selection and try again. A common mix-up is to type while a whole paragraph is picked, and watch the paragraph vanish. If that happens, undo right away.</p><p><strong>Undo</strong> takes back the last change. Press <kbd>Ctrl</kbd>+<kbd>Z</kbd>, or click Undo on the Quick Access Toolbar at the top of the window. You can undo more than once. <strong>Redo</strong> puts a change back. Press <kbd>Ctrl</kbd>+<kbd>Y</kbd>, or click Redo. Undo is your friend. Use it as soon as you see a mistake, before you type something new.</p><p>On a Mac, undo is <kbd>Command</kbd>+<kbd>Z</kbd> and redo is often <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>. Word for the web also has Undo and Redo on the toolbar. If a file is in OneDrive with AutoSave, undo still works for the changes in this session. That is one more reason not to panic after a bad edit.</p>"
+       "html": "<p>Editing starts with picking the text you want to change. Click and drag to pick a word or a sentence. Double-click a word to pick that word. Triple-click to pick a whole paragraph. <kbd>Ctrl</kbd>+<kbd>A</kbd> picks everything in the file. Hold <kbd>Shift</kbd> and press an arrow key to grow the selection without the mouse.</p><p>Once text is picked, you can replace it by typing. You can also press <kbd>Delete</kbd> or <kbd>Backspace</kbd> to remove it. If you pick too much, click once to clear the selection and try again. A common mix-up is to type while a whole paragraph is picked, and watch the paragraph vanish. If that happens, undo right away.</p><p><strong>Undo</strong> takes back the last change. Press <kbd>Ctrl</kbd>+<kbd>Z</kbd>, or click Undo on the Quick Access Toolbar at the top of the window. You can undo more than once. <strong>Redo</strong> puts a change back. Press <kbd>Ctrl</kbd>+<kbd>Y</kbd>, or click Redo. Undo is your friend. Use it as soon as you see a mistake, before you type something new.</p><p>On a Mac, undo is <kbd>Command</kbd>+<kbd>Z</kbd> and redo is <kbd>Command</kbd>+<kbd>Y</kbd>. Word for the web also has Undo and Redo on the toolbar. If a file is in OneDrive with AutoSave, undo still works for the changes in this session. That is one more reason not to panic after a bad edit.</p>"
       }
      ],
      "minutes": 2
@@ -3102,7 +3081,7 @@
        "id": "l3-cheat",
        "title": "Edit, find, and replace",
        "items": [
-        "Ctrl+Z undoes. Ctrl+Y or Ctrl+Shift+Z redoes. On a Mac, use Command.",
+        "Ctrl+Z undoes. Ctrl+Y redoes. On a Mac, redo is Command+Y.",
         "Ctrl+X cuts, Ctrl+C copies, Ctrl+V pastes.",
         "Paste Options can keep the look, merge it, or paste text only.",
         "Ctrl+F finds a word and shows how many matches there are.",
@@ -3147,7 +3126,7 @@
       }
      ],
      "answerHash": "82fdf873340bc744e1769b33",
-     "sealed": "b629df86aaff8ab1a462d91e2ff93677784db0dd7cf53670b9206f953f0e006a910a5dac55de76985d368a20a82b05bec05dbda12915e434582495835a02c5dac3272e176065e1ee420d"
+     "sealed": "b629df86aaff8ab1a462d91e2ff93677784db0dd7cf53670b9206f953f0e006a910a5dac55de76985d368a20a82b05bec05dbda12915e434582495835a02c5dac3272e176065e1ee4203152353375a6f5205a955169171181d2a49c2f7c360e8570e2a93c5a8b7dd"
     },
     {
      "id": "l3-q2",
@@ -3191,7 +3170,7 @@
       },
       {
        "id": "D",
-       "text": "Paste as a password"
+       "text": "Paste as a link to the original file"
       }
      ],
      "answerHash": "0d376da8feb068f4bbf97ad2",
@@ -3275,7 +3254,7 @@
      "href": "../../../practice/word-basics-canada/lesson-03-practice.docx",
      "name": "lesson-03-practice.docx",
      "downloadName": "lesson-03-practice.docx",
-     "bytes": 36913,
+     "bytes": 36928,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-03-practice.docx",
      "solved": false
@@ -3284,7 +3263,7 @@
      "href": "../../../practice/word-basics-canada/lesson-03-answers.docx",
      "name": "lesson-03-answers.docx",
      "downloadName": "lesson-03-answers.docx",
-     "bytes": 36914,
+     "bytes": 36929,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-03-answers.docx",
      "solved": true
@@ -3292,67 +3271,53 @@
    ],
    "assignment": {
     "id": "l3-tryit",
-    "title": "Try it: Change center to centre",
+    "title": "Try it: Replace one US spelling",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-03-practice.docx.</p><ol><li>Press Ctrl+H, or click Home &gt; Replace.</li><li>In Find what, type center. In Replace with, type centre.</li><li>Click Find Next and read a match. If it is the US spelling of the word, click Replace All.</li><li>Press Ctrl+F and search for centre, then for center, to confirm the counts.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Use Home &gt; Replace, or Ctrl+H (on a Mac, Control+H — Command+H hides Word).</li><li>Replace the US spelling of the word for the middle of a space (it ends in -er) with the Canadian spelling (the same word ending in -re). Change every match of that one word only.</li></ol><p>Type the counts you see with Find after the replace.</p>",
     "answers": [
      {
       "id": "l3-tryit-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "How many times the Canadian spelling appears",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "df845a2c84c97893798f9624"
+      "hash": "44bc72efb4d9adda1685efba"
      },
      {
       "id": "l3-tryit-2",
-      "label": "How many times centre appears",
+      "label": "How many times the US spelling remains",
       "numeric": true,
       "tolerance": 0,
-      "hash": "ac1839a403a7720204b9c47c"
-     },
-     {
-      "id": "l3-tryit-3",
-      "label": "How many times center appears after the change",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "63c5410cd9468312ad16ed9f"
+      "hash": "ca9668af16a062c51ff3708a"
      }
     ]
    },
    "practiceMore": {
     "id": "l3-more",
-    "title": "Practice more: Fix colour and centre in one sweep",
+    "title": "Practice more: Fix more US spellings",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A decoration note uses US spelling for both color and center.</p><ol><li>Open lesson-03-more-practice.docx.</li><li>Replace color with colour, then center with centre. Check a match before you use Replace All.</li><li>Use Find to count colour and centre, and to confirm color is gone.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Use Find and Replace to change each US spelling of colour (the -or form) and favourite (the -or form) to the Canadian spelling.</li><li>Do not change any other words.</li></ol><p>Type the counts you see with Find after the replace.</p>",
     "answers": [
      {
       "id": "l3-more-1",
-      "label": "How many times colour appears",
+      "label": "How many times the US spelling of colour remains",
       "numeric": true,
       "tolerance": 0,
-      "hash": "39122b7e8234f80dcc2d4ae3"
+      "hash": "36938ecc326f3638ed0b355d"
      },
      {
       "id": "l3-more-2",
-      "label": "How many times centre appears",
+      "label": "How many times the US spelling of favourite remains",
       "numeric": true,
       "tolerance": 0,
-      "hash": "17540f422d6d5db22e66cf46"
+      "hash": "1c5f796cecb2da3836c80e47"
      },
      {
       "id": "l3-more-3",
-      "label": "How many times color appears",
+      "label": "How many times the Canadian spelling of colour appears",
       "numeric": true,
       "tolerance": 0,
-      "hash": "3b449f8af34d33b6604d88e0"
-     },
-     {
-      "id": "l3-more-4",
-      "label": "First heading",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "813ba9eaaca31181efdf2b01"
+      "hash": "46f1fd2349381cb989b8703c"
      }
     ],
     "minutes": 12,
@@ -3361,7 +3326,7 @@
       "href": "../../../practice/word-basics-canada/lesson-03-more-practice.docx",
       "name": "lesson-03-more-practice.docx",
       "downloadName": "lesson-03-more-practice.docx",
-      "bytes": 36872,
+      "bytes": 36867,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-03-more-practice.docx",
       "solved": false
@@ -3370,7 +3335,7 @@
       "href": "../../../practice/word-basics-canada/lesson-03-more-answers.docx",
       "name": "lesson-03-more-answers.docx",
       "downloadName": "lesson-03-more-answers.docx",
-      "bytes": 36874,
+      "bytes": 36862,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-03-more-answers.docx",
       "solved": true
@@ -3383,7 +3348,7 @@
    "title": "Work with more than one document",
    "minutes": 67,
    "minutesBreakdown": {
-    "reading": 9.6,
+    "reading": 9.9,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -3394,7 +3359,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1435,
+    "teachingWords": 1484,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -3463,18 +3428,18 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>When you paste a table or a chart from Excel, Word offers more than one paste. A normal paste <strong>embeds</strong> a copy. The numbers then live in the Word file. If someone later changes the Excel file, the Word copy does not change. That is often what you want for a flyer that must stay correct on the day you print it.</p><p>A <strong>link</strong> keeps a tie to the other file. If the Excel file changes, the Word file can update. That is useful for a weekly report that should always show the latest totals. It is risky for a notice you will email, because the link breaks if the Excel file moves, is renamed, or is not sent with the Word file. If a person at another council opens the letter, they may see a broken link or an old cached value.</p><p>For this course, prefer a regular paste that embeds a copy, unless you have a clear reason to link, and you control both files. If you do link, keep both files in the same folder, and test the link after you move them. Word for the web has fewer paste-link options. Use the desktop program when you need this choice.</p><p>A related idea is an embedded object, such as a small Excel table that you can double-click to edit inside Word. That still stores a copy in the Word file. It can make the file larger. For a simple fee table, a Word table is enough, which you will build in lesson 12 and in this lesson's practice.</p>"
+       "html": "<p>When you paste a table or a chart from Excel, Word offers more than one paste. A normal paste <strong>embeds</strong> a copy. The numbers then live in the Word file. If someone later changes the Excel file, the Word copy does not change. That is often what you want for a flyer that must stay correct on the day you print it.</p><p>A <strong>link</strong> keeps a tie to the other file. If the Excel file changes, the Word file can update. That is useful for a weekly report that should always show the latest totals. It is risky for a notice you will email, because the link breaks if the Excel file moves, is renamed, or is not sent with the Word file. If a person at another council opens the letter, they may see a broken link or an old cached value.</p><p>For this course, prefer a regular paste, which inserts a static copy of the text, unless you have a clear reason to link, and you control both files. If you do link, keep both files in the same folder, and test the link after you move them. Word for the web has fewer paste-link options. Use the desktop program when you need this choice.</p><p>A related idea is an embedded object, such as a small Excel table that you can double-click to edit inside Word. That still stores a copy in the Word file. It can make the file larger. For a simple fee table, a Word table is enough, which you will build in lesson 12 and in this lesson's practice.</p>"
       },
       {
        "type": "figure",
        "id": "l4-embed",
        "src": "media/word-basics-canada/l4-embed.svg",
-       "alt": "Drawing of Paste Options after you paste a table, with Link and Keep Source Formatting marked, and a small fees table on the page.",
-       "caption": "A linked paste stays tied to the other file. An embedded copy does not.",
+       "alt": "Drawing of the Paste Options icon row after you paste a table, with Keep Source Formatting marked, and a small fees table on the page.",
+       "caption": "A regular paste inserts a static copy. Linking is a different Paste Options choice. Embedding uses Paste Special.",
        "steps": [
         "1. After you paste, open Paste Options.",
         "2. Link keeps a tie to the other file. If that file moves, the link can break.",
-        "3. A normal paste embeds a copy. The table on the page is then part of this document."
+        "3. A normal paste inserts a static copy of the text. The table on the page is then part of this document."
        ],
        "crops": [
         "media/word-basics-canada/l4-embed-part1.svg",
@@ -3494,7 +3459,7 @@
         },
         {
          "id": "B",
-         "text": "A regular paste that embeds a copy"
+         "text": "A regular paste that inserts a static copy"
         },
         {
          "id": "C",
@@ -3650,7 +3615,7 @@
         },
         {
          "id": "D",
-         "text": "Delete the whole file"
+         "text": "Clear all heading styles from the file"
         }
        ],
        "answerHash": "c986c23b98d65ad553893ab9",
@@ -3704,7 +3669,7 @@
         }
        ],
        "answerHash": "330ae0cf8733256c8402fcf9",
-       "sealed": "32dcb0c922c609a9d5f36e291a82567d4179a3811c6ebd0b1ef037b833bf8e1874a4d6ac6e592b432a7f2fe7e3f20c0b2596caec0ac1d8ea8de99ead2247d840e9185e5839731d5c"
+       "sealed": "32dcb0c922c609a9d5f36e291a82567d4179a3811c6ebd0b1ef037b833bf8e1874a4d6ac6e592b432a7f2fe7e3f20c0b2596caec0ac1d8ea8de99ead115dd3048a1e40151b72141f7c9fa34a4188fcf966da85b0bcbed750d53b559f00541ba62634f5a09667a117aabd824cb050a41cba13a4521282bb91b2313dbd33628851ed68a4e2e283e0b8"
       }
      ],
      "minutes": 2
@@ -3731,7 +3696,7 @@
         "View > Switch Windows picks another open file. Check the title bar before you type.",
         "View > View Side by Side shows two files at once. Synchronous Scrolling can move them together.",
         "Copy in one file, paste in the other. Use Paste Options if the font looks wrong.",
-        "A regular paste embeds a copy. A link stays tied to the other file and can break.",
+        "A regular paste inserts a static copy of the text. A link stays tied to the other file and can break. Embedding an Excel object (Paste Special > Microsoft Excel Worksheet Object) is a different step, used when you want the Excel file to sit inside the Word file.",
         "For a flyer you will send, prefer an embedded copy."
        ]
       }
@@ -3828,7 +3793,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A regular paste that embeds a copy"
+       "text": "A regular paste that inserts a static copy"
       },
       {
        "id": "B",
@@ -3876,7 +3841,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Convert both to music files"
+       "text": "Merge the two files with Mailings > Finish and Merge"
       },
       {
        "id": "B",
@@ -3900,16 +3865,25 @@
      "href": "../../../practice/word-basics-canada/lesson-04-practice.docx",
      "name": "lesson-04-practice.docx",
      "downloadName": "lesson-04-practice.docx",
-     "bytes": 36960,
+     "bytes": 36974,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-04-practice.docx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/word-basics-canada/lesson-04-source.docx",
+     "name": "lesson-04-source.docx",
+     "downloadName": "lesson-04-source.docx",
+     "bytes": 36980,
+     "kind": "Word document (.docx)",
+     "label": "Practice file: lesson-04-source.docx",
      "solved": false
     },
     {
      "href": "../../../practice/word-basics-canada/lesson-04-answers.docx",
      "name": "lesson-04-answers.docx",
      "downloadName": "lesson-04-answers.docx",
-     "bytes": 36973,
+     "bytes": 36992,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-04-answers.docx",
      "solved": true
@@ -3917,67 +3891,53 @@
    ],
    "assignment": {
     "id": "l4-tryit",
-    "title": "Try it: Heading and the last fee",
+    "title": "Try it: Paste a fee from the source file",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-04-practice.docx.</p><ol><li>Apply Heading 1 to the first line, Winter program fees.</li><li>In the fees table, type 189 in the empty Fee cell for Excel Basics. This is a copy of the same fee already shown for Word Basics, in Canadian dollars.</li><li>Click in the title and look at the Styles group to confirm Heading 1. Click in the last table cell and read the fee.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open both files: the practice flyer and the source fees file.</p><ol><li>Apply Heading 1 to the first paragraph of the flyer.</li><li>Copy the winter fee from the last cell of the table in the source file.</li><li>In the flyer, click the empty fee cells and use a regular paste (Home &gt; Paste, or Ctrl+V). Do not use Paste Special, and do not paste as a link. A regular paste puts a static copy of the text in the flyer. To embed an Excel object you would use Paste Special &gt; Microsoft Excel Worksheet Object; do not do that here.</li></ol><p>Type the answers you see in the flyer after you paste.</p>",
     "answers": [
      {
       "id": "l4-tryit-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Last cell in the table",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "0602f46670dc1b2fd5fc3c1b"
+      "hash": "e75a5f18f59ca9732b1f7a89"
      },
      {
       "id": "l4-tryit-2",
-      "label": "Style of that heading",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "6144d4d2c42f46bf92c15170"
-     },
-     {
-      "id": "l4-tryit-3",
-      "label": "Number of rows in the table, including the header",
+      "label": "Number of Heading 1 paragraphs",
       "numeric": true,
       "tolerance": 0,
-      "hash": "cd330a7aebfd09e2a329ae60"
-     },
-     {
-      "id": "l4-tryit-4",
-      "label": "Last cell in the table (the Excel Basics fee)",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "501c74f7bdf2e36c8c368c9d"
+      "hash": "2f2e45f2b93a196dd17dcd87"
      }
     ]
    },
    "practiceMore": {
     "id": "l4-more",
-    "title": "Practice more: Copy a fee from a source file",
+    "title": "Practice more: Paste both course names and fees",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A second file, lesson-04-more-source.docx, lists the Outlook course fee. Copy it into the flyer. Do not change the source file.</p><ol><li>Open lesson-04-more-source.docx and lesson-04-more-practice.docx. Use View Side by Side if you can.</li><li>Apply Heading 1 to Board flyer, winter fees in the practice file.</li><li>Copy the fee 189 from the source table and paste it into the empty fee cell in the practice file. Use a regular paste, not a link.</li></ol><p>Type the answers you see in the practice file (the flyer), not in the source file.</p>",
+    "instructions": "<p>Open the practice flyer and the source fees file.</p><ol><li>Apply Heading 1 to the first paragraph of the flyer.</li><li>Copy each course name and fee from the source table into the matching empty cells in the flyer, using a regular paste (a static copy), not a link and not an embedded Excel object.</li></ol><p>Type the answers you see in the flyer after you paste.</p>",
     "answers": [
      {
       "id": "l4-more-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Last cell in the table",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "90bbae01bf2c82f26b0951f1"
+      "hash": "93aa08d438a7ecddc5b76541"
      },
      {
       "id": "l4-more-2",
-      "label": "Last cell in the table (the fee)",
-      "numeric": true,
+      "label": "First course name in the table",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "73c48044746b3f9877ca90ef"
+      "hash": "2f3a6d6a4e852632d2916bbc"
      },
      {
       "id": "l4-more-3",
-      "label": "Course name in the first data row",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "4326d98e7230656ad2d165f0"
+      "hash": "f64bc70933cfd5d28cc3a2f3"
      }
     ],
     "minutes": 12,
@@ -3986,16 +3946,25 @@
       "href": "../../../practice/word-basics-canada/lesson-04-more-practice.docx",
       "name": "lesson-04-more-practice.docx",
       "downloadName": "lesson-04-more-practice.docx",
-      "bytes": 36942,
+      "bytes": 36931,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-04-more-practice.docx",
+      "solved": false
+     },
+     {
+      "href": "../../../practice/word-basics-canada/lesson-04-more-source.docx",
+      "name": "lesson-04-more-source.docx",
+      "downloadName": "lesson-04-more-source.docx",
+      "bytes": 36980,
+      "kind": "Word document (.docx)",
+      "label": "Practice file: lesson-04-more-source.docx",
       "solved": false
      },
      {
       "href": "../../../practice/word-basics-canada/lesson-04-more-answers.docx",
       "name": "lesson-04-more-answers.docx",
       "downloadName": "lesson-04-more-answers.docx",
-      "bytes": 36960,
+      "bytes": 36964,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-04-more-answers.docx",
       "solved": true
@@ -4008,7 +3977,7 @@
    "title": "Font, paragraphs, and lists",
    "minutes": 62,
    "minutesBreakdown": {
-    "reading": 10.0,
+    "reading": 10.1,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -4019,7 +3988,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1504,
+    "teachingWords": 1514,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -4366,7 +4335,7 @@
      "href": "../../../practice/word-basics-canada/lesson-05-practice.docx",
      "name": "lesson-05-practice.docx",
      "downloadName": "lesson-05-practice.docx",
-     "bytes": 36829,
+     "bytes": 36808,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-05-practice.docx",
      "solved": false
@@ -4375,7 +4344,7 @@
      "href": "../../../practice/word-basics-canada/lesson-05-answers.docx",
      "name": "lesson-05-answers.docx",
      "downloadName": "lesson-05-answers.docx",
-     "bytes": 36869,
+     "bytes": 36850,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-05-answers.docx",
      "solved": true
@@ -4383,60 +4352,46 @@
    ],
    "assignment": {
     "id": "l5-tryit",
-    "title": "Try it: Title style and a potluck list",
+    "title": "Try it: A heading and a bulleted list",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-05-practice.docx.</p><ol><li>Apply Heading 1 to the first line, Friday potluck.</li><li>Pick the three lines Mona, buns; Luc, salad; and Tara, squares. Click Bullets.</li><li>Click in the title and look at the Styles group. Then read the last list item on the page.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Turn the three volunteer lines in the middle of the page into a bulleted list.</li><li>Add one more bullet at the end. Type only the food word that comes after the comma on the last volunteer line.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l5-tryit-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "1204f1dd5d7826506fe886a2"
+      "hash": "3e53aad586f261605313b09a"
      },
      {
       "id": "l5-tryit-2",
-      "label": "Style of that heading",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "1b66526f3966fd6a71772165"
-     },
-     {
-      "id": "l5-tryit-3",
       "label": "Last line on the page",
       "numeric": false,
       "tolerance": 0,
-      "hash": "bdcd79bef07cf051775bafec"
+      "hash": "58d0ffef3d8e495b8d855611"
      }
     ]
    },
    "practiceMore": {
     "id": "l5-more",
-    "title": "Practice more: A numbered registration agenda",
+    "title": "Practice more: A numbered agenda",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A registration night needs a heading and a numbered agenda.</p><ol><li>Open lesson-05-more-practice.docx.</li><li>Apply Heading 1 to Spring registration night.</li><li>Turn the three items Welcome and introductions, Course list and fees, and Questions into a numbered list, in that order.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Turn the agenda items at the bottom of the page into a numbered list.</li><li>Add one more numbered item at the end: the month word from the date line, on its own.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l5-more-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "fae4b187125f0fb652dc5d67"
+      "hash": "b6b826bf0314de3f63fa3542"
      },
      {
       "id": "l5-more-2",
       "label": "Last line on the page",
       "numeric": false,
       "tolerance": 0,
-      "hash": "0a2cf6c387552a32b025bbab"
-     },
-     {
-      "id": "l5-more-3",
-      "label": "Date line on the page",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "85329d0341090c365e467654"
+      "hash": "9b28f6f9f8d111eca3e79c50"
      }
     ],
     "minutes": 12,
@@ -4445,7 +4400,7 @@
       "href": "../../../practice/word-basics-canada/lesson-05-more-practice.docx",
       "name": "lesson-05-more-practice.docx",
       "downloadName": "lesson-05-more-practice.docx",
-      "bytes": 36823,
+      "bytes": 36824,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-05-more-practice.docx",
       "solved": false
@@ -4454,7 +4409,7 @@
       "href": "../../../practice/word-basics-canada/lesson-05-more-answers.docx",
       "name": "lesson-05-more-answers.docx",
       "downloadName": "lesson-05-more-answers.docx",
-      "bytes": 36862,
+      "bytes": 36869,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-05-more-answers.docx",
       "solved": true
@@ -4467,7 +4422,7 @@
    "title": "Styles, tabs, and custom lists",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 9.3,
+    "reading": 9.5,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -4478,7 +4433,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1391,
+    "teachingWords": 1429,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -4678,7 +4633,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A password"
+       "text": "A section break"
       },
       {
        "id": "B",
@@ -4762,7 +4717,7 @@
       },
       {
        "id": "D",
-       "text": "Encrypting a file"
+       "text": "Changing the theme"
       }
      ],
      "answerHash": "2f5ecb8f52c136a249381e2b",
@@ -4822,7 +4777,7 @@
      "href": "../../../practice/word-basics-canada/lesson-06-practice.docx",
      "name": "lesson-06-practice.docx",
      "downloadName": "lesson-06-practice.docx",
-     "bytes": 36851,
+     "bytes": 36849,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-06-practice.docx",
      "solved": false
@@ -4831,7 +4786,7 @@
      "href": "../../../practice/word-basics-canada/lesson-06-answers.docx",
      "name": "lesson-06-answers.docx",
      "downloadName": "lesson-06-answers.docx",
-     "bytes": 36881,
+     "bytes": 36900,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-06-answers.docx",
      "solved": true
@@ -4839,74 +4794,60 @@
    ],
    "assignment": {
     "id": "l6-tryit",
-    "title": "Try it: Newsletter headings",
+    "title": "Try it: Headings and a right tab",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-06-practice.docx.</p><ol><li>Apply Heading 1 to Paintearth 4-H newsletter.</li><li>Apply Heading 2 to Upcoming dates and to Volunteer thanks.</li><li>Turn on the Navigation Pane if you like, and check that both Heading 2 titles appear.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph, and Heading 2 to each category title under it.</li><li>A note at the bottom of the file tells you where to set a right tab. On each price line, set a right tab with leader dots at that position, and put the price at the tab (remove extra spaces).</li><li>Delete the note once the tabs are set.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l6-tryit-1",
-      "label": "First Heading 1",
-      "numeric": false,
+      "label": "Tab position in centimetres",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "5b9b7142c4daf83d55c42ad7"
+      "hash": "7f2d5ec7bb909e9fb5d239f0"
      },
      {
       "id": "l6-tryit-2",
-      "label": "First Heading 2",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "a7ac8e988718d002f16c01be"
-     },
-     {
-      "id": "l6-tryit-3",
       "label": "Number of Heading 2 paragraphs",
       "numeric": true,
       "tolerance": 0,
-      "hash": "cb9eda1bbbb25c8df0f6e17c"
+      "hash": "ced1baf55f98bc486e327ea0"
      },
      {
-      "id": "l6-tryit-4",
-      "label": "Style of the first heading",
+      "id": "l6-tryit-3",
+      "label": "Last line on the page",
       "numeric": false,
       "tolerance": 0,
-      "hash": "314f30fc8365334fd9494122"
+      "hash": "5187956dc6dedbfac32caa71"
      }
     ]
    },
    "practiceMore": {
     "id": "l6-more",
-    "title": "Practice more: Headings on a bake sale menu",
+    "title": "Practice more: Another menu with a right tab",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A menu needs a title and two part headings.</p><ol><li>Open lesson-06-more-practice.docx.</li><li>Apply Heading 1 to Castor bake sale menu.</li><li>Apply Heading 2 to Squares and tarts and to Breads.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph, and Heading 2 to each category title.</li><li>Use the tab position written in the note at the bottom of the file. Set a right tab with leader dots at that mark on each price line, then delete the note.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l6-more-1",
-      "label": "First Heading 1",
-      "numeric": false,
+      "label": "Tab position in centimetres",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "8cb847c36af295fb46b796d0"
+      "hash": "358526aa1206ca64f975764c"
      },
      {
       "id": "l6-more-2",
-      "label": "First Heading 2",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "7fb92ebd432160019d22aebb"
-     },
-     {
-      "id": "l6-more-3",
       "label": "Number of Heading 2 paragraphs",
       "numeric": true,
       "tolerance": 0,
-      "hash": "4e741f8697960c8860b24a68"
+      "hash": "a143daf3b9d3f9659347e946"
      },
      {
-      "id": "l6-more-4",
+      "id": "l6-more-3",
       "label": "Last line on the page",
       "numeric": false,
       "tolerance": 0,
-      "hash": "e672a5542dcd8f833c54caf8"
+      "hash": "c275c8eb04a34ddc61d848f3"
      }
     ],
     "minutes": 12,
@@ -4915,7 +4856,7 @@
       "href": "../../../practice/word-basics-canada/lesson-06-more-practice.docx",
       "name": "lesson-06-more-practice.docx",
       "downloadName": "lesson-06-more-practice.docx",
-      "bytes": 36818,
+      "bytes": 36839,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-06-more-practice.docx",
       "solved": false
@@ -4924,7 +4865,7 @@
       "href": "../../../practice/word-basics-canada/lesson-06-more-answers.docx",
       "name": "lesson-06-more-answers.docx",
       "downloadName": "lesson-06-more-answers.docx",
-      "bytes": 36848,
+      "bytes": 36885,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-06-more-answers.docx",
       "solved": true
@@ -4935,9 +4876,9 @@
   {
    "number": 7,
    "title": "Margins, headers, and page setup",
-   "minutes": 60,
+   "minutes": 61,
    "minutesBreakdown": {
-    "reading": 9.0,
+    "reading": 9.5,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -4948,7 +4889,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1350,
+    "teachingWords": 1430,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -4964,7 +4905,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>The <strong>Layout</strong> tab controls the page itself: the paper size, the margins, and whether the page is tall or wide. In Canada, the usual paper is <strong>Letter</strong>, 8.5 by 11 inches. That is the size most printers and photocopiers in a town office or a library use. A4 is common in many other countries. Use A4 only if a form or a printer asks for it. Click <strong>Layout &gt; Size</strong> and pick Letter if it is not already selected.</p><p><strong>Margins</strong> are the empty space around the text. Narrow margins fit more words, but they can look crowded and can be hard to punch or file. A common choice for a letter is about 2.5 cm, or the Moderate setting. Click <strong>Layout &gt; Margins</strong> to pick a preset, or Custom Margins to type the numbers. A formal letter often uses the same margin on the left and the right.</p><p><strong>Orientation</strong> is the direction of the page. <strong>Portrait</strong> is tall, and it is the usual choice for a letter, a résumé or a report. <strong>Landscape</strong> is wide, and it is useful for a poster, a wide table, or a sign. Click <strong>Layout &gt; Orientation</strong> to switch. If only one page of a report should be wide, you need a section break, which you will learn in lesson 11. If you change orientation now, the whole simple document changes.</p><p>On a Mac, Page Setup is also under the Layout tab, and can appear in the File menu. Word for the web can change margins and orientation, with fewer custom options. If you need a precise centimetre value, the desktop program is easier.</p>"
+       "html": "<p>The <strong>Layout</strong> tab controls the page itself: the paper size, the margins, and whether the page is tall or wide. In Canada, the usual paper is <strong>Letter</strong>, 8.5 by 11 inches. That is the size most printers and photocopiers in a town office or a library use. A4 is common in many other countries. Use A4 only if a form or a printer asks for it. Click <strong>Layout &gt; Size</strong> and pick Letter if it is not already selected.</p><p><strong>Margins</strong> are the empty space around the text. Narrow margins fit more words, but they can look crowded and can be hard to punch or file. A common choice for a letter is about 2.54 cm on all sides, which is the Normal setting. (Moderate is 2.54 cm at the top and bottom, but only 1.91 cm on the left and right.) Click <strong>Layout &gt; Margins</strong> to pick a preset, or Custom Margins to type the numbers. A formal letter often uses the same margin on the left and the right.</p><p><strong>Orientation</strong> is the direction of the page. <strong>Portrait</strong> is tall, and it is the usual choice for a letter, a résumé or a report. <strong>Landscape</strong> is wide, and it is useful for a poster, a wide table, or a sign. Click <strong>Layout &gt; Orientation</strong> to switch. If only one page of a report should be wide, you need a section break, which you will learn in lesson 11. If you change orientation now, the whole simple document changes.</p><p>On a Mac, Page Setup is also under the Layout tab, and can appear in the File menu. Word for the web can change margins and orientation, with fewer custom options. If you need a precise centimetre value, the desktop program is easier.</p>"
       },
       {
        "type": "figure",
@@ -4974,7 +4915,7 @@
        "caption": "Layout > Margins, Orientation and Size control the page. In Canada, Letter (8.5 by 11 inches) is the usual size.",
        "steps": [
         "1. Click the Layout tab.",
-        "2. Margins sets the empty space around the text. Moderate or 2.5 cm is a safe start for a letter.",
+        "2. Margins sets the empty space around the text. Normal is 2.54 cm on all sides, and is a safe start for a letter. Moderate is 2.54 cm top and bottom and 1.91 cm left and right.",
         "3. Orientation is portrait (tall) or landscape (wide).",
         "4. Size should be Letter unless you have a reason to pick another size, such as a legal form."
        ],
@@ -4987,7 +4928,7 @@
        "label": "Drawn to match Word for Microsoft 365."
       }
      ],
-     "minutes": 2
+     "minutes": 3
     },
     {
      "id": "headers-footers",
@@ -5050,7 +4991,7 @@
         },
         {
          "id": "B",
-         "text": "A4, even if the office printer is set to Letter"
+         "text": "Legal, even if the office printer is set to Letter"
         },
         {
          "id": "C",
@@ -5123,7 +5064,7 @@
        "title": "Margins, headers, and page setup",
        "items": [
         "Layout > Size: pick Letter (8.5 by 11 inches) for most Canadian documents.",
-        "Layout > Margins: Moderate or about 2.5 cm is a safe start for a letter.",
+        "Layout > Margins: Normal is 2.54 cm on all sides, and is a safe start for a letter. Moderate is 2.54 cm top and bottom and 1.91 cm left and right.",
         "Layout > Orientation: Portrait is tall. Landscape is wide.",
         "Insert > Header, Footer, and Page Number, or double-click the top or bottom of the page.",
         "Design > Themes changes colours and fonts for the whole file. Use with care on a formal letter.",
@@ -5163,7 +5104,7 @@
       },
       {
        "id": "D",
-       "text": "A4, even if the office printer is set to Letter"
+       "text": "Legal, even if the office printer is set to Letter"
       }
      ],
      "answerHash": "b25908d609740f96623ab419",
@@ -5183,7 +5124,7 @@
       },
       {
        "id": "C",
-       "text": "A circle"
+       "text": "Square, with all four sides equal"
       },
       {
        "id": "D",
@@ -5223,7 +5164,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the file password"
+       "text": "In the file name only"
       },
       {
        "id": "B",
@@ -5259,7 +5200,7 @@
       },
       {
        "id": "D",
-       "text": "The proofing language to Latin"
+       "text": "The theme, which also changes the margins"
       }
      ],
      "answerHash": "a2a8645af0d7c0a95d37a60d",
@@ -5271,7 +5212,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Save as a .xlsx file"
+       "text": "Save as a template and hope the header is removed"
       },
       {
        "id": "B",
@@ -5279,11 +5220,11 @@
       },
       {
        "id": "C",
-       "text": "Turn the computer off as the only method"
+       "text": "Close the document without clicking Close Header and Footer"
       },
       {
        "id": "D",
-       "text": "Delete the header style from Word"
+       "text": "Delete the header text from the first page only, and leave later pages"
       }
      ],
      "answerHash": "d2706fdeb4ebc9cdefa47418",
@@ -5295,7 +5236,7 @@
      "href": "../../../practice/word-basics-canada/lesson-07-practice.docx",
      "name": "lesson-07-practice.docx",
      "downloadName": "lesson-07-practice.docx",
-     "bytes": 36878,
+     "bytes": 36822,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-07-practice.docx",
      "solved": false
@@ -5304,7 +5245,7 @@
      "href": "../../../practice/word-basics-canada/lesson-07-answers.docx",
      "name": "lesson-07-answers.docx",
      "downloadName": "lesson-07-answers.docx",
-     "bytes": 37983,
+     "bytes": 37997,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-07-answers.docx",
      "solved": true
@@ -5312,74 +5253,60 @@
    ],
    "assignment": {
     "id": "l7-tryit",
-    "title": "Try it: Header and footer on a town notice",
+    "title": "Try it: A header and a page number",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-07-practice.docx.</p><ol><li>Confirm the first line Council meeting notice is already Heading 1, or apply Heading 1 if it is not.</li><li>Add the header Town of Castor.</li><li>Add the footer Page 1 of 1.</li><li>Leave the page in portrait orientation.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Add a header that uses the organisation name as it appears at the start of the first sentence after the title (the words before the verb).</li><li>In the footer, use Insert &gt; Page Number. Pick a plain centred number. Do not type the page count yourself.</li><li>If the margins are not the Normal preset (2.54 cm on all sides), set them to Normal under Layout &gt; Margins.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l7-tryit-1",
-      "label": "First heading",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "a17513b95b2dbf982e8cf6a4"
-     },
-     {
-      "id": "l7-tryit-2",
       "label": "Header text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "4aee5285dd7a879499f3a14a"
+      "hash": "66823c4bd073f9a3b6510cad"
+     },
+     {
+      "id": "l7-tryit-2",
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "cb668394d9270419e83bec2e"
      },
      {
       "id": "l7-tryit-3",
-      "label": "Footer text",
+      "label": "Footer has a page number field",
       "numeric": false,
       "tolerance": 0,
-      "hash": "aed0b2a0bd17d94fb0b4b974"
-     },
-     {
-      "id": "l7-tryit-4",
-      "label": "Page orientation",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "fe4eec82238167dc383f441f"
+      "hash": "cd11554a432782dd688145b6"
      }
     ]
    },
    "practiceMore": {
     "id": "l7-more",
-    "title": "Practice more: A landscape poster",
+    "title": "Practice more: A hall poster in wide orientation",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A carnival poster needs a wide page, a header and a footer.</p><ol><li>Open lesson-07-more-practice.docx.</li><li>Keep or apply Heading 1 on Winter carnival poster.</li><li>On the Layout tab, set Orientation to Landscape.</li><li>Add the header Castor Community Hall and the footer All are welcome.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Set the page to the wide orientation (Layout &gt; Orientation).</li><li>Add a header that uses the hall name as it appears in the first sentence after the title.</li><li>Add a page number in the footer with Insert &gt; Page Number, not by typing the number.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l7-more-1",
-      "label": "First heading",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "c42f1e727dfec83ade1fbb7a"
-     },
-     {
-      "id": "l7-more-2",
       "label": "Page orientation",
       "numeric": false,
       "tolerance": 0,
-      "hash": "4258d07a560dc5172769233c"
+      "hash": "f26836c6a06820340c605a90"
      },
      {
-      "id": "l7-more-3",
+      "id": "l7-more-2",
       "label": "Header text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "b116a1f27eea601c620c1e3f"
+      "hash": "59784b26cf8969d829aedf26"
      },
      {
-      "id": "l7-more-4",
-      "label": "Footer text",
+      "id": "l7-more-3",
+      "label": "Footer has a page number field",
       "numeric": false,
       "tolerance": 0,
-      "hash": "59ca0265a408b242bb81dc86"
+      "hash": "bfddd5c63e81e92be47a3a54"
      }
     ],
     "minutes": 12,
@@ -5388,7 +5315,7 @@
       "href": "../../../practice/word-basics-canada/lesson-07-more-practice.docx",
       "name": "lesson-07-more-practice.docx",
       "downloadName": "lesson-07-more-practice.docx",
-      "bytes": 36852,
+      "bytes": 36813,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-07-more-practice.docx",
       "solved": false
@@ -5397,7 +5324,7 @@
       "href": "../../../practice/word-basics-canada/lesson-07-more-answers.docx",
       "name": "lesson-07-more-answers.docx",
       "downloadName": "lesson-07-more-answers.docx",
-      "bytes": 37976,
+      "bytes": 38004,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-07-more-answers.docx",
       "solved": true
@@ -5421,7 +5348,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1272,
+    "teachingWords": 1280,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -5525,7 +5452,7 @@
         },
         {
          "id": "C",
-         "text": "The paper size to A4"
+         "text": "The paper size to Legal"
         },
         {
          "id": "D",
@@ -5593,7 +5520,7 @@
         },
         {
          "id": "B",
-         "text": "A regular paste that embeds a copy"
+         "text": "A regular paste that inserts a static copy"
         },
         {
          "id": "C",
@@ -5689,7 +5616,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "A4, even if the office printer is set to Letter"
+         "text": "Legal, even if the office printer is set to Letter"
         },
         {
          "id": "B",
@@ -5787,7 +5714,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A made-up language"
+       "text": "A language that is set only for the header, not the body"
       },
       {
        "id": "B",
@@ -5795,7 +5722,7 @@
       },
       {
        "id": "C",
-       "text": "Latin only"
+       "text": "English (United Kingdom) only, never English (Canada)"
       },
       {
        "id": "D",
@@ -5931,7 +5858,7 @@
      "href": "../../../practice/word-basics-canada/lesson-08-practice.docx",
      "name": "lesson-08-practice.docx",
      "downloadName": "lesson-08-practice.docx",
-     "bytes": 36865,
+     "bytes": 36888,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-08-practice.docx",
      "solved": false
@@ -5940,7 +5867,7 @@
      "href": "../../../practice/word-basics-canada/lesson-08-answers.docx",
      "name": "lesson-08-answers.docx",
      "downloadName": "lesson-08-answers.docx",
-     "bytes": 37444,
+     "bytes": 36918,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-08-answers.docx",
      "solved": true
@@ -5948,81 +5875,60 @@
    ],
    "assignment": {
     "id": "l8-tryit",
-    "title": "Try it: Fix US spelling and add a header",
+    "title": "Try it: Fix leftover US spelling",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-08-practice.docx.</p><ol><li>Set the proofing language to English (Canada) if it is not already set.</li><li>Use Find and Replace, or careful typing, to change center to centre, color to colour, and favorite to favourite.</li><li>Add the header English (Canada) letter.</li></ol><p>Type the answers you see. Use Find to count each word if you like.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>The file mixes Canadian and US spelling on purpose. Use Find and Replace so the US forms of centre, colour and favourite (the ones that end in -er or -or) are gone, and only the Canadian forms remain.</li></ol><p>Type the counts you see with Find after the replace, and the heading count.</p>",
     "answers": [
      {
       "id": "l8-tryit-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "How many times the US spelling of centre remains",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "70d8e768a4aedd02db4b0044"
+      "hash": "b324a77ac6427d374a7e1583"
      },
      {
       "id": "l8-tryit-2",
-      "label": "How many times centre appears",
+      "label": "How many times the US spelling of colour remains",
       "numeric": true,
       "tolerance": 0,
-      "hash": "e20617395ad0ea1dabd5c606"
+      "hash": "0d748250423a8f0042503ff8"
      },
      {
       "id": "l8-tryit-3",
-      "label": "How many times colour appears",
+      "label": "How many times the US spelling of favourite remains",
       "numeric": true,
       "tolerance": 0,
-      "hash": "ed81b4e7836b3c57f1834059"
+      "hash": "83925d8f8df8a49889e59bfa"
      },
      {
       "id": "l8-tryit-4",
-      "label": "How many times favourite appears",
+      "label": "Number of Heading 1 paragraphs",
       "numeric": true,
       "tolerance": 0,
       "hash": "fa9c7e50d04c7222418b7269"
-     },
-     {
-      "id": "l8-tryit-5",
-      "label": "Header text",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "a73bcfa3f81cb541e2c741a1"
      }
     ]
    },
    "practiceMore": {
     "id": "l8-more",
-    "title": "Practice more: A thank-you letter in Canadian spelling",
+    "title": "Practice more: Alt text and the Accessibility Checker",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A thank-you letter still has a mix of spellings and no header.</p><ol><li>Open lesson-08-more-practice.docx.</li><li>Change centerpieces to centrepieces if needed, favourite is already in one line, and color to colour. Read each match first.</li><li>Add the header Castor Community Hall.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Run Review &gt; Check Accessibility. The picture should be flagged for missing alt text.</li><li>Set the picture's alt text to the first heading, exactly (right-click the picture, View Alt Text). Run the checker again.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l8-more-1",
-      "label": "How many times centrepieces appears",
-      "numeric": true,
+      "label": "Alt text on the picture",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "dce83164f52c909651324ed5"
+      "hash": "271184d43527351804e69b99"
      },
      {
       "id": "l8-more-2",
-      "label": "How many times favourite appears",
+      "label": "Number of Heading 1 paragraphs",
       "numeric": true,
       "tolerance": 0,
       "hash": "d71d208befd0fe10823c0369"
-     },
-     {
-      "id": "l8-more-3",
-      "label": "How many times colour appears",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "af6d611839bfd5eb995a1116"
-     },
-     {
-      "id": "l8-more-4",
-      "label": "Header text",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "4c0e121b63080db0285ce86c"
      }
     ],
     "minutes": 12,
@@ -6031,7 +5937,7 @@
       "href": "../../../practice/word-basics-canada/lesson-08-more-practice.docx",
       "name": "lesson-08-more-practice.docx",
       "downloadName": "lesson-08-more-practice.docx",
-      "bytes": 36867,
+      "bytes": 37415,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-08-more-practice.docx",
       "solved": false
@@ -6051,9 +5957,9 @@
   {
    "number": 9,
    "title": "Track Changes, comments, and sharing",
-   "minutes": 60,
+   "minutes": 61,
    "minutesBreakdown": {
-    "reading": 9.0,
+    "reading": 9.2,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -6064,7 +5970,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1349,
+    "teachingWords": 1373,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -6242,7 +6148,7 @@
         "Review > New Comment adds a note in the margin. Resolve or delete comments before you send a final copy.",
         "Share from OneDrive when your group can work in one file. Set view or edit with care.",
         "File > Save As can make a PDF or an older .doc file. Read the Compatibility Checker.",
-        "File > Info > Inspect Document before you share."
+        "File > Info > Check for Issues > Inspect Document before you share."
        ]
       }
      ],
@@ -6342,15 +6248,15 @@
       },
       {
        "id": "B",
-       "text": "Use File > Info > Inspect Document"
+       "text": "Use File > Info > Check for Issues > Inspect Document"
       },
       {
        "id": "C",
-       "text": "Delete all headings"
+       "text": "Switch the file to Draft view and leave it there"
       },
       {
        "id": "D",
-       "text": "Put a SIN in the file name"
+       "text": "Put the author's home address in the file name"
       }
      ],
      "answerHash": "51267adb7298e2b537936089",
@@ -6410,7 +6316,7 @@
      "href": "../../../practice/word-basics-canada/lesson-09-practice.docx",
      "name": "lesson-09-practice.docx",
      "downloadName": "lesson-09-practice.docx",
-     "bytes": 36839,
+     "bytes": 37248,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-09-practice.docx",
      "solved": false
@@ -6419,7 +6325,7 @@
      "href": "../../../practice/word-basics-canada/lesson-09-answers.docx",
      "name": "lesson-09-answers.docx",
      "downloadName": "lesson-09-answers.docx",
-     "bytes": 37425,
+     "bytes": 37381,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-09-answers.docx",
      "solved": true
@@ -6427,67 +6333,60 @@
    ],
    "assignment": {
     "id": "l9-tryit",
-    "title": "Try it: A draft header and a vote line",
+    "title": "Try it: Track Changes and a comment",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-09-practice.docx.</p><ol><li>Add the header Draft for review.</li><li>At the end of the minutes, add a new line that reads exactly Vote: 5 yes, 0 no</li><li>Leave the heading Draft minutes, 7 December 2026 as Heading 1.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Turn on Track Changes (Review &gt; Track Changes).</li><li>On the date line, change the meeting date to one day later. Keep the same month and year.</li><li>Add a comment on the vote line that asks the chair to confirm the count. The file already has one comment; yours should be a second comment.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l9-tryit-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of comments in the file",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "ecbf8c609cac04b146702194"
+      "hash": "0f100afcd5483d5816ff9a54"
      },
      {
       "id": "l9-tryit-2",
-      "label": "Header text",
-      "numeric": false,
+      "label": "Number of tracked changes (insertions plus deletions)",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "c5367830b5ddee8178ca28f7"
+      "hash": "d5e8469e11b901b3e65dde85"
      },
      {
       "id": "l9-tryit-3",
-      "label": "Last line on the page",
+      "label": "Date line after the change",
       "numeric": false,
       "tolerance": 0,
-      "hash": "d9c04d98c2464e2ea2326386"
+      "hash": "0e2e03f8804f51c3fce639ef"
      }
     ]
    },
    "practiceMore": {
     "id": "l9-more",
-    "title": "Practice more: A policy draft for the board",
+    "title": "Practice more: A policy draft with review marks",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A hall booking policy needs a review header and a decision line.</p><ol><li>Open lesson-09-more-practice.docx.</li><li>Add the header For board review.</li><li>At the end, add the line Decision: approved 8 December 2026</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Turn on Track Changes.</li><li>On the approval line, change the day to one week later, keeping the same month and year.</li><li>Add a comment on the last body paragraph asking someone to confirm the closing rule. The file already has one comment.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l9-more-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of comments in the file",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "139a72971558ddab2835acce"
+      "hash": "a71244373165b337ed948752"
      },
      {
       "id": "l9-more-2",
-      "label": "Header text",
-      "numeric": false,
+      "label": "Number of tracked changes (insertions plus deletions)",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "af54a633a541489313ff86e8"
+      "hash": "14af2e9a95940b796e09cac2"
      },
      {
       "id": "l9-more-3",
-      "label": "Last line on the page",
+      "label": "Date line after the change",
       "numeric": false,
       "tolerance": 0,
-      "hash": "61db9a1791cca37b13d62e85"
-     },
-     {
-      "id": "l9-more-4",
-      "label": "Date line on the page",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "3c219870751c924c5ee7dade"
+      "hash": "b19ac406d5e5f3465dd9aa2a"
      }
     ],
     "minutes": 12,
@@ -6496,7 +6395,7 @@
       "href": "../../../practice/word-basics-canada/lesson-09-more-practice.docx",
       "name": "lesson-09-more-practice.docx",
       "downloadName": "lesson-09-more-practice.docx",
-      "bytes": 36827,
+      "bytes": 37252,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-09-more-practice.docx",
       "solved": false
@@ -6505,7 +6404,7 @@
       "href": "../../../practice/word-basics-canada/lesson-09-more-answers.docx",
       "name": "lesson-09-more-answers.docx",
       "downloadName": "lesson-09-more-answers.docx",
-      "bytes": 37423,
+      "bytes": 37399,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-09-more-answers.docx",
       "solved": true
@@ -6518,7 +6417,7 @@
    "title": "Pictures, alt text, and shapes",
    "minutes": 60,
    "minutesBreakdown": {
-    "reading": 8.4,
+    "reading": 8.5,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -6529,7 +6428,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1266,
+    "teachingWords": 1275,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -6808,7 +6707,7 @@
       },
       {
        "id": "B",
-       "text": "Always, so you never write alt text on any photo"
+       "text": "On every photo, so you can leave the Alt Text pane empty"
       },
       {
        "id": "C",
@@ -6876,7 +6775,7 @@
      "href": "../../../practice/word-basics-canada/lesson-10-practice.docx",
      "name": "lesson-10-practice.docx",
      "downloadName": "lesson-10-practice.docx",
-     "bytes": 37443,
+     "bytes": 37403,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-10-practice.docx",
      "solved": false
@@ -6885,7 +6784,7 @@
      "href": "../../../practice/word-basics-canada/lesson-10-answers.docx",
      "name": "lesson-10-answers.docx",
      "downloadName": "lesson-10-answers.docx",
-     "bytes": 37492,
+     "bytes": 37703,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-10-answers.docx",
      "solved": true
@@ -6893,60 +6792,60 @@
    ],
    "assignment": {
     "id": "l10-tryit",
-    "title": "Try it: A heading and alt text on a flyer",
+    "title": "Try it: Alt text and a shape",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-10-practice.docx.</p><ol><li>Apply Heading 1 to the first line, 4-H open house.</li><li>Select the photo, open Alt Text, and type exactly: A 4-H member standing beside a calf in a pen.</li><li>Click in the title and confirm the style is Heading 1.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Set the picture's alt text to the first heading, exactly.</li><li>Insert a rectangle (Insert &gt; Shapes). Type only the phone number from the last paragraph into the shape, including the area code, with no other words.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l10-tryit-1",
-      "label": "First heading",
+      "label": "Alt text on the picture",
       "numeric": false,
       "tolerance": 0,
       "hash": "68ec1ce514e58dfa8fbbbbea"
      },
      {
       "id": "l10-tryit-2",
-      "label": "Style of that heading",
+      "label": "Text in the shape",
       "numeric": false,
       "tolerance": 0,
-      "hash": "9e529f19c1bc005e3535873c"
+      "hash": "c7d17ef6c0aed8944851321b"
      },
      {
       "id": "l10-tryit-3",
-      "label": "Alt text of the picture",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "ace9185bc0073488404d844b"
+      "hash": "5f420e0d3c83296f335b8c47"
      }
     ]
    },
    "practiceMore": {
     "id": "l10-more",
-    "title": "Practice more: A hall rental flyer",
+    "title": "Practice more: A rental flyer with a shape",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A rental flyer needs a heading, alt text, and a last line that stays as the phone line.</p><ol><li>Open lesson-10-more-practice.docx.</li><li>Apply Heading 1 to Hall rentals.</li><li>Set the picture's alt text to exactly: The front of Castor Community Hall on a winter afternoon.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Set the picture's alt text to the first heading, exactly.</li><li>Insert a rectangle and type only the phone number from the last paragraph into the shape.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l10-more-1",
-      "label": "First heading",
+      "label": "Alt text on the picture",
       "numeric": false,
       "tolerance": 0,
       "hash": "84b724b075fc6d568fb9ab61"
      },
      {
       "id": "l10-more-2",
-      "label": "Alt text of the picture",
+      "label": "Text in the shape",
       "numeric": false,
       "tolerance": 0,
-      "hash": "143159b9ffd4e4afba9dc580"
+      "hash": "be1db9e5de1bacd749105c91"
      },
      {
       "id": "l10-more-3",
-      "label": "Last line on the page",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "9b4f4abd79ed37934965f065"
+      "hash": "45c79c50355240c29fa26a6a"
      }
     ],
     "minutes": 12,
@@ -6955,7 +6854,7 @@
       "href": "../../../practice/word-basics-canada/lesson-10-more-practice.docx",
       "name": "lesson-10-more-practice.docx",
       "downloadName": "lesson-10-more-practice.docx",
-      "bytes": 37429,
+      "bytes": 37394,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-10-more-practice.docx",
       "solved": false
@@ -6964,7 +6863,7 @@
       "href": "../../../practice/word-basics-canada/lesson-10-more-answers.docx",
       "name": "lesson-10-more-answers.docx",
       "downloadName": "lesson-10-more-answers.docx",
-      "bytes": 37489,
+      "bytes": 37692,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-10-more-answers.docx",
       "solved": true
@@ -6977,7 +6876,7 @@
    "title": "Page, section, and column breaks",
    "minutes": 66,
    "minutesBreakdown": {
-    "reading": 8.9,
+    "reading": 8.7,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -6988,7 +6887,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1335,
+    "teachingWords": 1310,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -7004,7 +6903,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>A <strong>page break</strong> starts a new page at a place you choose. Click <strong>Layout &gt; Breaks &gt; Page</strong>, or press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>. The next words move to the top of the new page. This is the right tool when a report chapter should start on a fresh page, or when a cover should stand alone.</p><p>A common mix-up is to press <kbd>Enter</kbd> many times until the title falls onto the next page. That seems to work, until you add a line at the top, change the font, or open the file on another computer. Then the title slides. A real page break stays in place. In many views you can see a hidden mark for the break if you turn on <strong>Show/Hide ¶</strong> on the Home tab. You can select that mark and delete it if you put a break in the wrong place.</p><p><strong>Page Break Before</strong> is also available in the paragraph settings for a style. If every Heading 1 should start on a new page, you can set that in the style once, instead of adding a break by hand each time. For a short notice, you usually do not need that. For a longer report, it is a clean habit.</p><p>On a Mac, Ctrl+Enter may be Fn+Command+Enter, or you can always use Layout &gt; Breaks &gt; Page. Word for the web supports page breaks, with a slightly simpler Breaks menu.</p>"
+       "html": "<p>A <strong>page break</strong> starts a new page at a place you choose. Click <strong>Layout &gt; Breaks &gt; Page</strong>, or press <kbd>Ctrl</kbd>+<kbd>Enter</kbd>. The next words move to the top of the new page. This is the right tool when a report chapter should start on a fresh page, or when a cover should stand alone.</p><p>A common mix-up is to press <kbd>Enter</kbd> many times until the title falls onto the next page. That seems to work, until you add a line at the top, change the font, or open the file on another computer. Then the title slides. A real page break stays in place. In many views you can see a hidden mark for the break if you turn on <strong>Show/Hide ¶</strong> on the Home tab. You can select that mark and delete it if you put a break in the wrong place.</p><p><strong>Page Break Before</strong> is also available in the paragraph settings for a style. If every Heading 1 should start on a new page, you can set that in the style once, instead of adding a break by hand each time. For a short notice, you usually do not need that. For a longer report, it is a clean habit.</p><p>On a Mac, a page break is Command+Return. You can always use Layout &gt; Breaks &gt; Page. Word for the web supports page breaks, with a slightly simpler Breaks menu.</p>"
       }
      ],
      "minutes": 2
@@ -7160,7 +7059,7 @@
         },
         {
          "id": "B",
-         "text": "The paper size to A4"
+         "text": "The paper size to Legal"
         },
         {
          "id": "C",
@@ -7398,7 +7297,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You want to set a password"
+       "text": "You want to change the author's name only"
       },
       {
        "id": "B",
@@ -7454,7 +7353,7 @@
       },
       {
        "id": "C",
-       "text": "It encrypts the heading"
+       "text": "It starts a new section"
       },
       {
        "id": "D",
@@ -7470,7 +7369,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Two columns are required by law in Canada"
+       "text": "Two columns are the only layout Word can print"
       },
       {
        "id": "B",
@@ -7494,7 +7393,7 @@
      "href": "../../../practice/word-basics-canada/lesson-11-practice.docx",
      "name": "lesson-11-practice.docx",
      "downloadName": "lesson-11-practice.docx",
-     "bytes": 36809,
+     "bytes": 36838,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-11-practice.docx",
      "solved": false
@@ -7503,7 +7402,7 @@
      "href": "../../../practice/word-basics-canada/lesson-11-answers.docx",
      "name": "lesson-11-answers.docx",
      "downloadName": "lesson-11-answers.docx",
-     "bytes": 37957,
+     "bytes": 37948,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-11-answers.docx",
      "solved": true
@@ -7511,9 +7410,9 @@
    ],
    "assignment": {
     "id": "l11-tryit",
-    "title": "Try it: An appendix with its own header",
+    "title": "Try it: A section break and a second header",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-11-practice.docx.</p><ol><li>Click at the end of the main report text. Click Layout &gt; Breaks &gt; Next Page, to start a new section.</li><li>Open the header on the new page and turn off Link to Previous. Type Appendix as the header of this second section. You can leave or set the first section header to Paintearth 4-H 2026.</li><li>In the new section, add the heading Financial summary and apply Heading 1. Add a short line of body text if it is not already there.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Insert a Next Page section break just before the last heading on the page (Layout &gt; Breaks &gt; Next Page).</li><li>In the new section, turn off Link to Previous on the header.</li><li>Set the first header to the first heading, exactly. Set the second header to the last heading, exactly.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l11-tryit-1",
@@ -7524,54 +7423,40 @@
      },
      {
       "id": "l11-tryit-2",
-      "label": "Header of the first section",
+      "label": "Header in the first section",
       "numeric": false,
       "tolerance": 0,
       "hash": "cab02124ab67d004baa9acf5"
      },
      {
       "id": "l11-tryit-3",
-      "label": "Header of the second section",
+      "label": "Header in the second section",
       "numeric": false,
       "tolerance": 0,
       "hash": "bb3376ee5401e448d4ed90dd"
-     },
-     {
-      "id": "l11-tryit-4",
-      "label": "Number of Heading 1 paragraphs",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "f6f9296ba7d9fa093d04f304"
      }
     ]
    },
    "practiceMore": {
     "id": "l11-more",
-    "title": "Practice more: A two-column program page",
+    "title": "Practice more: Two columns under a title",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A short winter program can use a heading and two columns.</p><ol><li>Open lesson-11-more-practice.docx.</li><li>Apply Heading 1 to Winter program.</li><li>Click Layout &gt; Columns &gt; Two, so the body sits in two columns.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Set the page to two columns (Layout &gt; Columns &gt; Two).</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l11-more-1",
-      "label": "First heading",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "f611b61ae88e66ee0d517480"
-     },
-     {
-      "id": "l11-more-2",
       "label": "Number of columns",
       "numeric": true,
       "tolerance": 0,
-      "hash": "266ef74aeb6d36b8d9b02613"
+      "hash": "5c4289f589d9f828ec973a7c"
      },
      {
-      "id": "l11-more-3",
-      "label": "Last line on the page",
-      "numeric": false,
+      "id": "l11-more-2",
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "af4fc289f10d75d814663066"
+      "hash": "b706fee390c2d04b0d9554b7"
      }
     ],
     "minutes": 12,
@@ -7580,7 +7465,7 @@
       "href": "../../../practice/word-basics-canada/lesson-11-more-practice.docx",
       "name": "lesson-11-more-practice.docx",
       "downloadName": "lesson-11-more-practice.docx",
-      "bytes": 36817,
+      "bytes": 36789,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-11-more-practice.docx",
       "solved": false
@@ -7589,7 +7474,7 @@
       "href": "../../../practice/word-basics-canada/lesson-11-more-answers.docx",
       "name": "lesson-11-more-answers.docx",
       "downloadName": "lesson-11-more-answers.docx",
-      "bytes": 36851,
+      "bytes": 36822,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-11-more-answers.docx",
       "solved": true
@@ -7602,7 +7487,7 @@
    "title": "Tables",
    "minutes": 60,
    "minutesBreakdown": {
-    "reading": 8.4,
+    "reading": 8.6,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -7613,7 +7498,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1253,
+    "teachingWords": 1288,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -7658,7 +7543,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Click in the table. Two extra tabs appear in the desktop program: <strong>Table Design</strong> and <strong>Layout</strong> (sometimes labelled Table Layout). On the Layout tab you can insert or delete rows and columns, merge cells, split cells, and change cell size. <strong>AutoFit</strong> can size the table to the window or to the contents. <strong>Distribute Rows</strong> or <strong>Distribute Columns</strong> evens them out.</p><p>To pick a whole row, click just to the left of it. To pick a column, click just above it. To pick the whole table, use the small move handle at the top left, or Layout &gt; Select &gt; Table. A common mix-up is to press Delete and think the row is gone, when only the text in the cells is gone. To remove a row or a column, use <strong>Delete</strong> on the Table Layout tab, or right-click and delete the row or column.</p><p><strong>Merge cells</strong> is useful for a title that should sit across the top of the table. Use it with care. A lot of merged cells can make a table harder for a screen reader. A simple grid, with one header row and no merged maze, is the most accessible pattern.</p><p>On a Mac, the Table Design and Layout tabs appear when the table is selected, as on Windows. Word for the web supports many table edits, including sort in some versions, but a few tools, such as Convert Text to Table, may need the desktop program.</p>"
+       "html": "<p>Click in the table. Two extra tabs appear in the desktop program: <strong>Table Design</strong> and <strong>Layout</strong> (sometimes labelled Table Layout). On the Layout tab you can insert or delete rows and columns, merge cells, split cells, and change cell size. <strong>AutoFit</strong> can size the table to the window or to the contents. <strong>Distribute Rows</strong> or <strong>Distribute Columns</strong> evens them out.</p><p>To pick a whole row, click just to the left of it. To pick a column, click just above it. To pick the whole table, use the small move handle at the top left, or Table Layout &gt; Select &gt; Table. A common mix-up is to press Delete and think the row is gone, when only the text in the cells is gone. To remove a row or a column, use <strong>Delete</strong> on the Table Layout tab, or right-click and delete the row or column.</p><p><strong>Merge cells</strong> is useful for a title that should sit across the top of the table. Use it with care. A lot of merged cells can make a table harder for a screen reader. A simple grid, with one header row and no merged maze, is the most accessible pattern.</p><p>On a Mac, the Table Design and Layout tabs appear when the table is selected, as on Windows. Word for the web supports many table edits, including sort in some versions, but a few tools, such as Convert Text to Table, may need the desktop program.</p>"
       }
      ],
      "minutes": 2
@@ -7960,7 +7845,7 @@
      "href": "../../../practice/word-basics-canada/lesson-12-practice.docx",
      "name": "lesson-12-practice.docx",
      "downloadName": "lesson-12-practice.docx",
-     "bytes": 36989,
+     "bytes": 37051,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-12-practice.docx",
      "solved": false
@@ -7969,7 +7854,7 @@
      "href": "../../../practice/word-basics-canada/lesson-12-answers.docx",
      "name": "lesson-12-answers.docx",
      "downloadName": "lesson-12-answers.docx",
-     "bytes": 36990,
+     "bytes": 37031,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-12-answers.docx",
      "solved": true
@@ -7977,81 +7862,46 @@
    ],
    "assignment": {
     "id": "l12-tryit",
-    "title": "Try it: Finish the ice rental table",
+    "title": "Try it: Insert a table row",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-12-practice.docx.</p><ol><li>Keep or apply Heading 1 on Ice rental times.</li><li>In the last row of the table, type 120 in the empty Fee cell for the curling draw.</li><li>Click in the header row and in the last cell to read the labels and the fee.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Insert one new row at the bottom of the table (click in the last cell and press Tab, or use Table Layout &gt; Insert Below).</li><li>A note under the table tells you the day and how to set the fee. Fill the new row: use that day, a morning time, a public group, and a fee that is 10 more than the Thursday fee in the table. Then you may delete the note.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l12-tryit-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of rows in the table",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "ccd4b3fdb5fe4c06a9c748df"
+      "hash": "01e8e1c448d36d32136a989e"
      },
      {
       "id": "l12-tryit-2",
-      "label": "Number of rows in the table, including the header",
+      "label": "Last cell in the table",
       "numeric": true,
       "tolerance": 0,
-      "hash": "3fbc03d30a2ef05e3a2ec5ac"
-     },
-     {
-      "id": "l12-tryit-3",
-      "label": "Number of columns in the table",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "31e1077be459cf70994cafcc"
-     },
-     {
-      "id": "l12-tryit-4",
-      "label": "Text in the first header cell",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "bdff59225eb1024e3ec8678f"
-     },
-     {
-      "id": "l12-tryit-5",
-      "label": "Last cell in the table (the curling draw fee)",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "c3190249372a770ea9f5d01b"
+      "hash": "b63913685811235a3f38f554"
      }
     ]
    },
    "practiceMore": {
     "id": "l12-more",
-    "title": "Practice more: Finish a volunteer table",
+    "title": "Practice more: Add one more volunteer",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A supper volunteer table is missing a time in the last row.</p><ol><li>Open lesson-12-more-practice.docx.</li><li>Keep or apply Heading 1 on Supper volunteers.</li><li>In the last row, type 4:30 p.m. in the empty Time cell for Luc Dubois.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Insert a new row at the bottom of the table.</li><li>A note under the table names the person to add and how to set the arrival time (15 minutes after the second volunteer). Fill the new row, then you may delete the note.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l12-more-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of rows in the table",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "8c24975cb75265ce2220653b"
+      "hash": "e8681d245b1bf6234c751c42"
      },
      {
       "id": "l12-more-2",
-      "label": "Number of rows in the table, including the header",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "5c117794b9e25c60cef851d9"
-     },
-     {
-      "id": "l12-more-3",
       "label": "Last cell in the table",
       "numeric": false,
       "tolerance": 0,
-      "hash": "7ae7b1d8aff0f7a198e14c45"
-     },
-     {
-      "id": "l12-more-4",
-      "label": "Name in the first data row",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "76f855ab4d4db391c500319a"
+      "hash": "cfcb6a0d222208c9b3c4a0b3"
      }
     ],
     "minutes": 12,
@@ -8060,7 +7910,7 @@
       "href": "../../../practice/word-basics-canada/lesson-12-more-practice.docx",
       "name": "lesson-12-more-practice.docx",
       "downloadName": "lesson-12-more-practice.docx",
-      "bytes": 36969,
+      "bytes": 37039,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-12-more-practice.docx",
       "solved": false
@@ -8069,7 +7919,7 @@
       "href": "../../../practice/word-basics-canada/lesson-12-more-answers.docx",
       "name": "lesson-12-more-answers.docx",
       "downloadName": "lesson-12-more-answers.docx",
-      "bytes": 36971,
+      "bytes": 37007,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-12-more-answers.docx",
       "solved": true
@@ -8082,7 +7932,7 @@
    "title": "Canadian letters, résumés, and job papers",
    "minutes": 63,
    "minutesBreakdown": {
-    "reading": 8.5,
+    "reading": 8.9,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -8093,7 +7943,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1279,
+    "teachingWords": 1335,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -8109,7 +7959,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>A formal letter in Canada is usually a simple page on Letter paper, with even margins, as you set up in lesson 7. A common layout is: your address at the top, then the <strong>date</strong>, then the receiver's name and address, then a greeting, then the body, then a closing and your name. You can put your address in the header if you write many letters, or at the top of the page for a one-off letter.</p><p>The date is clearer when you write it as <strong>30 November 2026</strong>, with the month in words. That avoids the mix-up between 11/12/2026 as 12 November or 11 December. Some offices also use 2026-11-30, which is a year-month-day form. Both are clearer than a pair of numbers only.</p><p>The greeting is often <strong>Dear</strong> followed by a name, or by a role if you do not have a name, such as Dear Coordinator, or Dear Hiring Manager. A comma or a colon after the greeting are both used. The body should be short and plain. Say why you are writing in the first paragraph. The closing is often Sincerely, or Yours truly, then a space for a signature if you will print the letter, then your typed name.</p><p>This is a sample course format, not legal advice and not the only correct layout. Some organisations have their own letterhead and their own rules. If they give you a template, start from that, as you learned in lesson 2.</p>"
+       "html": "<p>A formal letter in Canada is usually a simple page on Letter paper, with even margins, as you set up in lesson 7. A common layout is: your address at the top, then the <strong>date</strong>, then the receiver's name and address, then a greeting, then the body, then a closing and your name. You can put your address in the header if you write many letters, or at the top of the page for a one-off letter.</p><p>The date is clearer when you write it as <strong>30 November 2026</strong>, with the month in words, or as 2026-11-30. That avoids the mix-up between 11/12/2026 as 12 November or 11 December. The Canada.ca Content Style Guide often writes dates month-first (for example, July 31, 2016) and uses year-month-day in tables. All of those forms are clearer than a pair of numbers only.</p><p>The greeting is often <strong>Dear</strong> followed by a name, or by a role if you do not have a name, such as Dear Coordinator, or Dear Hiring Manager. A comma or a colon after the greeting are both used. The body should be short and plain. Say why you are writing in the first paragraph. The closing is often Sincerely, or Yours truly, then a space for a signature if you will print the letter, then your typed name.</p><p>This is a sample course format, not legal advice and not the only correct layout. Some organisations have their own letterhead and their own rules. If they give you a template, start from that, as you learned in lesson 2.</p>"
       },
       {
        "type": "figure",
@@ -8219,7 +8069,7 @@
        "steps": [
         "Open lesson-13-practice.docx. Read the lines from the top.",
         "You should see a street address and a town line, then the council name, then a body sentence, then Sincerely, with no name yet.",
-        "Notice the gaps. The Try it will add 30 November 2026, Dear Coordinator, and Jordan Lee."
+        "Notice the gaps: the date, the greeting and the sender's name still need to be added in the right order."
        ],
        "result": "You can see the usual letter order, and which lines still need to be typed. You will type the exact words so the answers can be checked."
       }
@@ -8352,7 +8202,7 @@
       },
       {
        "id": "C",
-       "text": "Be long enough to fill three pages at a minimum"
+       "text": "Be long enough to repeat every line of the résumé"
       },
       {
        "id": "D",
@@ -8368,7 +8218,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Put your SIN in the file name for convenience"
+       "text": "Put a full account number in the file name"
       },
       {
        "id": "B",
@@ -8440,7 +8290,7 @@
      "href": "../../../practice/word-basics-canada/lesson-13-practice.docx",
      "name": "lesson-13-practice.docx",
      "downloadName": "lesson-13-practice.docx",
-     "bytes": 36832,
+     "bytes": 37255,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-13-practice.docx",
      "solved": false
@@ -8449,7 +8299,7 @@
      "href": "../../../practice/word-basics-canada/lesson-13-answers.docx",
      "name": "lesson-13-answers.docx",
      "downloadName": "lesson-13-answers.docx",
-     "bytes": 36867,
+     "bytes": 37302,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-13-answers.docx",
      "solved": true
@@ -8459,72 +8309,51 @@
     "id": "l13-tryit",
     "title": "Try it: Finish a short enquiry letter",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-13-practice.docx.</p><ol><li>Under the town line, add a date line that reads exactly 30 November 2026.</li><li>Under the council name, add the greeting Dear Coordinator,</li><li>After Sincerely, add the name Jordan Lee on its own line.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>A comment on the first line tells you which date to use. Put that date on its own line after the sender address (before the receiver).</li><li>Add a greeting aimed at the role in the receiver line, in the usual Dear form, with a comma.</li><li>Add a closing and, on the last line, the sender's name as it appears in File &gt; Info under Author.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l13-tryit-1",
-      "label": "First line on the page",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "3c8da3f8d6ea15b704b83129"
-     },
-     {
-      "id": "l13-tryit-2",
       "label": "Date line",
       "numeric": false,
       "tolerance": 0,
-      "hash": "8a834a35c06f15757fe78188"
+      "hash": "7575c0f348b5becdcc6d6bfc"
      },
      {
-      "id": "l13-tryit-3",
+      "id": "l13-tryit-2",
       "label": "Greeting",
       "numeric": false,
       "tolerance": 0,
-      "hash": "2976a463b23ef380ceb375c6"
+      "hash": "a510b4eca9fcf62f3b8ebb50"
      },
      {
-      "id": "l13-tryit-4",
+      "id": "l13-tryit-3",
       "label": "Last line on the page",
       "numeric": false,
       "tolerance": 0,
-      "hash": "31646776e9a0968c8daa6344"
+      "hash": "2306260d0c7941ce2b55921e"
      }
     ]
    },
    "practiceMore": {
     "id": "l13-more",
-    "title": "Practice more: Headings on a sample résumé",
+    "title": "Practice more: Style a résumé",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A sample résumé needs heading styles. It is a practice file only, not a real application.</p><ol><li>Open lesson-13-more-practice.docx.</li><li>Apply Heading 1 to Samira Rahman.</li><li>Apply Heading 2 to Summary, Experience and Education, in that order.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the name at the top.</li><li>Apply Heading 2 to each section title (the short labels for the parts of the résumé).</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l13-more-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "8582fb39f84df2270aaf6eb6"
+      "hash": "32847792b98679882ff9ba67"
      },
      {
       "id": "l13-more-2",
-      "label": "First Heading 2",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "acef90ef45aed0b79f811b12"
-     },
-     {
-      "id": "l13-more-3",
       "label": "Number of Heading 2 paragraphs",
       "numeric": true,
       "tolerance": 0,
-      "hash": "cf550d5d4eecebdc32fe8bc8"
-     },
-     {
-      "id": "l13-more-4",
-      "label": "Last line on the page",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "b0a7df8f5739d1c81f53b64e"
+      "hash": "81e0b778228d0bda31c59d9c"
      }
     ],
     "minutes": 15,
@@ -8533,7 +8362,7 @@
       "href": "../../../practice/word-basics-canada/lesson-13-more-practice.docx",
       "name": "lesson-13-more-practice.docx",
       "downloadName": "lesson-13-more-practice.docx",
-      "bytes": 36875,
+      "bytes": 36880,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-13-more-practice.docx",
       "solved": false
@@ -8542,7 +8371,7 @@
       "href": "../../../practice/word-basics-canada/lesson-13-more-answers.docx",
       "name": "lesson-13-more-answers.docx",
       "downloadName": "lesson-13-more-answers.docx",
-      "bytes": 36907,
+      "bytes": 36912,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-13-more-answers.docx",
       "solved": true
@@ -8566,7 +8395,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1298,
+    "teachingWords": 1303,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -8676,7 +8505,7 @@
         },
         {
          "id": "D",
-         "text": "A SIN in the footer"
+         "text": "The author's date of birth in the footer"
         }
        ],
        "answerHash": "94171b820f2884dc4f16423d",
@@ -8815,7 +8644,7 @@
         },
         {
          "id": "B",
-         "text": "A SIN in the footer"
+         "text": "A date of birth in the footer"
         },
         {
          "id": "C",
@@ -8861,11 +8690,11 @@
        "choices": [
         {
          "id": "A",
-         "text": "Put your SIN in the file name"
+         "text": "Put a full account number in the file name"
         },
         {
          "id": "B",
-         "text": "Delete all headings"
+         "text": "Switch the page to landscape"
         },
         {
          "id": "C",
@@ -8990,7 +8819,7 @@
       },
       {
        "id": "C",
-       "text": "A SIN in the footer first"
+       "text": "A page border and WordArt before any heading styles"
       },
       {
        "id": "D",
@@ -9030,11 +8859,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A licence to give tax advice"
+       "text": "A college credit for the course"
       },
       {
        "id": "B",
-       "text": "A college diploma"
+       "text": "A Microsoft Office Specialist certificate"
       },
       {
        "id": "C",
@@ -9078,7 +8907,7 @@
      "href": "../../../practice/word-basics-canada/lesson-14-practice.docx",
      "name": "lesson-14-practice.docx",
      "downloadName": "lesson-14-practice.docx",
-     "bytes": 37555,
+     "bytes": 37206,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-14-practice.docx",
      "solved": false
@@ -9087,7 +8916,7 @@
      "href": "../../../practice/word-basics-canada/lesson-14-answers.docx",
      "name": "lesson-14-answers.docx",
      "downloadName": "lesson-14-answers.docx",
-     "bytes": 38724,
+     "bytes": 37994,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-14-answers.docx",
      "solved": true
@@ -9095,44 +8924,37 @@
    ],
    "assignment": {
     "id": "l14-tryit",
-    "title": "Try it: Finish a short 4-H newsletter",
+    "title": "Try it: Watermark, columns, and a border",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-14-practice.docx.</p><ol><li>Apply Heading 1 to Paintearth 4-H News.</li><li>Set the picture's alt text to exactly: Members standing by a 4-H banner in a community hall.</li><li>In the dates table, type Calf sale in the empty Event cell.</li><li>Add the header December 2026, and set the page to two columns (Layout &gt; Columns &gt; Two).</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>A comment on the title tells you the short club name to use as a custom watermark (Design &gt; Watermark &gt; Custom watermark, then type that name).</li><li>Set the page to two columns (Layout &gt; Columns &gt; Two).</li><li>Add a box page border (Design &gt; Page Borders).</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l14-tryit-1",
-      "label": "First heading",
+      "label": "Watermark text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "971ebcf19b30e357771c785e"
+      "hash": "e081e61c720a9df0766d1ab1"
      },
      {
       "id": "l14-tryit-2",
-      "label": "Alt text of the picture",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "b423ee2d879634faae64af07"
-     },
-     {
-      "id": "l14-tryit-3",
-      "label": "Last cell in the table",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "e79d5e89b3ceafa588d6f25f"
-     },
-     {
-      "id": "l14-tryit-4",
-      "label": "Header text",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "dcdca5c026cedcee500eeb4c"
-     },
-     {
-      "id": "l14-tryit-5",
       "label": "Number of columns",
       "numeric": true,
       "tolerance": 0,
-      "hash": "136a7f769beb3d3e46bfd7f8"
+      "hash": "b9c63a74a928629a20aa9158"
+     },
+     {
+      "id": "l14-tryit-3",
+      "label": "Page has a box border",
+      "numeric": false,
+      "tolerance": 0,
+      "hash": "cf1e547009ca114b817512ca"
+     },
+     {
+      "id": "l14-tryit-4",
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "012e8fc1408e35c906682d05"
      }
     ]
    },
@@ -9141,42 +8963,35 @@
     "title": "Practice more: A fundraiser notice",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>A fundraiser notice needs a heading, alt text, a price in the table, and a header.</p><ol><li>Open lesson-14-more-practice.docx.</li><li>Apply Heading 1 to 4-H fundraiser.</li><li>Set the picture's alt text to exactly: A bake table at a 4-H fundraiser in a community hall.</li><li>Type 18 in the empty price cell for the supper plate. Add the header Paintearth 4-H.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Set the picture's alt text to the first heading, exactly.</li><li>Use the name in the comment on the title as a custom watermark.</li><li>Add a box page border.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l14-more-1",
-      "label": "First heading",
+      "label": "Watermark text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "18b303c220390d0c3d08bccd"
+      "hash": "aa71f7116103eac9dba7055d"
      },
      {
       "id": "l14-more-2",
-      "label": "Alt text of the picture",
+      "label": "Alt text on the picture",
       "numeric": false,
       "tolerance": 0,
-      "hash": "3875a5228d36d19ad8054988"
+      "hash": "5d209c7ec8d4b1ff0075a133"
      },
      {
       "id": "l14-more-3",
-      "label": "Last cell in the table (the price)",
-      "numeric": true,
+      "label": "Page has a box border",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "44214ab490a538df7d1e0661"
+      "hash": "c4cdaa31684d7d2f2038a98e"
      },
      {
       "id": "l14-more-4",
-      "label": "Header text",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "c995fd552bb9560f964c03e2"
-     },
-     {
-      "id": "l14-more-5",
-      "label": "Date line on the page",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "6eb199c12953a82555005d9f"
+      "hash": "2548818fbce9c66adc3f2a8a"
      }
     ],
     "minutes": 15,
@@ -9185,7 +9000,7 @@
       "href": "../../../practice/word-basics-canada/lesson-14-more-practice.docx",
       "name": "lesson-14-more-practice.docx",
       "downloadName": "lesson-14-more-practice.docx",
-      "bytes": 37584,
+      "bytes": 37865,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-14-more-practice.docx",
       "solved": false
@@ -9194,7 +9009,7 @@
       "href": "../../../practice/word-basics-canada/lesson-14-more-answers.docx",
       "name": "lesson-14-more-answers.docx",
       "downloadName": "lesson-14-more-answers.docx",
-      "bytes": 38735,
+      "bytes": 38647,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-14-more-answers.docx",
       "solved": true
@@ -9213,49 +9028,42 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>A sample candidate, Samira Rahman, is applying for a library assistant posting at the Stettler Public Library. Your job is to finish a single practice file that holds a short résumé and a short cover letter. This is not a real application, and it is not career advice. Follow the Canadian habits from lesson 13: no photo, no Social Insurance Number, and a clear date and greeting.</p><ol><li>Open project-1-job-package-practice.docx.</li><li>Apply Heading 1 to Samira Rahman at the top, and also to the later heading Cover letter, so the file has two Heading 1 titles.</li><li>Apply Heading 2 to Summary, Experience and Education.</li><li>In the cover letter part, add the date line 12 January 2027, then the greeting Dear Hiring Manager, and keep the last line as the name Samira Rahman.</li><li>Use File &gt; Info if you want to set a title such as Library assistant job package, then Inspect the file in a real task of your own. For this practice, the checked answers are the headings, the greeting, the date and the last line.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>A sample candidate is applying for a library assistant posting. Your job is to finish a practice file that holds a short cover letter and a short résumé. This is not a real application, and it is not career advice. Follow the Canadian habits from lesson 13: no photo, no Social Insurance Number, and a clear date and greeting.</p><ol><li>Open the practice file.</li><li>A comment on the first line tells you which date to use. Put that date on its own line after the sender address.</li><li>Add a greeting aimed at a hiring manager, in the usual Dear form, with a comma.</li><li>Apply Heading 1 to the name at the start of the résumé block (the same name as the Author in File &gt; Info). Apply Heading 2 to each résumé section title.</li><li>In File &gt; Info, set the Title to the author's full name, then the words job package.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "p1-job-package-1",
-      "label": "First Heading 1",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "6f88522394386701d37fcb3f"
-     },
-     {
-      "id": "p1-job-package-2",
-      "label": "Number of Heading 1 paragraphs",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "d54ee8fb9a805754bbabf228"
-     },
-     {
-      "id": "p1-job-package-3",
-      "label": "Number of Heading 2 paragraphs",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "4941dadd9e54229d8fae65e7"
-     },
-     {
-      "id": "p1-job-package-4",
-      "label": "Greeting",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "1cae98ed98767bc10b480b3f"
-     },
-     {
-      "id": "p1-job-package-5",
       "label": "Date line",
       "numeric": false,
       "tolerance": 0,
-      "hash": "d6e2268cea7c30e7c9aaa291"
+      "hash": "6fc9b19c0e485528a187c673"
      },
      {
-      "id": "p1-job-package-6",
-      "label": "Last line on the page",
+      "id": "p1-job-package-2",
+      "label": "Greeting",
       "numeric": false,
       "tolerance": 0,
-      "hash": "202459e0d09d8cb28f97a95f"
+      "hash": "d2aadb88fd95e6a662835d53"
+     },
+     {
+      "id": "p1-job-package-3",
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "fcdd02bdb98129e8def88d46"
+     },
+     {
+      "id": "p1-job-package-4",
+      "label": "Number of Heading 2 paragraphs",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "e101afa3949bd56955539f42"
+     },
+     {
+      "id": "p1-job-package-5",
+      "label": "Title in File Info",
+      "numeric": false,
+      "tolerance": 0,
+      "hash": "41b674ee2dde027346bf4068"
      }
     ],
     "minutes": 45,
@@ -9264,7 +9072,7 @@
       "href": "../../../practice/word-basics-canada/project-1-job-package-practice.docx",
       "name": "project-1-job-package-practice.docx",
       "downloadName": "project-1-job-package-practice.docx",
-      "bytes": 36895,
+      "bytes": 37272,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-1-job-package-practice.docx",
       "solved": false
@@ -9273,7 +9081,7 @@
       "href": "../../../practice/word-basics-canada/project-1-job-package-answers.docx",
       "name": "project-1-job-package-answers.docx",
       "downloadName": "project-1-job-package-answers.docx",
-      "bytes": 36963,
+      "bytes": 37340,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-1-job-package-answers.docx",
       "solved": true
@@ -9286,18 +9094,18 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>A learning council needs a one-file meeting package: an agenda and a short set of minutes. Use heading styles, a numbered agenda, a header with the organisation name, and a vote line, as you would for a real meeting, with sample wording only.</p><ol><li>Open project-2-meeting-package-practice.docx.</li><li>Apply Heading 1 to Agenda and to Minutes.</li><li>Turn the three agenda items (Call to order, Budget for the spring term, Other business) into a numbered list, in that order.</li><li>Add the header Paintearth Adult Learning Council and the footer 7 December 2026.</li><li>At the end of the minutes, add the line Vote: 6 yes, 0 no</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>A learning council needs a one-file meeting package: an agenda and a short set of minutes. Use heading styles, a header with the organisation name, Track Changes and a comment, with sample wording only.</p><ol><li>Open the practice file.</li><li>Apply Heading 1 to the agenda title and to the minutes title.</li><li>Add a header that uses the organisation name as it appears in File &gt; Info under Author.</li><li>Turn on Track Changes. On the vote line, change the number of yes votes to one more than the number already written.</li><li>Add a comment on the vote line asking someone to confirm the count. The file already has one comment.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "p2-meeting-package-1",
-      "label": "First heading",
-      "numeric": false,
+      "label": "Number of comments in the file",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "4cca3bd053fe1db597b7bf91"
+      "hash": "ca853e0b372be2e364d9604f"
      },
      {
       "id": "p2-meeting-package-2",
-      "label": "Number of Heading 1 paragraphs",
+      "label": "Number of tracked changes (insertions plus deletions)",
       "numeric": true,
       "tolerance": 0,
       "hash": "2c6dc67d252f98fe73140bdc"
@@ -9311,17 +9119,10 @@
      },
      {
       "id": "p2-meeting-package-4",
-      "label": "Footer text",
-      "numeric": false,
+      "label": "Number of Heading 1 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "96536008b1f773fcb3505507"
-     },
-     {
-      "id": "p2-meeting-package-5",
-      "label": "Last line on the page",
-      "numeric": false,
-      "tolerance": 0,
-      "hash": "8cc2c30c96efd006de846934"
+      "hash": "9a0fa323214e938ef4459b5b"
      }
     ],
     "minutes": 45,
@@ -9330,7 +9131,7 @@
       "href": "../../../practice/word-basics-canada/project-2-meeting-package-practice.docx",
       "name": "project-2-meeting-package-practice.docx",
       "downloadName": "project-2-meeting-package-practice.docx",
-      "bytes": 36826,
+      "bytes": 37264,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-2-meeting-package-practice.docx",
       "solved": false
@@ -9339,7 +9140,7 @@
       "href": "../../../practice/word-basics-canada/project-2-meeting-package-answers.docx",
       "name": "project-2-meeting-package-answers.docx",
       "downloadName": "project-2-meeting-package-answers.docx",
-      "bytes": 38007,
+      "bytes": 38524,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-2-meeting-package-answers.docx",
       "solved": true
@@ -9352,56 +9153,56 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>Finish a short club newsletter with a title, two part headings, a photo with alt text, a dates table, a month header, and two columns. Use English (Canada) and sample events only. Do not add a Social Insurance Number or a real private phone number.</p><ol><li>Open project-3-4h-newsletter-practice.docx.</li><li>Apply Heading 1 to Paintearth 4-H News, and Heading 2 to Welcome and to Upcoming dates.</li><li>Set the picture's alt text to exactly: 4-H members standing by a banner at an open house.</li><li>In the last row of the dates table, type Open house in the empty Event cell.</li><li>Add the header December 2026, and set the page to two columns.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Finish a short club newsletter with a title, part headings, a photo with alt text, a dates table, a month header, two columns, a watermark and a page border. Use English (Canada) and sample events only. Do not add a Social Insurance Number or a real private phone number.</p><ol><li>Open the practice file.</li><li>Apply Heading 1 to the first paragraph, and Heading 2 to each part title under it.</li><li>Set the picture's alt text to the first heading, exactly.</li><li>A comment on the title tells you the short club name to use as a custom watermark. Add that watermark, a box page border, a header. The comment on the title tells you the watermark text and the header text. Also set two columns.</li><li>In the empty Event cell of the dates table, type the name of the January event (it is an event that welcomes visitors).</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "p3-4h-newsletter-1",
-      "label": "First heading",
+      "label": "Watermark text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "9c59916a9d5213e18dcbd651"
+      "hash": "e7a013ebf59209f9584cd70f"
      },
      {
       "id": "p3-4h-newsletter-2",
-      "label": "First Heading 2",
+      "label": "Alt text of the picture",
       "numeric": false,
       "tolerance": 0,
-      "hash": "771f354e46bb8e97f705002a"
+      "hash": "3ee59b2b66136f4c6e8f7cac"
      },
      {
       "id": "p3-4h-newsletter-3",
-      "label": "Number of Heading 2 paragraphs",
+      "label": "Number of columns",
       "numeric": true,
       "tolerance": 0,
       "hash": "0fdef9c07cab0cc896f67d51"
      },
      {
       "id": "p3-4h-newsletter-4",
-      "label": "Alt text of the picture",
+      "label": "Page has a box border",
       "numeric": false,
       "tolerance": 0,
-      "hash": "32b62fb9b2f67b215eeb0d61"
+      "hash": "c656625c49fa98a3c7b51721"
      },
      {
       "id": "p3-4h-newsletter-5",
-      "label": "Last cell in the table",
-      "numeric": false,
+      "label": "Number of Heading 2 paragraphs",
+      "numeric": true,
       "tolerance": 0,
-      "hash": "956fc2a997f962030c1c1f44"
+      "hash": "b64624f2e803fd5dcd138b5f"
      },
      {
       "id": "p3-4h-newsletter-6",
-      "label": "Header text",
+      "label": "Last cell in the table",
       "numeric": false,
       "tolerance": 0,
-      "hash": "3552f2a8bd1b378ee4cca834"
+      "hash": "34c50a03dbc1938b68d557dd"
      },
      {
       "id": "p3-4h-newsletter-7",
-      "label": "Number of columns",
-      "numeric": true,
+      "label": "Header text",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "383da4982f4c52d835f92408"
+      "hash": "c7564068101ac0ac95f5d40f"
      }
     ],
     "minutes": 45,
@@ -9410,7 +9211,7 @@
       "href": "../../../practice/word-basics-canada/project-3-4h-newsletter-practice.docx",
       "name": "project-3-4h-newsletter-practice.docx",
       "downloadName": "project-3-4h-newsletter-practice.docx",
-      "bytes": 37609,
+      "bytes": 38012,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-3-4h-newsletter-practice.docx",
       "solved": false
@@ -9419,7 +9220,7 @@
       "href": "../../../practice/word-basics-canada/project-3-4h-newsletter-answers.docx",
       "name": "project-3-4h-newsletter-answers.docx",
       "downloadName": "project-3-4h-newsletter-answers.docx",
-      "bytes": 38778,
+      "bytes": 39021,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-3-4h-newsletter-answers.docx",
       "solved": true

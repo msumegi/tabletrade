@@ -14,43 +14,53 @@
 <text x="517.6" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">View</text>
 <text x="559.2" y="56" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Help</text>
 <rect x="0" y="68" width="720" height="112" fill="#FFFFFF" stroke="#C8C8C8"/>
-<rect x="9" y="76" width="86.80000000000001" height="22" rx="3" fill="#FFF1E6" stroke="#B34700" stroke-width="2.5"/>
-<text x="13" y="92" font-size="11.5" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Watermark</text>
-<rect x="9" y="102" width="86.80000000000001" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
-<text x="13" y="118" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Page Color</text>
-<rect x="9" y="128" width="86.80000000000001" height="22" rx="3" fill="#FFF1E6" stroke="#B34700" stroke-width="2.5"/>
-<text x="13" y="144" font-size="11.5" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Page Borders</text>
-<line x1="117.0" y1="76" x2="117.0" y2="172" stroke="#C8C8C8"/>
-<text x="61.5" y="170" font-size="11.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Page Background</text>
-<rect x="124.0" y="76" width="48.400000000000006" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
-<text x="128.0" y="92" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Themes</text>
-<rect x="124.0" y="102" width="48.400000000000006" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
-<text x="128.0" y="118" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Colors</text>
-<rect x="124.0" y="128" width="48.400000000000006" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
-<text x="128.0" y="144" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Fonts</text>
-<rect x="176.4" y="76" width="54.800000000000004" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
-<text x="180.4" y="92" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Effects</text>
+<rect x="9" y="76" width="48.400000000000006" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="13" y="92" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Themes</text>
+<rect x="9" y="102" width="48.400000000000006" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="13" y="118" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Colors</text>
+<rect x="9" y="128" width="48.400000000000006" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="13" y="144" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Fonts</text>
+<rect x="61.400000000000006" y="76" width="54.800000000000004" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="65.4" y="92" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Effects</text>
+<line x1="143.39999999999998" y1="76" x2="143.39999999999998" y2="172" stroke="#C8C8C8"/>
+<text x="74.69999999999999" y="170" font-size="11.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Document Formatting</text>
+<rect x="150.39999999999998" y="76" width="86.80000000000001" height="22" rx="3" fill="#FFF1E6" stroke="#B34700" stroke-width="2.5"/>
+<text x="154.39999999999998" y="92" font-size="11.5" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Watermark</text>
+<rect x="150.39999999999998" y="102" width="86.80000000000001" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="154.39999999999998" y="118" font-size="11.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Page Color</text>
+<rect x="150.39999999999998" y="128" width="86.80000000000001" height="22" rx="3" fill="#FFF1E6" stroke="#B34700" stroke-width="2.5"/>
+<text x="154.39999999999998" y="144" font-size="11.5" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Page Borders</text>
 <line x1="258.4" y1="76" x2="258.4" y2="172" stroke="#C8C8C8"/>
-<text x="189.7" y="170" font-size="11.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Document Formatting</text>
+<text x="202.89999999999998" y="170" font-size="11.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Page Background</text>
 <rect x="0" y="180" width="720" height="22" fill="#F7F7F7" stroke="#C8C8C8"/>
 <rect x="0" y="180" width="90" height="22" fill="#E4E4E4"/>
 <rect x="630" y="180" width="90" height="22" fill="#E4E4E4"/>
-<line x1="90" y1="188" x2="90" y2="202" stroke="#4A4A4A"/>
-<text x="93" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0</text>
-<line x1="160" y1="188" x2="160" y2="202" stroke="#4A4A4A"/>
-<text x="163" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">1</text>
-<line x1="230" y1="188" x2="230" y2="202" stroke="#4A4A4A"/>
-<text x="233" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">2</text>
-<line x1="300" y1="188" x2="300" y2="202" stroke="#4A4A4A"/>
-<text x="303" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">3</text>
-<line x1="370" y1="188" x2="370" y2="202" stroke="#4A4A4A"/>
-<text x="373" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4</text>
-<line x1="440" y1="188" x2="440" y2="202" stroke="#4A4A4A"/>
-<text x="443" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">5</text>
-<line x1="510" y1="188" x2="510" y2="202" stroke="#4A4A4A"/>
-<text x="513" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">6</text>
-<line x1="580" y1="188" x2="580" y2="202" stroke="#4A4A4A"/>
-<text x="583" y="194" font-size="10" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">7</text>
+<line x1="90.0" y1="186" x2="90.0" y2="202" stroke="#4A4A4A"/>
+<text x="92.0" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0</text>
+<line x1="122.72727272727272" y1="192" x2="122.72727272727272" y2="202" stroke="#4A4A4A"/>
+<line x1="155.45454545454544" y1="186" x2="155.45454545454544" y2="202" stroke="#4A4A4A"/>
+<text x="157.45454545454544" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">2</text>
+<line x1="188.1818181818182" y1="192" x2="188.1818181818182" y2="202" stroke="#4A4A4A"/>
+<line x1="220.9090909090909" y1="186" x2="220.9090909090909" y2="202" stroke="#4A4A4A"/>
+<text x="222.9090909090909" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">4</text>
+<line x1="253.63636363636363" y1="192" x2="253.63636363636363" y2="202" stroke="#4A4A4A"/>
+<line x1="286.3636363636364" y1="186" x2="286.3636363636364" y2="202" stroke="#4A4A4A"/>
+<text x="288.3636363636364" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">6</text>
+<line x1="319.0909090909091" y1="192" x2="319.0909090909091" y2="202" stroke="#4A4A4A"/>
+<line x1="351.8181818181818" y1="186" x2="351.8181818181818" y2="202" stroke="#4A4A4A"/>
+<text x="353.8181818181818" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">8</text>
+<line x1="384.54545454545456" y1="192" x2="384.54545454545456" y2="202" stroke="#4A4A4A"/>
+<line x1="417.27272727272725" y1="186" x2="417.27272727272725" y2="202" stroke="#4A4A4A"/>
+<text x="419.27272727272725" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">10</text>
+<line x1="450.0" y1="192" x2="450.0" y2="202" stroke="#4A4A4A"/>
+<line x1="482.72727272727275" y1="186" x2="482.72727272727275" y2="202" stroke="#4A4A4A"/>
+<text x="484.72727272727275" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">12</text>
+<line x1="515.4545454545455" y1="192" x2="515.4545454545455" y2="202" stroke="#4A4A4A"/>
+<line x1="548.1818181818182" y1="186" x2="548.1818181818182" y2="202" stroke="#4A4A4A"/>
+<text x="550.1818181818182" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">14</text>
+<line x1="580.9090909090909" y1="192" x2="580.9090909090909" y2="202" stroke="#4A4A4A"/>
+<line x1="613.6363636363636" y1="186" x2="613.6363636363636" y2="202" stroke="#4A4A4A"/>
+<text x="615.6363636363636" y="193" font-size="9" fill="#4A4A4A" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">16</text>
 <rect x="0" y="202" width="720" height="340" fill="#605E5C"/>
 <rect x="100.0" y="214" width="520" height="316" fill="#FFFFFF" stroke="#8A8A8A"/>
 <text x="128.0" y="252" font-size="20" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Draft newsletter</text>
@@ -58,18 +68,18 @@
 <text x="128.0" y="302" font-size="13" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Calibri, Segoe UI, Arial, sans-serif">Use a page border only when it still prints clearly.</text>
 <rect x="0" y="542" width="720" height="28" fill="#F3F3F3" stroke="#C8C8C8"/>
 <text x="12" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Page 1 of 1</text>
-<text x="150" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0 words</text>
+<text x="150" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">21 words</text>
 <text x="280" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">English (Canada)</text>
 <text x="704" y="561" font-size="12.5" fill="#1F1F1F" font-weight="400" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">100%</text>
 <rect x="186.20000000000002" y="35" width="54.400000000000006" height="32" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
-<circle cx="237.60000000000002" cy="38" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
-<text x="237.60000000000002" y="43" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">1</text>
-<rect x="6" y="73" width="92.80000000000001" height="28" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
-<circle cx="95.80000000000001" cy="76" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
-<text x="95.80000000000001" y="81" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
-<rect x="6" y="125" width="92.80000000000001" height="28" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
-<circle cx="95.80000000000001" cy="128" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
-<text x="95.80000000000001" y="133" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3</text>
+<circle cx="173.20000000000002" cy="52" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="173.20000000000002" y="57" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">1</text>
+<rect x="147.39999999999998" y="73" width="92.80000000000001" height="28" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
+<circle cx="134.39999999999998" cy="90" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="134.39999999999998" y="95" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
+<rect x="147.39999999999998" y="125" width="92.80000000000001" height="28" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
+<circle cx="134.39999999999998" cy="142" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="134.39999999999998" y="147" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3</text>
 <rect x="97.0" y="211" width="526" height="322" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
-<circle cx="620.0" cy="214" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
-<text x="620.0" y="219" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">4</text></svg>
+<circle cx="84.0" cy="228" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="84.0" y="233" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">4</text></svg>
