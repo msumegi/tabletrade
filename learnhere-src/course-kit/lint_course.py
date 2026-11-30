@@ -194,7 +194,7 @@ def main(argv):
             for h in hrefs:
                 if h.startswith("http"):
                     ext.append(h)
-                elif h.startswith("../") and re.search(r"\.(xlsx|xltx|pdf|svg|csv)$", h):
+                elif h.startswith("../") and re.search(r"\.(xlsx|xltx|docx|dotx|pdf|svg|csv)$", h):
                     target = os.path.normpath(os.path.join(os.path.dirname(page), h))
                     if not os.path.exists(target):
                         errors.append(f"{rel}: missing download {h}")

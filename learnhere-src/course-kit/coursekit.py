@@ -3,12 +3,14 @@
 Usage:
   python3 learnhere-src/course-kit/coursekit.py build excel-basics-canada \
       --private /workspace/handoffs/learnhere-private
+  # if you revert regenerated practice files afterwards, re-sync the download sizes:
+  python3 learnhere-src/course-kit/coursekit.py sync-bytes excel-basics-canada
 
 Inputs (per course, in <private>/<slug>/content/ - NOT in this repo, because GitHub Pages
 serves the repo root and these files hold the answers):
   course.md          front matter + outcomes, you-need, syllabus map
   lesson-NN.md       one file per lesson (see templates/lesson-template.md)
-  figures.py         FIGURES = {id: spec} for excel_diagram (optional)
+  figures.py         FIGURES = {id: spec}; optional render()/render_crops() (Word or Excel)
   practice.py        make(outdir) -> list of practice files (optional)
   projects.md, practice_more.py, legacy-blocks.json
 Also private:
@@ -17,7 +19,7 @@ Also private:
 Outputs:
   demos/range-path/data/courses/<slug>.json
   demos/range-path/media/<slug>/*.svg
-  demos/range-path/practice/<slug>/*.xlsx
+  demos/range-path/practice/<slug>/*.(xlsx|docx)
 """
 import argparse
 import hashlib
@@ -287,7 +289,9 @@ def body_blocks(body, ctx, lesson_no):
                 "alt": spec["alt"], "caption": spec.get("caption", ""),
                 "steps": spec.get("steps", []),
                 "crops": [f"media/{ctx.slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(spec.get("callouts", []), 1)],
-                "label": spec.get("label", "Drawn to match Excel for Microsoft 365."),
+                "label": spec.get("label") or (
+                    "Drawn to match Word for Microsoft 365." if "word" in ctx.slug
+                    else "Drawn to match Excel for Microsoft 365."),
             })
             ctx.stats["figures"] += 1
             ctx.stats["teachingWords"] += words(spec.get("caption", "") + " " + " ".join(spec.get("steps", [])))
@@ -401,6 +405,19 @@ def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words
     return out
 
 
+def file_kind(name):
+    ext = name.rsplit(".", 1)[-1].lower() if "." in name else ""
+    kinds = {
+        "xlsx": "Excel workbook (.xlsx)",
+        "xltx": "Excel template (.xltx)",
+        "docx": "Word document (.docx)",
+        "dotx": "Word template (.dotx)",
+        "pdf": "PDF file (.pdf)",
+    }
+    base = kinds.get(ext, (f"File (.{ext})" if ext else "File"))
+    return base + (" · answer file" if "answers" in name else "")
+
+
 def file_entries(slug, names):
     files = []
     for f in names:
@@ -409,7 +426,7 @@ def file_entries(slug, names):
         files.append({
             "href": f"../../../practice/{slug}/{f}", "name": f, "downloadName": f,
             "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
-            "kind": "Excel workbook (.xlsx)" + (" · answer file" if solved else ""),
+            "kind": file_kind(f),
             "label": ("Answer file: " if solved else "Practice file: ") + f,
             "solved": solved,
         })
@@ -417,7 +434,7 @@ def file_entries(slug, names):
 
 
 def check_cells(expected):
-    """Every typed answer tied to a workbook cell must match what the answer workbook shows."""
+    """Every typed answer tied to a practice field must match what the answer file shows."""
     bad = []
     for where, value, tol, ref in CELL_CHECKS:
         fname, _, cell = ref.partition("!")
@@ -529,7 +546,7 @@ def parse_lesson(path, ctx, quiz):
         files.append({
             "href": f"../../../practice/{ctx.slug}/{f}", "name": f, "downloadName": f,
             "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
-            "kind": "Excel workbook (.xlsx)" + (" · answer file" if solved else ""),
+            "kind": file_kind(f),
             "label": ("Answer file: " if solved else "Practice file: ") + f,
             "solved": solved,
         })
@@ -602,6 +619,8 @@ def load_module(path, name):
         return None
     spec = importlib.util.spec_from_file_location(name, path)
     mod = importlib.util.module_from_spec(spec)
+    # Register first so a later private module (practice_more.py) can "import practice".
+    sys.modules[name] = mod
     sys.path.insert(0, HERE)
     spec.loader.exec_module(mod)
     return mod
@@ -616,9 +635,14 @@ def build(slug, private):
         sys.exit(f"coursekit: {src} is inside the published repo. Move it to the private folder.")
     figmod = load_module(os.path.join(src, "figures.py"), "figures")
     figures = figmod.FIGURES if figmod else {}
-    # figures -> SVG
+    # figures -> SVG (figures.py may supply render/render_crops; else Excel diagrams)
     if figures:
-        import excel_diagram
+        render_fn = getattr(figmod, "render", None)
+        crops_fn = getattr(figmod, "render_crops", None)
+        if render_fn is None:
+            import excel_diagram
+            render_fn = excel_diagram.render
+            crops_fn = excel_diagram.render_crops
         outdir = os.path.join(DEMO, "media", slug)
         os.makedirs(outdir, exist_ok=True)
         for old in os.listdir(outdir):
@@ -626,9 +650,10 @@ def build(slug, private):
                 os.remove(os.path.join(outdir, old))
         for fid, spec in figures.items():
             spec = dict(spec, id=fid)
-            open(os.path.join(outdir, fid + ".svg"), "w").write(excel_diagram.render(spec))
-            for n, svg in excel_diagram.render_crops(spec):
-                open(os.path.join(outdir, f"{fid}-part{n}.svg"), "w").write(svg)
+            open(os.path.join(outdir, fid + ".svg"), "w").write(render_fn(spec))
+            if crops_fn:
+                for n, svg in crops_fn(spec):
+                    open(os.path.join(outdir, f"{fid}-part{n}.svg"), "w").write(svg)
     pmod = load_module(os.path.join(src, "practice.py"), "practice")
     if pmod:
         pdir = os.path.join(DEMO, "practice", slug)
@@ -727,15 +752,33 @@ def build(slug, private):
         },
         "lessons": lessons,
         "projects": projects,
-        "media": {"frameClass": "frame frame-wide", "src": "media/course-excel.svg", "srcset": "",
-                  "sizes": "(max-width: 720px) 100vw, 40rem", "width": 1280, "height": 853,
-                  "alt": "A simple drawing of a spreadsheet grid."},
+        "media": {"frameClass": "frame frame-wide",
+                  "src": course_meta.get("media-src", "media/course-excel.svg"),
+                  "srcset": "",
+                  "sizes": "(max-width: 720px) 100vw, 40rem",
+                  "width": int(course_meta.get("media-width", 1280)),
+                  "height": int(course_meta.get("media-height", 853)),
+                  "alt": course_meta.get("media-alt", "A simple drawing of a spreadsheet grid.")},
     }
+    if "word" in slug and "media-src" not in course_meta:
+        course["media"]["src"] = "media/course-word.svg"
+        course["media"]["alt"] = "A simple drawing of a Word document page."
+    # Word-specific syllabus heading and badges (Excel keeps the existing defaults)
+    if course_meta.get("compare-title"):
+        course["player"]["compareTitle"] = course_meta["compare-title"]
+    elif "word" in slug:
+        course["player"]["compareTitle"] = "a typical Intro to Word 365 syllabus"
+    if "word" in slug:
+        course["badges"] = [
+            {"id": "used-a-style", "label": "Used a heading style", "when": {"type": "assignmentTried", "id": "l5-tryit"}},
+            {"id": "practice-file", "label": "Finished a practice letter", "when": {"type": "assignmentTried", "id": "l13-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
     out = os.path.join(DEMO, "data", "courses", slug + ".json")
     json.dump(course, open(out, "w", encoding="utf8"), indent=1, ensure_ascii=False)
     print(f"Wrote {out}: {len(lessons)} lessons, {sum(len(l['quiz']) for l in lessons)} quiz questions, "
           f"{len(bank)} exam bank questions, {len(figures)} figures, about {fmt_h(hours)} h ({round(total_min)} min; "
-          f"practice more {more_min}, projects {project_min}); {n_cells} typed answers matched to workbook cells")
+          f"practice more {more_min}, projects {project_min}); {n_cells} typed answers matched to practice answer files")
     for l in lessons:
         print(f"  L{l['number']:>2} {l['minutes']:>3} min  words={l['stats']['teachingWords']:>5} ex={l['stats']['examples']} fig={l['stats']['figures']} quiz={len(l['quiz'])}  {l['title']}")
 
@@ -754,10 +797,41 @@ def fmt_h(h):
     return ("%.1f" % h).rstrip("0").rstrip(".")
 
 
+def sync_bytes(slug):
+    """Set every download's "bytes" to the size of the file on disk. Run this after reverting
+    regenerated practice files (git checkout -- demos/range-path/practice), so the JSON matches the committed files."""
+    path = os.path.join(DEMO, "data", "courses", slug + ".json")
+    course = json.load(open(path, encoding="utf8"))
+    changed = 0
+
+    def walk(node):
+        nonlocal changed
+        if isinstance(node, dict):
+            href = node.get("href")
+            if "bytes" in node and isinstance(href, str) and "/practice/" in href:
+                f = os.path.join(DEMO, "practice", href.split("/practice/", 1)[1])
+                size = os.path.getsize(f) if os.path.exists(f) else 0
+                if node["bytes"] != size:
+                    node["bytes"] = size
+                    changed += 1
+            for v in node.values():
+                walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+    walk(course)
+    with open(path, "w", encoding="utf8") as fh:  # same format as build(), so no churn
+        json.dump(course, fh, indent=1, ensure_ascii=False)
+    print(f"sync-bytes {slug}: {changed} download sizes updated")
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["build"])
+    ap.add_argument("cmd", choices=["build", "sync-bytes"])
     ap.add_argument("slug")
     ap.add_argument("--private", default=os.environ.get("LEARNHERE_PRIVATE", "/workspace/handoffs/learnhere-private"))
     a = ap.parse_args()
-    build(a.slug, a.private)
+    if a.cmd == "sync-bytes":
+        sync_bytes(a.slug)
+    else:
+        build(a.slug, a.private)
