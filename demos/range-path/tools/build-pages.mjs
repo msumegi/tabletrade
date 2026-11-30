@@ -98,6 +98,7 @@ function page({ depth, title, description, canonical, nav, main, wide, courseId 
   <link rel="icon" href="${root}favicon.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="${root}apple-touch.png">
   <link rel="stylesheet" href="${root}assets/site.css">
+  <link rel="stylesheet" href="${root}assets/phase1.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body${courseId ? ` data-course-gate="${esc(courseId)}"` : ""}>
@@ -123,7 +124,7 @@ ${main}
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">${DISCLAIMER}</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="${root}privacy/">Privacy</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="${root}terms/">Terms</a> · <a href="${root}refunds/">Refunds</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}verify/">Verify certificate</a> · <a href="${root}walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="${root}assets/brand.js"></script>
@@ -140,6 +141,7 @@ ${main}
   <script src="${root}assets/catalogue.js"></script>
   <script src="${root}assets/player-blocks.js"></script>
   <script src="${root}assets/site.js"></script>
+  <script src="${root}assets/phase1-app.js"></script>
 </body>
 </html>
 `;
@@ -150,15 +152,17 @@ function mainNav(root, current) {
     ["", "Home"],
     ["courses/", "Courses"],
     ["pricing/", "Pricing"],
-    ["walkthrough/", "Walkthrough"],
-    ["admin/?demo=1", "Staff demo"]
+    ["my-courses/", "My Courses"],
+    ["account/", "Sign in"],
+    ["verify/", "Verify"]
   ];
   return (
     "<ul>" +
     items
       .map(([href, label]) => {
         const on = current === href ? ' aria-current="page"' : "";
-        return `<li><a href="${root}${href}"${on}>${label}</a></li>`;
+        const acct = href === "account/" ? ' data-nav-account' : "";
+        return `<li><a href="${root}${href}"${on}${acct}>${label}</a></li>`;
       })
       .join("") +
     "</ul>"
@@ -512,7 +516,8 @@ function examBankPage(course, passLabel, need, total) {
   const exam = course.finalExam;
   const bank = exam.bank.map((q) => ({ id: q.id, lesson: q.lesson, prompt: q.prompt, choices: q.choices, hash: q.answerHash, topic: q.topic, review: q.review }));
   const attemptLimit = exam.attemptLimit || 2;
-  return `<p id="exam-attempts" class="meta">Attempts remaining: ${attemptLimit} of ${attemptLimit}.</p>
+  return `<div data-phase1-exam="${esc(course.slug)}"></div>
+<p id="exam-attempts" class="meta">Attempts remaining: ${attemptLimit} of ${attemptLimit}.</p>
 <div id="exam-used" hidden>
   <h2 data-exam-used-title>No attempts left</h2>
   <p data-exam-used-copy>You have used every attempt. Ask council staff if you should have another try.</p>
@@ -558,7 +563,8 @@ function examPage(course, passLabel, need, total) {
     })
     .join("");
   const attemptLimit = course.finalExam.attemptLimit || 2;
-  return `<p id="exam-attempts" class="meta">Attempts remaining: ${attemptLimit} of ${attemptLimit}.</p>
+  return `<div data-phase1-exam="${esc(course.slug)}"></div>
+<p id="exam-attempts" class="meta">Attempts remaining: ${attemptLimit} of ${attemptLimit}.</p>
 <div id="exam-used" hidden>
   <h2 data-exam-used-title>No attempts left</h2>
   <p data-exam-used-copy>You have used every attempt. Ask council staff if you should have another try.</p>
@@ -628,7 +634,11 @@ function buildCoursePages(course, entry, passMark) {
 <h1>${esc(course.title)}</h1>
 ${course.shortGuide ? `<p class="step-label">Short guide · ${course.lessons.length} short lessons · ${courseHours(course) || "under 1 hour"}. Not yet a full course.</p>` : ""}
 ${intro}
-<p class="actions"><a class="btn" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Start lesson 1</a></p>
+${!course.shortGuide && entry.featured ? `<div class="p1-enrol-box">
+  <div class="p1-price-row"><span class="p1-price">CA$189 CAD</span><span class="p1-price-note">One-time · Full self-paced course · Server-graded exam &amp; verifiable certificate · 14-day refund policy</span></div>
+  <p class="actions"><button type="button" class="btn" data-enrol-course="${esc(slug)}">Enrol now — CA$189</button> <a class="btn btn-secondary" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Preview Lesson 1 free</a></p>
+  <div data-enrol-status="${esc(slug)}" hidden></div>
+</div>` : `<p class="actions"><a class="btn" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Start lesson 1</a></p>`}
 <p class="progress-line"><span>Your progress</span><span data-pct="${esc(slug)}">0% done</span></p><div class="bar" data-bar="${esc(slug)}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span style="width:0%"></span></div>
 ${syllabusExtras(course, passLabel)}
 </div>
@@ -800,18 +810,24 @@ function lessonMeta(course) {
 }
 
 function homeCard(course) {
+  const isFlagship = !course.shortGuide;
   return `<article class="card">
+      ${isFlagship ? '<p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>' : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>'}
       <h3><a href="courses/${esc(course.slug)}/">${esc(course.title)}</a></h3>
       <p>${esc(course.summary || course.goals || "")}</p>
       <p class="meta">${lessonMeta(course)}</p>
-      <a class="btn" data-continue="${esc(course.slug)}" data-resume="progress" data-base="courses/${esc(course.slug)}/" href="courses/${esc(course.slug)}/">Start this course</a>
+      <a class="btn" data-continue="${esc(course.slug)}" data-resume="progress" data-base="courses/${esc(course.slug)}/" href="courses/${esc(course.slug)}/">View course &amp; enrol</a>
     </article>`;
 }
 
 function catalogueCard(course) {
   const image = imageTag(course.media, "../", false);
+  const priceTag = !course.shortGuide
+    ? '<p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Lesson 1 free · Verifiable certificate</span></p>'
+    : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>';
   return `<article class="card">
   ${image}
+  ${priceTag}
   <h3><a href="${esc(course.slug)}/">${esc(course.title)}</a></h3>
   <p>${esc(course.summary || course.goals || "")}</p>
   <p class="meta">${lessonMeta(course)}</p>
@@ -1023,8 +1039,8 @@ ${extras.map(({ course }) => catalogueCard(course)).join("\n")}
         `<option value="${esc(course.slug)}" data-note="${esc(course.certificateNote || "")}">${esc(course.title)}</option>`
     )
     .join("\n");
-  cert = replaceMarked(cert, "cert-links", links);
-  cert = replaceMarked(cert, "cert-options", options);
+  if (cert.includes("<!-- range-path:cert-links -->")) cert = replaceMarked(cert, "cert-links", links);
+  if (cert.includes("<!-- range-path:cert-options -->")) cert = replaceMarked(cert, "cert-options", options);
   if (!cert.includes('src="../assets/catalogue.js"')) {
     cert = cert.replace(
       '<script src="../assets/site.js"></script>',

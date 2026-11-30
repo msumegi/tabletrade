@@ -9,6 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DISCLAIMER =
   "This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.";
 const SHORT = "Demo. Sample data. Not accredited.";
+const LIVE_SHORT = "LearnHere offers self-paced non-credit courses in Canada. Not accredited. Not legal, tax, financial, or medical advice.";
 const errors = [];
 
 function walk(dir, files = []) {
@@ -37,8 +38,9 @@ htmlFiles.forEach((file) => {
   if (/Adult Learning Subscription/i.test(html)) errors.push(name + " says Adult Learning Subscription");
   if (/coming soon/i.test(html)) errors.push(name + " says coming soon");
   if (/Later, not in this demo/.test(html)) errors.push(name + " still has a Later label");
+  if (/ed2go/i.test(html)) errors.push(name + " mentions Ed2Go (forbidden on public site)");
   const longCount = html.split(DISCLAIMER).length - 1;
-  const shortCount = html.split(SHORT).length - 1;
+  const shortCount = (html.split(SHORT).length - 1) + (html.split(LIVE_SHORT).length - 1);
   const learning = name.startsWith("courses") || name.startsWith("certificate");
   if (learning) {
     if (longCount !== 1) errors.push(name + " has the learning disclaimer " + longCount + " times");

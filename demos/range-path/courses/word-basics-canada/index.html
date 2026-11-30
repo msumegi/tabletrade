@@ -22,6 +22,7 @@
   <link rel="icon" href="../../favicon.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../apple-touch.png">
   <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/phase1.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body data-course-gate="word-basics-canada">
@@ -35,7 +36,7 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     </div>
     <nav id="site-nav" class="is-collapsed" aria-label="Main">
-      <div class="site-bar"><ul><li><a href="../../">Home</a></li><li><a href="../../courses/" aria-current="page">Courses</a></li><li><a href="../../pricing/">Pricing</a></li><li><a href="../../walkthrough/">Walkthrough</a></li><li><a href="../../admin/?demo=1">Staff demo</a></li></ul></div>
+      <div class="site-bar"><ul><li><a href="../../">Home</a></li><li><a href="../../courses/" aria-current="page">Courses</a></li><li><a href="../../pricing/">Pricing</a></li><li><a href="../../my-courses/">My Courses</a></li><li><a href="../../account/" data-nav-account>Sign in</a></li><li><a href="../../verify/">Verify</a></li></ul></div>
     </nav>
   </header>
   <main id="main">
@@ -46,7 +47,11 @@
 <h1>Microsoft Word Basics (Canada)</h1>
 
 <p class="lede">Learn Word step by step with Canadian examples. You will type and edit, save and protect files, use styles, set up pages, check Canadian spelling, add comments and Track Changes, work with pictures and tables, and write a Canadian letter, résumé and community newsletter. Every lesson has a practice document with an answer file.</p>
-<p class="actions"><a class="btn" data-continue="word-basics-canada" data-base="" href="lesson-1/">Start lesson 1</a></p>
+<div class="p1-enrol-box">
+  <div class="p1-price-row"><span class="p1-price">CA$189 CAD</span><span class="p1-price-note">One-time · Full self-paced course · Server-graded exam &amp; verifiable certificate · 14-day refund policy</span></div>
+  <p class="actions"><button type="button" class="btn" data-enrol-course="word-basics-canada">Enrol now — CA$189</button> <a class="btn btn-secondary" data-continue="word-basics-canada" data-base="" href="lesson-1/">Preview Lesson 1 free</a></p>
+  <div data-enrol-status="word-basics-canada" hidden></div>
+</div>
 <p class="progress-line"><span>Your progress</span><span data-pct="word-basics-canada">0% done</span></p><div class="bar" data-bar="word-basics-canada" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span style="width:0%"></span></div>
 <section class="syllabus">
   <h2>Syllabus</h2>
@@ -99,7 +104,7 @@
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../privacy/">Privacy</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../terms/">Terms</a> · <a href="../../refunds/">Refunds</a> · <a href="../../privacy/">Privacy</a> · <a href="../../verify/">Verify certificate</a> · <a href="../../walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="../../assets/brand.js"></script>
@@ -116,5 +121,6 @@
   <script src="../../assets/catalogue.js"></script>
   <script src="../../assets/player-blocks.js"></script>
   <script src="../../assets/site.js"></script>
+  <script src="../../assets/phase1-app.js"></script>
 </body>
 </html>
