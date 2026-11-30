@@ -18,6 +18,7 @@ import {
 } from "./auth.mjs";
 import {
   loadCatalog,
+  listPrivateExamSlugs,
   hasPrivateSource,
   getPublicExamPayload,
   gradeExamAndIssueCertificate,
@@ -199,6 +200,7 @@ export function createLearnHereServer(overrides = {}) {
           coursesLoaded: catalog.courses.length,
           councilsLoaded: listActiveCouncils(db).length,
           privateDirPresent: fs.existsSync(privateDir),
+          privateExamSources: listPrivateExamSlugs(privateDir),
         });
       }
 
@@ -873,7 +875,7 @@ export function createLearnHereServer(overrides = {}) {
         if (!isEnrolled(user.id, slug)) {
           return sendJson(res, 403, { error: "Enrol in this course to unlock the final exam." });
         }
-        const payload = getPublicExamPayload(course);
+        const payload = getPublicExamPayload(course, privateDir);
         return sendJson(res, 200, {
           ...payload,
           serverGraded: true,
@@ -894,7 +896,7 @@ export function createLearnHereServer(overrides = {}) {
         }
         const raw = await readRawBody(req);
         const body = JSON.parse(raw || "{}");
-        const result = gradeExamAndIssueCertificate(db, sessionSecret, user, course, body.answers || {});
+        const result = gradeExamAndIssueCertificate(db, sessionSecret, user, course, body.answers || {}, privateDir);
         return sendJson(res, 200, result);
       }
 

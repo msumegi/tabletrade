@@ -581,7 +581,8 @@
             var certCell = e.certId
               ? '<a href="../verify/?id=' + encodeURIComponent(e.certId) + '"><code>' + esc(e.certId) + "</code> (" + esc(e.scorePercent) + "%)</a>"
               : "In progress";
-            return "<tr><td>" + esc(e.learnerName) + "</td><td>" + esc(e.courseSlug) + "</td><td>" + formatDate(e.enrolledAt) + "</td><td>" + certCell + "</td></tr>";
+            var prettyCourse = (e.courseTitle && !/^3-Course Bundle/i.test(e.courseTitle)) ? e.courseTitle : e.courseSlug.replace(/-/g, " ").replace(/\b\w/g, function (m) { return m.toUpperCase(); });
+            return "<tr><td>" + esc(e.learnerName) + "</td><td>" + esc(prettyCourse) + "</td><td>" + formatDate(e.enrolledAt) + "</td><td>" + certCell + "</td></tr>";
           }).join("")
         : '<tr><td colspan="4">No attributed enrolments yet.</td></tr>';
 
@@ -590,7 +591,7 @@
         '<section class="p1-enrol-box">' +
         '<span class="p1-badge">Read-only Partner Dashboard</span>' +
         "<h2>" + esc(c.name) + "</h2>" +
-        "<p><strong>Branded storefront &amp; referral link:</strong> <a href="" + esc(c.storefrontPath) + ""><code>" + esc(c.storefrontPath) + "</code></a> · <strong>Configured revenue share:</strong> " + formatCad(c.singleCutCents) + " per single course / " + formatCad(c.bundleCutCents) + " per 3-course bundle</p>" +
+        '<p><strong>Branded storefront &amp; referral link:</strong> <a href="' + esc(c.storefrontPath) + '"><code>' + esc(c.storefrontPath) + '</code></a> · <strong>Configured revenue share:</strong> ' + formatCad(c.singleCutCents) + " per single course / " + formatCad(c.bundleCutCents) + " per 3-course bundle</p>" +
         "</section>" +
         '<div class="p2-kpi-grid">' +
         '<div class="p2-kpi"><span class="p2-kpi-label">Attributed orders</span><span class="p2-kpi-value">' + s.attributedOrders + "</span></div>" +

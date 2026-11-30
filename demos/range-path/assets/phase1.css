@@ -252,8 +252,31 @@
   border-radius: 8px;
   cursor: pointer;
 }
-.p2-bundle-opt input {
-  margin-top: 0.2rem;
+.p2-bundle-opt input,
+.p2-bundle-opt input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  min-height: 18px;
+  flex: 0 0 18px;
+  margin: 0.15rem 0 0;
+  padding: 0;
+  accent-color: #123c2e;
+}
+.p2-bundle-opt span {
+  line-height: 1.35;
+}
+.p1-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 640px) {
+  .p1-compare {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+  }
 }
 .p2-kpi-grid {
   display: grid;
@@ -278,4 +301,16 @@
   font-size: 1.5rem;
   font-weight: 700;
   color: #123c2e;
+}
+
+/* Visual polish: prevent awkward mid-word splits in table headers & mobile tables */
+.p1-compare th {
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .p1-compare th,
+  .p1-compare td {
+    white-space: nowrap;
+    word-break: normal;
+  }
 }

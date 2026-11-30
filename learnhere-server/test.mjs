@@ -116,7 +116,8 @@ try {
   const examStr = JSON.stringify(exam.json);
   assert.ok(!examStr.includes("answerHash") && !examStr.includes("correctAnswer"));
 
-  const bank = getFinalExamBank(catalog.bySlug.get("word-basics-canada"));
+  const { bank, source } = getFinalExamBank(catalog.bySlug.get("word-basics-canada"), "/workspace/handoffs/learnhere-private");
+  assert.strictEqual(source, "private_questions_md");
   const rightAnswers = {};
   for (const q of exam.json.questions) {
     rightAnswers[q.id] = bank.find((b) => b.id === q.id).correctAnswer;
