@@ -13,6 +13,7 @@ Checks the BUILT pages and the course JSON:
     every formula with * in the source markdown must appear word for word in the built pages;
     with --pdf FILE the same checks run on the PDF text (pdftotext) for the cheat-sheet formulas
   * no quiz/exam/check question may claim the course "leaves out" or "doesn't cover" a topic
+  * no question may have duplicate or case-insensitive-identical options; Word courses also fail a throwaway-distractor deny-list
 
 Usage:
   python3 lint_course.py demos/range-path excel-basics-canada [--links] [--max-grade 7]
@@ -256,6 +257,57 @@ def main(argv):
             m = LEAVES_OUT.search(blob)
             if m:
                 errors.append(f"{slug} {label}: question claims the course '{m.group(0)}' something; check the syllabus map: {q.get('prompt','')[:80]}")
+
+        def _choice_text(c):
+            if isinstance(c, str):
+                return c
+            if isinstance(c, dict):
+                return str(c.get("text", c))
+            return str(c)
+
+        def _all_mcq(node, ctx):
+            found = []
+            if isinstance(node, dict):
+                if "choices" in node:
+                    found.append((ctx + " " + str(node.get("id", "")), node))
+                for k, v in node.items():
+                    found.extend(_all_mcq(v, ctx))
+            elif isinstance(node, list):
+                for v in node:
+                    found.extend(_all_mcq(v, ctx))
+            return found
+
+        # Fail on duplicate options (any course) and on throwaway Word distractors.
+        # Joke / throwaway options only. Do not flag legitimate teaching (e.g. leave a SIN off a résumé).
+        MCQ_DENY = re.compile(
+            r"printer tray|speed of the printer|every printer|different printer|"
+            r"wall clock|\.mp3|\.exe|virus scan|"
+            r"deletes? the (whole )?file|deletes the table|closes word|"
+            r"add a SIN|put a SIN|want to add a SIN|request for a Social Insurance|"
+            r"forever|turn off the monitor|"
+            r"copy deletes|cut prints|walk away|made-up language|"
+            r"zip of the printer|required by law|no styles and no checks|"
+            r"us spelling only|wordart on every sentence|square page|banner paper|"
+            r"memory of the fees|changes the language to french",
+            re.I,
+        )
+        for label, q in _all_mcq(course, slug):
+            texts = [_choice_text(c).strip() for c in (q.get("choices") or [])]
+            if len(texts) < 2:
+                continue
+            norms = [re.sub(r"\s+", " ", x.lower()) for x in texts]
+            seen = {}
+            for i, nrm in enumerate(norms):
+                if nrm in seen:
+                    errors.append(
+                        f"{slug} {label}: duplicate options {texts[seen[nrm]]!r} and {texts[i]!r}"
+                    )
+                else:
+                    seen[nrm] = i
+            if "word" in slug:
+                for tx in texts:
+                    if MCQ_DENY.search(tx):
+                        errors.append(f"{slug} {label}: throwaway distractor {tx!r}")
         for page in pages:
             raw = open(page, encoding="utf8").read()
             for m in re.finditer(r'class="check-q[^"]*"[^>]*>(.*?)</', raw):

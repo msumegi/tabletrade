@@ -249,7 +249,7 @@
      },
      {
       "id": "D",
-      "text": "Mail merge lists"
+      "text": "PowerPoint slide decks only"
      }
     ],
     "answerHash": "14923a0951c37ecbe691bfe6",
@@ -293,11 +293,11 @@
      },
      {
       "id": "B",
-      "text": ".exe"
+      "text": ".pdf only, because Word cannot save a .docx"
      },
      {
       "id": "C",
-      "text": ".mp3"
+      "text": ".dotx only, never a .docx"
      },
      {
       "id": "D",
@@ -583,7 +583,7 @@
      },
      {
       "id": "C",
-      "text": "Turn off the monitor"
+      "text": "Use Paste Options and pick Keep Source Formatting again"
      },
      {
       "id": "D",
@@ -769,7 +769,7 @@
      },
      {
       "id": "D",
-      "text": "Deletes the file"
+      "text": "Deletes the selected text"
      }
     ],
     "answerHash": "ad33dee294ba02ba4fcc95ba",
@@ -813,7 +813,7 @@
      },
      {
       "id": "B",
-      "text": "You saved as a .mp3"
+      "text": "You saved the file as a PDF"
      },
      {
       "id": "C",
@@ -861,7 +861,7 @@
     "choices": [
      {
       "id": "A",
-      "text": "Required on every heading"
+      "text": "The recommended look for every heading in a formal letter"
      },
      {
       "id": "B",
@@ -891,7 +891,7 @@
      },
      {
       "id": "B",
-      "text": "The printer only"
+      "text": "The whole document, including later paragraphs you have not selected"
      },
      {
       "id": "C",
@@ -1095,7 +1095,7 @@
     "choices": [
      {
       "id": "A",
-      "text": "Read headings, headers and Find counts, not to type Word's total, because settings can change that total"
+      "text": "Read the heading, header, Find count, comment, tab or other value the task names, not Word's total word count, because settings can change that total"
      },
      {
       "id": "B",
@@ -1333,7 +1333,7 @@
      },
      {
       "id": "B",
-      "text": "The printer tray"
+      "text": "Review > Track Changes only"
      },
      {
       "id": "C",
@@ -1537,7 +1537,7 @@
     "choices": [
      {
       "id": "A",
-      "text": "Required by the Accessibility Checker"
+      "text": "The only layout the Accessibility Checker allows"
      },
      {
       "id": "B",
@@ -1563,11 +1563,11 @@
     "choices": [
      {
       "id": "A",
-      "text": "Paper size"
+      "text": "The document theme"
      },
      {
       "id": "B",
-      "text": "Mail merge"
+      "text": "A table of contents"
      },
      {
       "id": "C",
@@ -1809,7 +1809,7 @@
      },
      {
       "id": "D",
-      "text": "No greeting at all, and a request for a Social Insurance Number"
+      "text": "No greeting at all, and no mention of the job"
      }
     ],
     "answerHash": "3e04491df7b75ccd3a4d780c",
@@ -1827,11 +1827,11 @@
      },
      {
       "id": "B",
-      "text": "Remove your contact details"
+      "text": "Switch the proofing language to English (United States)"
      },
      {
       "id": "C",
-      "text": "Remove your contact details before you send it"
+      "text": "Convert the headings to pictures"
      },
      {
       "id": "D",
@@ -1909,11 +1909,11 @@
      },
      {
       "id": "C",
-      "text": "WordArt on every sentence"
+      "text": "WordArt in place of heading styles for every title"
      },
      {
       "id": "D",
-      "text": "A SIN, a photo with no alt text, and no headings"
+      "text": "A photo with no alt text, and no headings"
      }
     ],
     "answerHash": "fa11a162b0bd30e8ada4b7b6",
@@ -1953,15 +1953,15 @@
     "choices": [
      {
       "id": "A",
-      "text": "More decoration on every page"
+      "text": "More decoration on every heading"
      },
      {
       "id": "B",
-      "text": "No styles and no checks"
+      "text": "Manual bold titles instead of heading styles, and no Accessibility Checker"
      },
      {
       "id": "C",
-      "text": "US spelling only"
+      "text": "English (United States) for every proofing check"
      },
      {
       "id": "D",
@@ -1981,7 +1981,7 @@
    "title": "Get to know Word",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 9.5,
+    "reading": 9.7,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -1992,7 +1992,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1426,
+    "teachingWords": 1453,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -2052,7 +2052,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>To type, click where you want the text to go. A blinking line appears. That is the <strong>cursor</strong>. Whatever you type goes at the cursor. Press <kbd>Enter</kbd> to start a new paragraph. Press <kbd>Backspace</kbd> to remove the character to the left. Press <kbd>Delete</kbd> to remove the character to the right.</p><p>You can move without the mouse. The arrow keys move one character or one line. <kbd>Home</kbd> jumps to the start of the line. <kbd>End</kbd> jumps to the end of the line. <kbd>Ctrl</kbd>+<kbd>Home</kbd> jumps to the start of the document. <kbd>Ctrl</kbd>+<kbd>End</kbd> jumps to the end. On a Mac, use <kbd>Command</kbd> in place of <kbd>Ctrl</kbd> for many of these shortcuts.</p><p>To pick text, click and drag, or hold <kbd>Shift</kbd> and press an arrow key. <kbd>Ctrl</kbd>+<kbd>A</kbd> picks the whole document. Once text is picked, a key or a button applies to that text. If nothing is picked, a font change often applies to the next words you type.</p><p>A common mix-up is to press <kbd>Enter</kbd> many times to push a title down the page, or to start a new page. That makes a fragile gap. Later lessons show better tools: a heading style, a page break and a section break. For now, type in a simple way. One <kbd>Enter</kbd> between paragraphs is enough.</p><p>If the page looks different from the drawings, check the view. Click the <strong>View</strong> tab. <strong>Print Layout</strong> shows the page, the header and the footer as they will print. That is the usual view for this course. <strong>Draft</strong> hides the page edges so you can focus on the words. <strong>Read Mode</strong> is for reading, not for editing. The zoom control is also on the View tab, and on the status bar.</p>"
+       "html": "<p>To type, click where you want the text to go. A blinking line appears. That is the <strong>cursor</strong>. Whatever you type goes at the cursor. Press <kbd>Enter</kbd> to start a new paragraph. Press <kbd>Backspace</kbd> to remove the character to the left. Press <kbd>Delete</kbd> to remove the character to the right.</p><p>You can move without the mouse. The arrow keys move one character or one line. <kbd>Home</kbd> jumps to the start of the line. <kbd>End</kbd> jumps to the end of the line. <kbd>Ctrl</kbd>+<kbd>Home</kbd> jumps to the start of the document. <kbd>Ctrl</kbd>+<kbd>End</kbd> jumps to the end. On a Mac, the start of the document is <kbd>Command</kbd>+<kbd>Home</kbd> (or <kbd>Fn</kbd>+<kbd>Command</kbd>+<kbd>Left Arrow</kbd> on a MacBook that has no Home key), and the end is <kbd>Command</kbd>+<kbd>End</kbd> (or <kbd>Fn</kbd>+<kbd>Command</kbd>+<kbd>Right Arrow</kbd>). <kbd>Command</kbd>+<kbd>Up Arrow</kbd> moves up one paragraph; <kbd>Command</kbd>+<kbd>Down Arrow</kbd> moves down one paragraph.</p><p>To pick text, click and drag, or hold <kbd>Shift</kbd> and press an arrow key. <kbd>Ctrl</kbd>+<kbd>A</kbd> picks the whole document. Once text is picked, a key or a button applies to that text. If nothing is picked, a font change often applies to the next words you type.</p><p>A common mix-up is to press <kbd>Enter</kbd> many times to push a title down the page, or to start a new page. That makes a fragile gap. Later lessons show better tools: a heading style, a page break and a section break. For now, type in a simple way. One <kbd>Enter</kbd> between paragraphs is enough.</p><p>If the page looks different from the drawings, check the view. Click the <strong>View</strong> tab. <strong>Print Layout</strong> shows the page, the header and the footer as they will print. That is the usual view for this course. <strong>Draft</strong> hides the page edges so you can focus on the words. <strong>Read Mode</strong> is for reading, not for editing. The zoom control is also on the View tab, and on the status bar.</p>"
       },
       {
        "type": "figure",
@@ -2100,7 +2100,7 @@
        "sealed": "5480631fe5e9d6d392df58c0c46017d51cd1e07308cb875811198491fac25462e6c0b112f54e3df667085425bd714063c949ef50ba241767352e0579a71460105932d320c69ac66fb18a9f3b74d637997a9c3d5d41614ad7d101fe7beec2ac20f32be54b1d4ec6ea889d4c706b399dc26d1cb6"
       }
      ],
-     "minutes": 2
+     "minutes": 3
     },
     {
      "id": "which-word",
@@ -2173,7 +2173,7 @@
         "Home is the tab you use most: font, lists and styles live there.",
         "View > Print Layout shows the page, header and footer.",
         "The status bar shows the page number, the word count and English (Canada).",
-        "Ctrl+Home jumps to the start. Ctrl+End jumps to the end. On a Mac, Command+Up Arrow jumps to the start of the document, and Command+Down Arrow jumps to the end.",
+        "Ctrl+Home jumps to the start of the document. Ctrl+End jumps to the end. On a Mac, use Command+Home and Command+End, or Fn+Command+Left Arrow and Fn+Command+Right Arrow on a MacBook that has no Home or End key. Command+Up Arrow moves up one paragraph; Command+Down Arrow moves down one paragraph.",
         "Heading 1 is on the Home tab, in the Styles group.",
         "Double-click the top of the page to type a header."
        ]
@@ -2319,7 +2319,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Leave your files in the public Documents folder and walk away"
+       "text": "Leave the document open and stay signed in for the next person"
       },
       {
        "id": "B",
@@ -2653,7 +2653,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Until you close Word, even if you have not saved"
+       "text": "In File > Info automatically, with no need to click Save"
       },
       {
        "id": "B",
@@ -2701,7 +2701,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A printer tray"
+       "text": "A page border preset"
       },
       {
        "id": "B",
@@ -2713,7 +2713,7 @@
       },
       {
        "id": "D",
-       "text": "A virus scan"
+       "text": "A saved AutoRecover copy of yesterday's file"
       }
      ],
      "answerHash": "f2509ab246c4e9beaac2ab38",
@@ -2753,7 +2753,7 @@
       },
       {
        "id": "B",
-       "text": "Legal paper"
+       "text": "A header on every page"
       },
       {
        "id": "C",
@@ -3007,7 +3007,7 @@
         },
         {
          "id": "B",
-         "text": "Close Word"
+         "text": "File > Close"
         },
         {
          "id": "C",
@@ -3134,7 +3134,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Copy deletes the file"
+       "text": "Copy also closes the document"
       },
       {
        "id": "B",
@@ -3146,7 +3146,7 @@
       },
       {
        "id": "D",
-       "text": "Cut prints the page"
+       "text": "Cut pastes the text at the same time"
       }
      ],
      "answerHash": "9743930365160372d56ea660",
@@ -3158,11 +3158,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A watermark paste"
+       "text": "Paste as a picture only"
       },
       {
        "id": "B",
-       "text": "Keep every animation"
+       "text": "Keep Source Formatting, to keep the web fonts and colours"
       },
       {
        "id": "C",
@@ -3230,7 +3230,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It always deletes the file"
+       "text": "It cannot be undone"
       },
       {
        "id": "B",
@@ -3242,7 +3242,7 @@
       },
       {
        "id": "D",
-       "text": "It turns off the spell checker forever"
+       "text": "It turns off Editor for the rest of the session"
       }
      ],
      "answerHash": "0810e1e90f673da907719211",
@@ -3359,7 +3359,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1484,
+    "teachingWords": 1489,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -3428,7 +3428,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>When you paste a table or a chart from Excel, Word offers more than one paste. A normal paste <strong>embeds</strong> a copy. The numbers then live in the Word file. If someone later changes the Excel file, the Word copy does not change. That is often what you want for a flyer that must stay correct on the day you print it.</p><p>A <strong>link</strong> keeps a tie to the other file. If the Excel file changes, the Word file can update. That is useful for a weekly report that should always show the latest totals. It is risky for a notice you will email, because the link breaks if the Excel file moves, is renamed, or is not sent with the Word file. If a person at another council opens the letter, they may see a broken link or an old cached value.</p><p>For this course, prefer a regular paste, which inserts a static copy of the text, unless you have a clear reason to link, and you control both files. If you do link, keep both files in the same folder, and test the link after you move them. Word for the web has fewer paste-link options. Use the desktop program when you need this choice.</p><p>A related idea is an embedded object, such as a small Excel table that you can double-click to edit inside Word. That still stores a copy in the Word file. It can make the file larger. For a simple fee table, a Word table is enough, which you will build in lesson 12 and in this lesson's practice.</p>"
+       "html": "<p>When you paste a table or a chart from Excel, Word offers more than one paste. A regular paste (Home &gt; Paste, or Ctrl+V) inserts a <strong>static copy</strong>. The numbers then live in the Word file. If someone later changes the Excel file, the Word copy does not change. That is often what you want for a flyer that must stay correct on the day you print it.</p><p>A <strong>link</strong> keeps a tie to the other file. If the Excel file changes, the Word file can update. That is useful for a weekly report that should always show the latest totals. It is risky for a notice you will email, because the link breaks if the Excel file moves, is renamed, or is not sent with the Word file. If a person at another council opens the letter, they may see a broken link or an old cached value.</p><p>For this course, prefer a regular paste, which inserts a static copy of the text, unless you have a clear reason to link, and you control both files. If you do link, keep both files in the same folder, and test the link after you move them. Word for the web has fewer paste-link options. Use the desktop program when you need this choice.</p><p>A related idea is an embedded object, such as a small Excel table that you can double-click to edit inside Word. That still stores a copy in the Word file. It can make the file larger. For a simple fee table, a Word table is enough, which you will build in lesson 12 and in this lesson's practice.</p>"
       },
       {
        "type": "figure",
@@ -3463,7 +3463,7 @@
         },
         {
          "id": "C",
-         "text": "No paste, only a memory of the fees"
+         "text": "Paste Special as a Microsoft Excel Worksheet Object, if you only need the numbers as text"
         },
         {
          "id": "D",
@@ -3471,7 +3471,7 @@
         }
        ],
        "answerHash": "6df32893002920519873f077",
-       "sealed": "d5c28873f78fd297d3106e3b8443432616280f6144d30531153f7d0f8b5f8e00732e57a9651c49122c575e398ebbfdda1d988e9547788b138051f2e1c170405242f464b23190f2c12b284af6847444d42e8fde64d5fad40951d5a22f704e4104457ca96720eaca4444"
+       "sealed": "d58cda73fd98db92c5557a7a9458567f5f320e6540c21a625468670f820b930b366d6fb66e581d1c244f1b63dc9babd31885c5c24d6d8d13964bf2a0fd3f5b5042e665bb74d1a6e86e3603fe8638429529dc9c78dfef9f5a5dddf67b775941035067ec786ffac64c0f0f1c3d9fc42e3b226ec5d288e23822101e5414492bf1bb14c83b"
       }
      ],
      "minutes": 2
@@ -3557,11 +3557,11 @@
         },
         {
          "id": "B",
-         "text": ".mp3"
+         "text": ".dotx only, never a .docx"
         },
         {
          "id": "C",
-         "text": ".exe"
+         "text": ".pdf only, because Word cannot save a .docx"
         },
         {
          "id": "D",
@@ -3607,7 +3607,7 @@
         },
         {
          "id": "B",
-         "text": "Close Word without saving, as your first move"
+         "text": "Press Ctrl+S, then close the file, as your first move"
         },
         {
          "id": "C",
@@ -3697,7 +3697,7 @@
         "View > View Side by Side shows two files at once. Synchronous Scrolling can move them together.",
         "Copy in one file, paste in the other. Use Paste Options if the font looks wrong.",
         "A regular paste inserts a static copy of the text. A link stays tied to the other file and can break. Embedding an Excel object (Paste Special > Microsoft Excel Worksheet Object) is a different step, used when you want the Excel file to sit inside the Word file.",
-        "For a flyer you will send, prefer an embedded copy."
+        "For a flyer you will send, prefer a regular (static) copy."
        ]
       }
      ],
@@ -3733,7 +3733,7 @@
       },
       {
        "id": "D",
-       "text": "The date on the wall clock, and nothing else"
+       "text": "The zoom level on a different document only"
       }
      ],
      "answerHash": "5244e525c3b78a0d01dece56",
@@ -3749,7 +3749,7 @@
       },
       {
        "id": "B",
-       "text": "It changes the language to French"
+       "text": "It converts both files to PDF"
       },
       {
        "id": "C",
@@ -3769,7 +3769,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It closes Word"
+       "text": "It switches both windows to Draft view"
       },
       {
        "id": "B",
@@ -3797,7 +3797,7 @@
       },
       {
        "id": "B",
-       "text": "No paste, only a memory of the fees"
+       "text": "Paste Special as a Microsoft Excel Worksheet Object, if you only need the numbers as text"
       },
       {
        "id": "C",
@@ -3805,11 +3805,11 @@
       },
       {
        "id": "D",
-       "text": "A screenshot with no numbers"
+       "text": "Paste as a picture, so the fees cannot be selected as text"
       }
      ],
      "answerHash": "24bcdfd884586ad88d94d09c",
-     "sealed": "471a56984f62d2adfb77d3a005b7ec945f6bf1e115530509dafbf8c4827f17a7fc5f6486fd19a7ca3945455020694c81755718e01c33dd7908bcc303b381973b3b299b645bc3293309c5f85f04d7da1ec79dbdae1dccbacf1632fca2"
+     "sealed": "475404984575dba8ed32c7e115acf9cd1671f0e511421a5a9bace2c48b2b0aacb91c5c99f65df3c4315d000a72491a88704a53b71626db791ea6c3428fce8c393b3b9a6d1e827d1a4cdbb157069bdc5fc0ceffb217d9f19c1a3aa8f832da0ced5e060a9320d90599897f78e20385c02d7371012c3ff2"
     },
     {
      "id": "l4-q5",
@@ -4215,7 +4215,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A random set of shapes"
+       "text": "A table of contents"
       },
       {
        "id": "B",
@@ -4637,11 +4637,11 @@
       },
       {
        "id": "B",
-       "text": "A type of printer ink"
+       "text": "A font colour you can use only once"
       },
       {
        "id": "C",
-       "text": "A paper tray"
+       "text": "A page-border setting"
       },
       {
        "id": "D",
@@ -4729,7 +4729,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Turn off the ruler"
+       "text": "Turn off the Navigation Pane"
       },
       {
        "id": "B",
@@ -4765,7 +4765,7 @@
       },
       {
        "id": "D",
-       "text": "Spaces always stay lined up on every printer"
+       "text": "Spaces stay lined up when the font or the margins change"
       }
      ],
      "answerHash": "4a10190faf50858602272a41",
@@ -4987,15 +4987,15 @@
        "choices": [
         {
          "id": "A",
-         "text": "Legal, for every one-page notice"
+         "text": "Legal, 8.5 by 14 inches"
         },
         {
          "id": "B",
-         "text": "Legal, even if the office printer is set to Letter"
+         "text": "A4, 210 by 297 millimetres, which is common in many other countries"
         },
         {
          "id": "C",
-         "text": "A square page"
+         "text": "Tabloid, 11 by 17 inches"
         },
         {
          "id": "D",
@@ -5096,15 +5096,15 @@
       },
       {
        "id": "B",
-       "text": "A square page"
+       "text": "Legal, 8.5 by 14 inches"
       },
       {
        "id": "C",
-       "text": "Banner paper"
+       "text": "Tabloid, 11 by 17 inches"
       },
       {
        "id": "D",
-       "text": "Legal, even if the office printer is set to Letter"
+       "text": "A4, 210 by 297 millimetres, which is common in many other countries"
       }
      ],
      "answerHash": "b25908d609740f96623ab419",
@@ -5192,7 +5192,7 @@
       },
       {
        "id": "B",
-       "text": "The paper in the printer tray, physically"
+       "text": "The page size from Letter to Legal"
       },
       {
        "id": "C",
@@ -5200,7 +5200,7 @@
       },
       {
        "id": "D",
-       "text": "The theme, which also changes the margins"
+       "text": "Only the header, never the body text"
       }
      ],
      "answerHash": "a2a8645af0d7c0a95d37a60d",
@@ -5532,7 +5532,7 @@
         }
        ],
        "answerHash": "07725f8f8d2923148b55f75b",
-       "sealed": "ce86b52f31c72d9c2d7c0bc4ce59812c6fd6179ed03377aafe2e4ee2526ef17fcbb9570568d1cf1352d4c902e592fd4bdc5bae90a18ebc8cd2e27ef73f4c9300f648733c38dbe2c7013306a4185f3eb86781c4b1299746cfca9b0d11"
+       "sealed": "cec8e72f3bd024993b391f85de42947526cc169ad42268f9bf7954e25b3aec748efa6f1a63959b1d5acc8c58b7b2ab42d946e5c7ab9bba8cc4f87eb603038802f65a72357d9ab6ee442d4fac1a1338f960d286ad23820d9cc693594b4eabf9f5fc5067c2abc77d2be1c4c26a4b64518a914734387cb8"
       },
       {
        "type": "check",
@@ -5553,7 +5553,7 @@
         },
         {
          "id": "D",
-         "text": "A random order of shapes"
+         "text": "A table of contents"
         }
        ],
        "answerHash": "39be5db0239845f6f3099a4b",
@@ -5595,7 +5595,7 @@
         },
         {
          "id": "B",
-         "text": "Spaces always stay lined up on every printer"
+         "text": "Spaces stay lined up when the font or the margins change"
         },
         {
          "id": "C",
@@ -5616,15 +5616,15 @@
        "choices": [
         {
          "id": "A",
-         "text": "Legal, even if the office printer is set to Letter"
+         "text": "A4, 210 by 297 millimetres, which is common in many other countries"
         },
         {
          "id": "B",
-         "text": "A square card only"
+         "text": "Tabloid, 11 by 17 inches"
         },
         {
          "id": "C",
-         "text": "A roll of banner paper"
+         "text": "Legal, 8.5 by 14 inches"
         },
         {
          "id": "D",
@@ -5750,7 +5750,7 @@
       },
       {
        "id": "D",
-       "text": "The speed of the printer"
+       "text": "Only the file size"
       }
      ],
      "answerHash": "666b274a8950a69ff1efe94c",
@@ -5858,7 +5858,7 @@
      "href": "../../../practice/word-basics-canada/lesson-08-practice.docx",
      "name": "lesson-08-practice.docx",
      "downloadName": "lesson-08-practice.docx",
-     "bytes": 36888,
+     "bytes": 36884,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-08-practice.docx",
      "solved": false
@@ -5867,7 +5867,7 @@
      "href": "../../../practice/word-basics-canada/lesson-08-answers.docx",
      "name": "lesson-08-answers.docx",
      "downloadName": "lesson-08-answers.docx",
-     "bytes": 36918,
+     "bytes": 36905,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-08-answers.docx",
      "solved": true
@@ -5902,10 +5902,17 @@
      },
      {
       "id": "l8-tryit-4",
+      "label": "How many times the Canadian spelling of colour appears",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "22539855609a48c12c5b2c3d"
+     },
+     {
+      "id": "l8-tryit-5",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
       "tolerance": 0,
-      "hash": "fa9c7e50d04c7222418b7269"
+      "hash": "e3b1b3853c867a15e396c3c9"
      }
     ]
    },
@@ -6991,7 +6998,7 @@
         },
         {
          "id": "C",
-         "text": "A print on a different printer"
+         "text": "A different font colour on the heading only"
         },
         {
          "id": "D",
@@ -7088,7 +7095,7 @@
         },
         {
          "id": "C",
-         "text": "The language has been set to French"
+         "text": "The file has been marked as final automatically"
         },
         {
          "id": "D",
@@ -7257,7 +7264,7 @@
       },
       {
        "id": "C",
-       "text": "Page breaks hide the header forever"
+       "text": "Page breaks remove the header from later pages"
       },
       {
        "id": "D",
@@ -7285,7 +7292,7 @@
       },
       {
        "id": "D",
-       "text": "A different printer"
+       "text": "A different font colour on the heading only"
       }
      ],
      "answerHash": "e84392147c287bb11f7ac63f",
@@ -7297,7 +7304,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You want to change the author's name only"
+       "text": "You want a new header starting on the next page (use a Next Page section break for that)"
       },
       {
        "id": "B",
@@ -7349,7 +7356,7 @@
       },
       {
        "id": "B",
-       "text": "It starts a mail merge"
+       "text": "It inserts a table of contents"
       },
       {
        "id": "C",
@@ -7442,7 +7449,7 @@
     "title": "Practice more: Two columns under a title",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Set the page to two columns (Layout &gt; Columns &gt; Two).</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Apply Heading 1 to the first paragraph.</li><li>Set the page to two columns (Layout &gt; Columns &gt; Two).</li><li>Add a header that uses only the month named in the last paragraph.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l11-more-1",
@@ -7457,6 +7464,13 @@
       "numeric": true,
       "tolerance": 0,
       "hash": "b706fee390c2d04b0d9554b7"
+     },
+     {
+      "id": "l11-more-3",
+      "label": "Header text",
+      "numeric": false,
+      "tolerance": 0,
+      "hash": "b92baa0ff19a40e16b30e82b"
      }
     ],
     "minutes": 12,
@@ -7474,7 +7488,7 @@
       "href": "../../../practice/word-basics-canada/lesson-11-more-answers.docx",
       "name": "lesson-11-more-answers.docx",
       "downloadName": "lesson-11-more-answers.docx",
-      "bytes": 36822,
+      "bytes": 37387,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-11-more-answers.docx",
       "solved": true
@@ -7709,11 +7723,11 @@
       },
       {
        "id": "C",
-       "text": "Deletes the table"
+       "text": "Deletes the last row"
       },
       {
        "id": "D",
-       "text": "Starts a mail merge"
+       "text": "Converts the table to text"
       }
      ],
      "answerHash": "7b911ec10189eb6f3014103d",
@@ -7785,7 +7799,7 @@
       },
       {
        "id": "D",
-       "text": "Merged cells are required for fees"
+       "text": "Merged cells are the only way to show fees"
       }
      ],
      "answerHash": "733440420aec49e40a7441ea",
@@ -7898,7 +7912,7 @@
      },
      {
       "id": "l12-more-2",
-      "label": "Last cell in the table",
+      "label": "Last cell in the table (keep the same a.m./p.m. dots as the other times)",
       "numeric": false,
       "tolerance": 0,
       "hash": "cfcb6a0d222208c9b3c4a0b3"
@@ -7932,7 +7946,7 @@
    "title": "Canadian letters, résumés, and job papers",
    "minutes": 63,
    "minutesBreakdown": {
-    "reading": 8.9,
+    "reading": 9.0,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -7943,7 +7957,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1335,
+    "teachingWords": 1344,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -7959,7 +7973,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>A formal letter in Canada is usually a simple page on Letter paper, with even margins, as you set up in lesson 7. A common layout is: your address at the top, then the <strong>date</strong>, then the receiver's name and address, then a greeting, then the body, then a closing and your name. You can put your address in the header if you write many letters, or at the top of the page for a one-off letter.</p><p>The date is clearer when you write it as <strong>30 November 2026</strong>, with the month in words, or as 2026-11-30. That avoids the mix-up between 11/12/2026 as 12 November or 11 December. The Canada.ca Content Style Guide often writes dates month-first (for example, July 31, 2016) and uses year-month-day in tables. All of those forms are clearer than a pair of numbers only.</p><p>The greeting is often <strong>Dear</strong> followed by a name, or by a role if you do not have a name, such as Dear Coordinator, or Dear Hiring Manager. A comma or a colon after the greeting are both used. The body should be short and plain. Say why you are writing in the first paragraph. The closing is often Sincerely, or Yours truly, then a space for a signature if you will print the letter, then your typed name.</p><p>This is a sample course format, not legal advice and not the only correct layout. Some organisations have their own letterhead and their own rules. If they give you a template, start from that, as you learned in lesson 2.</p>"
+       "html": "<p>A formal letter in Canada is usually a simple page on Letter paper, with even margins, as you set up in lesson 7. A common layout is: your address at the top, then the <strong>date</strong>, then the receiver's name and address, then a greeting, then the body, then a closing and your name. You can put your address in the header if you write many letters, or at the top of the page for a one-off letter.</p><p>The date is clearer when you write it as <strong>30 November 2026</strong>, with the month in words, or as 2026-11-30. That avoids the mix-up between 11/12/2026 as 12 November or 11 December. The Canada.ca Content Style Guide often writes dates month-first (for example, July 31, 2016) and uses year-month-day in tables. All of those forms are clearer than a pair of numbers only.</p><p>The greeting is often <strong>Dear</strong> followed by a name, or by a role if you do not have a name, such as Dear Hiring Manager, or Dear Treasurer. A comma or a colon after the greeting are both used. The body should be short and plain. Say why you are writing in the first paragraph. The closing is often Sincerely, or Yours truly, then a space for a signature if you will print the letter, then your typed name.</p><p>This is a sample course format, not legal advice and not the only correct layout. Some organisations have their own letterhead and their own rules. If they give you a template, start from that, as you learned in lesson 2.</p>"
       },
       {
        "type": "figure",
@@ -8198,11 +8212,11 @@
       },
       {
        "id": "B",
-       "text": "Include a photo and a SIN"
+       "text": "Add a full-page photo as the first page"
       },
       {
        "id": "C",
-       "text": "Be long enough to repeat every line of the résumé"
+       "text": "Keep the letter general by not naming the job"
       },
       {
        "id": "D",
@@ -8290,7 +8304,7 @@
      "href": "../../../practice/word-basics-canada/lesson-13-practice.docx",
      "name": "lesson-13-practice.docx",
      "downloadName": "lesson-13-practice.docx",
-     "bytes": 37255,
+     "bytes": 37276,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-13-practice.docx",
      "solved": false
@@ -8299,7 +8313,7 @@
      "href": "../../../practice/word-basics-canada/lesson-13-answers.docx",
      "name": "lesson-13-answers.docx",
      "downloadName": "lesson-13-answers.docx",
-     "bytes": 37302,
+     "bytes": 37318,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-13-answers.docx",
      "solved": true
@@ -8309,7 +8323,7 @@
     "id": "l13-tryit",
     "title": "Try it: Finish a short enquiry letter",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>A comment on the first line tells you which date to use. Put that date on its own line after the sender address (before the receiver).</li><li>Add a greeting aimed at the role in the receiver line, in the usual Dear form, with a comma.</li><li>Add a closing and, on the last line, the sender's name as it appears in File &gt; Info under Author.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>A comment on the first line tells you which date to use. Put that date on its own line after the sender address (before the receiver).</li><li>The receiver block includes a line that names a role (look for Attention). Add a greeting aimed at that role, in the usual Dear form, with a comma.</li><li>Add a closing and, on the last line, the sender's name as it appears in File &gt; Info under Author.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "l13-tryit-1",
@@ -8323,7 +8337,7 @@
       "label": "Greeting",
       "numeric": false,
       "tolerance": 0,
-      "hash": "a510b4eca9fcf62f3b8ebb50"
+      "hash": "a497bbdd3674d081a9c6a11b"
      },
      {
       "id": "l13-tryit-3",
@@ -8569,7 +8583,7 @@
         },
         {
          "id": "B",
-         "text": "A different printer"
+         "text": "A different font colour on the heading only"
         },
         {
          "id": "C",
@@ -8763,11 +8777,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "You want to add a SIN"
+       "text": "You want to replace the title style"
       },
       {
        "id": "B",
-       "text": "You want the official issue to say Draft forever"
+       "text": "You want the official public copy to keep the Draft mark"
       },
       {
        "id": "C",
@@ -8863,7 +8877,7 @@
       },
       {
        "id": "B",
-       "text": "A Microsoft Office Specialist certificate"
+       "text": "A college diploma or degree"
       },
       {
        "id": "C",
@@ -9028,7 +9042,7 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>A sample candidate is applying for a library assistant posting. Your job is to finish a practice file that holds a short cover letter and a short résumé. This is not a real application, and it is not career advice. Follow the Canadian habits from lesson 13: no photo, no Social Insurance Number, and a clear date and greeting.</p><ol><li>Open the practice file.</li><li>A comment on the first line tells you which date to use. Put that date on its own line after the sender address.</li><li>Add a greeting aimed at a hiring manager, in the usual Dear form, with a comma.</li><li>Apply Heading 1 to the name at the start of the résumé block (the same name as the Author in File &gt; Info). Apply Heading 2 to each résumé section title.</li><li>In File &gt; Info, set the Title to the author's full name, then the words job package.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>A sample candidate is applying for a library assistant posting. Your job is to finish a practice file that holds a short cover letter and a short résumé. This is not a real application, and it is not career advice. Follow the Canadian habits from lesson 13: no photo, no Social Insurance Number, and a clear date and greeting.</p><ol><li>Open the practice file.</li><li>A comment on the first line tells you which date to use. Put that date on its own line after the sender address.</li><li>The receiver block includes a line that names a role (look for Attention). Add a greeting aimed at that role, in the usual Dear form, with a comma.</li><li>Apply Heading 1 to the name at the start of the résumé block (the same name as the Author in File &gt; Info). Apply Heading 2 to each résumé section title.</li><li>In File &gt; Info, set the Title using the hint in the comment on the résumé name.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "p1-job-package-1",
@@ -9072,7 +9086,7 @@
       "href": "../../../practice/word-basics-canada/project-1-job-package-practice.docx",
       "name": "project-1-job-package-practice.docx",
       "downloadName": "project-1-job-package-practice.docx",
-      "bytes": 37272,
+      "bytes": 37358,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-1-job-package-practice.docx",
       "solved": false
@@ -9081,7 +9095,7 @@
       "href": "../../../practice/word-basics-canada/project-1-job-package-answers.docx",
       "name": "project-1-job-package-answers.docx",
       "downloadName": "project-1-job-package-answers.docx",
-      "bytes": 37340,
+      "bytes": 37419,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-1-job-package-answers.docx",
       "solved": true
@@ -9140,7 +9154,7 @@
       "href": "../../../practice/word-basics-canada/project-2-meeting-package-answers.docx",
       "name": "project-2-meeting-package-answers.docx",
       "downloadName": "project-2-meeting-package-answers.docx",
-      "bytes": 38524,
+      "bytes": 38516,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-2-meeting-package-answers.docx",
       "solved": true
@@ -9153,7 +9167,7 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>Finish a short club newsletter with a title, part headings, a photo with alt text, a dates table, a month header, two columns, a watermark and a page border. Use English (Canada) and sample events only. Do not add a Social Insurance Number or a real private phone number.</p><ol><li>Open the practice file.</li><li>Apply Heading 1 to the first paragraph, and Heading 2 to each part title under it.</li><li>Set the picture's alt text to the first heading, exactly.</li><li>A comment on the title tells you the short club name to use as a custom watermark. Add that watermark, a box page border, a header. The comment on the title tells you the watermark text and the header text. Also set two columns.</li><li>In the empty Event cell of the dates table, type the name of the January event (it is an event that welcomes visitors).</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Finish a short club newsletter with a title, part headings, a photo with alt text, a dates table, a month header, two columns, a watermark and a page border. Use English (Canada) and sample events only. Do not add a Social Insurance Number or a real private phone number.</p><ol><li>Open the practice file.</li><li>Apply Heading 1 to the first paragraph, and Heading 2 to each part title under it.</li><li>Set the picture's alt text to the first heading, exactly.</li><li>A comment on the title tells you the short club name to use as a custom watermark. Add that watermark, a box page border, a header. The comment on the title tells you the watermark text and the header text. Also set two columns.</li><li>The dates table has a December row and a January row. In the empty Event cell on the January row, type the event name given in the note under the table.</li></ol><p>Type the answers you see after you make the changes.</p>",
     "answers": [
      {
       "id": "p3-4h-newsletter-1",
@@ -9211,7 +9225,7 @@
       "href": "../../../practice/word-basics-canada/project-3-4h-newsletter-practice.docx",
       "name": "project-3-4h-newsletter-practice.docx",
       "downloadName": "project-3-4h-newsletter-practice.docx",
-      "bytes": 38012,
+      "bytes": 38079,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-3-4h-newsletter-practice.docx",
       "solved": false
@@ -9220,7 +9234,7 @@
       "href": "../../../practice/word-basics-canada/project-3-4h-newsletter-answers.docx",
       "name": "project-3-4h-newsletter-answers.docx",
       "downloadName": "project-3-4h-newsletter-answers.docx",
-      "bytes": 39021,
+      "bytes": 39056,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-3-4h-newsletter-answers.docx",
       "solved": true
