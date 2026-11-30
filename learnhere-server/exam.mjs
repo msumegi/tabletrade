@@ -21,7 +21,7 @@ export function loadCatalog(demoRoot, defaultPriceCents = 18900) {
       title: raw.title || entry.shortTitle || entry.slug,
       shortTitle: entry.shortTitle || raw.title || entry.slug,
       summary: raw.summary || raw.subtitle || "",
-      hoursLabel: (raw.player && raw.player.hoursLabel) || raw.hours || "",
+      hoursLabel: (() => { const rawH = String((raw.player && raw.player.hoursLabel) || raw.hours || ""); const m = rawH.match(/about\s+[\d.]+\s+hours?/i); return m ? m[0].replace(/^a/, "A") : rawH.length <= 45 ? rawH : "Self-paced"; })(),
       estimatedMinutes: (raw.player && raw.player.estimatedMinutes) || null,
       lessonCount: (raw.lessons || []).length,
       featured: Boolean(entry.featured),
@@ -59,23 +59,131 @@ function resolveAnswerServerSide(slug, question) {
 }
 
 /**
- * Optional server-only loader for private questions.md under LEARNHERE_PRIVATE_DIR.
- * Never exposed to client; used to verify private directory availability.
+ * Dynamically list all course slugs that have a private questions.md under privateDir.
+ * Zero hardcoded course lists: any Wave 1 / Wave 2 course dropped into privateDir is picked up automatically.
  */
-export function hasPrivateSource(privateDir, slug) {
-  if (!privateDir) return false;
-  const qPath = path.join(privateDir, slug, "questions.md");
-  return fs.existsSync(qPath);
+export function listPrivateExamSlugs(privateDir) {
+  if (!privateDir || !fs.existsSync(privateDir)) return [];
+  const slugs = [];
+  for (const entry of fs.readdirSync(privateDir, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const qPath = path.join(privateDir, entry.name, "questions.md");
+    if (fs.existsSync(qPath)) slugs.push(entry.name);
+  }
+  return slugs.sort();
 }
 
-export function getFinalExamBank(courseItem) {
+export function hasPrivateSource(privateDir, slug) {
+  if (!privateDir || !slug) return false;
+  return fs.existsSync(path.join(privateDir, slug, "questions.md"));
+}
+
+/**
+ * Parse all `## ... exam` sections from `<privateDir>/<slug>/questions.md` on the server.
+ * Strips the trailing ` *` answer marker from choice text so it is never sent to browsers.
+ */
+export function parsePrivateQuestionsMd(slug, mdText) {
+  const lines = String(mdText || "").split(/\r?\n/);
+  let inExamSection = false;
+  let lessonNum = 0;
+  let current = null;
+  const examQuestions = [];
+
+  function flush() {
+    if (!current) return;
+    if (current.prompt && current.choices.length >= 2 && current.correctAnswer) {
+      examQuestions.push(current);
+    }
+    current = null;
+  }
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith("<!--")) continue;
+
+    const headingMatch = line.match(/^##\s+(.+)$/);
+    if (headingMatch) {
+      flush();
+      const heading = headingMatch[1].trim();
+      inExamSection = /\bexam\b/i.test(heading);
+      const numMatch = heading.match(/lesson\s+(\d+)/i);
+      lessonNum = numMatch ? Number(numMatch[1]) : 0;
+      continue;
+    }
+
+    if (!inExamSection) continue;
+
+    const qMatch = line.match(/^Q:\s*(.+)$/);
+    if (qMatch) {
+      flush();
+      const idx = examQuestions.length + 1;
+      current = {
+        id: `priv-${slug}-L${lessonNum || 0}-q${idx}`,
+        prompt: qMatch[1].trim(),
+        choices: [],
+        correctAnswer: null,
+        explain: "",
+      };
+      continue;
+    }
+
+    if (!current) continue;
+
+    const choiceMatch = line.match(/^([A-H])[.)]\s+(.+)$/i);
+    if (choiceMatch) {
+      const id = choiceMatch[1].toUpperCase();
+      let text = choiceMatch[2].trim();
+      if (/\s+\*$/.test(text)) {
+        text = text.replace(/\s+\*$/, "").trim();
+        current.correctAnswer = id;
+      }
+      current.choices.push({ id, text });
+      continue;
+    }
+
+    const expMatch = line.match(/^Explain:\s*(.+)$/i);
+    if (expMatch) {
+      current.explain = expMatch[1].trim();
+    }
+  }
+  flush();
+  return examQuestions;
+}
+
+const privateBankCache = new Map();
+
+export function loadPrivateExamBank(privateDir, slug) {
+  if (!privateDir || !slug) return null;
+  const qPath = path.join(privateDir, slug, "questions.md");
+  if (!fs.existsSync(qPath)) return null;
+  const stat = fs.statSync(qPath);
+  const cached = privateBankCache.get(qPath);
+  if (cached && cached.mtimeMs === stat.mtimeMs) return cached.bank;
+  const mdText = fs.readFileSync(qPath, "utf8");
+  const bank = parsePrivateQuestionsMd(slug, mdText);
+  if (!bank.length) return null;
+  privateBankCache.set(qPath, { mtimeMs: stat.mtimeMs, bank });
+  return bank;
+}
+
+/**
+ * Dynamic exam bank loader:
+ * 1. Prefers `<privateDir>/<slug>/questions.md` (hot-reloaded by mtime, zero hardcoded slugs).
+ * 2. Falls back to `data/courses/<slug>.json` for legacy courses without a private questions.md.
+ */
+export function getFinalExamBank(courseItem, privateDir = "") {
+  const priv = loadPrivateExamBank(privateDir, courseItem.slug);
+  if (priv && priv.length) {
+    return { source: "private_questions_md", bank: priv };
+  }
+
   const raw = courseItem.raw;
-  const bank =
+  const rawBank =
     (raw.finalExam && Array.isArray(raw.finalExam.bank) && raw.finalExam.bank) ||
     (raw.finalExam && Array.isArray(raw.finalExam.questions) && raw.finalExam.questions) ||
     (raw.finalQuiz && Array.isArray(raw.finalQuiz.questions) && raw.finalQuiz.questions) ||
     [];
-  return bank.map((q, idx) => ({
+  const bank = rawBank.map((q, idx) => ({
     id: q.id || `final-q-${idx + 1}`,
     prompt: q.prompt || q.question || "",
     choices: (q.choices || []).map((c) => ({
@@ -85,18 +193,21 @@ export function getFinalExamBank(courseItem) {
     correctAnswer: resolveAnswerServerSide(courseItem.slug, q),
     explain: q.explain || q.explanation || "",
   }));
+  return { source: "course_json", bank };
 }
 
 /**
  * Strip all answer keys & explanations before sending exam questions to the browser.
  */
-export function getPublicExamPayload(courseItem, maxQuestions = 20) {
-  const bank = getFinalExamBank(courseItem);
+export function getPublicExamPayload(courseItem, privateDir = "", maxQuestions = 20) {
+  const { source, bank } = getFinalExamBank(courseItem, privateDir);
   const selected = bank.slice(0, Math.min(bank.length, maxQuestions));
   return {
     slug: courseItem.slug,
     title: courseItem.title,
     passMark: courseItem.passMark,
+    examKeySource: source,
+    totalBankSize: bank.length,
     questionCount: selected.length,
     questions: selected.map((q) => ({
       id: q.id,
@@ -127,12 +238,21 @@ export function generateCertId() {
   return `LH-${year}-${code}`;
 }
 
-export function gradeExamAndIssueCertificate(db, secret, user, courseItem, submittedAnswers) {
-  const bank = getFinalExamBank(courseItem);
+export function gradeExamAndIssueCertificate(
+  db,
+  secret,
+  user,
+  courseItem,
+  submittedAnswers,
+  privateDir = ""
+) {
+  const { source, bank } = getFinalExamBank(courseItem, privateDir);
   const byId = new Map(bank.map((q) => [q.id, q]));
 
   const submittedIds = Object.keys(submittedAnswers || {}).filter((id) => byId.has(id));
-  const targetQuestions = submittedIds.length ? submittedIds.map((id) => byId.get(id)) : bank.slice(0, Math.min(bank.length, 20));
+  const targetQuestions = submittedIds.length
+    ? submittedIds.map((id) => byId.get(id))
+    : bank.slice(0, Math.min(bank.length, 20));
 
   let correct = 0;
   const feedback = targetQuestions.map((q) => {
@@ -212,6 +332,7 @@ export function gradeExamAndIssueCertificate(db, secret, user, courseItem, submi
   }
 
   return {
+    examKeySource: source,
     score: correct,
     total,
     percent,

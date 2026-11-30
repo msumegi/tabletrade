@@ -235,6 +235,7 @@ export function getCouncilDashboard(db, council, defaultSingleCutCents, defaultB
     enrollments: enrollments.map((e) => ({
       learnerName: e.learner_name,
       courseSlug: e.course_slug,
+      courseTitle: e.course_title || e.course_slug,
       enrolledAt: e.enrolled_at,
       completed: Boolean(e.cert_id),
       certId: e.cert_id || null,
@@ -278,7 +279,7 @@ export function renderCouncilStorefrontHtml(council, catalog, priceCents, bundle
       <p class="p1-price-row"><span class="p1-badge">${esc(priceLabel)} CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>
       <h3><a href="/courses/${esc(c.slug)}/">${esc(c.title)}</a></h3>
       <p>${esc(c.summary)}</p>
-      <p class="meta">${esc(c.hoursLabel)} · ${c.lessonCount} lessons</p>
+      <p class="meta">${c.lessonCount} lessons · ${esc((c.hoursLabel.match(/about [\d.]+ hours?/i) || [c.hoursLabel])[0])}</p>
       <p class="actions">
         <button type="button" class="btn" data-enrol-course="${esc(c.slug)}" data-council-ref="${esc(council.slug)}">Enrol now — ${esc(priceLabel)}</button>
         <a class="btn btn-secondary" href="/courses/${esc(c.slug)}/lesson-1/">Preview Lesson 1</a>
@@ -291,7 +292,7 @@ export function renderCouncilStorefrontHtml(council, catalog, priceCents, bundle
   const bundleChecks = flagships
     .map(
       (c) =>
-        `<label class="p2-bundle-opt"><input type="checkbox" name="bundleCourse" value="${esc(c.slug)}"> <span><strong>${esc(c.title)}</strong> (${esc(c.hoursLabel)})</span></label>`
+        `<label class="p2-bundle-opt"><input type="checkbox" name="bundleCourse" value="${esc(c.slug)}"> <span><strong>${esc(c.title)}</strong><br><small>${c.lessonCount} lessons · ${esc((c.hoursLabel.match(/about [\d.]+ hours?/i) || ["self-paced"])[0])}</small></span></label>`
     )
     .join("\n");
 
