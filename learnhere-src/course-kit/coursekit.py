@@ -1,0 +1,763 @@
+"""LearnHere course kit: lesson Markdown -> course JSON for tools/build-pages.mjs.
+
+Usage:
+  python3 learnhere-src/course-kit/coursekit.py build excel-basics-canada \
+      --private /workspace/handoffs/learnhere-private
+
+Inputs (per course, in <private>/<slug>/content/ - NOT in this repo, because GitHub Pages
+serves the repo root and these files hold the answers):
+  course.md          front matter + outcomes, you-need, syllabus map
+  lesson-NN.md       one file per lesson (see templates/lesson-template.md)
+  figures.py         FIGURES = {id: spec} for excel_diagram (optional)
+  practice.py        make(outdir) -> list of practice files (optional)
+  projects.md, practice_more.py, legacy-blocks.json
+Also private:
+  <private>/<slug>/questions.md   lesson quizzes + final exam bank
+
+Outputs:
+  demos/range-path/data/courses/<slug>.json
+  demos/range-path/media/<slug>/*.svg
+  demos/range-path/practice/<slug>/*.xlsx
+"""
+import argparse
+import hashlib
+import importlib.util
+import json
+import math
+import os
+import re
+import sys
+from html import escape
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
+DEMO = os.path.join(REPO, "demos", "range-path")
+
+# ---------- hours calculator (single source of truth) ----------
+HOURS_RULES = {
+    "wpm": 150,               # quality bar point 3: reading at about 150 words a minute
+    "workedExampleMinutes": 5,  # follow along in Excel, per worked example
+    "selfCheckMinutes": 5,
+    "quizMinutesPerQuestion": 1,
+    "figureMinutes": 1,        # study one illustrated diagram
+    "simulationMinutes": 2,
+    "checkMinutes": 1,
+    "finalExamMinutesPerQuestion": 1.5,
+}
+
+
+def lesson_minutes(stats, practice_minutes, rules=HOURS_RULES):
+    reading = stats["teachingWords"] / rules["wpm"]
+    parts = {
+        "reading": reading,
+        "workedExamples": stats["examples"] * rules["workedExampleMinutes"],
+        "tryIt": practice_minutes,
+        "selfCheck": rules["selfCheckMinutes"] if stats["selfCheck"] else 0,
+        "quiz": stats["quizQuestions"] * rules["quizMinutesPerQuestion"],
+        "figures": stats["figures"] * rules["figureMinutes"],
+        "simulations": stats["simulations"] * rules["simulationMinutes"],
+        "checks": stats["checks"] * rules["checkMinutes"],
+    }
+    total = sum(parts.values())
+    return {k: round(v, 1) for k, v in parts.items()}, int(math.ceil(total))
+
+
+# ---------- answer hashing and sealing ----------
+def norm_choice(s):
+    return str(s).strip().upper()
+
+
+def norm_text(s):
+    s = str(s).strip().lower()
+    s = re.sub(r"[\s$,]", "", s)
+    s = re.sub(r"^ca(?=[-.\d])", "", s)   # "CA$12" -> "12", same as the browser; words like "Castor" stay
+    try:
+        return "%.2f" % round(float(s), 2)
+    except ValueError:
+        return s
+
+
+def hkey(slug, qid, value):
+    return hashlib.sha256(f"{slug}|{qid}|{value}".encode()).hexdigest()
+
+
+def answer_hash(slug, qid, value):
+    return hkey(slug, qid, value)[:24]
+
+
+def seal(text, slug, qid, answer):
+    """XOR the text with a SHA-256 keystream from the correct answer.
+    The page can open it only after the learner picks the right choice."""
+    data = text.encode("utf8")
+    key = hkey(slug, qid, answer + "|explain")
+    out = bytearray()
+    i = 0
+    while len(out) < len(data):
+        block = hashlib.sha256(f"{key}:{i}".encode()).digest()
+        out.extend(block)
+        i += 1
+    return bytes(a ^ b for a, b in zip(data, out)).hex()
+
+
+# ---------- inline markup ----------
+def inline(s):
+    """Escape and convert the small author markup to HTML.
+    `code`  **strong**  *em*  [[Ctrl+S]] -> <kbd>  [label](https://url)"""
+    out = []
+    pos = 0
+    pat = re.compile(r"`([^`]+)`|\[\[([^\]]+)\]\]|(?<![\w*])\*\*([^*]+)\*\*(?![\w*])|(?<![\w*=])\*([^*\s][^*]*?)(?<!\s)\*(?![\w*])|\[([^\]]+)\]\((https?://[^)\s]+)\)")
+    for m in pat.finditer(s):
+        out.append(escape(s[pos:m.start()], quote=False))
+        if m.group(1) is not None:
+            out.append(f"<code>{escape(m.group(1), quote=False)}</code>")
+        elif m.group(2) is not None:
+            keys = m.group(2).split("+")
+            out.append("+".join(f"<kbd>{escape(k, quote=False)}</kbd>" for k in keys))
+        elif m.group(3) is not None:
+            out.append(f"<strong>{escape(m.group(3), quote=False)}</strong>")
+        elif m.group(4) is not None:
+            out.append(f"<em>{escape(m.group(4), quote=False)}</em>")
+        else:
+            out.append(f'<a href="{escape(m.group(6))}" target="_blank" rel="noopener noreferrer">{escape(m.group(5), quote=False)} <span>(opens in a new tab)</span></a>')
+        pos = m.end()
+    out.append(escape(s[pos:], quote=False))
+    return "".join(out)
+
+
+def plain(s):
+    """Text with the author markup removed (for word counts and labels)."""
+    s = re.sub(r"\[\[([^\]]+)\]\]", r"\1", s)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r"\1", s)
+    # Remove only emphasis markup. A lone * is the multiply sign in a formula (=B2*B3, + - * /) and must survive.
+    s = re.sub(r"(?<![\w*])\*\*(\S(?:.*?\S)?)\*\*(?![\w*])", r"\1", s)
+    s = re.sub(r"(?<![\w*=])\*([^*\s][^*]*?)(?<!\s)\*(?![\w*])", r"\1", s)
+    return s.replace("`", "")
+
+
+def paragraphs_to_html(lines):
+    """Blank-line separated paragraphs, '- ' bullets, '1. ' numbered lists."""
+    html, para, items, kind = [], [], [], None
+
+    def flush_para():
+        if para:
+            html.append("<p>" + inline(" ".join(para)) + "</p>")
+            para.clear()
+
+    def flush_list():
+        nonlocal kind
+        if items:
+            tag = "ol" if kind == "ol" else "ul"
+            html.append(f"<{tag}>" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
+            items.clear()
+        kind = None
+
+    for raw in lines:
+        line = raw.rstrip()
+        if not line.strip():
+            flush_para(); flush_list(); continue
+        m_ul = re.match(r"^\s*-\s+(.*)", line)
+        m_ol = re.match(r"^\s*\d+\.\s+(.*)", line)
+        if m_ul or m_ol:
+            flush_para()
+            k = "ul" if m_ul else "ol"
+            if kind and kind != k:
+                flush_list()
+            kind = k
+            items.append((m_ul or m_ol).group(1))
+        elif items and raw.startswith("   "):
+            items[-1] += " " + line.strip()
+        else:
+            flush_list(); para.append(line.strip())
+    flush_para(); flush_list()
+    return "".join(html)
+
+
+def words(text):
+    """Plain whitespace word count of the author text, markup removed."""
+    return len([w for w in plain(text).split() if re.search(r"[A-Za-z0-9]", w)])
+
+
+# ---------- parsing ----------
+def front_matter(text):
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    meta = {}
+    if m:
+        for line in m.group(1).splitlines():
+            if ":" in line:
+                k, v = line.split(":", 1)
+                meta[k.strip()] = v.strip()
+        text = text[m.end():]
+    return meta, text
+
+
+def split_h2(text):
+    parts = re.split(r"^## ", text, flags=re.M)
+    head = parts[0]
+    out = []
+    for p in parts[1:]:
+        title, _, body = p.partition("\n")
+        out.append((title.strip(), body))
+    return head, out
+
+
+def shuffle_q(q, seed, target=None):
+    """Deterministic shuffle so the right answer is not always A. Re-letters A, B, C...
+    target (an index) puts the right answer in that spot, so letters stay balanced."""
+    import random
+    rng = random.Random(seed)
+    right = next(c for c in q["choices"] if c["id"] == q["answer"])
+    ch = list(q["choices"])
+    rng.shuffle(ch)
+    if target is not None:
+        t = target % len(ch)
+        k = ch.index(right)
+        ch[k], ch[t] = ch[t], ch[k]
+    out = []
+    for i, c in enumerate(ch):
+        nid = "ABCDEF"[i]
+        if c is right:
+            q["answer"] = nid
+        out.append({"id": nid, "text": c["text"]})
+    q["choices"] = out
+    return q
+
+
+def parse_mc(lines):
+    """Q:/A) ... */Explain:/Section: blocks -> list of dicts."""
+    qs, cur = [], None
+    for line in lines:
+        s = line.strip()
+        if s.startswith("Q:"):
+            cur = {"prompt": s[2:].strip(), "choices": [], "answer": None, "explain": "", "section": ""}
+            qs.append(cur)
+        elif re.match(r"^[A-F]\)", s) and cur is not None:
+            cid = s[0]
+            body = s[2:].strip()
+            if body.endswith(" *"):
+                body = body[:-2].strip()
+                cur["answer"] = cid
+            cur["choices"].append({"id": cid, "text": body})
+        elif s.startswith("Explain:") and cur is not None:
+            cur["explain"] = s[8:].strip()
+        elif s.startswith("Section:") and cur is not None:
+            cur["section"] = s[8:].strip()
+        elif s.startswith("Id:") and cur is not None:
+            cur["id"] = s[3:].strip()
+        elif s and cur is not None and cur["explain"]:
+            cur["explain"] += " " + s
+    for q in qs:
+        if not q["answer"]:
+            raise ValueError("No answer marked for: " + q["prompt"])
+        if len(q["choices"]) < 3:
+            raise ValueError("Fewer than 3 choices: " + q["prompt"])
+    return qs
+
+
+class Ctx:
+    def __init__(self, slug, figures, legacy):
+        self.slug = slug
+        self.figures = figures
+        self.legacy = legacy
+        self.stats = None
+
+
+def body_blocks(body, ctx, lesson_no):
+    """Paragraph text plus ! directives -> block list."""
+    blocks, buf = [], []
+    lines = body.splitlines()
+    i = 0
+
+    def flush():
+        if any(l.strip() for l in buf):
+            html = paragraphs_to_html(buf)
+            blocks.append({"type": "prose", "html": html})
+            ctx.stats["teachingWords"] += words(" ".join(buf))
+        buf.clear()
+
+    while i < len(lines):
+        line = lines[i]
+        s = line.strip()
+        if s.startswith("!figure "):
+            flush()
+            fid = s.split(None, 1)[1].strip()
+            spec = ctx.figures[fid]
+            blocks.append({
+                "type": "figure", "id": fid,
+                "src": f"media/{ctx.slug}/{fid}.svg",
+                "alt": spec["alt"], "caption": spec.get("caption", ""),
+                "steps": spec.get("steps", []),
+                "crops": [f"media/{ctx.slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(spec.get("callouts", []), 1)],
+                "label": spec.get("label", "Drawn to match Excel for Microsoft 365."),
+            })
+            ctx.stats["figures"] += 1
+            ctx.stats["teachingWords"] += words(spec.get("caption", "") + " " + " ".join(spec.get("steps", [])))
+        elif s.startswith("!reuse "):
+            flush()
+            bid = s.split(None, 1)[1].strip()
+            blk = ctx.legacy[bid]
+            blocks.append(blk)
+            if blk["type"] == "simulation":
+                ctx.stats["simulations"] += 1
+        elif s.startswith("!check"):
+            flush()
+            cid = s.split(None, 1)[1].strip()
+            j = i + 1
+            chunk = []
+            while j < len(lines) and lines[j].strip() != "!end":
+                chunk.append(lines[j]); j += 1
+            q = shuffle_q(parse_mc(chunk)[0], ctx.slug + cid)
+            choices = [{"id": c["id"], "text": c["text"]} for c in q["choices"]]
+            blocks.append({
+                "type": "check", "id": cid, "prompt": q["prompt"], "choices": choices,
+                "answerHash": answer_hash(ctx.slug, cid, norm_choice(q["answer"])),
+                "sealed": seal(q["explain"], ctx.slug, cid, norm_choice(q["answer"])),
+            })
+            ctx.stats["checks"] += 1
+            i = j
+        else:
+            buf.append(line)
+        i += 1
+    flush()
+    return blocks
+
+
+def parse_example(title, body, ctx):
+    problem, steps, result, mode = [], [], [], None
+    for line in body.splitlines():
+        s = line.strip()
+        if s.startswith("Problem:"):
+            mode = "p"; problem.append(s[8:].strip()); continue
+        if s.startswith("Steps:"):
+            mode = "s"; continue
+        if s.startswith("Result:"):
+            mode = "r"; result.append(s[7:].strip()); continue
+        if not s:
+            continue
+        if mode == "s":
+            m = re.match(r"^\d+\.\s+(.*)", s)
+            if m:
+                steps.append(m.group(1))
+            elif steps:
+                steps[-1] += " " + s
+        elif mode == "p":
+            problem.append(s)
+        elif mode == "r":
+            result.append(s)
+    text = " ".join(problem + steps + result)
+    ctx.stats["teachingWords"] += words(title + " " + text)
+    ctx.stats["examples"] += 1
+    return {
+        "type": "workedExample", "title": title,
+        "problem": inline(" ".join(problem)),
+        "steps": [inline(x) for x in steps],
+        "result": inline(" ".join(result)),
+    }
+
+
+CELL_CHECKS = []   # (where, answer value, tolerance, "file!Sheet!A1") -> checked against the workbook answers at build time
+
+
+def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words=True):
+    tid, _, title = [x.strip() for x in title_line.partition("|")]
+    lines, answers, meta = [], [], {}
+    for line in body.splitlines():
+        s = line.strip()
+        mm = re.match(r"^(Minutes|Files):\s*(.+)$", s)
+        if mm:
+            meta[mm.group(1).lower()] = mm.group(2).strip()
+            continue
+        cell = None
+        mc = re.search(r"\s*\[cell:\s*([^\]]+)\]\s*$", s)
+        if mc:
+            cell = mc.group(1).strip()
+            s = s[:mc.start()].rstrip()
+        m = re.match(r"^Answer:\s*(.+?)\s*=\s*(.+?)(?:\s*±\s*([\d.]+))?$", s)
+        if m:
+            label, value, tol = m.group(1), m.group(2), m.group(3)
+            if cell:
+                CELL_CHECKS.append((f"{tid} '{label}'", value, float(tol) if tol else 0, cell))
+            n = len(answers) + 1
+            fid = f"{tid}-{n}"
+            numeric = re.fullmatch(r"-?[\d,]+(\.\d+)?", value.replace("$", "")) is not None
+            answers.append({
+                "id": fid, "label": label, "numeric": numeric,
+                "tolerance": float(tol) if tol else 0,
+                "hash": answer_hash(ctx.slug, fid, norm_text(value)),
+            })
+        else:
+            lines.append(line)
+    if count_words:
+        ctx.stats["teachingWords"] += words(" ".join(lines))
+    out = {
+        "id": tid, "title": prefix + title, "kind": "tryIt",
+        "instructions": paragraphs_to_html(lines),
+        "answers": answers,
+        "words": words(" ".join(lines)),
+    }
+    if "minutes" in meta:
+        out["minutes"] = int(meta["minutes"])
+    if "files" in meta:
+        out["fileNames"] = [f.strip() for f in meta["files"].split(",") if f.strip()]
+    return out
+
+
+def file_entries(slug, names):
+    files = []
+    for f in names:
+        p = os.path.join(DEMO, "practice", slug, f)
+        solved = "answers" in f
+        files.append({
+            "href": f"../../../practice/{slug}/{f}", "name": f, "downloadName": f,
+            "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
+            "kind": "Excel workbook (.xlsx)" + (" · answer file" if solved else ""),
+            "label": ("Answer file: " if solved else "Practice file: ") + f,
+            "solved": solved,
+        })
+    return files
+
+
+def check_cells(expected):
+    """Every typed answer tied to a workbook cell must match what the answer workbook shows."""
+    bad = []
+    for where, value, tol, ref in CELL_CHECKS:
+        fname, _, cell = ref.partition("!")
+        if fname not in expected or cell not in expected[fname]:
+            bad.append(f"{where}: no expected value for {ref}")
+            continue
+        want = expected[fname][cell]
+        try:
+            ok = abs(float(str(value).replace(",", "").replace("$", "")) - float(want)) <= max(tol, 0.005) + 1e-9
+        except (TypeError, ValueError):
+            ok = norm_text(str(value)) == norm_text(str(want))
+        if not ok:
+            bad.append(f"{where}: page says {value}, workbook {ref} shows {want}")
+    if bad:
+        raise ValueError("Try it answers do not match the answer workbooks:\n  " + "\n  ".join(bad))
+    return len(CELL_CHECKS)
+
+
+def parse_selfcheck(body, ctx):
+    q, a, cur = [], [], None
+    for line in body.splitlines():
+        if line.strip().startswith("Sample answer:"):
+            cur = a
+            rest = line.strip()[14:].strip()
+            if rest:
+                a.append(rest)
+            continue
+        (a if cur is a else q).append(line)
+    ctx.stats["teachingWords"] += words(" ".join(q))
+    ctx.stats["selfCheck"] = True
+    return paragraphs_to_html(q), paragraphs_to_html(a)
+
+
+def slug_id(title):
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48]
+
+
+def parse_lesson(path, ctx, quiz):
+    text = re.sub(r"<!--.*?-->", "", open(path, encoding="utf8").read(), flags=re.S)
+    meta, text = front_matter(text)
+    n = int(meta["number"])
+    ctx.stats = {"teachingWords": 0, "examples": 0, "figures": 0, "simulations": 0,
+                 "checks": 0, "selfCheck": False, "quizQuestions": 0}
+    head, parts = split_h2(text)
+    sections, sources, cheat, tryit, selfcheck, more = [], [], None, None, None, None
+    for title, body in parts:
+        if title.startswith("Section:"):
+            sid, _, stitle = [x.strip() for x in title[8:].partition("|")]
+            sec_words_before = ctx.stats["teachingWords"]
+            blocks = body_blocks(body, ctx, n)
+            sections.append({"id": sid, "title": stitle, "blocks": blocks,
+                             "words": ctx.stats["teachingWords"] - sec_words_before})
+        elif title.startswith("Example:"):
+            et = title[8:].strip()
+            n_ex = sum(1 for s in sections if s.get("example")) + 1
+            before = ctx.stats["teachingWords"]
+            blk = parse_example(f"Worked example {n_ex}. {et}", body, ctx)
+            sections.append({"id": f"worked-example-{n_ex}", "title": f"Worked example {n_ex}. {et}",
+                             "blocks": [blk], "example": True, "words": ctx.stats["teachingWords"] - before})
+        elif title.startswith("Try it:"):
+            tryit = parse_tryit(title[7:].strip(), body, ctx, n)
+        elif title.startswith("Practice more:"):
+            more = parse_tryit(title[14:].strip(), body, ctx, n, prefix="Practice more: ", count_words=False)
+        elif title.startswith("Self-check"):
+            selfcheck = parse_selfcheck(body, ctx)
+        elif title.startswith("Cheat sheet"):
+            items = [plain(l.strip()[2:]) for l in body.splitlines() if l.strip().startswith("- ")]
+            cheat = {"id": f"l{n}-cheat", "title": meta.get("cheatTitle", meta["title"]), "items": items}
+        elif title.startswith("Sources"):
+            for l in body.splitlines():
+                l = l.strip()
+                if l.startswith("- ") and "|" in l:
+                    label, url = [x.strip() for x in l[2:].rsplit("|", 1)]
+                    sources.append({"label": label, "url": url})
+    if selfcheck:
+        q_html, a_html = selfcheck
+        sections.append({"id": "self-check", "title": "Self-check", "words": 0, "blocks": [
+            {"type": "prose", "html": q_html},
+            {"type": "check", "title": "Show a sample answer", "prompt": "Answer in your own words first, then compare.", "body": a_html},
+        ]})
+    if cheat:
+        sections[-1]["blocks"].append(dict({"type": "cheatSheet"}, **cheat))
+    qlist = quiz.get(n, [])
+    ctx.stats["quizQuestions"] = len(qlist)
+    parts_min, total = lesson_minutes(ctx.stats, int(meta.get("practice-minutes", 15)))
+    if more:
+        # the task time already includes reading its own instructions, so its words are not added to reading time
+        parts_min["practiceMore"] = more["minutes"]
+        total += more["minutes"]
+    # give each section its share of reading time, at least 2 minutes
+    for s in sections:
+        s["minutes"] = max(2, round(s.get("words", 0) / HOURS_RULES["wpm"] + (HOURS_RULES["workedExampleMinutes"] if s.get("example") else 0) + (HOURS_RULES["selfCheckMinutes"] if s["id"] == "self-check" else 0)))
+    quiz_out = []
+    for qi, q in enumerate(qlist, 1):
+        qid = f"l{n}-q{qi}"
+        q = shuffle_q(dict(q), ctx.slug + qid, target=(qi + n) )
+        quiz_out.append({
+            "id": qid, "prompt": q["prompt"], "choices": q["choices"],
+            "answerHash": answer_hash(ctx.slug, qid, norm_choice(q["answer"])),
+            "sealed": seal(q["explain"], ctx.slug, qid, norm_choice(q["answer"])) if q["explain"] else "",
+        })
+    files = []
+    for f in meta.get("files", "").split(","):
+        f = f.strip()
+        if not f:
+            continue
+        p = os.path.join(DEMO, "practice", ctx.slug, f)
+        solved = "answers" in f
+        files.append({
+            "href": f"../../../practice/{ctx.slug}/{f}", "name": f, "downloadName": f,
+            "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
+            "kind": "Excel workbook (.xlsx)" + (" · answer file" if solved else ""),
+            "label": ("Answer file: " if solved else "Practice file: ") + f,
+            "solved": solved,
+        })
+    assignment = None
+    if tryit:
+        assignment = {"id": tryit["id"], "title": tryit["title"], "kind": "tryIt",
+                      "instructions": tryit["instructions"], "answers": tryit["answers"]}
+    lesson = {
+        "number": n, "title": meta["title"], "minutes": total,
+        "minutesBreakdown": parts_min,
+        "stats": dict(ctx.stats),
+        "ed2go": meta.get("ed2go", ""),
+        "sections": [{k: v for k, v in s.items() if k not in ("words", "example")} for s in sections],
+        "sources": sources, "quiz": quiz_out, "files": files,
+    }
+    if assignment:
+        lesson["assignment"] = assignment
+    if more:
+        lesson["practiceMore"] = {"id": more["id"], "title": more["title"], "kind": "tryIt", "extra": True,
+                                  "instructions": more["instructions"], "answers": more["answers"], "minutes": more["minutes"],
+                                  "files": file_entries(ctx.slug, more.get("fileNames", []))}
+    return lesson
+
+
+def parse_projects(path, ctx):
+    if not os.path.exists(path):
+        return {"intro": "", "projects": [], "sources": []}
+    text = re.sub(r"<!--.*?-->", "", open(path, encoding="utf8").read(), flags=re.S)
+    meta, text = front_matter(text)
+    head, parts = split_h2(text)
+    projects, sources = [], []
+    ctx.stats = {"teachingWords": 0, "examples": 0, "figures": 0, "simulations": 0, "checks": 0, "selfCheck": False, "quizQuestions": 0}
+    for title, body in parts:
+        if title.startswith("Project:"):
+            pr = parse_tryit(title[8:].strip(), body, ctx, 0, prefix="", count_words=False)
+            projects.append({"id": pr["id"], "title": pr["title"], "kind": "tryIt", "extra": True, "project": True,
+                             "instructions": pr["instructions"], "answers": pr["answers"], "minutes": pr["minutes"],
+                             "files": file_entries(ctx.slug, pr.get("fileNames", []))})
+        elif title.startswith("Sources"):
+            for l in body.splitlines():
+                l = l.strip()
+                if l.startswith("- ") and "|" in l:
+                    label, url = [x.strip() for x in l[2:].rsplit("|", 1)]
+                    sources.append({"label": label, "url": url})
+    return {"title": meta.get("title", "Projects"), "intro": paragraphs_to_html(head.splitlines()), "projects": projects, "sources": sources}
+
+
+def parse_questions(path):
+    """Private file: '## Lesson N quiz' and '## Lesson N exam' groups."""
+    text = re.sub(r"<!--.*?-->", "", open(path, encoding="utf8").read(), flags=re.S)
+    _, parts = split_h2(text)
+    quiz, exam = {}, []
+    for title, body in parts:
+        m = re.match(r"Lesson (\d+) (quiz|exam)", title)
+        if not m:
+            continue
+        n = int(m.group(1))
+        qs = parse_mc(body.splitlines())
+        if m.group(2) == "quiz":
+            quiz[n] = qs
+        else:
+            for q in qs:
+                q["lesson"] = n
+            exam.extend(qs)
+    return quiz, exam
+
+
+def load_module(path, name):
+    if not os.path.exists(path):
+        return None
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.path.insert(0, HERE)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def build(slug, private):
+    src = os.path.join(private, slug, "content")
+    if not os.path.isdir(src):
+        sys.exit(f"coursekit: no course source at {src}. Course source is private (it holds the answers) "
+                 "and must never sit inside the published repo.")
+    if os.path.commonpath([os.path.abspath(src), REPO]) == REPO:
+        sys.exit(f"coursekit: {src} is inside the published repo. Move it to the private folder.")
+    figmod = load_module(os.path.join(src, "figures.py"), "figures")
+    figures = figmod.FIGURES if figmod else {}
+    # figures -> SVG
+    if figures:
+        import excel_diagram
+        outdir = os.path.join(DEMO, "media", slug)
+        os.makedirs(outdir, exist_ok=True)
+        for old in os.listdir(outdir):
+            if old.endswith(".svg"):
+                os.remove(os.path.join(outdir, old))
+        for fid, spec in figures.items():
+            spec = dict(spec, id=fid)
+            open(os.path.join(outdir, fid + ".svg"), "w").write(excel_diagram.render(spec))
+            for n, svg in excel_diagram.render_crops(spec):
+                open(os.path.join(outdir, f"{fid}-part{n}.svg"), "w").write(svg)
+    pmod = load_module(os.path.join(src, "practice.py"), "practice")
+    if pmod:
+        pdir = os.path.join(DEMO, "practice", slug)
+        os.makedirs(pdir, exist_ok=True)
+        # Remove only files this kit made before (lesson-NN-*, capstone-*). Older files stay so old links keep working.
+        for old in os.listdir(pdir):
+            if re.match(r"(lesson-\d\d-|capstone-|project-)", old):
+                os.remove(os.path.join(pdir, old))
+        os.environ["LEARNHERE_PRIVATE_COURSE"] = os.path.join(private, slug)
+        pmod.make(pdir)
+        expected = dict(pmod.EXPECTED)
+        mmod = load_module(os.path.join(src, "practice_more.py"), "practice_more")
+        if mmod:
+            mmod.make(pdir)
+            expected.update(mmod.EXPECTED)
+        json.dump(expected, open(os.path.join(private, slug, "expected-answers.json"), "w"), indent=1, default=str)
+    legacy_path = os.path.join(src, "legacy-blocks.json")
+    legacy = json.load(open(legacy_path)) if os.path.exists(legacy_path) else {}
+    quiz, exam = parse_questions(os.path.join(private, slug, "questions.md"))
+    course_meta, course_text = front_matter(re.sub(r"<!--.*?-->", "", open(os.path.join(src, "course.md"), encoding="utf8").read(), flags=re.S))
+    _, cparts = split_h2(course_text)
+    cblocks = {t: b for t, b in cparts}
+    ctx = Ctx(slug, figures, legacy)
+    lesson_files = sorted(f for f in os.listdir(src) if re.match(r"lesson-\d+\.md$", f))
+    CELL_CHECKS.clear()
+    lessons = [parse_lesson(os.path.join(src, f), ctx, quiz) for f in lesson_files]
+    projects = parse_projects(os.path.join(src, "projects.md"), ctx)
+    n_cells = check_cells(expected) if pmod else 0
+    # exam bank
+    sec_ids = {l["number"]: {s["id"]: s["title"] for s in l["sections"]} for l in lessons}
+    bank = []
+    for i, q in enumerate(exam, 1):
+        qid = f"x{i}"
+        q = shuffle_q(dict(q), slug + qid, target=i * 3 + 1)
+        n = q["lesson"]
+        sid = q.get("section") or ""
+        if sid and sid not in sec_ids[n]:
+            raise ValueError(f"exam question {qid} points at missing section {sid} in lesson {n}")
+        title = lessons[n - 1]["title"]
+        bank.append({
+            "id": qid, "lesson": n, "prompt": q["prompt"], "choices": q["choices"],
+            "answerHash": answer_hash(slug, qid, norm_choice(q["answer"])),
+            "topic": f"Lesson {n}: {title}" + (f" ({sec_ids[n][sid]})" if sid else ""),
+            "review": f"../lesson-{n}/" + (f"#section-{sid}" if sid else ""),
+        })
+    draw = int(course_meta.get("exam-draw", 30))
+    exam_minutes = draw * HOURS_RULES["finalExamMinutesPerQuestion"]
+    project_min = sum(p["minutes"] for p in projects["projects"])
+    more_min = sum(l.get("practiceMore", {}).get("minutes", 0) for l in lessons)
+    total_min = sum(l["minutes"] for l in lessons) + project_min + exam_minutes
+    hours = total_min / 60
+    lo, hi = math.floor(hours * 2) / 2, math.ceil(hours * 2) / 2
+    proj_part = (f", {len(projects['projects'])} longer projects (about {project_min} minutes)" if project_min else "")
+    more_part = (f" That includes about {fmt_h(more_min / 60)} hours of Practice more tasks." if more_min else "")
+    hours_label = (f"About {fmt_h(hours)} hours in total: {len(lessons)} lessons of about "
+                   f"{round(sum(l['minutes'] for l in lessons) / len(lessons))} minutes each{proj_part}, plus about {round(exam_minutes)} minutes for the final exam.{more_part} "
+                   "Worked out from the words you read (150 words a minute) and a time for each practice task. "
+                   "A person has not timed a full lesson yet, so this is a calculated estimate.")
+
+    def bullets(key):
+        return [plain(l.strip()[2:]) for l in cblocks.get(key, "").splitlines() if l.strip().startswith("- ")]
+
+    course = {
+        "slug": slug,
+        "title": course_meta["title"],
+        "summary": course_meta["summary"],
+        "goals": course_meta["summary"],
+        "certificateNote": course_meta["certificateNote"],
+        "disclaimer": course_meta.get("disclaimer", ""),
+        "includes": ["practiceFile", "checks", "assignment", "cheatSheets", "final", "sampleCertificate"],
+        "badges": [
+            {"id": "first-formula", "label": "Wrote a formula", "when": {"type": "simulationComplete", "id": "excel-first-formula"}},
+            {"id": "practice-file", "label": "Finished the capstone", "when": {"type": "assignmentTried", "id": "excel-capstone"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ],
+        "player": {
+            "version": 3,
+            "outcomes": bullets("Outcomes"),
+            "youNeed": bullets("What you need"),
+            "hoursLabel": hours_label,
+            "estimatedMinutes": round(total_min),
+            "minutesSplit": {"lessons": sum(l["minutes"] for l in lessons), "practiceMore": more_min, "projects": project_min, "exam": round(exam_minutes)},
+            "hoursRules": HOURS_RULES,
+            "readAloud": True,
+            "syllabusMap": parse_map(cblocks.get("Syllabus map", "")),
+            "screensNote": course_meta.get("screensNote", ""),
+        },
+        "finalExam": {
+            "passMark": float(course_meta.get("pass-mark", 0.7)),
+            "attemptLimit": int(course_meta.get("attempts", 2)),
+            "requireAllLessons": True,
+            "draw": draw,
+            "perLessonMin": int(course_meta.get("exam-per-lesson", 2)),
+            "bank": bank,
+            "questions": [],
+        },
+        "lessons": lessons,
+        "projects": projects,
+        "media": {"frameClass": "frame frame-wide", "src": "media/course-excel.svg", "srcset": "",
+                  "sizes": "(max-width: 720px) 100vw, 40rem", "width": 1280, "height": 853,
+                  "alt": "A simple drawing of a spreadsheet grid."},
+    }
+    out = os.path.join(DEMO, "data", "courses", slug + ".json")
+    json.dump(course, open(out, "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    print(f"Wrote {out}: {len(lessons)} lessons, {sum(len(l['quiz']) for l in lessons)} quiz questions, "
+          f"{len(bank)} exam bank questions, {len(figures)} figures, about {fmt_h(hours)} h ({round(total_min)} min; "
+          f"practice more {more_min}, projects {project_min}); {n_cells} typed answers matched to workbook cells")
+    for l in lessons:
+        print(f"  L{l['number']:>2} {l['minutes']:>3} min  words={l['stats']['teachingWords']:>5} ex={l['stats']['examples']} fig={l['stats']['figures']} quiz={len(l['quiz'])}  {l['title']}")
+
+
+def parse_map(body):
+    rows = []
+    for l in body.splitlines():
+        l = l.strip()
+        if l.startswith("- ") and "|" in l:
+            parts = [plain(x.strip()) for x in l[2:].split("|")]
+            rows.append({"ed2go": parts[0], "learnhere": parts[1], "note": parts[2] if len(parts) > 2 else ""})
+    return rows
+
+
+def fmt_h(h):
+    return ("%.1f" % h).rstrip("0").rstrip(".")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["build"])
+    ap.add_argument("slug")
+    ap.add_argument("--private", default=os.environ.get("LEARNHERE_PRIVATE", "/workspace/handoffs/learnhere-private"))
+    a = ap.parse_args()
+    build(a.slug, a.private)
