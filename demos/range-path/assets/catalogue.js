@@ -1149,451 +1149,638 @@ window.LEARNHERE = {
       "title": "Microsoft Word Basics (Canada)",
       "shortTitle": "Word basics",
       "navLabel": "Word",
-      "lessons": 10,
+      "lessons": 14,
       "featured": true,
       "extra": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft Office Specialist certification, or legal, career, or immigration advice.",
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft Office Specialist certification, or legal, tax, or career advice.",
       "plan": {
         "id": "word-basics-canada",
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": 8.3,
-        "hoursLabel": "About 8.3 hours in total: 10 lessons of about 45 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "statedHours": 17.6,
+        "hoursLabel": "About 17.6 hours in total: 14 lessons of about 62 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 2.9 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
-            "title": "Start Word and look around",
+            "title": "Get to know Word",
             "sections": [
               {
-                "id": "chapter-1-what-word-is-for-and-how-to-start-it",
-                "title": "What Word is for, and how to start it",
+                "id": "what-word-is",
+                "title": "What Word is for",
                 "optional": false
               },
               {
-                "id": "chapter-2-a-tour-of-the-word-window",
-                "title": "A tour of the Word window",
+                "id": "window-parts",
+                "title": "The parts of the window",
                 "optional": false
               },
               {
-                "id": "chapter-3-file-ribbon-and-how-to-leave-without-a",
-                "title": "File, ribbon, and how to leave without a scare",
+                "id": "move-and-type",
+                "title": "Move around and type",
                 "optional": false
               },
               {
-                "id": "worked-example-1-starting-word-at-a-library-comp",
-                "title": "Worked example 1. Starting Word at a library computer",
+                "id": "which-word",
+                "title": "Which Word you have",
                 "optional": false
               },
               {
-                "id": "worked-example-2-closing-by-mistake",
-                "title": "Worked example 2. Closing by mistake",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a hall supper notice",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Move with the keyboard",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-1",
+            "assignment": "l1-tryit",
             "quiz": true
           },
           {
             "n": 2,
-            "title": "Type, select, undo, and redo",
+            "title": "Save, name, and protect a file",
             "sections": [
               {
-                "id": "chapter-1-type-and-press-enter-only-when-you-mea",
-                "title": "Type, and press Enter only when you mean a new paragraph",
+                "id": "save-and-name",
+                "title": "Save, name, and reopen",
                 "optional": false
               },
               {
-                "id": "chapter-2-select-text-before-you-change-it",
-                "title": "Select text before you change it",
+                "id": "templates",
+                "title": "Start from a template",
                 "optional": false
               },
               {
-                "id": "chapter-3-undo-and-redo-are-everyday-safety-nets",
-                "title": "Undo and redo are everyday safety nets",
+                "id": "info-and-cloud",
+                "title": "File Info, OneDrive, and AutoSave",
                 "optional": false
               },
               {
-                "id": "worked-example-1-replacing-one-sentence",
-                "title": "Worked example 1. Replacing one sentence",
+                "id": "protect-and-history",
+                "title": "Passwords, versions, and backups",
                 "optional": false
               },
               {
-                "id": "worked-example-2-undo-after-a-slip",
-                "title": "Worked example 2. Undo after a slip",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Save a hall notice with a clear name",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Set the title and author in File Info",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-2",
+            "assignment": "l2-tryit",
             "quiz": true
           },
           {
             "n": 3,
-            "title": "Save, name, and reopen a file",
+            "title": "Edit, find, and replace",
             "sections": [
               {
-                "id": "chapter-1-why-saving-matters",
-                "title": "Why saving matters",
+                "id": "select-and-undo",
+                "title": "Select, undo, and redo",
                 "optional": false
               },
               {
-                "id": "chapter-2-save-the-first-time-then-save-again",
-                "title": "Save the first time, then save again",
+                "id": "clipboard",
+                "title": "Cut, copy, paste, and drag",
                 "optional": false
               },
               {
-                "id": "chapter-3-open-the-file-again",
-                "title": "Open the file again",
+                "id": "find",
+                "title": "Find a word or a phrase",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-first-save-with-a-clear-name",
-                "title": "Worked example 1. A first save with a clear name",
+                "id": "replace",
+                "title": "Find and Replace",
                 "optional": false
               },
               {
-                "id": "worked-example-2-opening-from-recent",
-                "title": "Worked example 2. Opening from Recent",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find how often a word appears",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Replace one careful word",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-3",
+            "assignment": "l3-tryit",
             "quiz": true
           },
           {
             "n": 4,
-            "title": "Font, size, bold, and lists",
+            "title": "Work with more than one document",
             "sections": [
               {
-                "id": "chapter-1-select-then-use-the-font-group",
-                "title": "Select, then use the Font group",
+                "id": "switch-windows",
+                "title": "Switch between open documents",
                 "optional": false
               },
               {
-                "id": "chapter-2-make-a-bulleted-or-numbered-list",
-                "title": "Make a bulleted or numbered list",
+                "id": "side-by-side",
+                "title": "View Side by Side",
                 "optional": false
               },
               {
-                "id": "chapter-3-headings-wait-for-styles-lists-and-bol",
-                "title": "Headings wait for styles — lists and bold are not the same job",
+                "id": "copy-between",
+                "title": "Copy text from one file to another",
                 "optional": false
               },
               {
-                "id": "worked-example-1-bold-a-date",
-                "title": "Worked example 1. Bold a date",
+                "id": "link-or-embed",
+                "title": "Link compared with embed",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-bring-list-on-a-notice",
-                "title": "Worked example 2. A “bring” list on a notice",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Look at two short files",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Copy a fee into a flyer",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-4",
+            "assignment": "l4-tryit",
             "quiz": true
           },
           {
             "n": 5,
-            "title": "Headings that use styles",
+            "title": "Font, paragraphs, and lists",
             "sections": [
               {
-                "id": "chapter-1-a-style-is-more-than-bigger-bold-text",
-                "title": "A style is more than bigger, bold text",
+                "id": "font-basics",
+                "title": "Font, size, bold, italic, and colour",
                 "optional": false
               },
               {
-                "id": "chapter-2-apply-a-heading-style-from-the-home-ta",
-                "title": "Apply a heading style from the Home tab",
+                "id": "paragraph",
+                "title": "Alignment, spacing, and indents",
                 "optional": false
               },
               {
-                "id": "chapter-3-change-the-look-of-many-headings-at-on",
-                "title": "Change the look of many headings at once",
+                "id": "lists",
+                "title": "Bullets and numbers",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-notice-title",
-                "title": "Worked example 1. A notice title",
+                "id": "painter-and-styles",
+                "title": "Format Painter and a first look at styles",
                 "optional": false
               },
               {
-                "id": "worked-example-2-two-levels-on-a-longer-page",
-                "title": "Worked example 2. Two levels on a longer page",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Make a time stand out with bold",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Turn three names into a bulleted list",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-5",
+            "assignment": "l5-tryit",
             "quiz": true
           },
           {
             "n": 6,
-            "title": "Margins, page numbers, and a simple header",
+            "title": "Styles, tabs, and custom lists",
             "sections": [
               {
-                "id": "chapter-1-margins-give-the-page-a-quiet-edge",
-                "title": "Margins give the page a quiet edge",
+                "id": "why-styles",
+                "title": "Why heading styles matter",
                 "optional": false
               },
               {
-                "id": "chapter-2-a-simple-header-with-a-caution",
-                "title": "A simple header, with a caution",
+                "id": "modify-styles",
+                "title": "Change a style, once",
                 "optional": false
               },
               {
-                "id": "chapter-3-add-a-page-number",
-                "title": "Add a page number",
+                "id": "tabs",
+                "title": "Tab stops and a menu of prices",
                 "optional": false
               },
               {
-                "id": "worked-example-1-normal-margins-on-a-notice",
-                "title": "Worked example 1. Normal margins on a notice",
+                "id": "custom-lists",
+                "title": "Custom bullets, multilevel lists, and text effects",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-short-header-and-a-page-numbe",
-                "title": "Worked example 2. A short header and a page number",
+                "id": "worked-example-1",
+                "title": "Worked example 1. See headings in the Navigation Pane",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Think through a bake sale menu",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-6",
+            "assignment": "l6-tryit",
             "quiz": true
           },
           {
             "n": 7,
-            "title": "Check spelling in Canadian English",
+            "title": "Margins, headers, and page setup",
             "sections": [
               {
-                "id": "chapter-1-word-can-only-check-the-language-it-is",
-                "title": "Word can only check the language it is set to use",
+                "id": "margins-orientation",
+                "title": "Paper size, margins, and orientation",
                 "optional": false
               },
               {
-                "id": "chapter-2-set-the-proofing-language-for-your-tex",
-                "title": "Set the proofing language for your text",
+                "id": "headers-footers",
+                "title": "Headers, footers, and page numbers",
                 "optional": false
               },
               {
-                "id": "chapter-3-add-a-language-and-read-every-suggesti",
-                "title": "Add a language, and read every suggestion",
+                "id": "themes",
+                "title": "Themes, colours, and fonts",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-notice-that-uses-centre-and-c",
-                "title": "Worked example 1. A notice that uses “centre” and “colour”",
+                "id": "look-before-print",
+                "title": "Check the page before you print",
                 "optional": false
               },
               {
-                "id": "worked-example-2-reading-a-suggestion",
-                "title": "Worked example 2. Reading a suggestion",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Open the header of a town notice",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Check the paper size and orientation",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-7",
+            "assignment": "l7-tryit",
             "quiz": true
           },
           {
             "n": 8,
-            "title": "A small table and a picture with alt text",
+            "title": "Canadian spelling, checking, and printing",
             "sections": [
               {
-                "id": "chapter-1-a-table-is-for-simple-facts-not-for-de",
-                "title": "A table is for simple facts, not for decoration",
+                "id": "canadian-spelling",
+                "title": "Set English (Canada)",
                 "optional": false
               },
               {
-                "id": "chapter-2-pictures-need-words-as-well-as-pixels",
-                "title": "Pictures need words as well as pixels",
+                "id": "editor-tools",
+                "title": "Editor, thesaurus, and Word Count",
                 "optional": false
               },
               {
-                "id": "chapter-3-add-alt-text-and-check-the-page",
-                "title": "Add alt text, and check the page",
+                "id": "accessibility",
+                "title": "The Accessibility Checker",
                 "optional": false
               },
               {
-                "id": "worked-example-1-opening-hours-in-a-tiny-table",
-                "title": "Worked example 1. Opening hours in a tiny table",
+                "id": "print-pdf-envelope",
+                "title": "Print, two-sided pages, PDF, and envelopes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-alt-text-for-a-hall-photo",
-                "title": "Worked example 2. Alt text for a hall photo",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read the language on the status bar",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Preview before you print",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-8",
+            "assignment": "l8-tryit",
             "quiz": true
           },
           {
             "n": 9,
-            "title": "Write a short Canadian letter or community notice",
+            "title": "Track Changes, comments, and sharing",
             "sections": [
               {
-                "id": "chapter-1-choose-a-letter-or-a-notice-not-a-new-",
-                "title": "Choose a letter or a notice, not a new kind of writing course",
+                "id": "track-changes",
+                "title": "Track Changes",
                 "optional": false
               },
               {
-                "id": "chapter-2-build-the-page-with-the-tools-you-alre",
-                "title": "Build the page with the tools you already have",
+                "id": "comments",
+                "title": "Comments",
                 "optional": false
               },
               {
-                "id": "chapter-3-read-the-page-the-way-another-person-w",
-                "title": "Read the page the way another person would",
+                "id": "share-onedrive",
+                "title": "Share with OneDrive",
                 "optional": false
               },
               {
-                "id": "worked-example-1-finishing-the-hall-letter",
-                "title": "Worked example 1. Finishing the hall letter",
+                "id": "formats-and-privacy",
+                "title": "Other formats, compatibility, and a privacy check",
                 "optional": false
               },
               {
-                "id": "worked-example-2-finishing-the-market-notice",
-                "title": "Worked example 2. Finishing the market notice",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn on Track Changes and type a short fix",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Think about a comment instead of a silent edit",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-9",
+            "assignment": "l9-tryit",
             "quiz": true
           },
           {
             "n": 10,
-            "title": "Preview, print, and export a PDF",
+            "title": "Pictures, alt text, and shapes",
             "sections": [
               {
-                "id": "chapter-1-preview-before-you-spend-paper",
-                "title": "Preview before you spend paper",
+                "id": "insert-resize",
+                "title": "Insert and resize a picture",
                 "optional": false
               },
               {
-                "id": "chapter-2-save-a-pdf-so-the-page-travels-well",
-                "title": "Save a PDF so the page travels well",
+                "id": "wrap-position",
+                "title": "Wrap text and position",
                 "optional": false
               },
               {
-                "id": "chapter-3-finish-the-capstone-then-take-the-exam",
-                "title": "Finish the capstone, then take the exam",
+                "id": "alt-text",
+                "title": "Alt text",
                 "optional": false
               },
               {
-                "id": "worked-example-1-preview-then-wait-to-print",
-                "title": "Worked example 1. Preview, then wait to print",
+                "id": "shapes-group",
+                "title": "Shapes, text, grouping, and artistic effects",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-pdf-for-the-tutor",
-                "title": "Worked example 2. A PDF for the tutor",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Select a picture and look at Wrap Text",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Open the Alt Text pane",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
-              },
-              {
-                "id": "capstone",
-                "title": "Capstone",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "word-capstone",
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Page, section, and column breaks",
+            "sections": [
+              {
+                "id": "page-breaks",
+                "title": "Page breaks, not a string of blank lines",
+                "optional": false
+              },
+              {
+                "id": "section-breaks",
+                "title": "Section breaks and different headers",
+                "optional": false
+              },
+              {
+                "id": "columns",
+                "title": "Columns and a column break",
+                "optional": false
+              },
+              {
+                "id": "keep-together",
+                "title": "Keep lines together",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. See why blank lines are a weak way to start a new page",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan a two-column newsletter",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Tables",
+            "sections": [
+              {
+                "id": "create-table",
+                "title": "Create a table",
+                "optional": false
+              },
+              {
+                "id": "change-table",
+                "title": "Change rows, columns, and cells",
+                "optional": false
+              },
+              {
+                "id": "table-style",
+                "title": "Header row, banded rows, and table styles",
+                "optional": false
+              },
+              {
+                "id": "more-table",
+                "title": "Sort, simple formulas, and borders",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a starter table and find the empty cell",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Open Table Design",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Canadian letters, résumés, and job papers",
+            "sections": [
+              {
+                "id": "canadian-letter",
+                "title": "A Canadian letter",
+                "optional": false
+              },
+              {
+                "id": "cra-safe",
+                "title": "Write a careful letter about money or tax",
+                "optional": false
+              },
+              {
+                "id": "resume",
+                "title": "A Canadian résumé",
+                "optional": false
+              },
+              {
+                "id": "cover-letter",
+                "title": "A cover letter",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a letter starter and see what is missing",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Look at a résumé structure",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "A newsletter and finishing touches",
+            "sections": [
+              {
+                "id": "watermark-border",
+                "title": "Watermarks and page borders",
+                "optional": false
+              },
+              {
+                "id": "wordart",
+                "title": "WordArt, used lightly",
+                "optional": false
+              },
+              {
+                "id": "newsletter",
+                "title": "Put the pieces together",
+                "optional": false
+              },
+              {
+                "id": "next-steps",
+                "title": "Mail merge, and what to practise next",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Look at a newsletter starter",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Decide what not to decorate",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: the whole course",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
             "quiz": true
           }
         ]

@@ -288,10 +288,20 @@ function sectionNav(sections) {
 </div>`;
 }
 
-function filesBlock(files) {
+function programName(course) {
+  const names = {
+    "word-basics-canada": "Word",
+    "excel-basics-canada": "Excel",
+    "outlook-workplace-email": "Outlook"
+  };
+  return (course && names[course.slug]) || "the program";
+}
+
+function filesBlock(files, course) {
   if (!files || !files.length) return "";
   const starters = files.filter((file) => !file.solved);
   const solved = files.filter((file) => file.solved);
+  const app = programName(course);
   const item = (file) => {
     const label = file.label || (file.solved ? "Solved sample" : "Practice file");
     const saveAs = file.downloadName || file.name;
@@ -299,7 +309,7 @@ function filesBlock(files) {
     return `<li${gated}><a class="btn" href="${esc(file.href)}" download="${esc(saveAs)}">${esc(label)}</a> <span class="meta">${esc(file.kind || "File")} · ${formatBytes(file.bytes || 0)}</span></li>`;
   };
   return `<h2>Practice files</h2>
-<p>Download a practice file and open it in Excel. Windows, Mac, and Excel for the web can look different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<p>Download a practice file and open it in ${esc(app)}. Windows, Mac, and ${esc(app)} for the web can look a little different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
 <ul class="file-list">${starters.map(item).join("")}${solved.map(item).join("")}</ul>`;
 }
 
@@ -357,7 +367,7 @@ function sectionedLesson(course, lesson, number) {
   return `${sectionNav(timed)}
 <p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
 ${sections}
-${filesBlock(lesson.files)}
+${filesBlock(lesson.files, course)}
 ${assignment}
 ${lesson.practiceMore ? renderBlocks([Object.assign({ type: "assignment" }, lesson.practiceMore)], { lessonNumber: number, slug: course.slug }).html : ""}
 ${lesson.cheatSheet ? renderBlocks([{ type: "cheatSheet", ...lesson.cheatSheet }], { lessonNumber: number, slug: course.slug }).html : ""}`;
@@ -395,7 +405,7 @@ function syllabusExtras(course, passLabel) {
   ${course.projects && course.projects.projects && course.projects.projects.length ? `<p><a class="btn btn-secondary" href="projects/">${course.projects.projects.length} longer projects</a> Real jobs that use many lessons at once, with files and answers you can check.</p>` : ""}
   ${(course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet"))) ? `<p><a href="cheat-sheet/">Print the course cheat sheet</a>. You can also save that page as a PDF from the print dialog.</p>` : ""}
   ${outcomes ? `<h3>Learning outcomes</h3><ul class="check">${outcomes}</ul>` : ""}
-  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with a typical Intro to Excel 365 syllabus</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.ed2go)}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
+  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.ed2go)}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
   ${course.player && course.player.screensNote ? `<p class="meta">${md(course.player.screensNote)}</p>` : ""}
   ${need ? `<h3>What you need</h3><ul class="check">${need}</ul>` : ""}
   <h3>Final exam and certificate</h3>

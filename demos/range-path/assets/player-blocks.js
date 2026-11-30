@@ -135,7 +135,16 @@
   }
 
   var LISTEN_LABEL = "Listen to this section";
-  var LISTEN_HELP = "Read-aloud isn't working in this browser. Try Chrome or Edge, or your phone's own reader: Select to Speak on Android or Speak Screen on iPhone.";
+  // Don't tell Chrome or Edge users to "try Chrome or Edge".
+  function isChromeOrEdge() {
+    var brands = navigator.userAgentData && navigator.userAgentData.brands;
+    if (brands && brands.some(function (b) { return /Chrom|Edge/i.test(b.brand); })) return true;
+    return /Chrome\/|Edg\//.test(navigator.userAgent || "") && !/OPR\/|SamsungBrowser/.test(navigator.userAgent || "");
+  }
+  var PHONE_READER = "your phone's own reader: Select to Speak on Android or Speak Screen on iPhone.";
+  var LISTEN_HELP = isChromeOrEdge()
+    ? "Read-aloud isn't working right now. Check that your sound is on and that your device has a voice installed, then try again. Or use " + PHONE_READER
+    : "Read-aloud isn't working in this browser. Try Chrome or Edge, or " + PHONE_READER;
 
   function listenStatus(button) {
     var note = button.parentNode && button.parentNode.querySelector(".listen-status");
@@ -171,7 +180,9 @@
       // No speech at all: say so where the button would be, instead of leaving a gap.
       buttons.forEach(function (button) {
         button.hidden = true;
-        listenStatus(button).textContent = "Read-aloud isn't available in this browser. Try Chrome or Edge, or your phone's own reader: Select to Speak on Android or Speak Screen on iPhone.";
+        listenStatus(button).textContent = isChromeOrEdge()
+          ? "Read-aloud isn't available here. Use " + PHONE_READER
+          : "Read-aloud isn't available in this browser. Try Chrome or Edge, or " + PHONE_READER;
       });
       return;
     }
@@ -251,8 +262,9 @@
           };
           try { synth.cancel(); synth.speak(utter); } catch (err) { stopped = true; fail(button); return; }
           // Some browsers accept the request and then stay silent. Never leave the learner guessing.
+          // If onstart has not fired after 2.5 s, give up and say so, even if the engine claims to be speaking.
           setTimeout(function () {
-            if (!started && !stopped && !synth.speaking) { stopped = true; fail(button); }
+            if (!started && !stopped) { stopped = true; fail(button); }
           }, 2500);
         });
       });
@@ -310,10 +322,33 @@
   }
   window.LHExtra = { done: extraDone };
 
+  // "I tried this" on Practice more and projects: shows the answer file (it does not mark the task finished).
+  function showExtraFile(id) {
+    document.querySelectorAll('[data-extra-solved="' + id + '"]').forEach(function (n) { n.hidden = false; });
+  }
+  function extraTried(slug, id) {
+    var store = api();
+    var who = learnerId();
+    if (!store || !who || !store.listProgress) return false;
+    return store.listProgress(who, slug).some(function (row) { return row.itemId === "extra-tried:" + id; });
+  }
+
   function setupTryIt() {
     document.querySelectorAll("[data-tryit][data-extra]").forEach(function (form) {
       var slug = form.getAttribute("data-course") || courseId();
-      if (extraDone(slug, form.getAttribute("data-tryit"))) showExtra(form.getAttribute("data-tryit"));
+      var id = form.getAttribute("data-tryit");
+      if (extraDone(slug, id)) showExtra(id);
+      else if (extraTried(slug, id)) showExtraFile(id);
+    });
+    document.querySelectorAll("[data-extra-tried]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var id = button.getAttribute("data-extra-tried");
+        remember("extra-tried:" + id, "extra-tried");
+        showExtraFile(id);
+        var form = button.closest("form");
+        var result = form && form.querySelector("[data-tryit-result]");
+        if (result) { result.className = "feedback"; result.textContent = "Good. The answer file now shows below. Check your work against it."; }
+      });
     });
     document.querySelectorAll("[data-tryit]").forEach(function (form) {
       var slug = form.getAttribute("data-course") || courseId();

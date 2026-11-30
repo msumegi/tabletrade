@@ -1354,6 +1354,9 @@
       });
     }
     var attemptNoteEarly = document.getElementById("exam-attempts");
+    // A learner who already passed keeps that result, even after resetting lesson progress.
+    var passedRow = data.courses[id] && data.courses[id].final;
+    if (passedRow && passedRow.passed) missing = [];
     if (missing.length) {
       if (open) open.hidden = true;
       if (locked) locked.hidden = false;
@@ -1414,7 +1417,19 @@
       if (body) body.textContent = copy;
     }
     if (finalRow && finalRow.passed) {
-      showUsed("You already passed", "This exam is finished on this device. Open the sample certificate from the syllabus. Staff can reset attempts from the staff demo if a new try is needed.");
+      showUsed("You passed", "You passed this exam (" + (finalRow.percent != null ? finalRow.percent + "%" : "pass") + ") and your demo certificate is ready. Resetting lesson progress does not change that. Staff can reset attempts from the staff demo if a new try is needed.");
+      var usedPanel = document.getElementById("exam-used");
+      if (usedPanel && !usedPanel.querySelector("[data-cert-link]")) {
+        var certP = document.createElement("p");
+        certP.className = "actions";
+        var certA = document.createElement("a");
+        certA.className = "btn";
+        certA.setAttribute("data-cert-link", "");
+        certA.href = "../../../certificate/?course=" + encodeURIComponent(id);
+        certA.textContent = "Open your certificate";
+        certP.appendChild(certA);
+        usedPanel.appendChild(certP);
+      }
       return;
     }
     if (used >= limit) {
@@ -1553,6 +1568,9 @@
         actions.appendChild(again);
       }
       live.replaceChildren(heading, note, answers, topics, actions);
+      // Submit is now hidden, so move focus to the result instead of letting it fall to the page.
+      heading.tabIndex = -1;
+      heading.focus();
     });
   }
 

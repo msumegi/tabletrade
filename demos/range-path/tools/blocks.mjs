@@ -94,11 +94,11 @@ function extraPractice(block, ctx, fields) {
   ${files ? `<ul class="file-list">${files}</ul>` : ""}
   <form class="tryit-form" data-tryit="${esc(id)}" data-extra="1" data-course="${esc(ctx.slug || "")}" novalidate>
     <fieldset><legend>Your answers</legend>${fields}</fieldset>
-    <p class="actions"><button type="submit" class="btn">Check my answers</button></p>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-extra-tried="${esc(id)}">I tried this</button></p>
     <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
   </form>
   <p class="block-status" data-extra-status="${esc(id)}">Not finished yet.</p>
-  <p class="meta">The answer file shows here when every answer is right. It is not locked. Try the task first.</p>
+  <p class="meta">The answer file shows here after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
 </section>`;
 }
 

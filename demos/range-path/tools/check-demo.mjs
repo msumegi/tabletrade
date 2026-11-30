@@ -168,6 +168,21 @@ walk(path.join(root, "assets"))
     if (source.includes("localStorage")) errors.push(path.relative(root, file) + " touches localStorage");
   });
 
+// Download sizes in the course JSON must match the committed files (coursekit.py sync-bytes fixes it).
+fs.readdirSync(path.join(root, "data", "courses")).filter((f) => f.endsWith(".json")).forEach((f) => {
+  const walkJson = (node) => {
+    if (Array.isArray(node)) return node.forEach(walkJson);
+    if (!node || typeof node !== "object") return;
+    if (typeof node.bytes === "number" && typeof node.href === "string" && node.href.includes("/practice/")) {
+      const file = path.join(root, "practice", node.href.split("/practice/")[1]);
+      const size = fs.existsSync(file) ? fs.statSync(file).size : -1;
+      if (size !== node.bytes) errors.push(`data/courses/${f}: ${node.href} says ${node.bytes} bytes, file is ${size}`);
+    }
+    Object.values(node).forEach(walkJson);
+  };
+  walkJson(JSON.parse(fs.readFileSync(path.join(root, "data", "courses", f), "utf8")));
+});
+
 // Hours must agree everywhere: course page and certificate (course JSON) and the staff/funder sample store.
 {
   const store = JSON.parse(fs.readFileSync(path.join(root, "data", "demo-store.json"), "utf8"));
