@@ -28,6 +28,20 @@ import {
   createStripeCheckoutSession,
   recordPaidOrderAndEnrollment,
 } from "./stripe.mjs";
+import {
+  seedCouncils,
+  getCouncilBySlug,
+  listActiveCouncils,
+  effectiveCouncilCut,
+  parseRefCookie,
+  makeRefCookie,
+  grantCouncilAdmin,
+  getUserCouncils,
+  isCouncilAdmin,
+  getCouncilDashboard,
+  renderCouncilLedgerCsv,
+  renderCouncilStorefrontHtml,
+} from "./councils.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
@@ -47,6 +61,7 @@ const MIME = {
   ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
   ".pdf": "application/pdf",
   ".txt": "text/plain; charset=utf-8",
+  ".csv": "text/csv; charset=utf-8",
 };
 
 function readRawBody(req, maxBytes = 1024 * 1024) {
@@ -84,7 +99,7 @@ function validateEmail(email) {
 
 export function createLearnHereServer(overrides = {}) {
   const demoRoot = overrides.demoRoot || path.join(REPO_ROOT, "demos", "range-path");
-  const dbPath = overrides.dbPath || process.env.LEARNHERE_DB_PATH || "/tmp/learnhere-phase1.sqlite";
+  const dbPath = overrides.dbPath || process.env.LEARNHERE_DB_PATH || "/tmp/learnhere-phase2.sqlite";
   const privateDir =
     overrides.privateDir ||
     process.env.LEARNHERE_PRIVATE_DIR ||
@@ -94,6 +109,15 @@ export function createLearnHereServer(overrides = {}) {
     process.env.LEARNHERE_SESSION_SECRET ||
     crypto.randomBytes(32).toString("hex");
   const priceCents = Number(overrides.priceCents ?? process.env.LEARNHERE_PRICE_CENTS ?? 18900);
+  const bundlePriceCents = Number(
+    overrides.bundlePriceCents ?? process.env.LEARNHERE_BUNDLE_PRICE_CENTS ?? 49900
+  );
+  const defaultCouncilCutCents = Number(
+    overrides.councilCutCents ?? process.env.LEARNHERE_COUNCIL_CUT_CENTS ?? 10000
+  );
+  const defaultBundleCouncilCutCents = Number(
+    overrides.bundleCouncilCutCents ?? process.env.LEARNHERE_BUNDLE_COUNCIL_CUT_CENTS ?? 25000
+  );
   const currency = String(overrides.currency || process.env.LEARNHERE_CURRENCY || "cad").toLowerCase();
   const stripeSecretKey = String(overrides.stripeSecretKey ?? process.env.STRIPE_SECRET_KEY ?? "").trim();
   const stripeWebhookSecret = String(
@@ -105,6 +129,7 @@ export function createLearnHereServer(overrides = {}) {
   const baseUrlOverride = overrides.baseUrl || process.env.LEARNHERE_BASE_URL || "";
 
   const db = openDatabase(dbPath);
+  seedCouncils(db, overrides.councilsFile);
   const catalog = loadCatalog(demoRoot, priceCents);
 
   function getBaseUrl(req) {
@@ -131,22 +156,63 @@ export function createLearnHereServer(overrides = {}) {
     return Boolean(row);
   }
 
+  function resolveCouncilFromRequest(req, bodyCouncilSlug) {
+    const candidate = String(bodyCouncilSlug || parseRefCookie(req) || "").trim().toLowerCase();
+    if (!candidate) return null;
+    return getCouncilBySlug(db, candidate);
+  }
+
   const server = http.createServer(async (req, res) => {
     try {
       const urlObj = new URL(req.url || "/", `http://${req.headers.host || "127.0.0.1"}`);
       const pathname = decodeURIComponent(urlObj.pathname);
       const method = (req.method || "GET").toUpperCase();
 
+      // --- BRANDED COUNCIL STOREFRONTS: /c/:slug ---
+      const councilPageMatch = pathname.match(/^\/c\/([a-z0-9-]+)\/?$/i);
+      if (councilPageMatch && method === "GET") {
+        const council = getCouncilBySlug(db, councilPageMatch[1]);
+        if (!council) {
+          res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+          return res.end("Council storefront not found.");
+        }
+        const html = renderCouncilStorefrontHtml(council, catalog, priceCents, bundlePriceCents);
+        res.writeHead(200, {
+          "Content-Type": "text/html; charset=utf-8",
+          "Set-Cookie": makeRefCookie(council.slug, isHttpsReq(req)),
+          "X-Content-Type-Options": "nosniff",
+        });
+        return res.end(html);
+      }
+
       // --- API ROUTES ---
       if (pathname === "/api/health" && method === "GET") {
         return sendJson(res, 200, {
           ok: true,
-          service: "learnhere-phase1",
+          service: "learnhere-phase2",
           checkoutMode: stripeSecretKey ? "stripe" : devMode ? "local_test" : "unconfigured",
           currency: currency.toUpperCase(),
           flagshipPriceCents: priceCents,
+          bundlePriceCents,
+          defaultCouncilCutCents,
+          defaultBundleCouncilCutCents,
           coursesLoaded: catalog.courses.length,
+          councilsLoaded: listActiveCouncils(db).length,
           privateDirPresent: fs.existsSync(privateDir),
+        });
+      }
+
+      if (pathname === "/api/councils" && method === "GET") {
+        return sendJson(res, 200, {
+          defaultSingleCutCents: defaultCouncilCutCents,
+          defaultBundleCutCents: defaultBundleCouncilCutCents,
+          councils: listActiveCouncils(db).map((c) => ({
+            slug: c.slug,
+            name: c.name,
+            shortName: c.shortName,
+            region: c.region,
+            storefrontPath: `/c/${c.slug}`,
+          })),
         });
       }
 
@@ -159,10 +225,13 @@ export function createLearnHereServer(overrides = {}) {
             .all(user.id);
           for (const r of rows) enrolledSet.add(r.course_slug);
         }
+        const refCouncil = resolveCouncilFromRequest(req, "");
         return sendJson(res, 200, {
           currency: currency.toUpperCase(),
           flagshipPriceCents: priceCents,
+          bundlePriceCents,
           checkoutMode: stripeSecretKey ? "stripe" : devMode ? "local_test" : "unconfigured",
+          referredCouncil: refCouncil ? { slug: refCouncil.slug, name: refCouncil.name } : null,
           courses: catalog.courses.map((c) => ({
             slug: c.slug,
             title: c.title,
@@ -254,7 +323,8 @@ export function createLearnHereServer(overrides = {}) {
       // Auth: Current session
       if (pathname === "/api/auth/me" && method === "GET") {
         const user = getSessionUser(db, req);
-        return sendJson(res, 200, { user });
+        const councils = user ? getUserCouncils(db, user.id) : [];
+        return sendJson(res, 200, { user, councils });
       }
 
       // Auth: Password reset request
@@ -270,8 +340,7 @@ export function createLearnHereServer(overrides = {}) {
         }
         return sendJson(res, 200, {
           ok: true,
-          message:
-            "If an account exists for that email, a password reset link has been prepared.",
+          message: "If an account exists for that email, a password reset link has been prepared.",
           ...(devResetToken ? { devResetToken } : {}),
         });
       }
@@ -292,7 +361,7 @@ export function createLearnHereServer(overrides = {}) {
         return sendJson(res, 200, { ok: true, message: "Password updated. You can sign in now." });
       }
 
-      // Checkout: Create session
+      // Checkout: Single Course
       if (pathname === "/api/checkout/create-session" && method === "POST") {
         const user = getSessionUser(db, req);
         if (!user) {
@@ -318,6 +387,8 @@ export function createLearnHereServer(overrides = {}) {
           });
         }
 
+        const council = resolveCouncilFromRequest(req, body.councilSlug);
+        const councilSlug = council ? council.slug : null;
         const baseUrl = getBaseUrl(req);
         const now = new Date().toISOString();
 
@@ -326,27 +397,107 @@ export function createLearnHereServer(overrides = {}) {
             stripeSecretKey,
             baseUrl,
             user,
+            orderType: "single",
             course,
+            amountCents: course.priceCents,
             currency,
+            councilSlug: councilSlug || "",
           });
           db.prepare(
             `INSERT INTO checkout_sessions
-              (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at)
-             VALUES (?, ?, ?, ?, ?, 'stripe', 'pending', ?)`
-          ).run(session.sessionId, user.id, course.slug, course.priceCents, currency.toUpperCase(), now);
-          return sendJson(res, 200, { mode: "stripe", sessionId: session.sessionId, url: session.url });
+              (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at, order_type, council_slug)
+             VALUES (?, ?, ?, ?, ?, 'stripe', 'pending', ?, 'single', ?)`
+          ).run(session.sessionId, user.id, course.slug, course.priceCents, currency.toUpperCase(), now, councilSlug);
+          return sendJson(res, 200, {
+            mode: "stripe",
+            sessionId: session.sessionId,
+            councilSlug,
+            url: session.url,
+          });
         }
 
         if (devMode) {
           const sessionId = `cs_test_local_${crypto.randomBytes(8).toString("hex")}`;
           db.prepare(
             `INSERT INTO checkout_sessions
-              (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at)
-             VALUES (?, ?, ?, ?, ?, 'local_test', 'pending', ?)`
-          ).run(sessionId, user.id, course.slug, course.priceCents, currency.toUpperCase(), now);
+              (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at, order_type, council_slug)
+             VALUES (?, ?, ?, ?, ?, 'local_test', 'pending', ?, 'single', ?)`
+          ).run(sessionId, user.id, course.slug, course.priceCents, currency.toUpperCase(), now, councilSlug);
           return sendJson(res, 200, {
             mode: "local_test",
             sessionId,
+            councilSlug,
+            url: `/checkout/test/?session=${encodeURIComponent(sessionId)}`,
+          });
+        }
+
+        return sendJson(res, 503, {
+          error: "Online checkout is not configured yet. Please contact help@learnhere.ca.",
+        });
+      }
+
+      // Checkout: 3-Course Bundle (CA$499 CAD)
+      if (pathname === "/api/checkout/create-bundle-session" && method === "POST") {
+        const user = getSessionUser(db, req);
+        if (!user) {
+          return sendJson(res, 401, { error: "Sign in or create an account before enrolling." });
+        }
+        const raw = await readRawBody(req);
+        const body = JSON.parse(raw || "{}");
+        const uniqueSlugs = Array.from(
+          new Set((Array.isArray(body.courseSlugs) ? body.courseSlugs : []).map((s) => String(s).trim()))
+        );
+        if (uniqueSlugs.length !== 3) {
+          return sendJson(res, 400, { error: "Select exactly 3 distinct flagship courses for the bundle." });
+        }
+        const courses = uniqueSlugs.map((s) => catalog.bySlug.get(s)).filter((c) => c && c.isFlagship);
+        if (courses.length !== 3) {
+          return sendJson(res, 400, { error: "Every course in a 3-course bundle must be a flagship course." });
+        }
+
+        const council = resolveCouncilFromRequest(req, body.councilSlug);
+        const councilSlug = council ? council.slug : null;
+        const baseUrl = getBaseUrl(req);
+        const now = new Date().toISOString();
+        const bundleJson = JSON.stringify(uniqueSlugs);
+
+        if (stripeSecretKey) {
+          const session = await createStripeCheckoutSession({
+            stripeSecretKey,
+            baseUrl,
+            user,
+            orderType: "bundle",
+            bundleCourses: courses,
+            amountCents: bundlePriceCents,
+            currency,
+            councilSlug: councilSlug || "",
+          });
+          db.prepare(
+            `INSERT INTO checkout_sessions
+              (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at, order_type, bundle_courses_json, council_slug)
+             VALUES (?, ?, 'bundle-3', ?, ?, 'stripe', 'pending', ?, 'bundle', ?, ?)`
+          ).run(session.sessionId, user.id, bundlePriceCents, currency.toUpperCase(), now, bundleJson, councilSlug);
+          return sendJson(res, 200, {
+            mode: "stripe",
+            orderType: "bundle",
+            sessionId: session.sessionId,
+            councilSlug,
+            url: session.url,
+          });
+        }
+
+        if (devMode) {
+          const sessionId = `cs_test_bundle_${crypto.randomBytes(8).toString("hex")}`;
+          db.prepare(
+            `INSERT INTO checkout_sessions
+              (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at, order_type, bundle_courses_json, council_slug)
+             VALUES (?, ?, 'bundle-3', ?, ?, 'local_test', 'pending', ?, 'bundle', ?, ?)`
+          ).run(sessionId, user.id, bundlePriceCents, currency.toUpperCase(), now, bundleJson, councilSlug);
+          return sendJson(res, 200, {
+            mode: "local_test",
+            orderType: "bundle",
+            sessionId,
+            councilSlug,
             url: `/checkout/test/?session=${encodeURIComponent(sessionId)}`,
           });
         }
@@ -364,21 +515,35 @@ export function createLearnHereServer(overrides = {}) {
         const sessionId = String(urlObj.searchParams.get("session") || "").trim();
         const row = db
           .prepare(
-            "SELECT session_id, user_id, course_slug, amount_cents, currency, status FROM checkout_sessions WHERE session_id = ? AND mode = 'local_test'"
+            `SELECT session_id, user_id, course_slug, amount_cents, currency, status, order_type, bundle_courses_json, council_slug
+             FROM checkout_sessions WHERE session_id = ? AND mode = 'local_test'`
           )
           .get(sessionId);
         if (!row || row.user_id !== user.id) {
           return sendJson(res, 404, { error: "Test checkout session not found." });
         }
-        const course = catalog.bySlug.get(row.course_slug);
+        let title = row.course_slug;
+        let bundleTitles = [];
+        if (row.order_type === "bundle" && row.bundle_courses_json) {
+          const slugs = JSON.parse(row.bundle_courses_json);
+          bundleTitles = slugs.map((s) => (catalog.bySlug.get(s) ? catalog.bySlug.get(s).title : s));
+          title = `3-Course Job-Ready Bundle (${bundleTitles.join(", ")})`;
+        } else {
+          const c = catalog.bySlug.get(row.course_slug);
+          if (c) title = c.title;
+        }
+        const council = row.council_slug ? getCouncilBySlug(db, row.council_slug) : null;
         return sendJson(res, 200, {
           sessionId: row.session_id,
+          orderType: row.order_type || "single",
           courseSlug: row.course_slug,
-          courseTitle: course ? course.title : row.course_slug,
+          courseTitle: title,
+          bundleTitles,
           amountCents: row.amount_cents,
           currency: row.currency,
           status: row.status,
           learnerEmail: user.email,
+          councilName: council ? council.name : null,
         });
       }
 
@@ -392,31 +557,58 @@ export function createLearnHereServer(overrides = {}) {
         const sessionId = String(body.sessionId || "").trim();
         const row = db
           .prepare(
-            "SELECT session_id, user_id, course_slug, amount_cents, currency, status FROM checkout_sessions WHERE session_id = ? AND mode = 'local_test'"
+            `SELECT session_id, user_id, course_slug, amount_cents, currency, status, order_type, bundle_courses_json, council_slug
+             FROM checkout_sessions WHERE session_id = ? AND mode = 'local_test'`
           )
           .get(sessionId);
         if (!row || row.user_id !== user.id) {
           return sendJson(res, 404, { error: "Test checkout session not found." });
         }
-        const course = catalog.bySlug.get(row.course_slug);
+
+        const orderType = row.order_type || "single";
+        const council = row.council_slug ? getCouncilBySlug(db, row.council_slug) : null;
+        const cutCents = effectiveCouncilCut(
+          council,
+          orderType,
+          defaultCouncilCutCents,
+          defaultBundleCouncilCutCents
+        );
+
+        let courseTitle = row.course_slug;
+        let courseSlugs = [row.course_slug];
+        if (orderType === "bundle" && row.bundle_courses_json) {
+          courseSlugs = JSON.parse(row.bundle_courses_json);
+          const titles = courseSlugs.map((s) => (catalog.bySlug.get(s) ? catalog.bySlug.get(s).shortTitle : s));
+          courseTitle = `3-Course Bundle: ${titles.join(", ")}`;
+        } else {
+          const c = catalog.bySlug.get(row.course_slug);
+          if (c) courseTitle = c.title;
+        }
+
         const result = recordPaidOrderAndEnrollment(db, {
           userId: user.id,
+          orderType,
           courseSlug: row.course_slug,
-          courseTitle: course ? course.title : row.course_slug,
+          courseTitle,
+          courseSlugs,
           amountCents: row.amount_cents,
           currency: row.currency,
           stripeSessionId: row.session_id,
           paymentMode: "local_test",
+          councilSlug: council ? council.slug : null,
+          councilCutCents: cutCents,
         });
         return sendJson(res, 200, {
           ok: true,
           receiptNumber: result.receiptNumber,
-          courseSlug: row.course_slug,
-          redirectUrl: `/my-courses/?checkout=success&course=${encodeURIComponent(row.course_slug)}`,
+          enrolledCourses: result.enrolledCourses,
+          councilSlug: council ? council.slug : null,
+          councilCutCents: cutCents,
+          redirectUrl: `/my-courses/?checkout=success`,
         });
       }
 
-      // Stripe Webhook (verified HMAC-SHA256)
+      // Stripe Webhook (verified HMAC-SHA256) — handles single & 3-course bundle + council attribution
       if (pathname === "/api/webhooks/stripe" && method === "POST") {
         const raw = await readRawBody(req);
         const sig = req.headers["stripe-signature"];
@@ -428,22 +620,125 @@ export function createLearnHereServer(overrides = {}) {
           const obj = event.data && event.data.object;
           if (obj && obj.payment_status === "paid" && obj.metadata) {
             const userId = Number(obj.metadata.user_id);
-            const courseSlug = String(obj.metadata.course_slug || "");
-            const course = catalog.bySlug.get(courseSlug);
-            if (userId && course) {
-              recordPaidOrderAndEnrollment(db, {
-                userId,
-                courseSlug: course.slug,
-                courseTitle: course.title,
-                amountCents: Number(obj.amount_total ?? course.priceCents),
-                currency: String(obj.currency || currency).toUpperCase(),
-                stripeSessionId: String(obj.id),
-                paymentMode: "stripe",
-              });
+            const orderType = obj.metadata.order_type === "bundle" ? "bundle" : "single";
+            const council = obj.metadata.council_slug
+              ? getCouncilBySlug(db, obj.metadata.council_slug)
+              : null;
+            const cutCents = effectiveCouncilCut(
+              council,
+              orderType,
+              defaultCouncilCutCents,
+              defaultBundleCouncilCutCents
+            );
+
+            if (orderType === "bundle") {
+              const slugs = String(obj.metadata.course_slugs || "")
+                .split(",")
+                .map((s) => s.trim())
+                .filter((s) => catalog.bySlug.has(s));
+              if (userId && slugs.length) {
+                const titles = slugs.map((s) => catalog.bySlug.get(s).shortTitle);
+                recordPaidOrderAndEnrollment(db, {
+                  userId,
+                  orderType: "bundle",
+                  courseSlug: "bundle-3",
+                  courseTitle: `3-Course Bundle: ${titles.join(", ")}`,
+                  courseSlugs: slugs,
+                  amountCents: Number(obj.amount_total ?? bundlePriceCents),
+                  currency: String(obj.currency || currency).toUpperCase(),
+                  stripeSessionId: String(obj.id),
+                  paymentMode: "stripe",
+                  councilSlug: council ? council.slug : null,
+                  councilCutCents: cutCents,
+                });
+              }
+            } else {
+              const courseSlug = String(obj.metadata.course_slug || "");
+              const course = catalog.bySlug.get(courseSlug);
+              if (userId && course) {
+                recordPaidOrderAndEnrollment(db, {
+                  userId,
+                  orderType: "single",
+                  courseSlug: course.slug,
+                  courseTitle: course.title,
+                  courseSlugs: [course.slug],
+                  amountCents: Number(obj.amount_total ?? course.priceCents),
+                  currency: String(obj.currency || currency).toUpperCase(),
+                  stripeSessionId: String(obj.id),
+                  paymentMode: "stripe",
+                  councilSlug: council ? council.slug : null,
+                  councilCutCents: cutCents,
+                });
+              }
             }
           }
         }
         return sendJson(res, 200, { received: true });
+      }
+
+      // --- COUNCIL PARTNER PORTAL APIS (authenticated read-only) ---
+      if (pathname === "/api/council/my" && method === "GET") {
+        const user = getSessionUser(db, req);
+        if (!user) return sendJson(res, 401, { error: "Sign in required." });
+        return sendJson(res, 200, {
+          user: { id: user.id, email: user.email, fullName: user.fullName },
+          councils: getUserCouncils(db, user.id),
+          devMode,
+        });
+      }
+
+      if (pathname === "/api/council/dev-grant" && method === "POST") {
+        if (!devMode) return sendJson(res, 404, { error: "Not available." });
+        const user = getSessionUser(db, req);
+        if (!user) return sendJson(res, 401, { error: "Sign in required." });
+        const raw = await readRawBody(req);
+        const body = JSON.parse(raw || "{}");
+        const council = getCouncilBySlug(db, body.councilSlug);
+        if (!council) return sendJson(res, 404, { error: "Council not found." });
+        grantCouncilAdmin(db, user.id, council.slug, "readonly");
+        return sendJson(res, 200, { ok: true, councilSlug: council.slug, role: "readonly" });
+      }
+
+      const councilDashMatch = pathname.match(/^\/api\/council\/([a-z0-9-]+)\/dashboard$/);
+      if (councilDashMatch && method === "GET") {
+        const user = getSessionUser(db, req);
+        if (!user) return sendJson(res, 401, { error: "Sign in required." });
+        const council = getCouncilBySlug(db, councilDashMatch[1]);
+        if (!council) return sendJson(res, 404, { error: "Council not found." });
+        if (!isCouncilAdmin(db, user.id, council.slug)) {
+          return sendJson(res, 403, { error: "Your account does not have partner access to this council." });
+        }
+        const dashboard = getCouncilDashboard(
+          db,
+          council,
+          defaultCouncilCutCents,
+          defaultBundleCouncilCutCents
+        );
+        return sendJson(res, 200, dashboard);
+      }
+
+      const councilCsvMatch = pathname.match(/^\/api\/council\/([a-z0-9-]+)\/ledger\.csv$/);
+      if (councilCsvMatch && method === "GET") {
+        const user = getSessionUser(db, req);
+        if (!user) return sendJson(res, 401, { error: "Sign in required." });
+        const council = getCouncilBySlug(db, councilCsvMatch[1]);
+        if (!council) return sendJson(res, 404, { error: "Council not found." });
+        if (!isCouncilAdmin(db, user.id, council.slug)) {
+          return sendJson(res, 403, { error: "Your account does not have partner access to this council." });
+        }
+        const dashboard = getCouncilDashboard(
+          db,
+          council,
+          defaultCouncilCutCents,
+          defaultBundleCouncilCutCents
+        );
+        const csv = renderCouncilLedgerCsv(dashboard);
+        res.writeHead(200, {
+          "Content-Type": "text/csv; charset=utf-8",
+          "Content-Disposition": `attachment; filename="learnhere-${council.slug}-ledger.csv"`,
+          "Cache-Control": "no-store",
+        });
+        return res.end(csv);
       }
 
       // My Courses portal data
@@ -453,7 +748,7 @@ export function createLearnHereServer(overrides = {}) {
 
         const enrollments = db
           .prepare(
-            `SELECT e.course_slug, e.enrolled_at, o.receipt_number, o.amount_cents, o.currency, o.payment_mode
+            `SELECT e.course_slug, e.enrolled_at, e.council_slug, o.receipt_number, o.amount_cents, o.currency, o.payment_mode
              FROM enrollments e LEFT JOIN orders o ON e.order_id = o.id
              WHERE e.user_id = ? ORDER BY e.enrolled_at DESC`
           )
@@ -494,6 +789,7 @@ export function createLearnHereServer(overrides = {}) {
             lessonCount: course ? course.lessonCount : 0,
             completedLessons: doneLessons,
             enrolledAt: e.enrolled_at,
+            councilSlug: e.council_slug || null,
             receiptNumber: e.receipt_number || null,
             amountCents: e.amount_cents ?? null,
             currency: e.currency || "CAD",
@@ -515,7 +811,7 @@ export function createLearnHereServer(overrides = {}) {
 
         const orders = db
           .prepare(
-            "SELECT receipt_number, course_slug, course_title, amount_cents, currency, payment_mode, status, created_at FROM orders WHERE user_id = ? ORDER BY created_at DESC"
+            "SELECT receipt_number, order_type, course_slug, course_title, amount_cents, currency, payment_mode, council_slug, status, created_at FROM orders WHERE user_id = ? ORDER BY created_at DESC"
           )
           .all(user.id);
 
@@ -659,6 +955,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToP
   const host = process.env.HOST || "127.0.0.1";
   const { server } = createLearnHereServer();
   server.listen(port, host, () => {
-    console.log(`LearnHere Phase 1 server listening on http://${host}:${port}`);
+    console.log(`LearnHere Phase 2 server listening on http://${host}:${port}`);
   });
 }

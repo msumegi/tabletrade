@@ -1,0 +1,21 @@
+services:
+  learnhere:
+    build: .
+    container_name: learnhere-app
+    restart: unless-stopped
+    env_file:
+      - ./learnhere-server/.env
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "4173"
+      LEARNHERE_DB_PATH: "/data/learnhere.sqlite"
+      LEARNHERE_PRIVATE_DIR: "/private"
+      LEARNHERE_DEV_MODE: "0"
+    ports:
+      - "127.0.0.1:4173:4173"
+    volumes:
+      - learnhere_data:/data
+      - ${LEARNHERE_PRIVATE_HOST_DIR:-/opt/learnhere-private}:/private:ro
+
+volumes:
+  learnhere_data:
