@@ -176,10 +176,10 @@ export function getCouncilDashboard(db, council, catalog, defaultSingleCutCents,
   const orders = db
     .prepare(
       `SELECT o.id, o.receipt_number, o.order_type, o.course_slug, o.course_title, o.amount_cents,
-              o.currency, o.council_cut_cents, o.amount_refunded_cents, o.status, o.created_at, o.refunded_at, u.full_name AS learner_name
+              o.currency, o.council_cut_cents, o.initial_council_cut_cents, o.amount_refunded_cents, o.status, o.created_at, o.refunded_at, u.full_name AS learner_name
        FROM orders o
        JOIN users u ON u.id = o.user_id
-       WHERE o.council_slug = ? AND o.status IN ('paid', 'partially_refunded', 'refunded')
+       WHERE o.council_slug = ? AND o.status IN ('paid', 'partially_refunded', 'refunded') AND NOT (o.status = 'refunded' AND o.initial_council_cut_cents = 0)
        ORDER BY o.created_at DESC`
     )
     .all(council.slug);

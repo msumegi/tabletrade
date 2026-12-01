@@ -1007,12 +1007,16 @@ export function createLearnHereServer(overrides = {}) {
           sendJson(res, 404, { error: "Test checkout session not found." });
           return;
         }
-        if (row.status === "superseded") {
-          sendJson(res, 409, { error: "This checkout session was superseded by a newer one." });
+        if (row.status === "superseded" || row.status === "expired") {
+          sendJson(res, 409, { error: "This checkout session has expired or was superseded by a newer one." });
           return;
         }
         const orderType = row.order_type === "bundle" ? "bundle" : "single";
         const slugs = orderType === "bundle" ? JSON.parse(row.bundle_courses_json || "[]") : [row.course_slug];
+        if (row.status !== "completed" && slugs.some((s) => isUserEnrolled(user.id, s))) {
+          sendJson(res, 409, { error: "You are already enrolled in one or more of these courses." });
+          return;
+        }
         const courseTitle =
           orderType === "bundle"
             ? `3-Course Bundle: ${slugs.map((s) => (catalog.bySlug.get(s) ? catalog.bySlug.get(s).title : s)).join(", ")}`
