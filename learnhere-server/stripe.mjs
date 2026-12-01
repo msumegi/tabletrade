@@ -157,8 +157,8 @@ export function recordPaidOrderAndEnrollment(
     .prepare(
       `INSERT INTO orders
         (receipt_number, user_id, course_slug, course_title, amount_cents, currency, stripe_session_id,
-         stripe_payment_intent, payment_mode, status, created_at, order_type, bundle_courses_json, council_slug, council_cut_cents)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'paid', ?, ?, ?, ?, ?)`
+         stripe_payment_intent, payment_mode, status, created_at, order_type, bundle_courses_json, council_slug, council_cut_cents, initial_council_cut_cents, amount_refunded_cents)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'paid', ?, ?, ?, ?, ?, ?, 0)`
     )
     .run(
       receiptNumber,
@@ -174,6 +174,7 @@ export function recordPaidOrderAndEnrollment(
       orderType,
       bundleJson,
       councilSlug || null,
+      councilSlug ? councilCutCents : 0,
       councilSlug ? councilCutCents : 0
     );
 
@@ -210,24 +211,30 @@ export function recordOrderRefund(db, paymentIntentId, refundInfo = {}) {
 
   const nowIso = new Date().toISOString();
 
+  const initialCut =
+    order.initial_council_cut_cents != null
+      ? Number(order.initial_council_cut_cents)
+      : Number(order.council_cut_cents || 0);
+
   if (!isFullRefund && amountCents > 0) {
     const ratioRemaining = Math.max(0, (amountCents - amountRefunded) / amountCents);
-    const newCut = Math.round(Number(order.council_cut_cents || 0) * ratioRemaining);
+    const newCut = Math.round(initialCut * ratioRemaining);
     db.prepare(
-      "UPDATE orders SET status = 'partially_refunded', council_cut_cents = ?, refunded_at = ? WHERE id = ?"
-    ).run(newCut, nowIso, order.id);
+      "UPDATE orders SET status = 'partially_refunded', council_cut_cents = ?, amount_refunded_cents = ?, refunded_at = ? WHERE id = ?"
+    ).run(newCut, amountRefunded, nowIso, order.id);
     return {
       updated: true,
       partial: true,
       orderId: order.id,
       newCouncilCutCents: newCut,
+      amountRefundedCents: amountRefunded,
       coursesRevoked: 0,
     };
   }
 
   db.prepare(
-    "UPDATE orders SET status = 'refunded', council_cut_cents = 0, refunded_at = ? WHERE id = ?"
-  ).run(nowIso, order.id);
+    "UPDATE orders SET status = 'refunded', council_cut_cents = 0, amount_refunded_cents = ?, refunded_at = ? WHERE id = ?"
+  ).run(amountCents || amountRefunded, nowIso, order.id);
 
   let slugs = [];
   if (order.order_type === "bundle" && order.bundle_courses_json) {
@@ -270,4 +277,79 @@ export function recordOrderRefund(db, paymentIntentId, refundInfo = {}) {
     orderId: order.id,
     coursesRevoked: revokedCount,
   };
+}
+
+export async function expireStripeCheckoutSession(stripeSecretKey, sessionId) {
+  if (!stripeSecretKey || !sessionId || !String(sessionId).startsWith("cs_")) {
+    return { skipped: true };
+  }
+  try {
+    const res = await fetch(`https://api.stripe.com/v1/checkout/sessions/${encodeURIComponent(sessionId)}/expire`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${stripeSecretKey}` },
+    });
+    return { ok: res.ok, status: res.status };
+  } catch (err) {
+    return { ok: false, error: err && err.message ? err.message : String(err) };
+  }
+}
+
+export async function createStripeRefund(stripeSecretKey, paymentIntentId, reason = "duplicate") {
+  if (!stripeSecretKey || !paymentIntentId || !String(paymentIntentId).startsWith("pi_")) {
+    return { skipped: true };
+  }
+  try {
+    const body = new URLSearchParams();
+    body.set("payment_intent", String(paymentIntentId));
+    if (reason) body.set("reason", reason);
+    const res = await fetch("https://api.stripe.com/v1/refunds", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${stripeSecretKey}`,
+        "Content-Type": "application/x-www-form-urlencoded",
+      },
+      body: body.toString(),
+    });
+    const data = await res.json().catch(() => null);
+    return { ok: res.ok, status: res.status, refundId: data && data.id ? data.id : null };
+  } catch (err) {
+    return { ok: false, error: err && err.message ? err.message : String(err) };
+  }
+}
+
+export function recordDuplicateOrderNeedsRefund(
+  db,
+  { userId, orderType = "single", courseSlug, courseTitle, courseSlugs = null, amountCents, currency = "CAD", stripeSessionId, stripePaymentIntent = null, councilSlug = null }
+) {
+  const existing = db
+    .prepare("SELECT id, receipt_number FROM orders WHERE stripe_session_id = ?")
+    .get(stripeSessionId);
+  if (existing) {
+    return { orderId: existing.id, receiptNumber: existing.receipt_number, alreadyRecorded: true };
+  }
+  const now = new Date().toISOString();
+  const receiptNumber = generateReceiptNumber();
+  const bundleJson = orderType === "bundle" && Array.isArray(courseSlugs) ? JSON.stringify(courseSlugs) : null;
+  const info = db
+    .prepare(
+      `INSERT INTO orders
+        (receipt_number, user_id, course_slug, course_title, amount_cents, currency, stripe_session_id,
+         stripe_payment_intent, payment_mode, status, created_at, order_type, bundle_courses_json, council_slug, council_cut_cents, initial_council_cut_cents, amount_refunded_cents)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'stripe', 'duplicate_needs_refund', ?, ?, ?, ?, 0, 0, 0)`
+    )
+    .run(
+      receiptNumber,
+      userId,
+      orderType === "bundle" ? "bundle-3" : courseSlug,
+      courseTitle,
+      amountCents,
+      currency.toUpperCase(),
+      stripeSessionId,
+      stripePaymentIntent || null,
+      now,
+      orderType,
+      bundleJson,
+      councilSlug || null
+    );
+  return { orderId: Number(info.lastInsertRowid), receiptNumber, alreadyRecorded: false };
 }

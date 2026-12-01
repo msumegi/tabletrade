@@ -253,6 +253,10 @@ try {
     assert.strictEqual(p.status, 200);
   }
 
+  const progCheck = await api("GET", "/api/me/progress?course=word-basics-canada");
+  assert.strictEqual(progCheck.status, 200);
+  assert.strictEqual(progCheck.json.completedLessons.length, wordCourse.lessonCount, "GET /api/me/progress must return all completed lessons");
+
   // 9. B1: Server-side exam draw, NO partial-submit bypass, NO per-question oracle, attempt limit = 2
   const exam1 = await api("GET", "/api/courses/word-basics-canada/exam");
   assert.strictEqual(exam1.status, 200);
@@ -277,13 +281,13 @@ try {
   assert.strictEqual(partialFail.json.attemptsRemaining, 1);
   assert.ok(!("details" in partialFail.json), "B1: Must NOT leak per-question right/wrong oracle");
 
-  // NB1: Verify per-session choice shuffling (correct answer is NOT always choice A)
+  // NB1: Verify per-session choice shuffling on Word & Excel banks (Always-A must NOT reach 21/30 pass mark)
   let correctAtA = 0;
   for (const q of exam1.json.questions) {
     const trueAns = wordBank.find((b) => b.id === q.id).correctAnswer;
     if (q.choices[0] && q.choices[0].text === trueAns) correctAtA++;
   }
-  assert.ok(correctAtA < 21, `NB1: Shuffled choices must not put >=21/30 answers at position A (got ${correctAtA}/30)`);
+  assert.ok(correctAtA < 21, `NB1: Word shuffled choices must not put >=21/30 answers at position A (got ${correctAtA}/30)`);
 
   // Attempt 2: Full correct answers submitted by shuffled letter ID (A/B/C/D) -> PASS & issue certificate
   const exam2 = await api("GET", "/api/courses/word-basics-canada/exam");
@@ -491,7 +495,74 @@ try {
     "stripe-signature": signStripe(dupPayload),
   });
   assert.strictEqual(whDup.status, 200);
-  assert.strictEqual(whDup.json.duplicateAlreadyEnrolled, true, "NM4: Already-enrolled duplicate checkout must be flagged and not double-credited");
+  assert.strictEqual(whDup.json.duplicateNeedsRefund, true, "NM4: Already-enrolled duplicate checkout must record duplicate_needs_refund");
+  const dupOrderRow = db.prepare("SELECT status, council_cut_cents FROM orders WHERE stripe_session_id = ?").get("cs_test_stale_duplicate_999");
+  assert.strictEqual(dupOrderRow.status, "duplicate_needs_refund", "NM4: Explicit duplicate_needs_refund order row must exist");
+  assert.strictEqual(dupOrderRow.council_cut_cents, 0, "NM4: Duplicate order must have 0 council cut");
+
+  // NM4: Starting a 3-course bundle when learner already owns ANY course must return 409
+  const bundleOverlap = await api("POST", "/api/checkout/create-bundle-session", {
+    courseSlugs: ["word-basics-canada", "everyday-computers-smartphones", "excel-basics-canada"],
+  });
+  assert.strictEqual(bundleOverlap.status, 409, "NM4: Bundle checkout with already-owned course must return 409");
+  assert.ok(bundleOverlap.json.alreadyOwned.includes("word-basics-canada"));
+
+  // NM4: Stale partial-overlap bundle webhook (owns word-basics-canada, not everyday-computers) must also record duplicate_needs_refund with 0 council cut
+  db.prepare(
+    "INSERT INTO checkout_sessions (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at, order_type, bundle_courses_json) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
+  ).run(
+    "cs_test_partial_overlap_bundle",
+    userId,
+    "bundle-3",
+    49900,
+    "CAD",
+    "stripe",
+    "pending",
+    new Date().toISOString(),
+    "bundle",
+    JSON.stringify(["word-basics-canada", "everyday-computers-smartphones", "job-search-canada"])
+  );
+  const partialOverlapPayload = JSON.stringify({
+    id: "evt_partial_overlap_bundle",
+    type: "checkout.session.completed",
+    data: {
+      object: {
+        id: "cs_test_partial_overlap_bundle",
+        payment_intent: "pi_overlap_bundle_1",
+        payment_status: "paid",
+        amount_total: 49900,
+        currency: "cad",
+        metadata: {
+          user_id: String(userId),
+          order_type: "bundle",
+          course_slugs: "word-basics-canada,everyday-computers-smartphones,job-search-canada",
+          council_slug: "sample-calp",
+        },
+      },
+    },
+  });
+  const whOverlap = await api("POST", "/api/webhooks/stripe", partialOverlapPayload, {
+    "Content-Type": "application/json",
+    "stripe-signature": signStripe(partialOverlapPayload),
+  });
+  assert.strictEqual(whOverlap.status, 200);
+  assert.strictEqual(whOverlap.json.duplicateNeedsRefund, true, "NM4: Partial-overlap bundle webhook must record duplicate_needs_refund");
+
+  // NB1: Always-A regression test on Excel bank too (learner owns excel-basics-canada from bundle)
+  const excelCourse = catalog.bySlug.get("excel-basics-canada");
+  for (let i = 1; i <= excelCourse.lessonCount; i++) {
+    const v = await api("GET", `/courses/excel-basics-canada/lesson-${i}/`);
+    assert.strictEqual(v.status, 200);
+    const pr = await api("POST", "/api/me/progress", { courseSlug: "excel-basics-canada", lessonNumber: i, completed: true });
+    assert.strictEqual(pr.status, 200);
+  }
+  const exExam = await api("GET", "/api/courses/excel-basics-canada/exam");
+  assert.strictEqual(exExam.status, 200);
+  const excelAlwaysA = {};
+  for (const q of exExam.json.questions) excelAlwaysA[q.id] = "A";
+  const exSub = await api("POST", "/api/courses/excel-basics-canada/exam/submit", { answers: excelAlwaysA });
+  assert.strictEqual(exSub.status, 200);
+  assert.strictEqual(exSub.json.passed, false, `NB1: Excel Always-A must FAIL (got ${exSub.json.score}/30)`);
 
   // NB2: Council Partner Portal (/api/council/my AND /api/council/me) + dashboard before refund
   grantCouncilAdmin(db, userId, "sample-calp", "readonly");
@@ -503,14 +574,23 @@ try {
 
   const dashBefore = await api("GET", "/api/council/sample-calp/dashboard");
   assert.strictEqual(dashBefore.status, 200);
-  assert.strictEqual(dashBefore.json.summary.attributedOrders, 2, "NM4: Duplicate checkout must not inflate order count");
-  assert.strictEqual(dashBefore.json.summary.totalPayoutCents, 35000, "NM4: Duplicate checkout must not double-credit council");
+  assert.strictEqual(dashBefore.json.summary.attributedOrders, 2, "NM4: Duplicate/overlap checkouts must not inflate order count");
+  assert.strictEqual(dashBefore.json.summary.totalPayoutCents, 35000, "NM4: Duplicate/overlap checkouts must not double-credit council");
   assert.ok(
     dashBefore.json.enrollments.some((e) => e.courseTitle === "Microsoft Word Basics (Canada)"),
     "Minor 3: Council dashboard must include human courseTitle"
   );
 
-  // Minor (Partial refund): 50% partial refund scales council cut proportionally ($250 -> $125) and keeps enrollment active
+  // Minor (Canadian local month grouping): Nov 30 evening MST (2026-12-01T02:00:00Z) must group into 2026-11
+  db.prepare("UPDATE orders SET created_at = '2026-12-01T02:00:00.000Z' WHERE stripe_payment_intent = 'pi_bundle_refund_test_1'").run();
+  const dashTz = await api("GET", "/api/council/sample-calp/dashboard");
+  assert.ok(
+    dashTz.json.monthlyLedger.some((m) => m.month === "2026-11"),
+    `Council ledger must group 2026-12-01T02:00:00Z into 2026-11 (Alberta/Sask local), got ${JSON.stringify(dashTz.json.monthlyLedger)}`
+  );
+
+  // Minor (Cumulative partial refunds):
+  // Partial 1: 50% (24950 of 49900) -> $250 cut becomes $125 (+ $100 Word = $225)
   const partialRefundPayload = JSON.stringify({
     id: "evt_bundle_partial_refund",
     type: "charge.refunded",
@@ -523,7 +603,21 @@ try {
   assert.strictEqual(whPartial.status, 200);
   assert.strictEqual(whPartial.json.partial, true);
   const dashPartial = await api("GET", "/api/council/sample-calp/dashboard");
-  assert.strictEqual(dashPartial.json.summary.totalPayoutCents, 22500, "Partial refund must scale $250 cut to $125 (+ $100 Word = $225)");
+  assert.strictEqual(dashPartial.json.summary.totalPayoutCents, 22500, "Partial refund 1 (50%) must scale $250 cut to $125 (+ $100 Word = $225)");
+
+  // Partial 2: 75% cumulative (37425 of 49900) -> $250 initial cut becomes $62.50 (+ $100 Word = $162.50), NOT compounded to $31.25!
+  const partialRefundPayload2 = JSON.stringify({
+    id: "evt_bundle_partial_refund_2",
+    type: "charge.refunded",
+    data: { object: { payment_intent: "pi_bundle_refund_test_1", amount_refunded: 37425, refunded: false } },
+  });
+  const whPartial2 = await api("POST", "/api/webhooks/stripe", partialRefundPayload2, {
+    "Content-Type": "application/json",
+    "stripe-signature": signStripe(partialRefundPayload2),
+  });
+  assert.strictEqual(whPartial2.status, 200);
+  const dashPartial2 = await api("GET", "/api/council/sample-calp/dashboard");
+  assert.strictEqual(dashPartial2.json.summary.totalPayoutCents, 16250, "Cumulative partial refund 2 (75%) must scale initial $250 to $62.50 (+ $100 Word = $162.50)");
   const excelStillActive = await api("GET", "/courses/excel-basics-canada/projects/");
   assert.strictEqual(excelStillActive.status, 200, "Partial refund must keep enrollment active");
 

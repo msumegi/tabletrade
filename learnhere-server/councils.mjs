@@ -176,7 +176,7 @@ export function getCouncilDashboard(db, council, catalog, defaultSingleCutCents,
   const orders = db
     .prepare(
       `SELECT o.id, o.receipt_number, o.order_type, o.course_slug, o.course_title, o.amount_cents,
-              o.currency, o.council_cut_cents, o.status, o.created_at, o.refunded_at, u.full_name AS learner_name
+              o.currency, o.council_cut_cents, o.amount_refunded_cents, o.status, o.created_at, o.refunded_at, u.full_name AS learner_name
        FROM orders o
        JOIN users u ON u.id = o.user_id
        WHERE o.council_slug = ? AND o.status IN ('paid', 'partially_refunded', 'refunded')
@@ -204,7 +204,19 @@ export function getCouncilDashboard(db, council, catalog, defaultSingleCutCents,
   const ledgerMap = new Map();
 
   for (const o of orders) {
-    const month = String(o.created_at).slice(0, 7);
+    const month = (() => {
+      try {
+        const parts = new Intl.DateTimeFormat("en-CA", {
+          timeZone: "America/Edmonton",
+          year: "numeric",
+          month: "2-digit",
+        }).formatToParts(new Date(o.created_at));
+        const y = parts.find((x) => x.type === "year")?.value;
+        const mo = parts.find((x) => x.type === "month")?.value;
+        if (y && mo) return `${y}-${mo}`;
+      } catch {}
+      return String(o.created_at).slice(0, 7);
+    })();
     if (!ledgerMap.has(month)) {
       ledgerMap.set(month, {
         month,
@@ -224,12 +236,13 @@ export function getCouncilDashboard(db, council, catalog, defaultSingleCutCents,
       continue;
     }
     paidOrdersCount += 1;
-    grossCents += o.amount_cents;
+    const netCents = Math.max(0, Number(o.amount_cents || 0) - Number(o.amount_refunded_cents || 0));
+    grossCents += netCents;
     totalPayoutCents += o.council_cut_cents;
     m.orderCount += 1;
     if (o.order_type === "bundle") m.bundleOrders += 1;
     else m.singleOrders += 1;
-    m.grossCents += o.amount_cents;
+    m.grossCents += netCents;
     m.payoutCents += o.council_cut_cents;
   }
 

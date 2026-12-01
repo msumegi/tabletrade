@@ -32,6 +32,9 @@ import {
   createStripeCheckoutSession,
   recordPaidOrderAndEnrollment,
   recordOrderRefund,
+  expireStripeCheckoutSession,
+  createStripeRefund,
+  recordDuplicateOrderNeedsRefund,
 } from "./stripe.mjs";
 import {
   seedCouncils,
@@ -264,6 +267,30 @@ export function createLearnHereServer(overrides = {}) {
       .prepare("SELECT id FROM enrollments WHERE user_id = ? AND course_slug = ?")
       .get(userId, courseSlug);
     return Boolean(row);
+  }
+
+  async function expireSupersedingSessions(userId, enrolledSlugs, winningSessionId = "") {
+    const slugSet = new Set(enrolledSlugs || []);
+    const openRows = db
+      .prepare("SELECT session_id, course_slug, order_type, bundle_courses_json FROM checkout_sessions WHERE user_id = ? AND status = 'pending'")
+      .all(userId);
+    for (const row of openRows) {
+      if (winningSessionId && row.session_id === winningSessionId) continue;
+      let overlaps = false;
+      if (row.order_type === "bundle" && row.bundle_courses_json) {
+        try {
+          const arr = JSON.parse(row.bundle_courses_json);
+          if (Array.isArray(arr) && arr.some((s) => slugSet.has(s))) overlaps = true;
+        } catch {}
+      } else if (slugSet.has(row.course_slug)) {
+        overlaps = true;
+      }
+      if (!overlaps) continue;
+      db.prepare("UPDATE checkout_sessions SET status = 'expired' WHERE session_id = ?").run(row.session_id);
+      if (stripeSecretKey) {
+        await expireStripeCheckoutSession(stripeSecretKey, row.session_id);
+      }
+    }
   }
 
   function resolveCouncilForRequest(req, bodyCouncilSlug) {
@@ -707,7 +734,33 @@ export function createLearnHereServer(overrides = {}) {
       }
 
       // Learner lesson progress
-      if (method === "POST" && pathname === "/api/me/progress") {
+      if (method === "GET" && pathname === "/api/me/progress") {
+        const user = getSessionUser(db, req);
+        if (!user) {
+          sendJson(res, 401, { error: "Please sign in first." });
+          return;
+        }
+        const filterCourse = String(urlObj.searchParams.get("course") || "").trim();
+        const rows = filterCourse
+          ? db
+              .prepare("SELECT course_slug, lesson_number FROM lesson_progress WHERE user_id = ? AND course_slug = ? AND completed = 1 ORDER BY lesson_number ASC")
+              .all(user.id, filterCourse)
+          : db
+              .prepare("SELECT course_slug, lesson_number FROM lesson_progress WHERE user_id = ? AND completed = 1 ORDER BY course_slug ASC, lesson_number ASC")
+              .all(user.id);
+        const progress = {};
+        for (const r of rows) {
+          if (!progress[r.course_slug]) progress[r.course_slug] = [];
+          progress[r.course_slug].push(Number(r.lesson_number));
+        }
+        sendJson(res, 200, {
+          progress,
+          completedLessons: filterCourse ? progress[filterCourse] || [] : undefined,
+        });
+        return;
+      }
+
+            if (method === "POST" && pathname === "/api/me/progress") {
         const user = getSessionUser(db, req);
         if (!user) {
           sendJson(res, 401, { error: "Please sign in first." });
@@ -828,6 +881,7 @@ export function createLearnHereServer(overrides = {}) {
           return;
         }
         const courses = [];
+        const ownedCourses = [];
         for (const s of slugs) {
           const c = catalog.bySlug.get(s);
           if (!c || !c.isFlagship) {
@@ -835,12 +889,17 @@ export function createLearnHereServer(overrides = {}) {
             return;
           }
           if (isUserEnrolled(user.id, s)) {
-            sendJson(res, 400, {
-              error: `You are already enrolled in ${c.title}. Please pick 3 courses you do not already own.`,
-            });
-            return;
+            ownedCourses.push(c);
           }
           courses.push(c);
+        }
+        if (ownedCourses.length > 0) {
+          const names = ownedCourses.map((c) => c.title).join(", ");
+          sendJson(res, 409, {
+            error: `You are already enrolled in ${names}. Use single-course checkout for the remaining course(s) instead of a 3-course bundle.`,
+            alreadyOwned: ownedCourses.map((c) => c.slug),
+          });
+          return;
         }
 
         const council = resolveCouncilForRequest(req, body.councilSlug);
@@ -1084,36 +1143,67 @@ export function createLearnHereServer(overrides = {}) {
             }
           }
 
-          // NM4: If learner is ALREADY enrolled in all courses on a stale/duplicate Checkout session,
-          // do NOT double-credit council or insert duplicate enrollments
+          const council = councilSlug ? getCouncilBySlug(db, councilSlug) : null;
+          const courseTitle =
+            orderType === "bundle"
+              ? `3-Course Bundle: ${uniqueSlugs.map((s) => catalog.bySlug.get(s).title).join(", ")}`
+              : catalog.bySlug.get(uniqueSlugs[0]).title;
+          const paymentIntentStr = sess.payment_intent ? String(sess.payment_intent) : null;
+
+          // NM4: If learner is ALREADY enrolled in ANY course on a stale/duplicate Checkout session
+          // (including partial bundle overlap), record an explicit duplicate_needs_refund order row
+          // with council_cut_cents = 0, attempt an automatic Stripe refund when live key is configured,
+          // and NEVER silently swallow a charged card or double-credit a council.
           const existingOrderForSession = db
-            .prepare("SELECT id FROM orders WHERE stripe_session_id = ?")
+            .prepare("SELECT id, status FROM orders WHERE stripe_session_id = ?")
             .get(sessionId);
-          if (!existingOrderForSession && uniqueSlugs.every((s) => isUserEnrolled(userRow.id, s))) {
-            console.warn(
-              `[learnhere] Duplicate checkout webhook ignored for already-enrolled user ${userRow.id} (session ${sessionId}, courses: ${uniqueSlugs.join(",")}) — review for refund.`
-            );
+          const alreadyOwnedSlugs = uniqueSlugs.filter((s) => isUserEnrolled(userRow.id, s));
+          if (!existingOrderForSession && alreadyOwnedSlugs.length > 0) {
+            const dupOrder = recordDuplicateOrderNeedsRefund(db, {
+              userId: userRow.id,
+              orderType,
+              courseSlug: uniqueSlugs[0],
+              courseTitle,
+              courseSlugs: uniqueSlugs,
+              amountCents: amountTotal,
+              currency: "CAD",
+              stripeSessionId: sessionId,
+              stripePaymentIntent: paymentIntentStr,
+              councilSlug: council ? council.slug : null,
+            });
+            let autoRefund = { skipped: true };
+            if (stripeSecretKey && paymentIntentStr) {
+              autoRefund = await createStripeRefund(stripeSecretKey, paymentIntentStr, "duplicate");
+              if (autoRefund.ok) {
+                db.prepare(
+                  "UPDATE orders SET status = 'refunded', amount_refunded_cents = ?, refunded_at = ? WHERE id = ?"
+                ).run(amountTotal, new Date().toISOString(), dupOrder.orderId);
+              }
+            }
             if (tracked) {
-              db.prepare("UPDATE checkout_sessions SET status = 'duplicate_ignored', completed_at = ? WHERE session_id = ?").run(
+              db.prepare("UPDATE checkout_sessions SET status = 'duplicate_needs_refund', completed_at = ? WHERE session_id = ?").run(
                 new Date().toISOString(),
                 sessionId
               );
             }
-            sendJson(res, 200, { received: true, duplicateAlreadyEnrolled: true });
+            sendJson(res, 200, {
+              received: true,
+              duplicateAlreadyEnrolled: true,
+              duplicateNeedsRefund: true,
+              alreadyOwned: alreadyOwnedSlugs,
+              orderId: dupOrder.orderId,
+              receiptNumber: dupOrder.receiptNumber,
+              autoRefunded: Boolean(autoRefund.ok),
+            });
             return;
           }
 
-          const council = councilSlug ? getCouncilBySlug(db, councilSlug) : null;
           const cutCents = effectiveCouncilCut(
             council,
             orderType,
             defaultCouncilCutCents,
             defaultBundleCouncilCutCents
           );
-          const courseTitle =
-            orderType === "bundle"
-              ? `3-Course Bundle: ${uniqueSlugs.map((s) => catalog.bySlug.get(s).title).join(", ")}`
-              : catalog.bySlug.get(uniqueSlugs[0]).title;
 
           recordPaidOrderAndEnrollment(db, {
             userId: userRow.id,
@@ -1124,11 +1214,12 @@ export function createLearnHereServer(overrides = {}) {
             amountCents: amountTotal,
             currency: "CAD",
             stripeSessionId: sessionId,
-            stripePaymentIntent: sess.payment_intent ? String(sess.payment_intent) : null,
+            stripePaymentIntent: paymentIntentStr,
             paymentMode: "stripe",
             councilSlug: council ? council.slug : null,
             councilCutCents: cutCents,
           });
+          await expireSupersedingSessions(userRow.id, uniqueSlugs, sessionId);
           if (tracked) {
             db.prepare("UPDATE checkout_sessions SET status = 'completed', completed_at = ? WHERE session_id = ?").run(
               new Date().toISOString(),
