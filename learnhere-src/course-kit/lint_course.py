@@ -284,20 +284,77 @@ def main(argv):
             r"wall clock|\.mp3|\.exe|virus scan|"
             r"deletes? the (whole )?file|deletes the table|closes word|"
             r"add a SIN|put a SIN|want to add a SIN|request for a Social Insurance|"
-            r"forever|turn off the monitor|"
+            r"forever|turns? off the monitor|"
             r"copy deletes|cut prints|walk away|made-up language|"
             r"zip of the printer|required by law|no styles and no checks|"
             r"us spelling only|wordart on every sentence|square page|banner paper|"
-            r"memory of the fees|changes the language to french",
+            r"memory of the fees|changes the language to french|"
+            r"canada never|never uses dates|"
+            r"a new computer|you need a new computer|the whole computer|"
+            r"scroll lock|"
+            r"word cannot print|cannot print a letter|cannot hold a date|"
+            r"cannot save a \.docx|cannot make three columns|"
+            r"cannot be used in word|"
+            r"status bar clock|status bar cannot show|"
+            r"never save at all|"
+            r"only word 2003|only google docs|only the phone app|"
+            r"the time of day|"
+            r"sending a text message|"
+            r"every time you type a single letter|"
+            r"paints a picture|vertical stack of letters|"
+            r"only the word hue|footnote on page|"
+            r"only changes the paper size|language only changes the paper|"
+            r"improve the spelling of the body|"
+            r"placed in the file name|"
+            r"delete the source|delete all the text|"
+            r"only on the ruler|"
+            r"already on the web|"
+            r"prices should never line up|"
+            r"deletes one of the files|"
+            r"copy also closes|closes the document",
             re.I,
         )
+        CONTRAST_PAIRS = (
+            ("canada", "united states"),
+            ("tabs", "spaces"),
+            ("2.54", "1.91"),
+            ("normal", "moderate"),
+            ("narrow", "moderate"),
+            ("narrow", "normal"),
+            ("letter", "legal"),
+            ("letter", "a4"),
+            ("letter", "tabloid"),
+            ("paper size", "file size"),
+        )
+
+        def _punct_norm(s):
+            s = re.sub(r"[^\w\s]+", " ", s.casefold())
+            return re.sub(r"\s+", " ", s).strip()
+
+        def _jac_tokens(s):
+            return set(re.findall(r"[a-z0-9]+(?:\.[0-9]+)?", s.casefold()))
+
+        def _jaccard(a, b):
+            A, B = _jac_tokens(a), _jac_tokens(b)
+            if not A or not B:
+                return 0.0
+            return len(A & B) / len(A | B)
+
+        def _is_contrast(a, b):
+            na, nb = a.casefold(), b.casefold()
+            for x, y in CONTRAST_PAIRS:
+                if (x in na and y in nb) or (y in na and x in nb):
+                    return True
+            return False
+
         for label, q in _all_mcq(course, slug):
             texts = [_choice_text(c).strip() for c in (q.get("choices") or [])]
             if len(texts) < 2:
                 continue
-            norms = [re.sub(r"\s+", " ", x.lower()) for x in texts]
+            # Exact or punctuation-normalised duplicates (any course).
             seen = {}
-            for i, nrm in enumerate(norms):
+            for i, tx in enumerate(texts):
+                nrm = _punct_norm(tx)
                 if nrm in seen:
                     errors.append(
                         f"{slug} {label}: duplicate options {texts[seen[nrm]]!r} and {texts[i]!r}"
@@ -308,6 +365,15 @@ def main(argv):
                 for tx in texts:
                     if MCQ_DENY.search(tx):
                         errors.append(f"{slug} {label}: throwaway distractor {tx!r}")
+                # Near-paraphrase options in the same item, with pedagogical contrast exceptions.
+                for i in range(len(texts)):
+                    for j in range(i + 1, len(texts)):
+                        if _is_contrast(texts[i], texts[j]):
+                            continue
+                        if _jaccard(texts[i], texts[j]) >= 0.6:
+                            errors.append(
+                                f"{slug} {label}: near-duplicate options {texts[i]!r} and {texts[j]!r}"
+                            )
         for page in pages:
             raw = open(page, encoding="utf8").read()
             for m in re.finditer(r'class="check-q[^"]*"[^>]*>(.*?)</', raw):
