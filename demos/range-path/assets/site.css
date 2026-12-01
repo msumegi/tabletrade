@@ -1318,3 +1318,166 @@ kbd { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.9em; p
 .zoom-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.25rem; }
 .sim-skip { margin: 0.25rem 0; }
 .sim-after { display: block; height: 0; outline: none; }
+
+/* ==== Wave 2 course integration (2026-12-01) ====
+   Each Wave 2 course's QA-passed figure and cheat-sheet rules, scoped so Wave 1 (Site Phase 1+2,
+   Word, Excel) layout and print CSS are unchanged. Course-scoped rules use body[data-course-gate]. */
+
+/* Email & Online Safety: opt-in full-figure phone scroller (phoneView: "scroll" in course JSON).
+   800 CSS px on a 960-wide drawing is a 0.833 scale, so 20 px source type renders at ~16.7 px
+   at 320 px, above the 12 px floor. Overflow stays inside the scroller. */
+.figure-scroll--pan {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+  min-width: 0;
+}
+.figure-pan-hint { display: none; margin: 0 0 var(--space-2); font-size: var(--text-caption); color: #595959; }
+@media (max-width: 640px) {
+  .figure-scroll--pan img {
+    max-width: none;
+    width: 800px;
+    min-width: 800px;
+    height: auto;
+  }
+  .figure-pan-hint { display: block; }
+}
+
+/* Outlook & Workplace Email: phone-legible drawings, do not shrink a wide SVG to 320px. */
+body[data-course-gate="outlook-workplace-email"] .figure-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+body[data-course-gate="outlook-workplace-email"] .block-figure .figure-scroll > img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) {
+  body[data-course-gate="outlook-workplace-email"] .block-figure .figure-scroll > img {
+    width: 56rem;
+    min-width: 56rem;
+    max-width: none;
+    height: auto;
+  }
+}
+
+/* Grant Writing: larger phone callouts. */
+@media (max-width: 480px) {
+  body[data-course-gate="writing-simple-grant-application-canada"] .block-figure img.figure-full { width: 100%; height: auto; }
+  body[data-course-gate="writing-simple-grant-application-canada"] .block-figure img.figure-crop { display: block; width: 100%; height: auto; }
+  body[data-course-gate="writing-simple-grant-application-canada"] .block-figure .callouts { font-size: 1rem; line-height: 1.45; }
+  body[data-course-gate="writing-simple-grant-application-canada"] .block-figure .callouts li { margin-bottom: 0.6rem; }
+  body[data-course-gate="writing-simple-grant-application-canada"] .block-figure figcaption,
+  body[data-course-gate="writing-simple-grant-application-canada"] .block-figure .caption { font-size: 0.95rem; }
+}
+
+/* Workplace Writing: keep drawings at 960px so body text and labels render at >=16px, make the
+   sideways scroller keyboard-accessible (tabindex="0" role="region", see blocks.mjs), show the
+   scroll hint, and keep the full drawing instead of the small crops (which cut text). */
+body[data-course-gate="workplace-writing-grammar-canada"] .block-figure .figure-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+body[data-course-gate="workplace-writing-grammar-canada"] .block-figure .figure-scroll img {
+  width: 960px;
+  max-width: none;
+  height: auto;
+}
+body[data-course-gate="workplace-writing-grammar-canada"] .block-figure img.figure-crop { display: none; }
+body[data-course-gate="workplace-writing-grammar-canada"] .figure-scroll-hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted, #595959);
+}
+
+/* Cheat sheets: Safety, Grant Writing and Workplace Writing (body.cheat-sheet-doc). The named
+   page keeps their margins off every other printed page; the course title/page number margin
+   boxes come from each cheat sheet's own <style> (build-pages.mjs cheatSheetVariant). */
+.cheat-print-kicker { display: none; }
+@media print {
+  body.cheat-sheet-doc { page: cheat-sheet; }
+}
+@page cheat-sheet {
+  size: letter;
+  margin: 18mm 16mm 22mm 16mm;
+  @bottom-center { content: none; }
+}
+@media print {
+  body.cheat-sheet-doc .print-dialog-hint,
+  body.cheat-sheet-doc .print-hint,
+  body.cheat-sheet-doc .no-print,
+  body.cheat-sheet-doc .crumbs,
+  body.cheat-sheet-doc header.site,
+  body.cheat-sheet-doc footer.site,
+  body.cheat-sheet-doc .skip,
+  body.cheat-sheet-doc .nav-toggle,
+  body.cheat-sheet-doc .actions { display: none !important; }
+  body.cheat-sheet-doc .cheat-print-kicker { display: none !important; }
+  body.cheat-sheet-doc h1,
+  body.cheat-sheet-doc h2,
+  body.cheat-sheet-doc h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  body.cheat-sheet-doc section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  body.cheat-sheet-doc h1 { font-size: 16pt; margin: 0 0 0.6rem; }
+  body.cheat-sheet-doc h2 { font-size: 12pt; margin: 0.8rem 0 0.25rem; }
+  body.cheat-sheet-doc li { font-size: 10.5pt; line-height: 1.35; }
+}
+/* Workplace Writing cheat sheet: printed brand line. */
+body.cheat-sheet-doc .cheat-print-brand { display: none; }
+@media print {
+  body.cheat-sheet-doc .cheat-print-brand {
+    display: flex !important;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0 0 0.6rem;
+    font-size: 11pt;
+    font-weight: 700;
+    color: #123c2e;
+  }
+  body.cheat-sheet-doc .cheat-print-brand svg,
+  body.cheat-sheet-doc .cheat-print-brand img { width: 28px; height: 28px; }
+  body.cheat-sheet-doc .cheat-print-brand .brand-sub { display: none; }
+}
+
+/* Bookkeeping cheat sheet (body.cheat-sheet-page). Running title and page numbers live in the
+   @page margin boxes, so they never overlap body headings on continuation pages. Own page name
+   so its course title never lands on another course's cheat sheet. */
+.cheat-print-header { display: none; }
+.cheat-course-title { margin-top: 0; color: var(--muted, #444); font-size: 1.05rem; }
+@page bk-cheat-sheet {
+  size: letter;
+  margin: 1in 0.65in 0.75in 0.65in;
+  @top-center {
+    content: "Bookkeeping Fundamentals (Canada)";
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    font-size: 9pt;
+    color: #333;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    font-size: 9pt;
+    color: #444;
+  }
+}
+@media print {
+  body.cheat-sheet-page { page: bk-cheat-sheet; background: #fff; }
+  body.cheat-sheet-page .print-hint,
+  body.cheat-sheet-page .crumbs,
+  body.cheat-sheet-page .no-print,
+  body.cheat-sheet-page .actions,
+  body.cheat-sheet-page .cheat-print-header { display: none !important; }
+  body.cheat-sheet-page main { padding-top: 0; margin-top: 0; }
+  body.cheat-sheet-page [data-storage-note] { display: none !important; }
+  body.cheat-sheet-page h1,
+  body.cheat-sheet-page h2,
+  body.cheat-sheet-page h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+    margin-top: 0.65em;
+    margin-bottom: 0.2em;
+  }
+  body.cheat-sheet-page ul { margin: 0.1em 0 0.45em; }
+  body.cheat-sheet-page li { margin: 0.05em 0; }
+}

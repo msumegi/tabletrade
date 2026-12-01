@@ -39,21 +39,126 @@
   function key(slug, qid, value) { return hex(sha256(utf8(slug + "|" + qid + "|" + value))); }
   function code(slug, qid, value) { return key(slug, qid, value).slice(0, 24); }
   function normChoice(v) { return String(v || "").trim().toUpperCase(); }
-  function normText(v) {
-    var s = String(v || "").trim().toLowerCase().replace(/[\s$,]/g, "").replace(/^ca(?=[-.\d])/, "");
+  function toFixedNumber(s) {
     if (s !== "" && !isNaN(Number(s))) return (Math.round(Number(s) * 100 + (Number(s) >= 0 ? 1e-9 : -1e-9)) / 100).toFixed(2);
     return s;
   }
+  // Classic Word/Excel normalisation. Every Wave 1 hash (Word 95/95, Excel 88/88) was made with
+  // exactly this, and it is always tried first. Do not change it.
+  function normText(v) {
+    var s = String(v || "").trim().toLowerCase().replace(/[\s$,]/g, "").replace(/^ca(?=[-.\d])/, "");
+    return toFixedNumber(s);
+  }
+  // Workplace Writing normalisation (its coursekit hashes): curly quotes folded, trailing end marks
+  // dropped unless requireEndMark, commas kept when keepCommas.
+  function foldMarks(s) {
+    return String(s || "")
+      .replace(/[\u2018\u2019\u201A\u201B\u2032]/g, "'")
+      .replace(/[\u201C\u201D\u201E\u201F\u2033]/g, '"');
+  }
+  function normTextOpts(v, opts) {
+    opts = opts || {};
+    var s = foldMarks(v).trim().toLowerCase();
+    if (!opts.requireEndMark) s = s.replace(/[.?!]+$/g, "");
+    var strip = opts.keepCommas ? /[\s$]/g : /[\s$,]/g;
+    s = s.replace(strip, "").replace(/^ca(?=[-.\d])/, "");
+    return toFixedNumber(s);
+  }
+  // Job Search loose match: curly quotes and trailing .!?;: (also just inside a closing quote).
+  function normTextLoose(v) {
+    var s = String(v || "").trim().toLowerCase()
+      .replace(/[\u2018\u2019]/g, "'")
+      .replace(/[\u201C\u201D]/g, '"')
+      .replace(/[\s$,]/g, "")
+      .replace(/^ca(?=[-.\d])/, "")
+      .replace(/[.!?;:]+(?=["']?$)/, "")
+      .replace(/[.!?;:]+$/, "");
+    return toFixedNumber(s);
+  }
   function matchesChoice(slug, qid, value, hash) { return code(slug, qid, normChoice(value)) === hash; }
-  function matchesText(slug, qid, value, hash, tol) {
-    var n = normText(value);
+  function hashHits(slug, qid, n, hash, tol) {
     if (code(slug, qid, n) === hash) return true;
     var t = Number(tol || 0);
-    if (!t || isNaN(Number(n))) return false;
+    if (!t || isNaN(Number(n)) || n === "") return false;
     var base = Math.round(Number(n) * 100);
     var steps = Math.round(t * 100);
     for (var k = -steps; k <= steps; k++) {
       if (code(slug, qid, ((base + k) / 100).toFixed(2)) === hash) return true;
+    }
+    return false;
+  }
+  // Every fallback is match-only: the classic normText key is always tried first, so existing
+  // Word/Excel typeds keep their current match. Fallbacks merged from the Wave 2 courses:
+  // trailing-period/dash and quote variants (Bookkeeping, Outlook, Safety, Grants, Job Search) and
+  // Workplace Writing's quote-folded / legacy keys.
+  function textCandidates(value, opts) {
+    opts = opts || {};
+    var seen = {};
+    var cands = [];
+    function add(s) {
+      if (s === undefined || s === null) return;
+      if (!seen.hasOwnProperty(s)) { seen[s] = 1; cands.push(s); }
+    }
+    var raw = String(value || "");
+    if (opts.keepCommas || opts.requireEndMark) {
+      // Strict Writing answers: only Writing's own keys, so a comma or end mark that matters
+      // is never stripped by a looser fallback.
+      add(normTextOpts(raw, opts));
+      if (!opts.keepCommas) {
+        add(normText(raw));
+        add(normText(foldMarks(raw)));
+      } else if (!opts.requireEndMark) {
+        var core2 = foldMarks(raw).replace(/[.?!]+$/g, "");
+        add(normTextOpts(core2, opts));
+        add(normTextOpts(core2 + ".", { keepCommas: opts.keepCommas, requireEndMark: true }));
+      }
+      return cands;
+    }
+    add(normText(raw));
+    var trimmed = raw.trim();
+    // Bookkeeping: a trailing sentence period after an amount ("322.00.").
+    if (trimmed.charAt(trimmed.length - 1) === ".") add(normText(trimmed.slice(0, -1)));
+    // Outlook: strip trailing punctuation, normalise quotes and dashes.
+    var cleaned = trimmed.replace(/[.!?]+$/, "");
+    var ascii = cleaned.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
+    var hyphenated = ascii.replace(/[\u2014\u2013]/g, "-");
+    [
+      cleaned, ascii, hyphenated,
+      hyphenated.replace(/-/g, "\u2014"),
+      hyphenated.replace(/-/g, "\u2013"),
+      hyphenated.replace(/'/g, "\u2019"),
+      hyphenated.replace(/'/g, "\u2018"),
+      hyphenated.replace(/"/g, "\u201C"),
+      hyphenated.replace(/"/g, "\u201D"),
+      hyphenated.replace(/'/g, "\u2019").replace(/-/g, "\u2014"),
+      hyphenated.replace(/'/g, "\u2019").replace(/-/g, "\u2013")
+    ].forEach(function (v) { add(normText(v)); });
+    // Job Search.
+    add(normTextLoose(raw));
+    // Email & Online Safety.
+    var safe = raw.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
+    add(normText(safe));
+    add(normText(safe.replace(/[.:;!?]+\s*$/g, "")));
+    // Grant Writing.
+    add(normText(raw.replace(/[\u2018\u2019\u201A\u201B]/g, "'").replace(/[\u201C\u201D\u201E\u201F]/g, '"').replace(/[.!?]+$/g, "")));
+    // Workplace Writing (default options) and its legacy keys.
+    add(normTextOpts(raw, {}));
+    add(normText(foldMarks(raw)));
+    var core = foldMarks(raw).replace(/[.?!]+$/g, "");
+    add(normText(core));
+    add(normText(core + "."));
+    add(normText(core + "?"));
+    add(normText(core + "!"));
+    return cands;
+  }
+  function matchesText(slug, qid, value, hash, tol, opts) {
+    var cands = textCandidates(value, opts);
+    var i;
+    for (i = 0; i < cands.length; i++) {
+      if (code(slug, qid, cands[i]) === hash) return true;
+    }
+    for (i = 0; i < cands.length; i++) {
+      if (hashHits(slug, qid, cands[i], hash, tol)) return true;
     }
     return false;
   }
@@ -366,7 +471,17 @@
             if (mark) { mark.textContent = "Not answered yet"; mark.className = "tryit-mark"; }
             return;
           }
-          var ok = window.LHAnswers.matchesText(slug, input.getAttribute("data-qid"), value, input.getAttribute("data-hash"), input.getAttribute("data-tol"));
+          var typedsOpts = {
+            keepCommas: input.getAttribute("data-keep-commas") === "1",
+            requireEndMark: input.getAttribute("data-require-end") === "1"
+          };
+          // data-hash may list several accepted hashes (Safety); data-also-hashes adds more (Writing).
+          var typedsHashes = String(input.getAttribute("data-hash") || "").split(",")
+            .concat(String(input.getAttribute("data-also-hashes") || "").split(","))
+            .map(function (h) { return h.trim(); }).filter(Boolean);
+          var ok = typedsHashes.some(function (h) {
+            return window.LHAnswers.matchesText(slug, input.getAttribute("data-qid"), value, h, input.getAttribute("data-tol"), typedsOpts);
+          });
           if (ok) right += 1; else if (!firstWrong) firstWrong = input;
           input.setAttribute("aria-invalid", ok ? "false" : "true");
           if (mark) { mark.textContent = ok ? "Correct" : "Not yet"; mark.className = "tryit-mark " + (ok ? "is-good" : "is-bad"); }
@@ -383,7 +498,11 @@
           remember("tryit:" + form.getAttribute("data-tryit"), "tryit");
         } else {
           result.className = "feedback is-bad";
-          result.textContent = right + " of " + inputs.length + " right" + (empty ? ", " + empty + " still empty" : "") + ". Check the steps again. Type numbers without the $ sign if you like.";
+          // Outlook gate: when a course marks its answers with data-money, only money answers get the
+          // "$" hint. Courses without the attribute (Word, Excel, ...) keep the hint as before.
+          var moneyTagged = inputs.some(function (input) { return input.hasAttribute("data-money"); });
+          var money = !moneyTagged || inputs.some(function (input) { return input.getAttribute("data-money") === "1"; });
+          result.textContent = right + " of " + inputs.length + " right" + (empty ? ", " + empty + " still empty" : "") + ". Check the steps again." + (money ? " Type numbers without the $ sign if you like." : "");
           if (firstWrong) firstWrong.focus();
         }
       });

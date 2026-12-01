@@ -70,6 +70,13 @@ def norm_choice(s):
 
 
 def norm_text(s):
+    """Classic Word/Excel-compatible normalisation used to hash typeds.
+
+    Strip spaces, dollar signs and commas, and a leading CA before a number
+    ("CA$12" -> "12"; words like "Canada" stay). Do not strip hyphens, and
+    do not strip punctuation or rewrite quotes here: those belong only in
+    the player fallback matcher so existing Word and Excel hashes stay put.
+    """
     s = str(s).strip().lower()
     s = re.sub(r"[\s$,]", "", s)
     s = re.sub(r"^ca(?=[-.\d])", "", s)   # "CA$12" -> "12", same as the browser; words like "Castor" stay
@@ -77,6 +84,120 @@ def norm_text(s):
         return "%.2f" % round(float(s), 2)
     except ValueError:
         return s
+
+
+# ---- Wave 2 integration: per-course hashing rules ----
+# Workplace Writing hashes typeds with quote folding, trailing end marks dropped (unless
+# [requireEnd]) and optional [keepCommas]. Every other course keeps the classic norm_text above,
+# so Word/Excel (and the other Wave 2 courses) rebuild to identical hashes.
+WRITING_NORM_SLUGS = {"workplace-writing-grammar-canada"}
+
+
+def fold_marks(s):
+    """Fold typographic quotes/apostrophes to ASCII so Word and iPhone typeds match."""
+    table = str.maketrans({
+        "\u2018": "'", "\u2019": "'", "\u201b": "'", "\u2032": "'",
+        "\u201c": '"', "\u201d": '"', "\u201f": '"', "\u2033": '"',
+    })
+    return str(s).translate(table)
+
+
+def norm_text_writing(s, keep_commas=False, require_end=False):
+    s = fold_marks(s).strip().lower()
+    if not require_end:
+        s = re.sub(r"[.?!]+$", "", s)
+    s = re.sub(r"[\s$]" if keep_commas else r"[\s$,]", "", s)
+    s = re.sub(r"^ca(?=[-.\d])", "", s)
+    try:
+        return "%.2f" % round(float(s), 2)
+    except ValueError:
+        return s
+
+
+def norm_text_for(slug, s, keep_commas=False, require_end=False):
+    if slug in WRITING_NORM_SLUGS:
+        return norm_text_writing(s, keep_commas=keep_commas, require_end=require_end)
+    return norm_text(s)
+
+
+def norm_text_loose(s):
+    """Match-only fallback (Job Search): also folds curly quotes and trailing .!?;:
+    (including a mark just inside a closing quote). Never strips hyphens. Build-time
+    hashes use norm_text only; the player tries norm_text first, then this."""
+    s = str(s).strip().lower()
+    s = (s.replace("\u2018", "'").replace("\u2019", "'")
+           .replace("\u201c", '"').replace("\u201d", '"'))
+    s = re.sub(r"[\s$,]", "", s)
+    s = re.sub(r"^ca(?=[-.\d])", "", s)
+    s = re.sub(r'[.!?;:]+(?=["\']?$)', "", s)
+    s = re.sub(r"[.!?;:]+$", "", s)
+    try:
+        return "%.2f" % round(float(s), 2)
+    except ValueError:
+        return s
+
+
+def _clean_typed(s):
+    return str(s).strip().rstrip(".!?")
+
+
+def _typographic_variants(s):
+    ascii_s = (s.replace("\u2018", "'").replace("\u2019", "'")
+                .replace("\u201c", '"').replace("\u201d", '"')
+                .replace("\u2014", "-").replace("\u2013", "-"))
+    out = [s, ascii_s,
+           ascii_s.replace("-", "\u2014"),
+           ascii_s.replace("-", "\u2013"),
+           ascii_s.replace("'", "\u2019"),
+           ascii_s.replace("'", "\u2018"),
+           ascii_s.replace('"', "\u201c"),
+           ascii_s.replace('"', "\u201d"),
+           ascii_s.replace("'", "\u2019").replace("-", "\u2014"),
+           ascii_s.replace("'", "\u2019").replace("-", "\u2013")]
+    return list(dict.fromkeys(out))
+
+
+def text_candidates(s):
+    """(Outlook) Primary match stays norm_text(s). Fallback strips trailing .!? ,
+    normalizes quotes and dashes, and re-runs norm_text (so "1.4." -> "1.40").
+    Hashes are still computed from the original norm_text only."""
+    n = norm_text(s)
+    out = [n]
+    if n == "":
+        return out
+    for variant in _typographic_variants(_clean_typed(s)):
+        out.append(norm_text(variant))
+    return list(dict.fromkeys(out))
+
+
+def text_matches(value, want):
+    want_set = set(text_candidates(want))
+    return any(c in want_set for c in text_candidates(value))
+
+
+# Public lesson / syllabus-map key for the comparison topic, per course, exactly as each course
+# was QA-passed. Courses not listed keep "ed2go" (Excel, Word and the short guides).
+TOPIC_KEY = {
+    "bookkeeping-fundamentals-canada": "topic",
+    "email-online-safety": "topic",
+    "writing-simple-grant-application-canada": "topic",
+    "outlook-workplace-email": "benchmark",
+    "job-search-canada": "benchmark",
+    "workplace-writing-grammar-canada": "benchmark",
+}
+# Bookkeeping drops the per-lesson comparison field entirely.
+NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada"}
+
+
+def topic_key(slug):
+    return TOPIC_KEY.get(slug, "ed2go")
+
+
+def lesson_topic_field(slug, meta):
+    if slug in NO_LESSON_TOPIC:
+        return {}
+    val = meta.get(topic_key(slug)) or meta.get("topic") or meta.get("benchmark") or meta.get("ed2go", "")
+    return {topic_key(slug): val}
 
 
 def hkey(slug, qid, value):
@@ -180,6 +301,27 @@ def words(text):
 
 
 # ---------- parsing ----------
+def parse_course_badges(meta):
+    """Read badge-N lines from a course.md front matter, if the course defines them.
+
+    Format: badge-1: id | Label | when-type | optional-assignment-id
+    Example: badge-1: checked-a-sender | Checked a sender and a link | assignmentTried | l2-tryit
+    """
+    rows = []
+    for key in sorted(meta, key=lambda k: (len(k), k)):
+        if not re.fullmatch(r"badge-\d+", key):
+            continue
+        parts = [p.strip() for p in meta[key].split("|")]
+        if len(parts) < 3:
+            raise ValueError(f"{key} needs id | label | when-type [| assignment id]")
+        bid, label, typ = parts[0], parts[1], parts[2]
+        when = {"type": typ}
+        if typ != "finalPassed" and len(parts) > 3 and parts[3]:
+            when["id"] = parts[3]
+        rows.append({"id": bid, "label": label, "when": when})
+    return rows
+
+
 def front_matter(text):
     m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
     meta = {}
@@ -261,6 +403,7 @@ class Ctx:
         self.figures = figures
         self.legacy = legacy
         self.stats = None
+        self.figure_phone = ""
 
 
 def body_blocks(body, ctx, lesson_no):
@@ -283,16 +426,28 @@ def body_blocks(body, ctx, lesson_no):
             flush()
             fid = s.split(None, 1)[1].strip()
             spec = ctx.figures[fid]
-            blocks.append({
+            # Workplace Writing also makes crops from "marks" or one per step; others: callouts only.
+            if ctx.slug in WRITING_NORM_SLUGS:
+                crop_src = spec.get("callouts") or spec.get("marks") or [{"n": i} for i in range(1, len(spec.get("steps") or []) + 1)]
+            else:
+                crop_src = spec.get("callouts", [])
+            fig = {
                 "type": "figure", "id": fid,
                 "src": f"media/{ctx.slug}/{fid}.svg",
                 "alt": spec["alt"], "caption": spec.get("caption", ""),
                 "steps": spec.get("steps", []),
-                "crops": [f"media/{ctx.slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(spec.get("callouts", []), 1)],
+                "crops": [f"media/{ctx.slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(crop_src, 1)],
                 "label": spec.get("label") or (
                     "Drawn to match Word for Microsoft 365." if "word" in ctx.slug
+                    else "Drawn for Canadian small-business bookkeeping." if "bookkeeping" in ctx.slug
+                    else "Drawn to match Outlook for Microsoft 365." if "outlook" in ctx.slug
                     else "Drawn to match Excel for Microsoft 365."),
-            })
+            }
+            # Course metadata may ask for a full-figure phone scroller instead of tight crops (Safety).
+            if getattr(ctx, "figure_phone", "") == "scroll":
+                fig["phoneView"] = "scroll"
+                fig["crops"] = []
+            blocks.append(fig)
             ctx.stats["figures"] += 1
             ctx.stats["teachingWords"] += words(spec.get("caption", "") + " " + " ".join(spec.get("steps", [])))
         elif s.startswith("!reuse "):
@@ -370,24 +525,58 @@ def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words
         if mm:
             meta[mm.group(1).lower()] = mm.group(2).strip()
             continue
+        writing = ctx.slug in WRITING_NORM_SLUGS
+        keep_commas = require_end = False
+        also_vals = []
+        if writing:
+            flag_names = {f.lower() for f in re.findall(r"\[(keepCommas|requireEnd)\]", s, flags=re.I)}
+            s = re.sub(r"\s*\[(keepCommas|requireEnd)\]", "", s, flags=re.I)
+            keep_commas = "keepcommas" in flag_names
+            require_end = "requireend" in flag_names
+            ma = re.search(r"\s*\[also:\s*([^\]]+)\]", s, flags=re.I)
+            if ma:
+                also_vals = [v.strip() for v in ma.group(1).split("|") if v.strip()]
+                s = (s[:ma.start()] + s[ma.end():]).rstrip()
         cell = None
         mc = re.search(r"\s*\[cell:\s*([^\]]+)\]\s*$", s)
         if mc:
             cell = mc.group(1).strip()
             s = s[:mc.start()].rstrip()
+        also = []
+        if not writing:
+            # Safety: extra accepted answers, hashed into a comma-separated data-hash.
+            ma = re.search(r"\s*\[also:\s*([^\]]+)\]\s*$", s)
+            if ma:
+                also = [x.strip() for x in re.split(r"[;|]", ma.group(1)) if x.strip()]
+                s = s[:ma.start()].rstrip()
         m = re.match(r"^Answer:\s*(.+?)\s*=\s*(.+?)(?:\s*±\s*([\d.]+))?$", s)
         if m:
             label, value, tol = m.group(1), m.group(2), m.group(3)
             if cell:
-                CELL_CHECKS.append((f"{tid} '{label}'", value, float(tol) if tol else 0, cell))
+                CELL_CHECKS.append((f"{tid} '{label}'", value, float(tol) if tol else 0, cell,
+                                    {"slug": ctx.slug, "keep_commas": keep_commas, "require_end": require_end}))
             n = len(answers) + 1
             fid = f"{tid}-{n}"
             numeric = re.fullmatch(r"-?[\d,]+(\.\d+)?", value.replace("$", "")) is not None
-            answers.append({
-                "id": fid, "label": label, "numeric": numeric,
-                "tolerance": float(tol) if tol else 0,
-                "hash": answer_hash(ctx.slug, fid, norm_text(value)),
-            })
+            item = {"id": fid, "label": label, "numeric": numeric}
+            if "outlook" in ctx.slug:
+                # Outlook: data-money gate so only money answers get the "$" hint.
+                item["money"] = "$" in value or "ca$" in value.lower()
+            item["tolerance"] = float(tol) if tol else 0
+            if writing:
+                item["hash"] = answer_hash(ctx.slug, fid, norm_text_writing(value, keep_commas=keep_commas, require_end=require_end))
+                if keep_commas:
+                    item["keepCommas"] = True
+                if require_end:
+                    item["requireEndMark"] = True
+                if also_vals:
+                    item["alsoHashes"] = [
+                        answer_hash(ctx.slug, fid, norm_text_writing(v, keep_commas=keep_commas, require_end=require_end))
+                        for v in also_vals
+                    ]
+            else:
+                item["hash"] = ",".join(answer_hash(ctx.slug, fid, norm_text(v)) for v in [value] + also)
+            answers.append(item)
         else:
             lines.append(line)
     if count_words:
@@ -413,6 +602,11 @@ def file_kind(name):
         "docx": "Word document (.docx)",
         "dotx": "Word template (.dotx)",
         "pdf": "PDF file (.pdf)",
+        "ics": "Calendar file (.ics)",
+        "csv": "Comma-separated list (.csv)",
+        "txt": "Text file (.txt)",
+        "vcf": "Contact card (.vcf)",
+        "eml": "Email message (.eml)",
     }
     base = kinds.get(ext, (f"File (.{ext})" if ext else "File"))
     return base + (" · answer file" if "answers" in name else "")
@@ -427,7 +621,7 @@ def file_entries(slug, names):
             "href": f"../../../practice/{slug}/{f}", "name": f, "downloadName": f,
             "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
             "kind": file_kind(f),
-            "label": ("Answer file: " if solved else "Practice file: ") + f,
+            "label": ("Answer file: " if solved else "Example file: " if ("job-search" in slug and "example" in f.lower()) else "Practice file: ") + f,
             "solved": solved,
         })
     return files
@@ -436,7 +630,9 @@ def file_entries(slug, names):
 def check_cells(expected):
     """Every typed answer tied to a practice field must match what the answer file shows."""
     bad = []
-    for where, value, tol, ref in CELL_CHECKS:
+    for row in CELL_CHECKS:
+        where, value, tol, ref = row[:4]
+        flags = row[4] if len(row) > 4 else {}
         fname, _, cell = ref.partition("!")
         if fname not in expected or cell not in expected[fname]:
             bad.append(f"{where}: no expected value for {ref}")
@@ -445,7 +641,11 @@ def check_cells(expected):
         try:
             ok = abs(float(str(value).replace(",", "").replace("$", "")) - float(want)) <= max(tol, 0.005) + 1e-9
         except (TypeError, ValueError):
-            ok = norm_text(str(value)) == norm_text(str(want))
+            if flags.get("slug") in WRITING_NORM_SLUGS:
+                kw = {"keep_commas": flags.get("keep_commas", False), "require_end": flags.get("require_end", False)}
+                ok = norm_text_writing(str(value), **kw) == norm_text_writing(str(want), **kw)
+            else:
+                ok = text_matches(str(value), str(want))
         if not ok:
             bad.append(f"{where}: page says {value}, workbook {ref} shows {want}")
     if bad:
@@ -547,7 +747,7 @@ def parse_lesson(path, ctx, quiz):
             "href": f"../../../practice/{ctx.slug}/{f}", "name": f, "downloadName": f,
             "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
             "kind": file_kind(f),
-            "label": ("Answer file: " if solved else "Practice file: ") + f,
+            "label": ("Answer file: " if solved else "Example file: " if ("job-search" in ctx.slug and "example" in f.lower()) else "Practice file: ") + f,
             "solved": solved,
         })
     assignment = None
@@ -558,7 +758,7 @@ def parse_lesson(path, ctx, quiz):
         "number": n, "title": meta["title"], "minutes": total,
         "minutesBreakdown": parts_min,
         "stats": dict(ctx.stats),
-        "ed2go": meta.get("ed2go", ""),
+        **lesson_topic_field(ctx.slug, meta),
         "sections": [{k: v for k, v in s.items() if k not in ("words", "example")} for s in sections],
         "sources": sources, "quiz": quiz_out, "files": files,
     }
@@ -677,6 +877,7 @@ def build(slug, private):
     _, cparts = split_h2(course_text)
     cblocks = {t: b for t, b in cparts}
     ctx = Ctx(slug, figures, legacy)
+    ctx.figure_phone = course_meta.get("figure-phone", "")
     lesson_files = sorted(f for f in os.listdir(src) if re.match(r"lesson-\d+\.md$", f))
     CELL_CHECKS.clear()
     lessons = [parse_lesson(os.path.join(src, f), ctx, quiz) for f in lesson_files]
@@ -738,7 +939,7 @@ def build(slug, private):
             "minutesSplit": {"lessons": sum(l["minutes"] for l in lessons), "practiceMore": more_min, "projects": project_min, "exam": round(exam_minutes)},
             "hoursRules": HOURS_RULES,
             "readAloud": True,
-            "syllabusMap": parse_map(cblocks.get("Syllabus map", "")),
+            "syllabusMap": parse_map(cblocks.get("Syllabus map", ""), slug),
             "screensNote": course_meta.get("screensNote", ""),
         },
         "finalExam": {
@@ -763,6 +964,9 @@ def build(slug, private):
     if "word" in slug and "media-src" not in course_meta:
         course["media"]["src"] = "media/course-word.svg"
         course["media"]["alt"] = "A simple drawing of a Word document page."
+    if "bookkeeping" in slug and "media-src" not in course_meta:
+        course["media"]["src"] = "media/course-books.svg"
+        course["media"]["alt"] = "A simple drawing of a ledger book and a stack of receipts."
     # Word-specific syllabus heading and badges (Excel keeps the existing defaults)
     if course_meta.get("compare-title"):
         course["player"]["compareTitle"] = course_meta["compare-title"]
@@ -774,6 +978,40 @@ def build(slug, private):
             {"id": "practice-file", "label": "Finished a practice letter", "when": {"type": "assignmentTried", "id": "l13-tryit"}},
             {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
         ]
+    if "bookkeeping" in slug:
+        course["badges"] = [
+            {"id": "first-journal", "label": "Wrote a journal entry", "when": {"type": "assignmentTried", "id": "l5-tryit"}},
+            {"id": "practice-file", "label": "Finished a month-end set of books", "when": {"type": "assignmentTried", "id": "l14-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif "outlook" in slug:
+        course["badges"] = [
+            {"id": "wrote-a-message", "label": "Wrote a clear message", "when": {"type": "assignmentTried", "id": "l2-tryit"}},
+            {"id": "practice-file", "label": "Finished a meeting invite", "when": {"type": "assignmentTried", "id": "l9-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif "job-search" in slug:
+        course["badges"] = [
+            {"id": "skills-list", "label": "Built a skills list", "when": {"type": "assignmentTried", "id": "l1-tryit"}},
+            {"id": "practice-file", "label": "Finished a job package", "when": {"type": "assignmentTried", "id": "p1-job-package"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif slug == "writing-simple-grant-application-canada":
+        course["badges"] = [
+            {"id": "needs-statement", "label": "Wrote a needs statement", "when": {"type": "assignmentTried", "id": "l4-tryit"}},
+            {"id": "practice-file", "label": "Finished a practice budget", "when": {"type": "assignmentTried", "id": "l7-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif slug == "workplace-writing-grammar-canada":
+        course["badges"] = [
+            {"id": "plain-language", "label": "Rewrote a message in plain language", "when": {"type": "assignmentTried", "id": "l2-tryit"}},
+            {"id": "practice-file", "label": "Finished a practice email", "when": {"type": "assignmentTried", "id": "l8-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    # Course front matter badge-N lines override the defaults (Email & Online Safety).
+    meta_badges = parse_course_badges(course_meta)
+    if meta_badges:
+        course["badges"] = meta_badges
     out = os.path.join(DEMO, "data", "courses", slug + ".json")
     json.dump(course, open(out, "w", encoding="utf8"), indent=1, ensure_ascii=False)
     print(f"Wrote {out}: {len(lessons)} lessons, {sum(len(l['quiz']) for l in lessons)} quiz questions, "
@@ -783,13 +1021,14 @@ def build(slug, private):
         print(f"  L{l['number']:>2} {l['minutes']:>3} min  words={l['stats']['teachingWords']:>5} ex={l['stats']['examples']} fig={l['stats']['figures']} quiz={len(l['quiz'])}  {l['title']}")
 
 
-def parse_map(body):
+def parse_map(body, slug=""):
     rows = []
+    key = topic_key(slug)
     for l in body.splitlines():
         l = l.strip()
         if l.startswith("- ") and "|" in l:
             parts = [plain(x.strip()) for x in l[2:].split("|")]
-            rows.append({"ed2go": parts[0], "learnhere": parts[1], "note": parts[2] if len(parts) > 2 else ""})
+            rows.append({key: parts[0], "learnhere": parts[1], "note": parts[2] if len(parts) > 2 else ""})
     return rows
 
 

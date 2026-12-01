@@ -20,7 +20,7 @@ Usage:
   python3 lint_course.py demos/range-path --all --symbols-only   # site-wide stray-symbol pass
   python3 lint_course.py demos/range-path excel-basics-canada --source PRIVATE/excel-basics-canada/content --pdf cheat.pdf
 """
-import html as H, json, os, re, sys, urllib.request
+import hashlib, html as H, json, os, re, sys, urllib.request
 from html.parser import HTMLParser
 
 try:
@@ -277,7 +277,7 @@ def main(argv):
                     found.extend(_all_mcq(v, ctx))
             return found
 
-        # Fail on duplicate options (any course) and on throwaway Word distractors.
+        # Fail on duplicate options (any course) and on throwaway Word / job-search distractors.
         # Joke / throwaway options only. Do not flag legitimate teaching (e.g. leave a SIN off a résumé).
         MCQ_DENY = re.compile(
             r"printer tray|speed of the printer|every printer|different printer|"
@@ -311,7 +311,13 @@ def main(argv):
             r"already on the web|"
             r"prices should never line up|"
             r"deletes one of the files|"
-            r"copy also closes|closes the document",
+            r"copy also closes|closes the document|"
+            r"\bjoke\b|prettier letterhead|work for free forever|designing a new logo|"
+            r"birth certificate|SIN fee|walk out without a word|"
+            r"official rules (forbid|require|say|set)|"
+            r"send a SIN with|send your SIN|send their SIN|"
+            r"\bcourt\b|co-author|Christmas|slogans?|\bparking\b|\bpun\b|"
+            r"password|not allowed to|go home",
             re.I,
         )
         CONTRAST_PAIRS = (
@@ -361,7 +367,7 @@ def main(argv):
                     )
                 else:
                     seen[nrm] = i
-            if "word" in slug:
+            if "word" in slug or "job-search" in slug:
                 for tx in texts:
                     if MCQ_DENY.search(tx):
                         errors.append(f"{slug} {label}: throwaway distractor {tx!r}")
@@ -374,6 +380,130 @@ def main(argv):
                             errors.append(
                                 f"{slug} {label}: near-duplicate options {texts[i]!r} and {texts[j]!r}"
                             )
+        if "job-search" in slug:
+            # Cue words (hard + soft synonyms), lower-case starts, near-duplicates,
+            # shared distractor suffixes, and a "drop cue options, then pick the
+            # longest" heuristic. Keys may use a careful cue word; wrong options
+            # should almost never use one.
+            CUE = re.compile(
+                r"\b(only|always|never|every|all|any|must|cannot|"
+                r"just|each|whatever|no matter|sure to|whole|entire)\b",
+                re.I,
+            )
+
+            def _is_key(q, idx):
+                qid = str(q.get("id") or "")
+                letter = "ABCD"[idx]
+                want = hashlib.sha256(f"{slug}|{qid}|{letter}".encode()).hexdigest()[:24]
+                return q.get("answerHash") == want
+
+            def _len(s):
+                return len(re.sub(r"\s+", " ", s.strip()))
+
+            def _jaccard_js(a, b):
+                wa = set(re.findall(r"[a-z0-9']+", a.lower()))
+                wb = set(re.findall(r"[a-z0-9']+", b.lower()))
+                if not wa or not wb:
+                    return 0.0
+                return len(wa & wb) / len(wa | wb)
+
+            def _tail(s, n=5):
+                words = re.findall(r"[A-Za-z0-9']+", s)
+                return " ".join(words[-n:]).lower() if len(words) >= n else ""
+
+            keys_s = dist_s = keys_n = dist_n = 0
+            exam_hits = exam_n = all_hits = all_n = 0
+            uniq_long = uniq_short = nq = 0
+            exam_ids = {str(q.get("id") or "") for q in (course.get("finalExam") or {}).get("bank") or []}
+            for label, q in _all_mcq(course, slug):
+                texts = [_choice_text(c).strip() for c in (q.get("choices") or [])]
+                if len(texts) < 2:
+                    continue
+                key_i = next((i for i in range(len(texts)) if i < 4 and _is_key(q, i)), None)
+                if key_i is None:
+                    continue
+                nq += 1
+                for i, tx in enumerate(texts):
+                    if tx and tx[0].islower():
+                        errors.append(f"{slug} {label}: option starts in lower case: {tx!r}")
+                    hit_s = bool(CUE.search(tx))
+                    if i == key_i:
+                        keys_n += 1
+                        keys_s += int(hit_s)
+                    else:
+                        dist_n += 1
+                        dist_s += int(hit_s)
+                for i in range(len(texts)):
+                    for j in range(i + 1, len(texts)):
+                        if _jaccard_js(texts[i], texts[j]) >= 0.6:
+                            errors.append(
+                                f"{slug} {label}: near-duplicate options "
+                                f"({_jaccard_js(texts[i], texts[j]):.2f}) {texts[i]!r} and {texts[j]!r}"
+                            )
+                key_tail = _tail(texts[key_i])
+                tails = {}
+                for i, tx in enumerate(texts):
+                    if i == key_i:
+                        continue
+                    tl = _tail(tx)
+                    if tl:
+                        tails.setdefault(tl, []).append(i)
+                for tl, idxs in tails.items():
+                    if len(idxs) >= 2 and tl not in key_tail:
+                        errors.append(
+                            f"{slug} {label}: shared distractor suffix {tl!r}"
+                        )
+                lens = [_len(tx) for tx in texts]
+                mx, mn = max(lens), min(lens)
+                long_i = [i for i, L in enumerate(lens) if L == mx]
+                short_i = [i for i, L in enumerate(lens) if L == mn]
+                if len(long_i) == 1 and long_i[0] == key_i:
+                    uniq_long += 1
+                if len(short_i) == 1 and short_i[0] == key_i:
+                    uniq_short += 1
+                remain = [(i, texts[i]) for i in range(len(texts)) if not CUE.search(texts[i])]
+                if not remain:
+                    remain = list(enumerate(texts))
+                rlens = [_len(tx) for _, tx in remain]
+                rmax = max(rlens)
+                rcands = [i for (i, tx), L in zip(remain, rlens) if L == rmax]
+                picked = rcands[0] if len(rcands) == 1 else None
+                hit = picked == key_i
+                all_n += 1
+                all_hits += int(hit)
+                qid = str(q.get("id") or "")
+                if qid in exam_ids or qid.startswith("x"):
+                    exam_n += 1
+                    exam_hits += int(hit)
+            if dist_n:
+                ratio = dist_s / dist_n
+                if ratio >= 0.05:
+                    errors.append(
+                        f"{slug}: cue words in {dist_s}/{dist_n} wrong options "
+                        f"({ratio:.1%}; want < 5%)"
+                    )
+            if nq:
+                if uniq_long / nq > 0.30:
+                    errors.append(
+                        f"{slug}: uniquely-longest correct option {uniq_long}/{nq} "
+                        f"({uniq_long/nq:.1%}; want <= 30%)"
+                    )
+                if uniq_short / nq > 0.30:
+                    errors.append(
+                        f"{slug}: uniquely-shortest correct option {uniq_short}/{nq} "
+                        f"({uniq_short/nq:.1%}; want <= 30%)"
+                    )
+            # QA measured this on the exam bank; fail at > 35%.
+            if exam_n and exam_hits / exam_n > 0.35:
+                errors.append(
+                    f"{slug}: drop-cues-then-longest scores {exam_hits}/{exam_n} "
+                    f"on the exam bank ({exam_hits/exam_n:.1%}; want <= 35%, near chance)"
+                )
+            elif all_n and all_hits / all_n > 0.35:
+                errors.append(
+                    f"{slug}: drop-cues-then-longest scores {all_hits}/{all_n} "
+                    f"({all_hits/all_n:.1%}; want <= 35%, near chance)"
+                )
         for page in pages:
             raw = open(page, encoding="utf8").read()
             for m in re.finditer(r'class="check-q[^"]*"[^>]*>(.*?)</', raw):
@@ -391,8 +521,9 @@ def main(argv):
                 # spaced review, self-check, examples, figures, Try it, quiz or cheat sheet.
                 w = prose_words(L)
                 all_words = st.get("teachingWords", 0)
-                if not 800 <= w <= 1200:
-                    errors.append(f"{slug} L{n}: {w} teaching-prose words (want 800-1,200; {all_words} words in all)")
+                lo, hi = (850, 1100) if "job-search" in slug else (800, 1200)
+                if not lo <= w <= hi:
+                    errors.append(f"{slug} L{n}: {w} teaching-prose words (want {lo:,}-{hi:,}; {all_words} words in all)")
                 if st.get("examples", 0) < 2:
                     errors.append(f"{slug} L{n}: {st.get('examples', 0)} worked examples (want 2)")
                 if not L.get("assignment"):
@@ -412,6 +543,33 @@ def main(argv):
                         errors.append(line + f" (over {max_grade})")
                 else:
                     warnings.append("textstat not installed; reading level not checked")
+
+        if "job-search" in slug:
+            sent_map = {}
+            for L in course["lessons"]:
+                for sec in L.get("sections", []):
+                    if sec.get("id") in ("review", "self-check"):
+                        continue
+                    for b in sec.get("blocks", []):
+                        if b.get("type") != "prose":
+                            continue
+                        text = H.unescape(re.sub(r"<[^>]+>", " ", b.get("html", "")))
+                        for sent in re.split(r"(?<=[.!?])\s+", text):
+                            norm = re.sub(r"\s+", " ", sent).strip()
+                            words = [x for x in norm.split() if re.search(r"[A-Za-z0-9]", x)]
+                            if len(words) < 20:
+                                continue
+                            key = re.sub(r"[^a-z0-9 ]+", "", norm.lower())
+                            sent_map.setdefault(key, []).append((L["number"], norm))
+            for key, hits in sent_map.items():
+                lessons_hit = sorted({n for n, _ in hits})
+                if len(lessons_hit) >= 2:
+                    sample = hits[0][1][:120]
+                    errors.append(
+                        f"{slug}: repeated teaching sentence in L"
+                        + " and L".join(str(n) for n in lessons_hit)
+                        + f": {sample!r}"
+                    )
         if links and ext:
             print(f"  checking {len(set(ext))} links for {slug} …")
             for u, code in check_links(ext):

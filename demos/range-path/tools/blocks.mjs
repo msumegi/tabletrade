@@ -48,15 +48,47 @@ function prose(block) {
   return `<div class="block" data-block="prose">${mdHtml(block.html || "")}</div>`;
 }
 
-function figure(block) {
-  const crops = block.crops || [];
+// Wave 2 integration: courses whose drawings always sit in a keyboard-focusable sideways scroller
+// with a visible hint (Workplace Writing QA fix). Other courses keep the Wave 1 markup unchanged.
+const FIGURE_SCROLL_ALWAYS = new Set(["workplace-writing-grammar-canada"]);
+
+function figure(block, ctx) {
+  // Opt-in per figure (Email & Online Safety): phoneView: "scroll" keeps the full drawing in a
+  // sideways scroller on a phone instead of stacking cropped close-ups with each step.
+  const pan = block.phoneView === "scroll";
+  const always = !pan && Boolean(ctx && FIGURE_SCROLL_ALWAYS.has(ctx.slug));
+  const crops = pan ? [] : (block.crops || []);
   // On a phone each numbered part also gets its own close-up drawing, stacked with its step, so nothing needs sideways scrolling.
   const steps = (block.steps || []).map((step, i) => "<li>" + (crops[i] ? `<img class="figure-crop" src="../../../${esc(crops[i])}" alt="" loading="lazy" decoding="async">` : "") + `<span>${md(String(step).replace(/^\d+\.\s*/, ""))}</span></li>`).join("");
   const src = "../../../" + block.src;
+  let scrollOpen = `<div class="figure-scroll">`;
+  let hint = "";
+  if (pan) {
+    const name = String(block.caption || block.alt || block.id || "the drawing").replace(/\s+/g, " ").trim();
+    const short = name.length > 80 ? name.slice(0, 77) + "…" : name;
+    scrollOpen = `<div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="${esc("Drawing: " + short + " (scroll sideways)")}">`;
+    hint = `\n  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>`;
+  } else if (always) {
+    const scrollName = "Drawing: " + (block.caption || block.alt || block.id || "course figure") + " (scroll sideways)";
+    scrollOpen = `<div class="figure-scroll" tabindex="0" role="region" aria-label="${esc(scrollName)}">`;
+    hint = `\n  <p class="figure-scroll-hint">Swipe or scroll sideways to see the whole drawing.</p>`;
+  }
   return `<figure class="block block-figure block-illustration" data-block="figure" id="fig-${esc(block.id || "")}">
-  <div class="figure-scroll"><img src="${esc(src)}" alt="${esc(block.alt || "")}" loading="lazy" decoding="async"></div>
+  ${scrollOpen}<img src="${esc(src)}" alt="${esc(block.alt || "")}" loading="lazy" decoding="async"></div>${hint}
   <figcaption><p class="figure-label">${esc(block.label || "Drawn to match Excel for Microsoft 365.")}</p><p class="caption">${md(block.caption || "")}</p>${steps ? `<ol class="callouts">${steps}</ol>` : ""}<p class="meta"><a class="zoom-link" href="${esc(src)}" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>`;
+}
+
+// Wave 2 integration: optional typed-answer attributes are only emitted when the course JSON sets
+// them, so Wave 1 (Word, Excel) markup is byte-identical. Outlook sets "money" on every answer
+// (data-money gate for the "$" hint); Workplace Writing sets alsoHashes / keepCommas / requireEndMark.
+function typedExtraAttrs(answer, where) {
+  if (where === "pre") return "alsoHashes" in answer ? ` data-also-hashes="${esc((answer.alsoHashes || []).join(","))}"` : "";
+  if (where === "money") return "money" in answer ? ` data-money="${answer.money ? "1" : "0"}"` : "";
+  let out = "";
+  if ("keepCommas" in answer) out += ` data-keep-commas="${answer.keepCommas ? "1" : "0"}"`;
+  if ("requireEndMark" in answer) out += ` data-require-end="${answer.requireEndMark ? "1" : "0"}"`;
+  return out;
 }
 
 function tryIt(block, ctx) {
@@ -64,7 +96,7 @@ function tryIt(block, ctx) {
   const fields = (block.answers || []).map((answer, index) => {
     const fid = "f-" + answer.id;
     return `<p class="tryit-field"><label for="${esc(fid)}">${md(answer.label)}</label>
-    <input id="${esc(fid)}" type="text" inputmode="${answer.numeric ? "decimal" : "text"}" autocomplete="off" data-tryit-input data-qid="${esc(answer.id)}" data-hash="${esc(answer.hash)}" data-numeric="${answer.numeric ? "1" : "0"}" data-tol="${answer.tolerance || 0}">
+    <input id="${esc(fid)}" type="text" inputmode="${answer.numeric ? "decimal" : "text"}" autocomplete="off" data-tryit-input data-qid="${esc(answer.id)}" data-hash="${esc(answer.hash)}"${typedExtraAttrs(answer, "pre")} data-numeric="${answer.numeric ? "1" : "0"}"${typedExtraAttrs(answer, "money")} data-tol="${answer.tolerance || 0}"${typedExtraAttrs(answer, "post")}>
     <span class="tryit-mark" data-tryit-mark="${esc(answer.id)}" role="status"></span></p>`;
   }).join("");
   if (block.extra) return extraPractice(block, ctx, fields);

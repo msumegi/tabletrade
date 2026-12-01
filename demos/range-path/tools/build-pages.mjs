@@ -71,7 +71,7 @@ function prefixSrcset(srcset, prefix) {
     .join(", ");
 }
 
-function page({ depth, title, description, canonical, nav, main, wide, courseId }) {
+function page({ depth, title, description, canonical, nav, main, wide, courseId, bodyClass, extraHead }) {
   const root = "../".repeat(depth);
   const canonicalUrl = SITE + canonical;
   return `<!DOCTYPE html>
@@ -99,9 +99,9 @@ function page({ depth, title, description, canonical, nav, main, wide, courseId 
   <link rel="apple-touch-icon" href="${root}apple-touch.png">
   <link rel="stylesheet" href="${root}assets/site.css">
   <link rel="stylesheet" href="${root}assets/phase1.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <script>document.documentElement.classList.add("js");</script>${extraHead ? "\n  " + extraHead : ""}
 </head>
-<body${courseId ? ` data-course-gate="${esc(courseId)}"` : ""}>
+<body${courseId ? ` data-course-gate="${esc(courseId)}"` : ""}${bodyClass ? ` class="${esc(bodyClass)}"` : ""}>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site">
     <div class="site-bar">
@@ -257,7 +257,7 @@ function coursePlan(course) {
     requireAllLessons: Boolean(course.finalExam && course.finalExam.requireAllLessons),
     exam: Boolean(course.finalExam),
     attemptLimit: course.finalExam ? course.finalExam.attemptLimit || 2 : 0,
-    statedHours: course.player && course.player.estimatedMinutes ? Math.round((course.player.estimatedMinutes / 60) * 10) / 10 : null,
+    statedHours: hoursNumber(course),
     hoursLabel: (course.player && course.player.hoursLabel) || "",
     lessons: course.lessons.map((lesson, index) => ({
       n: index + 1,
@@ -409,7 +409,7 @@ function syllabusExtras(course, passLabel) {
   ${course.projects && course.projects.projects && course.projects.projects.length ? `<p><a class="btn btn-secondary" href="projects/">${course.projects.projects.length} longer projects</a> Real jobs that use many lessons at once, with files and answers you can check.</p>` : ""}
   ${(course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet"))) ? `<p><a href="cheat-sheet/">Print the course cheat sheet</a>. You can also save that page as a PDF from the print dialog.</p>` : ""}
   ${outcomes ? `<h3>Learning outcomes</h3><ul class="check">${outcomes}</ul>` : ""}
-  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic || row.ed2go || "")}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
+  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic || row.benchmark || row.ed2go || "")}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
   ${course.player && course.player.screensNote ? `<p class="meta">${md(course.player.screensNote)}</p>` : ""}
   ${need ? `<h3>What you need</h3><ul class="check">${need}</ul>` : ""}
   <h3>Final exam and certificate</h3>
@@ -468,7 +468,7 @@ function studyPlanPage(course, navLabel) {
   }).join("")}</section>`).join("\n");
   const main = `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">Study plan</span></p>
 <h1>Study plan and checklist</h1>
-<p>A steady pace for ${esc(course.title)}: about ${fmt(Math.round(total / weeks.length / 5) * 5)} a week for ${weeks.length} weeks, about ${fmt(total)} in total. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like. Two lessons a week suits most people.</p>
+${STUDY_PLAN_FROM_HOURS_LABEL.has(course.slug) ? `<p>A steady pace for ${esc(course.title)}: ${(course.player && course.player.hoursLabel) ? esc(course.player.hoursLabel.replace(/\s+Worked out from.*$/, "").replace(/\s+Calculated from.*$/, "").trim()) + " This plan spreads that work over " + weeks.length + " weeks." : "about " + fmt(total) + " in total, spread over " + weeks.length + " weeks."} Weekly times are in the table; they are not all the same, because some weeks include a project or the exam. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like.</p>` : `<p>A steady pace for ${esc(course.title)}: about ${fmt(Math.round(total / weeks.length / 5) * 5)} a week for ${weeks.length} weeks, about ${fmt(total)} in total. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like. Two lessons a week suits most people.</p>`}
 <p>Ticks fill in by themselves for parts you have finished on this device. On paper, tick the boxes yourself and write a target date for each week.</p>
 <p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button> <a class="btn btn-secondary" href="../">Back to the course</a></p>
 <p data-plan-summary class="meta" aria-live="polite"></p>
@@ -696,7 +696,7 @@ ${planScript}`;
         canonical: "courses/" + slug + "/cheat-sheet/",
         nav: lessonNav("../../../", "../", navLabel),
         courseId: slug,
-        main: `<p class="crumbs"><a href="../../../">Home</a><a href="../">${esc(course.title)}</a><span>Cheat sheet</span></p><p class="print-course-title">${esc(course.title)}</p><h1>Cheat sheet</h1><p class="print-dialog-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>${body}<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button></p>`
+        ...cheatSheetVariant(course, slug, body)
       })
     );
   }
@@ -803,12 +803,94 @@ ${planScript}`;
   );
 }
 
+// Wave 2 (Bookkeeping): stated hours follow the course's own "About N hours" label when present,
+// falling back to estimatedMinutes / 60 (identical for every course whose label already matches).
+function hoursNumber(course) {
+  const lab = (course.player && course.player.hoursLabel) || "";
+  const m = lab.match(/About ([\d.]+) hours/);
+  if (m) return Number(m[1]);
+  const minutes = course.player && course.player.estimatedMinutes;
+  if (!minutes) return null;
+  return Number((minutes / 60).toFixed(1));
+}
 function courseHours(course) {
   const minutes = course.player && course.player.estimatedMinutes;
   if (!minutes) return "";
-  const h = minutes / 60;
   if (minutes < 55) return "about " + Math.round(minutes / 5) * 5 + " minutes";
-  return "about " + (Math.round(h * 10) / 10).toString() + " hours";
+  const n = hoursNumber(course);
+  return n != null ? "about " + n + " hours" : "";
+}
+
+// Wave 2 integration: study-plan intro that quotes the hours label (Bookkeeping QA fix). Opt-in per
+// course so Wave 1 (Word, Excel) study plans stay byte-identical.
+const STUDY_PLAN_FROM_HOURS_LABEL = new Set(["bookkeeping-fundamentals-canada"]);
+
+// Wave 2 integration: per-course cheat-sheet print layouts, each exactly as QA passed it on its
+// course branch. Courses not listed keep the Wave 1 default layout (Word, Excel, Outlook, Job Search).
+const CHEAT_SHEET_VARIANTS = {
+  "bookkeeping-fundamentals-canada": "bookkeeping",
+  "email-online-safety": "named-page",
+  "writing-simple-grant-application-canada": "named-page",
+  "workplace-writing-grammar-canada": "writing"
+};
+function cssString(v) {
+  return String(v).replace(/\\/g, "\\\\").replace(/"/g, "\\'");
+}
+function cheatSheetVariant(course, slug, body) {
+  const crumbs = `<p class="crumbs"><a href="../../../">Home</a><a href="../">${esc(course.title)}</a><span>Cheat sheet</span></p>`;
+  const printBtn = `<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button></p>`;
+  const defaultMain = `${crumbs}<p class="print-course-title">${esc(course.title)}</p><h1>Cheat sheet</h1><p class="print-dialog-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>${body}${printBtn}`;
+  const variant = CHEAT_SHEET_VARIANTS[slug] || "default";
+  if (variant === "bookkeeping") {
+    return {
+      bodyClass: "cheat-sheet-page",
+      main: `<p class="crumbs no-print"><a href="../../../">Home</a><a href="../">${esc(course.title)}</a><span>Cheat sheet</span></p>
+<div class="cheat-print-header" aria-hidden="true">${esc(course.title)}</div>
+<h1>Cheat sheet</h1>
+<p class="cheat-course-title">${esc(course.title)}</p>
+<p class="print-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>
+${body}
+${printBtn}`
+    };
+  }
+  if (variant === "named-page") {
+    return {
+      bodyClass: "cheat-sheet-doc",
+      extraHead: `<style>
+@media print {
+  body.cheat-sheet-doc { page: cheat-sheet; }
+  @page cheat-sheet {
+    size: letter;
+    margin: 18mm 16mm 22mm 16mm;
+    @top-left { content: "LearnHere · ${cssString(course.title)}"; font-size: 9pt; color: #333; }
+    @bottom-right { content: "Page " counter(page); font-size: 9pt; color: #333; }
+    @bottom-center { content: none; }
+  }
+}
+</style>`,
+      main: defaultMain
+    };
+  }
+  if (variant === "writing") {
+    return {
+      bodyClass: "cheat-sheet-doc",
+      // Unnamed @page is page-local (this <style> only ships on the Writing cheat sheet). The
+      // bottom-center reset stops the Wave 1 site-wide page number doubling up with "Page N of M".
+      extraHead: `<style>
+@media print {
+  @page {
+    size: letter;
+    margin: 18mm 16mm 22mm 16mm;
+    @top-left { content: "LearnHere · ${cssString(course.title)}"; font-size: 9pt; color: #333; }
+    @bottom-right { content: "Page " counter(page) " of " counter(pages); font-size: 9pt; color: #333; }
+    @bottom-center { content: none; }
+  }
+}
+</style>`,
+      main: `${crumbs}<p class="cheat-print-kicker">LearnHere · ${esc(course.title)}</p><div class="cheat-print-brand">${MARK}<span>LearnHere · ${esc(course.title)}</span></div><h1>Cheat sheet — ${esc(course.title)}</h1><p class="print-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>${body}${printBtn}`
+    };
+  }
+  return { main: defaultMain };
 }
 
 function lessonMeta(course) {

@@ -1791,451 +1791,638 @@ window.LEARNHERE = {
       "title": "Job Search and Employment Readiness in Canada",
       "shortTitle": "Job search",
       "navLabel": "Job search",
-      "lessons": 10,
+      "lessons": 14,
       "featured": true,
       "extra": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, guaranteed job, or legal, immigration, or Employment Insurance advice.",
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, government certificate, or legal, tax, or career advice.",
       "plan": {
         "id": "job-search-canada",
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": 8,
-        "hoursLabel": "About 8 hours in total: 10 lessons of about 43 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "statedHours": 17.5,
+        "hoursLabel": "About 17.5 hours in total: 14 lessons of about 62 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 2.8 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
-            "title": "Plan a search that fits your life",
+            "title": "List your skills and make a plan",
             "sections": [
               {
-                "id": "chapter-1-a-search-is-a-plan-not-any-job",
-                "title": "A search is a plan, not “any job”",
+                "id": "why-a-plan",
+                "title": "Why a plan helps",
                 "optional": false
               },
               {
-                "id": "chapter-2-treat-the-search-like-work-you-can-org",
-                "title": "Treat the search like work you can organize",
+                "id": "skills-inventory",
+                "title": "Build a skills inventory",
                 "optional": false
               },
               {
-                "id": "chapter-3-know-where-official-help-lives",
-                "title": "Know where official help lives",
+                "id": "rural-plan",
+                "title": "A plan that fits rural life",
                 "optional": false
               },
               {
-                "id": "worked-example-1-hours-that-will-actually-work",
-                "title": "Worked example 1. Hours that will actually work",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-one-page-master-list",
-                "title": "Worked example 2. A one-page master list",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pull skills from a hall job",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Put one task on a week plan",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-1",
+            "assignment": "l1-tryit",
             "quiz": true
           },
           {
             "n": 2,
-            "title": "Find postings on Job Bank and on alis",
+            "title": "Read a posting and match keywords",
             "sections": [
               {
-                "id": "chapter-1-start-with-official-canadian-job-board",
-                "title": "Start with official Canadian job boards",
+                "id": "parts-of-a-posting",
+                "title": "The parts of a posting",
                 "optional": false
               },
               {
-                "id": "chapter-2-search-with-a-title-and-a-place",
-                "title": "Search with a title and a place",
+                "id": "can-you-apply",
+                "title": "Decide if you can apply",
                 "optional": false
               },
               {
-                "id": "chapter-3-use-alis-beside-job-bank-not-instead-o",
-                "title": "Use alis beside Job Bank, not instead of thinking",
+                "id": "ats-keywords",
+                "title": "Keywords and applicant tracking systems",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-small-town-search",
-                "title": "Worked example 1. A small-town search",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-alis-for-the-how-job-bank-for-t",
-                "title": "Worked example 2. Alis for the how, Job Bank for the listings",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read the library posting",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Find a shared keyword",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-2",
+            "assignment": "l2-tryit",
             "quiz": true
           },
           {
             "n": 3,
-            "title": "Read a posting and decide if you can apply",
+            "title": "Write a Canadian résumé",
             "sections": [
               {
-                "id": "chapter-1-a-posting-is-a-set-of-instructions-not",
-                "title": "A posting is a set of instructions, not a poster",
+                "id": "canadian-rules",
+                "title": "What a Canadian résumé includes",
                 "optional": false
               },
               {
-                "id": "chapter-2-compare-the-posting-with-your-plan-and",
-                "title": "Compare the posting with your plan and your skills",
+                "id": "leave-off",
+                "title": "What to take off a draft",
                 "optional": false
               },
               {
-                "id": "chapter-3-decide-apply-tailor-first-or-wait",
-                "title": "Decide: apply, tailor first, or wait",
+                "id": "shape-and-order",
+                "title": "The shape of the page",
                 "optional": false
               },
               {
-                "id": "worked-example-1-matching-the-sample-attendant-p",
-                "title": "Worked example 1. Matching the sample attendant posting",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-posting-that-does-not-fit",
-                "title": "Worked example 2. A posting that does not fit",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spot personal details on a draft",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan a clean first line",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-3",
+            "assignment": "l3-tryit",
             "quiz": true
           },
           {
             "n": 4,
-            "title": "Build a master list of your skills and work history",
+            "title": "Write a short cover letter",
             "sections": [
               {
-                "id": "chapter-1-a-master-list-is-the-long-version-you-",
-                "title": "A master list is the long version you keep for yourself",
+                "id": "what-a-letter-is",
+                "title": "What a cover letter is for",
                 "optional": false
               },
               {
-                "id": "chapter-2-skills-results-and-work-you-might-over",
-                "title": "Skills, results, and work you might overlook",
+                "id": "opening-and-proof",
+                "title": "A clear opening and one proof",
                 "optional": false
               },
               {
-                "id": "chapter-3-references-and-how-to-keep-the-list-us",
-                "title": "References, and how to keep the list usable",
+                "id": "close-and-tone",
+                "title": "Close the letter and keep the tone calm",
                 "optional": false
               },
               {
-                "id": "worked-example-1-turning-volunteer-hours-into-sk",
-                "title": "Worked example 1. Turning volunteer hours into skills",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-asking-a-reference-early",
-                "title": "Worked example 2. Asking a reference early",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a weak draft",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan a better opening",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-4",
+            "assignment": "l4-tryit",
             "quiz": true
           },
           {
             "n": 5,
-            "title": "Write a Canadian resume for one job",
+            "title": "Apply online and use Job Bank",
             "sections": [
               {
-                "id": "chapter-1-tailor-the-page-to-one-posting",
-                "title": "Tailor the page to one posting",
+                "id": "what-job-bank-is",
+                "title": "What Job Bank is",
                 "optional": false
               },
               {
-                "id": "chapter-2-choose-a-layout-that-fits-your-history",
-                "title": "Choose a layout that fits your history",
+                "id": "apply-with-care",
+                "title": "Apply the way the posting says",
                 "optional": false
               },
               {
-                "id": "chapter-3-proofread-then-stop-adding-extras",
-                "title": "Proofread, then stop adding extras",
+                "id": "tracker",
+                "title": "Log every application",
                 "optional": false
               },
               {
-                "id": "worked-example-1-keywords-from-the-sample-postin",
-                "title": "Worked example 1. Keywords from the sample posting",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-choosing-a-layout",
-                "title": "Worked example 2. Choosing a layout",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a Job Bank-style result",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan a tracker row",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-5",
+            "assignment": "l5-tryit",
             "quiz": true
           },
           {
             "n": 6,
-            "title": "Write a short cover letter or email",
+            "title": "Use LinkedIn and local networks",
             "sections": [
               {
-                "id": "chapter-1-a-cover-letter-is-an-introduction-not-",
-                "title": "A cover letter is an introduction, not a second resume",
+                "id": "why-network",
+                "title": "Why networks matter",
                 "optional": false
               },
               {
-                "id": "chapter-2-a-simple-shape-that-official-pages-agr",
-                "title": "A simple shape that official pages agree on",
+                "id": "a-simple-profile",
+                "title": "A simple professional profile",
                 "optional": false
               },
               {
-                "id": "chapter-3-tailor-it-then-leave-it-alone",
-                "title": "Tailor it, then leave it alone",
+                "id": "rural-steps",
+                "title": "Local steps that still work",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-three-part-sampletown-email",
-                "title": "Worked example 1. A three-part Sampletown email",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-letter-that-tries-to-do-too-m",
-                "title": "Worked example 2. A letter that tries to do too much",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a profile draft",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the headline in order",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-6",
+            "assignment": "l6-tryit",
             "quiz": true
           },
           {
             "n": 7,
-            "title": "Apply online with care (accounts and attachments)",
+            "title": "Use the hidden job market",
             "sections": [
               {
-                "id": "chapter-1-follow-the-instructions-on-the-posting",
-                "title": "Follow the instructions on the posting",
+                "id": "what-hidden-means",
+                "title": "What the hidden job market is",
                 "optional": false
               },
               {
-                "id": "chapter-2-job-bank-accounts-alerts-and-your-sin",
-                "title": "Job Bank accounts, alerts, and your SIN",
+                "id": "pick-and-count",
+                "title": "Pick employers and read the signs",
                 "optional": false
               },
               {
-                "id": "chapter-3-attachments-forms-and-knowing-when-to-",
-                "title": "Attachments, forms, and knowing when to stop",
+                "id": "a-short-ask",
+                "title": "Write a short, polite ask",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-standard-account-without-extr",
-                "title": "Worked example 1. A Standard account without extra services",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-checking-an-attachment",
-                "title": "Worked example 2. Checking an attachment",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a local employer list",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan a subject line",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-7",
+            "assignment": "l7-tryit",
             "quiz": true
           },
           {
             "n": 8,
-            "title": "Prepare for an interview using official tips",
+            "title": "Ask for references and keep a clean list",
             "sections": [
               {
-                "id": "chapter-1-an-interview-is-a-meeting-not-a-verdic",
-                "title": "An interview is a meeting, not a verdict",
+                "id": "who-to-ask",
+                "title": "Who to ask",
                 "optional": false
               },
               {
-                "id": "chapter-2-star-stars-and-stories-you-can-tell-ho",
-                "title": "STAR, STARS, and stories you can tell honestly",
+                "id": "how-to-ask",
+                "title": "How to ask and how to brief them",
                 "optional": false
               },
               {
-                "id": "chapter-3-the-day-of-the-interview-and-your-ques",
-                "title": "The day of the interview, and your questions",
+                "id": "clean-the-list",
+                "title": "Clean a messy list",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-stars-card-for-sampletown",
-                "title": "Worked example 1. A STARS card for Sampletown",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-practice-run-with-a-friend",
-                "title": "Worked example 2. A practice run with a friend",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spot problems on a draft list",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the first remaining name",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-8",
+            "assignment": "l8-tryit",
             "quiz": true
           },
           {
             "n": 9,
-            "title": "After the interview: thank-you notes and next steps",
+            "title": "Prepare for an interview with STAR stories",
             "sections": [
               {
-                "id": "chapter-1-write-down-the-interview-while-you-rem",
-                "title": "Write down the interview while you remember it",
+                "id": "what-an-interview-is",
+                "title": "What an interview is",
                 "optional": false
               },
               {
-                "id": "chapter-2-send-a-short-specific-thank-you",
-                "title": "Send a short, specific thank-you",
+                "id": "star-shape",
+                "title": "The STAR shape",
                 "optional": false
               },
               {
-                "id": "chapter-3-if-you-hear-nothing-or-you-hear-no",
-                "title": "If you hear nothing — or you hear no",
+                "id": "the-three-parts",
+                "title": "Before, during and after",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-same-day-thank-you",
-                "title": "Worked example 1. A same-day thank-you",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-notes-that-help-the-next-interv",
-                "title": "Worked example 2. Notes that help the next interview",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a source story",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the situation line",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
               }
             ],
-            "assignment": "self-check-9",
+            "assignment": "l9-tryit",
             "quiz": true
           },
           {
             "n": 10,
-            "title": "Offers, pay questions, and when to ask a person for help",
+            "title": "Handle behavioural and tricky questions",
             "sections": [
               {
-                "id": "chapter-1-an-offer-is-more-than-one-pay-number",
-                "title": "An offer is more than one pay number",
+                "id": "types-of-questions",
+                "title": "Types of questions",
                 "optional": false
               },
               {
-                "id": "chapter-2-questions-you-can-write-down-and-ones-",
-                "title": "Questions you can write down — and ones this course will not answer",
+                "id": "tricky-legal",
+                "title": "Tricky but legal questions",
                 "optional": false
               },
               {
-                "id": "chapter-3-accepting-refusing-and-finishing-this-",
-                "title": "Accepting, refusing, and finishing this course",
+                "id": "not-appropriate",
+                "title": "Questions that are not appropriate",
                 "optional": false
               },
               {
-                "id": "worked-example-1-reading-beyond-the-hourly-figur",
-                "title": "Worked example 1. Reading beyond the hourly figure",
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
                 "optional": false
               },
               {
-                "id": "worked-example-2-two-sample-dates",
-                "title": "Worked example 2. Two sample dates",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort a question list",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan a wage opening",
                 "optional": false
               },
               {
-                "id": "optional-discussion-council-study-group",
-                "title": "Optional discussion (council study group)",
-                "optional": true
-              },
-              {
-                "id": "capstone",
-                "title": "Capstone",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "jobsearch-capstone",
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Send a thank-you note and follow up",
+            "sections": [
+              {
+                "id": "why-thanks",
+                "title": "Why a thank-you note helps",
+                "optional": false
+              },
+              {
+                "id": "follow-up-timing",
+                "title": "When to follow up",
+                "optional": false
+              },
+              {
+                "id": "rewrite-a-weak-note",
+                "title": "Rewrite a weak note",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read interview notes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the subject line",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 9 and 10",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Compare offers and know the basic rules",
+            "sections": [
+              {
+                "id": "more-than-wage",
+                "title": "Look at more than the hourly wage",
+                "optional": false
+              },
+              {
+                "id": "alberta-standards",
+                "title": "Alberta employment standards, in brief",
+                "optional": false
+              },
+              {
+                "id": "notice-and-choice",
+                "title": "Notice, time to think, and a written offer",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read two offers",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the weekly pay for Offer A",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Plan the first 90 days",
+            "sections": [
+              {
+                "id": "why-90-days",
+                "title": "Why the first 90 days matter",
+                "optional": false
+              },
+              {
+                "id": "notice-rule",
+                "title": "Notice in the first 90 days",
+                "optional": false
+              },
+              {
+                "id": "fill-the-plan",
+                "title": "Fill a 30-60-90 plan",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a 90-day file",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the first 30-day line",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Run a complete search week",
+            "sections": [
+              {
+                "id": "mix-the-week",
+                "title": "Mix posted jobs, hidden work and practice",
+                "optional": false
+              },
+              {
+                "id": "keep-going",
+                "title": "Keep going without burning out",
+                "optional": false
+              },
+              {
+                "id": "safety-and-records",
+                "title": "Safety, records and next steps",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read the weekly rules",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the hours",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: the whole course",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
             "quiz": true
           }
         ]
@@ -2243,368 +2430,616 @@ window.LEARNHERE = {
     },
     {
       "id": "outlook-workplace-email",
-      "title": "Microsoft Outlook and Workplace Email Habits (Canada)",
+      "title": "Microsoft Outlook for the Workplace (Canada)",
       "shortTitle": "Outlook email",
       "navLabel": "Outlook",
-      "lessons": 8,
+      "lessons": 14,
       "featured": true,
       "extra": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or Microsoft Office Specialist certification.",
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft Office Specialist certification, or legal, tax, privacy, or employment advice.",
       "plan": {
         "id": "outlook-workplace-email",
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": 7.1,
-        "hoursLabel": "About 7.1 hours in total: 8 lessons of about 48 minutes each, plus the final exam. Calculated from the word count (150 words a minute) and the activities in each lesson. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "statedHours": 17.3,
+        "hoursLabel": "About 17.3 hours in total: 14 lessons of about 61 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 2.8 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
-            "title": "Open Outlook and find Mail and Calendar",
+            "title": "Find your way around Outlook",
             "sections": [
               {
-                "id": "chapter-1-what-outlook-is-and-how-you-start-it",
-                "title": "What Outlook is, and how you start it",
+                "id": "what-outlook-is",
+                "title": "What Outlook is for",
                 "optional": false
               },
               {
-                "id": "chapter-2-find-mail-calendar-people-and-tasks",
-                "title": "Find Mail, Calendar, People, and Tasks",
+                "id": "window-parts",
+                "title": "The parts of the window",
                 "optional": false
               },
               {
-                "id": "chapter-3-look-around-without-sending-yet",
-                "title": "Look around without sending yet",
+                "id": "move-and-choose",
+                "title": "Move between Mail and Calendar",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-first-practice-session",
-                "title": "Worked example 1. A first practice session",
+                "id": "which-outlook",
+                "title": "Which Outlook you have",
                 "optional": false
               },
               {
-                "id": "worked-example-2-the-library-computer-looks-diff",
-                "title": "Worked example 2. The library computer looks different",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Open Mail and read one message",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Open the work week",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "self-check-1",
+            "assignment": "l1-tryit",
             "quiz": true
           },
           {
             "n": 2,
-            "title": "Write and send a clear message",
+            "title": "Write a clear workplace message",
             "sections": [
               {
-                "id": "chapter-1-start-a-new-message",
-                "title": "Start a new message",
+                "id": "subject-and-greeting",
+                "title": "Start with a subject people can search",
                 "optional": false
               },
               {
-                "id": "chapter-2-write-a-subject-and-a-short-body",
-                "title": "Write a subject and a short body",
+                "id": "body-and-tone",
+                "title": "Keep the body short and kind",
                 "optional": false
               },
               {
-                "id": "chapter-3-send-the-message-then-check-that-it-we",
-                "title": "Send the message, then check that it went",
+                "id": "canadian-spelling",
+                "title": "Use Canadian spelling in the body",
                 "optional": false
               },
               {
-                "id": "worked-example-1-confirming-saturday-setup",
-                "title": "Worked example 1. Confirming Saturday setup",
+                "id": "mistakes",
+                "title": "Common mistakes when you write",
                 "optional": false
               },
               {
-                "id": "worked-example-2-fixing-a-weak-subject",
-                "title": "Worked example 2. Fixing a weak subject",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn a vague subject into a clear one",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix an American spelling before you send",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "self-check-2",
+            "assignment": "l2-tryit",
             "quiz": true
           },
           {
             "n": 3,
-            "title": "Reply, Reply All, Forward, and To / Cc / Bcc",
+            "title": "Reply, Reply All, and copies",
             "sections": [
               {
-                "id": "chapter-1-reply-reply-all-and-forward",
-                "title": "Reply, Reply All, and Forward",
+                "id": "reply-choices",
+                "title": "Pick Reply, Reply All or Forward",
                 "optional": false
               },
               {
-                "id": "chapter-2-subjects-attachments-and-a-new-set-of-",
-                "title": "Subjects, attachments, and a new set of names",
+                "id": "cc-and-bcc",
+                "title": "Use To, Cc and Bcc on purpose",
                 "optional": false
               },
               {
-                "id": "chapter-3-to-cc-and-bcc",
-                "title": "To, Cc, and Bcc",
+                "id": "when-to-use",
+                "title": "Match the tool to the situation",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-private-yes-then-a-group-upda",
-                "title": "Worked example 1. A private yes, then a group update",
+                "id": "mistakes",
+                "title": "Mix-ups with Reply All and Bcc",
                 "optional": false
               },
               {
-                "id": "worked-example-2-forwarding-the-heater-note",
-                "title": "Worked example 2. Forwarding the heater note",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Reply only to the sender",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Add a courtesy copy and a quiet copy",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "self-check-3",
+            "assignment": "l3-tryit",
             "quiz": true
           },
           {
             "n": 4,
-            "title": "Attachments and a professional tone",
+            "title": "Attach a file or share a link",
             "sections": [
               {
-                "id": "chapter-1-attach-a-file-then-open-or-save-one-yo",
-                "title": "Attach a file, then open or save one you receive",
+                "id": "attachments",
+                "title": "Attach a small file as a copy",
                 "optional": false
               },
               {
-                "id": "chapter-2-treat-unexpected-files-with-care-and-a",
-                "title": "Treat unexpected files with care, and add a simple signature",
+                "id": "onedrive-links",
+                "title": "Share a large file as a OneDrive link",
                 "optional": false
               },
               {
-                "id": "chapter-3-check-the-tone-before-you-send",
-                "title": "Check the tone before you send",
+                "id": "size-and-safety",
+                "title": "Check size, names and privacy",
                 "optional": false
               },
               {
-                "id": "worked-example-1-attaching-a-chair-count-note",
-                "title": "Worked example 1. Attaching a chair-count note",
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
                 "optional": false
               },
               {
-                "id": "worked-example-2-an-angry-draft-that-waits",
-                "title": "Worked example 2. An angry draft that waits",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Attach a short notice",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Share a heavy photo set",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "self-check-4",
+            "assignment": "l4-tryit",
             "quiz": true
           },
           {
             "n": 5,
-            "title": "Folders, flags, and finding a message later",
+            "title": "Folders, flags, and Search",
             "sections": [
               {
-                "id": "chapter-1-create-a-folder-and-file-a-message",
-                "title": "Create a folder and file a message",
+                "id": "folders",
+                "title": "Put a message where you will look for it",
                 "optional": false
               },
               {
-                "id": "chapter-2-flag-a-message-you-must-follow-up",
-                "title": "Flag a message you must follow up",
+                "id": "categories-and-flags",
+                "title": "Mark a message without moving it",
                 "optional": false
               },
               {
-                "id": "chapter-3-search-when-you-cannot-remember-the-fo",
-                "title": "Search when you cannot remember the folder",
+                "id": "search",
+                "title": "Find a message by a word, a person or a date",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-saturday-market-folder",
-                "title": "Worked example 1. A Saturday market folder",
+                "id": "mistakes",
+                "title": "Filing and search mix-ups",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-flag-with-a-thursday-reminder",
-                "title": "Worked example 2. A flag with a Thursday reminder",
+                "id": "worked-example-1",
+                "title": "Worked example 1. File a library package",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Search for a gravel word",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "self-check-5",
+            "assignment": "l5-tryit",
             "quiz": true
           },
           {
             "n": 6,
-            "title": "Spot junk and phishing without panicking",
+            "title": "Rules and Focused Inbox",
             "sections": [
               {
-                "id": "chapter-1-junk-mail-is-not-the-same-as-a-phishin",
-                "title": "Junk mail is not the same as a phishing trap",
+                "id": "rules",
+                "title": "Let Outlook file the mail that always goes to one place",
                 "optional": false
               },
               {
-                "id": "chapter-2-look-before-you-click",
-                "title": "Look before you click",
+                "id": "focused-inbox",
+                "title": "Keep workplace mail in Focused",
                 "optional": false
               },
               {
-                "id": "chapter-3-what-to-do-next-without-panic",
-                "title": "What to do next, without panic",
+                "id": "mistakes",
+                "title": "Rules that fire too often, or not at all",
                 "optional": false
               },
               {
-                "id": "worked-example-1-message-4-stays-unclicked",
-                "title": "Worked example 1. Message 4 stays unclicked",
+                "id": "everyday-use",
+                "title": "When to build a rule, and when to file by hand",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-newsletter-that-is-only-junk",
-                "title": "Worked example 2. A newsletter that is only junk",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Write a vendor rule",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Rescue a message from Other",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "self-check-6",
+            "assignment": "l6-tryit",
             "quiz": true
           },
           {
             "n": 7,
-            "title": "Calendar: appointments and a simple meeting",
+            "title": "Junk, phishing, and privacy",
             "sections": [
               {
-                "id": "chapter-1-an-appointment-is-not-the-same-as-a-me",
-                "title": "An appointment is not the same as a meeting",
+                "id": "junk-and-phishing",
+                "title": "Tell bulk mail from a fake request",
                 "optional": false
               },
               {
-                "id": "chapter-2-create-an-appointment",
-                "title": "Create an appointment",
+                "id": "casl-and-privacy",
+                "title": "CASL basics and what not to put in mail",
                 "optional": false
               },
               {
-                "id": "chapter-3-create-a-simple-meeting",
-                "title": "Create a simple meeting",
+                "id": "what-to-do",
+                "title": "Report, block, and then stop",
                 "optional": false
               },
               {
-                "id": "worked-example-1-a-private-review-hour",
-                "title": "Worked example 1. A private review hour",
+                "id": "mistakes",
+                "title": "Panic, payment, and over-reporting",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-short-briefing-with-jordan",
-                "title": "Worked example 2. A short briefing with Jordan",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort a prize flyer",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Stop a look-alike payroll message",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "self-check-7",
+            "assignment": "l7-tryit",
             "quiz": true
           },
           {
             "n": 8,
-            "title": "Contacts, tasks, and good daily habits",
+            "title": "Calendar views and time zones",
             "sections": [
               {
-                "id": "chapter-1-people-save-a-name-you-will-write-to-a",
-                "title": "People: save a name you will write to again",
+                "id": "calendar-views",
+                "title": "Pick a view that matches the work",
                 "optional": false
               },
               {
-                "id": "chapter-2-tasks-a-to-do-item-you-can-find-again",
-                "title": "Tasks: a to-do item you can find again",
+                "id": "appointments",
+                "title": "Add a simple event",
                 "optional": false
               },
               {
-                "id": "chapter-3-a-calmer-workday-in-outlook",
-                "title": "A calmer workday in Outlook",
+                "id": "time-zones",
+                "title": "Alberta Mountain time and Saskatchewan Central time",
                 "optional": false
               },
               {
-                "id": "worked-example-1-saving-jordan-as-a-contact",
-                "title": "Worked example 1. Saving Jordan as a contact",
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
                 "optional": false
               },
               {
-                "id": "worked-example-2-a-saturday-chair-task",
-                "title": "Worked example 2. A Saturday chair task",
+                "id": "worked-example-1",
+                "title": "Worked example 1. Add a library board event",
                 "optional": false
               },
               {
-                "id": "try-it",
-                "title": "Try it",
+                "id": "worked-example-2",
+                "title": "Worked example 2. Switch to Work week before you add a mid-week call",
                 "optional": false
               },
               {
-                "id": "discussion-optional",
-                "title": "Discussion (optional)",
-                "optional": false
-              },
-              {
-                "id": "capstone",
-                "title": "Capstone",
+                "id": "self-check",
+                "title": "Self-check",
                 "optional": false
               }
             ],
-            "assignment": "outlook-capstone",
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Schedule a meeting and a Teams invite",
+            "sections": [
+              {
+                "id": "scheduling-meetings",
+                "title": "Invite the people who should be there",
+                "optional": false
+              },
+              {
+                "id": "teams-invites",
+                "title": "Add a join link for people who cannot drive in",
+                "optional": false
+              },
+              {
+                "id": "scheduling-assistant",
+                "title": "Look at other people's free and busy time",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Double invites and missing links",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build a short planning meeting",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use the assistant to avoid a clash",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Contacts and contact lists",
+            "sections": [
+              {
+                "id": "people-and-contacts",
+                "title": "Save a person you will write to again",
+                "optional": false
+              },
+              {
+                "id": "distribution-lists",
+                "title": "Build a list you can address in one step",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Duplicate cards and stale lists",
+                "optional": false
+              },
+              {
+                "id": "everyday-use",
+                "title": "Use the list, then check the names",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Save a new library volunteer",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Build a short volunteer list",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Tasks and To Do from a message",
+            "sections": [
+              {
+                "id": "flags-and-todo",
+                "title": "Turn a follow-up into a task you can see",
+                "optional": false
+              },
+              {
+                "id": "due-dates",
+                "title": "Pick a date you can actually meet",
+                "optional": false
+              },
+              {
+                "id": "from-a-message",
+                "title": "Make a task from the message you still need",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Flags with no date and lists that never get reviewed",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Make one task from a request",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Clean a stale list",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 9 to 11",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Signatures and Automatic Replies",
+            "sections": [
+              {
+                "id": "signatures",
+                "title": "Put your name and role under every message",
+                "optional": false
+              },
+              {
+                "id": "automatic-replies",
+                "title": "Tell people when you are away, and who can help",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Signatures that grow, and replies that never end",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build a short staff signature",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Set a dated Automatic Reply",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Archive mail and clean the mailbox",
+            "sections": [
+              {
+                "id": "archive",
+                "title": "Move old mail out of the working mailbox",
+                "optional": false
+              },
+              {
+                "id": "cleanup",
+                "title": "Find what is using the space",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Deleting the record, and ignoring the largest folder",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Archive a finished thread",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Find the folder that is using the space",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Shortcuts and a Friday wrap-up",
+            "sections": [
+              {
+                "id": "mail-shortcuts",
+                "title": "Move through mail without a long mouse path",
+                "optional": false
+              },
+              {
+                "id": "friday-wrap",
+                "title": "Close the week so Monday is calmer",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Sending too soon, and mixing up Find and Forward",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Use Windows keys on one message",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use Mac keys on the same kind of work",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 12 to 14",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
             "quiz": true
           }
         ]
@@ -2612,14 +3047,813 @@ window.LEARNHERE = {
     },
     {
       "id": "bookkeeping-fundamentals-canada",
-      "title": "Bookkeeping Fundamentals in Canada",
+      "title": "Bookkeeping Fundamentals (Canada)",
       "shortTitle": "Bookkeeping",
       "navLabel": "Bookkeeping",
-      "lessons": 5,
+      "lessons": 15,
       "featured": false,
       "extra": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, bookkeeping licence, or tax, accounting, payroll, or audit advice.",
-      "plan": null
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, bookkeeping licence, CPA credential, or tax, accounting, payroll, or audit advice.",
+      "plan": {
+        "id": "bookkeeping-fundamentals-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 18.5,
+        "hoursLabel": "About 18.5 hours in total: 15 lessons of about 62 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 3 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "What bookkeeping is, and which records to keep",
+            "sections": [
+              {
+                "id": "what-it-is",
+                "title": "What bookkeeping is for",
+                "optional": false
+              },
+              {
+                "id": "why-records",
+                "title": "Why records matter in Canada",
+                "optional": false
+              },
+              {
+                "id": "which-events",
+                "title": "Which events go in the books",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A hall supper invoice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A cash receipt for shop rags",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "The accounting equation",
+            "sections": [
+              {
+                "id": "the-equation",
+                "title": "Assets equal liabilities plus equity",
+                "optional": false
+              },
+              {
+                "id": "sort-items",
+                "title": "Sort each item before you add",
+                "optional": false
+              },
+              {
+                "id": "why-it-helps",
+                "title": "Why the equation helps you find errors",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Put the equation to work",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Add a short shop list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A customer pays an old bill",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Use a chart of accounts",
+            "sections": [
+              {
+                "id": "what-a-chart-is",
+                "title": "What a chart of accounts is",
+                "optional": false
+              },
+              {
+                "id": "gst-accounts",
+                "title": "GST accounts on the chart",
+                "optional": false
+              },
+              {
+                "id": "how-to-code",
+                "title": "How to code an event",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Use the chart every time",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Code a bank receipt",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Code GST on a sale",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Debits, credits and T-accounts",
+            "sections": [
+              {
+                "id": "two-sides",
+                "title": "Every event has a debit and a credit",
+                "optional": false
+              },
+              {
+                "id": "t-accounts",
+                "title": "How a T-account works",
+                "optional": false
+              },
+              {
+                "id": "how-to-decide",
+                "title": "How to decide the two sides",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Decide the sides with a short test",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Owner invests cash",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pay for supplies",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Write journal entries",
+            "sections": [
+              {
+                "id": "the-journal",
+                "title": "What the general journal is for",
+                "optional": false
+              },
+              {
+                "id": "how-to-write",
+                "title": "How to write an entry",
+                "optional": false
+              },
+              {
+                "id": "compound-entries",
+                "title": "Compound entries and care with tax",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Write the entry, then add it",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A credit sale with GST",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pay shop rent",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Post to the general ledger",
+            "sections": [
+              {
+                "id": "what-the-ledger-is",
+                "title": "What the general ledger is",
+                "optional": false
+              },
+              {
+                "id": "how-to-post",
+                "title": "How to post a line",
+                "optional": false
+              },
+              {
+                "id": "several-accounts",
+                "title": "Several accounts at once",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Post slowly and tick as you go",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Post the Cash T-account into a ledger",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Post a collection",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Prepare a trial balance",
+            "sections": [
+              {
+                "id": "what-it-is",
+                "title": "What a trial balance is",
+                "optional": false
+              },
+              {
+                "id": "when-it-fails",
+                "title": "What to try when it does not add up",
+                "optional": false
+              },
+              {
+                "id": "how-to-prepare",
+                "title": "How to prepare a clean trial balance",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Build the list from the ledger, not from memory",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Add a short hall trial balance",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A wrong-side error",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "GST and HST in Canada",
+            "sections": [
+              {
+                "id": "rates",
+                "title": "What rate to charge",
+                "optional": false
+              },
+              {
+                "id": "small-supplier",
+                "title": "When a business must register",
+                "optional": false
+              },
+              {
+                "id": "itc",
+                "title": "Input tax credits and net owing",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Work out GST with two careful adds",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. GST on a hall invoice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Four-quarter test",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Adjusting entries at month-end",
+            "sections": [
+              {
+                "id": "why-adjust",
+                "title": "Why books need adjustments",
+                "optional": false
+              },
+              {
+                "id": "prepaid-and-supplies",
+                "title": "Prepaid amounts and supplies",
+                "optional": false
+              },
+              {
+                "id": "accruals-and-depreciation",
+                "title": "Accruals and simple depreciation",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Make a short month-end checklist",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. One month of prepaid insurance",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. One month of straight-line depreciation",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "The income statement and owner's equity",
+            "sections": [
+              {
+                "id": "income-statement",
+                "title": "What an income statement shows",
+                "optional": false
+              },
+              {
+                "id": "equity-statement",
+                "title": "The statement of owner's equity",
+                "optional": false
+              },
+              {
+                "id": "how-to-build",
+                "title": "How to build the two statements from the accounts",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Build the income statement from adjusted amounts",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A short hall income statement",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ending capital",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "The balance sheet and a simple cash-flow summary",
+            "sections": [
+              {
+                "id": "balance-sheet",
+                "title": "What a balance sheet shows",
+                "optional": false
+              },
+              {
+                "id": "cash-flow",
+                "title": "A simple cash-flow summary",
+                "optional": false
+              },
+              {
+                "id": "how-to-link",
+                "title": "How the three statements link",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Make the three statements agree",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A short shop balance sheet",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A simple cash-flow check",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Bank reconciliation",
+            "sections": [
+              {
+                "id": "why-rec",
+                "title": "Why the bank and the books differ",
+                "optional": false
+              },
+              {
+                "id": "how-to",
+                "title": "How to complete the two sides",
+                "optional": false
+              },
+              {
+                "id": "nsf-and-fees",
+                "title": "NSF cheques, fees and care with dates",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Tick the statement against the books",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A short rec that agrees",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Two outstanding cheques",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Receivables, payables and aging",
+            "sections": [
+              {
+                "id": "ar-and-ap",
+                "title": "Recording receivables and payables",
+                "optional": false
+              },
+              {
+                "id": "aging",
+                "title": "How to age invoices",
+                "optional": false
+              },
+              {
+                "id": "payables-habit",
+                "title": "The same habit on the payables side",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Keep a list that matches the ledger",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Age one old invoice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Record a payment of a credit sale",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Closing entries and the full cycle",
+            "sections": [
+              {
+                "id": "why-close",
+                "title": "Why temporary accounts are closed",
+                "optional": false
+              },
+              {
+                "id": "post-closing",
+                "title": "The post-closing trial balance",
+                "optional": false
+              },
+              {
+                "id": "when-to-get-help",
+                "title": "When to get help, and what this course is not",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Close in order, then check",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Close a short set of accounts",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. What remains on a post-closing trial balance",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: the whole course",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          },
+          {
+            "n": 15,
+            "title": "Payroll in Canada",
+            "sections": [
+              {
+                "id": "what-payroll",
+                "title": "What a payroll record has to show",
+                "optional": false
+              },
+              {
+                "id": "deductions",
+                "title": "CPP, EI and income tax",
+                "optional": false
+              },
+              {
+                "id": "employer",
+                "title": "The employer's share and the remittance",
+                "optional": false
+              },
+              {
+                "id": "slips",
+                "title": "T4 and ROE basics",
+                "optional": false
+              },
+              {
+                "id": "journal",
+                "title": "Payroll journal entries",
+                "optional": false
+              },
+              {
+                "id": "in-practice",
+                "title": "Work a sample pay with given amounts",
+                "optional": false
+              },
+              {
+                "id": "short-points",
+                "title": "Short points to keep",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Split a sample pay",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Record the remittance",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l15-tryit",
+            "quiz": true
+          }
+        ]
+      }
     },
     {
       "id": "invoices-expenses-gst-canada",
@@ -2656,14 +3890,575 @@ window.LEARNHERE = {
     },
     {
       "id": "workplace-writing-grammar-canada",
-      "title": "Workplace Writing and Grammar (Canadian Spelling)",
+      "title": "Workplace Writing and Grammar (Canada)",
       "shortTitle": "Workplace writing",
       "navLabel": "Writing",
-      "lessons": 5,
+      "lessons": 14,
       "featured": false,
       "extra": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or Translation Bureau or editing credential.",
-      "plan": null
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Translation Bureau or editing credential, or legal, tax, or career advice.",
+      "plan": {
+        "id": "workplace-writing-grammar-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.2,
+        "hoursLabel": "About 17.2 hours in total: 14 lessons of about 61 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 2.8 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Audience, purpose and planning",
+            "sections": [
+              {
+                "id": "purpose-and-reader",
+                "title": "Name the purpose and the reader",
+                "optional": false
+              },
+              {
+                "id": "most-important-first",
+                "title": "Put the most important information first",
+                "optional": false
+              },
+              {
+                "id": "plan-before-you-write",
+                "title": "Make a short plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Name the purpose of a short email",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Name the reader before you write",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Plain language",
+            "sections": [
+              {
+                "id": "what-plain-language-is",
+                "title": "What plain language is",
+                "optional": false
+              },
+              {
+                "id": "short-words-and-you",
+                "title": "Use short words, and speak to you",
+                "optional": false
+              },
+              {
+                "id": "cut-the-extra",
+                "title": "Cut what the reader does not need",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Rewrite a wordy booking line",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Change the applicant to you",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Canadian spelling, dates and money",
+            "sections": [
+              {
+                "id": "canadian-spelling",
+                "title": "Choose Canadian spelling",
+                "optional": false
+              },
+              {
+                "id": "capitals-and-dates",
+                "title": "Use capitals and dates with care",
+                "optional": false
+              },
+              {
+                "id": "numbers-and-money",
+                "title": "Write numbers and money clearly",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix US spelling in a library notice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Rewrite an ambiguous date",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Sentence structure",
+            "sections": [
+              {
+                "id": "complete-sentences",
+                "title": "Write a complete sentence",
+                "optional": false
+              },
+              {
+                "id": "run-ons-and-agreement",
+                "title": "Fix run-ons, then make verbs agree",
+                "optional": false
+              },
+              {
+                "id": "one-idea",
+                "title": "Keep one idea in view",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Finish a because fragment",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Split a run-on",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Punctuation that changes meaning",
+            "sections": [
+              {
+                "id": "commas-and-lists",
+                "title": "Use commas so a list is clear",
+                "optional": false
+              },
+              {
+                "id": "apostrophes",
+                "title": "Use an apostrophe for belonging or a missing letter",
+                "optional": false
+              },
+              {
+                "id": "other-marks",
+                "title": "Use other marks lightly and on purpose",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a list and a possessive",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Test it's and its",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Active voice and strong verbs",
+            "sections": [
+              {
+                "id": "active-voice",
+                "title": "Put the doer first",
+                "optional": false
+              },
+              {
+                "id": "strong-verbs",
+                "title": "Choose a strong verb",
+                "optional": false
+              },
+              {
+                "id": "when-passive-is-ok",
+                "title": "Know when the passive is still useful",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Name the council as the doer",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Name the desk as the doer",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Words that are easy to mix up",
+            "sections": [
+              {
+                "id": "sound-alike-words",
+                "title": "Test the word you mean",
+                "optional": false
+              },
+              {
+                "id": "practise-and-practice",
+                "title": "Practise, practice, and a few more pairs",
+                "optional": false
+              },
+              {
+                "id": "agreement-in-use",
+                "title": "Choose the word that fits the sentence",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix practise and your",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix affect and lose its",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Clear emails",
+            "sections": [
+              {
+                "id": "email-parts",
+                "title": "Know the parts of a workplace email",
+                "optional": false
+              },
+              {
+                "id": "subject-lines",
+                "title": "Write a subject the reader can use",
+                "optional": false
+              },
+              {
+                "id": "one-ask",
+                "title": "Lead with one clear ask",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Replace a weak subject",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Choose a workplace greeting",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Memos and notices",
+            "sections": [
+              {
+                "id": "memo-shape",
+                "title": "Shape a staff memo",
+                "optional": false
+              },
+              {
+                "id": "notices-and-postings",
+                "title": "Write a public notice",
+                "optional": false
+              },
+              {
+                "id": "action-line",
+                "title": "Make the action easy to do",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build the heading block of a memo",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Add an action line to a notice",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Bad news and polite refusals",
+            "sections": [
+              {
+                "id": "bad-news-shape",
+                "title": "Be clear, then be polite",
+                "optional": false
+              },
+              {
+                "id": "polite-refusal",
+                "title": "Write a polite no that still says no",
+                "optional": false
+              },
+              {
+                "id": "tone-limits",
+                "title": "Stay honest about what you can offer",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Soften a blunt room refusal",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Refuse a fee waiver without sounding sharp",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Meeting minutes",
+            "sections": [
+              {
+                "id": "minutes-parts",
+                "title": "Record what was decided",
+                "optional": false
+              },
+              {
+                "id": "action-items",
+                "title": "Give every action an owner and a deadline",
+                "optional": false
+              },
+              {
+                "id": "minutes-style",
+                "title": "Keep minutes short, plain and consistent",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn notes into a Present line and a motion",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Write an action line a board can check",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Short reports and proposals",
+            "sections": [
+              {
+                "id": "short-report",
+                "title": "Write a short report with a purpose and a recommendation",
+                "optional": false
+              },
+              {
+                "id": "proposals",
+                "title": "Ask for a decision in a short proposal",
+                "optional": false
+              },
+              {
+                "id": "report-facts",
+                "title": "Keep facts and advice easy to tell apart",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build a three-part report",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Turn a wish into a proposal",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Editing and proofreading",
+            "sections": [
+              {
+                "id": "proof-for-meaning",
+                "title": "Read once for meaning",
+                "optional": false
+              },
+              {
+                "id": "a-check-list",
+                "title": "Read again for wording, then use a list",
+                "optional": false
+              },
+              {
+                "id": "last-look",
+                "title": "Make the last look count",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Catch a wrong year and a wrong amount",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Make a verb pair match",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "A complete workplace message",
+            "sections": [
+              {
+                "id": "one-full-message",
+                "title": "Use the whole process on one message",
+                "optional": false
+              },
+              {
+                "id": "last-pass",
+                "title": "Run a final checklist",
+                "optional": false
+              },
+              {
+                "id": "after-the-course",
+                "title": "Take the habits to work",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Replace Stuff with a usable subject",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Run the final list on a finished draft",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: the whole course",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
     },
     {
       "id": "everyday-math-numeracy",
@@ -2689,25 +4484,1282 @@ window.LEARNHERE = {
     },
     {
       "id": "writing-simple-grant-application-canada",
-      "title": "Writing a Simple Grant Application in Canada",
+      "title": "Writing a Simple Grant Application (Canada)",
       "shortTitle": "Grant writing",
       "navLabel": "Grants",
-      "lessons": 5,
+      "lessons": 14,
       "featured": false,
       "extra": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or grant-consultant certification. It is not a promise of funding.",
-      "plan": null
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or grant-consultant certification. It is not a promise of funding, and it is not legal, tax, or fundraising advice.",
+      "plan": {
+        "id": "writing-simple-grant-application-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.3,
+        "hoursLabel": "About 17.3 hours in total: 14 lessons of about 61 minutes each, 3 longer projects (about 135 minutes), plus about 45 minutes for the final exam. That includes about 2.8 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Get ready to apply",
+            "sections": [
+              {
+                "id": "what-a-grant-is",
+                "title": "What a grant is, and what it is not",
+                "optional": false
+              },
+              {
+                "id": "legal-status",
+                "title": "Know your group's legal status",
+                "optional": false
+              },
+              {
+                "id": "fit-and-capacity",
+                "title": "Check fit and capacity",
+                "optional": false
+              },
+              {
+                "id": "readiness-mistakes",
+                "title": "Common readiness mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Name the legal status",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Test whether the work would still happen",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Find Canadian funders",
+            "sections": [
+              {
+                "id": "official-lists",
+                "title": "Start on official lists",
+                "optional": false
+              },
+              {
+                "id": "alberta-programs",
+                "title": "Alberta programs you will hear about",
+                "optional": false
+              },
+              {
+                "id": "match-the-project",
+                "title": "Match the project to the program",
+                "optional": false
+              },
+              {
+                "id": "search-mistakes",
+                "title": "Common search mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort a facility project from a program",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read who may apply",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Read who may apply and what the guide allows",
+            "sections": [
+              {
+                "id": "read-before-you-write",
+                "title": "Read the guide before you write",
+                "optional": false
+              },
+              {
+                "id": "allowed-costs",
+                "title": "Allowed costs and refused costs",
+                "optional": false
+              },
+              {
+                "id": "when-one-line-fails",
+                "title": "When one line does not fit",
+                "optional": false
+              },
+              {
+                "id": "guide-mistakes",
+                "title": "Common guide mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the closing date first",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Spot a refused cost in a draft budget",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Write a needs statement with local facts",
+            "sections": [
+              {
+                "id": "what-a-need-is",
+                "title": "What a needs statement is for",
+                "optional": false
+              },
+              {
+                "id": "local-facts",
+                "title": "Gather facts you can stand behind",
+                "optional": false
+              },
+              {
+                "id": "cut-vague-claims",
+                "title": "Cut vague claims",
+                "optional": false
+              },
+              {
+                "id": "need-mistakes",
+                "title": "Common needs-statement mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn a vague line into a local fact",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Keep the source beside the number",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Set goals and measurable outcomes",
+            "sections": [
+              {
+                "id": "goals-and-outcomes",
+                "title": "Goals, outcomes and activities",
+                "optional": false
+              },
+              {
+                "id": "logic-model",
+                "title": "A simple logic model",
+                "optional": false
+              },
+              {
+                "id": "measurable",
+                "title": "Make the outcome measurable",
+                "optional": false
+              },
+              {
+                "id": "outcome-mistakes",
+                "title": "Common outcome mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Rewrite a soft outcome",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Tell an output from an outcome",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Build a project workplan and timeline",
+            "sections": [
+              {
+                "id": "why-a-workplan",
+                "title": "Why a workplan matters",
+                "optional": false
+              },
+              {
+                "id": "tasks-owners-dates",
+                "title": "Tasks, owners and dates",
+                "optional": false
+              },
+              {
+                "id": "timeline",
+                "title": "Show the months in order",
+                "optional": false
+              },
+              {
+                "id": "workplan-mistakes",
+                "title": "Common workplan mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Assign an owner from a fact list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Put tasks in month order",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Build a realistic CA$ budget",
+            "sections": [
+              {
+                "id": "budget-shape",
+                "title": "What a simple grant budget includes",
+                "optional": false
+              },
+              {
+                "id": "gst-and-alberta",
+                "title": "GST in Alberta, and what to check",
+                "optional": false
+              },
+              {
+                "id": "match-and-inkind",
+                "title": "Cash match and in-kind help",
+                "optional": false
+              },
+              {
+                "id": "budget-mistakes",
+                "title": "Common budget mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Calculate GST at 5 percent",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Get from total to grant ask",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Gather letters of support and name partners",
+            "sections": [
+              {
+                "id": "why-partners",
+                "title": "Why partners and letters matter",
+                "optional": false
+              },
+              {
+                "id": "specific-letters",
+                "title": "What a useful letter includes",
+                "optional": false
+              },
+              {
+                "id": "how-to-ask",
+                "title": "How to ask without pressure",
+                "optional": false
+              },
+              {
+                "id": "letter-mistakes",
+                "title": "Common letter mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Replace a vague greeting and body",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Date and sign the letter",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Write clearly for reviewers",
+            "sections": [
+              {
+                "id": "who-reads",
+                "title": "Who reads your file",
+                "optional": false
+              },
+              {
+                "id": "plain-words",
+                "title": "Use plain words",
+                "optional": false
+              },
+              {
+                "id": "scorecard",
+                "title": "Write for a scorecard",
+                "optional": false
+              },
+              {
+                "id": "review-mistakes",
+                "title": "Common writing mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Rewrite jargon as a clear request",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Put the answer first",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Assemble the attachments",
+            "sections": [
+              {
+                "id": "usual-list",
+                "title": "The usual attachment list",
+                "optional": false
+              },
+              {
+                "id": "file-names",
+                "title": "Names, formats and a complete packet",
+                "optional": false
+              },
+              {
+                "id": "quotes-and-gaps",
+                "title": "Quotes, gaps and what to do",
+                "optional": false
+              },
+              {
+                "id": "attachment-mistakes",
+                "title": "Common attachment mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Count what is still needed",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Follow a file-name rule",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Submit the request and follow up",
+            "sections": [
+              {
+                "id": "last-check",
+                "title": "Do a last check, then submit on time",
+                "optional": false
+              },
+              {
+                "id": "receipt",
+                "title": "Keep the receipt and the reference number",
+                "optional": false
+              },
+              {
+                "id": "follow-up",
+                "title": "Follow up without pestering",
+                "optional": false
+              },
+              {
+                "id": "submit-mistakes",
+                "title": "Common submission mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pull a reference number from a confirmation",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use the status date in the guide",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Report after the award and keep the funder’s trust",
+            "sections": [
+              {
+                "id": "award-letter",
+                "title": "Read the award letter before you spend",
+                "optional": false
+              },
+              {
+                "id": "progress-reports",
+                "title": "Report what happened, not only what you hoped",
+                "optional": false
+              },
+              {
+                "id": "leftover-and-change",
+                "title": "Unused funds and changes",
+                "optional": false
+              },
+              {
+                "id": "evaluate-and-sustain",
+                "title": "Evaluate the work and plan what comes next",
+                "optional": false
+              },
+              {
+                "id": "report-mistakes",
+                "title": "Common reporting mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn a vague update into a counted report",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Handle money that remains",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Avoid common mistakes and stay honest",
+            "sections": [
+              {
+                "id": "honest-claims",
+                "title": "Keep every claim one you can stand behind",
+                "optional": false
+              },
+              {
+                "id": "conflicts",
+                "title": "Name conflicts and close relationships",
+                "optional": false
+              },
+              {
+                "id": "other-pitfalls",
+                "title": "Other pitfalls that sink a simple file",
+                "optional": false
+              },
+              {
+                "id": "fix-the-draft",
+                "title": "How to fix a draft that is not true",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Correct an inflated count",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Add a conflict sentence",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Finish a complete simple application",
+            "sections": [
+              {
+                "id": "cover-sheet",
+                "title": "Build a short cover sheet",
+                "optional": false
+              },
+              {
+                "id": "last-pass",
+                "title": "Do a last pass across the whole file",
+                "optional": false
+              },
+              {
+                "id": "after-the-course",
+                "title": "What this course does not replace",
+                "optional": false
+              },
+              {
+                "id": "close",
+                "title": "A modest, complete file is a success",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pull the legal name and title first",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Match the ask and the closing date",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: the whole course",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
     },
     {
       "id": "email-online-safety",
-      "title": "Email & Online Safety Basics in Canada",
-      "shortTitle": "Email & Online Safety",
+      "title": "Email & Online Safety (Canada)",
+      "shortTitle": "Email & online safety",
       "navLabel": "Email safety",
-      "lessons": 5,
+      "lessons": 14,
       "featured": false,
       "extra": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or immigration, legal, tax, or financial advice.",
-      "plan": null
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or cyber-security certification. It is not legal, tax, banking, or police advice.",
+      "plan": {
+        "id": "email-online-safety",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.6,
+        "hoursLabel": "About 16.6 hours in total: 14 lessons of about 59 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 2.8 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Pause before you click",
+            "sections": [
+              {
+                "id": "what-scams-want",
+                "title": "What a scam is trying to do",
+                "optional": false
+              },
+              {
+                "id": "urgency-is-a-tool",
+                "title": "Urgency is a tool",
+                "optional": false
+              },
+              {
+                "id": "stop-check-act",
+                "title": "Stop, Check, then Act",
+                "optional": false
+              },
+              {
+                "id": "first-mistakes",
+                "title": "Common first mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pause a rushed account message",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ask a trusted person before you reply",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Read a sender and a link",
+            "sections": [
+              {
+                "id": "name-versus-domain",
+                "title": "A display name is not the whole story",
+                "optional": false
+              },
+              {
+                "id": "check-the-link",
+                "title": "Check a link before you click",
+                "optional": false
+              },
+              {
+                "id": "official-canadian-sites",
+                "title": "Official Canadian starting points",
+                "optional": false
+              },
+              {
+                "id": "sender-mistakes",
+                "title": "Common sender and link mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read the real address",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Skip a short refund link",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Interac e-Transfer tricks",
+            "sections": [
+              {
+                "id": "how-notices-work",
+                "title": "How an e-Transfer notice works",
+                "optional": false
+              },
+              {
+                "id": "unexpected-payment",
+                "title": "When a payment notice is a surprise",
+                "optional": false
+              },
+              {
+                "id": "sending-with-care",
+                "title": "Sending money with care",
+                "optional": false
+              },
+              {
+                "id": "etransfer-mistakes",
+                "title": "Common e-Transfer mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Hold a surprise deposit",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Refuse a send-it-back request",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Fake CRA and Service Canada messages",
+            "sections": [
+              {
+                "id": "what-cra-will-not-do",
+                "title": "What the CRA will not do",
+                "optional": false
+              },
+              {
+                "id": "service-canada-messages",
+                "title": "Service Canada and benefit tricks",
+                "optional": false
+              },
+              {
+                "id": "official-path-only",
+                "title": "Use the official path only",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "A short review of lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "government-mistakes",
+                "title": "Common government-scam mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Hang up on a gift-card demand",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Skip a Service Canada benefit link",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Fake delivery texts",
+            "sections": [
+              {
+                "id": "canada-post-habits",
+                "title": "How Canada Post actually contacts you",
+                "optional": false
+              },
+              {
+                "id": "purolator-and-fees",
+                "title": "Purolator and fake customs fees",
+                "optional": false
+              },
+              {
+                "id": "track-on-official-sites",
+                "title": "Track only on official sites",
+                "optional": false
+              },
+              {
+                "id": "delivery-mistakes",
+                "title": "Common delivery-scam mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Look for a card, not a link",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Track a real Purolator item on the official site",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Emergency and grandparent scams",
+            "sections": [
+              {
+                "id": "the-help-me-call",
+                "title": "The rushed \"help me\" call",
+                "optional": false
+              },
+              {
+                "id": "check-on-a-known-number",
+                "title": "Check on a number you already have",
+                "optional": false
+              },
+              {
+                "id": "after-the-call",
+                "title": "After a scare, take care of yourself",
+                "optional": false
+              },
+              {
+                "id": "emergency-mistakes",
+                "title": "Common emergency-scam mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Call the grandchild on a known number",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Do not trust a police-looking caller ID",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Romance and crypto scams",
+            "sections": [
+              {
+                "id": "how-trust-is-built",
+                "title": "How a romance scam often grows",
+                "optional": false
+              },
+              {
+                "id": "investment-and-crypto",
+                "title": "Investment and crypto pitches",
+                "optional": false
+              },
+              {
+                "id": "talk-about-it",
+                "title": "Talk about it, and keep records",
+                "optional": false
+              },
+              {
+                "id": "romance-mistakes",
+                "title": "Common romance and crypto mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Refuse a ticket request",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Walk away from a guaranteed return",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Fake bank fraud alerts",
+            "sections": [
+              {
+                "id": "surprise-alerts",
+                "title": "A surprise fraud alert is not a reason to rush",
+                "optional": false
+              },
+              {
+                "id": "use-the-number-on-the-card",
+                "title": "Use the number on the card",
+                "optional": false
+              },
+              {
+                "id": "bank-alert-mistakes",
+                "title": "Common bank-alert mistakes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "A short review of lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Do not call the number in the text",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Refuse to read a sign-in code",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Passphrases and password managers",
+            "sections": [
+              {
+                "id": "why-short-passwords-fail",
+                "title": "Why a short reused password fails",
+                "optional": false
+              },
+              {
+                "id": "a-password-manager",
+                "title": "Let a password manager carry the load",
+                "optional": false
+              },
+              {
+                "id": "unique-phrases",
+                "title": "Make unique phrases a habit",
+                "optional": false
+              },
+              {
+                "id": "password-mistakes",
+                "title": "Common password mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Replace a reused short password",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Protect the manager itself",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "A second sign-in step",
+            "sections": [
+              {
+                "id": "what-a-second-step-is",
+                "title": "What a second sign-in step is",
+                "optional": false
+              },
+              {
+                "id": "app-versus-text",
+                "title": "A sign-in app compared with a text",
+                "optional": false
+              },
+              {
+                "id": "surprise-prompts",
+                "title": "If a sign-in prompt appears and you did not start it",
+                "optional": false
+              },
+              {
+                "id": "second-step-mistakes",
+                "title": "Common second-step mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Prefer a sign-in app",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Deny a surprise approval",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Safe attachments and downloads",
+            "sections": [
+              {
+                "id": "surprise-files",
+                "title": "Treat a surprise file as a request, not a task",
+                "optional": false
+              },
+              {
+                "id": "safer-habits",
+                "title": "Safer ways to get a file",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "A short review of lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "attachment-mistakes",
+                "title": "Common attachment mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Do not open a surprise invoice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Get a real form from an official site",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Public Wi-Fi, updates and shared devices",
+            "sections": [
+              {
+                "id": "public-wifi",
+                "title": "Be careful on public Wi-Fi",
+                "optional": false
+              },
+              {
+                "id": "updates-and-backups",
+                "title": "Install updates, then restart if asked",
+                "optional": false
+              },
+              {
+                "id": "shared-devices",
+                "title": "Shared and borrowed devices",
+                "optional": false
+              },
+              {
+                "id": "device-mistakes",
+                "title": "Common device mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Wait to bank until a trusted network",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Finish an offered update",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "If you clicked or paid",
+            "sections": [
+              {
+                "id": "if-you-clicked",
+                "title": "If you clicked a link or typed details",
+                "optional": false
+              },
+              {
+                "id": "if-you-paid",
+                "title": "If you sent money",
+                "optional": false
+              },
+              {
+                "id": "report-and-records",
+                "title": "Report, keep records, and get support",
+                "optional": false
+              },
+              {
+                "id": "recovery-mistakes",
+                "title": "Common recovery mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Act after a click",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Call the bank after an e-Transfer",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "A household safety plan",
+            "sections": [
+              {
+                "id": "write-a-short-plan",
+                "title": "Write a short plan you can reuse",
+                "optional": false
+              },
+              {
+                "id": "a-short-audit",
+                "title": "Do a short audit once in a while",
+                "optional": false
+              },
+              {
+                "id": "help-someone-else",
+                "title": "Help someone else without blame",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "A short review of the whole course",
+                "optional": false
+              },
+              {
+                "id": "plan-mistakes",
+                "title": "Common plan mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Put official numbers on one page",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix one audit item this month",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
     },
     {
       "id": "sin-cra-getting-paid",

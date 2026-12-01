@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 853" width="1280" height="853" role="img" aria-labelledby="t">
+  <title id="t">A simple drawing of a phone, an envelope and a check mark.</title>
+  <rect width="1280" height="853" fill="#e7f0eb"/>
+  <rect x="96" y="86" width="1080" height="681" rx="36" fill="#fffdf8" stroke="#123c2e" stroke-width="10"/>
+  <!-- phone -->
+  <rect x="220" y="180" width="280" height="520" rx="32" fill="#fff" stroke="#123c2e" stroke-width="8"/>
+  <rect x="248" y="230" width="224" height="360" rx="12" fill="#e7f0eb" stroke="#123c2e" stroke-width="4"/>
+  <circle cx="360" cy="640" r="16" fill="none" stroke="#123c2e" stroke-width="6"/>
+  <!-- envelope -->
+  <rect x="580" y="280" width="420" height="260" rx="16" fill="#fff" stroke="#123c2e" stroke-width="8"/>
+  <path d="M580 300 L790 430 L1000 300" fill="none" stroke="#123c2e" stroke-width="8" stroke-linejoin="round"/>
+  <!-- check badge -->
+  <circle cx="1040" cy="230" r="70" fill="#123c2e"/>
+  <path d="M1008 230 l22 22 40-48" fill="none" stroke="#fffdf8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

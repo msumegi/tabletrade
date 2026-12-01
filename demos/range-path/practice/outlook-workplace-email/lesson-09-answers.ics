@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ashwick Town Office//LearnHere Outlook for the Workplace (Canada)//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ashwick Town Office calendar
+X-WR-COMMENTS:Sample only for LearnHere Outlook for the Workplace (Canada). Ashwick, Elmford and Goldcreek County are fictional sample communities. Not a real message, meeting, contact, or legal document.
+X-WR-TIMEZONE:America/Edmonton
+BEGIN:VEVENT
+UID:lh-l9-hall-review@ashwick.example.ca
+DTSTAMP:20261115T203000Z
+DTSTART;TZID=America/Edmonton:20261216T140000
+DTEND;TZID=America/Edmonton:20261216T150000
+SUMMARY:Hall rental review
+LOCATION:Ashwick Community Hall
+ATTENDEE;ROLE=REQ-PARTICIPANT;CN=Mona Gill:mailto:mona.gill@ashwickhall.example.ca
+ATTENDEE;ROLE=REQ-PARTICIPANT;CN=Priya Natt:mailto:priya.natt@ashwicklibrary.example.ca
+ATTENDEE;ROLE=REQ-PARTICIPANT;CN=Avery Holm:mailto:avery.holm@ashwick.example.ca
+ATTENDEE;ROLE=OPT-PARTICIPANT;CN=Sam Okoro:mailto:sam.okoro@goldcreek.example.ca
+DESCRIPTION:Teams meeting: Yes. Join link is a sample only.
+X-MICROSOFT-SKYPETEAMSMEETINGURL:https://teams.microsoft.com/l/meetup-join/sample
+END:VEVENT
+END:VCALENDAR

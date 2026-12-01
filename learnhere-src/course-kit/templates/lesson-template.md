@@ -2,7 +2,7 @@
 number: N
 title: Short, plain title that says what the learner will be able to do
 practice-minutes: 15
-ed2go: <which topic of the comparison syllabus this covers>
+benchmark: <which topic of the comparison syllabus this covers>
 files: lesson-NN-practice.xlsx, lesson-NN-answers.xlsx
 ---
 

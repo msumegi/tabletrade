@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ashwick Town Office//LearnHere Outlook for the Workplace (Canada)//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ashwick Town Office calendar
+X-WR-COMMENTS:Sample only for LearnHere Outlook for the Workplace (Canada). Ashwick, Elmford and Goldcreek County are fictional sample communities. Not a real message, meeting, contact, or legal document.
+X-WR-TIMEZONE:America/Edmonton
+BEGIN:VEVENT
+UID:lh-l8-winter-roads@ashwick.example.ca
+DTSTAMP:20261115T203000Z
+DTSTART;TZID=America/Edmonton:20261215T090000
+DTEND;TZID=America/Edmonton:20261215T100000
+SUMMARY:Meeting
+LOCATION:TBD
+DESCRIPTION:Placeholder. Fix the title, start time and location from the request.
+END:VEVENT
+END:VCALENDAR
