@@ -173,6 +173,8 @@ export function openDatabase(dbPath) {
   ensureColumn(db, "orders", "council_cut_cents", "INTEGER NOT NULL DEFAULT 0");
   ensureColumn(db, "orders", "stripe_payment_intent", "TEXT");
   ensureColumn(db, "orders", "refunded_at", "TEXT");
+  ensureColumn(db, "orders", "initial_council_cut_cents", "INTEGER");
+  ensureColumn(db, "orders", "amount_refunded_cents", "INTEGER NOT NULL DEFAULT 0");
   ensureColumn(db, "exam_sessions", "choice_orders_json", "TEXT");
 
   ensureColumn(db, "enrollments", "council_slug", "TEXT");

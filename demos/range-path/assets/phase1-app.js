@@ -245,32 +245,68 @@
       return;
     }
 
-    var courses = res.data.courses || [];
+    var courses = res.data.enrollments || res.data.courses || [];
     if (!courses.length) {
       coursesEl.innerHTML =
         '<div class="p1-panel"><h2>No paid courses yet</h2><p>Every flagship course is CA$189 CAD with Lesson 1 open to preview before you pay.</p><a class="btn" href="../courses/">Browse courses</a></div>';
     } else {
       coursesEl.innerHTML = courses
         .map(function (c) {
-          var pct = c.lessonCount ? Math.round((c.completedLessons.length / c.lessonCount) * 100) : 0;
+          var slug = c.courseSlug || c.slug || "";
+          var doneCount = Array.isArray(c.completedLessons)
+            ? c.completedLessons.length
+            : Number(c.completedLessons || 0);
+          var lessonCount = Number(c.lessonCount || 0);
+          var pct =
+            c.percentComplete != null
+              ? Number(c.percentComplete)
+              : lessonCount
+              ? Math.round((doneCount / lessonCount) * 100)
+              : 0;
+          var certUrl =
+            c.certificate && c.certificate.certificateUrl
+              ? ".." + c.certificate.certificateUrl
+              : c.certificate
+              ? "../certificate/?id=" + encodeURIComponent(c.certificate.certId)
+              : "";
+          var verifyUrl =
+            c.certificate && c.certificate.verifyUrl
+              ? ".." + c.certificate.verifyUrl
+              : c.certificate
+              ? "../verify/?id=" + encodeURIComponent(c.certificate.certId)
+              : "";
+          var examStatus =
+            c.examBestPercent != null
+              ? "Best score " + c.examBestPercent + "% (70% needed to pass)"
+              : c.attemptsUsed
+              ? c.attemptsUsed + " of " + (c.attemptLimit || 2) + " attempts used"
+              : doneCount >= lessonCount && lessonCount > 0
+              ? "Unlocked — ready to take"
+              : "Complete all lessons to unlock";
           var certHtml = c.certificate
             ? '<p><span class="p1-badge">Certificate issued: ' +
               esc(c.certificate.certId) +
-              '</span> · <a href="..' +
-              esc(c.certificate.certificateUrl) +
-              '">Open printable certificate</a> · <a href="..' +
-              esc(c.certificate.verifyUrl) +
+              '</span> · <a href="' +
+              esc(certUrl) +
+              '">Open printable certificate</a> · <a href="' +
+              esc(verifyUrl) +
               '">Verify</a></p>'
-            : '<p class="meta">Final exam: ' +
-              (c.examBestPercent != null ? "Best score " + c.examBestPercent + "% (70% needed to pass)" : "Not attempted yet") +
-              "</p>";
+            : '<p class="meta">Final exam: ' + esc(examStatus) + "</p>";
           return (
             '<article class="p1-panel">' +
-            '<h3><a href="../courses/' + esc(c.slug) + '/">' + esc(c.title) + "</a></h3>" +
-            '<p class="meta">' + esc(c.hoursLabel) + " · " + c.completedLessons.length + " of " + c.lessonCount + " lessons completed (" + pct + "%)</p>" +
+            '<h3><a href="../courses/' + esc(slug) + '/">' + esc(c.title || slug) + "</a></h3>" +
+            '<p class="meta">' +
+            esc(c.hoursLabel || "") +
+            (c.hoursLabel ? " · " : "") +
+            doneCount +
+            " of " +
+            lessonCount +
+            " lessons completed (" +
+            pct +
+            "%)</p>" +
             certHtml +
-            '<p><a class="btn" href="../courses/' + esc(c.slug) + '/">Open course</a> ' +
-            '<a class="btn btn-secondary" href="../courses/' + esc(c.slug) + '/final/">Take final exam</a></p>' +
+            '<p><a class="btn" href="../courses/' + esc(slug) + '/">Open course</a> ' +
+            '<a class="btn btn-secondary" href="../courses/' + esc(slug) + '/final/">Take final exam</a></p>' +
             "</article>"
           );
         })
@@ -283,14 +319,26 @@
         ordersEl.innerHTML = "<p>No payment receipts on file yet.</p>";
       } else {
         ordersEl.innerHTML =
-          '<div class="p1-table-wrap" tabindex="0" role="region" aria-label="Data table"><table class="p1-compare"><thead><tr><th>Receipt</th><th>Course</th><th>Amount</th><th>Date</th></tr></thead><tbody>' +
+          '<div class="p1-table-wrap" tabindex="0" role="region" aria-label="Payment receipts"><table class="p1-compare"><thead><tr><th>Receipt</th><th>Course</th><th>Amount</th><th>Date</th></tr></thead><tbody>' +
           orders
             .map(function (o) {
+              var receipt = o.receiptNumber || o.receipt_number || "";
+              var title = o.courseTitle || o.course_title || o.courseSlug || o.course_slug || "";
+              var amount = o.amountCents != null ? o.amountCents : o.amount_cents;
+              var created = o.createdAt || o.created_at || "";
+              var statusTag =
+                o.status === "refunded"
+                  ? " (Refunded)"
+                  : o.status === "partially_refunded"
+                  ? " (Partially refunded)"
+                  : o.status === "duplicate_needs_refund"
+                  ? " (Duplicate — refund pending)"
+                  : "";
               return (
-                "<tr><td><code>" + esc(o.receipt_number) + "</code></td><td>" +
-                esc(o.course_title) + "</td><td>" +
-                formatCad(o.amount_cents) + " " + esc(o.currency) + "</td><td>" +
-                formatDate(o.created_at) + "</td></tr>"
+                "<tr><td><code>" + esc(receipt) + "</code></td><td>" +
+                esc(title + statusTag) + "</td><td>" +
+                formatCad(amount) + " " + esc(o.currency || "CAD") + "</td><td>" +
+                formatDate(created) + "</td></tr>"
               );
             })
             .join("") +
@@ -675,7 +723,107 @@
     loadDashboard(councils[0].slug);
   }
 
-  document.addEventListener("DOMContentLoaded", async function () {
+  // RB1: Sync lesson section reads to server POST /api/me/progress and hydrate completion state on load
+  async function initLessonProgressSync(user) {
+    var m = location.pathname.match(/\/courses\/([a-z0-9-]+)\/lesson-(\d+)(?:\/|$)/i);
+    if (!m || !user) return;
+    var courseSlug = m[1].toLowerCase();
+    var lessonNumber = Number(m[2]);
+    if (!courseSlug || !Number.isInteger(lessonNumber) || lessonNumber < 1) return;
+
+    var readEls = Array.prototype.slice.call(document.querySelectorAll("[data-read-section]"));
+    var sectionIds = [];
+    readEls.forEach(function (el) {
+      var sid = el.getAttribute("data-read-section");
+      if (sid && sectionIds.indexOf(sid) === -1) sectionIds.push(sid);
+    });
+    if (!sectionIds.length) return;
+
+    var mainEl = document.getElementById("main") || document.body;
+    var syncBar = document.createElement("div");
+    syncBar.className = "p1-panel";
+    syncBar.setAttribute("data-lesson-sync-status", courseSlug + ":" + lessonNumber);
+    syncBar.setAttribute("role", "status");
+    syncBar.setAttribute("aria-live", "polite");
+    syncBar.innerHTML =
+      "<p><strong>Account progress:</strong> <span data-sync-text>Checking lesson status…</span></p>";
+    mainEl.appendChild(syncBar);
+    var syncTextEl = syncBar.querySelector("[data-sync-text]");
+
+    var serverComplete = false;
+    var posting = false;
+    var clickedIds = {};
+
+    function allSectionsRead() {
+      return sectionIds.every(function (sid) {
+        if (clickedIds[sid]) return true;
+        var st = document.querySelector('[data-section-status="' + courseSlug + ":" + lessonNumber + ":" + sid + '"]');
+        return Boolean(st && /\bRead\b/i.test(st.textContent || ""));
+      });
+    }
+
+    async function syncToServerIfReady() {
+      if (serverComplete || posting) return;
+      if (!allSectionsRead()) {
+        var remaining = sectionIds.filter(function (sid) {
+          if (clickedIds[sid]) return false;
+          var st = document.querySelector('[data-section-status="' + courseSlug + ":" + lessonNumber + ":" + sid + '"]');
+          return !(st && /\bRead\b/i.test(st.textContent || ""));
+        }).length;
+        if (syncTextEl) {
+          syncTextEl.textContent =
+            remaining + " section" + (remaining === 1 ? "" : "s") + " left — mark each section as read above to save Lesson " + lessonNumber + " as complete.";
+        }
+        return;
+      }
+      posting = true;
+      if (syncTextEl) syncTextEl.textContent = "Saving Lesson " + lessonNumber + " completion to your account…";
+      try {
+        var r = await api("POST", "/api/me/progress", {
+          courseSlug: courseSlug,
+          lessonNumber: lessonNumber,
+          completed: true,
+        });
+        if (r.ok) {
+          serverComplete = true;
+          if (syncTextEl) {
+            syncTextEl.textContent = "Lesson " + lessonNumber + " complete — saved to your account.";
+          }
+        } else if (syncTextEl) {
+          syncTextEl.textContent = (r.data && r.data.error) || "Could not save lesson progress yet.";
+        }
+      } catch (e) {
+        if (syncTextEl) syncTextEl.textContent = "Could not reach server to save progress.";
+      } finally {
+        posting = false;
+      }
+    }
+
+    // Hydrate from server on load
+    try {
+      var res = await api("GET", "/api/me/progress?course=" + encodeURIComponent(courseSlug));
+      if (res.ok && res.data && Array.isArray(res.data.completedLessons) && res.data.completedLessons.indexOf(lessonNumber) !== -1) {
+        serverComplete = true;
+        if (syncTextEl) {
+          syncTextEl.textContent = "Lesson " + lessonNumber + " complete — saved to your account.";
+        }
+      } else {
+        await syncToServerIfReady();
+      }
+    } catch (e) {
+      await syncToServerIfReady();
+    }
+
+    readEls.forEach(function (el) {
+      el.addEventListener("click", function () {
+        var sid = el.getAttribute("data-read-section");
+        if (sid) clickedIds[sid] = true;
+        setTimeout(syncToServerIfReady, 30);
+      });
+    });
+  }
+
+    document.addEventListener("DOMContentLoaded", async function () {
     var user = await initNav();
     bindEnrolButtons();
     initAccountPage(user);
@@ -686,5 +834,6 @@
     initVerifyPage();
     initBundleCheckout();
     initCouncilPortal();
+    initLessonProgressSync(user);
   });
 })();
