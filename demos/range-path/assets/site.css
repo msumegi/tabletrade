@@ -1481,3 +1481,111 @@ body.cheat-sheet-doc .cheat-print-brand { display: none; }
   body.cheat-sheet-page ul { margin: 0.1em 0 0.45em; }
   body.cheat-sheet-page li { margin: 0.05em 0; }
 }
+
+/* ==== Wave 3 course integration (2026-12-01) ====
+   Everyday Math, Project Management, SIN/CRA, Invoices/GST, Everyday Computers and Everyday Work
+   English. Every rule is scoped to those courses (body[data-course-gate]) or to their own named
+   @page, so Wave 1 (Word, Excel) and Wave 2 layout and print CSS are unchanged. The phone
+   full-figure scroller (.figure-scroll--pan, 800 px only under 640 px, hint hidden above it) is the
+   shared Wave 2 rule above. */
+
+/* On a phone these courses show cropped close-ups with each step instead of the full drawing. */
+@media (max-width: 640px) {
+  body:is([data-course-gate="everyday-math-numeracy"], [data-course-gate="project-management-basics"], [data-course-gate="sin-cra-getting-paid"], [data-course-gate="everyday-computers-smartphones"], [data-course-gate="everyday-work-english"]) .block-figure:has(img.figure-crop) .figure-scroll { display: none; }
+}
+
+/* Invoices course: keep body type at least 16px on a 320px phone.
+   The full drawing can be scrolled sideways; close-up crops sit with each step. */
+@media (max-width: 799px) {
+  body[data-course-gate="invoices-expenses-gst-canada"] .block-figure .figure-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  body[data-course-gate="invoices-expenses-gst-canada"] .block-figure .figure-scroll img {
+    width: 600px;
+    max-width: none;
+    height: auto;
+  }
+}
+
+/* Everyday Math cheat sheet: own named page (its title box is set in that page's <style>), tighter spacing. */
+@media print {
+  body.cheat-sheet-page[data-course-gate="everyday-math-numeracy"] .cheat-course-title { display: none !important; }
+  body.cheat-sheet-page[data-course-gate="everyday-math-numeracy"] h1 { margin-top: 0; margin-bottom: 0.25em; }
+  body.cheat-sheet-page[data-course-gate="everyday-math-numeracy"] h1,
+  body.cheat-sheet-page[data-course-gate="everyday-math-numeracy"] h2,
+  body.cheat-sheet-page[data-course-gate="everyday-math-numeracy"] h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+    margin-top: 0.45em;
+    margin-bottom: 0.15em;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-math-numeracy"] ul { margin: 0.05em 0 0.3em; }
+  body.cheat-sheet-page[data-course-gate="everyday-math-numeracy"] li { margin: 0.02em 0; }
+}
+
+/* Everyday Computers cheat sheet: own named page, on-page running title and page number. */
+.cheat-print-footer { display: none; }
+@page cmp-cheat-sheet {
+  size: letter;
+  margin: 16mm 14mm 18mm 14mm;
+  @top-left { content: "Everyday Computers and Smartphones (Canada) \00B7  LearnHere cheat sheet"; font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; font-weight: 600; color: #222; }
+  @bottom-center { content: none; }
+  @bottom-left { content: "Everyday Computers and Smartphones (Canada)"; font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #222; }
+  @bottom-right { content: "Page " counter(page); font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #222; }
+}
+@media print {
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] {
+    page: cmp-cheat-sheet;
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] header.site,
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] footer.site,
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] .skip,
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] .nav-toggle { display: none !important; }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] main,
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] .wrap {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] h1,
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] h2 {
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] h1 {
+    font-size: 16pt;
+    margin: 0 0 8pt;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] h2 {
+    font-size: 12pt;
+    margin: 10pt 0 4pt;
+    break-after: avoid;
+    page-break-after: avoid;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] h2 + ul {
+    break-before: avoid;
+    page-break-before: avoid;
+  }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] ul { margin: 0 0 8pt 1.2em; padding: 0; }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] li { margin: 0 0 2pt; }
+  /* The running title is the named page's @top-left box (a fixed in-page header would overprint the
+     body on continuation pages), so the in-page header stays hidden. */
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] .cheat-print-header { display: none !important; }
+  /* The running title and page number are in the named page's margin boxes above (counter(page)
+     only works there), so the in-page footer stays hidden. */
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] .cheat-print-footer { display: none !important; }
+  body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] main { padding-top: 0; padding-bottom: 0; }
+}

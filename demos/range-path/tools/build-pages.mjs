@@ -468,7 +468,7 @@ function studyPlanPage(course, navLabel) {
   }).join("")}</section>`).join("\n");
   const main = `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">Study plan</span></p>
 <h1>Study plan and checklist</h1>
-${STUDY_PLAN_FROM_HOURS_LABEL.has(course.slug) ? `<p>A steady pace for ${esc(course.title)}: ${(course.player && course.player.hoursLabel) ? esc(course.player.hoursLabel.replace(/\s+Worked out from.*$/, "").replace(/\s+Calculated from.*$/, "").trim()) + " This plan spreads that work over " + weeks.length + " weeks." : "about " + fmt(total) + " in total, spread over " + weeks.length + " weeks."} Weekly times are in the table; they are not all the same, because some weeks include a project or the exam. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like.</p>` : `<p>A steady pace for ${esc(course.title)}: about ${fmt(Math.round(total / weeks.length / 5) * 5)} a week for ${weeks.length} weeks, about ${fmt(total)} in total. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like. Two lessons a week suits most people.</p>`}
+${STUDY_PLAN_FROM_HOURS_LABEL.has(course.slug) ? `<p>A steady pace for ${esc(course.title)}: ${(course.player && course.player.hoursLabel) ? esc(course.player.hoursLabel.replace(/\s+Worked out from.*$/, "").replace(/\s+Calculated from.*$/, "").trim()) + " This plan spreads that work over " + weeks.length + " weeks." : "about " + fmt(total) + " in total, spread over " + weeks.length + " weeks."} Weekly times are in the table; they are not all the same, because some weeks include a project or the exam. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like.${STUDY_PLAN_TWO_A_WEEK.has(course.slug) ? " Two lessons a week suits most people." : ""}</p>` : `<p>A steady pace for ${esc(course.title)}: about ${fmt(Math.round(total / weeks.length / 5) * 5)} a week for ${weeks.length} weeks, about ${fmt(total)} in total. The times are calculated from the lesson text and activities, not timed by a person yet. Go faster or slower if you like. Two lessons a week suits most people.</p>`}
 <p>Ticks fill in by themselves for parts you have finished on this device. On paper, tick the boxes yourself and write a target date for each week.</p>
 <p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button> <a class="btn btn-secondary" href="../">Back to the course</a></p>
 <p data-plan-summary class="meta" aria-live="polite"></p>
@@ -823,7 +823,9 @@ function courseHours(course) {
 
 // Wave 2 integration: study-plan intro that quotes the hours label (Bookkeeping QA fix). Opt-in per
 // course so Wave 1 (Word, Excel) study plans stay byte-identical.
-const STUDY_PLAN_FROM_HOURS_LABEL = new Set(["bookkeeping-fundamentals-canada"]);
+const STUDY_PLAN_FROM_HOURS_LABEL = new Set(["bookkeeping-fundamentals-canada", "everyday-math-numeracy"]);
+// Wave 3 (Everyday Math): same hours-label intro, plus the closing pacing sentence its QA pass had.
+const STUDY_PLAN_TWO_A_WEEK = new Set(["everyday-math-numeracy"]);
 
 // Wave 2 integration: per-course cheat-sheet print layouts, each exactly as QA passed it on its
 // course branch. Courses not listed keep the Wave 1 default layout (Word, Excel, Outlook, Job Search).
@@ -831,7 +833,13 @@ const CHEAT_SHEET_VARIANTS = {
   "bookkeeping-fundamentals-canada": "bookkeeping",
   "email-online-safety": "named-page",
   "writing-simple-grant-application-canada": "named-page",
-  "workplace-writing-grammar-canada": "writing"
+  "workplace-writing-grammar-canada": "writing",
+  // Wave 3
+  "everyday-math-numeracy": "math",
+  "sin-cra-getting-paid": "sincra",
+  "invoices-expenses-gst-canada": "named-page",
+  "everyday-work-english": "named-page",
+  "everyday-computers-smartphones": "computers"
 };
 function cssString(v) {
   return String(v).replace(/\\/g, "\\\\").replace(/"/g, "\\'");
@@ -851,6 +859,70 @@ function cheatSheetVariant(course, slug, body) {
 <p class="print-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>
 ${body}
 ${printBtn}`
+    };
+  }
+  if (variant === "math") {
+    // Everyday Math: Bookkeeping-style header-free layout, but its own named page carries the course title.
+    return {
+      bodyClass: "cheat-sheet-page",
+      extraHead: `<style>
+@page math-cheat-sheet {
+  size: letter;
+  margin: 1in 0.65in 0.75in 0.65in;
+  @top-center {
+    content: "${cssString(course.title)}";
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    font-size: 9pt;
+    color: #333;
+  }
+  @bottom-center {
+    content: "Page " counter(page);
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    font-size: 9pt;
+    color: #444;
+  }
+}
+@media print {
+  body.cheat-sheet-page { page: math-cheat-sheet; }
+}
+</style>`,
+      main: `<p class="crumbs no-print"><a href="../../../">Home</a><a href="../">${esc(course.title)}</a><span>Cheat sheet</span></p>
+<div class="cheat-print-header" aria-hidden="true">${esc(course.title)}</div>
+<h1>Cheat sheet</h1>
+<p class="cheat-course-title">${esc(course.title)}</p>
+<p class="print-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>
+${body}
+${printBtn}`
+    };
+  }
+  if (variant === "computers") {
+    return {
+      bodyClass: "cheat-sheet-page",
+      main: `${crumbs}
+<div class="cheat-print-header" aria-hidden="true">${esc(course.title)} · LearnHere cheat sheet</div>
+<h1>Cheat sheet</h1>
+<p class="print-hint no-print">Sample steps only. Use the browser print dialog to save a PDF.</p>
+${body}
+<div class="cheat-print-footer" aria-hidden="true"><span class="cheat-print-title">${esc(course.title)}</span><span class="cheat-page-num"></span></div>
+${printBtn}`
+    };
+  }
+  if (variant === "sincra") {
+    return {
+      bodyClass: "cheat-sheet-doc",
+      extraHead: `<style>
+@media print {
+  body.cheat-sheet-doc { page: cheat-sheet; }
+  body.cheat-sheet-doc .print-course-title { display: none !important; }
+  @page cheat-sheet {
+    size: letter;
+    margin: 18mm 16mm 22mm 16mm;
+    @top-center { content: "LearnHere · ${cssString(course.title)}"; font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #333; }
+    @bottom-center { content: "Page " counter(page); font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #333; }
+  }
+}
+</style>`,
+      main: defaultMain
     };
   }
   if (variant === "named-page") {

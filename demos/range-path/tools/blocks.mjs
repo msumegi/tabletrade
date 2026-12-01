@@ -44,6 +44,17 @@ export function mdHtml(html) {
   }).join("");
 }
 
+// Wave 3 integration (scoped so Wave 1 and Wave 2 markup stays byte-identical): Everyday Work English
+// uses <div> instead of <aside> for its in-lesson boxes, because an <aside> inside <main> trips the
+// landmark-complementary-is-top-level accessibility rule. Everyday Computers shows practice-file
+// sizes in bytes / one-decimal KB instead of rounding every small file up to a whole KB.
+const DIV_FOR_ASIDE = new Set(["everyday-work-english"]);
+const EXACT_FILE_SIZES = new Set(["everyday-computers-smartphones"]);
+// Everyday Math and Everyday Work English name each scrolling drawing region with its figure id, so
+// two figures with similar captions never share a landmark label (axe landmark-unique).
+const FIGURE_ID_IN_LABEL = new Set(["everyday-math-numeracy", "everyday-work-english"]);
+function asideTag(ctx) { return ctx && DIV_FOR_ASIDE.has(ctx.slug) ? "div" : "aside"; }
+
 function prose(block) {
   return `<div class="block" data-block="prose">${mdHtml(block.html || "")}</div>`;
 }
@@ -66,8 +77,23 @@ function figure(block, ctx) {
   if (pan) {
     const name = String(block.caption || block.alt || block.id || "the drawing").replace(/\s+/g, " ").trim();
     const short = name.length > 80 ? name.slice(0, 77) + "…" : name;
-    scrollOpen = `<div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="${esc("Drawing: " + short + " (scroll sideways)")}">`;
+    const idPart = ctx && FIGURE_ID_IN_LABEL.has(ctx.slug) && block.id ? " (" + block.id + ")" : "";
+    const label = FIGURE_ID_IN_LABEL.has(ctx && ctx.slug)
+      ? "Drawing: " + String(block.caption || block.alt || "Course drawing").replace(/\s+/g, " ").trim() + idPart + " (scroll sideways)"
+      : "Drawing: " + short + " (scroll sideways)";
+    scrollOpen = `<div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="${esc(label)}">`;
     hint = `\n  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>`;
+  } else if (ctx && ctx.slug === "invoices-expenses-gst-canada") {
+    // Invoices & GST/HST (Wave 3 QA fix): every drawing sits in a keyboard-focusable region whose
+    // label carries the figure id, so the region names stay unique (axe landmark-unique).
+    const text = String(block.alt || block.caption || block.id || "the drawing").replace(/\s+/g, " ").trim();
+    let kept = text;
+    if (text.length > 80) {
+      const cut = text.slice(0, 80);
+      const sp = cut.lastIndexOf(" ");
+      kept = (sp > 40 ? cut.slice(0, sp) : cut).replace(/[.,;: ]+$/, "") + "…";
+    }
+    scrollOpen = `<div class="figure-scroll" tabindex="0" role="region" aria-label="${esc("Drawing: " + (block.id || "figure") + " — " + kept + " (scroll sideways)")}">`;
   } else if (always) {
     const scrollName = "Drawing: " + (block.caption || block.alt || block.id || "course figure") + " (scroll sideways)";
     scrollOpen = `<div class="figure-scroll" tabindex="0" role="region" aria-label="${esc(scrollName)}">`;
@@ -116,7 +142,9 @@ function tryIt(block, ctx) {
 
 function extraPractice(block, ctx, fields) {
   const id = block.id;
-  const kb = (n) => (n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
+  const kb = EXACT_FILE_SIZES.has(ctx && ctx.slug)
+    ? (n) => (n < 1024 ? n + " bytes" : n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : ((n / 1024) >= 10 ? Math.round(n / 1024) : Math.round(n / 102.4) / 10) + " KB")
+    : (n) => (n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
   const files = (block.files || []).map((f) => `<li${f.solved ? ` data-extra-solved="${esc(id)}" hidden` : ""}><a class="btn${f.solved ? "" : " btn-secondary"}" href="${esc(f.href)}" download="${esc(f.downloadName || f.name)}">${esc(f.label)}</a> <span class="meta">${esc(f.kind || "File")} · ${kb(f.bytes || 0)}</span></li>`).join("");
   return `<section class="block block-tryit block-extra${block.project ? " block-project" : ""}" data-block="extra-practice" data-block-id="${esc(id)}" id="${esc(id)}">
   <h2>${md(block.title || "Practice more")}</h2>
@@ -134,11 +162,12 @@ function extraPractice(block, ctx, fields) {
 </section>`;
 }
 
-function example(block) {
+function example(block, ctx) {
+  const tag = asideTag(ctx);
   const steps = (block.steps || [])
     .map((step) => "<li>" + md(step) + "</li>")
     .join("");
-  return `<aside class="block block-example" data-block="example">
+  return `<${tag} class="block block-example" data-block="example">
   <h3>${esc(block.title || "Worked example")}</h3>
   <p class="block-label">Problem</p>
   <p>${md(block.problem || "")}</p>
@@ -146,7 +175,7 @@ function example(block) {
   <ol>${steps}</ol>
   <p class="block-label">Result</p>
   <p class="result-line">${md(block.result || "")}</p>
-</aside>`;
+</${tag}>`;
 }
 
 function assignment(block, ctx) {
@@ -182,13 +211,14 @@ function check(block, ctx) {
 </form>`;
   }
   const body = block.body || block.html || "";
-  return `<aside class="block block-check" data-block="check">
+  const tag = asideTag(ctx);
+  return `<${tag} class="block block-check" data-block="check">
   <p class="block-prompt">${md(block.prompt || "Try it first.")}</p>
   <details>
     <summary>${esc(block.title || "Show the check")}</summary>
     <div class="block-body">${mdHtml(body)}</div>
   </details>
-</aside>`;
+</${tag}>`;
 }
 
 function marker(n, x, y) {
@@ -716,31 +746,33 @@ function branch(block) {
   return `<section class="block" data-block="branch" data-branch="${esc(block.id || "")}" data-start="${esc(block.start || "")}" id="${esc(block.id || "")}">${nodes}<p class="actions"><button type="button" class="btn btn-secondary" data-branch-back>Back</button></p></section>`;
 }
 
-function workedExample(block) {
+function workedExample(block, ctx) {
+  const tag = asideTag(ctx);
   const problem = block.problem || "";
   const steps = block.steps || [];
   const result = block.result || "";
   if (problem || steps.length || result) {
     const items = steps.map((step) => "<li>" + mdHtml(step) + "</li>").join("");
-    return `<aside class="block block-example" data-block="workedExample"><h3>${esc(block.title || "Worked example")}</h3>
+    return `<${tag} class="block block-example" data-block="workedExample"><h3>${esc(block.title || "Worked example")}</h3>
       ${problem ? `<p class="block-label">Problem</p><div class="block-body"><p>${mdHtml(problem)}</p></div>` : ""}
       ${items ? `<p class="block-label">Steps</p><ol>${items}</ol>` : ""}
       ${result ? `<p class="block-label">Result</p><div class="block-body"><p class="result-line">${mdHtml(result)}</p></div>` : ""}
-    </aside>`;
+    </${tag}>`;
   }
   if (block.html) {
-    return `<aside class="block block-example" data-block="workedExample"><h3>${esc(block.title || "Worked example")}</h3><div class="block-body">${mdHtml(block.html)}</div></aside>`;
+    return `<${tag} class="block block-example" data-block="workedExample"><h3>${esc(block.title || "Worked example")}</h3><div class="block-body">${mdHtml(block.html)}</div></${tag}>`;
   }
-  return example(block);
+  return example(block, ctx);
 }
 
 function download(block) {
   return `<p class="block file-list" data-block="download"><a class="btn" href="${esc(block.href || "")}" download>${esc(block.label || block.name || "Download the practice file")}</a> <span class="meta">${esc(block.note || "Sample file. Not private data.")}</span></p>`;
 }
 
-function cheatSheet(block) {
+function cheatSheet(block, ctx) {
+  const tag = asideTag(ctx);
   const items = (block.items || []).map((item) => "<li>" + md(item) + "</li>").join("");
-  return `<aside class="cheat-sheet block" data-block="cheatSheet" id="${esc(block.id || "cheat-sheet")}"><h2>${esc(block.title || "Take-home steps")}</h2><ul>${items}</ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>`;
+  return `<${tag} class="cheat-sheet block" data-block="cheatSheet" id="${esc(block.id || "cheat-sheet")}"><h2>${esc(block.title || "Take-home steps")}</h2><ul>${items}</ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></${tag}>`;
 }
 
 function readAloudButton() {

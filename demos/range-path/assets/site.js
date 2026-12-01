@@ -303,7 +303,7 @@
       var listed = catalogue();
       var order = listed || [
         { id: "email-online-safety", shortTitle: "Email & Online Safety", lessons: 5 },
-        { id: "sin-cra-getting-paid", shortTitle: "SIN, CRA & getting paid", lessons: 5 },
+        { id: "sin-cra-getting-paid", shortTitle: "SIN, CRA & getting paid", lessons: 14 },
         { id: "winter-safety-rural-alberta", shortTitle: "Winter safety", lessons: 5 }
       ];
       var target = null;
@@ -1170,7 +1170,8 @@
             words = span ? span.textContent : chosen.value;
           }
           var li = document.createElement("li");
-          li.textContent = (legend ? legend.textContent : "Question " + (index + 1)) + " — " + words;
+          var prompt = (legend ? legend.textContent : "Question " + (index + 1)).replace(/^\s*\d+\.\s+/, "");
+          li.textContent = prompt + " — " + words;
           list.appendChild(li);
         });
         review.appendChild(list);
@@ -1524,7 +1525,8 @@
         var li = document.createElement("li");
         if (item.hash) {
           // Bank exam: show right or not right and the lesson to review, not the answer itself.
-          li.textContent = (question && question.querySelector("legend") ? question.querySelector("legend").textContent : "Question " + (index + 1)) + " You chose: " + words(chosen && chosen.value) + ". " + (item.right ? "Right." : "Not right. Review " + (item.topic || "this lesson") + ".");
+          var prompt = (question && question.querySelector("legend") ? question.querySelector("legend").textContent : "Question " + (index + 1)).replace(/^\s*\d+\.\s+/, "");
+          li.textContent = prompt + " You chose: " + words(chosen && chosen.value) + ". " + (item.right ? "Right." : "Not right. Review " + (item.topic || "this lesson") + ".");
         } else {
           li.textContent = "You chose: " + words(chosen && chosen.value) + ". Correct answer: " + words(item.answer) + ".";
         }

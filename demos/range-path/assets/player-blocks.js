@@ -149,7 +149,47 @@
     add(normText(core + "."));
     add(normText(core + "?"));
     add(normText(core + "!"));
+    wave3Candidates(raw, add);
     return cands;
+  }
+  // Wave 3 fallbacks (Everyday Math, Project Management, SIN/CRA, GST/HST, Computers, Work English).
+  // All match-only and appended after the classic keys, so Word/Excel/Wave 2 matches never change.
+  function wave3Candidates(raw, add) {
+    var trimmed = String(raw || "").trim();
+    // Project Management: its primary key stripped trailing ".,;:!?" before the usual normalisation.
+    add(normText(trimmed.replace(/[.,;:!?]+$/, "")));
+    // GST/HST: drop "CA$", hyphens and trailing .,;: for amounts and codes.
+    var gst = trimmed.toLowerCase().replace(/ca\$/g, "").replace(/[\s$,\-]/g, "").replace(/[.,;:]+$/, "").replace(/^ca(?=[-.\d])/, "");
+    add(toFixedNumber(gst));
+    // Math and Work English: fold typographic quotes/dashes, then re-run normText with and without
+    // the trailing .!? so "12.6." reaches toFixed(2) while "4:30 p.m." keeps its hashed period.
+    var folded = trimmed
+      .replace(/[\u2018\u2019\u201A]/g, "'")
+      .replace(/[\u201C\u201D\u201E"]/g, "")
+      .replace(/[\u2013\u2014\u2212]/g, "-");
+    add(normText(folded));
+    var noTrail = folded.replace(/[.!?]+$/, "");
+    add(normText(noTrail));
+    add(normText(folded.replace(/([.!?])[.!?]+$/, "$1")));
+    add(normText(noTrail + "."));
+    // Computers and SIN/CRA: strip or add a trailing mark, then map em dash, en dash, "--" and
+    // spaced or unspaced hyphen onto each other (raw kept first so date hyphens still match).
+    var strippedMarks = trimmed.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/[.:;!?]+\s*$/g, "");
+    var base = trimmed.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
+    var punct = [base, strippedMarks, strippedMarks + ".", base + "."];
+    var tokens = [" \u2014 ", " \u2013 ", " -- ", " - ", "\u2014", "\u2013", "--", "-"];
+    var dashRe = /(?:\s*(?:\u2014|\u2013|--|-)\s*)/;
+    var dashReG = /(?:\s*(?:\u2014|\u2013|--|-)\s*)/g;
+    punct.forEach(function (v) {
+      add(normText(v));
+      if (!dashRe.test(v)) return;
+      tokens.forEach(function (t) { add(normText(v.replace(dashReG, t))); });
+    });
+    // Curly apostrophe + trailing period combinations ("I\u2019ll look into that.").
+    [strippedMarks, base].forEach(function (v) {
+      var curly = v.replace(/'/g, "\u2019");
+      add(normText(curly)); add(normText(curly + ".")); add(normText(v + "."));
+    });
   }
   function matchesText(slug, qid, value, hash, tol, opts) {
     var cands = textCandidates(value, opts);
