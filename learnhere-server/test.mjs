@@ -349,6 +349,37 @@ try {
   const f3 = await api("GET", "/api/courses/outlook-workplace-email/exam");
   assert.strictEqual(f3.status, 403, "B1: 3rd attempt after 2 failures MUST return 403 ATTEMPT_LIMIT_REACHED");
   assert.strictEqual(f3.json.code, "ATTEMPT_LIMIT_REACHED");
+
+  // NB1: Explicit Always-A regression test on Word bank too (alongside Outlook & Excel)
+  const csWord2 = await api("POST", "/api/checkout/create-session", { courseSlug: "word-basics-canada" });
+  assert.strictEqual(csWord2.status, 200);
+  // Test expired/already-owned dev checkout rejection too:
+  const tcWord2 = await api("POST", "/api/checkout/test-complete", { sessionId: csWord2.json.sessionId });
+  assert.strictEqual(tcWord2.status, 200);
+  // Creating a fake pending dev session for an already-owned course must be rejected with 409 in test-complete
+  db.prepare(
+    "INSERT INTO checkout_sessions (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
+  ).run("cs_test_already_owned_dev", s2.json.user.id, "word-basics-canada", 18900, "CAD", "dev_test", "pending", new Date().toISOString());
+  const ownedDevRes = await api("POST", "/api/checkout/test-complete", { sessionId: "cs_test_already_owned_dev" });
+  assert.strictEqual(ownedDevRes.status, 409, "Dev checkout simulator must reject already-owned course with 409");
+  db.prepare("UPDATE checkout_sessions SET status = 'expired' WHERE session_id = ?").run("cs_test_already_owned_dev");
+  const expiredDevRes = await api("POST", "/api/checkout/test-complete", { sessionId: "cs_test_already_owned_dev" });
+  assert.strictEqual(expiredDevRes.status, 409, "Dev checkout simulator must reject expired session with 409");
+
+  for (let i = 1; i <= wordCourse.lessonCount; i++) {
+    const v = await api("GET", `/courses/word-basics-canada/lesson-${i}/`);
+    assert.strictEqual(v.status, 200);
+    const pr = await api("POST", "/api/me/progress", { courseSlug: "word-basics-canada", lessonNumber: i, completed: true });
+    assert.strictEqual(pr.status, 200);
+  }
+  const wExam = await api("GET", "/api/courses/word-basics-canada/exam");
+  assert.strictEqual(wExam.status, 200);
+  const wordAlwaysA = {};
+  for (const q of wExam.json.questions) wordAlwaysA[q.id] = "A";
+  const wSub = await api("POST", "/api/courses/word-basics-canada/exam/submit", { answers: wordAlwaysA });
+  assert.strictEqual(wSub.status, 200);
+  assert.strictEqual(wSub.json.passed, false, `NB1: Word Always-A MUST FAIL (got ${wSub.json.score}/30)`);
+  assert.ok(!wSub.json.certificate, "NB1: Word Always-A must not issue a certificate");
   jar = savedJar;
 
   // 10. M5: Password reset invalidates ALL prior reset tokens
