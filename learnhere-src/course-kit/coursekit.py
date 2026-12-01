@@ -114,9 +114,21 @@ def norm_text_writing(s, keep_commas=False, require_end=False):
         return s
 
 
+# Wave 3: Project Management Basics hashed typeds after dropping trailing .,;:!? (its QA-passed
+# keys). The player tries that form as a match-only fallback, so Word/Excel keys are untouched.
+PM_NORM_SLUGS = {"project-management-basics"}
+
+
+def norm_text_pm(s):
+    s = re.sub(r"[.,;:!?]+$", "", str(s).strip().lower())
+    return norm_text(s)
+
+
 def norm_text_for(slug, s, keep_commas=False, require_end=False):
     if slug in WRITING_NORM_SLUGS:
         return norm_text_writing(s, keep_commas=keep_commas, require_end=require_end)
+    if slug in PM_NORM_SLUGS:
+        return norm_text_pm(s)
     return norm_text(s)
 
 
@@ -184,9 +196,16 @@ TOPIC_KEY = {
     "outlook-workplace-email": "benchmark",
     "job-search-canada": "benchmark",
     "workplace-writing-grammar-canada": "benchmark",
+    # Wave 3
+    "everyday-math-numeracy": "benchmark",
+    "project-management-basics": "benchmark",
+    "sin-cra-getting-paid": "benchmark",
+    "invoices-expenses-gst-canada": "benchmark",
+    "everyday-computers-smartphones": "benchmark",
+    "everyday-work-english": "topic",
 }
-# Bookkeeping drops the per-lesson comparison field entirely.
-NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada"}
+# Bookkeeping and Everyday Math drop the per-lesson comparison field entirely.
+NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}
 
 
 def topic_key(slug):
@@ -429,6 +448,8 @@ def body_blocks(body, ctx, lesson_no):
             # Workplace Writing also makes crops from "marks" or one per step; others: callouts only.
             if ctx.slug in WRITING_NORM_SLUGS:
                 crop_src = spec.get("callouts") or spec.get("marks") or [{"n": i} for i in range(1, len(spec.get("steps") or []) + 1)]
+            elif ctx.slug == "everyday-work-english":
+                crop_src = spec.get("callouts") or spec.get("marks") or []
             else:
                 crop_src = spec.get("callouts", [])
             fig = {
@@ -436,11 +457,16 @@ def body_blocks(body, ctx, lesson_no):
                 "src": f"media/{ctx.slug}/{fid}.svg",
                 "alt": spec["alt"], "caption": spec.get("caption", ""),
                 "steps": spec.get("steps", []),
-                "crops": [f"media/{ctx.slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(crop_src, 1)],
+                "crops": ([f"media/{ctx.slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(crop_src, 1)]
+                          if ctx.slug != "invoices-expenses-gst-canada" else _figure_crops(ctx.slug, fid, spec)),
                 "label": spec.get("label") or (
-                    "Drawn to match Word for Microsoft 365." if "word" in ctx.slug
+                    "Drawn to match Word for Microsoft 365." if "word" in ctx.slug and "english" not in ctx.slug
                     else "Drawn for Canadian small-business bookkeeping." if "bookkeeping" in ctx.slug
                     else "Drawn to match Outlook for Microsoft 365." if "outlook" in ctx.slug
+                    else "Drawn for everyday math in Canada." if "math" in ctx.slug or "numeracy" in ctx.slug
+                    else "Drawn for Canadian invoices, expenses and GST/HST records." if "invoices-expenses-gst" in ctx.slug
+                    else "Drawn to match Windows 11 and modern browsers." if "computer" in ctx.slug or "smartphone" in ctx.slug
+                    else "A labelled drawing." if "english" in ctx.slug
                     else "Drawn to match Excel for Microsoft 365."),
             }
             # Course metadata may ask for a full-figure phone scroller instead of tight crops (Safety).
@@ -575,7 +601,7 @@ def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words
                         for v in also_vals
                     ]
             else:
-                item["hash"] = ",".join(answer_hash(ctx.slug, fid, norm_text(v)) for v in [value] + also)
+                item["hash"] = ",".join(answer_hash(ctx.slug, fid, norm_text_for(ctx.slug, v)) for v in [value] + also)
             answers.append(item)
         else:
             lines.append(line)
@@ -594,8 +620,17 @@ def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words
     return out
 
 
-def file_kind(name):
+COMPUTERS_FILE_KINDS = {
+    "csv": "Spreadsheet list (.csv)",
+    "zip": "Folder kit (.zip)",
+    "html": "Web page (.html)",
+}
+
+
+def file_kind(name, slug=""):
     ext = name.rsplit(".", 1)[-1].lower() if "." in name else ""
+    if slug == "everyday-computers-smartphones" and ext in COMPUTERS_FILE_KINDS:
+        return COMPUTERS_FILE_KINDS[ext] + (" · answer file" if "answers" in name else "")
     kinds = {
         "xlsx": "Excel workbook (.xlsx)",
         "xltx": "Excel template (.xltx)",
@@ -620,7 +655,7 @@ def file_entries(slug, names):
         files.append({
             "href": f"../../../practice/{slug}/{f}", "name": f, "downloadName": f,
             "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
-            "kind": file_kind(f),
+            "kind": file_kind(f, slug),
             "label": ("Answer file: " if solved else "Example file: " if ("job-search" in slug and "example" in f.lower()) else "Practice file: ") + f,
             "solved": solved,
         })
@@ -666,6 +701,21 @@ def parse_selfcheck(body, ctx):
     ctx.stats["teachingWords"] += words(" ".join(q))
     ctx.stats["selfCheck"] = True
     return paragraphs_to_html(q), paragraphs_to_html(a)
+
+
+def _figure_crops(slug, fid, spec):
+    """(GST) List close-up crop paths that were actually written next to the full drawing."""
+    media = os.path.join(DEMO, "media", slug)
+    callouts = spec.get("callouts") or []
+    if callouts:
+        paths = [f"media/{slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(callouts, 1)]
+        return [p for p in paths if os.path.exists(os.path.join(DEMO, p))]
+    out = []
+    n = 1
+    while os.path.exists(os.path.join(media, f"{fid}-part{n}.svg")):
+        out.append(f"media/{slug}/{fid}-part{n}.svg")
+        n += 1
+    return out
 
 
 def slug_id(title):
@@ -746,7 +796,7 @@ def parse_lesson(path, ctx, quiz):
         files.append({
             "href": f"../../../practice/{ctx.slug}/{f}", "name": f, "downloadName": f,
             "bytes": os.path.getsize(p) if os.path.exists(p) else 0,
-            "kind": file_kind(f),
+            "kind": file_kind(f, ctx.slug),
             "label": ("Answer file: " if solved else "Example file: " if ("job-search" in ctx.slug and "example" in f.lower()) else "Practice file: ") + f,
             "solved": solved,
         })
@@ -967,11 +1017,16 @@ def build(slug, private):
     if "bookkeeping" in slug and "media-src" not in course_meta:
         course["media"]["src"] = "media/course-books.svg"
         course["media"]["alt"] = "A simple drawing of a ledger book and a stack of receipts."
+    if ("computer" in slug or "smartphone" in slug) and "media-src" not in course_meta:
+        course["media"]["src"] = "media/course-computers.svg"
+        course["media"]["alt"] = "A simple drawing of a computer and a smartphone."
     # Word-specific syllabus heading and badges (Excel keeps the existing defaults)
     if course_meta.get("compare-title"):
         course["player"]["compareTitle"] = course_meta["compare-title"]
     elif "word" in slug:
         course["player"]["compareTitle"] = "a typical Intro to Word 365 syllabus"
+    elif "computer" in slug or "smartphone" in slug:
+        course["player"]["compareTitle"] = "a typical workplace computer-skills syllabus"
     if "word" in slug:
         course["badges"] = [
             {"id": "used-a-style", "label": "Used a heading style", "when": {"type": "assignmentTried", "id": "l5-tryit"}},
@@ -1006,6 +1061,36 @@ def build(slug, private):
         course["badges"] = [
             {"id": "plain-language", "label": "Rewrote a message in plain language", "when": {"type": "assignmentTried", "id": "l2-tryit"}},
             {"id": "practice-file", "label": "Finished a practice email", "when": {"type": "assignmentTried", "id": "l8-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif "math" in slug or "numeracy" in slug:
+        course["badges"] = [
+            {"id": "first-unit-price", "label": "Compared a unit price", "when": {"type": "assignmentTried", "id": "l6-tryit"}},
+            {"id": "practice-file", "label": "Finished a job quote", "when": {"type": "assignmentTried", "id": "l13-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif slug == "project-management-basics":
+        course["badges"] = [
+            {"id": "wrote-a-charter", "label": "Wrote a short charter", "when": {"type": "assignmentTried", "id": "l2-tryit"}},
+            {"id": "tracked-a-budget", "label": "Tracked a project budget", "when": {"type": "assignmentTried", "id": "l8-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif slug == "invoices-expenses-gst-canada":
+        course["badges"] = [
+            {"id": "first-invoice", "label": "Finished a practice invoice", "when": {"type": "assignmentTried", "id": "l2-tryit"}},
+            {"id": "practice-file", "label": "Finished a GST tracker", "when": {"type": "assignmentTried", "id": "l11-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif slug == "everyday-work-english":
+        course["badges"] = [
+            {"id": "handoff-note", "label": "Finished a practice handoff note", "when": {"type": "assignmentTried", "id": "l5-tryit"}},
+            {"id": "practice-file", "label": "Finished a practice customer reply", "when": {"type": "assignmentTried", "id": "l13-tryit"}},
+            {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
+        ]
+    elif "computer" in slug or "smartphone" in slug:
+        course["badges"] = [
+            {"id": "found-settings", "label": "Found Settings", "when": {"type": "assignmentTried", "id": "l2-tryit"}},
+            {"id": "organized-files", "label": "Organized a folder kit", "when": {"type": "assignmentTried", "id": "l4-tryit"}},
             {"id": "final-pass", "label": "Passed the final", "when": {"type": "finalPassed"}},
         ]
     # Course front matter badge-N lines override the defaults (Email & Online Safety).

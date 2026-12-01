@@ -17,7 +17,7 @@ screensNote: How pictures were made (labelled drawings or real screenshots, whic
 - The app and version, free options, and what to do without a computer at home.
 
 ## Syllabus map
-<!-- One row a topic of the comparison syllabus (for example Ed2Go's), with where it is taught here. -->
+<!-- One row a topic of the comparison syllabus (for example a typical American course), with where it is taught here. -->
 | Comparison topic | Here | Notes |
 | --- | --- | --- |
 | Topic 1 | Lesson 1 | |
