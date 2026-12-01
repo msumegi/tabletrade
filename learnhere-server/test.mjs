@@ -110,6 +110,35 @@ try {
   assert.strictEqual(health.status, 200);
   assert.strictEqual(health.json.ok, true); assert.strictEqual(health.json.priceCents, 18900);
   assert.ok(!("privateExamsDir" in health.json), "Minor 10: /api/health must not expose private paths");
+  assert.strictEqual(health.json.examBanksLoaded, 5, "Health must report 5 loaded flagship exam banks");
+
+  // NM3: Trailing-slash and dot-segment variants on blocked paths must all return 404
+  for (const blocked of [
+    "/README.md",
+    "/README.md/",
+    "/README.md//",
+    "/README.md/.",
+    "/README.md%2f",
+    "/data/",
+    "/tools/",
+    "/admin/",
+    "/.env",
+  ]) {
+    const r = await api("GET", blocked);
+    assert.strictEqual(r.status, 404, `NM3: Blocked path ${blocked} must return 404, got ${r.status}`);
+  }
+
+  // NM2: /projects/, /study-plan/, /cheat-sheet/, and lesson-1-solved.xlsx must be gated (401 unauthenticated)
+  for (const gated of [
+    "/courses/excel-basics-canada/projects/",
+    "/courses/word-basics-canada/projects/",
+    "/courses/excel-basics-canada/study-plan/",
+    "/courses/excel-basics-canada/cheat-sheet/",
+    "/practice/excel-basics-canada/lesson-1-solved.xlsx",
+  ]) {
+    const r = await api("GET", gated);
+    assert.strictEqual(r.status, 401, `NM2: Gated path ${gated} must return 401 unauthenticated, got ${r.status}`);
+  }
 
   // 2. B6: Real councils (paintearth/stettler/castor) are disabled (404); sample-calp preview is active (200)
   for (const inactive of ["paintearth", "stettler", "castor"]) {
@@ -202,9 +231,20 @@ try {
   assert.strictEqual(examLocked.status, 403, "B7: Exam must be locked before all lessons are complete");
   assert.strictEqual(examLocked.json.code, "LESSONS_INCOMPLETE");
 
-  // Complete all 14 lessons of word-basics-canada
+  // NM5: Blind POST /api/me/progress without visiting lesson page MUST return 403 LESSON_NOT_VISITED
+  const blindProg = await api("POST", "/api/me/progress", {
+    courseSlug: "word-basics-canada",
+    lessonNumber: 1,
+    completed: true,
+  });
+  assert.strictEqual(blindProg.status, 403, "NM5: Unvisited lesson completion must return 403");
+  assert.strictEqual(blindProg.json.code, "LESSON_NOT_VISITED");
+
+  // Visit & complete all 14 lessons of word-basics-canada
   const wordCourse = catalog.bySlug.get("word-basics-canada");
   for (let i = 1; i <= wordCourse.lessonCount; i++) {
+    const visit = await api("GET", `/courses/word-basics-canada/lesson-${i}/`);
+    assert.strictEqual(visit.status, 200, `Lesson ${i} visit should return 200`);
     const p = await api("POST", "/api/me/progress", {
       courseSlug: "word-basics-canada",
       lessonNumber: i,
@@ -237,13 +277,24 @@ try {
   assert.strictEqual(partialFail.json.attemptsRemaining, 1);
   assert.ok(!("details" in partialFail.json), "B1: Must NOT leak per-question right/wrong oracle");
 
-  // Attempt 2: Full correct answers -> PASS & issue certificate
+  // NB1: Verify per-session choice shuffling (correct answer is NOT always choice A)
+  let correctAtA = 0;
+  for (const q of exam1.json.questions) {
+    const trueAns = wordBank.find((b) => b.id === q.id).correctAnswer;
+    if (q.choices[0] && q.choices[0].text === trueAns) correctAtA++;
+  }
+  assert.ok(correctAtA < 21, `NB1: Shuffled choices must not put >=21/30 answers at position A (got ${correctAtA}/30)`);
+
+  // Attempt 2: Full correct answers submitted by shuffled letter ID (A/B/C/D) -> PASS & issue certificate
   const exam2 = await api("GET", "/api/courses/word-basics-canada/exam");
   assert.strictEqual(exam2.status, 200);
   assert.strictEqual(exam2.json.attemptNumber, 2);
   const rightAnswers = {};
   for (const q of exam2.json.questions) {
-    rightAnswers[q.id] = wordBank.find((b) => b.id === q.id).correctAnswer;
+    const trueAns = wordBank.find((b) => b.id === q.id).correctAnswer;
+    const matchChoice = q.choices.find((c) => c.text === trueAns);
+    assert.ok(matchChoice, `Question ${q.id} must include true answer among shuffled choices`);
+    rightAnswers[q.id] = matchChoice.id;
   }
   const passRes = await api("POST", "/api/courses/word-basics-canada/exam/submit", { answers: rightAnswers });
   assert.strictEqual(passRes.status, 200);
@@ -268,13 +319,20 @@ try {
   const cs2 = await api("POST", "/api/checkout/create-session", { courseSlug: "outlook-workplace-email" });
   await api("POST", "/api/checkout/test-complete", { sessionId: cs2.json.sessionId });
   for (let i = 1; i <= 8; i++) {
-    await api("POST", "/api/me/progress", { courseSlug: "outlook-workplace-email", lessonNumber: i, completed: true });
+    const v = await api("GET", `/courses/outlook-workplace-email/lesson-${i}/`);
+    assert.strictEqual(v.status, 200);
+    const pr = await api("POST", "/api/me/progress", { courseSlug: "outlook-workplace-email", lessonNumber: i, completed: true });
+    assert.strictEqual(pr.status, 200);
   }
   const f1 = await api("GET", "/api/courses/outlook-workplace-email/exam");
   assert.strictEqual(f1.status, 200);
-  const s1 = await api("POST", "/api/courses/outlook-workplace-email/exam/submit", { answers: {} });
+  // NB1: Clicking "A" on every single question MUST FAIL and NOT issue a certificate
+  const alwaysA = {};
+  for (const q of f1.json.questions) alwaysA[q.id] = "A";
+  const s1 = await api("POST", "/api/courses/outlook-workplace-email/exam/submit", { answers: alwaysA });
   assert.strictEqual(s1.status, 200);
-  assert.strictEqual(s1.json.passed, false);
+  assert.strictEqual(s1.json.passed, false, `NB1: Always-A submission MUST FAIL (got ${s1.json.score}/30)`);
+  assert.ok(!s1.json.certificate, "NB1: Always-A submission must not issue a certificate");
   assert.strictEqual(s1.json.attemptsRemaining, 1);
 
   const f2 = await api("GET", "/api/courses/outlook-workplace-email/exam");
@@ -366,6 +424,29 @@ try {
   });
   assert.strictEqual(whBadAmt.status, 400, "M10: Mismatched amount webhook must return 400");
 
+  // NM1: Unpaid Stripe webhook (payment_status: "unpaid") must NOT enroll or credit council
+  const unpaidPayload = JSON.stringify({
+    id: "evt_unpaid_1",
+    type: "checkout.session.completed",
+    data: {
+      object: {
+        id: bCs.json.sessionId,
+        payment_status: "unpaid",
+        amount_total: 49900,
+        currency: "cad",
+        metadata: { user_id: String(userId), order_type: "bundle", course_slugs: "excel-basics-canada,job-search-canada,outlook-workplace-email", council_slug: "sample-calp" },
+      },
+    },
+  });
+  const whUnpaid = await api("POST", "/api/webhooks/stripe", unpaidPayload, {
+    "Content-Type": "application/json",
+    "stripe-signature": signStripe(unpaidPayload),
+  });
+  assert.strictEqual(whUnpaid.status, 200);
+  assert.strictEqual(whUnpaid.json.ignored, "payment_not_paid", "NM1: Unpaid webhook must be ignored");
+  const notEnrolledYet = await api("GET", "/courses/excel-basics-canada/projects/");
+  assert.strictEqual(notEnrolledYet.status, 403, "NM1+NM2: Unpaid webhook must not grant access to /projects/");
+
   // Valid bundle webhook -> 200
   const goodBundlePayload = JSON.stringify({
     id: "evt_good_bundle",
@@ -387,22 +468,70 @@ try {
   });
   assert.strictEqual(whGood.status, 200);
 
-  // Council dashboard before refund: 2 orders ($189 + $499 = $688, $350 council cut) + human course titles (Minor 3)
+  // NM4: Duplicate paid webhook for already-enrolled course (e.g. stale second Checkout tab) must NOT double-credit council
+  db.prepare(
+    "INSERT INTO checkout_sessions (session_id, user_id, course_slug, amount_cents, currency, mode, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
+  ).run("cs_test_stale_duplicate_999", userId, "word-basics-canada", 18900, "CAD", "stripe", "pending", new Date().toISOString());
+  const dupPayload = JSON.stringify({
+    id: "evt_dup_already_enrolled",
+    type: "checkout.session.completed",
+    data: {
+      object: {
+        id: "cs_test_stale_duplicate_999",
+        payment_intent: "pi_dup_999",
+        payment_status: "paid",
+        amount_total: 18900,
+        currency: "cad",
+        metadata: { user_id: String(userId), order_type: "single", course_slugs: "word-basics-canada", council_slug: "sample-calp" },
+      },
+    },
+  });
+  const whDup = await api("POST", "/api/webhooks/stripe", dupPayload, {
+    "Content-Type": "application/json",
+    "stripe-signature": signStripe(dupPayload),
+  });
+  assert.strictEqual(whDup.status, 200);
+  assert.strictEqual(whDup.json.duplicateAlreadyEnrolled, true, "NM4: Already-enrolled duplicate checkout must be flagged and not double-credited");
+
+  // NB2: Council Partner Portal (/api/council/my AND /api/council/me) + dashboard before refund
   grantCouncilAdmin(db, userId, "sample-calp", "readonly");
+  const myCouncils = await api("GET", "/api/council/my");
+  assert.strictEqual(myCouncils.status, 200, "NB2: /api/council/my must return 200 (not 404)");
+  assert.ok(myCouncils.json.councils.some((c) => c.slug === "sample-calp"), "NB2: /api/council/my must list sample-calp");
+  const meCouncils = await api("GET", "/api/council/me");
+  assert.strictEqual(meCouncils.status, 200, "NB2: /api/council/me alias must also return 200");
+
   const dashBefore = await api("GET", "/api/council/sample-calp/dashboard");
   assert.strictEqual(dashBefore.status, 200);
-  assert.strictEqual(dashBefore.json.summary.attributedOrders, 2);
-  assert.strictEqual(dashBefore.json.summary.totalPayoutCents, 35000);
+  assert.strictEqual(dashBefore.json.summary.attributedOrders, 2, "NM4: Duplicate checkout must not inflate order count");
+  assert.strictEqual(dashBefore.json.summary.totalPayoutCents, 35000, "NM4: Duplicate checkout must not double-credit council");
   assert.ok(
     dashBefore.json.enrollments.some((e) => e.courseTitle === "Microsoft Word Basics (Canada)"),
     "Minor 3: Council dashboard must include human courseTitle"
   );
 
-  // M12: Refund webhook claws back council cut & revokes bundle enrollments
+  // Minor (Partial refund): 50% partial refund scales council cut proportionally ($250 -> $125) and keeps enrollment active
+  const partialRefundPayload = JSON.stringify({
+    id: "evt_bundle_partial_refund",
+    type: "charge.refunded",
+    data: { object: { payment_intent: "pi_bundle_refund_test_1", amount_refunded: 24950, refunded: false } },
+  });
+  const whPartial = await api("POST", "/api/webhooks/stripe", partialRefundPayload, {
+    "Content-Type": "application/json",
+    "stripe-signature": signStripe(partialRefundPayload),
+  });
+  assert.strictEqual(whPartial.status, 200);
+  assert.strictEqual(whPartial.json.partial, true);
+  const dashPartial = await api("GET", "/api/council/sample-calp/dashboard");
+  assert.strictEqual(dashPartial.json.summary.totalPayoutCents, 22500, "Partial refund must scale $250 cut to $125 (+ $100 Word = $225)");
+  const excelStillActive = await api("GET", "/courses/excel-basics-canada/projects/");
+  assert.strictEqual(excelStillActive.status, 200, "Partial refund must keep enrollment active");
+
+  // M12: Full refund webhook claws back remaining council cut & revokes bundle enrollments
   const refundPayload = JSON.stringify({
     id: "evt_bundle_refunded",
     type: "charge.refunded",
-    data: { object: { payment_intent: "pi_bundle_refund_test_1" } },
+    data: { object: { payment_intent: "pi_bundle_refund_test_1", amount_refunded: 49900, refunded: true } },
   });
   const whRefund = await api("POST", "/api/webhooks/stripe", refundPayload, {
     "Content-Type": "application/json",
@@ -412,6 +541,8 @@ try {
   const dashAfter = await api("GET", "/api/council/sample-calp/dashboard");
   assert.strictEqual(dashAfter.json.summary.attributedOrders, 1, "M12: Refunded order removed from paid order count");
   assert.strictEqual(dashAfter.json.summary.totalPayoutCents, 10000, "M12: Council payout clawed back to $100");
+  const excelRevoked = await api("GET", "/courses/excel-basics-canada/projects/");
+  assert.strictEqual(excelRevoked.status, 403, "M12: Full refund must revoke bundle enrollment");
 
   // 12. Public Certificate Verification (unauthenticated)
   jar.clear();

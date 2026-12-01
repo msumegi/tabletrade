@@ -284,7 +284,7 @@
       if (!resumeOnly || started) cont.setAttribute("href", href);
       var course = data.courses[id];
       if (course && course.final && course.final.passed && lessonsReady(data, id) && href.indexOf("certificate") !== -1) {
-        cont.textContent = "Open the sample certificate";
+        cont.textContent = "Back to course overview";
       } else if (started) {
         cont.textContent = "Continue where you left off";
       }
@@ -533,7 +533,7 @@
 
       if (part === "final") {
         if (passed) {
-          note.textContent = "That meets the 70% mark. You can open a sample certificate. It confirms completion only and is not accredited.";
+          note.textContent = "That meets the 70% self-check mark. Free short guides do not issue certificates.";
         } else if (prev.passed) {
           note.textContent = "This try was " + correct + "/" + total + ". You already passed at " + prev.percent + "% on this device.";
         } else {
@@ -543,7 +543,7 @@
           var link = document.createElement("a");
           link.className = "btn";
           link.href = certUrl;
-          link.textContent = "Open the sample certificate";
+          link.textContent = "Back to course overview";
           actions.appendChild(link);
         }
       } else {
@@ -1507,7 +1507,7 @@
       var heading = document.createElement("h2");
       heading.textContent = "You scored " + correct + " out of " + total + " (" + pct + "%).";
       var note = document.createElement("p");
-      if (passed) note.textContent = "That meets the pass mark. You can open the sample certificate.";
+      if (passed) note.textContent = "That meets the self-check pass mark. Free short guides do not issue certificates.";
       else if (leftNow > 0) note.textContent = "That is under the pass mark. Attempts remaining: " + leftNow + ".";
       else note.textContent = "That is under the pass mark, and no attempts are left. Council staff can reset the exam from the staff demo.";
       var answers = document.createElement("ol");
@@ -1556,7 +1556,7 @@
         var link = document.createElement("a");
         link.className = "btn";
         link.href = "../../../certificate/?course=" + encodeURIComponent(id);
-        link.textContent = "Open the sample certificate";
+        link.textContent = "Back to course overview";
         actions.appendChild(link);
       }
       if (!passed && leftNow > 0) {

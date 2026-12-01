@@ -192,23 +192,82 @@ export function recordPaidOrderAndEnrollment(
  * M12: Refund clawback — marks order refunded, zeros council_cut_cents, and removes
  * enrollments tied to that order.
  */
-export function recordOrderRefund(db, { stripeSessionId = null, stripePaymentIntent = null, receiptNumber = null }) {
-  let order = null;
-  if (stripeSessionId) {
-    order = db.prepare("SELECT id, status FROM orders WHERE stripe_session_id = ?").get(stripeSessionId);
-  }
-  if (!order && stripePaymentIntent) {
-    order = db.prepare("SELECT id, status FROM orders WHERE stripe_payment_intent = ?").get(stripePaymentIntent);
-  }
-  if (!order && receiptNumber) {
-    order = db.prepare("SELECT id, status FROM orders WHERE receipt_number = ?").get(receiptNumber);
-  }
-  if (!order) return { refunded: false, reason: "order_not_found" };
+export function recordOrderRefund(db, paymentIntentId, refundInfo = {}) {
+  if (!paymentIntentId) return { updated: false, reason: "missing_payment_intent" };
+  const order = db
+    .prepare("SELECT * FROM orders WHERE stripe_payment_intent = ?")
+    .get(String(paymentIntentId));
+  if (!order) return { updated: false, reason: "order_not_found" };
+  if (order.status === "refunded") return { updated: false, reason: "already_refunded", orderId: order.id };
 
-  const now = new Date().toISOString();
+  const amountCents = Number(order.amount_cents || 0);
+  const amountRefunded = Number(refundInfo.amountRefundedCents || 0);
+  const isExplicitFull = Boolean(refundInfo.fullRefund);
+  const isFullRefund =
+    isExplicitFull ||
+    amountRefunded <= 0 ||
+    (amountCents > 0 && amountRefunded >= amountCents);
+
+  const nowIso = new Date().toISOString();
+
+  if (!isFullRefund && amountCents > 0) {
+    const ratioRemaining = Math.max(0, (amountCents - amountRefunded) / amountCents);
+    const newCut = Math.round(Number(order.council_cut_cents || 0) * ratioRemaining);
+    db.prepare(
+      "UPDATE orders SET status = 'partially_refunded', council_cut_cents = ?, refunded_at = ? WHERE id = ?"
+    ).run(newCut, nowIso, order.id);
+    return {
+      updated: true,
+      partial: true,
+      orderId: order.id,
+      newCouncilCutCents: newCut,
+      coursesRevoked: 0,
+    };
+  }
+
   db.prepare(
     "UPDATE orders SET status = 'refunded', council_cut_cents = 0, refunded_at = ? WHERE id = ?"
-  ).run(now, order.id);
-  db.prepare("DELETE FROM enrollments WHERE order_id = ?").run(order.id);
-  return { refunded: true, orderId: order.id };
+  ).run(nowIso, order.id);
+
+  let slugs = [];
+  if (order.order_type === "bundle" && order.bundle_courses_json) {
+    try {
+      const parsed = JSON.parse(order.bundle_courses_json);
+      if (Array.isArray(parsed)) slugs = parsed;
+    } catch {
+      slugs = [];
+    }
+  } else if (order.course_slug) {
+    slugs = [order.course_slug];
+  }
+
+  const otherPaidOrders = db
+    .prepare("SELECT course_slug, order_type, bundle_courses_json FROM orders WHERE user_id = ? AND id != ? AND status IN ('paid', 'partially_refunded')")
+    .all(order.user_id, order.id);
+  const stillCovered = new Set();
+  for (const o of otherPaidOrders) {
+    if (o.order_type === "bundle" && o.bundle_courses_json) {
+      try {
+        for (const s of JSON.parse(o.bundle_courses_json)) stillCovered.add(s);
+      } catch {}
+    } else if (o.course_slug) {
+      stillCovered.add(o.course_slug);
+    }
+  }
+
+  let revokedCount = 0;
+  for (const slug of slugs) {
+    if (stillCovered.has(slug)) continue;
+    const info = db
+      .prepare("DELETE FROM enrollments WHERE user_id = ? AND course_slug = ?")
+      .run(order.user_id, slug);
+    revokedCount += Number(info.changes || 0);
+  }
+
+  return {
+    updated: true,
+    partial: false,
+    orderId: order.id,
+    coursesRevoked: revokedCount,
+  };
 }

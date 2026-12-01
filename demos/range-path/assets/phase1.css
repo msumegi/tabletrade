@@ -272,10 +272,7 @@
 }
 @media (max-width: 640px) {
   .p1-compare {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    max-width: 100%;
+    width: 100%;
   }
 }
 .p2-kpi-grid {
@@ -373,7 +370,7 @@
 }
 @media print {
   @page {
-    size: letter portrait;
+    size: letter landscape;
     margin: 0.55in;
   }
   .p1-cert-frame {
