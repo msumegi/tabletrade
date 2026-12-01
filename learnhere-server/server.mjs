@@ -288,15 +288,15 @@ export function createLearnHereServer(overrides = {}) {
       return;
     }
 
-    // B2: Block static access to internal data, tools, README, and admin demo
+    // NM3: Normalize path (posix normalize, strip trailing slashes, lowercase) BEFORE blocklist checks
+    const normPath = path.posix.normalize(decoded.replace(/\\/g, "/"));
+    const trimmedLower = normPath.replace(/\/+$/, "").toLowerCase() || "/";
+
+    // B2 + NM3: Block static access to internal data, tools, README, admin, and dotfiles (including trailing-slash variants)
     if (
-      decoded === "/data" ||
-      decoded.startsWith("/data/") ||
-      decoded === "/tools" ||
-      decoded.startsWith("/tools/") ||
-      decoded === "/admin" ||
-      decoded.startsWith("/admin/") ||
-      decoded.toLowerCase() === "/readme.md"
+      /^\/(data|tools|admin)(\/|$)/.test(trimmedLower) ||
+      /^\/readme\.md(\/|$)/.test(trimmedLower) ||
+      /(^|\/)\./.test(trimmedLower)
     ) {
       res.writeHead(404);
       res.end("Not found");
@@ -304,14 +304,14 @@ export function createLearnHereServer(overrides = {}) {
     }
 
     // Minor 9: Hide /checkout/test/ when dev mode is off
-    if (!devMode && (decoded === "/checkout/test" || decoded.startsWith("/checkout/test/"))) {
+    if (!devMode && /^\/checkout\/test(\/|$)/.test(trimmedLower)) {
       res.writeHead(404);
       res.end("Not found");
       return;
     }
 
-    // B3: Paywall gate for paid flagship lessons (2+), projects, final page, and practice/answer workbooks
-    const lessonMatch = decoded.match(/^\/courses\/([a-z0-9-]+)\/(lesson-(\d+)|project-[^/]+|final)(\/|$)/i);
+    // B3 + NM2: Paywall gate for paid flagship lessons (2+), projects, study-plan, cheat-sheet, final, and paid practice/solved files
+    const lessonMatch = trimmedLower.match(/^\/courses\/([a-z0-9-]+)\/(lesson-(\d+)|projects|project-[^/]+|final|study-plan|cheat-sheet)(\/|$)/i);
     if (lessonMatch) {
       const slug = lessonMatch[1].toLowerCase();
       const segment = lessonMatch[2].toLowerCase();
@@ -320,36 +320,56 @@ export function createLearnHereServer(overrides = {}) {
       const isPaidProtected =
         course &&
         course.isFlagship &&
-        (segment === "final" || segment.startsWith("project-") || (lessonNum !== null && lessonNum >= 2));
+        (segment === "final" ||
+          segment === "projects" ||
+          segment.startsWith("project-") ||
+          segment === "study-plan" ||
+          segment === "cheat-sheet" ||
+          (lessonNum !== null && lessonNum >= 2));
 
+      const sessionUser = getSessionUser(db, req);
       if (isPaidProtected) {
-        const user = getSessionUser(db, req);
-        if (!user) {
+        if (!sessionUser) {
           res.writeHead(401, {
             "Content-Type": "text/html; charset=utf-8",
             "Cache-Control": "no-store",
           });
-          res.end(renderPaywallHtml({ course, signedIn: false, targetPath: decoded }));
+          res.end(renderPaywallHtml({ course, signedIn: false, targetPath: normPath }));
           return;
         }
-        if (!isUserEnrolled(user.id, slug)) {
+        if (!isUserEnrolled(sessionUser.id, slug)) {
           res.writeHead(403, {
             "Content-Type": "text/html; charset=utf-8",
             "Cache-Control": "no-store",
           });
-          res.end(renderPaywallHtml({ course, signedIn: true, targetPath: decoded }));
+          res.end(renderPaywallHtml({ course, signedIn: true, targetPath: normPath }));
           return;
+        }
+      }
+
+      // NM5: Record real server-side lesson visit when an authenticated learner loads a lesson page
+      if (course && lessonNum !== null && sessionUser && (!isPaidProtected || isUserEnrolled(sessionUser.id, slug))) {
+        try {
+          db.prepare(
+            `INSERT INTO lesson_visits (user_id, course_slug, lesson_number, visited_at)
+             VALUES (?, ?, ?, ?)
+             ON CONFLICT(user_id, course_slug, lesson_number) DO NOTHING`
+          ).run(sessionUser.id, slug, lessonNum, new Date().toISOString());
+        } catch {
+          // non-fatal
         }
       }
     }
 
-    const practiceMatch = decoded.match(/^\/(?:practice|media\/practice)\/([a-z0-9-]+)\/(.+)$/i);
+    const practiceMatch = trimmedLower.match(/^\/(?:practice|media\/practice)\/([a-z0-9-]+)\/(.+)$/i);
     if (practiceMatch) {
       const slug = practiceMatch[1].toLowerCase();
       const relFile = practiceMatch[2].toLowerCase();
       const course = catalog.bySlug.get(slug);
-      // Allow lesson-01 starter file (not answer key) as free preview; gate all other flagship practice & answer files
-      const isLesson1Starter = /^lesson-0?1[-_].*(?<!answers?)\.(xlsx|docx|pdf|csv|txt)$/i.test(relFile) && !/answer/i.test(relFile);
+      // Allow ONLY lesson-1 starter file (NOT answer or solved files) as free preview
+      const isLesson1Starter =
+        /^lesson-0?1[-_].*\.(xlsx|docx|pdf|csv|txt)$/i.test(relFile) &&
+        !/(answer|solved|solution|key)/i.test(relFile);
       if (course && course.isFlagship && !isLesson1Starter) {
         const user = getSessionUser(db, req);
         if (!user) {
@@ -416,6 +436,7 @@ export function createLearnHereServer(overrides = {}) {
           devMode,
           stripeConfigured: Boolean(stripeSecretKey),
           coursesLoaded: catalog.courses.length,
+          examBanksLoaded: examBanks.size,
         });
         return;
       }
@@ -705,6 +726,18 @@ export function createLearnHereServer(overrides = {}) {
           sendJson(res, 403, { error: "Enrol in this course to track progress past Lesson 1." });
           return;
         }
+        if (completed === 1 && course.isFlagship) {
+          const visit = db
+            .prepare("SELECT visited_at FROM lesson_visits WHERE user_id = ? AND course_slug = ? AND lesson_number = ?")
+            .get(user.id, courseSlug, lessonNumber);
+          if (!visit) {
+            sendJson(res, 403, {
+              error: `Please open and read Lesson ${lessonNumber} before marking it complete.`,
+              code: "LESSON_NOT_VISITED",
+            });
+            return;
+          }
+        }
         db.prepare(
           `INSERT INTO lesson_progress (user_id, course_slug, lesson_number, completed, updated_at)
            VALUES (?, ?, ?, ?, ?)
@@ -974,8 +1007,12 @@ export function createLearnHereServer(overrides = {}) {
           return;
         }
 
-        if (event.type === "checkout.session.completed") {
+        if (event.type === "checkout.session.completed" || event.type === "checkout.session.async_payment_succeeded") {
           const sess = event.data.object;
+          if (event.type === "checkout.session.completed" && sess.payment_status !== "paid") {
+            sendJson(res, 200, { received: true, ignored: "payment_not_paid" });
+            return;
+          }
           const sessionId = String(sess.id || "").trim();
           const currency = String(sess.currency || "").trim().toLowerCase();
           const amountTotal = Number(sess.amount_total);
@@ -1047,6 +1084,25 @@ export function createLearnHereServer(overrides = {}) {
             }
           }
 
+          // NM4: If learner is ALREADY enrolled in all courses on a stale/duplicate Checkout session,
+          // do NOT double-credit council or insert duplicate enrollments
+          const existingOrderForSession = db
+            .prepare("SELECT id FROM orders WHERE stripe_session_id = ?")
+            .get(sessionId);
+          if (!existingOrderForSession && uniqueSlugs.every((s) => isUserEnrolled(userRow.id, s))) {
+            console.warn(
+              `[learnhere] Duplicate checkout webhook ignored for already-enrolled user ${userRow.id} (session ${sessionId}, courses: ${uniqueSlugs.join(",")}) — review for refund.`
+            );
+            if (tracked) {
+              db.prepare("UPDATE checkout_sessions SET status = 'duplicate_ignored', completed_at = ? WHERE session_id = ?").run(
+                new Date().toISOString(),
+                sessionId
+              );
+            }
+            sendJson(res, 200, { received: true, duplicateAlreadyEnrolled: true });
+            return;
+          }
+
           const council = councilSlug ? getCouncilBySlug(db, councilSlug) : null;
           const cutCents = effectiveCouncilCut(
             council,
@@ -1085,10 +1141,14 @@ export function createLearnHereServer(overrides = {}) {
 
         if (event.type === "charge.refunded") {
           const obj = event.data.object;
-          const result = recordOrderRefund(db, {
-            stripeSessionId: (obj.metadata && obj.metadata.checkout_session_id) || null,
-            stripePaymentIntent: obj.payment_intent ? String(obj.payment_intent) : null,
-          });
+          const result = recordOrderRefund(
+            db,
+            obj.payment_intent ? String(obj.payment_intent) : null,
+            {
+              amountRefundedCents: Number(obj.amount_refunded || 0),
+              fullRefund: obj.refunded === true,
+            }
+          );
           sendJson(res, 200, { received: true, ...result });
           return;
         }
@@ -1176,7 +1236,7 @@ export function createLearnHereServer(overrides = {}) {
       }
 
       // Council Partner Portal APIs (authenticated, read-only, strictly scoped)
-      if (method === "GET" && pathname === "/api/council/me") {
+      if (method === "GET" && (pathname === "/api/council/my" || pathname === "/api/council/me")) {
         const user = getSessionUser(db, req);
         if (!user) {
           sendJson(res, 401, { error: "Please sign in to open the Council Partner Portal." });
@@ -1292,7 +1352,14 @@ const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve
 if (isMain) {
   const port = Number(process.env.PORT || 4173);
   const host = process.env.HOST || "127.0.0.1";
-  const { server } = createLearnHereServer();
+  let srv;
+  try {
+    srv = createLearnHereServer().server;
+  } catch (err) {
+    console.error("LearnHere startup failed:", err && err.message ? err.message : String(err));
+    process.exit(1);
+  }
+  const server = srv;
   server.listen(port, host, () => {
     console.log(`LearnHere server listening on http://${host}:${port}`);
   });

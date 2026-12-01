@@ -115,12 +115,22 @@ export function openDatabase(dbPath) {
       PRIMARY KEY (user_id, course_slug, lesson_number)
     );
 
+    CREATE TABLE IF NOT EXISTS lesson_visits (
+      user_id INTEGER NOT NULL,
+      course_slug TEXT NOT NULL,
+      lesson_number INTEGER NOT NULL,
+      visited_at TEXT NOT NULL,
+      PRIMARY KEY (user_id, course_slug, lesson_number),
+      FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+    );
+
     CREATE TABLE IF NOT EXISTS exam_sessions (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
       course_slug TEXT NOT NULL,
       attempt_number INTEGER NOT NULL,
       question_ids_json TEXT NOT NULL,
+      choice_orders_json TEXT,
       status TEXT NOT NULL DEFAULT 'open',
       created_at TEXT NOT NULL,
       submitted_at TEXT
@@ -163,6 +173,7 @@ export function openDatabase(dbPath) {
   ensureColumn(db, "orders", "council_cut_cents", "INTEGER NOT NULL DEFAULT 0");
   ensureColumn(db, "orders", "stripe_payment_intent", "TEXT");
   ensureColumn(db, "orders", "refunded_at", "TEXT");
+  ensureColumn(db, "exam_sessions", "choice_orders_json", "TEXT");
 
   ensureColumn(db, "enrollments", "council_slug", "TEXT");
 

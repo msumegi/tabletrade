@@ -244,7 +244,7 @@ export function getOrCreateExamSession(db, userId, courseItem, examBanks) {
 
   let openSession = db
     .prepare(
-      "SELECT id, attempt_number, question_ids_json FROM exam_sessions WHERE user_id = ? AND course_slug = ? AND status = 'open' ORDER BY id DESC LIMIT 1"
+      "SELECT id, attempt_number, question_ids_json, choice_orders_json FROM exam_sessions WHERE user_id = ? AND course_slug = ? AND status = 'open' ORDER BY id DESC LIMIT 1"
     )
     .get(userId, courseItem.slug);
 
@@ -261,29 +261,50 @@ export function getOrCreateExamSession(db, userId, courseItem, examBanks) {
     const drawCount = Math.min(entry.drawCount || 30, entry.bank.length);
     const drawn = shuffleArray(entry.bank).slice(0, drawCount);
     const ids = drawn.map((q) => q.id);
+    const choiceOrders = {};
+    for (const q of drawn) {
+      const texts = q.choices.map((c) => (typeof c === "string" ? c : c.text));
+      choiceOrders[q.id] = shuffleArray(texts);
+    }
     const now = new Date().toISOString();
     const res = db
       .prepare(
-        "INSERT INTO exam_sessions (user_id, course_slug, attempt_number, question_ids_json, status, created_at) VALUES (?, ?, ?, ?, 'open', ?)"
+        "INSERT INTO exam_sessions (user_id, course_slug, attempt_number, question_ids_json, choice_orders_json, status, created_at) VALUES (?, ?, ?, ?, ?, 'open', ?)"
       )
-      .run(userId, courseItem.slug, attemptsUsed + 1, JSON.stringify(ids), now);
+      .run(userId, courseItem.slug, attemptsUsed + 1, JSON.stringify(ids), JSON.stringify(choiceOrders), now);
     openSession = {
       id: Number(res.lastInsertRowid),
       attempt_number: attemptsUsed + 1,
       question_ids_json: JSON.stringify(ids),
+      choice_orders_json: JSON.stringify(choiceOrders),
     };
   }
 
   const issuedIds = JSON.parse(openSession.question_ids_json);
   const byId = new Map(entry.bank.map((q) => [q.id, q]));
+  let storedOrders = {};
+  try {
+    storedOrders = openSession.choice_orders_json ? JSON.parse(openSession.choice_orders_json) : {};
+  } catch {
+    storedOrders = {};
+  }
   const publicQuestions = issuedIds
     .map((id) => byId.get(id))
     .filter(Boolean)
-    .map((q) => ({
-      id: q.id,
-      prompt: q.prompt,
-      choices: q.choices,
-    }));
+    .map((q) => {
+      const baseTexts = q.choices.map((c) => (typeof c === "string" ? c : c.text));
+      const ordered = Array.isArray(storedOrders[q.id]) && storedOrders[q.id].length === baseTexts.length
+        ? storedOrders[q.id]
+        : baseTexts;
+      return {
+        id: q.id,
+        prompt: q.prompt,
+        choices: ordered.map((text, idx) => ({
+          id: String.fromCharCode(65 + idx),
+          text,
+        })),
+      };
+    });
 
   return {
     sessionId: openSession.id,
@@ -362,7 +383,7 @@ export function gradeExamAndIssueCertificate({
   // Must have an open server-issued exam session
   const openSession = db
     .prepare(
-      "SELECT id, question_ids_json FROM exam_sessions WHERE user_id = ? AND course_slug = ? AND status = 'open' ORDER BY id DESC LIMIT 1"
+      "SELECT id, question_ids_json, choice_orders_json FROM exam_sessions WHERE user_id = ? AND course_slug = ? AND status = 'open' ORDER BY id DESC LIMIT 1"
     )
     .get(user.id, courseItem.slug);
   if (!openSession) {
@@ -390,17 +411,34 @@ export function gradeExamAndIssueCertificate({
   const byId = new Map(entry.bank.map((q) => [q.id, q]));
   const submitted = answers && typeof answers === "object" ? answers : {};
 
+  let storedOrders = {};
+  try {
+    storedOrders = openSession.choice_orders_json ? JSON.parse(openSession.choice_orders_json) : {};
+  } catch {
+    storedOrders = {};
+  }
   let correct = 0;
   let unanswered = 0;
   const total = issuedIds.length;
   for (const qid of issuedIds) {
     const q = byId.get(qid);
-    const chosen = submitted[qid];
-    if (chosen === undefined || chosen === null || chosen === "") {
+    const chosen = Object.prototype.hasOwnProperty.call(submitted, qid) ? submitted[qid] : undefined;
+    if (chosen === undefined || chosen === null || String(chosen).trim() === "") {
       unanswered += 1;
       continue;
     }
-    if (q && String(chosen) === String(q.correctAnswer)) {
+    if (!q) continue;
+    const baseTexts = q.choices.map((c) => (typeof c === "string" ? c : c.text));
+    const ordered = Array.isArray(storedOrders[qid]) && storedOrders[qid].length === baseTexts.length
+      ? storedOrders[qid]
+      : baseTexts;
+    const val = String(chosen).trim();
+    let chosenText = val;
+    if (/^[A-Z]$/i.test(val)) {
+      const idx = val.toUpperCase().charCodeAt(0) - 65;
+      chosenText = ordered[idx] || "";
+    }
+    if (chosenText === String(q.correctAnswer)) {
       correct += 1;
     }
   }
