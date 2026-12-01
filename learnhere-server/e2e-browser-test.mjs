@@ -5,6 +5,11 @@ import assert from "assert";
 import { spawn } from "child_process";
 import { createLearnHereServer } from "./server.mjs";
 
+// Wave 2: read the published Outlook course (14-lesson rebuild) instead of hard-coding 8 lessons / an old title.
+const OUTLOOK_COURSE = JSON.parse(fs.readFileSync(new URL("../demos/range-path/data/courses/outlook-workplace-email.json", import.meta.url), "utf8"));
+const OUTLOOK_LESSONS = OUTLOOK_COURSE.lessons.length;
+const OUTLOOK_TITLE = OUTLOOK_COURSE.title;
+
 const tmpDb = path.join(os.tmpdir(), `lh-e2e-browser-${Date.now()}.sqlite`);
 const { server, examBanks } = createLearnHereServer({
   dbPath: tmpDb,
@@ -148,7 +153,7 @@ try {
   }
 
   // 2. RB1: Visit all 8 lessons of outlook-workplace-email in Chrome & click every "Mark this section as read" button
-  for (let n = 1; n <= 8; n++) {
+  for (let n = 1; n <= OUTLOOK_LESSONS; n++) {
     await goto(`/courses/outlook-workplace-email/lesson-${n}/`, 500);
     const syncResult = await evalJs(`(async () => {
       for (let w = 0; w < 30 && !document.querySelector('[data-sync-text]'); w++) await new Promise(r => setTimeout(r, 100));
@@ -163,7 +168,7 @@ try {
     })()`);
     assert.strictEqual(syncResult.ok, true, `RB1: Lesson ${n} did not sync to server: ${JSON.stringify(syncResult)}`);
   }
-  console.log("E2E STEP 1 (RB1): All 8 Outlook lessons clicked & synced to server via real browser UI");
+  console.log(`E2E STEP 1 (RB1): All ${OUTLOOK_LESSONS} Outlook lessons clicked & synced to server via real browser UI`);
 
   // 3. RB2: Load /my-courses/ in Chrome and assert enrolled course + 100% progress + populated receipt row
   await goto("/my-courses/", 700);
@@ -174,8 +179,8 @@ try {
     );
     return { text, rows };
   })()`);
-  assert.ok(myCourses.text.includes("Microsoft Outlook and Workplace Email Habits (Canada)"), `RB2: /my-courses/ missing course title`);
-  assert.ok(myCourses.text.includes("8 of 8 lessons completed (100%)"), `RB2: /my-courses/ missing 8/8 progress`);
+  assert.ok(myCourses.text.includes(OUTLOOK_TITLE), `RB2: /my-courses/ missing course title`);
+  assert.ok(myCourses.text.includes(`${OUTLOOK_LESSONS} of ${OUTLOOK_LESSONS} lessons completed (100%)`), `RB2: /my-courses/ missing ${OUTLOOK_LESSONS}/${OUTLOOK_LESSONS} progress`);
   assert.strictEqual(myCourses.rows.length, 1, `RB2: Expected 1 receipt row, got ${JSON.stringify(myCourses.rows)}`);
   assert.strictEqual(myCourses.rows[0][0], expectedReceipt, `RB2: Receipt number mismatch`);
   assert.ok(myCourses.rows[0][1].includes("Outlook"), `RB2: Receipt course title blank`);
@@ -229,7 +234,7 @@ try {
   await goto(`/certificate/?id=${encodeURIComponent(examRes.certId)}`, 700);
   const certText = await evalJs("document.body.innerText");
   assert.ok(certText.includes("Casey Prairie"), "Certificate missing learner name");
-  assert.ok(certText.includes("Microsoft Outlook and Workplace Email Habits (Canada)"), "Certificate missing course title");
+  assert.ok(certText.includes(OUTLOOK_TITLE), "Certificate missing course title");
   assert.ok(certText.includes("Matthew Sumegi"), "Certificate missing signature line");
   assert.ok(certText.includes(examRes.certId), "Certificate missing cert ID");
   console.log("E2E STEP 4: Signed certificate rendered cleanly in Chrome");

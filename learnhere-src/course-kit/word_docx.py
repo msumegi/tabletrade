@@ -149,6 +149,12 @@ def inspect(path):
         "footer": footers[0] if footers else "",
         "firstLine": (visible_text(nonempty[0][1]) if nonempty else ""),
         "lastLine": (visible_text(nonempty[-1][1]) if nonempty else ""),
+        "para1": (visible_text(nonempty[0][1]) if len(nonempty) > 0 else ""),
+        "para2": (visible_text(nonempty[1][1]) if len(nonempty) > 1 else ""),
+        "para3": (visible_text(nonempty[2][1]) if len(nonempty) > 2 else ""),
+        "para4": (visible_text(nonempty[3][1]) if len(nonempty) > 3 else ""),
+        "para5": (visible_text(nonempty[4][1]) if len(nonempty) > 4 else ""),
+        "para6": (visible_text(nonempty[5][1]) if len(nonempty) > 5 else ""),
         "sections": len(doc.sections),
         "orientation": orients[0] if orients else "portrait",
         "columns": cols[0] if cols else 1,
@@ -201,12 +207,29 @@ def inspect(path):
         out["table0last"] = t0.cell(rows - 1, cols_n - 1).text.strip() if rows and cols_n else ""
         if rows > 1 and cols_n:
             out["table0r2c1"] = t0.cell(1, 0).text.strip()
+        for ri in range(rows):
+            for ci in range(cols_n):
+                out[f"table0r{ri+1}c{ci+1}"] = t0.cell(ri, ci).text.strip()
     bits = _all_text_bits(doc)
     out["words"] = word_count_bits(bits)
     for w in ("colour", "center", "centre", "centerpieces", "centrepieces", "color",
               "favorite", "favourite", "organization", "organisation", "practice",
-              "practise", "Castor", "Paintearth", "Stettler"):
+              "practise", "Castor", "Paintearth", "Stettler",
+              "cheque", "check", "neighbour", "neighbor", "honour", "honor",
+              "programme", "program", "licence", "license", "grey", "gray",
+              "utilize", "facilitate", "subsequent", "applicant",
+              "decided", "notified", "theater", "theatre", "enroll", "enrol",
+              "book", "tell", "reply", "cannot", "fee", "ask", "apply",
+              "aforementioned", "individuals", "needed"):
         out["count:" + w.lower()] = count_word(bits, w)
+
+    def _nw(text, n):
+        return " ".join(str(text or "").split()[:n])
+    for key in ("heading1", "header", "firstLine", "lastLine",
+                "para1", "para2", "para3", "para4", "para5", "para6"):
+        out[key + "first2"] = _nw(out.get(key, ""), 2)
+        out[key + "first3"] = _nw(out.get(key, ""), 3)
+        out[key + "first5"] = _nw(out.get(key, ""), 5)
 
     # OOXML-only fields
     from lxml import etree
@@ -261,7 +284,7 @@ def inspect(path):
 
 
 STAMP_TIME = datetime(2026, 11, 15, 14, 30, 0)
-SAMPLE_COMMENTS = "Sample only for LearnHere Word Basics (Canada). Not a real notice, letter, résumé or legal document."
+SAMPLE_COMMENTS = "Sample only for a LearnHere course. Not a real workplace document, notice, letter or legal advice."
 
 def stamp_identity(doc, author=DEFAULT_AUTHOR, title=None):
     """Set File > Info fields so a learner never sees python-docx or User."""

@@ -110,7 +110,7 @@ try {
   assert.strictEqual(health.status, 200);
   assert.strictEqual(health.json.ok, true); assert.strictEqual(health.json.priceCents, 18900);
   assert.ok(!("privateExamsDir" in health.json), "Minor 10: /api/health must not expose private paths");
-  assert.strictEqual(health.json.examBanksLoaded, 5, "Health must report 5 loaded flagship exam banks");
+  assert.strictEqual(health.json.examBanksLoaded, 9, "Health must report 9 loaded flagship exam banks (Wave 1 + Wave 2)");
 
   // NM3: Trailing-slash and dot-segment variants on blocked paths must all return 404
   for (const blocked of [
@@ -178,6 +178,11 @@ try {
     "outlook-workplace-email",
     "everyday-computers-smartphones",
     "job-search-canada",
+    // Wave 2 flagships (server-graded, private banks only)
+    "bookkeeping-fundamentals-canada",
+    "email-online-safety",
+    "writing-simple-grant-application-canada",
+    "workplace-writing-grammar-canada",
   ]) {
     const entry = examBanks.get(slug);
     assert.ok(entry && entry.bank.length >= 30, `M1: Flagship ${slug} must have a matching >=30 Q private exam bank`);
@@ -311,7 +316,7 @@ try {
   assert.strictEqual(exam3.status, 200);
   assert.strictEqual(exam3.json.alreadyPassed, true);
 
-  // Attempt limit (2) enforcement: enroll a second learner, complete all 8 Outlook lessons, fail twice -> 3rd attempt MUST return 403 ATTEMPT_LIMIT_REACHED
+  // Attempt limit (2) enforcement: enroll a second learner, complete every Outlook lesson, fail twice -> 3rd attempt MUST return 403 ATTEMPT_LIMIT_REACHED
   const savedJar = new Map(jar);
   jar = new Map();
   const s2 = await api("POST", "/api/auth/signup", {
@@ -322,7 +327,9 @@ try {
   assert.strictEqual(s2.status, 201);
   const cs2 = await api("POST", "/api/checkout/create-session", { courseSlug: "outlook-workplace-email" });
   await api("POST", "/api/checkout/test-complete", { sessionId: cs2.json.sessionId });
-  for (let i = 1; i <= 8; i++) {
+  // Wave 2: Outlook is now the 14-lesson rebuild; use the published lesson count.
+  const outlookLessons = catalog.bySlug.get("outlook-workplace-email").lessonCount;
+  for (let i = 1; i <= outlookLessons; i++) {
     const v = await api("GET", `/courses/outlook-workplace-email/lesson-${i}/`);
     assert.strictEqual(v.status, 200);
     const pr = await api("POST", "/api/me/progress", { courseSlug: "outlook-workplace-email", lessonNumber: i, completed: true });
