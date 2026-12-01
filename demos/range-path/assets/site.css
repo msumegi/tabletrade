@@ -1082,19 +1082,47 @@ footer.site {
 .cheat-sheet { background: var(--paper); border: 2px solid var(--wheat); border-radius: var(--radius); padding: var(--space-4); }
 .order-row, .branch-choice { min-height: 48px; }
 .funder-print { display: none; }
+.print-course-title { display: none; }
 @media print {
   body.printing-cheat header.site,
   body.printing-cheat footer.site,
   body.printing-cheat .lesson-section,
   body.printing-cheat .section-chips,
   body.printing-cheat .no-print,
-  body.printing-cheat .role-switch { display: none !important; }
+  body.printing-cheat .role-switch,
+  body.printing-cheat .print-dialog-hint { display: none !important; }
   body.printing-cheat .cheat-sheet { display: block; border: 0; }
+  body.printing-cheat .print-course-title {
+    display: block !important;
+    font-size: 12pt;
+    font-weight: 700;
+    margin: 0 0 0.12in;
+    color: #000;
+  }
+  body.printing-cheat h2,
+  .cheat-sheet h2 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  body.printing-cheat h2 + *,
+  .cheat-sheet h2 + * {
+    break-before: avoid;
+    page-break-before: avoid;
+  }
 }
 
 @media print {
-  @page { size: letter; margin: 0.6in; }
-  header.site, .nav-toggle, .role-switch, .access-banner, .cert-fields, .no-print, .crumbs, .actions, .report-screen, footer.site, .example {
+  @page {
+    size: letter;
+    margin: 0.6in 0.6in 0.75in;
+    @bottom-center {
+      content: counter(page);
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 9pt;
+      color: #333;
+    }
+  }
+  header.site, .nav-toggle, .role-switch, .access-banner, .cert-fields, .no-print, .crumbs, .actions, .report-screen, footer.site, .example, .print-dialog-hint {
     display: none !important;
   }
   .funder-print { display: block; }
@@ -1122,6 +1150,22 @@ footer.site {
     font-size: 9pt;
     line-height: 1.2;
     padding: 0.03in 0.05in;
+  }
+  .print-course-title {
+    display: block !important;
+    font-size: 12pt;
+    font-weight: 700;
+    margin: 0 0 0.12in;
+    color: #000;
+  }
+  .print-dialog-hint { display: none !important; }
+  main h2, .cheat-sheet h2 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  main h2 + *, .cheat-sheet h2 + * {
+    break-before: avoid;
+    page-break-before: avoid;
   }
   .sample-banner { background: #fff; color: #000; border: 2px solid #000; }
   .report-table { break-inside: auto; }

@@ -409,7 +409,7 @@ function syllabusExtras(course, passLabel) {
   ${course.projects && course.projects.projects && course.projects.projects.length ? `<p><a class="btn btn-secondary" href="projects/">${course.projects.projects.length} longer projects</a> Real jobs that use many lessons at once, with files and answers you can check.</p>` : ""}
   ${(course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet"))) ? `<p><a href="cheat-sheet/">Print the course cheat sheet</a>. You can also save that page as a PDF from the print dialog.</p>` : ""}
   ${outcomes ? `<h3>Learning outcomes</h3><ul class="check">${outcomes}</ul>` : ""}
-  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic)}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
+  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic || row.ed2go || "")}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
   ${course.player && course.player.screensNote ? `<p class="meta">${md(course.player.screensNote)}</p>` : ""}
   ${need ? `<h3>What you need</h3><ul class="check">${need}</ul>` : ""}
   <h3>Final exam and certificate</h3>
@@ -589,6 +589,12 @@ function examPage(course, passLabel, need, total) {
 <script type="application/json" id="exam-key">${JSON.stringify(key)}</script>`;
 }
 
+function serverGradedExamPage(course, passLabel) {
+  const attempts = course.finalExam && course.finalExam.attemptLimit ? course.finalExam.attemptLimit : 2;
+  return `<p class="lede">Complete all course lessons first, then take this server-graded final exam (${passLabel} pass mark, ${attempts} attempts maximum). Answer keys are stored privately on the server and never sent to your browser.</p>
+<section class="p1-panel" data-phase1-exam="${esc(course.slug)}"><p>Loading server-graded final exam…</p></section>`;
+}
+
 function buildCoursePages(course, entry, passMark) {
   const slug = course.slug;
   const dir = path.join(demoRoot, "courses", slug);
@@ -607,9 +613,10 @@ function buildCoursePages(course, entry, passMark) {
     ? course.introHtml
     : `<p class="lede">${esc(summary)}</p>${course.player && course.player.outcomes && course.player.outcomes.length ? "" : course.goals && course.goals !== summary ? "\n<p>" + esc(course.goals) + "</p>" : ""}`;
 
+  const isServerGraded = Boolean(course.finalExam && course.finalExam.serverGraded);
   const hasBank = Boolean(course.finalExam && course.finalExam.bank && course.finalExam.bank.length);
-  const examMode = hasBank || Boolean(course.finalExam && course.finalExam.questions && course.finalExam.questions.length);
-  const finalCountShown = hasBank ? course.finalExam.draw || 30 : examMode ? course.finalExam.questions.length : finalCount;
+  const examMode = isServerGraded || hasBank || Boolean(course.finalExam && course.finalExam.questions && course.finalExam.questions.length);
+  const finalCountShown = isServerGraded || hasBank ? course.finalExam.draw || 30 : examMode ? course.finalExam.questions.length : finalCount;
   const needShown = neededCorrect(finalCountShown, examMode && course.finalExam.passMark ? course.finalExam.passMark : passMark);
   const lessonItems = course.lessons
     .map((lesson, index) => {
@@ -689,7 +696,7 @@ ${planScript}`;
         canonical: "courses/" + slug + "/cheat-sheet/",
         nav: lessonNav("../../../", "../", navLabel),
         courseId: slug,
-        main: `<p class="crumbs"><a href="../../../">Home</a><a href="../">${esc(course.title)}</a><span>Cheat sheet</span></p><h1>Cheat sheet</h1><p>Sample steps only. Use the browser print dialog to save a PDF.</p>${body}<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button></p>`
+        main: `<p class="crumbs"><a href="../../../">Home</a><a href="../">${esc(course.title)}</a><span>Cheat sheet</span></p><p class="print-course-title">${esc(course.title)}</p><h1>Cheat sheet</h1><p class="print-dialog-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>${body}<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button></p>`
       })
     );
   }
@@ -757,7 +764,9 @@ ${quizForm({
     );
   });
 
-  const finalBody = examMode
+  const finalBody = isServerGraded
+    ? serverGradedExamPage(course, passLabel)
+    : examMode
     ? examPage(course, passLabel, needShown, finalCountShown)
     : `<p>You need at least ${need} out of ${finalCount}. A pass opens a sample certificate on this device.</p>
 ${quizForm({
@@ -769,7 +778,11 @@ ${quizForm({
   nextLabel: "Back to course",
   certUrl: "../../../certificate/?course=" + encodeURIComponent(slug)
 })}`;
-  const finalMain = `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">${examMode ? "Final exam" : "Final quiz"}</span></p>
+  const finalMain = isServerGraded
+    ? `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">Final exam</span></p>
+<h1>Final exam</h1>
+${finalBody}`
+    : `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">${examMode ? "Final exam" : "Final quiz"}</span></p>
 <p class="step-label">${examMode ? "Final exam" : "Final quiz"} · ${finalCountShown} questions · pass at ${passLabel}</p>
 <h1>${examMode ? "Final exam" : "Final quiz"}</h1>
 <p>${esc(course.title)}</p>
@@ -801,7 +814,9 @@ function courseHours(course) {
 function lessonMeta(course) {
   const ready = course.lessons.length;
   const fe = course.finalExam;
-  const exam = fe && fe.bank && fe.bank.length
+  const exam = fe && fe.serverGraded
+    ? (fe.draw || 30) + "-question server-graded final"
+    : fe && fe.bank && fe.bank.length
     ? (fe.draw || 30) + "-question final from a " + fe.bank.length + "-question bank"
     : fe && fe.questions ? fe.questions.length + "-question final" : "final quiz";
   const hours = courseHours(course);

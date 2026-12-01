@@ -5,9 +5,12 @@ Every figure carries a small grey page caption: "Drawn to match Word for Microso
 Layout follows Word for Microsoft 365 on Windows (ribbon tab order, group
 names and button names as published in Microsoft Support pages, November 2026).
 """
-from html import escape
+import re
+from html import escape, unescape
 
 W = 720
+GUTTER = 44  # empty right margin for numbered callout badges
+TOTAL_W = W + GUTTER
 BLUE = "#2B579A"       # Word title bar
 DARK = "#1F1F1F"
 MID = "#4A4A4A"
@@ -104,9 +107,42 @@ class Diagram:
         self.anchors = {}
         self.y = 0
         self.max_y = 0
+        self.text_boxes = []
+        self.badge_xy = {}
 
     def add(self, s):
         self.parts.append(s)
+        if "<text " in s:
+            for m in re.finditer(
+                r'<text x="([^"]+)" y="([^"]+)" font-size="([^"]+)"[^>]*?text-anchor="([^"]+)"[^>]*>(.*?)</text>',
+                s,
+            ):
+                x, y, size, anchor, raw = m.groups()
+                self._record_text(float(x), float(y), unescape(raw), float(size), anchor)
+
+    def _record_text(self, x, y, s, size, anchor):
+        if not str(s).strip():
+            return
+        # Slightly generous width so overlap checks stay conservative vs real glyphs.
+        w = max(4.0, len(str(s)) * size * 0.62)
+        if anchor == "middle":
+            left = x - w / 2
+        elif anchor == "end":
+            left = x - w
+        else:
+            left = x
+        top = y - size * 0.88
+        self.text_boxes.append((left, top, w, size * 1.2, str(s)))
+
+    def _badge_hits_text(self, cx, cy, r=11.5):
+        # Match QA: AABB of the badge circle vs every non-badge text label.
+        bx, by, bw, bh = cx - r, cy - r, 2 * r, 2 * r
+        for x, y, w, h, _label in self.text_boxes:
+            ix = max(0.0, min(bx + bw, x + w) - max(bx, x))
+            iy = max(0.0, min(by + bh, y + h) - max(by, y))
+            if ix > 1 and iy > 1:
+                return True
+        return False
 
     def title_bar(self):
         name = self.spec.get("file", "Document1")
@@ -564,49 +600,42 @@ class Diagram:
         self.anchors["nav"] = (0, top, w, h)
 
     def callouts(self):
-        self._badge_used = []
+        """Numbered badges sit in the empty right margin, never on highlight corners."""
+        used = []
+        self.badge_xy = {}
+        start_y = 28
+        gap = 28
+        badge_x = W + GUTTER / 2
         for i, c in enumerate(self.spec.get("callouts", []), 1):
             target = c["target"]
             if target not in self.anchors:
                 raise KeyError(f"callout target {target!r} not drawn in figure {self.spec.get('id')}")
             x, y, w, h = self.anchors[target]
             self.add(f'<rect x="{x - 3}" y="{y - 3}" width="{w + 6}" height="{h + 6}" fill="none" stroke="{HILITE}" stroke-width="3" rx="4"/>')
-            # Place numbered badges just OUTSIDE the target box so they never cover the label.
-            # Prefer the top-left corner above the highlight; try other outside corners if needed.
-            def _ok(px, py, used):
-                if px < 14 or py < 14 or px > W - 14 or py > self.max_y + 200:
-                    return False
-                return all((px - ux) ** 2 + (py - uy) ** 2 > 22 ** 2 for ux, uy in used)
-            used = getattr(self, "_badge_used", [])
-            if "badge" in c:
-                dx, dy = c["badge"]
+            dx = badge_x
+            dy = start_y + (i - 1) * gap
+            # Nudge down if a label somehow reaches the gutter (should be empty).
+            for _ in range(48):
+                if not self._badge_hits_text(dx, dy) and all((dx - ux) ** 2 + (dy - uy) ** 2 > 24 ** 2 for ux, uy in used):
+                    break
+                dy += 6
             else:
-                cands = [
-                    (x - 2, y - 13),
-                    (x + w + 2, y - 13),
-                    (x - 2, y + h + 13),
-                    (x + w + 2, y + h + 13),
-                    (x + w / 2, y - 14),
-                    (x + w / 2, y + h + 14),
-                    (x - 14, y + h / 2),
-                    (x + w + 14, y + h / 2),
-                ]
-                dx, dy = cands[0]
-                for cand in cands:
-                    if _ok(cand[0], cand[1], used):
-                        dx, dy = cand
-                        break
-            dx = min(max(dx, 14), W - 14)
-            dy = max(14, dy)
+                raise AssertionError(
+                    f"badge {i} in figure {self.spec.get('id')} could not find clear margin space"
+                )
+            if self._badge_hits_text(dx, dy):
+                raise AssertionError(
+                    f"badge {i} in figure {self.spec.get('id')} overlaps a text label at ({dx:.1f},{dy:.1f})"
+                )
             used.append((dx, dy))
-            self._badge_used = used
-            # short leader if the badge sits clearly away from the box
-            if dx < x - 8 or dx > x + w + 8 or dy < y - 8 or dy > y + h + 8:
-                cx = min(max(dx, x), x + w)
-                cy = min(max(dy, y), y + h)
-                self.add(f'<line x1="{dx}" y1="{dy}" x2="{cx}" y2="{cy}" stroke="{HILITE}" stroke-width="1.25"/>')
+            self.badge_xy[i] = (dx, dy)
+            # Leader from the badge to the nearest point on the highlight box.
+            lx = min(max(dx, x), x + w)
+            ly = min(max(dy, y), y + h)
+            self.add(f'<line x1="{dx - 11.5}" y1="{dy}" x2="{lx}" y2="{ly}" stroke="{HILITE}" stroke-width="1.25"/>')
             self.add(f'<circle cx="{dx}" cy="{dy}" r="11.5" fill="{HILITE}" stroke="#FFFFFF" stroke-width="2"/>')
             self.add(t(dx, dy + 5, c.get("n", i), 13.5, "#FFFFFF", "700", "middle"))
+            self.max_y = max(self.max_y, dy + 16)
 
     def render(self):
         self.title_bar()
@@ -628,10 +657,12 @@ class Diagram:
         self.callouts()
         h = max(self.y, self.max_y) + 8
         title = escape(self.spec.get("alt", "Illustration of the Word window"))
-        body = "\n".join(self.parts)
+        gutter = f'<rect x="{W}" y="0" width="{GUTTER}" height="{h}" fill="#F7F7F7" stroke="none"/>'
+        body = gutter + "\n" + "\n".join(self.parts)
         self.h, self.body = h, body
-        return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" width="{W}" height="{h}" role="img" aria-labelledby="t">'
-                f'<title id="t">{title}</title><rect width="{W}" height="{h}" fill="#FFFFFF" stroke="{LINE}"/>{body}</svg>')
+        self.total_w = TOTAL_W
+        return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {TOTAL_W} {h}" width="{TOTAL_W}" height="{h}" role="img" aria-labelledby="t">'
+                f'<title id="t">{title}</title><rect width="{TOTAL_W}" height="{h}" fill="#FFFFFF" stroke="{LINE}"/>{body}</svg>')
 
 
 def render(spec):
@@ -645,12 +676,12 @@ def render_crops(spec, min_w=340):
     out = []
     for i, c in enumerate(spec.get("callouts", []), 1):
         x, y, w, h = d.anchors[c["target"]]
-        bx, by = c.get("badge", (x + w, y))
+        bx, by = d.badge_xy.get(i, c.get("badge", (x + w, y)))
         left, right = min(x, bx - 14) - 24, max(x + w, bx + 14) + 24
         top, bottom = min(y, by - 14) - 30, max(y + h, by + 14) + 30
-        cw = min(W, max(min_w, right - left))
+        cw = min(TOTAL_W, max(min_w, right - left))
         ch = max(120, bottom - top)
-        x0 = max(0, min(W - cw, (left + right) / 2 - cw / 2))
+        x0 = max(0, min(TOTAL_W - cw, (left + right) / 2 - cw / 2))
         y0 = max(0, min(d.h - ch, (top + bottom) / 2 - ch / 2)) if d.h > ch else 0
         ch = min(ch, d.h)
         n = c.get("n", i)

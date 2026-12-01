@@ -466,8 +466,8 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": 18.8,
-        "hoursLabel": "About 18.8 hours in total: 14 lessons of about 68 minutes each, 3 longer projects (about 130 minutes), plus about 45 minutes for the final exam. That includes about 3 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "statedHours": 18.9,
+        "hoursLabel": "About 18.9 hours in total: 14 lessons of about 68 minutes each, 3 longer projects (about 130 minutes), plus about 45 minutes for the final exam. That includes about 3 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
