@@ -199,6 +199,7 @@ TOPIC_KEY = {
     # Wave 3
     "everyday-math-numeracy": "benchmark",
     "project-management-basics": "benchmark",
+    "customer-service-teamwork-canada": "benchmark",
     "sin-cra-getting-paid": "benchmark",
     "invoices-expenses-gst-canada": "benchmark",
     "everyday-computers-smartphones": "benchmark",
@@ -924,6 +925,11 @@ def build(slug, private):
         if mmod:
             mmod.make(pdir)
             expected.update(mmod.EXPECTED)
+        # Every practice and answer file says Application "Microsoft Excel" / "Microsoft Office Word" and creator "LearnHere".
+        import office_meta
+        for made in os.listdir(pdir):
+            if re.match(r"(lesson-\d\d-|capstone-|project-)", made):
+                office_meta.fix_file(os.path.join(pdir, made))
         json.dump(expected, open(os.path.join(private, slug, "expected-answers.json"), "w"), indent=1, default=str)
     legacy_path = os.path.join(src, "legacy-blocks.json")
     legacy = json.load(open(legacy_path)) if os.path.exists(legacy_path) else {}
@@ -978,6 +984,8 @@ def build(slug, private):
         "summary": course_meta["summary"],
         "goals": course_meta["summary"],
         "certificateNote": course_meta["certificateNote"],
+        # Optional per-course line printed on the certificate (new courses 2026-12-07, QA m2).
+        **({"certificatePrintNote": course_meta["certificate-print-note"]} if course_meta.get("certificate-print-note") else {}),
         "disclaimer": course_meta.get("disclaimer", ""),
         "includes": ["practiceFile", "checks", "assignment", "cheatSheets", "final", "sampleCertificate"],
         "badges": [
