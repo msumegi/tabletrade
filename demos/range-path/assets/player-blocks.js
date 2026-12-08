@@ -93,6 +93,11 @@
   // Workplace Writing's quote-folded / legacy keys.
   function textCandidates(value, opts) {
     opts = opts || {};
+    // Source answer keys write a numeric answer with its tolerance ("13.333 ± 0.01"). When the
+    // learner (or a checker) types the key exactly as written, drop that "± tolerance" tail so the
+    // number itself is matched; the input's own data-tol still decides the allowed range.
+    var pm = String(value || "").match(/^\s*(-?[\d.,]+)\s*(?:±|\+\/-)\s*\d*\.?\d+\s*$/);
+    if (pm) value = pm[1];
     var seen = {};
     var cands = [];
     function add(s) {
