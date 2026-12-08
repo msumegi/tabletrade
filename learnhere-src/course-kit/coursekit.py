@@ -207,6 +207,7 @@ TOPIC_KEY = {
     "everyday-work-english": "topic",
     # Wave 4
     "powerpoint-basics-canada": "benchmark",
+    "money-basics-canada": "benchmark",
 }
 # Bookkeeping and Everyday Math drop the per-lesson comparison field entirely.
 NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}
