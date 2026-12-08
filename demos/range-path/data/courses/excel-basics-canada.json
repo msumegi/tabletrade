@@ -81,62 +81,62 @@
   "readAloud": true,
   "syllabusMap": [
    {
-    "ed2go": "1 Getting to Know Excel",
+    "topic": "1 Getting to Know Excel",
     "learnhere": "Lesson 1",
     "note": "Covered"
    },
    {
-    "ed2go": "2 Modifying a Worksheet's Structure",
+    "topic": "2 Modifying a Worksheet's Structure",
     "learnhere": "Lesson 3",
     "note": "Covered, plus freeze panes"
    },
    {
-    "ed2go": "3 Formulas and Functions",
+    "topic": "3 Formulas and Functions",
     "learnhere": "Lessons 4 and 5",
     "note": "Covered"
    },
    {
-    "ed2go": "4 Formatting Cells",
+    "topic": "4 Formatting Cells",
     "learnhere": "Lesson 7",
     "note": "Covered, plus conditional formatting"
    },
    {
-    "ed2go": "5 Formatting and Printing a Worksheet",
+    "topic": "5 Formatting and Printing a Worksheet",
     "learnhere": "Lesson 13",
     "note": "Covered: page setup, print titles, PDF"
    },
    {
-    "ed2go": "6 Referring to Cells, Ranges, and Formulas",
+    "topic": "6 Referring to Cells, Ranges, and Formulas",
     "learnhere": "Lesson 6",
     "note": "Covered: relative and absolute references"
    },
    {
-    "ed2go": "7 Multiple Sheets and Workbooks",
+    "topic": "7 Multiple Sheets and Workbooks",
     "learnhere": "Lesson 9",
     "note": "Covered, including a link to another workbook"
    },
    {
-    "ed2go": "8 Tables",
+    "topic": "8 Tables",
     "learnhere": "Lesson 8",
     "note": "Covered: sort, filter, table, total row"
    },
    {
-    "ed2go": "9 Charting",
+    "topic": "9 Charting",
     "learnhere": "Lesson 10",
     "note": "Covered: column and line charts"
    },
    {
-    "ed2go": "10 Aggregate, Statistical, and Financial Functions",
+    "topic": "10 Aggregate, Statistical, and Financial Functions",
     "learnhere": "Lessons 5, 11 and 14",
     "note": "Covered: SUM, AVERAGE, COUNT, MIN, MAX, ROUND, COUNTIF, SUMIF, and PMT for loan payments (Lesson 14). Also XLOOKUP and VLOOKUP (Lesson 14), which goes beyond typical American course provider topic lists"
    },
    {
-    "ed2go": "11 Business Forms",
+    "topic": "11 Business Forms",
     "learnhere": "Lesson 12",
     "note": "Covered: input cells, drop-down lists, number rules, sheet protection"
    },
    {
-    "ed2go": "12 Templates",
+    "topic": "12 Templates",
     "learnhere": "Lesson 12",
     "note": "Covered: use a built-in template and save your own .xltx"
    }
@@ -176,7 +176,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "1 Getting to Know Excel",
+   "topic": "1 Getting to Know Excel",
    "sections": [
     {
      "id": "what-excel-is",
@@ -286,7 +286,7 @@
       {
        "type": "workedExample",
        "title": "Worked example 1. Read a hall booking list",
-       "problem": "The Castor Community Hall keeps its bookings in Excel. You want to know how many hours the Seniors' coffee group booked.",
+       "problem": "The Mapleford Community Hall keeps its bookings in Excel. You want to know how many hours the Seniors' coffee group booked.",
        "steps": [
         "Open lesson-01-practice.xlsx and click the Hall bookings tab.",
         "Find Seniors' coffee in column B. It is on row 4.",
@@ -508,7 +508,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-01-practice.xlsx",
      "name": "lesson-01-practice.xlsx",
      "downloadName": "lesson-01-practice.xlsx",
-     "bytes": 6842,
+     "bytes": 6825,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-01-practice.xlsx",
      "solved": false
@@ -517,7 +517,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-01-answers.xlsx",
      "name": "lesson-01-answers.xlsx",
      "downloadName": "lesson-01-answers.xlsx",
-     "bytes": 7410,
+     "bytes": 7393,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-01-answers.xlsx",
      "solved": true
@@ -587,7 +587,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-01-more-practice.xlsx",
       "name": "lesson-01-more-practice.xlsx",
       "downloadName": "lesson-01-more-practice.xlsx",
-      "bytes": 8200,
+      "bytes": 8184,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-01-more-practice.xlsx",
       "solved": false
@@ -596,7 +596,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-01-more-answers.xlsx",
       "name": "lesson-01-more-answers.xlsx",
       "downloadName": "lesson-01-more-answers.xlsx",
-      "bytes": 8760,
+      "bytes": 8744,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-01-more-answers.xlsx",
       "solved": true
@@ -628,7 +628,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "1 Getting to Know Excel",
+   "topic": "1 Getting to Know Excel",
    "sections": [
     {
      "id": "type-data",
@@ -636,7 +636,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>To type in a cell, click it and start typing. Your typing shows in the cell and in the formula bar. Press <kbd>Enter</kbd> to finish and move down. Press <kbd>Tab</kbd> to finish and move right. Press <kbd>Esc</kbd> if you want to cancel what you typed.</p><p>Excel sees three main kinds of data:</p><ul><li><strong>Text</strong>, such as Bread or Castor Curling Club. Text lines up on the left of the cell.</li><li><strong>Numbers</strong>, such as 6.29 or 42. Numbers line up on the right.</li><li><strong>Dates</strong>, such as 2026-12-05. Dates are numbers to Excel, so they line up on the right too.</li></ul><p>Here is a good habit. Type just the number in a number cell. Put the unit in the header instead. Write a header like Price (CA$) and then type 6.29, not $6.29 each. Write Fuel (L) and type 85, not 85 litres. If you type words in a number cell, Excel treats it as text. Then it cannot add it.</p>"
+       "html": "<p>To type in a cell, click it and start typing. Your typing shows in the cell and in the formula bar. Press <kbd>Enter</kbd> to finish and move down. Press <kbd>Tab</kbd> to finish and move right. Press <kbd>Esc</kbd> if you want to cancel what you typed.</p><p>Excel sees three main kinds of data:</p><ul><li><strong>Text</strong>, such as Bread or Mapleford Curling Club. Text lines up on the left of the cell.</li><li><strong>Numbers</strong>, such as 6.29 or 42. Numbers line up on the right.</li><li><strong>Dates</strong>, such as 2026-12-05. Dates are numbers to Excel, so they line up on the right too.</li></ul><p>Here is a good habit. Type just the number in a number cell. Put the unit in the header instead. Write a header like Price (CA$) and then type 6.29, not $6.29 each. Write Fuel (L) and type 85, not 85 litres. If you type words in a number cell, Excel treats it as text. Then it cannot add it.</p>"
       },
       {
        "type": "figure",
@@ -733,7 +733,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Excel treats numbers and text in different ways. It can add numbers. It cannot add text. So it helps to know which is which.</p><p>Here is a quick test. When you type a number and press <kbd>Enter</kbd>, Excel lines it up on the <strong>right</strong> side of the cell. Text lines up on the <strong>left</strong>. If a number sits on the left, Excel may think it is text. Then a total will skip it, and the answer will be too small.</p><p>This often happens when you copy numbers from a website or an email. Look for these signs:</p><ul><li>The number sits on the left of the cell.</li><li>There is a small green triangle in the top left corner of the cell.</li><li>A total looks too low.</li></ul><p>To fix it, click the cell. A small warning sign appears beside it. Click it and choose <strong>Convert to Number</strong>.</p><p>Some things look like numbers but should stay as text. A postal code such as T0B 0V0 is text, because it has letters. A phone number is also best kept as text. You never add phone numbers, and Excel may drop a zero at the start. To keep a zero at the start, type an apostrophe first, like '0042. The apostrophe does not show in the cell.</p><p>When you type money, you do not need to type the dollar sign. Type 12.50, not $12.50. You can add the dollar sign later with formatting, in lesson 7. The same goes for commas. Type 1500, not 1,500. Excel will show it the way you choose.</p><p>A note on private details. Some lists hold things like birth dates or health notes. Only keep what you need. Never type a Social Insurance Number into a sheet that other people can open.</p><p>Last, give each file a clear name before you save it. A name such as Hall bookings 2026 is easy to find later. A name such as Book1 is not. Add the year or month, so you can tell old copies from new ones.</p>"
+       "html": "<p>Excel treats numbers and text in different ways. It can add numbers. It cannot add text. So it helps to know which is which.</p><p>Here is a quick test. When you type a number and press <kbd>Enter</kbd>, Excel lines it up on the <strong>right</strong> side of the cell. Text lines up on the <strong>left</strong>. If a number sits on the left, Excel may think it is text. Then a total will skip it, and the answer will be too small.</p><p>This often happens when you copy numbers from a website or an email. Look for these signs:</p><ul><li>The number sits on the left of the cell.</li><li>There is a small green triangle in the top left corner of the cell.</li><li>A total looks too low.</li></ul><p>To fix it, click the cell. A small warning sign appears beside it. Click it and choose <strong>Convert to Number</strong>.</p><p>Some things look like numbers but should stay as text. A postal code such as T0X 0B0 is text, because it has letters. A phone number is also best kept as text. You never add phone numbers, and Excel may drop a zero at the start. To keep a zero at the start, type an apostrophe first, like '0042. The apostrophe does not show in the cell.</p><p>When you type money, you do not need to type the dollar sign. Type 12.50, not $12.50. You can add the dollar sign later with formatting, in lesson 7. The same goes for commas. Type 1500, not 1,500. Excel will show it the way you choose.</p><p>A note on private details. Some lists hold things like birth dates or health notes. Only keep what you need. Never type a Social Insurance Number into a sheet that other people can open.</p><p>Last, give each file a clear name before you save it. A name such as Hall bookings 2026 is easy to find later. A name such as Book1 is not. Add the year or month, so you can tell old copies from new ones.</p>"
       }
      ],
      "minutes": 2
@@ -745,7 +745,7 @@
       {
        "type": "workedExample",
        "title": "Worked example 1. Start a volunteer sign-up list",
-       "problem": "You are making a sign-up list for the Castor fall supper. You type Volunter in A1 by mistake.",
+       "problem": "You are making a sign-up list for the Mapleford fall supper. You type Volunter in A1 by mistake.",
        "steps": [
         "Click A1 and press F2. A blinking cursor appears at the end.",
         "Use the Left Arrow key to move back, then type the missing e.",
@@ -973,7 +973,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-02-practice.xlsx",
      "name": "lesson-02-practice.xlsx",
      "downloadName": "lesson-02-practice.xlsx",
-     "bytes": 6567,
+     "bytes": 6550,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-02-practice.xlsx",
      "solved": false
@@ -982,7 +982,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-02-answers.xlsx",
      "name": "lesson-02-answers.xlsx",
      "downloadName": "lesson-02-answers.xlsx",
-     "bytes": 6708,
+     "bytes": 6691,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-02-answers.xlsx",
      "solved": true
@@ -1045,7 +1045,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-02-more-practice.xlsx",
       "name": "lesson-02-more-practice.xlsx",
       "downloadName": "lesson-02-more-practice.xlsx",
-      "bytes": 6151,
+      "bytes": 6134,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-02-more-practice.xlsx",
       "solved": false
@@ -1054,7 +1054,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-02-more-answers.xlsx",
       "name": "lesson-02-more-answers.xlsx",
       "downloadName": "lesson-02-more-answers.xlsx",
-      "bytes": 6202,
+      "bytes": 6185,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-02-more-answers.xlsx",
       "solved": true
@@ -1086,7 +1086,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "2 Modifying a Worksheet's Structure",
+   "topic": "2 Modifying a Worksheet's Structure",
    "sections": [
     {
      "id": "insert-delete",
@@ -1190,7 +1190,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>A few minutes of planning saves a lot of fixing later. Excel works best when a list follows three simple rules.</p><p><strong>One row for each thing.</strong> Each row is one person, one booking or one receipt. Do not put two people in one row.</p><p><strong>One column for each fact.</strong> Put first name and last name in their own columns. Put the town in its own column. If two facts share a cell, such as \"Ann Abbott, Castor\", you cannot sort by town later.</p><p><strong>One header row at the top.</strong> Row 1 holds a short name for each column, such as Last name, Phone and Paid. Keep the names short and clear.</p><p>Here is what to avoid:</p><ul><li><strong>Blank rows in the middle.</strong> Excel may think the list ends at the blank row. Then a sort or a filter only works on part of it.</li><li><strong>Merged cells.</strong> Merging joins cells into one big cell. It looks neat, but it breaks sorting and copying. If you want a title in the middle, use <strong>Center Across Selection</strong> instead. It is in <strong>Format Cells &gt; Alignment</strong>.</li><li><strong>Notes in random cells.</strong> If you need a note, give it its own column, called Notes.</li><li><strong>Totals inside the list.</strong> Put a total below the list, with one blank row between, or on its own sheet.</li></ul><p>Think about the curling club roster from the examples. A good layout has columns for Last name, First name, Phone, Team and Paid. Each member has one row. Now you can sort by team, filter to see who has not paid, and count the members. Lessons 5 and 8 show you how.</p><p>Before you start a new sheet, write the column names on paper first. Ask: what will I want to find or add up later? If you will want to know who paid, you need a Paid column. If you will want to know when they joined, you need a date column.</p><p>If you are given a messy sheet, fix the layout first. Insert columns to split facts apart, delete blank rows, and add a header row. Then do the maths. A clean list makes every later step easier.</p>"
+       "html": "<p>A few minutes of planning saves a lot of fixing later. Excel works best when a list follows three simple rules.</p><p><strong>One row for each thing.</strong> Each row is one person, one booking or one receipt. Do not put two people in one row.</p><p><strong>One column for each fact.</strong> Put first name and last name in their own columns. Put the town in its own column. If two facts share a cell, such as \"Ann Abbott, Mapleford\", you cannot sort by town later.</p><p><strong>One header row at the top.</strong> Row 1 holds a short name for each column, such as Last name, Phone and Paid. Keep the names short and clear.</p><p>Here is what to avoid:</p><ul><li><strong>Blank rows in the middle.</strong> Excel may think the list ends at the blank row. Then a sort or a filter only works on part of it.</li><li><strong>Merged cells.</strong> Merging joins cells into one big cell. It looks neat, but it breaks sorting and copying. If you want a title in the middle, use <strong>Center Across Selection</strong> instead. It is in <strong>Format Cells &gt; Alignment</strong>.</li><li><strong>Notes in random cells.</strong> If you need a note, give it its own column, called Notes.</li><li><strong>Totals inside the list.</strong> Put a total below the list, with one blank row between, or on its own sheet.</li></ul><p>Think about the curling club roster from the examples. A good layout has columns for Last name, First name, Phone, Team and Paid. Each member has one row. Now you can sort by team, filter to see who has not paid, and count the members. Lessons 5 and 8 show you how.</p><p>Before you start a new sheet, write the column names on paper first. Ask: what will I want to find or add up later? If you will want to know who paid, you need a Paid column. If you will want to know when they joined, you need a date column.</p><p>If you are given a messy sheet, fix the layout first. Insert columns to split facts apart, delete blank rows, and add a header row. Then do the maths. A clean list makes every later step easier.</p>"
       }
      ],
      "minutes": 2
@@ -1428,7 +1428,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-03-practice.xlsx",
      "name": "lesson-03-practice.xlsx",
      "downloadName": "lesson-03-practice.xlsx",
-     "bytes": 7898,
+     "bytes": 7881,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-03-practice.xlsx",
      "solved": false
@@ -1437,7 +1437,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-03-answers.xlsx",
      "name": "lesson-03-answers.xlsx",
      "downloadName": "lesson-03-answers.xlsx",
-     "bytes": 7964,
+     "bytes": 7947,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-03-answers.xlsx",
      "solved": true
@@ -1500,7 +1500,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-03-more-practice.xlsx",
       "name": "lesson-03-more-practice.xlsx",
       "downloadName": "lesson-03-more-practice.xlsx",
-      "bytes": 6233,
+      "bytes": 6215,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-03-more-practice.xlsx",
       "solved": false
@@ -1509,7 +1509,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-03-more-answers.xlsx",
       "name": "lesson-03-more-answers.xlsx",
       "downloadName": "lesson-03-more-answers.xlsx",
-      "bytes": 6319,
+      "bytes": 6303,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-03-more-answers.xlsx",
       "solved": true
@@ -1541,7 +1541,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "3 Formulas and Functions",
+   "topic": "3 Formulas and Functions",
    "sections": [
     {
      "id": "equals",
@@ -2144,7 +2144,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-04-practice.xlsx",
      "name": "lesson-04-practice.xlsx",
      "downloadName": "lesson-04-practice.xlsx",
-     "bytes": 7249,
+     "bytes": 7234,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-04-practice.xlsx",
      "solved": false
@@ -2153,7 +2153,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-04-answers.xlsx",
      "name": "lesson-04-answers.xlsx",
      "downloadName": "lesson-04-answers.xlsx",
-     "bytes": 7294,
+     "bytes": 7278,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-04-answers.xlsx",
      "solved": true
@@ -2216,7 +2216,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-04-more-practice.xlsx",
       "name": "lesson-04-more-practice.xlsx",
       "downloadName": "lesson-04-more-practice.xlsx",
-      "bytes": 6719,
+      "bytes": 6707,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-04-more-practice.xlsx",
       "solved": false
@@ -2225,7 +2225,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-04-more-answers.xlsx",
       "name": "lesson-04-more-answers.xlsx",
       "downloadName": "lesson-04-more-answers.xlsx",
-      "bytes": 6766,
+      "bytes": 6754,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-04-more-answers.xlsx",
       "solved": true
@@ -2257,7 +2257,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "3 Formulas and Functions; 10 Aggregate and Statistical Functions",
+   "topic": "3 Formulas and Functions; 10 Aggregate and Statistical Functions",
    "sections": [
     {
      "id": "what-a-function-is",
@@ -2683,7 +2683,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-05-practice.xlsx",
      "name": "lesson-05-practice.xlsx",
      "downloadName": "lesson-05-practice.xlsx",
-     "bytes": 6803,
+     "bytes": 6786,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-05-practice.xlsx",
      "solved": false
@@ -2692,7 +2692,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-05-answers.xlsx",
      "name": "lesson-05-answers.xlsx",
      "downloadName": "lesson-05-answers.xlsx",
-     "bytes": 6859,
+     "bytes": 6842,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-05-answers.xlsx",
      "solved": true
@@ -2762,7 +2762,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-05-more-practice.xlsx",
       "name": "lesson-05-more-practice.xlsx",
       "downloadName": "lesson-05-more-practice.xlsx",
-      "bytes": 6123,
+      "bytes": 6106,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-05-more-practice.xlsx",
       "solved": false
@@ -2771,7 +2771,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-05-more-answers.xlsx",
       "name": "lesson-05-more-answers.xlsx",
       "downloadName": "lesson-05-more-answers.xlsx",
-      "bytes": 6156,
+      "bytes": 6139,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-05-more-answers.xlsx",
       "solved": true
@@ -2803,7 +2803,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "6 Referring to Cells, Ranges, and Formulas",
+   "topic": "6 Referring to Cells, Ranges, and Formulas",
    "sections": [
     {
      "id": "fill-formulas",
@@ -3201,7 +3201,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-06-practice.xlsx",
      "name": "lesson-06-practice.xlsx",
      "downloadName": "lesson-06-practice.xlsx",
-     "bytes": 7606,
+     "bytes": 7594,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-06-practice.xlsx",
      "solved": false
@@ -3210,7 +3210,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-06-answers.xlsx",
      "name": "lesson-06-answers.xlsx",
      "downloadName": "lesson-06-answers.xlsx",
-     "bytes": 7689,
+     "bytes": 7679,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-06-answers.xlsx",
      "solved": true
@@ -3273,7 +3273,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-06-more-practice.xlsx",
       "name": "lesson-06-more-practice.xlsx",
       "downloadName": "lesson-06-more-practice.xlsx",
-      "bytes": 6312,
+      "bytes": 6295,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-06-more-practice.xlsx",
       "solved": false
@@ -3282,7 +3282,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-06-more-answers.xlsx",
       "name": "lesson-06-more-answers.xlsx",
       "downloadName": "lesson-06-more-answers.xlsx",
-      "bytes": 6438,
+      "bytes": 6421,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-06-more-answers.xlsx",
       "solved": true
@@ -3314,7 +3314,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "4 Formatting Cells",
+   "topic": "4 Formatting Cells",
    "sections": [
     {
      "id": "why-format",
@@ -3661,7 +3661,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-07-practice.xlsx",
      "name": "lesson-07-practice.xlsx",
      "downloadName": "lesson-07-practice.xlsx",
-     "bytes": 6138,
+     "bytes": 6121,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-07-practice.xlsx",
      "solved": false
@@ -3670,7 +3670,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-07-answers.xlsx",
      "name": "lesson-07-answers.xlsx",
      "downloadName": "lesson-07-answers.xlsx",
-     "bytes": 6425,
+     "bytes": 6408,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-07-answers.xlsx",
      "solved": true
@@ -3733,7 +3733,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-07-more-practice.xlsx",
       "name": "lesson-07-more-practice.xlsx",
       "downloadName": "lesson-07-more-practice.xlsx",
-      "bytes": 6175,
+      "bytes": 6158,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-07-more-practice.xlsx",
       "solved": false
@@ -3742,7 +3742,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-07-more-answers.xlsx",
       "name": "lesson-07-more-answers.xlsx",
       "downloadName": "lesson-07-more-answers.xlsx",
-      "bytes": 6418,
+      "bytes": 6401,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-07-more-answers.xlsx",
       "solved": true
@@ -3774,7 +3774,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "8 Tables",
+   "topic": "8 Tables",
    "sections": [
     {
      "id": "list-rules",
@@ -4375,7 +4375,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-08-practice.xlsx",
      "name": "lesson-08-practice.xlsx",
      "downloadName": "lesson-08-practice.xlsx",
-     "bytes": 6706,
+     "bytes": 6691,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-08-practice.xlsx",
      "solved": false
@@ -4384,7 +4384,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-08-answers.xlsx",
      "name": "lesson-08-answers.xlsx",
      "downloadName": "lesson-08-answers.xlsx",
-     "bytes": 6826,
+     "bytes": 6811,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-08-answers.xlsx",
      "solved": true
@@ -4417,18 +4417,18 @@
     "title": "Practice more: 4-H calf sale",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>The calf sale list has 24 sales from five clubs. You will make it a table, filter one club and sort by weight.</p><ol><li>Open lesson-08-more-practice.xlsx and click the Calf sale tab.</li><li>Click a cell in the list. Click Home &gt; Format as Table. Keep My table has headers ticked.</li><li>Filter Club to show only Paintearth. Count the rows. Turn on the Total Row and set Sale to Sum.</li><li>Clear the filter. Sort Weight from largest to smallest. Read the member in the first row.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>The calf sale list has 24 sales from five clubs. You will make it a table, filter one club and sort by weight.</p><ol><li>Open lesson-08-more-practice.xlsx and click the Calf sale tab.</li><li>Click a cell in the list. Click Home &gt; Format as Table. Keep My table has headers ticked.</li><li>Filter Club to show only Birchview. Count the rows. Turn on the Total Row and set Sale to Sum.</li><li>Clear the filter. Sort Weight from largest to smallest. Read the member in the first row.</li></ol><p>Type the answers you see.</p>",
     "answers": [
      {
       "id": "l8-more-1",
-      "label": "Paintearth sales total (CA$)",
+      "label": "Birchview sales total (CA$)",
       "numeric": true,
       "tolerance": 0,
       "hash": "88b2b487dcc98e58ecb0ba0f"
      },
      {
       "id": "l8-more-2",
-      "label": "Number of Paintearth rows",
+      "label": "Number of Birchview rows",
       "numeric": true,
       "tolerance": 0,
       "hash": "8588eb64480f6cddbb8f4e18"
@@ -4447,7 +4447,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-08-more-practice.xlsx",
       "name": "lesson-08-more-practice.xlsx",
       "downloadName": "lesson-08-more-practice.xlsx",
-      "bytes": 6764,
+      "bytes": 6745,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-08-more-practice.xlsx",
       "solved": false
@@ -4456,7 +4456,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-08-more-answers.xlsx",
       "name": "lesson-08-more-answers.xlsx",
       "downloadName": "lesson-08-more-answers.xlsx",
-      "bytes": 7371,
+      "bytes": 7350,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-08-more-answers.xlsx",
       "solved": true
@@ -4488,7 +4488,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "7 Multiple Sheets and Workbooks",
+   "topic": "7 Multiple Sheets and Workbooks",
    "sections": [
     {
      "id": "manage-sheets",
@@ -4843,7 +4843,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-09-practice.xlsx",
      "name": "lesson-09-practice.xlsx",
      "downloadName": "lesson-09-practice.xlsx",
-     "bytes": 7862,
+     "bytes": 7845,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-09-practice.xlsx",
      "solved": false
@@ -4852,7 +4852,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-09-answers.xlsx",
      "name": "lesson-09-answers.xlsx",
      "downloadName": "lesson-09-answers.xlsx",
-     "bytes": 7928,
+     "bytes": 7911,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-09-answers.xlsx",
      "solved": true
@@ -4915,7 +4915,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-09-more-practice.xlsx",
       "name": "lesson-09-more-practice.xlsx",
       "downloadName": "lesson-09-more-practice.xlsx",
-      "bytes": 7735,
+      "bytes": 7718,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-09-more-practice.xlsx",
       "solved": false
@@ -4924,7 +4924,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-09-more-answers.xlsx",
       "name": "lesson-09-more-answers.xlsx",
       "downloadName": "lesson-09-more-answers.xlsx",
-      "bytes": 7778,
+      "bytes": 7761,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-09-more-answers.xlsx",
       "solved": true
@@ -4956,7 +4956,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "9 Charting",
+   "topic": "9 Charting",
    "sections": [
     {
      "id": "pick-a-chart",
@@ -5182,11 +5182,11 @@
       {
        "type": "workedExample",
        "title": "Worked example 2. Diesel price over six weeks",
-       "problem": "You want to see whether the diesel price in Castor is going up or down. The numbers are sample prices.",
+       "problem": "You want to see whether the diesel price in Mapleford is going up or down. The numbers are sample prices.",
        "steps": [
         "Click the Fuel price tab and select A1 to B7.",
         "Go to Insert, open the Line or Area chart button in the Charts group and pick Line.",
-        "Type the title: Diesel price per litre, Castor (sample).",
+        "Type the title: Diesel price per litre, Mapleford (sample).",
         "Turn on Axis Titles and type CA$ per litre for the side axis."
        ],
        "result": "The line dips in weeks 3 and 4, then rises to its highest point in week 6 at CA$1.63. The trend is easy to see."
@@ -5386,7 +5386,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-10-practice.xlsx",
      "name": "lesson-10-practice.xlsx",
      "downloadName": "lesson-10-practice.xlsx",
-     "bytes": 7230,
+     "bytes": 7216,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-10-practice.xlsx",
      "solved": false
@@ -5395,7 +5395,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-10-answers.xlsx",
      "name": "lesson-10-answers.xlsx",
      "downloadName": "lesson-10-answers.xlsx",
-     "bytes": 8927,
+     "bytes": 8913,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-10-answers.xlsx",
      "solved": true
@@ -5458,7 +5458,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-10-more-practice.xlsx",
       "name": "lesson-10-more-practice.xlsx",
       "downloadName": "lesson-10-more-practice.xlsx",
-      "bytes": 6161,
+      "bytes": 6144,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-10-more-practice.xlsx",
       "solved": false
@@ -5467,7 +5467,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-10-more-answers.xlsx",
       "name": "lesson-10-more-answers.xlsx",
       "downloadName": "lesson-10-more-answers.xlsx",
-      "bytes": 7881,
+      "bytes": 7864,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-10-more-answers.xlsx",
       "solved": true
@@ -5499,7 +5499,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "10 Aggregate, Statistical, and Financial Functions",
+   "topic": "10 Aggregate, Statistical, and Financial Functions",
    "sections": [
     {
      "id": "if",
@@ -6010,7 +6010,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-11-practice.xlsx",
      "name": "lesson-11-practice.xlsx",
      "downloadName": "lesson-11-practice.xlsx",
-     "bytes": 7608,
+     "bytes": 7591,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-11-practice.xlsx",
      "solved": false
@@ -6019,7 +6019,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-11-answers.xlsx",
      "name": "lesson-11-answers.xlsx",
      "downloadName": "lesson-11-answers.xlsx",
-     "bytes": 7789,
+     "bytes": 7772,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-11-answers.xlsx",
      "solved": true
@@ -6082,7 +6082,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-11-more-practice.xlsx",
       "name": "lesson-11-more-practice.xlsx",
       "downloadName": "lesson-11-more-practice.xlsx",
-      "bytes": 6532,
+      "bytes": 6515,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-11-more-practice.xlsx",
       "solved": false
@@ -6091,7 +6091,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-11-more-answers.xlsx",
       "name": "lesson-11-more-answers.xlsx",
       "downloadName": "lesson-11-more-answers.xlsx",
-      "bytes": 6783,
+      "bytes": 6766,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-11-more-answers.xlsx",
       "solved": true
@@ -6123,7 +6123,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "11 Business Forms; 12 Templates",
+   "topic": "11 Business Forms; 12 Templates",
    "sections": [
     {
      "id": "form-design",
@@ -6476,7 +6476,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-12-practice.xlsx",
      "name": "lesson-12-practice.xlsx",
      "downloadName": "lesson-12-practice.xlsx",
-     "bytes": 6878,
+     "bytes": 6863,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-12-practice.xlsx",
      "solved": false
@@ -6485,7 +6485,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-12-answers.xlsx",
      "name": "lesson-12-answers.xlsx",
      "downloadName": "lesson-12-answers.xlsx",
-     "bytes": 7252,
+     "bytes": 7238,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-12-answers.xlsx",
      "solved": true
@@ -6494,7 +6494,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-12-invoice-template.xltx",
      "name": "lesson-12-invoice-template.xltx",
      "downloadName": "lesson-12-invoice-template.xltx",
-     "bytes": 6253,
+     "bytes": 6238,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-12-invoice-template.xltx",
      "solved": false
@@ -6504,7 +6504,7 @@
     "id": "l12-tryit",
     "title": "Try it: Fill in a hall invoice",
     "kind": "tryIt",
-    "instructions": "<p>Open lesson-12-practice.xlsx and click the Invoice tab.</p><ol><li>Type Castor Curling Club in Bill to and today's date in Invoice date.</li><li>Type these quantities in the yellow Qty cells: 5 hours of hall rental, 1 tables and chairs set-up, 1 kitchen use.</li><li>Add a drop-down list to B5 from the Lists sheet, and pick E-transfer.</li><li>Unlock the yellow cells and protect the sheet.</li><li>Read the subtotal and total.</li></ol>",
+    "instructions": "<p>Open lesson-12-practice.xlsx and click the Invoice tab.</p><ol><li>Type Mapleford Curling Club in Bill to and today's date in Invoice date.</li><li>Type these quantities in the yellow Qty cells: 5 hours of hall rental, 1 tables and chairs set-up, 1 kitchen use.</li><li>Add a drop-down list to B5 from the Lists sheet, and pick E-transfer.</li><li>Unlock the yellow cells and protect the sheet.</li><li>Read the subtotal and total.</li></ol>",
     "answers": [
      {
       "id": "l12-tryit-1",
@@ -6557,7 +6557,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-12-more-practice.xlsx",
       "name": "lesson-12-more-practice.xlsx",
       "downloadName": "lesson-12-more-practice.xlsx",
-      "bytes": 6085,
+      "bytes": 6068,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-12-more-practice.xlsx",
       "solved": false
@@ -6566,7 +6566,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-12-more-answers.xlsx",
       "name": "lesson-12-more-answers.xlsx",
       "downloadName": "lesson-12-more-answers.xlsx",
-      "bytes": 6346,
+      "bytes": 6329,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-12-more-answers.xlsx",
       "solved": true
@@ -6598,7 +6598,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "5 Formatting and Printing a Worksheet",
+   "topic": "5 Formatting and Printing a Worksheet",
    "sections": [
     {
      "id": "preview",
@@ -6938,7 +6938,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-13-practice.xlsx",
      "name": "lesson-13-practice.xlsx",
      "downloadName": "lesson-13-practice.xlsx",
-     "bytes": 8012,
+     "bytes": 7995,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-13-practice.xlsx",
      "solved": false
@@ -6947,7 +6947,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-13-answers.xlsx",
      "name": "lesson-13-answers.xlsx",
      "downloadName": "lesson-13-answers.xlsx",
-     "bytes": 7084,
+     "bytes": 7067,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-13-answers.xlsx",
      "solved": true
@@ -6956,7 +6956,7 @@
      "href": "../../../practice/excel-basics-canada/capstone-practice.xlsx",
      "name": "capstone-practice.xlsx",
      "downloadName": "capstone-practice.xlsx",
-     "bytes": 6493,
+     "bytes": 6482,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: capstone-practice.xlsx",
      "solved": false
@@ -6965,7 +6965,7 @@
      "href": "../../../practice/excel-basics-canada/capstone-answers.xlsx",
      "name": "capstone-answers.xlsx",
      "downloadName": "capstone-answers.xlsx",
-     "bytes": 6591,
+     "bytes": 6578,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: capstone-answers.xlsx",
      "solved": true
@@ -7035,7 +7035,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-13-more-practice.xlsx",
       "name": "lesson-13-more-practice.xlsx",
       "downloadName": "lesson-13-more-practice.xlsx",
-      "bytes": 7216,
+      "bytes": 7199,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-13-more-practice.xlsx",
       "solved": false
@@ -7044,7 +7044,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-13-more-answers.xlsx",
       "name": "lesson-13-more-answers.xlsx",
       "downloadName": "lesson-13-more-answers.xlsx",
-      "bytes": 7158,
+      "bytes": 7141,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-13-more-answers.xlsx",
       "solved": true
@@ -7076,7 +7076,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "10 Aggregate, Statistical, and Financial Functions",
+   "topic": "10 Aggregate, Statistical, and Financial Functions",
    "sections": [
     {
      "id": "pmt",
@@ -7239,7 +7239,7 @@
       {
        "type": "workedExample",
        "title": "Worked example 2. Price a hall booking from the list",
-       "problem": "The Castor hall committee needs the price of a coffee urn for a booking, without searching the list by eye.",
+       "problem": "The Mapleford hall committee needs the price of a coffee urn for a booking, without searching the list by eye.",
        "steps": [
         "Click the Price list tab.",
         "Type Coffee urn in E2.",
@@ -7616,7 +7616,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-14-practice.xlsx",
      "name": "lesson-14-practice.xlsx",
      "downloadName": "lesson-14-practice.xlsx",
-     "bytes": 8257,
+     "bytes": 8240,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-14-practice.xlsx",
      "solved": false
@@ -7625,7 +7625,7 @@
      "href": "../../../practice/excel-basics-canada/lesson-14-answers.xlsx",
      "name": "lesson-14-answers.xlsx",
      "downloadName": "lesson-14-answers.xlsx",
-     "bytes": 8471,
+     "bytes": 8454,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-14-answers.xlsx",
      "solved": true
@@ -7695,7 +7695,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-14-more-practice.xlsx",
       "name": "lesson-14-more-practice.xlsx",
       "downloadName": "lesson-14-more-practice.xlsx",
-      "bytes": 6242,
+      "bytes": 6225,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-14-more-practice.xlsx",
       "solved": false
@@ -7704,7 +7704,7 @@
       "href": "../../../practice/excel-basics-canada/lesson-14-more-answers.xlsx",
       "name": "lesson-14-more-answers.xlsx",
       "downloadName": "lesson-14-more-answers.xlsx",
-      "bytes": 6358,
+      "bytes": 6341,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-14-more-answers.xlsx",
       "solved": true
@@ -7723,7 +7723,7 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>The Paintearth 4-H Beef Club needs a budget for the year. The leader wants to see money in, money out, what is left and where the money goes. You will use lessons 4, 5, 6, 7 and 10.</p><ol><li>Open project-1-4h-budget-practice.xlsx and click the Budget tab.</li><li>Income: in D4, type =B4*C4. Fill down to D7. In D8, add them up with =SUM(D4:D7).</li><li>Expenses: the hall rental also needs 5% GST. In D11, type =ROUND(B11*C11*(1+$B$19),2). In D12, type =B12*C12 and fill down to D15.</li><li>In D16, add up the expenses. In D18, work out the balance: =D8-D16.</li><li>In E11, type =D11/$D$16. Fill down to E15. Format E11:E15 as a percent with 1 decimal place.</li><li>Select A11:A15, hold Ctrl and select D11:D15. Insert a column chart. Title it Club expenses.</li><li>Add conditional formatting to D18 so it turns red if it is less than 0.</li><li>Save the file with your name in it.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>The Birchview 4-H Beef Club needs a budget for the year. The leader wants to see money in, money out, what is left and where the money goes. You will use lessons 4, 5, 6, 7 and 10.</p><ol><li>Open project-1-4h-budget-practice.xlsx and click the Budget tab.</li><li>Income: in D4, type =B4*C4. Fill down to D7. In D8, add them up with =SUM(D4:D7).</li><li>Expenses: the hall rental also needs 5% GST. In D11, type =ROUND(B11*C11*(1+$B$19),2). In D12, type =B12*C12 and fill down to D15.</li><li>In D16, add up the expenses. In D18, work out the balance: =D8-D16.</li><li>In E11, type =D11/$D$16. Fill down to E15. Format E11:E15 as a percent with 1 decimal place.</li><li>Select A11:A15, hold Ctrl and select D11:D15. Insert a column chart. Title it Club expenses.</li><li>Add conditional formatting to D18 so it turns red if it is less than 0.</li><li>Save the file with your name in it.</li></ol><p>Type the answers you see.</p>",
     "answers": [
      {
       "id": "p1-4h-budget-1",
@@ -7767,7 +7767,7 @@
       "href": "../../../practice/excel-basics-canada/project-1-4h-budget-practice.xlsx",
       "name": "project-1-4h-budget-practice.xlsx",
       "downloadName": "project-1-4h-budget-practice.xlsx",
-      "bytes": 6650,
+      "bytes": 6632,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: project-1-4h-budget-practice.xlsx",
       "solved": false
@@ -7776,7 +7776,7 @@
       "href": "../../../practice/excel-basics-canada/project-1-4h-budget-answers.xlsx",
       "name": "project-1-4h-budget-answers.xlsx",
       "downloadName": "project-1-4h-budget-answers.xlsx",
-      "bytes": 8485,
+      "bytes": 8467,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: project-1-4h-budget-answers.xlsx",
       "solved": true
@@ -7789,7 +7789,7 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>Castor Crafts sells mitts, toques and cards at markets. It is registered for GST. It files its GST return quarterly (every three months). Each quarter it works out the GST it collected, takes off the GST it paid on business costs, and sends the CRA the rest. The GST it paid is called input tax credits. This project is practice with sample numbers. For your own business, check the CRA pages in the sources. You will use lessons 4, 6, 9 and 11.</p><ol><li>Open project-2-gst-tracker-practice.xlsx and click the Sales tab. It has 24 sales from October to December. Prices are before GST.</li><li>In E2, type =ROUND(D2*0.05,2) for the GST on that sale. Fill down to E25.</li><li>Click the Expenses tab. In D2, type =ROUND(C2*0.05,2) for the GST paid. Fill down to D9.</li><li>Click the Summary tab. In B2, type =SUMIF(Sales!B2:B25,\"Oct\",Sales!D2:D25). Do the same for Nov in B3 and Dec in B4.</li><li>In B6, type =SUM(Sales!E2:E25). In B7, type =SUM(Expenses!D2:D9).</li><li>In B8, work out the net GST: =B6-B7.</li></ol><p>Type the answers you see.</p>",
+    "instructions": "<p>Mapleford Crafts sells mitts, toques and cards at markets. It is registered for GST. It files its GST return quarterly (every three months). Each quarter it works out the GST it collected, takes off the GST it paid on business costs, and sends the CRA the rest. The GST it paid is called input tax credits. This project is practice with sample numbers. For your own business, check the CRA pages in the sources. You will use lessons 4, 6, 9 and 11.</p><ol><li>Open project-2-gst-tracker-practice.xlsx and click the Sales tab. It has 24 sales from October to December. Prices are before GST.</li><li>In E2, type =ROUND(D2*0.05,2) for the GST on that sale. Fill down to E25.</li><li>Click the Expenses tab. In D2, type =ROUND(C2*0.05,2) for the GST paid. Fill down to D9.</li><li>Click the Summary tab. In B2, type =SUMIF(Sales!B2:B25,\"Oct\",Sales!D2:D25). Do the same for Nov in B3 and Dec in B4.</li><li>In B6, type =SUM(Sales!E2:E25). In B7, type =SUM(Expenses!D2:D9).</li><li>In B8, work out the net GST: =B6-B7.</li></ol><p>Type the answers you see.</p>",
     "answers": [
      {
       "id": "p2-gst-tracker-1",
@@ -7826,7 +7826,7 @@
       "href": "../../../practice/excel-basics-canada/project-2-gst-tracker-practice.xlsx",
       "name": "project-2-gst-tracker-practice.xlsx",
       "downloadName": "project-2-gst-tracker-practice.xlsx",
-      "bytes": 8298,
+      "bytes": 8283,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: project-2-gst-tracker-practice.xlsx",
       "solved": false
@@ -7835,7 +7835,7 @@
       "href": "../../../practice/excel-basics-canada/project-2-gst-tracker-answers.xlsx",
       "name": "project-2-gst-tracker-answers.xlsx",
       "downloadName": "project-2-gst-tracker-answers.xlsx",
-      "bytes": 8506,
+      "bytes": 8491,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: project-2-gst-tracker-answers.xlsx",
       "solved": true
@@ -7892,7 +7892,7 @@
       "href": "../../../practice/excel-basics-canada/project-3-household-budget-practice.xlsx",
       "name": "project-3-household-budget-practice.xlsx",
       "downloadName": "project-3-household-budget-practice.xlsx",
-      "bytes": 7252,
+      "bytes": 7235,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: project-3-household-budget-practice.xlsx",
       "solved": false
@@ -7901,7 +7901,7 @@
       "href": "../../../practice/excel-basics-canada/project-3-household-budget-answers.xlsx",
       "name": "project-3-household-budget-answers.xlsx",
       "downloadName": "project-3-household-budget-answers.xlsx",
-      "bytes": 7426,
+      "bytes": 7409,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: project-3-household-budget-answers.xlsx",
       "solved": true

@@ -7,12 +7,12 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#123c2e">
   <meta name="application-name" content="LearnHere">
-  <meta name="description" content="Self-paced Canadian online courses in Excel, Word, everyday computers, job search, and workplace skills. CA$189 CAD per course with verifiable completion certificates.">
+  <meta name="description" content="Self-paced Canadian online courses in Excel, Word, everyday computers, job search, and workplace skills. All lessons free to preview; the server-graded final exam and verifiable certificate come with council enrolment (CA$189/course), launching soon.">
   <title>LearnHere · Practical Canadian online courses for adults</title>
   <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/">
   <meta property="og:site_name" content="LearnHere">
   <meta property="og:title" content="LearnHere · Practical Canadian online courses for adults">
-  <meta property="og:description" content="Self-paced Canadian online courses in Excel, Word, everyday computers, job search, and workplace skills. CA$189 CAD per course with verifiable completion certificates.">
+  <meta property="og:description" content="Self-paced Canadian online courses in Excel, Word, everyday computers, job search, and workplace skills. All lessons free to preview; the server-graded final exam and verifiable certificate come with council enrolment (CA$189/course), launching soon.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/">
   <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
@@ -22,6 +22,7 @@
   <link rel="apple-touch-icon" href="apple-touch.png">
   <link rel="stylesheet" href="assets/site.css">
   <link rel="stylesheet" href="assets/phase1.css">
+  <script src="assets/backend-config.js"></script>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -35,7 +36,7 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     </div>
     <nav id="site-nav" class="is-collapsed" aria-label="Main">
-      <div class="site-bar"><ul><li><a href="" aria-current="page">Home</a></li><li><a href="courses/">Courses</a></li><li><a href="pricing/">Pricing</a></li><li><a href="my-courses/">My Courses</a></li><li><a href="account/" data-nav-account>Sign in</a></li><li><a href="verify/">Verify</a></li></ul></div>
+      <div class="site-bar"><ul><li><a href="" aria-current="page">Home</a></li><li><a href="courses/">Courses</a></li><li><a href="pricing/">Pricing</a></li><li data-backend-only><a href="my-courses/">My Courses</a></li><li data-backend-only><a href="account/" data-nav-account>Sign in</a></li><li data-backend-only><a href="verify/">Verify</a></li></ul></div>
     </nav>
   </header>
   <main id="main">
@@ -44,64 +45,64 @@
   <div class="hero-copy">
     <p class="p1-badge">Built in Canada · Priced in CAD</p>
     <h1>Practical skills for Canadian work and everyday life.</h1>
-    <p class="lede">Self-paced online courses built for Canadian adults — Canadian spelling, CAD currency, Canadian workplace examples, and downloadable practice files. Start Lesson 1 free before you pay.</p>
+    <p class="lede">Self-paced online courses built for Canadian adults — Canadian spelling, CAD currency, Canadian workplace examples, and downloadable practice files. All lessons are free to preview.</p>
     <div class="p1-hero-actions">
       <a class="btn" href="courses/">Browse courses</a>
-      <a class="btn btn-secondary" href="pricing/">See pricing (CA$189)</a>
-      <a class="btn btn-secondary" href="account/">Sign in / My Courses</a>
+      <a class="btn btn-secondary" href="pricing/">See pricing</a>
+      <a class="btn btn-secondary" href="account/" data-backend-only>Sign in / My Courses</a>
     </div>
   </div>
   <figure class="hero-art">
-    <img src="media/edson-1280.webp" alt="A grain terminal on the prairie in Edson, Alberta" width="1200" height="800">
+    <img src="media/grain-terminal-1280.webp" alt="A grain terminal on the prairie" width="1200" height="800">
   </figure>
 </section>
 
 <section class="p1-trust-strip" aria-label="Key benefits">
-  <div><strong>CA$189 CAD per course</strong><span>Flat Canadian pricing — no US-dollar conversion surprises.</span></div>
+  <div><strong>Every lesson free to preview</strong><span>Read every lesson and download the practice files at no cost.</span></div>
   <div><strong>100% Canadian examples</strong><span>CAD payroll, GST/HST, Canadian dates, and local workplace tasks.</span></div>
   <div><strong>Start any day, self-paced</strong><span>No cohort waitlists. Ongoing self-paced access on any phone or computer.</span></div>
-  <div><strong>Verifiable certificate</strong><span>Server-graded final exam (70% pass mark) with a public verification ID.</span></div>
+  <div><strong>Verifiable certificate</strong><span>Server-graded final exam (70% pass mark) with a public verification ID. Comes with council enrolment (CA$189/course), launching soon.</span></div>
 </section>
 
 <section>
   <h2>Featured full courses</h2>
-  <p>Each full course is CA$189 CAD, includes downloadable practice workbooks and a server-graded final exam, and lets you try Lesson 1 free before enrolling.</p>
+  <p>Every lesson is free to preview, with downloadable practice workbooks. Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.</p>
   <div class="cards">
 <!-- range-path:home-courses -->
 <article class="card">
-      <p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>
+      <p class="p1-price-row"><span class="p1-price-note">Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.</span></p>
       <h3><a href="courses/everyday-computers-smartphones/">Everyday Computers and Smartphones (Canada)</a></h3>
       <p>Learn the everyday computer and phone skills used at work and in community life in Canada. You will use Windows 11, see how macOS and smartphones compare, manage files and cloud storage, send email with attachments, use a browser, fill online forms and PDFs, stay safer with passwords and scams, fix simple problems, and build sound workplace habits. Every lesson has a practice file with an answer file.</p>
       <p class="meta">14 lessons · 30-question server-graded final · about 17.7 hours · certificate at 70%</p>
-      <a class="btn" data-continue="everyday-computers-smartphones" data-resume="progress" data-base="courses/everyday-computers-smartphones/" href="courses/everyday-computers-smartphones/">View course &amp; enrol</a>
+      <a class="btn" data-continue="everyday-computers-smartphones" data-resume="progress" data-base="courses/everyday-computers-smartphones/" href="courses/everyday-computers-smartphones/">View course</a>
     </article>
 <article class="card">
-      <p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>
+      <p class="p1-price-row"><span class="p1-price-note">Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.</span></p>
       <h3><a href="courses/excel-basics-canada/">Microsoft Excel Basics (Canada)</a></h3>
       <p>Learn Excel step by step with Canadian examples. You will enter data, write formulas, use functions, format, sort and filter, work with several sheets, make charts, build a simple form and template, and print or share safely. Every lesson has a practice workbook with an answer file.</p>
       <p class="meta">14 lessons · 30-question server-graded final · about 18.9 hours · certificate at 70%</p>
-      <a class="btn" data-continue="excel-basics-canada" data-resume="progress" data-base="courses/excel-basics-canada/" href="courses/excel-basics-canada/">View course &amp; enrol</a>
+      <a class="btn" data-continue="excel-basics-canada" data-resume="progress" data-base="courses/excel-basics-canada/" href="courses/excel-basics-canada/">View course</a>
     </article>
 <article class="card">
-      <p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>
+      <p class="p1-price-row"><span class="p1-price-note">Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.</span></p>
       <h3><a href="courses/word-basics-canada/">Microsoft Word Basics (Canada)</a></h3>
       <p>Learn Word step by step with Canadian examples. You will type and edit, save and protect files, use styles, set up pages, check Canadian spelling, add comments and Track Changes, work with pictures and tables, and write a Canadian letter, résumé and community newsletter. Every lesson has a practice document with an answer file.</p>
       <p class="meta">14 lessons · 30-question server-graded final · about 17.6 hours · certificate at 70%</p>
-      <a class="btn" data-continue="word-basics-canada" data-resume="progress" data-base="courses/word-basics-canada/" href="courses/word-basics-canada/">View course &amp; enrol</a>
+      <a class="btn" data-continue="word-basics-canada" data-resume="progress" data-base="courses/word-basics-canada/" href="courses/word-basics-canada/">View course</a>
     </article>
 <article class="card">
-      <p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>
+      <p class="p1-price-row"><span class="p1-price-note">Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.</span></p>
       <h3><a href="courses/job-search-canada/">Job Search and Employment Readiness in Canada</a></h3>
       <p>Learn how to search for work in Canada, with a focus on small Alberta towns. You will build a skills list, read postings, write a Canadian résumé and cover letter, use Job Bank, network locally, prepare STAR interview answers, follow up, and read a job offer with care. Every lesson has a practice file with an answer file.</p>
       <p class="meta">14 lessons · 30-question server-graded final · about 17.5 hours · certificate at 70%</p>
-      <a class="btn" data-continue="job-search-canada" data-resume="progress" data-base="courses/job-search-canada/" href="courses/job-search-canada/">View course &amp; enrol</a>
+      <a class="btn" data-continue="job-search-canada" data-resume="progress" data-base="courses/job-search-canada/" href="courses/job-search-canada/">View course</a>
     </article>
 <article class="card">
-      <p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>
+      <p class="p1-price-row"><span class="p1-price-note">Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.</span></p>
       <h3><a href="courses/outlook-workplace-email/">Microsoft Outlook for the Workplace (Canada)</a></h3>
       <p>Learn Outlook for Microsoft 365 with Canadian workplace examples. You will write and reply to clear messages, handle attachments and OneDrive links, file mail with folders, categories, rules and Search, spot junk and phishing, use Calendar across Mountain and Central time, schedule Teams meetings, keep contacts and tasks, set signatures and Automatic Replies, and clean a mailbox. Every lesson has a practice file with an answer file.</p>
       <p class="meta">14 lessons · 30-question server-graded final · about 17.3 hours · certificate at 70%</p>
-      <a class="btn" data-continue="outlook-workplace-email" data-resume="progress" data-base="courses/outlook-workplace-email/" href="courses/outlook-workplace-email/">View course &amp; enrol</a>
+      <a class="btn" data-continue="outlook-workplace-email" data-resume="progress" data-base="courses/outlook-workplace-email/" href="courses/outlook-workplace-email/">View course</a>
     </article>
 <!-- /range-path:home-courses -->
   </div>
@@ -122,7 +123,7 @@
     <tbody>
       <tr>
         <td>Pricing &amp; currency</td>
-        <td>CA$189 CAD flat per full course</td>
+        <td>CA$189 flat per course with council enrolment (launching soon)</td>
         <td>Often billed in USD (US$129–US$199+), adding exchange fees and surprise totals</td>
       </tr>
       <tr>
@@ -132,7 +133,7 @@
       </tr>
       <tr>
         <td>Try before you buy</td>
-        <td>Lesson 1 open free on every flagship course</td>
+        <td>Every lesson free to preview on every course</td>
         <td>Paywall before you see the actual lessons or files</td>
       </tr>
       <tr>
@@ -142,7 +143,7 @@
       </tr>
       <tr>
         <td>Completion proof</td>
-        <td>Server-graded final exam + online verifiable certificate ID</td>
+        <td>Server-graded final exam + online verifiable certificate ID, with council enrolment (launching soon)</td>
         <td>Unverified PDFs or extra fees for exam retakes</td>
       </tr>
     </tbody>
@@ -152,14 +153,14 @@
 <section class="p1-muted-box">
   <h2>For Community Adult Learning Councils (CALP) &amp; employers</h2>
   <p>LearnHere can partner with Alberta and Canadian adult learning councils, libraries, and small employers. Councils can refer learners through a branded storefront with automatic revenue sharing, or email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> for bulk council pricing — with no monthly software fee required to get started.</p>
-  <p><a href="pricing/#councils">See council options</a> · <a href="/c/sample-calp">Example council storefront (preview)</a> · <a href="walkthrough/">Council walkthrough</a></p>
+  <p><a href="pricing/#councils">See council options</a><span data-backend-only> · <a href="/c/sample-calp">Example council storefront (preview)</a></span> · <a href="walkthrough/">Council walkthrough</a></p>
 </section>
     </div>
   </main>
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">LearnHere offers self-paced non-credit courses in Canada. Not accredited. Not legal, tax, financial, or medical advice.</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="terms/">Terms</a> · <a href="refunds/">Refunds</a> · <a href="privacy/">Privacy</a> · <a href="verify/">Verify certificate</a> · <a href="walkthrough/">For councils</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="terms/">Terms</a> · <a href="refunds/">Refunds</a> · <a href="privacy/">Privacy</a><span data-backend-only> · <a href="verify/">Verify certificate</a></span> · <a href="walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="assets/brand.js"></script>

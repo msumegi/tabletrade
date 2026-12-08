@@ -22,6 +22,7 @@
   <link rel="apple-touch-icon" href="../apple-touch.png">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/phase1.css">
+  <script src="../assets/backend-config.js"></script>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -35,7 +36,7 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     </div>
     <nav id="site-nav" class="is-collapsed" aria-label="Main">
-      <div class="site-bar"><ul><li><a href="../" aria-current="page">Home</a></li><li><a href="../courses/">Courses</a></li><li><a href="../pricing/">Pricing</a></li><li><a href="../my-courses/">My Courses</a></li><li><a href="../account/" data-nav-account>Sign in</a></li><li><a href="../verify/">Verify</a></li></ul></div>
+      <div class="site-bar"><ul><li><a href="../" aria-current="page">Home</a></li><li><a href="../courses/">Courses</a></li><li><a href="../pricing/">Pricing</a></li><li data-backend-only><a href="../my-courses/">My Courses</a></li><li data-backend-only><a href="../account/" data-nav-account>Sign in</a></li><li data-backend-only><a href="../verify/">Verify</a></li></ul></div>
     </nav>
   </header>
   <main id="main">
@@ -44,10 +45,12 @@
 <h1>Refund Policy</h1>
 <p class="meta">Effective November 30, 2026 · LearnHere (Range Road Technologies)</p>
 <h2>14-day learner refund guarantee</h2>
-<p>Because Lesson 1 of every flagship course is free to preview before you pay, you can check the teaching style and practice files first. Even after you enrol, we offer a full refund within <strong>14 calendar days</strong> of purchase provided you have:</p>
+<p data-static-only>Right now all lessons are free to preview, and enrolment through a council is launching soon. Once you can enrol and pay, this refund policy applies.</p>
+<p data-backend-only>You can try Lesson 1 of every flagship course before you enrol. Even after you enrol, we offer a full refund within <strong>14 calendar days</strong> of purchase provided you have:</p>
+<p data-static-only>If you enrol, we offer a full refund within <strong>14 calendar days</strong> of purchase provided you have:</p>
 <ul>
-  <li>Completed fewer than 2 lessons past Lesson 1, and</li>
-  <li>Not yet taken the final exam or received a completion certificate.</li>
+  <li>Not yet started the final exam, and</li>
+  <li>Not yet received a completion certificate.</li>
 </ul>
 <h2>How to request a refund</h2>
 <p>Email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> with your account email and receipt number (for example, <code>LH-REC-…</code>). Approved refunds are returned to your original payment method via Stripe within 5 to 10 business days.</p>
@@ -58,7 +61,7 @@
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">LearnHere offers self-paced non-credit courses in Canada. Not accredited. Not legal, tax, financial, or medical advice.</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a> · <a href="../verify/">Verify certificate</a> · <a href="../walkthrough/">For councils</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a><span data-backend-only> · <a href="../verify/">Verify certificate</a></span> · <a href="../walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="../assets/brand.js"></script>

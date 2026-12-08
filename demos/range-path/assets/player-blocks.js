@@ -541,7 +541,10 @@
           // Outlook gate: when a course marks its answers with data-money, only money answers get the
           // "$" hint. Courses without the attribute (Word, Excel, ...) keep the hint as before.
           var moneyTagged = inputs.some(function (input) { return input.hasAttribute("data-money"); });
-          var money = !moneyTagged || inputs.some(function (input) { return input.getAttribute("data-money") === "1"; });
+          // Live QA m3: untagged courses only get the hint when the task has a number answer.
+          var money = moneyTagged
+            ? inputs.some(function (input) { return input.getAttribute("data-money") === "1"; })
+            : inputs.some(function (input) { return input.getAttribute("data-numeric") === "1"; });
           result.textContent = right + " of " + inputs.length + " right" + (empty ? ", " + empty + " still empty" : "") + ". Check the steps again." + (money ? " Type numbers without the $ sign if you like." : "");
           if (firstWrong) firstWrong.focus();
         }

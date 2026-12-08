@@ -13,6 +13,7 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/phase1.css">
+  <script src="../assets/backend-config.js"></script>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -31,9 +32,9 @@
           <li><a href="../">Home</a></li>
           <li><a href="../courses/">Courses</a></li>
           <li><a href="../pricing/">Pricing</a></li>
-          <li><a href="../my-courses/">My Courses</a></li>
-          <li><a href="../account/" data-nav-account>Sign in</a></li>
-          <li><a href="../verify/">Verify</a></li>
+          <li data-backend-only><a href="../my-courses/">My Courses</a></li>
+          <li data-backend-only><a href="../account/" data-nav-account>Sign in</a></li>
+          <li data-backend-only><a href="../verify/">Verify</a></li>
         </ul>
       </div>
     </nav>
@@ -52,7 +53,7 @@
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">LearnHere offers self-paced non-credit courses in Canada. Not accredited. Not legal, tax, financial, or medical advice.</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a> · <a href="../verify/">Verify certificate</a> · <a href="../walkthrough/">For councils</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a><span data-backend-only> · <a href="../verify/">Verify certificate</a></span> · <a href="../walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="../assets/brand.js"></script>

@@ -62,11 +62,15 @@ function prose(block) {
 // Wave 2 integration: courses whose drawings always sit in a keyboard-focusable sideways scroller
 // with a visible hint (Workplace Writing QA fix). Other courses keep the Wave 1 markup unchanged.
 const FIGURE_SCROLL_ALWAYS = new Set(["workplace-writing-grammar-canada"]);
+// Live QA M3-M5 (Word, Bookkeeping, Job Search): the phone crops were too small to read, so every
+// drawing uses the full-figure sideways scroller on a phone instead (per-course width in site.css).
+const PHONE_PAN = new Set(["word-basics-canada", "bookkeeping-fundamentals-canada", "job-search-canada"]);
 
 function figure(block, ctx) {
   // Opt-in per figure (Email & Online Safety): phoneView: "scroll" keeps the full drawing in a
   // sideways scroller on a phone instead of stacking cropped close-ups with each step.
-  const pan = block.phoneView === "scroll";
+  const phonePan = Boolean(ctx && PHONE_PAN.has(ctx.slug));
+  const pan = block.phoneView === "scroll" || phonePan;
   const always = !pan && Boolean(ctx && FIGURE_SCROLL_ALWAYS.has(ctx.slug));
   const crops = pan ? [] : (block.crops || []);
   // On a phone each numbered part also gets its own close-up drawing, stacked with its step, so nothing needs sideways scrolling.
@@ -80,10 +84,11 @@ function figure(block, ctx) {
     const idPart = ctx && FIGURE_ID_IN_LABEL.has(ctx.slug) && block.id ? " (" + block.id + ")" : "";
     const label = FIGURE_ID_IN_LABEL.has(ctx && ctx.slug)
       ? "Drawing: " + String(block.caption || block.alt || "Course drawing").replace(/\s+/g, " ").trim() + idPart + " (scroll sideways)"
-      : "Drawing: " + short + " (scroll sideways)";
+      : "Drawing: " + short + (phonePan && block.id ? " (" + block.id + ")" : "") + " (scroll sideways)";
     scrollOpen = `<div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="${esc(label)}">`;
     hint = `\n  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>`;
-  } else if (ctx && ctx.slug === "invoices-expenses-gst-canada") {
+  } else if (ctx && (ctx.slug === "invoices-expenses-gst-canada" || ctx.slug === "outlook-workplace-email")) {
+    // Outlook uses the same labelled region (live QA M6: axe scrollable-region-focusable on phones).
     // Invoices & GST/HST (Wave 3 QA fix): every drawing sits in a keyboard-focusable region whose
     // label carries the figure id, so the region names stay unique (axe landmark-unique).
     const text = String(block.alt || block.caption || block.id || "the drawing").replace(/\s+/g, " ").trim();
@@ -502,6 +507,8 @@ function sheetTable(rows) {
     .map((row, r) => {
       const cells = row
         .map((cell, c) => {
+          // Live QA m2: the empty top-left corner gets a hidden name (axe empty-table-header).
+          if (r === 0 && c === 0) return `<th><span class="visually-hidden">Row</span></th>`;
           if (r === 0 || c === 0) return `<th>${esc(cell)}</th>`;
           const ref = String.fromCharCode(64 + c) + r;
           return `<td data-cell="${ref}"><button type="button" data-hotspot="${ref}"><span class="visually-hidden">Cell ${ref}: </span><span data-cell-value>${esc(cell)}</span></button></td>`;

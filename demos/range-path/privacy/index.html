@@ -22,6 +22,7 @@
   <link rel="apple-touch-icon" href="../apple-touch.png">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/phase1.css">
+  <script src="../assets/backend-config.js"></script>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -35,14 +36,15 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     </div>
     <nav id="site-nav" class="is-collapsed" aria-label="Main">
-      <div class="site-bar"><ul><li><a href="../" aria-current="page">Home</a></li><li><a href="../courses/">Courses</a></li><li><a href="../pricing/">Pricing</a></li><li><a href="../my-courses/">My Courses</a></li><li><a href="../account/" data-nav-account>Sign in</a></li><li><a href="../verify/">Verify</a></li></ul></div>
+      <div class="site-bar"><ul><li><a href="../" aria-current="page">Home</a></li><li><a href="../courses/">Courses</a></li><li><a href="../pricing/">Pricing</a></li><li data-backend-only><a href="../my-courses/">My Courses</a></li><li data-backend-only><a href="../account/" data-nav-account>Sign in</a></li><li data-backend-only><a href="../verify/">Verify</a></li></ul></div>
     </nav>
   </header>
   <main id="main">
     <div class="wrap">
 <p class="crumbs"><a href="../">Home</a><span>Privacy Policy</span></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective November 30, 2026 · LearnHere (operated by Range Road Technologies, Alberta, Canada)</p>
+<p class="meta">Effective December 8, 2026 · LearnHere (operated by Range Road Technologies, Alberta, Canada)</p>
+<p class="p1-static-note" data-static-only>Right now LearnHere has no learner accounts. Your lesson progress and quiz scores stay in your own browser on this device and are not sent to us. The account, exam, and payment details below apply once council enrolment opens.</p>
 <h2>1. What we collect</h2>
 <ul>
   <li><strong>Account details:</strong> Your full name, email address, and a salted one-way password hash (we never store or see your plain password).</li>
@@ -54,7 +56,7 @@
 <h2>3. No ad trackers or data resale</h2>
 <p>We do not sell learner data and we do not run third-party advertising trackers on LearnHere.</p>
 <h2>4. Your choices &amp; contact</h2>
-<p>You may request a copy of your account data or ask us to delete your account by emailing <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>.</p>
+<p>You may request a copy of your account data or ask us to delete your account by emailing <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>. Our privacy contact is the LearnHere Privacy Officer, at the same email address. The Privacy Officer can answer questions about how we, and the service providers outside Canada that we use, collect, use, store and share personal information.</p>
     </div>
     <div class="wrap">
       <section class="p1-muted-box">
@@ -63,7 +65,9 @@
           <li><strong>Referring adult learning councils:</strong> If you enrol through a council storefront or referral link, LearnHere shares your full name, enrolled course title, enrolment date, completion status, certificate ID, and final exam score with that council in its read-only Council Partner Portal so the council can track learner outcomes and verify revenue-share payouts.</li>
           <li><strong>Cookies we use:</strong> <code>lh_session</code> (HttpOnly, SameSite=Lax, up to 14 days) keeps you signed in. <code>lh_ref</code> (SameSite=Lax, 30 days) records which council storefront referred you so that council receives attribution if you enrol.</li>
           <li><strong>Payment processing (Stripe):</strong> Payments are processed by Stripe, which may store and process payment data in the United States. LearnHere never sees or stores your full payment card number.</li>
-          <li><strong>Retention &amp; privacy requests:</strong> Account, receipt, and certificate records are kept so learners and employers can verify certificates long-term. For access, correction, or deletion requests under PIPEDA, email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>.</li>
+          <li><strong>Website hosting (GitHub Pages):</strong> Right now the LearnHere website is hosted on GitHub Pages, a service of GitHub, Inc. When you load a page, GitHub receives technical information such as your IP address, and it may process that information in the United States. We do not use this information to identify you. To ask how LearnHere handles service providers outside Canada, email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> to the attention of the LearnHere Privacy Officer.</li>
+          <li><strong>Retention &amp; privacy requests:</strong> Account, receipt, and certificate records are kept so learners and employers can verify certificates long-term. To see, correct, or delete your information, email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>.</li>
+          <li><strong>Alberta privacy law (PIPA):</strong> LearnHere is run by an Alberta business, so Alberta's <em>Personal Information Protection Act</em> (PIPA) sets the rules for how we collect, use, and share your personal information. You have the right to ask what we hold about you and to ask us to fix it. If you are not happy with our answer, you can contact the <a href="https://oipc.ab.ca/" target="_blank" rel="noopener noreferrer">Office of the Information and Privacy Commissioner of Alberta</a>. When information moves outside Alberta, such as card payments handled by Stripe, Canada's federal privacy law also applies.</li>
         </ul>
       </section>
     </div>
@@ -71,7 +75,7 @@
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">LearnHere offers self-paced non-credit courses in Canada. Not accredited. Not legal, tax, financial, or medical advice.</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a> · <a href="../verify/">Verify certificate</a> · <a href="../walkthrough/">For councils</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a><span data-backend-only> · <a href="../verify/">Verify certificate</a></span> · <a href="../walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="../assets/brand.js"></script>

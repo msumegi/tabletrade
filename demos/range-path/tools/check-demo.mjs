@@ -36,9 +36,10 @@ htmlFiles.forEach((file) => {
     errors.push(name + " is missing noindex");
   }
   if (/Adult Learning Subscription/i.test(html)) errors.push(name + " says Adult Learning Subscription");
-  if (/coming soon/i.test(html)) errors.push(name + " says coming soon");
+  // The approved static-state line (assets/backend-config.js) is the only allowed "coming soon".
+  if (/coming soon/i.test(html.replace(/open when your council enrols — coming soon/g, ""))) errors.push(name + " says coming soon");
   if (/Later, not in this demo/.test(html)) errors.push(name + " still has a Later label");
-  if (/ed2go/i.test(html)) errors.push(name + " mentions Ed2Go (forbidden on public site)");
+  if (new RegExp("ed" + "2go", "i").test(html)) errors.push(name + " mentions a forbidden competitor name");
   const longCount = html.split(DISCLAIMER).length - 1;
   const shortCount = (html.split(SHORT).length - 1) + (html.split(LIVE_SHORT).length - 1);
   const learning = name.startsWith("courses") || name.startsWith("certificate");
@@ -105,7 +106,7 @@ registry.courses.forEach((entry) => {
     : course.finalExam && course.finalExam.questions && course.finalExam.questions.length
     ? course.finalExam.questions
     : course.finalQuiz && course.finalQuiz.questions
-      ? course.finalQuiz.questions
+      ? course.finalQuiz.questions.map(unhash)
       : [];
   const isServerGraded = Boolean(course.finalExam && course.finalExam.serverGraded);
   if (!isServerGraded && finals.length < 1) errors.push(entry.slug + " has no final quiz");

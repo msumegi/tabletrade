@@ -7,12 +7,12 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#123c2e">
   <meta name="application-name" content="LearnHere">
-  <meta name="description" content="Simple Canadian pricing: CA$189 CAD per flagship course, Lesson 1 free preview, 14-day refund policy, and 3-course bundles.">
+  <meta name="description" content="Simple Canadian pricing: every lesson free to preview; server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.">
   <title>Pricing · LearnHere</title>
   <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/pricing/">
   <meta property="og:site_name" content="LearnHere">
   <meta property="og:title" content="Pricing · LearnHere">
-  <meta property="og:description" content="Simple Canadian pricing: CA$189 CAD per flagship course, Lesson 1 free preview, 14-day refund policy, and 3-course bundles.">
+  <meta property="og:description" content="Simple Canadian pricing: every lesson free to preview; server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/pricing/">
   <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
@@ -22,6 +22,7 @@
   <link rel="apple-touch-icon" href="../apple-touch.png">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/phase1.css">
+  <script src="../assets/backend-config.js"></script>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -35,26 +36,27 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     </div>
     <nav id="site-nav" class="is-collapsed" aria-label="Main">
-      <div class="site-bar"><ul><li><a href="../">Home</a></li><li><a href="../courses/">Courses</a></li><li><a href="../pricing/" aria-current="page">Pricing</a></li><li><a href="../my-courses/">My Courses</a></li><li><a href="../account/" data-nav-account>Sign in</a></li><li><a href="../verify/">Verify</a></li></ul></div>
+      <div class="site-bar"><ul><li><a href="../">Home</a></li><li><a href="../courses/">Courses</a></li><li><a href="../pricing/" aria-current="page">Pricing</a></li><li data-backend-only><a href="../my-courses/">My Courses</a></li><li data-backend-only><a href="../account/" data-nav-account>Sign in</a></li><li data-backend-only><a href="../verify/">Verify</a></li></ul></div>
     </nav>
   </header>
   <main id="main">
     <div class="wrap">
 <p class="crumbs"><a href="../">Home</a><span>Pricing</span></p>
 <h1>Simple Canadian pricing</h1>
-<p class="lede">Every price on LearnHere is in Canadian dollars (CAD). Preview Lesson 1 of any full course free before you spend a dollar.</p>
+<p class="lede">Every price on LearnHere is in Canadian dollars (CAD). All lessons are free to preview.</p>
+<p class="p1-static-note">Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.</p>
 
 <div class="p1-grid-2">
   <article class="p1-enrol-box">
     <span class="p1-badge">Most popular</span>
     <h2>Single Flagship Course</h2>
-    <p class="p1-price">CA$189 CAD <span class="p1-price-note">one-time</span></p>
+    <p class="p1-price">CA$189 <span class="p1-price-note">per course, paid by the learner or a sponsoring council when enrolling through a council (launching soon)</span></p>
     <ul>
       <li>Full self-paced access to all lessons &amp; downloadable practice files</li>
       <li>Server-graded final exam (70% pass mark, no extra exam fee)</li>
       <li>Printable, employer-verifiable completion certificate (non-credit)</li>
-      <li>Ongoing self-paced access from enrolment — start immediately</li>
-      <li>14-day refund policy if you have completed fewer than 2 lessons</li>
+      <li>Lessons are free to preview now. Enrolment for the graded final exam and certificate opens with council enrolment (launching soon)</li>
+      <li>14-day refund policy if you have not started the final exam or received a certificate (see Refunds)</li>
     </ul>
     <p><a class="btn" href="../courses/">Choose a course</a></p>
   </article>
@@ -62,9 +64,10 @@
   <article class="p1-panel">
     <span class="p1-badge p1-badge-warm">Multi-course savings</span>
     <h2>3-Course Job-Ready Bundle</h2>
-    <p class="p1-price">CA$499 CAD <span class="p1-price-note">save CA$68</span></p>
-    <p>Pick any three flagship courses (for example: Everyday Computers, Word Basics, and Excel Basics) for one Canadian price — a strong value compared with American course providers.</p>
-    <div data-phase2-bundle>
+    <p class="p1-price">CA$499 <span class="p1-price-note">save CA$68 · launching soon</span></p>
+    <p>Pick any three flagship courses (for example: Everyday Computers, Word Basics, and Excel Basics) for one Canadian price.</p>
+    <p data-static-only>Bundles open with council enrolment — launching soon.</p>
+    <div data-phase2-bundle data-backend-only>
       <form id="p2-bundle-form">
         <div class="p2-bundle-grid" data-bundle-choices>
           <label class="p2-bundle-opt"><input type="checkbox" name="bundleCourse" value="everyday-computers-smartphones"> <span><strong>Everyday Computers &amp; Smartphones</strong></span></label>
@@ -73,7 +76,7 @@
           <label class="p2-bundle-opt"><input type="checkbox" name="bundleCourse" value="job-search-canada"> <span><strong>Job Search in Canada</strong></span></label>
           <label class="p2-bundle-opt"><input type="checkbox" name="bundleCourse" value="outlook-workplace-email"> <span><strong>Outlook &amp; Workplace Email</strong></span></label>
         </div>
-        <p><button type="submit" class="btn">Enrol in 3-course bundle — CA$499 CAD</button></p>
+        <p><button type="submit" class="btn">Enrol in 3-course bundle — CA$499</button></p>
         <div data-bundle-status hidden></div>
       </form>
     </div>
@@ -86,10 +89,11 @@
   <h2>For Adult Learning Councils (CALP) &amp; Employers</h2>
   <p>Two straightforward ways to use LearnHere with your learners or staff:</p>
   <ul>
-    <li><strong>Council referral link (CA$0 upfront):</strong> Share LearnHere on your council website. Learners pay CA$189 CAD directly and receive verifiable certificates.</li>
+    <li><strong>Council referral link (CA$0 upfront):</strong> Share LearnHere on your council website. Learners enrol through your council (CA$189 per course) and receive verifiable certificates. Launching soon.</li>
     <li><strong>Bulk council pricing:</strong> Planning funded seats for a group of learners? Email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> for bulk council pricing.</li>
   </ul>
-  <p>Exploring a council partnership? Preview our <a href="/c/sample-calp">example council storefront</a> or open the <a href="../council/">Council Partner Portal</a> to view attributed enrolments and your monthly CAD payout ledger. Questions? Email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> or review our <a href="../walkthrough/">council walkthrough</a>.</p>
+  <p data-backend-only>Exploring a council partnership? Preview our <a href="/c/sample-calp">example council storefront</a> or open the <a href="../council/">Council Partner Portal</a> to view attributed enrolments and your monthly CAD payout ledger.</p>
+  <p>Exploring a council partnership? Questions? Email <a href="mailto:help@learnhere.ca">help@learnhere.ca</a> or review our <a href="../walkthrough/">council walkthrough</a>.</p>
 </section>
 
 <section>
@@ -104,7 +108,7 @@
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">LearnHere offers self-paced non-credit courses in Canada. Not accredited. Not legal, tax, financial, or medical advice.</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a> · <a href="../verify/">Verify certificate</a> · <a href="../walkthrough/">For councils</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../terms/">Terms</a> · <a href="../refunds/">Refunds</a> · <a href="../privacy/">Privacy</a><span data-backend-only> · <a href="../verify/">Verify certificate</a></span> · <a href="../walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="../assets/brand.js"></script>

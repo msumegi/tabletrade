@@ -203,6 +203,15 @@
     return Math.round((finished / (totalLessons + 1)) * 100);
   }
 
+  // Short guides issue no certificate, so a finished guide sends "continue" back to its overview.
+  function isShortGuide(id) {
+    var list = (window.LEARNHERE && window.LEARNHERE.courses) || [];
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].id === id) return Boolean(list[i].shortGuide);
+    }
+    return false;
+  }
+
   function nextHref(data, id, base) {
     var course = data.courses[id] || { lessons: {} };
     var plan = planOf(id);
@@ -219,6 +228,7 @@
         if (item.assignment && !row.assignment) return base + "lesson-" + item.n + "/#" + item.assignment;
       }
       if (!course.final || !course.final.passed || !lessonsReady(data, id)) return base + "final/";
+      if (isShortGuide(id)) return base || "./";
       return base + "../../certificate/?course=" + encodeURIComponent(id);
     }
     var lessons = course.lessons || {};
@@ -227,6 +237,7 @@
       if (!lessons[i] || !lessons[i].done) return base + "lesson-" + i + "/";
     }
     if (!course.final || !course.final.passed) return base + "final/";
+    if (isShortGuide(id)) return base || "./";
     return base + "../../certificate/?course=" + encodeURIComponent(id);
   }
 
@@ -283,7 +294,7 @@
       var resumeOnly = cont.getAttribute("data-resume") === "progress";
       if (!resumeOnly || started) cont.setAttribute("href", href);
       var course = data.courses[id];
-      if (course && course.final && course.final.passed && lessonsReady(data, id) && href.indexOf("certificate") !== -1) {
+      if (course && course.final && course.final.passed && lessonsReady(data, id) && (href.indexOf("certificate") !== -1 || (isShortGuide(id) && (href === "./" || href === "")))) {
         cont.textContent = "Back to course overview";
       } else if (started) {
         cont.textContent = "Continue where you left off";
@@ -402,6 +413,11 @@
     var partId = form.getAttribute("data-id");
     var nextUrl = form.getAttribute("data-next-url") || "";
     var certUrl = form.getAttribute("data-cert-url") || "";
+    if (window.LH_BACKEND !== "server" && form.hasAttribute("data-next-static-url")) {
+      // Static site: the server-graded final exam is not open yet (see assets/backend-config.js).
+      nextUrl = form.getAttribute("data-next-static-url");
+      form.setAttribute("data-next-label", form.getAttribute("data-next-static-label") || "Back to the course overview");
+    }
 
   form.addEventListener("submit", function (event) { event.preventDefault(); });
 
@@ -537,7 +553,7 @@
         } else if (prev.passed) {
           note.textContent = "This try was " + correct + "/" + total + ". You already passed at " + prev.percent + "% on this device.";
         } else {
-          note.textContent = "You need 70% (at least " + neededCorrect(total) + " of " + total + ") for a certificate. Review the lessons and try again. Your score stays on this device.";
+          note.textContent = "You need 70% (at least " + neededCorrect(total) + " of " + total + ") to pass this quiz. Review the lessons and try again. Your score stays on this device.";
         }
         if (passed || prev.passed) {
           var link = document.createElement("a");
@@ -1131,7 +1147,7 @@
           return;
         }
         api.resetCourseProgress(user.id, reset.getAttribute("data-reset-course"));
-        if (status) status.textContent = "Your lesson progress for this course was cleared on this device. Your exam attempts and any certificate are kept.";
+        if (status) status.textContent = "Your lesson progress for this course was cleared on this device.";
         paintProgress();
         reset.focus();
       });

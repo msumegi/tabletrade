@@ -18,6 +18,11 @@ const DISCLAIMER =
 const MARK =
   '<svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>';
 
+// Static-site copy (B1/B5). Shown when window.LH_BACKEND is "static" (see assets/backend-config.js).
+const STATIC_EXAM_MSG = "Final exams and certificates open when your council enrols — launching soon";
+const STATIC_COURSE_LINE = "All lessons are free to preview. The server-graded final exam and verifiable certificate open when your council enrols — launching soon.";
+const STATIC_CARD_LINE = "Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.";
+
 function esc(value) {
   return String(value)
     .replace(/&/g, "&amp;")
@@ -92,13 +97,14 @@ function page({ depth, title, description, canonical, nav, main, wide, courseId,
   <meta property="og:type" content="website">
   <meta property="og:url" content="${esc(canonicalUrl)}">
   <meta property="og:image" content="${SITE}og.jpg">
-  <meta property="og:image:alt" content="${esc(brand.name)} — a grain terminal on the prairie in Edson, Alberta">
+  <meta property="og:image:alt" content="${esc(brand.name)} — a grain terminal on the prairie">
   <meta property="og:locale" content="en_CA">
   <link rel="icon" href="${root}favicon.svg" type="image/svg+xml">
   <link rel="icon" href="${root}favicon.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="${root}apple-touch.png">
   <link rel="stylesheet" href="${root}assets/site.css">
   <link rel="stylesheet" href="${root}assets/phase1.css">
+  <script src="${root}assets/backend-config.js"></script>
   <script>document.documentElement.classList.add("js");</script>${extraHead ? "\n  " + extraHead : ""}
 </head>
 <body${courseId ? ` data-course-gate="${esc(courseId)}"` : ""}${bodyClass ? ` class="${esc(bodyClass)}"` : ""}>
@@ -124,7 +130,7 @@ ${main}
   <footer class="site">
     <div class="wrap">
       <p class="disclaimer">${DISCLAIMER}</p>
-      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="${root}terms/">Terms</a> · <a href="${root}refunds/">Refunds</a> · <a href="${root}privacy/">Privacy</a> · <a href="${root}verify/">Verify certificate</a> · <a href="${root}walkthrough/">For councils</a></p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="${root}terms/">Terms</a> · <a href="${root}refunds/">Refunds</a> · <a href="${root}privacy/">Privacy</a><span data-backend-only> · <a href="${root}verify/">Verify certificate</a></span> · <a href="${root}walkthrough/">For councils</a></p>
     </div>
   </footer>
   <script src="${root}assets/brand.js"></script>
@@ -162,7 +168,8 @@ function mainNav(root, current) {
       .map(([href, label]) => {
         const on = current === href ? ' aria-current="page"' : "";
         const acct = href === "account/" ? ' data-nav-account' : "";
-        return `<li><a href="${root}${href}"${on}${acct}>${label}</a></li>`;
+        const backendOnly = ["my-courses/", "account/", "verify/"].includes(href) ? " data-backend-only" : "";
+        return `<li${backendOnly}><a href="${root}${href}"${on}${acct}>${label}</a></li>`;
       })
       .join("") +
     "</ul>"
@@ -229,7 +236,7 @@ function quizForm({ course, part, partId, questions, nextUrl, nextLabel, certUrl
     </li>`;
     })
     .join("\n");
-  return `<form class="quiz" data-quiz data-course="${esc(course.slug)}" data-part="${part}" data-id="${esc(partId)}" data-next-url="${esc(nextUrl)}" data-next-label="${esc(nextLabel)}" data-cert-url="${esc(certUrl)}">
+  return `<form class="quiz" data-quiz data-course="${esc(course.slug)}" data-part="${part}" data-id="${esc(partId)}" data-next-url="${esc(nextUrl)}" data-next-label="${esc(nextLabel)}" data-cert-url="${esc(certUrl)}"${!course.shortGuide && part === "lesson" && /final\/$/.test(nextUrl) ? ' data-next-static-url="../../" data-next-static-label="Back to the course overview"' : ""}>
   <p class="quiz-progress">Question <span data-qnow>1</span> of <span>${questions.length}</span></p>
   <ol class="questions">${items}</ol>
   <div class="quiz-actions actions">
@@ -397,26 +404,28 @@ function syllabusExtras(course, passLabel) {
     assignment: "a practice task in every lesson",
     cheatSheets: "a cheat sheet you can print",
     final: "a " + passLabel + " final with " + attempts + " attempts",
-    sampleCertificate: "a sample certificate"
+    sampleCertificate: '<span data-static-only>graded final exam and certificate with council enrolment (launching soon)</span><span data-backend-only>a server-graded final exam and verifiable certificate</span>'
   };
-  const includeLine = (course.includes || []).map((key) => included[key] || key).join(", ");
+  const includeLine = (course.includes || []).map((key) => key === "sampleCertificate" ? included[key] : esc(included[key] || key)).join(", ");
   return `<section class="syllabus">
   <h2>Syllabus</h2>
-  <p>You do not need a password or a payment to open these lessons. Your place is saved on this device only.</p>
+  <p>Your place in the lessons is saved on this device.</p>
   ${(course.player && course.player.hoursLabel) ? `<p><strong>${esc(course.player.hoursLabel)}</strong></p>` : hours ? `<p><strong>About ${hours} hours</strong> for the ${course.lessons.length} lessons (estimate).</p>` : ""}
-  ${includeLine ? `<h3>What's included</h3><p>${esc(includeLine)}.</p>` : ""}
+  ${includeLine ? `<h3>What's included</h3><p>${includeLine}.</p>` : ""}
   ${course.player && course.player.version === 3 ? `<p><a class="btn btn-secondary" href="study-plan/">Printable study plan and checklist</a> A weekly pace with a box to tick for every part.</p>` : ""}
   ${course.projects && course.projects.projects && course.projects.projects.length ? `<p><a class="btn btn-secondary" href="projects/">${course.projects.projects.length} longer projects</a> Real jobs that use many lessons at once, with files and answers you can check.</p>` : ""}
   ${(course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet"))) ? `<p><a href="cheat-sheet/">Print the course cheat sheet</a>. You can also save that page as a PDF from the print dialog.</p>` : ""}
   ${outcomes ? `<h3>Learning outcomes</h3><ul class="check">${outcomes}</ul>` : ""}
-  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic || row.benchmark || row.ed2go || "")}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
+  ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic || row.benchmark || "")}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
   ${course.player && course.player.screensNote ? `<p class="meta">${md(course.player.screensNote)}</p>` : ""}
   ${need ? `<h3>What you need</h3><ul class="check">${need}</ul>` : ""}
-  <h3>Final exam and certificate</h3>
-  <p>The final exam covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. Attempts are counted on this device only, and resetting your lesson progress does not give them back. There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It stays locked until you pass, and it is not an accredited credential.${course.finalExam && course.finalExam.bank ? " For now it is a demo certificate: the exam is marked on this device, not on a server." : ""}</p>
+  <h3>${course.shortGuide ? "Final quiz" : "Final exam and certificate"}</h3>
+  <p>${course.shortGuide
+    ? `The final quiz covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You can try it as many times as you like. Your score is saved on this device only. There is no timer. Free short guides do not issue certificates.`
+    : `The final exam covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. <span data-static-only>The graded final exam and certificate come with council enrolment (CA$189), launching soon. All lessons are free to preview now.</span><span data-backend-only>The exam is graded on LearnHere's server, which also counts your ${attempts} attempts. Resetting your lesson progress does not give attempts back.</span> There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It is issued only after you pass, and it is not an accredited credential.${course.finalExam && course.finalExam.bank ? " For now it is a demo certificate: the exam is marked on this device, not on a server." : ""}`}</p>
   <p class="actions"><button type="button" class="btn btn-secondary" data-reset-course="${esc(course.slug)}" aria-expanded="false" aria-controls="reset-confirm">Reset my progress for this course</button></p>
   <div id="reset-confirm" class="reset-confirm" hidden>
-    <p><strong>Clear your lesson progress on this device?</strong> This clears the sections you marked as read, your quiz scores and your practice ticks for this course. Your exam attempts and any certificate you earned stay.</p>
+    <p><strong>Clear your lesson progress on this device?</strong> This clears the sections you marked as read, your quiz scores and your practice ticks for this course.${course.shortGuide ? " Your final quiz score stays." : ""}</p>
     <p class="actions"><button type="button" class="btn" data-reset-yes>Yes, clear my lesson progress</button> <button type="button" class="btn btn-secondary" data-reset-no>Cancel</button></p>
   </div>
   <p id="reset-status" role="status"></p>
@@ -525,7 +534,7 @@ function examBankPage(course, passLabel, need, total) {
 </div>
 <div id="exam-locked">
   <h2>Finish the lessons first</h2>
-  <p>This exam stays closed until the required sections, lesson quizzes, and practice tasks are done. The pass mark is ${passLabel} (at least ${need} of ${total}). The demo certificate stays locked until you pass.</p>
+  <p>This exam stays closed until the required sections, lesson quizzes, and practice tasks are done. The pass mark is ${passLabel} (at least ${need} of ${total}). The certificate is issued only after you pass.</p>
   <div data-exam-remaining></div>
   <p><a class="btn" href="../">Back to the syllabus</a></p>
 </div>
@@ -572,7 +581,7 @@ function examPage(course, passLabel, need, total) {
 </div>
 <div id="exam-locked">
   <h2>Finish the lessons first</h2>
-  <p>This exam stays closed until the required sections, lesson quizzes, and practice tasks are done. Optional discussions are not required. The pass mark is ${passLabel} (at least ${need} of ${total}). The sample certificate stays locked until you pass.</p>
+  <p>This exam stays closed until the required sections, lesson quizzes, and practice tasks are done. Optional discussions are not required. The pass mark is ${passLabel} (at least ${need} of ${total}). The certificate is issued only after you pass.</p>
   <div data-exam-remaining></div>
   <p><a class="btn" href="../">Back to the syllabus</a></p>
 </div>
@@ -591,8 +600,9 @@ function examPage(course, passLabel, need, total) {
 
 function serverGradedExamPage(course, passLabel) {
   const attempts = course.finalExam && course.finalExam.attemptLimit ? course.finalExam.attemptLimit : 2;
-  return `<p class="lede">Complete all course lessons first, then take this server-graded final exam (${passLabel} pass mark, ${attempts} attempts maximum). Answer keys are stored privately on the server and never sent to your browser.</p>
-<section class="p1-panel" data-phase1-exam="${esc(course.slug)}"><p>Loading server-graded final exam…</p></section>`;
+  return `<div class="callout p1-static-note" data-static-only><p><strong>${STATIC_EXAM_MSG}.</strong></p><p>All lessons are free to preview now. Your progress is saved on this device.</p><p class="actions"><a class="btn" href="../">Back to the course</a> <a class="btn btn-secondary" href="../../../pricing/">How council enrolment works</a></p></div>
+<div data-backend-only><p class="lede">Complete all course lessons first, then take this server-graded final exam (${passLabel} pass mark, ${attempts} attempts maximum). Answer keys are stored privately on the server and never sent to your browser.</p>
+<section class="p1-panel" data-phase1-exam="${esc(course.slug)}"><p>Loading server-graded final exam…</p></section></div>`;
 }
 
 function buildCoursePages(course, entry, passMark) {
@@ -633,7 +643,9 @@ function buildCoursePages(course, entry, passMark) {
     .join("\n");
   const plan = coursePlan(course);
   const planScript = plan ? `<script type="application/json" id="learnhere-plan">${JSON.stringify(plan)}</script>` : "";
-  const examNote = `Pass mark ${passLabel} (at least ${needShown} of ${finalCountShown}). ${examMode ? "Opens after every lesson is complete. " : ""}Unlocks the sample certificate.`;
+  const examNote = course.shortGuide
+    ? `Pass mark ${passLabel} (at least ${needShown} of ${finalCountShown}). There is no timer.`
+    : `Pass mark ${passLabel} (at least ${needShown} of ${finalCountShown}). ${examMode ? "Opens after every lesson is complete. " : ""}Unlocks the certificate. There is no timer.`;
 
   const courseMain = `<p class="crumbs"><a href="../../">Home</a><a href="../">Courses</a><span>${esc(course.title)}</span></p>
 <div class="syllabus-top">
@@ -641,11 +653,9 @@ function buildCoursePages(course, entry, passMark) {
 <h1>${esc(course.title)}</h1>
 ${course.shortGuide ? `<p class="step-label">Short guide · ${course.lessons.length} short lessons · ${courseHours(course) || "under 1 hour"}. Not yet a full course.</p>` : ""}
 ${intro}
-${!course.shortGuide && entry.featured ? `<div class="p1-enrol-box">
-  <div class="p1-price-row"><span class="p1-price">CA$189 CAD</span><span class="p1-price-note">One-time · Full self-paced course · Server-graded exam &amp; verifiable certificate · 14-day refund policy</span></div>
-  <p class="actions"><button type="button" class="btn" data-enrol-course="${esc(slug)}">Enrol now — CA$189</button> <a class="btn btn-secondary" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Preview Lesson 1 free</a></p>
-  <div data-enrol-status="${esc(slug)}" hidden></div>
-</div>` : `<p class="actions"><a class="btn" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Start lesson 1</a></p>`}
+${!course.shortGuide ? `<p class="p1-static-note" data-static-only>${STATIC_COURSE_LINE}</p>` : ""}
+${!course.shortGuide && entry.featured ? `<div class="p1-enrol-box" data-enrol-mount="${esc(slug)}" data-backend-only hidden></div>
+<p class="actions" data-static-only><a class="btn" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Start lesson 1</a></p>` : `<p class="actions"><a class="btn" data-continue="${esc(slug)}" data-base="" href="lesson-1/">Start lesson 1</a></p>`}
 <p class="progress-line"><span>Your progress</span><span data-pct="${esc(slug)}">0% done</span></p><div class="bar" data-bar="${esc(slug)}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span style="width:0%"></span></div>
 ${syllabusExtras(course, passLabel)}
 </div>
@@ -654,9 +664,12 @@ ${imageTag(course.media, "../../", true)}
 <h2>Lessons</h2>
 <ol class="lesson-list">
 ${lessonItems}
-<li><a href="final/">${examMode ? "Final exam" : "Final quiz"}</a><p class="status" data-final-note="${esc(slug)}">${examNote} Pass mark ${passLabel} (at least ${needShown} of ${finalCountShown}). Unlocks the sample certificate. There is no timer.</p></li>
+${course.shortGuide
+  ? `<li><a href="final/">${examMode ? "Final exam" : "Final quiz"}</a><p class="status" data-final-note="${esc(slug)}">${examNote}</p></li>`
+  : `<li data-backend-only><a href="final/">${examMode ? "Final exam" : "Final quiz"}</a><p class="status" data-final-note="${esc(slug)}">${examNote}</p></li>
+<li data-static-only><strong>Final exam and certificate</strong><p class="status">${STATIC_EXAM_MSG}.</p></li>`}
 </ol>
-<p class="meta">Pass the ${examMode ? "final exam" : "final quiz"} with ${passLabel} or more to open a sample certificate.</p>
+<p class="meta"${course.shortGuide ? "" : " data-backend-only"}>${course.shortGuide ? "Free short guides do not issue certificates." : `Pass the ${examMode ? "final exam" : "final quiz"} with ${passLabel} or more to open your certificate.`}</p>
 ${(course.badges || []).length ? `<h2>Milestones</h2><ul class="badge-list">${course.badges.map((badge) => `<li class="badge" data-badge="${esc(badge.id)}" data-label="${esc(badge.label)}" data-when="${esc(badge.when && badge.when.type || "")}" data-when-id="${esc(badge.when && badge.when.id || "")}" data-earned="false">${esc(badge.label)}</li>`).join("")}</ul>` : ""}
 ${planScript}`;
 
@@ -747,7 +760,7 @@ ${quizForm({
   questions: lesson.quiz,
   nextUrl: last ? "../../final/" : "../../lesson-" + (number + 1) + "/",
   nextLabel: last ? (examMode ? "Go to the final exam" : "Go to the final quiz") : "Go to lesson " + (number + 1),
-  certUrl: "../../../../certificate/?course=" + encodeURIComponent(slug)
+  certUrl: course.shortGuide ? "../../" : "../../../../certificate/?course=" + encodeURIComponent(slug)
 })}
 <p class="no-print"><a href="../">Back to the lesson</a></p>`;
     write(
@@ -768,7 +781,7 @@ ${quizForm({
     ? serverGradedExamPage(course, passLabel)
     : examMode
     ? examPage(course, passLabel, needShown, finalCountShown)
-    : `<p>You need at least ${need} out of ${finalCount}. A pass opens a sample certificate on this device.</p>
+    : `<p>You need at least ${need} out of ${finalCount}.${course.shortGuide ? " Free short guides do not issue certificates." : " A pass opens a sample certificate on this device."}</p>
 ${quizForm({
   course,
   part: "final",
@@ -776,7 +789,7 @@ ${quizForm({
   questions: course.finalQuiz.questions,
   nextUrl: "../",
   nextLabel: "Back to course",
-  certUrl: "../../../certificate/?course=" + encodeURIComponent(slug)
+  certUrl: course.shortGuide ? "../" : "../../../certificate/?course=" + encodeURIComponent(slug)
 })}`;
   const finalMain = isServerGraded
     ? `<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">${esc(course.title)}</a><span class="crumb-here">Final exam</span></p>
@@ -975,24 +988,24 @@ function lessonMeta(course) {
     : fe && fe.questions ? fe.questions.length + "-question final" : "final quiz";
   const hours = courseHours(course);
   const kind = course.shortGuide ? "Short guide · " : "";
-  return kind + ready + (course.shortGuide ? " short lessons" : " lessons") + " · " + exam + (hours ? " · " + hours : "") + " · certificate at 70%";
+  return kind + ready + (course.shortGuide ? " short lessons" : " lessons") + " · " + exam + (hours ? " · " + hours : "") + (course.shortGuide ? " · no certificate" : " · certificate at 70%");
 }
 
 function homeCard(course) {
   const isFlagship = !course.shortGuide;
   return `<article class="card">
-      ${isFlagship ? '<p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Self-paced · Lesson 1 free preview</span></p>' : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>'}
+      ${isFlagship ? '<p class="p1-price-row"><span class="p1-price-note">' + STATIC_CARD_LINE + '</span></p>' : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>'}
       <h3><a href="courses/${esc(course.slug)}/">${esc(course.title)}</a></h3>
       <p>${esc(course.summary || course.goals || "")}</p>
       <p class="meta">${lessonMeta(course)}</p>
-      <a class="btn" data-continue="${esc(course.slug)}" data-resume="progress" data-base="courses/${esc(course.slug)}/" href="courses/${esc(course.slug)}/">View course &amp; enrol</a>
+      <a class="btn" data-continue="${esc(course.slug)}" data-resume="progress" data-base="courses/${esc(course.slug)}/" href="courses/${esc(course.slug)}/">View course</a>
     </article>`;
 }
 
 function catalogueCard(course) {
   const image = imageTag(course.media, "../", false);
   const priceTag = !course.shortGuide
-    ? '<p class="p1-price-row"><span class="p1-badge">CA$189 CAD</span><span class="p1-price-note">Lesson 1 free · Verifiable certificate</span></p>'
+    ? '<p class="p1-price-row"><span class="p1-price-note">' + STATIC_CARD_LINE + '</span></p>'
     : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>';
   return `<article class="card">
   ${image}
@@ -1139,6 +1152,7 @@ function main() {
       lessons: course.lessons.length,
       featured: entry.featured !== false && !entry.extra,
       extra: Boolean(entry.extra),
+      shortGuide: Boolean(entry.shortGuide),
       certificateNote: course.certificateNote || "",
       plan: coursePlan(course)
     }))

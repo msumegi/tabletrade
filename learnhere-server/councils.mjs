@@ -3,7 +3,11 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DEFAULT_COUNCILS_FILE = path.join(__dirname, "councils.json");
+// Real council records live in councils.json (private, git-ignored). When it is absent, the
+// committed councils.example.json (invented council names, same schema) is used.
+const PRIVATE_COUNCILS_FILE = path.join(__dirname, "councils.json");
+const EXAMPLE_COUNCILS_FILE = path.join(__dirname, "councils.example.json");
+const DEFAULT_COUNCILS_FILE = fs.existsSync(PRIVATE_COUNCILS_FILE) ? PRIVATE_COUNCILS_FILE : EXAMPLE_COUNCILS_FILE;
 export const REF_COOKIE = "lh_ref";
 export const REF_MAX_AGE_SECONDS = 30 * 24 * 60 * 60;
 

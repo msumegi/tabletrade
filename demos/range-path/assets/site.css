@@ -1182,6 +1182,8 @@ footer.site {
 @page learnhere-cert {
   size: letter landscape;
   margin: 0.4in;
+  /* Live QA m6: no page number under the certificate frame. */
+  @bottom-center { content: none; }
 }
 @page funder-sheet {
   size: letter landscape;
@@ -1588,4 +1590,24 @@ body.cheat-sheet-doc .cheat-print-brand { display: none; }
      only works there), so the in-page footer stays hidden. */
   body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] .cheat-print-footer { display: none !important; }
   body.cheat-sheet-page[data-course-gate="everyday-computers-smartphones"] main { padding-top: 0; padding-bottom: 0; }
+}
+
+/* Backend flag (assets/backend-config.js). Static site: hide sign-in, enrolment,
+   My Courses, Verify and server exam/certificate entry points. Server: hide the
+   static "coming soon" notes. */
+.lh-backend-static [data-backend-only] { display: none !important; }
+.lh-backend-server [data-static-only] { display: none !important; }
+.p1-static-note { font-weight: 600; }
+
+/* Live QA M3-M5: phone drawings for Word, Bookkeeping and Job Search use the full-figure
+   sideways scroller, sized so body text in the drawing is about 16 px. */
+@media (max-width: 640px) {
+  body[data-course-gate="word-basics-canada"] .figure-scroll--pan img { width: 1100px; min-width: 1100px; }
+  body[data-course-gate="bookkeeping-fundamentals-canada"] .figure-scroll--pan img { width: 1040px; min-width: 1040px; }
+  body[data-course-gate="job-search-canada"] .figure-scroll--pan img { width: 1380px; min-width: 1380px; }
+}
+
+/* Live QA m6: the server certificate page (data-phase1-cert) prints on the certificate page box. */
+@media print {
+  body:has([data-phase1-cert]) { page: learnhere-cert; }
 }

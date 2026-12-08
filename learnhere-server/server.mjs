@@ -441,6 +441,23 @@ export function createLearnHereServer(overrides = {}) {
       const pathname = urlObj.pathname;
       const method = (req.method || "GET").toUpperCase();
 
+      // Backend flag (see demos/range-path/assets/backend-config.js). The server
+      // answers this file with window.LH_BACKEND = "server" so sign-in, enrolment,
+      // My Courses, Verify and the server-graded exam all switch on.
+      // LEARNHERE_BACKEND_FLAG=static forces the static (coming soon) state.
+      if ((method === "GET" || method === "HEAD") && pathname === "/assets/backend-config.js") {
+        const flag = String(process.env.LEARNHERE_BACKEND_FLAG || "server").toLowerCase() === "static" ? "static" : "server";
+        const body = `window.LH_BACKEND = "${flag}";\n`
+          + fs.readFileSync(path.join(demoRoot, "assets", "backend-config.js"), "utf8");
+        res.writeHead(200, {
+          "Content-Type": "text/javascript; charset=utf-8",
+          "Cache-Control": "no-store",
+          "X-Content-Type-Options": "nosniff",
+        });
+        res.end(method === "HEAD" ? undefined : body);
+        return;
+      }
+
       // Minor 8: Same-origin Origin check for mutating API calls (except Stripe webhook)
       if (
         method === "POST" &&

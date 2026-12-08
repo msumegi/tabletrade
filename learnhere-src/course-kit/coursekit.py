@@ -79,7 +79,7 @@ def norm_text(s):
     """
     s = str(s).strip().lower()
     s = re.sub(r"[\s$,]", "", s)
-    s = re.sub(r"^ca(?=[-.\d])", "", s)   # "CA$12" -> "12", same as the browser; words like "Castor" stay
+    s = re.sub(r"^ca(?=[-.\d])", "", s)   # "CA$12" -> "12", same as the browser; words like "Mapleford" stay
     try:
         return "%.2f" % round(float(s), 2)
     except ValueError:
@@ -188,7 +188,7 @@ def text_matches(value, want):
 
 
 # Public lesson / syllabus-map key for the comparison topic, per course, exactly as each course
-# was QA-passed. Courses not listed keep "ed2go" (Excel, Word and the short guides).
+# was QA-passed. Courses not listed use "topic" (Excel, Word and the short guides).
 TOPIC_KEY = {
     "bookkeeping-fundamentals-canada": "topic",
     "email-online-safety": "topic",
@@ -209,7 +209,7 @@ NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}
 
 
 def topic_key(slug):
-    return TOPIC_KEY.get(slug, "ed2go")
+    return TOPIC_KEY.get(slug, "topic")
 
 
 def lesson_topic_field(slug, meta):

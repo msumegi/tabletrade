@@ -82,62 +82,62 @@
   "readAloud": true,
   "syllabusMap": [
    {
-    "ed2go": "1 Getting to Know Word",
+    "topic": "1 Getting to Know Word",
     "learnhere": "Lesson 1",
     "note": "Covered: ribbon, views, ruler, status bar, typing and moving around. Windows, Mac and Word for the web are compared."
    },
    {
-    "ed2go": "2 Managing Files",
+    "topic": "2 Managing Files",
     "learnhere": "Lesson 2",
     "note": "Covered: save and name, templates, File Info (title and author), OneDrive and AutoSave, passwords, version history and backups."
    },
    {
-    "ed2go": "3 Editing Your Document",
+    "topic": "3 Editing Your Document",
     "learnhere": "Lesson 3",
     "note": "Covered: select, undo, drag and drop, the Office Clipboard, Find and Replace, including a Canadian spelling fix."
    },
    {
-    "ed2go": "4 Working with Multiple Documents",
+    "topic": "4 Working with Multiple Documents",
     "learnhere": "Lesson 4",
     "note": "Covered: switch windows, View Side by Side, Synchronous Scrolling, copy between files, link compared with embed."
    },
    {
-    "ed2go": "5 Applying Basic Font Formatting",
+    "topic": "5 Applying Basic Font Formatting",
     "learnhere": "Lesson 5",
     "note": "Covered: font, size, bold, italic, underline, font colour, highlight, alignment, spacing, indents, lists, Format Painter, and a first look at styles."
    },
    {
-    "ed2go": "6 Going Further with Formatting",
+    "topic": "6 Going Further with Formatting",
     "learnhere": "Lesson 6",
     "note": "Covered: Heading styles in depth, the Navigation Pane, modify a style, tab stops, custom bullets and numbered lists, text effects."
    },
    {
-    "ed2go": "7 Formatting a Document",
+    "topic": "7 Formatting a Document",
     "learnhere": "Lesson 7",
     "note": "Covered: Letter paper, margins, orientation, headers, footers, page numbers and themes."
    },
    {
-    "ed2go": "8 Proofing and Printing Documents",
+    "topic": "8 Proofing and Printing Documents",
     "learnhere": "Lesson 8",
     "note": "Covered: English (Canada), Editor, thesaurus, Word Count, Accessibility Checker, print, two-sided printing, envelopes and PDF."
    },
    {
-    "ed2go": "9 Collaborating with Others",
+    "topic": "9 Collaborating with Others",
     "learnhere": "Lesson 9",
     "note": "Covered: Track Changes, comments, OneDrive sharing, other file formats, the Compatibility Checker, and a privacy check before you share."
    },
    {
-    "ed2go": "10 Working with Graphics",
+    "topic": "10 Working with Graphics",
     "learnhere": "Lesson 10",
     "note": "Covered: insert, resize and position pictures, wrap text, alt text, shapes, text in a shape, group objects and artistic effects used lightly."
    },
    {
-    "ed2go": "11 Page, Section, and Column Breaks",
+    "topic": "11 Page, Section, and Column Breaks",
     "learnhere": "Lesson 11",
     "note": "Covered: page breaks, section breaks, different headers in a section, columns and a column break, plus widow and orphan control."
    },
    {
-    "ed2go": "12 Tables",
+    "topic": "12 Tables",
     "learnhere": "Lessons 12 and 14",
     "note": "Covered in lesson 12: create, change and format tables, header rows and Convert Text to Table. Lesson 14 adds watermarks, page borders and WordArt, which sit with tables in that comparison syllabus, plus a short look at mail merge as a next step."
    }
@@ -178,7 +178,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "1 Getting to Know Word",
+   "topic": "1 Getting to Know Word",
    "sections": [
     {
      "id": "what-word-is",
@@ -298,7 +298,7 @@
       {
        "type": "workedExample",
        "title": "Worked example 1. Read a hall supper notice",
-       "problem": "The Castor Community Hall has a short supper notice in Word. You want to see the title, the time and the word count.",
+       "problem": "The Mapleford Community Hall has a short supper notice in Word. You want to see the title, the time and the word count.",
        "steps": [
         "Open lesson-01-practice.docx.",
         "If the view is not Print Layout, click View, then Print Layout. Set the zoom to 100%.",
@@ -521,7 +521,7 @@
      "href": "../../../practice/word-basics-canada/lesson-01-practice.docx",
      "name": "lesson-01-practice.docx",
      "downloadName": "lesson-01-practice.docx",
-     "bytes": 36893,
+     "bytes": 36882,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-01-practice.docx",
      "solved": false
@@ -530,7 +530,7 @@
      "href": "../../../practice/word-basics-canada/lesson-01-answers.docx",
      "name": "lesson-01-answers.docx",
      "downloadName": "lesson-01-answers.docx",
-     "bytes": 37496,
+     "bytes": 37486,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-01-answers.docx",
      "solved": true
@@ -547,7 +547,7 @@
       "label": "Text in the header",
       "numeric": false,
       "tolerance": 0,
-      "hash": "18804e5c67562c0b19c58c14"
+      "hash": "318f4e5b7e5467c926fe0abd"
      },
      {
       "id": "l1-tryit-2",
@@ -570,7 +570,7 @@
       "label": "Header text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "485372037e294246c558f154"
+      "hash": "9b0169de9fcecdf56d6ee329"
      },
      {
       "id": "l1-more-2",
@@ -593,7 +593,7 @@
       "href": "../../../practice/word-basics-canada/lesson-01-more-practice.docx",
       "name": "lesson-01-more-practice.docx",
       "downloadName": "lesson-01-more-practice.docx",
-      "bytes": 36853,
+      "bytes": 36839,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-01-more-practice.docx",
       "solved": false
@@ -602,7 +602,7 @@
       "href": "../../../practice/word-basics-canada/lesson-01-more-answers.docx",
       "name": "lesson-01-more-answers.docx",
       "downloadName": "lesson-01-more-answers.docx",
-      "bytes": 37992,
+      "bytes": 37982,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-01-more-answers.docx",
       "solved": true
@@ -634,7 +634,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "2 Managing Files",
+   "topic": "2 Managing Files",
    "sections": [
     {
      "id": "save-and-name",
@@ -975,7 +975,7 @@
      "href": "../../../practice/word-basics-canada/lesson-02-practice.docx",
      "name": "lesson-02-practice.docx",
      "downloadName": "lesson-02-practice.docx",
-     "bytes": 36842,
+     "bytes": 36828,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-02-practice.docx",
      "solved": false
@@ -984,7 +984,7 @@
      "href": "../../../practice/word-basics-canada/lesson-02-answers.docx",
      "name": "lesson-02-answers.docx",
      "downloadName": "lesson-02-answers.docx",
-     "bytes": 37226,
+     "bytes": 37223,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-02-answers.docx",
      "solved": true
@@ -1054,7 +1054,7 @@
       "href": "../../../practice/word-basics-canada/lesson-02-more-practice.docx",
       "name": "lesson-02-more-practice.docx",
       "downloadName": "lesson-02-more-practice.docx",
-      "bytes": 36830,
+      "bytes": 36817,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-02-more-practice.docx",
       "solved": false
@@ -1063,7 +1063,7 @@
       "href": "../../../practice/word-basics-canada/lesson-02-more-answers.docx",
       "name": "lesson-02-more-answers.docx",
       "downloadName": "lesson-02-more-answers.docx",
-      "bytes": 37210,
+      "bytes": 37207,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-02-more-answers.docx",
       "solved": true
@@ -1095,7 +1095,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "3 Editing Your Document",
+   "topic": "3 Editing Your Document",
    "sections": [
     {
      "id": "select-and-undo",
@@ -1432,7 +1432,7 @@
      "href": "../../../practice/word-basics-canada/lesson-03-practice.docx",
      "name": "lesson-03-practice.docx",
      "downloadName": "lesson-03-practice.docx",
-     "bytes": 36928,
+     "bytes": 36914,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-03-practice.docx",
      "solved": false
@@ -1441,7 +1441,7 @@
      "href": "../../../practice/word-basics-canada/lesson-03-answers.docx",
      "name": "lesson-03-answers.docx",
      "downloadName": "lesson-03-answers.docx",
-     "bytes": 36929,
+     "bytes": 36916,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-03-answers.docx",
      "solved": true
@@ -1504,7 +1504,7 @@
       "href": "../../../practice/word-basics-canada/lesson-03-more-practice.docx",
       "name": "lesson-03-more-practice.docx",
       "downloadName": "lesson-03-more-practice.docx",
-      "bytes": 36867,
+      "bytes": 36850,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-03-more-practice.docx",
       "solved": false
@@ -1513,7 +1513,7 @@
       "href": "../../../practice/word-basics-canada/lesson-03-more-answers.docx",
       "name": "lesson-03-more-answers.docx",
       "downloadName": "lesson-03-more-answers.docx",
-      "bytes": 36862,
+      "bytes": 36845,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-03-more-answers.docx",
       "solved": true
@@ -1545,7 +1545,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "4 Working with Multiple Documents",
+   "topic": "4 Working with Multiple Documents",
    "sections": [
     {
      "id": "switch-windows",
@@ -2043,7 +2043,7 @@
      "href": "../../../practice/word-basics-canada/lesson-04-practice.docx",
      "name": "lesson-04-practice.docx",
      "downloadName": "lesson-04-practice.docx",
-     "bytes": 36974,
+     "bytes": 36958,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-04-practice.docx",
      "solved": false
@@ -2052,7 +2052,7 @@
      "href": "../../../practice/word-basics-canada/lesson-04-source.docx",
      "name": "lesson-04-source.docx",
      "downloadName": "lesson-04-source.docx",
-     "bytes": 36980,
+     "bytes": 36956,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-04-source.docx",
      "solved": false
@@ -2061,7 +2061,7 @@
      "href": "../../../practice/word-basics-canada/lesson-04-answers.docx",
      "name": "lesson-04-answers.docx",
      "downloadName": "lesson-04-answers.docx",
-     "bytes": 36992,
+     "bytes": 36976,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-04-answers.docx",
      "solved": true
@@ -2124,7 +2124,7 @@
       "href": "../../../practice/word-basics-canada/lesson-04-more-practice.docx",
       "name": "lesson-04-more-practice.docx",
       "downloadName": "lesson-04-more-practice.docx",
-      "bytes": 36931,
+      "bytes": 36915,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-04-more-practice.docx",
       "solved": false
@@ -2133,7 +2133,7 @@
       "href": "../../../practice/word-basics-canada/lesson-04-more-source.docx",
       "name": "lesson-04-more-source.docx",
       "downloadName": "lesson-04-more-source.docx",
-      "bytes": 36980,
+      "bytes": 36956,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-04-more-source.docx",
       "solved": false
@@ -2142,7 +2142,7 @@
       "href": "../../../practice/word-basics-canada/lesson-04-more-answers.docx",
       "name": "lesson-04-more-answers.docx",
       "downloadName": "lesson-04-more-answers.docx",
-      "bytes": 36964,
+      "bytes": 36948,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-04-more-answers.docx",
       "solved": true
@@ -2174,7 +2174,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "5 Applying Basic Font Formatting",
+   "topic": "5 Applying Basic Font Formatting",
    "sections": [
     {
      "id": "font-basics",
@@ -2513,7 +2513,7 @@
      "href": "../../../practice/word-basics-canada/lesson-05-practice.docx",
      "name": "lesson-05-practice.docx",
      "downloadName": "lesson-05-practice.docx",
-     "bytes": 36808,
+     "bytes": 36791,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-05-practice.docx",
      "solved": false
@@ -2522,7 +2522,7 @@
      "href": "../../../practice/word-basics-canada/lesson-05-answers.docx",
      "name": "lesson-05-answers.docx",
      "downloadName": "lesson-05-answers.docx",
-     "bytes": 36850,
+     "bytes": 36833,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-05-answers.docx",
      "solved": true
@@ -2578,7 +2578,7 @@
       "href": "../../../practice/word-basics-canada/lesson-05-more-practice.docx",
       "name": "lesson-05-more-practice.docx",
       "downloadName": "lesson-05-more-practice.docx",
-      "bytes": 36824,
+      "bytes": 36811,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-05-more-practice.docx",
       "solved": false
@@ -2587,7 +2587,7 @@
       "href": "../../../practice/word-basics-canada/lesson-05-more-answers.docx",
       "name": "lesson-05-more-answers.docx",
       "downloadName": "lesson-05-more-answers.docx",
-      "bytes": 36869,
+      "bytes": 36856,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-05-more-answers.docx",
       "solved": true
@@ -2619,7 +2619,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "6 Going Further with Formatting",
+   "topic": "6 Going Further with Formatting",
    "sections": [
     {
      "id": "why-styles",
@@ -2955,7 +2955,7 @@
      "href": "../../../practice/word-basics-canada/lesson-06-practice.docx",
      "name": "lesson-06-practice.docx",
      "downloadName": "lesson-06-practice.docx",
-     "bytes": 36849,
+     "bytes": 36836,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-06-practice.docx",
      "solved": false
@@ -2964,7 +2964,7 @@
      "href": "../../../practice/word-basics-canada/lesson-06-answers.docx",
      "name": "lesson-06-answers.docx",
      "downloadName": "lesson-06-answers.docx",
-     "bytes": 36900,
+     "bytes": 36886,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-06-answers.docx",
      "solved": true
@@ -3034,7 +3034,7 @@
       "href": "../../../practice/word-basics-canada/lesson-06-more-practice.docx",
       "name": "lesson-06-more-practice.docx",
       "downloadName": "lesson-06-more-practice.docx",
-      "bytes": 36839,
+      "bytes": 36823,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-06-more-practice.docx",
       "solved": false
@@ -3043,7 +3043,7 @@
       "href": "../../../practice/word-basics-canada/lesson-06-more-answers.docx",
       "name": "lesson-06-more-answers.docx",
       "downloadName": "lesson-06-more-answers.docx",
-      "bytes": 36885,
+      "bytes": 36871,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-06-more-answers.docx",
       "solved": true
@@ -3075,7 +3075,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "7 Formatting a Document",
+   "topic": "7 Formatting a Document",
    "sections": [
     {
      "id": "margins-orientation",
@@ -3414,7 +3414,7 @@
      "href": "../../../practice/word-basics-canada/lesson-07-practice.docx",
      "name": "lesson-07-practice.docx",
      "downloadName": "lesson-07-practice.docx",
-     "bytes": 36822,
+     "bytes": 36808,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-07-practice.docx",
      "solved": false
@@ -3423,7 +3423,7 @@
      "href": "../../../practice/word-basics-canada/lesson-07-answers.docx",
      "name": "lesson-07-answers.docx",
      "downloadName": "lesson-07-answers.docx",
-     "bytes": 37997,
+     "bytes": 37987,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-07-answers.docx",
      "solved": true
@@ -3440,7 +3440,7 @@
       "label": "Header text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "66823c4bd073f9a3b6510cad"
+      "hash": "b36d2f955944a96d1295f485"
      },
      {
       "id": "l7-tryit-2",
@@ -3477,7 +3477,7 @@
       "label": "Header text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "59784b26cf8969d829aedf26"
+      "hash": "5d45293c3c1e33788d9a7542"
      },
      {
       "id": "l7-more-3",
@@ -3493,7 +3493,7 @@
       "href": "../../../practice/word-basics-canada/lesson-07-more-practice.docx",
       "name": "lesson-07-more-practice.docx",
       "downloadName": "lesson-07-more-practice.docx",
-      "bytes": 36813,
+      "bytes": 36799,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-07-more-practice.docx",
       "solved": false
@@ -3502,7 +3502,7 @@
       "href": "../../../practice/word-basics-canada/lesson-07-more-answers.docx",
       "name": "lesson-07-more-answers.docx",
       "downloadName": "lesson-07-more-answers.docx",
-      "bytes": 38004,
+      "bytes": 37993,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-07-more-answers.docx",
       "solved": true
@@ -3534,7 +3534,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "8 Proofing and Printing Documents",
+   "topic": "8 Proofing and Printing Documents",
    "sections": [
     {
      "id": "canadian-spelling",
@@ -4036,7 +4036,7 @@
      "href": "../../../practice/word-basics-canada/lesson-08-practice.docx",
      "name": "lesson-08-practice.docx",
      "downloadName": "lesson-08-practice.docx",
-     "bytes": 36884,
+     "bytes": 36869,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-08-practice.docx",
      "solved": false
@@ -4045,7 +4045,7 @@
      "href": "../../../practice/word-basics-canada/lesson-08-answers.docx",
      "name": "lesson-08-answers.docx",
      "downloadName": "lesson-08-answers.docx",
-     "bytes": 36905,
+     "bytes": 36890,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-08-answers.docx",
      "solved": true
@@ -4122,7 +4122,7 @@
       "href": "../../../practice/word-basics-canada/lesson-08-more-practice.docx",
       "name": "lesson-08-more-practice.docx",
       "downloadName": "lesson-08-more-practice.docx",
-      "bytes": 37415,
+      "bytes": 37399,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-08-more-practice.docx",
       "solved": false
@@ -4131,7 +4131,7 @@
       "href": "../../../practice/word-basics-canada/lesson-08-more-answers.docx",
       "name": "lesson-08-more-answers.docx",
       "downloadName": "lesson-08-more-answers.docx",
-      "bytes": 37442,
+      "bytes": 37426,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-08-more-answers.docx",
       "solved": true
@@ -4163,7 +4163,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "9 Collaborating with Others",
+   "topic": "9 Collaborating with Others",
    "sections": [
     {
      "id": "track-changes",
@@ -4501,7 +4501,7 @@
      "href": "../../../practice/word-basics-canada/lesson-09-practice.docx",
      "name": "lesson-09-practice.docx",
      "downloadName": "lesson-09-practice.docx",
-     "bytes": 37248,
+     "bytes": 37231,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-09-practice.docx",
      "solved": false
@@ -4510,7 +4510,7 @@
      "href": "../../../practice/word-basics-canada/lesson-09-answers.docx",
      "name": "lesson-09-answers.docx",
      "downloadName": "lesson-09-answers.docx",
-     "bytes": 37381,
+     "bytes": 37364,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-09-answers.docx",
      "solved": true
@@ -4580,7 +4580,7 @@
       "href": "../../../practice/word-basics-canada/lesson-09-more-practice.docx",
       "name": "lesson-09-more-practice.docx",
       "downloadName": "lesson-09-more-practice.docx",
-      "bytes": 37252,
+      "bytes": 37237,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-09-more-practice.docx",
       "solved": false
@@ -4589,7 +4589,7 @@
       "href": "../../../practice/word-basics-canada/lesson-09-more-answers.docx",
       "name": "lesson-09-more-answers.docx",
       "downloadName": "lesson-09-more-answers.docx",
-      "bytes": 37399,
+      "bytes": 37384,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-09-more-answers.docx",
       "solved": true
@@ -4621,7 +4621,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "10 Working with Graphics",
+   "topic": "10 Working with Graphics",
    "sections": [
     {
      "id": "insert-resize",
@@ -4960,7 +4960,7 @@
      "href": "../../../practice/word-basics-canada/lesson-10-practice.docx",
      "name": "lesson-10-practice.docx",
      "downloadName": "lesson-10-practice.docx",
-     "bytes": 37403,
+     "bytes": 37385,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-10-practice.docx",
      "solved": false
@@ -4969,7 +4969,7 @@
      "href": "../../../practice/word-basics-canada/lesson-10-answers.docx",
      "name": "lesson-10-answers.docx",
      "downloadName": "lesson-10-answers.docx",
-     "bytes": 37703,
+     "bytes": 37685,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-10-answers.docx",
      "solved": true
@@ -5039,7 +5039,7 @@
       "href": "../../../practice/word-basics-canada/lesson-10-more-practice.docx",
       "name": "lesson-10-more-practice.docx",
       "downloadName": "lesson-10-more-practice.docx",
-      "bytes": 37394,
+      "bytes": 37377,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-10-more-practice.docx",
       "solved": false
@@ -5048,7 +5048,7 @@
       "href": "../../../practice/word-basics-canada/lesson-10-more-answers.docx",
       "name": "lesson-10-more-answers.docx",
       "downloadName": "lesson-10-more-answers.docx",
-      "bytes": 37692,
+      "bytes": 37675,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-10-more-answers.docx",
       "solved": true
@@ -5080,7 +5080,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "11 Page, Section, and Column Breaks",
+   "topic": "11 Page, Section, and Column Breaks",
    "sections": [
     {
      "id": "page-breaks",
@@ -5578,7 +5578,7 @@
      "href": "../../../practice/word-basics-canada/lesson-11-practice.docx",
      "name": "lesson-11-practice.docx",
      "downloadName": "lesson-11-practice.docx",
-     "bytes": 36838,
+     "bytes": 36820,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-11-practice.docx",
      "solved": false
@@ -5587,7 +5587,7 @@
      "href": "../../../practice/word-basics-canada/lesson-11-answers.docx",
      "name": "lesson-11-answers.docx",
      "downloadName": "lesson-11-answers.docx",
-     "bytes": 37948,
+     "bytes": 37931,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-11-answers.docx",
      "solved": true
@@ -5611,7 +5611,7 @@
       "label": "Header in the first section",
       "numeric": false,
       "tolerance": 0,
-      "hash": "cab02124ab67d004baa9acf5"
+      "hash": "d9bb231aeafcf224d5b078a8"
      },
      {
       "id": "l11-tryit-3",
@@ -5657,7 +5657,7 @@
       "href": "../../../practice/word-basics-canada/lesson-11-more-practice.docx",
       "name": "lesson-11-more-practice.docx",
       "downloadName": "lesson-11-more-practice.docx",
-      "bytes": 36789,
+      "bytes": 36772,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-11-more-practice.docx",
       "solved": false
@@ -5666,7 +5666,7 @@
       "href": "../../../practice/word-basics-canada/lesson-11-more-answers.docx",
       "name": "lesson-11-more-answers.docx",
       "downloadName": "lesson-11-more-answers.docx",
-      "bytes": 37387,
+      "bytes": 37370,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-11-more-answers.docx",
       "solved": true
@@ -5698,7 +5698,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "12 Tables",
+   "topic": "12 Tables",
    "sections": [
     {
      "id": "create-table",
@@ -6037,7 +6037,7 @@
      "href": "../../../practice/word-basics-canada/lesson-12-practice.docx",
      "name": "lesson-12-practice.docx",
      "downloadName": "lesson-12-practice.docx",
-     "bytes": 37051,
+     "bytes": 37034,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-12-practice.docx",
      "solved": false
@@ -6046,7 +6046,7 @@
      "href": "../../../practice/word-basics-canada/lesson-12-answers.docx",
      "name": "lesson-12-answers.docx",
      "downloadName": "lesson-12-answers.docx",
-     "bytes": 37031,
+     "bytes": 37014,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-12-answers.docx",
      "solved": true
@@ -6102,7 +6102,7 @@
       "href": "../../../practice/word-basics-canada/lesson-12-more-practice.docx",
       "name": "lesson-12-more-practice.docx",
       "downloadName": "lesson-12-more-practice.docx",
-      "bytes": 37039,
+      "bytes": 37022,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-12-more-practice.docx",
       "solved": false
@@ -6111,7 +6111,7 @@
       "href": "../../../practice/word-basics-canada/lesson-12-more-answers.docx",
       "name": "lesson-12-more-answers.docx",
       "downloadName": "lesson-12-more-answers.docx",
-      "bytes": 37007,
+      "bytes": 36990,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-12-more-answers.docx",
       "solved": true
@@ -6143,7 +6143,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "Applied Canadian documents (letter, résumé, cover letter)",
+   "topic": "Applied Canadian documents (letter, résumé, cover letter)",
    "sections": [
     {
      "id": "canadian-letter",
@@ -6482,7 +6482,7 @@
      "href": "../../../practice/word-basics-canada/lesson-13-practice.docx",
      "name": "lesson-13-practice.docx",
      "downloadName": "lesson-13-practice.docx",
-     "bytes": 37276,
+     "bytes": 37273,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-13-practice.docx",
      "solved": false
@@ -6491,7 +6491,7 @@
      "href": "../../../practice/word-basics-canada/lesson-13-answers.docx",
      "name": "lesson-13-answers.docx",
      "downloadName": "lesson-13-answers.docx",
-     "bytes": 37318,
+     "bytes": 37314,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-13-answers.docx",
      "solved": true
@@ -6554,7 +6554,7 @@
       "href": "../../../practice/word-basics-canada/lesson-13-more-practice.docx",
       "name": "lesson-13-more-practice.docx",
       "downloadName": "lesson-13-more-practice.docx",
-      "bytes": 36880,
+      "bytes": 36868,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-13-more-practice.docx",
       "solved": false
@@ -6563,7 +6563,7 @@
       "href": "../../../practice/word-basics-canada/lesson-13-more-answers.docx",
       "name": "lesson-13-more-answers.docx",
       "downloadName": "lesson-13-more-answers.docx",
-      "bytes": 36912,
+      "bytes": 36900,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-13-more-answers.docx",
       "solved": true
@@ -6595,7 +6595,7 @@
     "selfCheck": true,
     "quizQuestions": 6
    },
-   "ed2go": "12 Tables extras (watermarks, page borders, WordArt) plus applied newsletter",
+   "topic": "12 Tables extras (watermarks, page borders, WordArt) plus applied newsletter",
    "sections": [
     {
      "id": "watermark-border",
@@ -6676,7 +6676,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p><strong>Mail merge</strong> is a Word tool that can turn one letter and a list of names into many personalised letters or labels. It lives on the <strong>Mailings</strong> tab: Start Mail Merge, Select Recipients, Insert Merge Field, then Finish &amp; Merge. It is very useful for a council that sends the same notice to many households, or for name tags at an event. This course gives you only a short look, not a full mail-merge workshop. If you need it, Microsoft Support has step-by-step pages, and many libraries and learning councils offer a follow-up session. Your next step is to finish this course's projects and exam first, with a solid letter, table and newsletter behind you. A one-page letter or a one-page flyer, checked on a phone-width screen, is a better practice task than a long, empty file full of decorations.</p><p>Keep practising with real tasks: a thank-you letter, a club agenda, a one-page poster, a résumé update. Use the printable study plan if you want a weekly pace. Use heading styles, English (Canada), alt text, a header, and Inspect Document as your default habits. Those habits, plus the Canadian examples, are the main way this course aims to go further than a generic software tour.</p><p>If you later take a Microsoft Office Specialist exam, that is a different, vendor-run test. This course is not MOS training and does not claim that certificate. It is a practical Canadian Word course, and the certificate you can earn here is a LearnHere demo certificate until learner accounts and server grading are in place.</p>"
+       "html": "<p><strong>Mail merge</strong> is a Word tool that can turn one letter and a list of names into many personalised letters or labels. It lives on the <strong>Mailings</strong> tab: Start Mail Merge, Select Recipients, Insert Merge Field, then Finish &amp; Merge. It is very useful for a council that sends the same notice to many households, or for name tags at an event. This course gives you only a short look, not a full mail-merge workshop. If you need it, Microsoft Support has step-by-step pages, and many libraries and learning councils offer a follow-up session. Your next step is to finish this course's projects and exam first, with a solid letter, table and newsletter behind you. A one-page letter or a one-page flyer, checked on a phone-width screen, is a better practice task than a long, empty file full of decorations.</p><p>Keep practising with real tasks: a thank-you letter, a club agenda, a one-page poster, a résumé update. Use the printable study plan if you want a weekly pace. Use heading styles, English (Canada), alt text, a header, and Inspect Document as your default habits. Those habits, plus the Canadian examples, are the main way this course aims to go further than a generic software tour.</p><p>If you later take a Microsoft Office Specialist exam, that is a different, vendor-run test. This course is not MOS training and does not claim that certificate. It is a practical Canadian Word course, and the certificate for this course is a LearnHere certificate of completion. It comes with council enrolment, launching soon, and it is not MOS training or a college credential.</p>"
       },
       {
        "type": "check",
@@ -7063,7 +7063,7 @@
       },
       {
        "id": "D",
-       "text": "A LearnHere demo certificate until accounts and grading are in place, not MOS training"
+       "text": "A LearnHere certificate of completion, which comes with council enrolment (launching soon), not MOS training"
       }
      ],
      "answerHash": "223e499af416ea5c4257e719",
@@ -7099,7 +7099,7 @@
      "href": "../../../practice/word-basics-canada/lesson-14-practice.docx",
      "name": "lesson-14-practice.docx",
      "downloadName": "lesson-14-practice.docx",
-     "bytes": 37206,
+     "bytes": 37191,
      "kind": "Word document (.docx)",
      "label": "Practice file: lesson-14-practice.docx",
      "solved": false
@@ -7108,7 +7108,7 @@
      "href": "../../../practice/word-basics-canada/lesson-14-answers.docx",
      "name": "lesson-14-answers.docx",
      "downloadName": "lesson-14-answers.docx",
-     "bytes": 37994,
+     "bytes": 37975,
      "kind": "Word document (.docx) · answer file",
      "label": "Answer file: lesson-14-answers.docx",
      "solved": true
@@ -7125,7 +7125,7 @@
       "label": "Watermark text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "e081e61c720a9df0766d1ab1"
+      "hash": "20edf6510c03eaab0e7d0b01"
      },
      {
       "id": "l14-tryit-2",
@@ -7162,7 +7162,7 @@
       "label": "Watermark text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "aa71f7116103eac9dba7055d"
+      "hash": "f6be8a1ae8e96fd70bf630a2"
      },
      {
       "id": "l14-more-2",
@@ -7192,7 +7192,7 @@
       "href": "../../../practice/word-basics-canada/lesson-14-more-practice.docx",
       "name": "lesson-14-more-practice.docx",
       "downloadName": "lesson-14-more-practice.docx",
-      "bytes": 37865,
+      "bytes": 37849,
       "kind": "Word document (.docx)",
       "label": "Practice file: lesson-14-more-practice.docx",
       "solved": false
@@ -7201,7 +7201,7 @@
       "href": "../../../practice/word-basics-canada/lesson-14-more-answers.docx",
       "name": "lesson-14-more-answers.docx",
       "downloadName": "lesson-14-more-answers.docx",
-      "bytes": 38647,
+      "bytes": 38631,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: lesson-14-more-answers.docx",
       "solved": true
@@ -7264,7 +7264,7 @@
       "href": "../../../practice/word-basics-canada/project-1-job-package-practice.docx",
       "name": "project-1-job-package-practice.docx",
       "downloadName": "project-1-job-package-practice.docx",
-      "bytes": 37358,
+      "bytes": 37349,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-1-job-package-practice.docx",
       "solved": false
@@ -7273,7 +7273,7 @@
       "href": "../../../practice/word-basics-canada/project-1-job-package-answers.docx",
       "name": "project-1-job-package-answers.docx",
       "downloadName": "project-1-job-package-answers.docx",
-      "bytes": 37419,
+      "bytes": 37417,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-1-job-package-answers.docx",
       "solved": true
@@ -7307,7 +7307,7 @@
       "label": "Header text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "a2e9c97697d7b61555a9675b"
+      "hash": "7bc88a9061ed11c9a7db269e"
      },
      {
       "id": "p2-meeting-package-4",
@@ -7323,7 +7323,7 @@
       "href": "../../../practice/word-basics-canada/project-2-meeting-package-practice.docx",
       "name": "project-2-meeting-package-practice.docx",
       "downloadName": "project-2-meeting-package-practice.docx",
-      "bytes": 37264,
+      "bytes": 37241,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-2-meeting-package-practice.docx",
       "solved": false
@@ -7332,7 +7332,7 @@
       "href": "../../../practice/word-basics-canada/project-2-meeting-package-answers.docx",
       "name": "project-2-meeting-package-answers.docx",
       "downloadName": "project-2-meeting-package-answers.docx",
-      "bytes": 38516,
+      "bytes": 38493,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-2-meeting-package-answers.docx",
       "solved": true
@@ -7352,14 +7352,14 @@
       "label": "Watermark text",
       "numeric": false,
       "tolerance": 0,
-      "hash": "e7a013ebf59209f9584cd70f"
+      "hash": "c923f10e9e2bc4266b226ed7"
      },
      {
       "id": "p3-4h-newsletter-2",
       "label": "Alt text of the picture",
       "numeric": false,
       "tolerance": 0,
-      "hash": "3ee59b2b66136f4c6e8f7cac"
+      "hash": "78b6aa0268eca998f6ce925c"
      },
      {
       "id": "p3-4h-newsletter-3",
@@ -7403,7 +7403,7 @@
       "href": "../../../practice/word-basics-canada/project-3-4h-newsletter-practice.docx",
       "name": "project-3-4h-newsletter-practice.docx",
       "downloadName": "project-3-4h-newsletter-practice.docx",
-      "bytes": 38079,
+      "bytes": 38065,
       "kind": "Word document (.docx)",
       "label": "Practice file: project-3-4h-newsletter-practice.docx",
       "solved": false
@@ -7412,7 +7412,7 @@
       "href": "../../../practice/word-basics-canada/project-3-4h-newsletter-answers.docx",
       "name": "project-3-4h-newsletter-answers.docx",
       "downloadName": "project-3-4h-newsletter-answers.docx",
-      "bytes": 39056,
+      "bytes": 39044,
       "kind": "Word document (.docx) · answer file",
       "label": "Answer file: project-3-4h-newsletter-answers.docx",
       "solved": true

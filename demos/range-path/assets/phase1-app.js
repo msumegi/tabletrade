@@ -823,7 +823,57 @@
     });
   }
 
-    document.addEventListener("DOMContentLoaded", async function () {
+  // Static site (window.LH_BACKEND !== "server", see assets/backend-config.js):
+  // make no /api requests at all and show an honest note where a server page would be.
+  var STATIC_MSG = "Final exams and certificates open when your council enrols — launching soon.";
+  function siteRoot() {
+    var s = document.querySelector('script[src$="assets/backend-config.js"]');
+    return s ? s.getAttribute("src").replace(/assets\/backend-config\.js$/, "") : "/";
+  }
+  function initStaticNotice() {
+    var root = siteRoot();
+    var mounts = [
+      "[data-phase1-account]",
+      "[data-phase1-my-courses]",
+      "[data-phase1-verify]",
+      "[data-phase1-cert]",
+      "[data-phase2-council-portal]",
+      "[data-phase1-test-checkout]"
+    ];
+    var found = false;
+    mounts.forEach(function (sel) {
+      var el = document.querySelector(sel);
+      if (!el) return;
+      found = true;
+      el.className = "p1-panel";
+      el.innerHTML =
+        '<p class="p1-static-note">' + esc(STATIC_MSG) + "</p>" +
+        "<p>Accounts, My Courses and certificate checks open at the same time. Every lesson is free to preview now, and your progress is saved on this device.</p>" +
+        '<p class="actions"><a class="btn" href="' + esc(root) + 'courses/">Browse courses</a> <a class="btn btn-secondary" href="' + esc(root) + 'pricing/">How council enrolment works</a></p>';
+    });
+    if (found) {
+      document.querySelectorAll("main .p1-status.is-warn, main .lede").forEach(function (el) { el.hidden = true; });
+    }
+  }
+
+  // Server only: the course-page enrol box is not in the static HTML (B5); render it here.
+  function initEnrolMounts() {
+    document.querySelectorAll("[data-enrol-mount]").forEach(function (box) {
+      var slug = box.getAttribute("data-enrol-mount");
+      box.innerHTML =
+        '<div class="p1-price-row"><span class="p1-price">CA$189 CAD</span> <span class="p1-price-note">One-time · Full self-paced course · Server-graded exam &amp; verifiable certificate · 14-day refund policy</span></div>' +
+        '<p class="actions"><button type="button" class="btn" data-enrol-course="' + esc(slug) + '">Enrol now — CA$189</button> <a class="btn btn-secondary" href="lesson-1/">Preview Lesson 1 free</a></p>' +
+        '<div data-enrol-status="' + esc(slug) + '" hidden></div>';
+      box.hidden = false;
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", async function () {
+    if (window.LH_BACKEND !== "server") {
+      initStaticNotice();
+      return;
+    }
+    initEnrolMounts();
     var user = await initNav();
     bindEnrolButtons();
     initAccountPage(user);

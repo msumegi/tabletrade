@@ -10,6 +10,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": true,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, CompTIA or Microsoft certification, or a tech-support contract. It is not legal, financial, privacy, or employment advice.",
       "plan": {
         "id": "everyday-computers-smartphones",
@@ -652,6 +653,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": true,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft Office Specialist certification, or tax, payroll, or financial advice.",
       "plan": {
         "id": "excel-basics-canada",
@@ -1344,6 +1346,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": true,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft Office Specialist certification, or legal, tax, or career advice.",
       "plan": {
         "id": "word-basics-canada",
@@ -1986,6 +1989,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": true,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, government certificate, or legal, tax, or career advice.",
       "plan": {
         "id": "job-search-canada",
@@ -2628,6 +2632,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": true,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft Office Specialist certification, or legal, tax, privacy, or employment advice.",
       "plan": {
         "id": "outlook-workplace-email",
@@ -3245,6 +3250,7 @@ window.LEARNHERE = {
       "lessons": 15,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, bookkeeping licence, CPA credential, or tax, accounting, payroll, or audit advice.",
       "plan": {
         "id": "bookkeeping-fundamentals-canada",
@@ -4055,6 +4061,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, bookkeeping licence, software certification, or tax, accounting, payroll, or audit advice.",
       "plan": {
         "id": "invoices-expenses-gst-canada",
@@ -4697,6 +4704,7 @@ window.LEARNHERE = {
       "lessons": 5,
       "featured": false,
       "extra": false,
+      "shortGuide": true,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or guaranteed admission to another program.",
       "plan": null
     },
@@ -4708,6 +4716,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, CLB certificate, LINC completion, or CELPIP, IELTS, or TOEFL preparation, and it is not immigration or citizenship advice.",
       "plan": {
         "id": "everyday-work-english",
@@ -5335,6 +5344,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Translation Bureau or editing credential, or legal, tax, or career advice.",
       "plan": {
         "id": "workplace-writing-grammar-canada",
@@ -5907,6 +5917,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a high-school or CAEC credit, a college diploma, a trade ticket, or tax, payroll, lending, investment, or budgeting advice.",
       "plan": {
         "id": "everyday-math-numeracy",
@@ -6524,6 +6535,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, PMI credential, PMP or CAPM certification, or legal, financial, or procurement advice.",
       "plan": {
         "id": "project-management-basics",
@@ -7166,6 +7178,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or grant-consultant certification. It is not a promise of funding, and it is not legal, tax, or fundraising advice.",
       "plan": {
         "id": "writing-simple-grant-application-canada",
@@ -7813,6 +7826,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or cyber-security certification. It is not legal, tax, banking, or police advice.",
       "plan": {
         "id": "email-online-safety",
@@ -8445,6 +8459,7 @@ window.LEARNHERE = {
       "lessons": 14,
       "featured": false,
       "extra": false,
+      "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, immigration document, or tax, legal, payroll or financial advice.",
       "plan": {
         "id": "sin-cra-getting-paid",
@@ -9077,6 +9092,7 @@ window.LEARNHERE = {
       "lessons": 5,
       "featured": false,
       "extra": true,
+      "shortGuide": true,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or immigration, legal, tax, or financial advice.",
       "plan": null
     }

@@ -8,7 +8,7 @@
     {
       "number": 1,
       "title": "Skills that help you learn",
-      "html": "<p>The Government of Canada’s <strong>Skills for Success</strong> model describes skills that help people in work, learning, and life. The official page says these skills help you get a job, progress at work, change jobs, take part in your community, and <strong>succeed in learning</strong>. They are for everyone — not only students in a full-time school.</p>\n<p>Three of those skills matter a great deal when you learn online:</p>\n<ul>\n<li><strong>Adaptability</strong> — reaching or adjusting your goals when things change, by planning, staying focused, persisting, and overcoming setbacks. Official examples include learning how to use new tools and improving through feedback.</li>\n<li><strong>Digital</strong> — using digital technology to find, manage, apply, create, and share information. Official examples include using common devices and tools, storing files, and practising safe habits online.</li>\n<li><strong>Problem solving</strong> — identifying an issue, gathering information, thinking of options, and learning from the result. The official list includes asking other people for help when you need it.</li>\n</ul>\n<p>In Alberta, the government’s <strong>Community Adult Learning Program (CALP)</strong> funds local organizations that offer part-time, non-formal learning close to where you live. Alberta.ca says those providers may help with literacy, numeracy, English language skills, basic digital skills, and <strong>skills for learning</strong>, in safe and welcoming places.</p>\n<p>This short course is itself practice: you will set a goal, plan a study time, and try digital habits. It does not replace a tutor or a longer program, and the certificate at the end is completion only.</p>\n<p>If a word on a website is new, write it down and ask council staff.</p>",
+      "html": "<p>The Government of Canada’s <strong>Skills for Success</strong> model describes skills that help people in work, learning, and life. The official page says these skills help you get a job, progress at work, change jobs, take part in your community, and <strong>succeed in learning</strong>. They are for everyone — not only students in a full-time school.</p>\n<p>Three of those skills matter a great deal when you learn online:</p>\n<ul>\n<li><strong>Adaptability</strong> — reaching or adjusting your goals when things change, by planning, staying focused, persisting, and overcoming setbacks. Official examples include learning how to use new tools and improving through feedback.</li>\n<li><strong>Digital</strong> — using digital technology to find, manage, apply, create, and share information. Official examples include using common devices and tools, storing files, and practising safe habits online.</li>\n<li><strong>Problem solving</strong> — identifying an issue, gathering information, thinking of options, and learning from the result. The official list includes asking other people for help when you need it.</li>\n</ul>\n<p>In Alberta, the government’s <strong>Community Adult Learning Program (CALP)</strong> funds local organizations that offer part-time, non-formal learning close to where you live. Alberta.ca says those providers may help with literacy, numeracy, English language skills, basic digital skills, and <strong>skills for learning</strong>, in safe and welcoming places.</p>\n<p>This short course is itself practice: you will set a goal, plan a study time, and try digital habits. It does not replace a tutor or a longer program, and this short guide does not issue a certificate.</p>\n<p>If a word on a website is new, write it down and ask council staff.</p>",
       "sources": [
         {
           "label": "Learn about the Skills — Skills for Success",
@@ -21,6 +21,7 @@
       ],
       "quiz": [
         {
+          "id": "l1-q1",
           "prompt": "Skills for Success are official Government of Canada skills that help with:",
           "choices": [
             {
@@ -32,10 +33,11 @@
               "text": "Work, learning, and life"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "e1eab29a12752427197de4bc",
+          "sealed": ""
         },
         {
+          "id": "l1-q2",
           "prompt": "Adaptability includes:",
           "choices": [
             {
@@ -47,10 +49,11 @@
               "text": "Never changing a plan, even when it cannot work"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "8b8720e76fd2e6ed13125ce6",
+          "sealed": ""
         },
         {
+          "id": "l1-q3",
           "prompt": "Alberta’s Community Adult Learning Program may help with:",
           "choices": [
             {
@@ -62,10 +65,11 @@
               "text": "Issuing Canadian passports"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "0400b072871013766a16d992",
+          "sealed": ""
         },
         {
+          "id": "l1-q4",
           "prompt": "This LearnHere course is a college diploma in study skills.",
           "choices": [
             {
@@ -77,8 +81,8 @@
               "text": "False"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "7ca1f74f26d4a56e702cbbe0",
+          "sealed": ""
         }
       ]
     },
@@ -106,6 +110,7 @@
       ],
       "quiz": [
         {
+          "id": "l2-q1",
           "prompt": "Skills for Success says planning includes:",
           "choices": [
             {
@@ -117,10 +122,11 @@
               "text": "Defining tasks and choosing an order that fits your situation"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "f24d6e3d4569789b5f43c298",
+          "sealed": ""
         },
         {
+          "id": "l2-q2",
           "prompt": "Alis suggests writing your plan:",
           "choices": [
             {
@@ -132,10 +138,11 @@
               "text": "Only in a place you will never look"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "d058acc50d56d10ddaf9c538",
+          "sealed": ""
         },
         {
+          "id": "l2-q3",
           "prompt": "Alis says your schedule should be:",
           "choices": [
             {
@@ -147,10 +154,11 @@
               "text": "Flexible enough to change when unexpected events happen"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "9abb40e21589a9f77b43e405",
+          "sealed": ""
         },
         {
+          "id": "l2-q4",
           "prompt": "You must be perfect at every lesson or you should quit.",
           "choices": [
             {
@@ -162,8 +170,8 @@
               "text": "True"
             }
           ],
-          "answer": "A",
-          "explain": "Alis tells adults going back to learning that it helps to let go of the need to be perfect."
+          "answerHash": "4b842fb32441632273ca4d52",
+          "sealed": "986faa056f3901b0f5d45e64759362f539cc7b97336b8385f01d4ba69864b1f38b324e3791d0a87129c3d52d4bf29c15b677a431e5eb02a91da57f60043a77873aecdb26cc7ff41fe54a9dfc6ec17956a3334fa026d6e300ca2d23"
         }
       ]
     },
@@ -187,6 +195,7 @@
       ],
       "quiz": [
         {
+          "id": "l3-q1",
           "prompt": "Alis says shorter, regular study periods are:",
           "choices": [
             {
@@ -198,10 +207,11 @@
               "text": "More effective than long marathon sessions"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "4f08b026b1239597bf5d5609",
+          "sealed": ""
         },
         {
+          "id": "l3-q2",
           "prompt": "On “How to Study Effectively,” alis suggests a short break:",
           "choices": [
             {
@@ -213,10 +223,11 @@
               "text": "Only once a year"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "dab39a29d7a534e55bf5a33f",
+          "sealed": ""
         },
         {
+          "id": "l3-q3",
           "prompt": "If focusing is hard at first, alis suggests:",
           "choices": [
             {
@@ -228,10 +239,11 @@
               "text": "Studying only when you are exhausted"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "fe5a151396c35cdf9e8e42e3",
+          "sealed": ""
         },
         {
+          "id": "l3-q4",
           "prompt": "Breaking a large task into smaller pieces can make it easier to start.",
           "choices": [
             {
@@ -243,8 +255,8 @@
               "text": "True"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "fb4d12444c31dde1aadd925e",
+          "sealed": ""
         }
       ]
     },
@@ -260,6 +272,7 @@
       ],
       "quiz": [
         {
+          "id": "l4-q1",
           "prompt": "Skills for Success digital skill includes:",
           "choices": [
             {
@@ -271,10 +284,11 @@
               "text": "Never touching a computer"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "428fe9844c3318188b7ea284",
+          "sealed": ""
         },
         {
+          "id": "l4-q2",
           "prompt": "A safe habit listed in Skills for Success is:",
           "choices": [
             {
@@ -286,10 +300,11 @@
               "text": "Protecting personal information and being careful with risky messages"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "9f6bb67c7acb3de43e6d0189",
+          "sealed": ""
         },
         {
+          "id": "l4-q3",
           "prompt": "You should type your real course password into this quiz.",
           "choices": [
             {
@@ -301,10 +316,11 @@
               "text": "False"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "741ec47d383ee887638f7448",
+          "sealed": ""
         },
         {
+          "id": "l4-q4",
           "prompt": "If a page will not open, a useful next step is:",
           "choices": [
             {
@@ -316,8 +332,8 @@
               "text": "Throw the computer away immediately"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "c8925f344e8385cca06d95cd",
+          "sealed": ""
         }
       ]
     },
@@ -345,6 +361,7 @@
       ],
       "quiz": [
         {
+          "id": "l5-q1",
           "prompt": "Skills for Success problem solving includes:",
           "choices": [
             {
@@ -356,10 +373,11 @@
               "text": "Seeking help from others if needed"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "a6716435c316a9f57d533628",
+          "sealed": ""
         },
         {
+          "id": "l5-q2",
           "prompt": "The Alberta Supports number listed on alis is:",
           "choices": [
             {
@@ -371,10 +389,11 @@
               "text": "411 only"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "301e99706824564a60afba68",
+          "sealed": ""
         },
         {
+          "id": "l5-q3",
           "prompt": "Community adult learning in Alberta is meant to be:",
           "choices": [
             {
@@ -386,10 +405,11 @@
               "text": "A replacement for a Canadian passport office"
             }
           ],
-          "answer": "A",
-          "explain": ""
+          "answerHash": "da7fea1dc2929e500aab45a2",
+          "sealed": ""
         },
         {
+          "id": "l5-q4",
           "prompt": "Completing this course guarantees you a job or a college seat.",
           "choices": [
             {
@@ -401,16 +421,16 @@
               "text": "False"
             }
           ],
-          "answer": "B",
-          "explain": ""
+          "answerHash": "7a3c7d856bc13495a1cb8834",
+          "sealed": ""
         }
       ]
     }
   ],
   "finalQuiz": {
-    "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support.",
     "questions": [
       {
+        "id": "final-q1",
         "prompt": "Skills for Success are meant to help with work, learning, and life.",
         "choices": [
           {
@@ -422,10 +442,11 @@
             "text": "False"
           }
         ],
-        "answer": "T",
-        "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support."
+        "answerHash": "eb93f4c91daed80af44995dd",
+        "sealed": "02a48480ffc929d464684296392b21a2615b2b2974136d71e067bb23e3469a31feed6e5325bc68023928dd1e7f41a3e51958a4a7d75ebc96191b3f9699a77e8821402d22866b4894c606f7d1521154fc25525db9061e9959b08d9b28cd7cbb13b37582c0648cea47d1b1b1725dcd8989c050ace3a07f59bf193c27fb1aaf8e7d888d0ff310891855fdbb07af5e34dc127299e26dc3200161e112fb726631e29582c2997a9d10ef47079884dc7c0f10051994adf72248216b24320b67c1d9"
       },
       {
+        "id": "final-q2",
         "prompt": "Adaptability includes planning, staying focused, and persisting through setbacks.",
         "choices": [
           {
@@ -437,10 +458,11 @@
             "text": "True"
           }
         ],
-        "answer": "T",
-        "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support."
+        "answerHash": "afbbb4f2858520b009da3a28",
+        "sealed": "f20076e52fd5531a49f8af758050c94fbe75871e2459ef4999b2640662d2df681886e1b7c01970ae4d4d2d7ec15092a1aa872af9ff8d8316454dde8621f788f43f44c350bc8468d36bda3d0df096e375758162844fd0f225a4f1a271f134460b75867dd806586cc6265bbe60031424cdce569a0755db62e52da0d6abf4"
       },
       {
+        "id": "final-q3",
         "prompt": "Alis says one long marathon study session is better than shorter, regular periods.",
         "choices": [
           {
@@ -452,10 +474,11 @@
             "text": "True"
           }
         ],
-        "answer": "A",
-        "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support."
+        "answerHash": "eec369528ca4940a578ab67c",
+        "sealed": "1c7f296c8f2ab2eee58bdfad52c544e86c9cae760106d84f1bbdc329e21a3c1df629e76bc00e1f329610c1603bbe1d577cf406be3bb0f22e27c18e7e81dd81f268c0aec27aa22013035e4f7320ccc5c775fe903795dac58d8180ddd843da18229846e120195e7d54a10b817e7efb34926a9875974d9e1054cb655fe4b285414ce7db9b05"
       },
       {
+        "id": "final-q4",
         "prompt": "A calendar and a simple to-do list are official alis planning tools.",
         "choices": [
           {
@@ -467,10 +490,11 @@
             "text": "False"
           }
         ],
-        "answer": "T",
-        "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support."
+        "answerHash": "e1e8dd5135d56155683b6ece",
+        "sealed": "d394f80c9f0f393fbf0747ce37fd26512a787712bf364213a3008ec437ced55b7f8cbaa885d39cba796a7d1345753861e299d1713f033a06073612788c4b9e987814c16cb7e03b6b5f38910e1a6b8ce05b30906f13fc7629fabff1af54392935682fb34537f3e4fe8bbb19752efcc1ab07b03c8eae20f97f46e2dea4fa1eb18888e42bd82bb87910fa"
       },
       {
+        "id": "final-q5",
         "prompt": "Safe digital practice includes protecting passwords and personal information.",
         "choices": [
           {
@@ -482,10 +506,11 @@
             "text": "True"
           }
         ],
-        "answer": "T",
-        "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support."
+        "answerHash": "6e73b068de30356015d9cbff",
+        "sealed": "f6dfc32c690b68604b8a6b46704edcb0f9db611e9ed0cfb353d90e72338fb0d1fb2660cf6a3663d4bdb705132a6e4e531eab104ed228546bdc02e25619102974f969afddf39aa5f4078ce043282dee37b60ce652fca0f796a16dfa03bcc37c7a22a5df5da1f4c93e116951e0594d988bdd83eec966d7ca4201fe011c683353baf9edac24c9b2ff71b9cda1c384f3aec6cf45868d319809ce8f36554e34"
       },
       {
+        "id": "final-q6",
         "prompt": "Asking for help when you are stuck is part of official problem-solving skill.",
         "choices": [
           {
@@ -497,10 +522,11 @@
             "text": "True"
           }
         ],
-        "answer": "T",
-        "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support."
+        "answerHash": "fde334461929ce00b8370dc4",
+        "sealed": "3e18e4a8792f8ccdb451ddf6d295e45472fe3d873c3ee8b05c1f73c7ba2f3a1ced2dabc7e2132a4ac149a0afaee539c742e64a8806f1c479d797282289b966f669ae107dab1e3fef55f8eb39cc3fe3f54eb11778e53de1d6d71a8945301aa5d9"
       },
       {
+        "id": "final-q7",
         "prompt": "This course is an accredited study-skills diploma.",
         "choices": [
           {
@@ -512,8 +538,8 @@
             "text": "False"
           }
         ],
-        "answer": "B",
-        "explain": "Use Lessons 1–5. Set a realistic goal, study in short regular periods, use safe digital habits, and ask your council or the official Alberta contacts if you need more learning support."
+        "answerHash": "a0d7bcbe7f28237ef10200c0",
+        "sealed": "38f77eaa1df8a97eb80df9eb5775c0c6940a24490923df43362c0082981a9cde6cfde769fcd9f3b053c2ee4aed60a755680dc58cef5f76d93dd1c1de92982b043e8fe51f7dac233ada89f603ec5bfec4a994b35302f093ea79d64d8079b76ca122e42167ea828f2f8404107ccaa4de7ae60fae4514ce20e518c25fbcb948"
       }
     ]
   },
