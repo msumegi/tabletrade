@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="Slicers, PivotCharts and refresh">
+  <title>Lesson 10 — Slicers, PivotCharts and refresh · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-10/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 10 — Slicers, PivotCharts and refresh · LearnHere">
+  <meta property="og:description" content="Slicers, PivotCharts and refresh">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-10/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="stylesheet" href="../../../assets/phase1.css">
+  <script src="../../../assets/backend-config.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-level-2-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel Level 2</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Level 2 (Canada)</a><span class="crumb-here">Lesson 10</span></p>
+<p class="step-label">Lesson 10 of 14 · about 62 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="10" aria-label="Lesson 10 of 14"><span style="width:71%"></span></div>
+<h1>Slicers, PivotCharts and refresh</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 10</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-why-slicers">Previous section</a> <a class="btn" data-section-next href="#section-slicers">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-why-slicers" data-section-link="1">Make a summary people can use</a> <span class="meta">2 min</span></li><li><a href="#section-slicers" data-section-link="2">Add a slicer</a> <span class="meta">2 min</span></li><li><a href="#section-slicer-vs-filter" data-section-link="3">Slicers or filters?</a> <span class="meta">2 min</span></li><li><a href="#section-pivotcharts" data-section-link="4">Add a PivotChart</a> <span class="meta">2 min</span></li><li><a href="#section-refresh" data-section-link="5">Refresh when the data changes</a> <span class="meta">2 min</span></li><li><a href="#section-dashboard" data-section-link="6">Put it on one sheet</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="8">Worked example 1. A monthly dashboard for a board</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="9">Worked example 2. New week, new data</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-why-slicers">
+  <h2>Make a summary people can use</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>A PivotTable answers your questions. With a few extras, it can answer other people's questions too. A manager who does not know PivotTables can still click a button marked "Quillbrook" and see Quillbrook's numbers.</p><p>This lesson adds three things:</p><ul><li><strong>Slicers</strong>, which are buttons that filter a PivotTable.</li><li><strong>PivotCharts</strong>, which are charts that follow the PivotTable.</li><li><strong>Refresh</strong>, so the summary picks up new data.</li></ul><p>Together they turn a PivotTable into a simple dashboard: one sheet with a summary, a chart and a few buttons. It is not fancy, but it lets the people who need the numbers find them without asking you every time.</p></div>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="why-slicers" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-slicers" data-read-section="why-slicers" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:why-slicers">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-slicers">
+  <h2>Add a slicer</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>Click inside the PivotTable.</li><li>Click <strong>PivotTable Analyze &gt; Insert Slicer</strong>.</li><li>Tick the field you want buttons for, such as <strong>Town</strong>, and click <strong>OK</strong>.</li></ol><p>A box of buttons appears, one for each town. Click <strong>Quillbrook</strong>, and the PivotTable shows only Quillbrook. Hold <kbd>Ctrl</kbd> and click to pick more than one town. Click the <strong>Clear Filter</strong> button, the small funnel with a red X at the top right of the slicer, to show all towns again.</p><p>You can add more than one slicer, such as Town and Item. They work together: Quillbrook and Coffee shows only Quillbrook coffee sales.</p><p>Slicers also work on ordinary Excel tables. Click in the table and use <strong>Table Design &gt; Insert Slicer</strong>.</p><p>Drag a slicer by its edge to move it. Use the <strong>Slicer</strong> tab to change its colours, or set <strong>Columns</strong> to 3 so the buttons sit in a row instead of a long list.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l10-slicer">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: Click a button in the slicer to filter. Ctrl+click picks more than one. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l10-slicer.svg" alt="Drawing of a Town slicer beside a PivotTable. Quillbrook is picked in the slicer, so the PivotTable shows only Quillbrook, with a Grand Total of 110. Columns on the Slicer tab is marked." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Click a button in the slicer to filter. Ctrl+click picks more than one.</p><ol class="callouts"><li><span>Click Quillbrook in the slicer.</span></li><li><span>The PivotTable now shows only Quillbrook: 110.</span></li><li><span>Slicer &gt; Columns sets how many buttons sit side by side.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l10-slicer.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-why-slicers">Previous section</a>
+    <button type="button" class="btn" data-read-section="slicers" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-slicer-vs-filter" data-read-section="slicers" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:slicers">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-slicer-vs-filter">
+  <h2>Slicers or filters?</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>PivotTables also have filter arrows and a Filters box. They do the same job as slicers, but slicers have two big advantages:</p><ul><li>You can see what is filtered. The picked buttons are coloured, so nobody forgets a filter is on.</li><li>One slicer can control more than one PivotTable. Right-click the slicer, click <strong>Report Connections</strong>, and tick each PivotTable that should follow it. This only works for PivotTables made from the same data.</li></ul><p>The downside is space. Each slicer takes up room on the sheet. For a field you filter once and leave, a filter arrow is fine. For a field people will click every day, use a slicer.</p></div>
+<form class="block block-instant" data-block="check" data-check="l10-check-slicer" id="l10-check-slicer">
+  <fieldset class="q"><legend>A manager filtered the summary to Willowbend last week and forgot. Today she copied the totals into a board report. What would have helped most to prevent this?</legend><label class="option"><input type="radio" name="l10-check-slicer" value="A"> <span>A second copy of the PivotTable on its own sheet</span></label><label class="option"><input type="radio" name="l10-check-slicer" value="B"> <span>A filter arrow on the Town field in the Rows area</span></label><label class="option"><input type="radio" name="l10-check-slicer" value="C"> <span>A slicer, which shows in colour which towns are picked</span></label><label class="option"><input type="radio" name="l10-check-slicer" value="D"> <span>A Grand Total row at the bottom of the PivotTable</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"022e4f017ace0dcacd18eff2","sealed":"ebb121367f2a259b030d3ed59e52a566d1c213dc0175c272f5e3fc1372a6114fe2ac33c90ae5c9ad480c336ef99a5697bfdededb898859692ec2e8932137a31fe5c7d5512573080dd7d72932b0d180189b085bbdfc426eeedf25e8c68b35418579b72551348598048eb92e6b9f679063479c0861202c3fea73d4180f02713ce9920bb008","course":"excel-level-2-canada","qid":"l10-check-slicer"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-slicers">Previous section</a>
+    <button type="button" class="btn" data-read-section="slicer-vs-filter" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-pivotcharts" data-read-section="slicer-vs-filter" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:slicer-vs-filter">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-pivotcharts">
+  <h2>Add a PivotChart</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>Click inside the PivotTable.</li><li>Click <strong>PivotTable Analyze &gt; PivotChart</strong>.</li><li>Pick a chart type, such as <strong>Clustered Column</strong>, and click <strong>OK</strong>.</li></ol><p><strong>On the web:</strong> Excel for the web has no PivotChart button. Click a cell in the PivotTable, open the <strong>Insert Chart</strong> menu on the Insert tab, and pick a chart. The chart follows the PivotTable. This was checked on Microsoft Support in December 2026.</p><p>The chart shows the same numbers as the PivotTable. When you change the PivotTable, or click a slicer, the chart changes too.</p><p>Pick the chart to fit the question:</p><ul><li><strong>Column or bar:</strong> compare towns or items.</li><li><strong>Line:</strong> show a change over months.</li><li><strong>Pie:</strong> only for parts of one whole, and only with a few slices.</li></ul><p>Give the chart a title that says the point, such as "Mapleford had the most sales, January to March 2027", not just "Sales". Click the chart, then the title, and type.</p><p>The chart has grey field buttons on it. To hide them for a cleaner look, click <strong>PivotChart Analyze &gt; Field Buttons &gt; Hide All</strong>.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-slicer-vs-filter">Previous section</a>
+    <button type="button" class="btn" data-read-section="pivotcharts" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-refresh" data-read-section="pivotcharts" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:pivotcharts">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-refresh">
+  <h2>Refresh when the data changes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>A PivotTable does not update by itself. When you add or change data, the PivotTable keeps showing the old numbers until you refresh it.</p><ul><li>To refresh one PivotTable, right-click it and click <strong>Refresh</strong>.</li><li>To refresh every PivotTable in the workbook, press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F5</kbd> or click <strong>Data &gt; Refresh All</strong>.</li><li><kbd>Alt</kbd>+<kbd>F5</kbd> refreshes the PivotTable you are in.</li></ul><p>If your data is an Excel table, new rows at the bottom are picked up on refresh. If your data is a plain range, new rows below the range are left out. Then you have to click <strong>PivotTable Analyze &gt; Change Data Source</strong> and pick the bigger range. This is one more reason to start from a table.</p><p>You can also make the workbook refresh when it opens. Right-click the PivotTable, click <strong>PivotTable Options</strong>, go to the <strong>Data</strong> tab and tick <strong>Refresh data when opening the file</strong>.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l10-refresh">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: A PivotTable does not update by itself. Refresh it after the data changes. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l10-refresh.svg" alt="Drawing of Data &gt; Refresh All marked on the ribbon. After a new $40 Willowbend row was added and the PivotTable refreshed, Willowbend shows 190 and the Grand Total shows 485. A note lists Ctrl+Alt+F5 and Alt+F5." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">A PivotTable does not update by itself. Refresh it after the data changes.</p><ol class="callouts"><li><span>Data &gt; Refresh All, or Ctrl+Alt+F5.</span></li><li><span>The totals now include the new row.</span></li><li><span>Or tick Refresh data when opening the file in PivotTable Options.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l10-refresh.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-pivotcharts">Previous section</a>
+    <button type="button" class="btn" data-read-section="refresh" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-dashboard" data-read-section="refresh" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:refresh">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-dashboard">
+  <h2>Put it on one sheet</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>A simple dashboard sheet might have:</p><ul><li>A heading with the date range, such as "Sales, January to March 2027".</li><li>One or two small PivotTables.</li><li>A PivotChart next to them.</li><li>Slicers for Town and Item along the top.</li><li>A note that says when the data was last refreshed.</li></ul><p>Keep the raw data on its own sheet. Turn off gridlines on the dashboard sheet with <strong>View &gt; Gridlines</strong> for a cleaner look. Test it like a user: click each slicer, clear it, and check that the totals add up to the raw data. Then ask one person who will use it to try it while you watch.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-refresh">Previous section</a>
+    <button type="button" class="btn" data-read-section="dashboard" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="dashboard" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:dashboard">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>New rows do not show.</strong> Refresh. If they still do not show, the data is a plain range. Change the data source, or use a table.</li><li><strong>A slicer does not move the second PivotTable.</strong> Connect it with Report Connections.</li><li><strong>The chart is crowded.</strong> Show fewer items, or use a bar chart for long names.</li><li><strong>Totals in a report are too low.</strong> A slicer was left on. Clear it before you copy.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-dashboard">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. A monthly dashboard for a board</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. A monthly dashboard for a board</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>The Willowbend rec board wants to see program sign-ups by month and by program at each meeting.</p></div>
+      <p class="block-label">Steps</p><ol><li>Build a PivotTable with Month in Rows and Sign-ups in Values.</li><li>Add a line PivotChart and a slicer for Program.</li><li>Put them on a sheet called Dashboard and turn off gridlines.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">At the meeting, the chair clicks Swimming and sees swimming sign-ups by month, with the chart following.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. New week, new data</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. New week, new data</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Quillbrook shop adds each week's sales to a table and has three PivotTables.</p></div>
+      <p class="block-label">Steps</p><ol><li>Paste the new week's rows under the table.</li><li>Press Ctrl+Alt+F5.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">All three PivotTables and their charts update at once.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="10">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="10">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>You added 20 rows to the data, but the PivotTable did not change. What two things should you check?</li><li>Why title a chart with its point rather than just "Sales"?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>Refresh it first. If the rows still do not show, check whether the data is a table or a fixed range, and change the data source if needed.</li><li>The reader sees the answer right away instead of working it out.</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l10-cheat"><h2>Slicers, PivotCharts and refresh</h2><ul><li>PivotTable Analyze &gt; Insert Slicer. Ctrl+click for more than one. Funnel with X clears.</li><li>Report Connections: one slicer, many PivotTables from the same data.</li><li>PivotTable Analyze &gt; PivotChart. Hide field buttons for a clean look.</li><li>Right-click &gt; Refresh. Alt+F5 this one. Ctrl+Alt+F5 all.</li><li>Start from a table so new rows are picked up.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="10">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:10:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in the program. Windows, Mac, and the program for the web can look a little different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-level-2-canada/lesson-10-practice.xlsx" download="lesson-10-practice.xlsx">Practice file: lesson-10-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 11 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-10-answers.xlsx" download="lesson-10-answers.xlsx">Answer file: lesson-10-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 11 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l10-tryit" id="l10-tryit">
+  <h2>Try it: Slicers on the sales summary</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Summary has a PivotTable of sales by town, made from the Sales table.</p><ol><li>Insert a slicer for Town and click Quillbrook.</li><li>Insert a slicer for Item and click Coffee as well.</li><li>Clear both slicers, then add a new row to the Sales table: March 30, 2027, Willowbend, Muffins, 40. Refresh.</li></ol><p>Type the answers you see at each step. You need the open file; the answers are not in these steps.</p></div>
+  <form class="tryit-form" data-tryit="l10-tryit" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l10-tryit-1">Grand Total with Quillbrook picked</label>
+    <input id="f-l10-tryit-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l10-tryit-1" data-hash="652c9405856ace3897fd0cbf" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l10-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l10-tryit-2">Grand Total with Quillbrook and Coffee</label>
+    <input id="f-l10-tryit-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l10-tryit-2" data-hash="56aed0e75b1ee59abf699f65" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l10-tryit-2" role="status"></span></p><p class="tryit-field"><label for="f-l10-tryit-3">Grand Total after the new row and refresh</label>
+    <input id="f-l10-tryit-3" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l10-tryit-3" data-hash="48b1c729e9adfb3972087979" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l10-tryit-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l10-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l10-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l10-more" id="l10-more">
+  <h2>Practice more: Build a PivotChart</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. It has the Sales table and a PivotTable of sales by month.</p><ol><li>Add a Clustered Column PivotChart. On the web, use Insert Chart on the Insert tab.</li><li>Add a slicer for Town, click Willowbend, and read the March total.</li><li>With Willowbend still picked, give the chart a title that says which month was highest.</li></ol><p>Type the answers you see.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-level-2-canada/lesson-10-more-practice.xlsx" download="lesson-10-more-practice.xlsx">Practice file: lesson-10-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 11 KB</span></li><li data-extra-solved="l10-more" hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-10-more-answers.xlsx" download="lesson-10-more-answers.xlsx">Answer file: lesson-10-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 11 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l10-more" data-extra="1" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l10-more-1">Willowbend total for March</label>
+    <input id="f-l10-more-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l10-more-1" data-hash="cbb2d5f441c6c554df040438" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l10-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l10-more-2">Highest month with Willowbend picked</label>
+    <input id="f-l10-more-2" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l10-more-2" data-hash="52839e645b78275981d1a0ba,a187255a8f79a34a5f97984e" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l10-more-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-extra-tried="l10-more">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l10-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-us/office/create-a-pivotchart-c1b1e057-6990-4c38-b52b-8255538e7b1c" target="_blank" rel="noopener noreferrer">Microsoft Support, Create a PivotChart <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/use-slicers-to-filter-data-249f966b-a9d5-4b0f-b31a-12651785d29d" target="_blank" rel="noopener noreferrer">Microsoft Support, Use slicers to filter data <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/overview-of-pivottables-and-pivotcharts-527c8fa3-02c0-445a-a2db-7794676bce96" target="_blank" rel="noopener noreferrer">Microsoft Support, Overview of PivotTables and PivotCharts <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../terms/">Terms</a> · <a href="../../../refunds/">Refunds</a> · <a href="../../../privacy/">Privacy</a><span data-backend-only> · <a href="../../../verify/">Verify certificate</a></span> · <a href="../../../walkthrough/">For councils</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/phase1-app.js"></script>
+</body>
+</html>

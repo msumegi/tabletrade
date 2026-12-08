@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="Work with dates and workdays">
+  <title>Lesson 3 — Work with dates and workdays · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-3/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 3 — Work with dates and workdays · LearnHere">
+  <meta property="og:description" content="Work with dates and workdays">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-3/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="stylesheet" href="../../../assets/phase1.css">
+  <script src="../../../assets/backend-config.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-level-2-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel Level 2</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Level 2 (Canada)</a><span class="crumb-here">Lesson 3</span></p>
+<p class="step-label">Lesson 3 of 14 · about 62 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="3" aria-label="Lesson 3 of 14"><span style="width:21%"></span></div>
+<h1>Work with dates and workdays</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 10</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-dates-are-numbers">Previous section</a> <a class="btn" data-section-next href="#section-date-maths">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-dates-are-numbers" data-section-link="1">Dates are numbers</a> <span class="meta">2 min</span></li><li><a href="#section-date-maths" data-section-link="2">Days between and days ahead</a> <span class="meta">2 min</span></li><li><a href="#section-edate" data-section-link="3">Months ahead with EDATE</a> <span class="meta">2 min</span></li><li><a href="#section-networkdays" data-section-link="4">Count workdays with NETWORKDAYS</a> <span class="meta">2 min</span></li><li><a href="#section-day-names" data-section-link="5">Day names and parts of a date</a> <span class="meta">2 min</span></li><li><a href="#section-times" data-section-link="6">A quick word on times</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="8">Worked example 1. When does a membership renew?</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="9">Worked example 2. Workdays for a hall project</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-dates-are-numbers">
+  <h2>Dates are numbers</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Excel stores every date as a number. Day 1 is January 1, 1900, and each day after adds 1. January 4, 2027 is stored as 46391. The cell shows a date because of its number format.</p><p>This is why date maths works. Subtract one date from another and you get the number of days between them. Add 30 to a date and you get the date 30 days later.</p><p>If you ever see a number like 46391 where a date should be, the cell lost its date format. Select it and pick <strong>Short Date</strong> or <strong>Long Date</strong> from the number format box on the <strong>Home</strong> tab.</p><p>If a "date" sits on the left of the cell and will not sort properly, it is probably text. Lesson 1 showed how to convert text to numbers, and the same steps work for dates. Check the format of dates in exports. Some systems use month first and some use day first, so 03/04/2027 could be March 4 or April 3.</p></div>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="dates-are-numbers" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-date-maths" data-read-section="dates-are-numbers" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:dates-are-numbers">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-date-maths">
+  <h2>Days between and days ahead</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>To count the days between two dates, subtract: =C5-B5. If B5 is January 4, 2027 and C5 is March 15, 2027, the answer is 70. If the answer shows as a date, change the cell format to <strong>General</strong> or <strong>Number</strong>.</p><p>To find a date some days ahead, add: =B5+30.</p><p>Two functions help with today's date:</p><ul><li><strong>TODAY()</strong> gives today's date. It updates each time the workbook opens or recalculates.</li><li><strong>NOW()</strong> gives today's date and the time.</li></ul><p>Use TODAY for things like "days until the event" or "days overdue": =C5-TODAY(). Because TODAY changes, the answer changes every day. That is what you want for a reminder, but not for a record. For a fixed date, type it, or press <kbd>Ctrl</kbd>+<kbd>;</kbd> to enter today's date as a fixed value.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-dates-are-numbers">Previous section</a>
+    <button type="button" class="btn" data-read-section="date-maths" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-edate" data-read-section="date-maths" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:date-maths">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-edate">
+  <h2>Months ahead with EDATE</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Months have different lengths, so adding 30 days is not the same as adding a month. <strong>EDATE</strong> adds whole months.</p><p>=EDATE(B5, 3) gives the date 3 months after B5. If B5 is January 4, 2027, the result is April 4, 2027.</p><p>Use a negative number to go back: =EDATE(B5, -1) is one month earlier.</p><p>EDATE is useful for renewal dates, probation periods, warranty end dates and payment schedules. For example, a 90-day warranty is about 3 months, but if the policy says "3 months", EDATE gives the exact date.</p><p>The result may show as a number. Format the cell as a date.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l3-edate">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: EDATE moves a date by whole months. A negative number goes back. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l3-edate.svg" alt="Drawing of EDATE in Excel. B5 holds January 4, 2027. C5 is selected, the formula bar shows =EDATE(B5, 3), and C5 shows April 4, 2027. D5 shows December 4, 2026 for one month earlier." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">EDATE moves a date by whole months. A negative number goes back.</p><ol class="callouts"><li><span>Date functions live under Formulas &gt; Date &amp; Time.</span></li><li><span>=EDATE(B5, 3) adds 3 months to the date in B5.</span></li><li><span>The result. If it shows a number, format the cell as a date.</span></li><li><span>=EDATE(B5, -1) gives one month earlier.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l3-edate.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-date-maths">Previous section</a>
+    <button type="button" class="btn" data-read-section="edate" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-networkdays" data-read-section="edate" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:edate">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-networkdays">
+  <h2>Count workdays with NETWORKDAYS</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Many jobs count only workdays, Monday to Friday. <strong>NETWORKDAYS</strong> counts them between two dates, including both ends.</p><p>=NETWORKDAYS(B5, C5)</p><p>From Monday, January 4, 2027 to Friday, January 29, 2027, that is 20 workdays.</p><p>You can also leave out holidays. Put the holiday dates in a list, then add that range as the third part:</p><p>=NETWORKDAYS(B5, C5, H5:H10)</p><p>For Alberta, Family Day is the third Monday in February. In 2027, that is February 15. From February 1 to February 26, 2027, NETWORKDAYS gives 20 days without the holiday list, and 19 with Family Day in the list. Holiday dates change each year, so check the official list for your province and your workplace. The Alberta general holidays page listed Family Day 2027 as February 15 when this was checked in December 2026. Some workplaces also close on days that are not general holidays, such as Boxing Day or the August long weekend, so add those to the list too if your workplace closes.</p><p><strong>WORKDAY</strong> goes the other way. =WORKDAY(B5, 10) gives the date 10 workdays after B5, skipping weekends.</p></div>
+<form class="block block-instant" data-block="check" data-check="l3-check-networkdays" id="l3-check-networkdays">
+  <fieldset class="q"><legend>You want the number of workdays between B5 and C5, leaving out the holidays listed in H5:H10. Which formula fits?</legend><label class="option"><input type="radio" name="l3-check-networkdays" value="A"> <span>=WORKDAY(B5, C5, H5:H10), with the same three parts</span></label><label class="option"><input type="radio" name="l3-check-networkdays" value="B"> <span>=C5-B5-H5:H10, which subtracts the holiday list</span></label><label class="option"><input type="radio" name="l3-check-networkdays" value="C"> <span>=NETWORKDAYS(B5, C5) with H5:H10 typed in a note</span></label><label class="option"><input type="radio" name="l3-check-networkdays" value="D"> <span>=NETWORKDAYS(B5, C5, H5:H10)</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"938d97813a838b41d1a3b279","sealed":"308ed55e1b80be0a49bbc96e26a717d9ae87b3d93c5505fe80f5b5b24c8123e5cadc06f4718c600195adfd71d30a9d9db38ed219d84e0ead86436c74d43191e4a17e00288d707f536c5a262de0597d793b30b1087c368e5a8f0bf7e3bb5be4ee8b96ee17a94e5510c8f085a7b0d71f384cf179946adfb5a93ffaef4b97a3a36d14887533e9bbb0fcf12c6f4aa7","course":"excel-level-2-canada","qid":"l3-check-networkdays"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-edate">Previous section</a>
+    <button type="button" class="btn" data-read-section="networkdays" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-day-names" data-read-section="networkdays" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:networkdays">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-day-names">
+  <h2>Day names and parts of a date</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Sometimes you need the day of the week or just the month.</p><ul><li>=TEXT(B5, "dddd") gives the full day name, such as "Monday". "ddd" gives "Mon".</li><li>=TEXT(B5, "mmmm") gives the month name, such as "January".</li><li>=YEAR(B5), =MONTH(B5) and =DAY(B5) give the parts as numbers.</li><li>=DATE(2027, 1, 29) builds a date from a year, a month and a day.</li></ul><p>TEXT gives text, not a number, so you cannot do maths on its result. Use MONTH if you need to sort or count by month as a number.</p><p>You can also show the day name without a formula. Select the date, press <kbd>Ctrl</kbd>+<kbd>1</kbd>, pick <strong>Custom</strong> and type dddd, mmmm d, yyyy. The cell still holds the date but shows "Monday, January 4, 2027".</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l3-formats">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: A custom format changes how the date looks. The cell still holds the same date. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l3-formats.svg" alt="Drawing of the Format Cells box. Category is Custom and Type is dddd, mmmm d, yyyy. The sample shows Monday, January 4, 2027. The formula bar still shows the plain date 2027-01-04." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">A custom format changes how the date looks. The cell still holds the same date.</p><ol class="callouts"><li><span>The formula bar shows the real date.</span></li><li><span>Press Ctrl+1 and pick Custom.</span></li><li><span>Type dddd, mmmm d, yyyy.</span></li><li><span>The cell now shows the day name and the long date.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l3-formats.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-networkdays">Previous section</a>
+    <button type="button" class="btn" data-read-section="day-names" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-times" data-read-section="day-names" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:day-names">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-times">
+  <h2>A quick word on times</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Excel stores times as parts of a day. Noon is 0.5. Six hours is 0.25.</p><p>To work out hours worked, subtract the start time from the end time: =C5-B5. Format the result as time, h:mm. If a shift goes past midnight, use =MOD(C5-B5, 1) so the answer is not negative.</p><p>To turn a time into hours as a number, multiply by 24: =(C5-B5)*24. A shift from 8:30 to 4:45 gives 8.25 hours. That number can then be multiplied by an hourly wage.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-day-names">Previous section</a>
+    <button type="button" class="btn" data-read-section="times" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="times" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:times">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>A date shows as a big number.</strong> Change the format to a date.</li><li><strong>Days between shows as a date.</strong> Change the format to General.</li><li><strong>Month and day are swapped.</strong> The export used a different date order. Fix the source or rebuild the date with DATE.</li><li><strong>The answer changes every day.</strong> You used TODAY. Type the date, or use <kbd>Ctrl</kbd>+<kbd>;</kbd>, for a fixed record.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-times">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. When does a membership renew?</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. When does a membership renew?</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>Quillbrook Rec Centre memberships last 12 months from the start date.</p></div>
+      <p class="block-label">Steps</p><ol><li>In D5, type =EDATE(C5, 12) and fill down.</li><li>Format column D as Long Date.</li><li>In E5, type =D5-TODAY() to show the days left.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">Column D shows each renewal date. Column E shows how many days are left today, and updates each day.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. Workdays for a hall project</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Workdays for a hall project</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Willowbend hall repair must finish in 15 workdays from Monday, February 8, 2027, skipping Family Day.</p></div>
+      <p class="block-label">Steps</p><ol><li>Put February 15, 2027 in H5 as the holiday.</li><li>In C5, type =WORKDAY(B5, 15, H5:H5).</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The finish date is March 2, 2027. Without the holiday, it would be one workday earlier.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="3">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="3">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>Why does =EDATE(B5, 1) give a better "one month later" than =B5+30?</li><li>A formula with TODAY() gave 14 yesterday and 13 today. Is that a mistake?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>Months have 28 to 31 days. EDATE moves to the same day in the next month, whatever its length.</li><li>No. TODAY updates every day, so a "days left" count goes down by one each day.</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l3-cheat"><h2>Work with dates and workdays</h2><ul><li>Dates are numbers. =C5-B5 gives days between. =B5+30 gives 30 days later.</li><li>=TODAY() updates daily. Ctrl+; types today's date as a fixed value.</li><li>=EDATE(B5, 3) adds 3 months. =NETWORKDAYS(B5, C5, H5:H10) counts workdays without holidays. =WORKDAY(B5, 10) gives a date.</li><li>=TEXT(B5, &quot;dddd&quot;) gives the day name. YEAR, MONTH, DAY, DATE.</li><li>Hours worked: =(C5-B5)*24.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="3">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:3:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in the program. Windows, Mac, and the program for the web can look a little different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-level-2-canada/lesson-03-practice.xlsx" download="lesson-03-practice.xlsx">Practice file: lesson-03-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 6.5 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-03-answers.xlsx" download="lesson-03-answers.xlsx">Answer file: lesson-03-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 6.7 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l3-tryit" id="l3-tryit">
+  <h2>Try it: Booking dates</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Bookings has a start date in B5 and an end date in C5.</p><ol><li>In D5, work out the days between the two dates.</li><li>In E5, use EDATE to find the date 3 months after the start.</li><li>In F5, use NETWORKDAYS to count the workdays from the start date to the date in H5.</li><li>In G5, use TEXT to show the day name of the start date.</li></ol><p>Type the answers you see after you build the formulas. You need the open file; the answers are not in these steps.</p></div>
+  <form class="tryit-form" data-tryit="l3-tryit" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l3-tryit-1">Days between</label>
+    <input id="f-l3-tryit-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l3-tryit-1" data-hash="d0742bdc942c9774ac3bb414" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l3-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l3-tryit-2">Date 3 months after the start</label>
+    <input id="f-l3-tryit-2" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l3-tryit-2" data-hash="480f87151684e353d42c1f51,ca7f1f84c626608f68137ca0,02eaa268787ce2d44da2d302,2e732a8b7ad9eae8a05ec70e,d48d2b0640319fd18c192d55,92c85f45e926bd1eb8a04dc0" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l3-tryit-2" role="status"></span></p><p class="tryit-field"><label for="f-l3-tryit-3">Workdays to the date in H5</label>
+    <input id="f-l3-tryit-3" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l3-tryit-3" data-hash="f4fcd300c74a8ae2b4fbbb4a" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l3-tryit-3" role="status"></span></p><p class="tryit-field"><label for="f-l3-tryit-4">Day name of the start date</label>
+    <input id="f-l3-tryit-4" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l3-tryit-4" data-hash="f3a5b4d9a870deb5bc853c0a,1c8aee43d8f489710b1bd355" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l3-tryit-4" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l3-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l3-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l3-more" id="l3-more">
+  <h2>Practice more: Workdays with a holiday</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Workdays has a start date of February 1, 2027 and an end date of February 26, 2027. The holiday list in H5 has Family Day.</p><ol><li>In C8, count the workdays without the holiday list.</li><li>In C9, count the workdays with the holiday list.</li><li>In C10, use WORKDAY to find the date 5 workdays after February 12, 2027, skipping the holiday.</li></ol><p>Type the answers you see after you build the formulas.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-level-2-canada/lesson-03-more-practice.xlsx" download="lesson-03-more-practice.xlsx">Practice file: lesson-03-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7 KB</span></li><li data-extra-solved="l3-more" hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-03-more-answers.xlsx" download="lesson-03-more-answers.xlsx">Answer file: lesson-03-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l3-more" data-extra="1" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l3-more-1">Workdays without holidays</label>
+    <input id="f-l3-more-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l3-more-1" data-hash="402d4da874517fdbaa6a93f7" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l3-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l3-more-2">Workdays with Family Day left out</label>
+    <input id="f-l3-more-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l3-more-2" data-hash="3b12dd9c21277f36be63f5ec" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l3-more-2" role="status"></span></p><p class="tryit-field"><label for="f-l3-more-3">Date 5 workdays after February 12</label>
+    <input id="f-l3-more-3" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l3-more-3" data-hash="6fd367a45a2b5348c3df94e8,cbed5b19ab6bc7eda96c70fa,07ed7700d345ba10dbf8237e,70fceb8b011a2de9b986b566,7152b0849b6c6797014e6990,f6f16f2ac8ab0d1dd535cabe,621064f8af101c3420a1e5f5" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l3-more-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-extra-tried="l3-more">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l3-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-us/office/networkdays-function-48e717bf-a7a3-495f-969e-5005e3eb18e7" target="_blank" rel="noopener noreferrer">Microsoft Support, NETWORKDAYS function <span>(opens in a new tab)</span></a></li>
+<li><a href="https://www.alberta.ca/alberta-general-holidays" target="_blank" rel="noopener noreferrer">Government of Alberta, Employment standards – Alberta general holidays <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/edate-function-3c920eb2-6e66-44e7-a1f5-753ae47ee4f5" target="_blank" rel="noopener noreferrer">Microsoft Support, EDATE function <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../terms/">Terms</a> · <a href="../../../refunds/">Refunds</a> · <a href="../../../privacy/">Privacy</a><span data-backend-only> · <a href="../../../verify/">Verify certificate</a></span> · <a href="../../../walkthrough/">For councils</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/phase1-app.js"></script>
+</body>
+</html>

@@ -192,6 +192,7 @@ def text_matches(value, want):
 TOPIC_KEY = {
     "bookkeeping-fundamentals-canada": "topic",
     "email-online-safety": "topic",
+    "excel-level-2-canada": "benchmark",
     "writing-simple-grant-application-canada": "topic",
     "outlook-workplace-email": "benchmark",
     "job-search-canada": "benchmark",

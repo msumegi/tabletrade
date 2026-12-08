@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 498" width="720" height="498" role="img" aria-labelledby="t"><title id="t">Drawing of XLOOKUP with a not-found message. G5 holds HW-2O41, typed with a letter O. H5 is selected and the formula bar shows =XLOOKUP(G5, B5:B20, C5:C20, &quot;Not found&quot;). H5 shows Not found.</title><rect width="720" height="498" fill="#FFFFFF" stroke="#8A8A8A"/><rect x="0" y="0" width="720" height="34" fill="#185C37"/>
+<text x="14" y="23" font-size="15" fill="#FFFFFF" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">lesson-06-practice.xlsx - Excel</text>
+<rect x="0" y="34" width="720" height="34" fill="#F3F3F3"/>
+<text x="10" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">File</text>
+<text x="57.8" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Home</text>
+<text x="105.6" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Insert</text>
+<text x="169.79999999999998" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Page Layout</text>
+<rect x="273.0" y="64" width="70.6" height="3" fill="#107C41"/>
+<text x="275.0" y="56" font-size="14.5" fill="#107C41" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Formulas</text>
+<text x="355.6" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Data</text>
+<text x="403.40000000000003" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Review</text>
+<text x="467.6" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">View</text>
+<text x="515.4" y="56" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Help</text>
+<rect x="0" y="68" width="720" height="112" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="12" y="76" width="126.0" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="18" y="92" font-size="13" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Insert Function</text>
+<rect x="12" y="102" width="126.0" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="18" y="118" font-size="13" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">AutoSum</text>
+<rect x="12" y="128" width="126.0" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="18" y="144" font-size="13" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Logical</text>
+<rect x="144.0" y="76" width="148.79999999999998" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="150.0" y="92" font-size="13" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Text</text>
+<rect x="144.0" y="102" width="148.79999999999998" height="22" rx="3" fill="#F7F7F7" stroke="#D0D0D0" stroke-width="1"/>
+<text x="150.0" y="118" font-size="13" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Date &amp; Time</text>
+<rect x="144.0" y="128" width="148.79999999999998" height="22" rx="3" fill="#FFF1E6" stroke="#B34700" stroke-width="2.5"/>
+<text x="150.0" y="144" font-size="13" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Lookup &amp; Reference</text>
+<line x1="302.79999999999995" y1="76" x2="302.79999999999995" y2="172" stroke="#C8C8C8"/>
+<text x="155.39999999999998" y="170" font-size="12.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Function Library</text>
+<rect x="8" y="186" width="92" height="28" fill="#FFF" stroke="#8A8A8A"/>
+<text x="16" y="205" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">H5</text>
+<text x="112" y="205" font-size="15" fill="#4A4A4A" font-weight="600" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">fx</text>
+<rect x="138" y="186" width="574" height="28" fill="#FFF" stroke="#8A8A8A"/>
+<text x="146" y="205" font-size="14.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">=XLOOKUP(G5, B5:B20, C5:C20, &quot;Not found&quot;)</text>
+<rect x="0" y="222" width="720" height="26" fill="#EFEFEF"/>
+<rect x="44" y="222" width="26" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="57.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">A</text>
+<rect x="70" y="222" width="100" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="120.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">B</text>
+<rect x="170" y="222" width="160" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="250.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">C</text>
+<rect x="330" y="222" width="20" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="340.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">D</text>
+<rect x="350" y="222" width="20" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="360.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">E</text>
+<rect x="370" y="222" width="20" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="380.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">F</text>
+<rect x="390" y="222" width="110" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="445.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">G</text>
+<rect x="500" y="222" width="150" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="575.0" y="240" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">H</text>
+<rect x="0" y="248" width="44" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="22.0" y="266" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">1</text>
+<rect x="44" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="70" y="248" width="100" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="170" y="248" width="160" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="330" y="248" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="350" y="248" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="370" y="248" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="390" y="248" width="110" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="500" y="248" width="150" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="0" y="274" width="44" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="22.0" y="292" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
+<rect x="44" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="70" y="274" width="100" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="170" y="274" width="160" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="330" y="274" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="350" y="274" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="370" y="274" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="390" y="274" width="110" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="500" y="274" width="150" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="0" y="300" width="44" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="22.0" y="318" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3</text>
+<rect x="44" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="70" y="300" width="100" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="170" y="300" width="160" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="330" y="300" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="350" y="300" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="370" y="300" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="390" y="300" width="110" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="500" y="300" width="150" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="0" y="326" width="44" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="22.0" y="344" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">4</text>
+<rect x="44" y="326" width="26" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="70" y="326" width="100" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="76" y="344" font-size="14" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Code</text>
+<rect x="170" y="326" width="160" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="176" y="344" font-size="14" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Item</text>
+<rect x="330" y="326" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="350" y="326" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="370" y="326" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="390" y="326" width="110" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="396" y="344" font-size="14" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Code</text>
+<rect x="500" y="326" width="150" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="506" y="344" font-size="14" fill="#1F1F1F" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Item</text>
+<rect x="0" y="352" width="44" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="22.0" y="370" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">5</text>
+<rect x="44" y="352" width="26" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="70" y="352" width="100" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="76" y="370" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">HW-2041</text>
+<rect x="170" y="352" width="160" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="176" y="370" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Garden hose</text>
+<rect x="330" y="352" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="350" y="352" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="370" y="352" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="390" y="352" width="110" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="396" y="370" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">HW-2O41</text>
+<rect x="500" y="352" width="150" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="506" y="370" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Not found</text>
+<rect x="0" y="378" width="44" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="22.0" y="396" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">6</text>
+<rect x="44" y="378" width="26" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="70" y="378" width="100" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="76" y="396" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">HW-3307</text>
+<rect x="170" y="378" width="160" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="176" y="396" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Rake</text>
+<rect x="330" y="378" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="350" y="378" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="370" y="378" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="390" y="378" width="110" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="500" y="378" width="150" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="0" y="404" width="44" height="26" fill="#EFEFEF" stroke="#C8C8C8"/>
+<text x="22.0" y="422" font-size="13.5" fill="#4A4A4A" font-weight="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">7</text>
+<rect x="44" y="404" width="26" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="70" y="404" width="100" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="76" y="422" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">PT-0412</text>
+<rect x="170" y="404" width="160" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<text x="176" y="422" font-size="14" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Paint roller kit</text>
+<rect x="330" y="404" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="350" y="404" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="370" y="404" width="20" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="390" y="404" width="110" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="500" y="404" width="150" height="26" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="500" y="352" width="150" height="26" fill="none" stroke="#107C41" stroke-width="3"/>
+<rect x="646" y="374" width="8" height="8" fill="#107C41" stroke="#FFF"/>
+<rect x="0" y="434" width="720" height="30" fill="#F3F3F3"/>
+<rect x="12" y="436" width="64.5" height="24" fill="#F3F3F3" stroke="#C8C8C8"/>
+<text x="23" y="453" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">About</text>
+<rect x="80.5" y="436" width="73.0" height="24" fill="#F3F3F3" stroke="#C8C8C8"/>
+<text x="91.5" y="453" font-size="13.5" fill="#1F1F1F" font-weight="400" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Prices</text>
+<rect x="157.5" y="436" width="64.5" height="24" fill="#FFFFFF" stroke="#C8C8C8"/>
+<rect x="157.5" y="457" width="64.5" height="3" fill="#107C41"/>
+<text x="168.5" y="453" font-size="13.5" fill="#107C41" font-weight="700" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Order</text>
+<circle cx="240.0" cy="448" r="11" fill="#FFF" stroke="#8A8A8A"/>
+<text x="240.0" y="453" font-size="16" fill="#1F1F1F" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">+</text>
+<rect x="135" y="183" width="580" height="34" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
+<circle cx="520" cy="200" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="520" y="205" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">1</text>
+<rect x="387" y="349" width="116" height="32" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
+<circle cx="500" cy="352" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="500" y="357" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">2</text>
+<rect x="497" y="349" width="156" height="32" fill="none" stroke="#B34700" stroke-width="3" rx="4"/>
+<circle cx="650" cy="352" r="11.5" fill="#B34700" stroke="#FFFFFF" stroke-width="2"/>
+<text x="650" y="357" font-size="13.5" fill="#FFFFFF" font-weight="700" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3</text>
+<rect x="0" y="472" width="720" height="26" fill="#FFFFFF"/></svg>

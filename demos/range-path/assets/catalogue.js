@@ -1339,6 +1339,880 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "excel-level-2-canada",
+      "title": "Microsoft Excel Level 2 (Canada)",
+      "shortTitle": "Excel Level 2",
+      "navLabel": "Excel Level 2",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or Microsoft Office Specialist certification. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "Not Microsoft Office Specialist certification; not affiliated with Microsoft.",
+      "plan": {
+        "id": "excel-level-2-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.3,
+        "hoursLabel": "About 17.3 hours in total: 14 lessons of about 62 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Clean up messy data",
+            "sections": [
+              {
+                "id": "skills-check",
+                "title": "Before you start: a quick skills check",
+                "optional": false
+              },
+              {
+                "id": "why-clean",
+                "title": "Why clean data matters",
+                "optional": false
+              },
+              {
+                "id": "trim-proper",
+                "title": "TRIM, PROPER and UPPER",
+                "optional": false
+              },
+              {
+                "id": "find-replace",
+                "title": "Find and Replace",
+                "optional": false
+              },
+              {
+                "id": "duplicates",
+                "title": "Find and remove duplicates",
+                "optional": false
+              },
+              {
+                "id": "numbers-as-text",
+                "title": "Numbers stored as text",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Clean a curling club member list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix a town name everywhere",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Split and join text",
+            "sections": [
+              {
+                "id": "why-split",
+                "title": "Why split and join text",
+                "optional": false
+              },
+              {
+                "id": "text-to-columns",
+                "title": "Text to Columns",
+                "optional": false
+              },
+              {
+                "id": "flash-fill",
+                "title": "Flash Fill",
+                "optional": false
+              },
+              {
+                "id": "left-right-len",
+                "title": "LEFT, RIGHT, MID and LEN",
+                "optional": false
+              },
+              {
+                "id": "join",
+                "title": "Join text with & and TEXTJOIN",
+                "optional": false
+              },
+              {
+                "id": "substitute",
+                "title": "Swap part of the text with SUBSTITUTE",
+                "optional": false
+              },
+              {
+                "id": "which-tool",
+                "title": "Pick the right tool",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Split full names for a mailing list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pull the colour from a product code",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Work with dates and workdays",
+            "sections": [
+              {
+                "id": "dates-are-numbers",
+                "title": "Dates are numbers",
+                "optional": false
+              },
+              {
+                "id": "date-maths",
+                "title": "Days between and days ahead",
+                "optional": false
+              },
+              {
+                "id": "edate",
+                "title": "Months ahead with EDATE",
+                "optional": false
+              },
+              {
+                "id": "networkdays",
+                "title": "Count workdays with NETWORKDAYS",
+                "optional": false
+              },
+              {
+                "id": "day-names",
+                "title": "Day names and parts of a date",
+                "optional": false
+              },
+              {
+                "id": "times",
+                "title": "A quick word on times",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. When does a membership renew?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Workdays for a hall project",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Make decisions with IFS, AND, OR and IFERROR",
+            "sections": [
+              {
+                "id": "if-recap",
+                "title": "Where IF stops being enough",
+                "optional": false
+              },
+              {
+                "id": "ifs",
+                "title": "Several levels with IFS",
+                "optional": false
+              },
+              {
+                "id": "and-or",
+                "title": "Two conditions with AND and OR",
+                "optional": false
+              },
+              {
+                "id": "operators",
+                "title": "Comparison signs and mixed tests",
+                "optional": false
+              },
+              {
+                "id": "test-logic",
+                "title": "Test the edges",
+                "optional": false
+              },
+              {
+                "id": "nested-if",
+                "title": "Nested IF in older files",
+                "optional": false
+              },
+              {
+                "id": "iferror",
+                "title": "Clean errors with IFERROR",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Volunteer hours badge",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Cost per item without errors",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Count and add with more than one condition",
+            "sections": [
+              {
+                "id": "why-ifs-functions",
+                "title": "One condition is not enough",
+                "optional": false
+              },
+              {
+                "id": "countifs",
+                "title": "COUNTIFS",
+                "optional": false
+              },
+              {
+                "id": "sumifs",
+                "title": "SUMIFS",
+                "optional": false
+              },
+              {
+                "id": "averageifs-maxifs",
+                "title": "AVERAGEIFS, MAXIFS and MINIFS",
+                "optional": false
+              },
+              {
+                "id": "summary-grid",
+                "title": "Build a small summary grid",
+                "optional": false
+              },
+              {
+                "id": "or-conditions",
+                "title": "When you need OR, not AND",
+                "optional": false
+              },
+              {
+                "id": "wildcards",
+                "title": "Wildcards and dates as conditions",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Food bank visits by month",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Biggest order per town",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Look up values with XLOOKUP",
+            "sections": [
+              {
+                "id": "lookup-recap",
+                "title": "Beyond the basic lookup",
+                "optional": false
+              },
+              {
+                "id": "not-found",
+                "title": "Handle codes that are not found",
+                "optional": false
+              },
+              {
+                "id": "tiers",
+                "title": "Find a tier with match_mode",
+                "optional": false
+              },
+              {
+                "id": "two-columns",
+                "title": "Return two columns at once",
+                "optional": false
+              },
+              {
+                "id": "vlookup",
+                "title": "Read VLOOKUP in older files",
+                "optional": false
+              },
+              {
+                "id": "lookup-sheet",
+                "title": "Look up from another sheet",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Volunteer phone list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Commission by sales level",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Highlight what matters with conditional formatting",
+            "sections": [
+              {
+                "id": "why-cf",
+                "title": "Let the sheet point at problems",
+                "optional": false
+              },
+              {
+                "id": "quick-rules",
+                "title": "Quick rules from the Home tab",
+                "optional": false
+              },
+              {
+                "id": "bars-scales",
+                "title": "Data bars, colour scales and icons",
+                "optional": false
+              },
+              {
+                "id": "formula-rules",
+                "title": "Rules with a formula",
+                "optional": false
+              },
+              {
+                "id": "threshold-cell",
+                "title": "Keep the limit in a cell",
+                "optional": false
+              },
+              {
+                "id": "manage-rules",
+                "title": "Manage and fix rules",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Low stock at a hardware store",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Overdue library books",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Names and tables that grow",
+            "sections": [
+              {
+                "id": "why-names",
+                "title": "Formulas people can read",
+                "optional": false
+              },
+              {
+                "id": "name-box",
+                "title": "Name a cell with the Name Box",
+                "optional": false
+              },
+              {
+                "id": "name-manager",
+                "title": "See and fix names in Name Manager",
+                "optional": false
+              },
+              {
+                "id": "structured-refs",
+                "title": "Formulas that use table columns",
+                "optional": false
+              },
+              {
+                "id": "total-row",
+                "title": "The total row",
+                "optional": false
+              },
+              {
+                "id": "names-tips",
+                "title": "Good habits with names",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Mileage claims with a named rate",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A members list that keeps growing",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Summarize data with PivotTables",
+            "sections": [
+              {
+                "id": "why-pivot",
+                "title": "A summary in a few clicks",
+                "optional": false
+              },
+              {
+                "id": "pivot-data",
+                "title": "Get the data ready",
+                "optional": false
+              },
+              {
+                "id": "build-pivot",
+                "title": "Build your first PivotTable",
+                "optional": false
+              },
+              {
+                "id": "sum-count",
+                "title": "Sum, count and average",
+                "optional": false
+              },
+              {
+                "id": "group-dates",
+                "title": "Group by month",
+                "optional": false
+              },
+              {
+                "id": "tidy-pivot",
+                "title": "Tidy and read the result",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Orders by town and item",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Visits per month",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Slicers, PivotCharts and refresh",
+            "sections": [
+              {
+                "id": "why-slicers",
+                "title": "Make a summary people can use",
+                "optional": false
+              },
+              {
+                "id": "slicers",
+                "title": "Add a slicer",
+                "optional": false
+              },
+              {
+                "id": "slicer-vs-filter",
+                "title": "Slicers or filters?",
+                "optional": false
+              },
+              {
+                "id": "pivotcharts",
+                "title": "Add a PivotChart",
+                "optional": false
+              },
+              {
+                "id": "refresh",
+                "title": "Refresh when the data changes",
+                "optional": false
+              },
+              {
+                "id": "dashboard",
+                "title": "Put it on one sheet",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A monthly dashboard for a board",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. New week, new data",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "FILTER, SORT and UNIQUE",
+            "sections": [
+              {
+                "id": "why-dynamic",
+                "title": "Formulas that return a whole list",
+                "optional": false
+              },
+              {
+                "id": "spill",
+                "title": "How spilling works",
+                "optional": false
+              },
+              {
+                "id": "filter",
+                "title": "FILTER",
+                "optional": false
+              },
+              {
+                "id": "sort",
+                "title": "SORT and SORTBY",
+                "optional": false
+              },
+              {
+                "id": "unique",
+                "title": "UNIQUE",
+                "optional": false
+              },
+              {
+                "id": "choose-tool",
+                "title": "Formulas, buttons or PivotTables?",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A live list of overdue loans",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A growing town summary",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Find and fix formula errors",
+            "sections": [
+              {
+                "id": "why-audit",
+                "title": "Every sheet has mistakes",
+                "optional": false
+              },
+              {
+                "id": "error-codes",
+                "title": "What the error codes mean",
+                "optional": false
+              },
+              {
+                "id": "error-checking",
+                "title": "Green triangles and Error Checking",
+                "optional": false
+              },
+              {
+                "id": "trace",
+                "title": "Trace Precedents and Dependents",
+                "optional": false
+              },
+              {
+                "id": "show-evaluate",
+                "title": "Show Formulas and Evaluate Formula",
+                "optional": false
+              },
+              {
+                "id": "check-habits",
+                "title": "A five-minute check before you share",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A total that is off by $250",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Where does this rate come from?",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Share and work together safely",
+            "sections": [
+              {
+                "id": "why-share",
+                "title": "One file, many people",
+                "optional": false
+              },
+              {
+                "id": "share-link",
+                "title": "Save to the cloud and share",
+                "optional": false
+              },
+              {
+                "id": "coauthor",
+                "title": "Edit at the same time",
+                "optional": false
+              },
+              {
+                "id": "comments-notes",
+                "title": "Comments and notes",
+                "optional": false
+              },
+              {
+                "id": "protect",
+                "title": "Protect a sheet but leave input cells open",
+                "optional": false
+              },
+              {
+                "id": "version-history",
+                "title": "Go back with Version History",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A shared shift sign-up",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Recover a deleted row",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "From raw export to monthly report",
+            "sections": [
+              {
+                "id": "the-job",
+                "title": "The monthly report job",
+                "optional": false
+              },
+              {
+                "id": "keep-raw",
+                "title": "Step 1: keep the raw file safe",
+                "optional": false
+              },
+              {
+                "id": "clean-steps",
+                "title": "Step 2: clean the data",
+                "optional": false
+              },
+              {
+                "id": "build-summary",
+                "title": "Steps 3 and 4: table and summary",
+                "optional": false
+              },
+              {
+                "id": "check-report",
+                "title": "Step 5: check before you send",
+                "optional": false
+              },
+              {
+                "id": "present-share",
+                "title": "Step 6: present and share",
+                "optional": false
+              },
+              {
+                "id": "hand-over",
+                "title": "Write a short how-to for the next person",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes and fixes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A rec centre's monthly sign-ups",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Reusing the template",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "word-basics-canada",
       "title": "Microsoft Word Basics (Canada)",
       "shortTitle": "Word basics",

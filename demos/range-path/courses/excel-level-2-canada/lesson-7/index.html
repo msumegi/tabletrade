@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="Highlight what matters with conditional formatting">
+  <title>Lesson 7 — Highlight what matters with conditional formatting · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-7/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 7 — Highlight what matters with conditional formatting · LearnHere">
+  <meta property="og:description" content="Highlight what matters with conditional formatting">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-7/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="stylesheet" href="../../../assets/phase1.css">
+  <script src="../../../assets/backend-config.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-level-2-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel Level 2</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Level 2 (Canada)</a><span class="crumb-here">Lesson 7</span></p>
+<p class="step-label">Lesson 7 of 14 · about 62 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="7" aria-label="Lesson 7 of 14"><span style="width:50%"></span></div>
+<h1>Highlight what matters with conditional formatting</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 10</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-why-cf">Previous section</a> <a class="btn" data-section-next href="#section-quick-rules">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-why-cf" data-section-link="1">Let the sheet point at problems</a> <span class="meta">2 min</span></li><li><a href="#section-quick-rules" data-section-link="2">Quick rules from the Home tab</a> <span class="meta">2 min</span></li><li><a href="#section-bars-scales" data-section-link="3">Data bars, colour scales and icons</a> <span class="meta">2 min</span></li><li><a href="#section-formula-rules" data-section-link="4">Rules with a formula</a> <span class="meta">2 min</span></li><li><a href="#section-threshold-cell" data-section-link="5">Keep the limit in a cell</a> <span class="meta">2 min</span></li><li><a href="#section-manage-rules" data-section-link="6">Manage and fix rules</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="8">Worked example 1. Low stock at a hardware store</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="9">Worked example 2. Overdue library books</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-why-cf">
+  <h2>Let the sheet point at problems</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>A sheet with 300 rows hides its problems. Overdue invoices, low stock and duplicate entries look just like every other row. <strong>Conditional formatting</strong> changes how a cell looks when a rule is true. A late date turns red. A low stock count turns orange. The sheet points at the rows that need you.</p><p>The formatting is live. When a value changes, the colour changes too. You do not have to re-colour anything by hand.</p><p>Use colour with care. If everything is red, nothing stands out. Pick one or two rules per sheet that answer the question people ask most, such as "What is late?" or "What do we need to order?"</p><p>Colour alone also does not work for everyone. Some people cannot tell red from green, and colour does not show on a black-and-white printout. Pair colour with a word, such as a Status column that says "Late", or with an icon.</p></div>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="why-cf" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-quick-rules" data-read-section="why-cf" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:why-cf">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-quick-rules">
+  <h2>Quick rules from the Home tab</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Most everyday rules are a few clicks away.</p><ol><li>Select the cells, such as the stock counts in D5:D40.</li><li>Click <strong>Home &gt; Conditional Formatting &gt; Highlight Cells Rules</strong>.</li><li>Pick a rule, such as <strong>Less Than</strong>.</li><li>Type the value, such as 10, and pick a format.</li><li>Click <strong>OK</strong>.</li></ol><p>The Highlight Cells Rules menu also has <strong>Between</strong>, <strong>Equal To</strong>, <strong>Text that Contains</strong>, <strong>A Date Occurring</strong> (such as "last week") and <strong>Duplicate Values</strong>. Duplicate Values is a fast way to spot repeated IDs before you use Remove Duplicates from Lesson 1.</p><p><strong>Top/Bottom Rules</strong> highlight the top 10 items, the bottom 10%, or values above the average.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l7-quick-rules">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: Home &gt; Conditional Formatting &gt; Highlight Cells Rules holds the quick rules. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l7-quick-rules.svg" alt="Drawing of the Conditional Formatting menu on the Home tab. Highlight Cells Rules is open and Less Than is marked. Other choices include Greater Than, Between, Equal To, Text that Contains and Duplicate Values." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Home &gt; Conditional Formatting &gt; Highlight Cells Rules holds the quick rules.</p><ol class="callouts"><li><span>Select the counts, then Home &gt; Conditional Formatting.</span></li><li><span>Point at Highlight Cells Rules.</span></li><li><span>Click Less Than, type 10, pick a format and click OK.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l7-quick-rules.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-why-cf">Previous section</a>
+    <button type="button" class="btn" data-read-section="quick-rules" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-bars-scales" data-read-section="quick-rules" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:quick-rules">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-bars-scales">
+  <h2>Data bars, colour scales and icons</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>These show size at a glance, without a chart.</p><ul><li><strong>Data Bars</strong> fill each cell with a bar. Bigger numbers get longer bars.</li><li><strong>Color Scales</strong> shade cells from one colour to another, such as low to high.</li><li><strong>Icon Sets</strong> add arrows, flags or traffic lights.</li></ul><p>They work best on one column of numbers that people compare, such as monthly sales by town. They are less useful when the numbers are all close together, because the bars and colours look nearly the same.</p><p>Too many of these on one sheet makes it hard to read. One data bar column and one highlight rule is usually enough.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-quick-rules">Previous section</a>
+    <button type="button" class="btn" data-read-section="bars-scales" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-formula-rules" data-read-section="bars-scales" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:bars-scales">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-formula-rules">
+  <h2>Rules with a formula</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>The quick rules look at one cell at a time. To colour a whole row, or to test a different cell, use a formula rule.</p><ol><li>Select the whole table, such as B5:F40, starting from the top-left cell.</li><li>Click <strong>Conditional Formatting &gt; New Rule &gt; Use a formula to determine which cells to format</strong>.</li><li>Type the rule as it would be for the first row, such as =$F5&lt;TODAY().</li><li>Click <strong>Format</strong>, pick a fill colour and click <strong>OK</strong> twice.</li></ol><p>Every row where the due date in column F is before today now turns colour.</p><p>The dollar sign matters. $F5 keeps the column fixed on F, so every cell in the row checks the due date. The row number has no dollar sign, so each row checks its own date. If you type $F$5, every row checks row 5 only, and either the whole table turns colour or none of it does.</p><p>You can use any formula that gives TRUE or FALSE, including AND and OR from Lesson 4: =AND($D5&lt;10, $E5="Active") colours active items with low stock.</p></div>
+<form class="block block-instant" data-block="check" data-check="l7-check-formula" id="l7-check-formula">
+  <fieldset class="q"><legend>You selected B5:F40 and want each row to turn red when its due date in column F is before today. Which rule fits?</legend><label class="option"><input type="radio" name="l7-check-formula" value="A"> <span>=$B5&lt;TODAY()</span></label><label class="option"><input type="radio" name="l7-check-formula" value="B"> <span>=$F$5&lt;TODAY()</span></label><label class="option"><input type="radio" name="l7-check-formula" value="C"> <span>=F5&lt;TODAY(), with no dollar signs</span></label><label class="option"><input type="radio" name="l7-check-formula" value="D"> <span>=$F5&lt;TODAY()</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"65b7075faf4771cbd9430d25","sealed":"d204197fc26ef7f71f0a3725b7c6bd1ea2f5fcb483e73b437c6c35a2853882413567e0c2a462721bb379bbecb221c4e8d091fe66b98169ad4dc8355642ad1559a544e95dc17e206714e7c64125f9d7528a50a634a4973616df682a87fc7ba1a431a65c01ffb2ab4634685e9cf2b79b7b108e809bbb51a949f0da1d5d80a93705e1a0385ca3159c315309f989b11a7512bd9ffe6dace9cb5616af9e2af10e3b08","course":"excel-level-2-canada","qid":"l7-check-formula"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-bars-scales">Previous section</a>
+    <button type="button" class="btn" data-read-section="formula-rules" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-threshold-cell" data-read-section="formula-rules" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:formula-rules">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-threshold-cell">
+  <h2>Keep the limit in a cell</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>If the limit for "low stock" might change, do not type it into the rule. Put it in a cell with a label, such as "Reorder at" in G2 and 10 in H2. Then use a formula rule: =$D5&lt;$H$2.</p><p>Here both dollar signs on $H$2 are needed, because every row should check the same limit cell. Now anyone can change H2 to 15, and the colours update right away, without opening the rules.</p><p>This also makes the sheet easier to understand. A person reading it can see the limit, instead of guessing why some rows are red.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-formula-rules">Previous section</a>
+    <button type="button" class="btn" data-read-section="threshold-cell" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-manage-rules" data-read-section="threshold-cell" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:threshold-cell">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-manage-rules">
+  <h2>Manage and fix rules</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Rules can pile up, especially when rows are copied and pasted. To see them all:</p><ol><li>Click <strong>Home &gt; Conditional Formatting &gt; Manage Rules</strong>.</li><li>In <strong>Show formatting rules for</strong>, pick <strong>This Worksheet</strong>.</li></ol><p>From here you can edit a rule, change the range it applies to in <strong>Applies to</strong>, delete extra copies, and change the order. Rules near the top win when two rules colour the same cell. Tick <strong>Stop If True</strong> to stop lower rules from running on cells that already matched.</p><p>To remove all rules from a selection, use <strong>Conditional Formatting &gt; Clear Rules &gt; Clear Rules from Selected Cells</strong>.</p><p>If a rule seems to do nothing, check three things: the Applies to range, the dollar signs, and whether the values are numbers or text. A count stored as text does not count as "less than 10".</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l7-manage">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: Home &gt; Conditional Formatting &gt; Manage Rules shows every rule, its format and… (scroll sideways)"><img src="../../../media/excel-level-2-canada/l7-manage.svg" alt="Drawing of the Conditional Formatting Rules Manager. Two rules are listed: Cell Value less than 10 in light red, applied to $D$5:$D$16, and Duplicate Values in yellow, applied to $C$5:$C$16. A note explains Stop If True." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Home &gt; Conditional Formatting &gt; Manage Rules shows every rule, its format and the cells it applies to.</p><ol class="callouts"><li><span>Each rule, its format, and its Applies to range. Rules near the top win.</span></li><li><span>Stop If True stops lower rules on cells that already matched.</span></li><li><span>Click OK when you are done.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l7-manage.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-threshold-cell">Previous section</a>
+    <button type="button" class="btn" data-read-section="manage-rules" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="manage-rules" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:manage-rules">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>The whole table turns colour, or none of it.</strong> Fix the dollar signs: $F5, not $F$5.</li><li><strong>The rule is off by one row.</strong> You started the selection on a different row from the one in the formula. Select from the first data row.</li><li><strong>Dozens of copies of the same rule.</strong> Clean them up in Manage Rules.</li><li><strong>Colour is the only signal.</strong> Add a Status word or an icon.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-manage-rules">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. Low stock at a hardware store</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. Low stock at a hardware store</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Mapleford hardware store wants items with fewer than 10 in stock to stand out.</p></div>
+      <p class="block-label">Steps</p><ol><li>Select the stock counts in D5:D120.</li><li>Click Highlight Cells Rules &gt; Less Than, type 10 and pick light red fill.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">Eleven items turn red. The manager sorts by colour to make the order list.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. Overdue library books</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Overdue library books</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Quillbrook library sheet lists loans with due dates in column E and a Returned column F.</p></div>
+      <p class="block-label">Steps</p><ol><li>Select B5:F300.</li><li>Add a formula rule: =AND($E5&lt;TODAY(), $F5="No").</li><li>Pick an orange fill.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">Only overdue books that are not back turn orange. Books returned late stay plain.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="7">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="7">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>Why does a formula rule for whole rows use $F5 and not $F$5?</li><li>Why pair colour with a word or icon?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>$F5 fixes the column but lets the row change, so each row tests its own value.</li><li>Some people cannot tell some colours apart, and colour may not print.</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l7-cheat"><h2>Highlight what matters with conditional formatting</h2><ul><li>Home &gt; Conditional Formatting &gt; Highlight Cells Rules: Less Than, Between, Duplicate Values, A Date Occurring.</li><li>Data Bars, Color Scales, Icon Sets for size at a glance.</li><li>Formula rule for rows: select from the first data row, type =$F5&lt;TODAY().</li><li>Manage Rules &gt; This Worksheet: edit, delete, order, Stop If True.</li><li>Pair colour with a word.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="7">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:7:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in the program. Windows, Mac, and the program for the web can look a little different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-level-2-canada/lesson-07-practice.xlsx" download="lesson-07-practice.xlsx">Practice file: lesson-07-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-07-answers.xlsx" download="lesson-07-answers.xlsx">Answer file: lesson-07-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7.3 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l7-tryit" id="l7-tryit">
+  <h2>Try it: Colour the late invoices</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Invoices has due dates in column E and a Paid column F. Cell H2 holds the date to treat as today, so the answer does not change.</p><ol><li>Select B5:F14 and add a formula rule that colours rows where the due date is before H2 and Paid is "No".</li><li>In H5, count the rows that match the same rule with COUNTIFS.</li><li>Use Highlight Cells Rules &gt; Duplicate Values on the invoice numbers in B5:B14.</li></ol><p>Type the answers you see after you add the rules. You need the open file; the answers are not in these steps.</p></div>
+  <form class="tryit-form" data-tryit="l7-tryit" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l7-tryit-1">Late unpaid invoices in H5</label>
+    <input id="f-l7-tryit-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l7-tryit-1" data-hash="281cc96c19d34bb73569a793" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l7-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l7-tryit-2">Invoice number that shows as a duplicate</label>
+    <input id="f-l7-tryit-2" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l7-tryit-2" data-hash="d104a082dfbca6ccbd45e732,686d42911842444e4e9d8d7b,40abab429eea9e79e0606410" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l7-tryit-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l7-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l7-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l7-more" id="l7-more">
+  <h2>Practice more: Stock levels</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Stock has counts in D5:D16.</p><ol><li>Highlight counts less than 10.</li><li>Add data bars to the same cells.</li><li>In G5, count how many cells turned colour, using COUNTIF.</li><li>In G6, find the item with the biggest count, using XLOOKUP with MAX.</li></ol><p>Type the answers you see.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-level-2-canada/lesson-07-more-practice.xlsx" download="lesson-07-more-practice.xlsx">Practice file: lesson-07-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7 KB</span></li><li data-extra-solved="l7-more" hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-07-more-answers.xlsx" download="lesson-07-more-answers.xlsx">Answer file: lesson-07-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l7-more" data-extra="1" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l7-more-1">Counts under 10 in G5</label>
+    <input id="f-l7-more-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l7-more-1" data-hash="9a65b22cbbafee4db73dc7a3" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l7-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l7-more-2">Item with the biggest count in G6</label>
+    <input id="f-l7-more-2" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l7-more-2" data-hash="360b1b2c8760fc3122d6506d,8bfdfc565d0be7d6b04ae277" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l7-more-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-extra-tried="l7-more">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l7-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-us/office/use-conditional-formatting-to-highlight-information-in-excel-fed60dfa-1d3f-4e13-9ecb-f1951ff89d7f" target="_blank" rel="noopener noreferrer">Microsoft Support, Use conditional formatting to highlight information in Excel <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../terms/">Terms</a> · <a href="../../../refunds/">Refunds</a> · <a href="../../../privacy/">Privacy</a><span data-backend-only> · <a href="../../../verify/">Verify certificate</a></span> · <a href="../../../walkthrough/">For councils</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/phase1-app.js"></script>
+</body>
+</html>

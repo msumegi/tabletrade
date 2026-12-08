@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="FILTER, SORT and UNIQUE">
+  <title>Lesson 11 — FILTER, SORT and UNIQUE · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-11/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 11 — FILTER, SORT and UNIQUE · LearnHere">
+  <meta property="og:description" content="FILTER, SORT and UNIQUE">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-11/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="stylesheet" href="../../../assets/phase1.css">
+  <script src="../../../assets/backend-config.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-level-2-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel Level 2</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Level 2 (Canada)</a><span class="crumb-here">Lesson 11</span></p>
+<p class="step-label">Lesson 11 of 14 · about 63 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="11" aria-label="Lesson 11 of 14"><span style="width:79%"></span></div>
+<h1>FILTER, SORT and UNIQUE</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 11</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-why-dynamic">Previous section</a> <a class="btn" data-section-next href="#section-spill">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-why-dynamic" data-section-link="1">Formulas that return a whole list</a> <span class="meta">2 min</span></li><li><a href="#section-spill" data-section-link="2">How spilling works</a> <span class="meta">2 min</span></li><li><a href="#section-filter" data-section-link="3">FILTER</a> <span class="meta">2 min</span></li><li><a href="#section-sort" data-section-link="4">SORT and SORTBY</a> <span class="meta">2 min</span></li><li><a href="#section-unique" data-section-link="5">UNIQUE</a> <span class="meta">2 min</span></li><li><a href="#section-choose-tool" data-section-link="6">Formulas, buttons or PivotTables?</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-review" data-section-link="8">Spaced review: lessons 8 to 10</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="9">Worked example 1. A live list of overdue loans</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="10">Worked example 2. A growing town summary</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="11">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-why-dynamic">
+  <h2>Formulas that return a whole list</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Most formulas give one answer in one cell. The functions in this lesson give a whole list, and the list grows or shrinks when the data changes. Excel calls these <strong>dynamic arrays</strong>.</p><ul><li><strong>FILTER</strong> returns the rows that meet a condition.</li><li><strong>SORT</strong> returns a list in order.</li><li><strong>UNIQUE</strong> returns each value once.</li></ul><p>They are like the Filter button and Remove Duplicates from Excel Basics and Lesson 1, but live. If a new Mapleford sale is added, a FILTER for Mapleford shows it right away, with no clicking.</p><p>These functions need Excel 2021 or Microsoft 365. This was checked on Microsoft Support in December 2026. In older Excel, the file shows errors where these formulas are, so check which version people use before you share.</p></div>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="why-dynamic" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-spill" data-read-section="why-dynamic" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:why-dynamic">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-spill">
+  <h2>How spilling works</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>You type a dynamic array formula in one cell. The answer <strong>spills</strong> into the cells below and to the right. A thin blue border shows the spill range when you click inside it.</p><p>Only the first cell holds the formula. The other cells show results but cannot be edited. If you click one, the formula bar shows the formula in grey.</p><p>To use the whole spill range in another formula, add # after the first cell. If the list starts in H5, then =ROWS(H5#) counts how many rows it has, and =SUM(J5#) adds a spilled column.</p><p>If something is in the way, such as a typed value or another formula, the formula shows <strong>#SPILL!</strong>. Click the warning icon to see which cell is blocking, clear it, and the list appears. Leave plenty of empty space below and to the right of these formulas. Spills also do not work inside an Excel table, so put them on the sheet beside the table.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l11-spill">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: One formula fills many cells. Anything in the way gives #SPILL!. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l11-spill.svg" alt="Drawing of a FILTER formula in H5 that spills into H5:K8, with a blue border round the spill range. Lower down, another formula in H11 shows #SPILL! with a warning icon, because the word Note typed in H12 is in its way." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">One formula fills many cells. Anything in the way gives #SPILL!.</p><ol class="callouts"><li><span>Only H5 holds the formula.</span></li><li><span>The blue border shows the spill range.</span></li><li><span>#SPILL! means something blocks the result. Click the icon to see what.</span></li><li><span>The blocking cell. Clear it and the list appears.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l11-spill.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-why-dynamic">Previous section</a>
+    <button type="button" class="btn" data-read-section="spill" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-filter" data-read-section="spill" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:spill">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-filter">
+  <h2>FILTER</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>=FILTER(B5:E16, C5:C16="Mapleford", "None")</p><p>The parts are:</p><ol><li>The rows to return, here the whole table B5:E16.</li><li>The test, here "the town is Mapleford". It must cover the same rows.</li><li>What to show if nothing matches, here "None". Without it, an empty result gives #CALC!.</li></ol><p>You can use a cell for the test, so people can type a town: =FILTER(B5:E16, C5:C16=H2, "None").</p><p>For two conditions that must both be true, multiply the tests: =FILTER(B5:E16, (C5:C16="Mapleford")*(E5:E16&gt;=50), "None"). For "either one", add them: (C5:C16="Mapleford")+(C5:C16="Quillbrook").</p><p>The brackets around each test matter. Without them, Excel mixes up the order and you get the wrong rows or an error.</p></div>
+<form class="block block-instant" data-block="check" data-check="l11-check-filter" id="l11-check-filter">
+  <fieldset class="q"><legend>You want every row where the town is Quillbrook and the amount is 50 or more. Which formula fits?</legend><label class="option"><input type="radio" name="l11-check-filter" value="A"> <span>=FILTER(B5:E16, C5:C16=&quot;Quillbrook&quot;, E5:E16&gt;=50)</span></label><label class="option"><input type="radio" name="l11-check-filter" value="B"> <span>=FILTER(B5:E16, C5:C16=&quot;Quillbrook&quot;, &quot;None&quot;)</span></label><label class="option"><input type="radio" name="l11-check-filter" value="C"> <span>=FILTER(C5:C16=&quot;Quillbrook&quot;, B5:E16, &quot;None&quot;)</span></label><label class="option"><input type="radio" name="l11-check-filter" value="D"> <span>=FILTER(B5:E16, (C5:C16=&quot;Quillbrook&quot;)*(E5:E16&gt;=50), &quot;None&quot;)</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"60ce4a14bc75cab5d2971873","sealed":"7cf16b4fd90e6cafef6d02e869b1ef79f0ef2c10be172b53e340db47a6fe933bdcb7aeb6e62b87af6a9a2819a1bc9ab087da578cb8237cd48ae2835237a37ee44dab28e84414c89ba9a2d4bc1c313ea4f1c22611769c6d26696a5176d80d663de2e3da848449c332ac15f31cb8d5a8bbf26f3a2f48016d57ed4de2a5c3283ade849bce7c129229b3d39f5d9dbb7a1e61e581764cb12e221cdcf311cd1277842e8d3c18eeafc3253db3df57e32c704fc504ac2439a3d4d7a74cd3b64b","course":"excel-level-2-canada","qid":"l11-check-filter"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-spill">Previous section</a>
+    <button type="button" class="btn" data-read-section="filter" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-sort" data-read-section="filter" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:filter">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-sort">
+  <h2>SORT and SORTBY</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>=SORT(B5:E16, 4, -1)</p><p>The parts are: the range, the column number inside the range to sort by, and the order. 1 means smallest to largest (the default). -1 means largest to smallest. Here, 4 is the Amount column, so the biggest sale comes first.</p><p>You can put FILTER inside SORT: =SORT(FILTER(B5:E16, C5:C16="Mapleford"), 4, -1). This gives Mapleford's sales, biggest first.</p><p><strong>SORTBY</strong> sorts by a column you name, even one you do not return: =SORTBY(B5:B16, E5:E16, -1) lists the dates in order of amount.</p><p>Unlike the Sort button, SORT does not change your data. The original stays as it was, and the sorted copy updates when the data changes.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-filter">Previous section</a>
+    <button type="button" class="btn" data-read-section="sort" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-unique" data-read-section="sort" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:sort">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-unique">
+  <h2>UNIQUE</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>=UNIQUE(C5:C16) lists each town once. This is a quick way to build the labels for a summary.</p><p>Combine it with other functions:</p><ul><li>=SORT(UNIQUE(C5:C16)) gives the towns in A to Z order.</li><li>=ROWS(UNIQUE(C5:C16)) counts how many different towns there are.</li><li>If the town list starts in H5, put =SUMIFS(E5:E16, C5:C16, H5#) in I5. It spills a total beside each town.</li></ul><p>That last one is a summary grid that grows on its own. When a sale from a new town is added, the town appears in the list and gets its own total.</p><p>UNIQUE treats "Quillbrook" and "Quillbrook " with an extra space as different. Clean the data first with TRIM.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l11-unique">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: UNIQUE lists each town once. Point other formulas at the list with # so they … (scroll sideways)"><img src="../../../media/excel-level-2-canada/l11-unique.svg" alt="Drawing of a summary built with UNIQUE. L5 holds =UNIQUE(C5:C16) and spills Willowbend, Quillbrook and Mapleford. M5 holds =SUMIFS(E5:E16, C5:C16, L5#) and spills a total beside each town. M10 counts the towns: 3." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">UNIQUE lists each town once. Point other formulas at the list with # so they grow with it.</p><ol class="callouts"><li><span>UNIQUE spills each town once.</span></li><li><span>L5# means the whole spilled list, so SUMIFS gives one total per town.</span></li><li><span>ROWS(UNIQUE(...)) counts how many different towns.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l11-unique.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-sort">Previous section</a>
+    <button type="button" class="btn" data-read-section="unique" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-choose-tool" data-read-section="unique" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:unique">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-choose-tool">
+  <h2>Formulas, buttons or PivotTables?</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>You now have three ways to pull out part of your data. Each one has a place.</p><ul><li><strong>The Filter button</strong> is best for a quick look. Click, check, clear. Nothing is left behind on the sheet.</li><li><strong>A PivotTable</strong> is best when you want totals and counts, and want to change the view by dragging fields around.</li><li><strong>FILTER, SORT and UNIQUE</strong> are best when you want a list that stays on the sheet and keeps itself up to date, such as "overdue loans" or "orders still to ship".</li></ul><p>A good test: if someone will look at the same list every day or every week, use a formula. If you only need the answer once, use the button.</p><p>One more tip. Put dynamic array formulas on their own sheet, with a clear heading above each one, such as "Mapleford sales, biggest first". People then know what the list is, and nothing else on the sheet gets in the way of a spill as the list grows. Add a note with the cell that holds any input, such as the town in H2, so others know what they can change.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-unique">Previous section</a>
+    <button type="button" class="btn" data-read-section="choose-tool" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="choose-tool" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:choose-tool">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>#SPILL!</strong> Something is in the way. Clear the cells below and to the right.</li><li><strong>#CALC! from FILTER.</strong> Nothing matched. Add a third part such as "None".</li><li><strong>#NAME? in someone else's Excel.</strong> Their version does not have these functions.</li><li><strong>Wrong rows with two tests.</strong> Put brackets around each test, and multiply for "and".</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-choose-tool">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-review" data-read-section="mistakes" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-review">
+  <h2>Spaced review: lessons 8 to 10</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li>Names: type a name in the Name Box. <kbd>Ctrl</kbd>+<kbd>F3</kbd> opens Name Manager. Tables grow, and =SUM(Sales[Amount]) picks up new rows.</li><li>PivotTables: Insert &gt; PivotTable. Drag fields to Rows, Columns and Values. Change Count to Sum in Value Field Settings. Group dates by month.</li><li>Slicers show what is filtered and can control more than one PivotTable. PivotTables need a refresh: <kbd>Alt</kbd>+<kbd>F5</kbd> for one, <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>F5</kbd> for all.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="review" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="review" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:review">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. A live list of overdue loans</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. A live list of overdue loans</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Quillbrook library wants a list of overdue books that updates every day.</p></div>
+      <p class="block-label">Steps</p><ol><li>On a new sheet, type =SORT(FILTER(Loans!B5:E500, (Loans!E5:E500&lt;TODAY())*(Loans!F5:F500="No"), "Nothing overdue"), 4, 1).</li><li>Leave the cells below empty.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The list shows every overdue book, oldest due date first. Tomorrow it updates without anyone touching it.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-review">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. A growing town summary</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. A growing town summary</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Mapleford co-op sells in more towns every few months and wants totals per town.</p></div>
+      <p class="block-label">Steps</p><ol><li>In H5, type =SORT(UNIQUE(C5:C300)).</li><li>In I5, type =SUMIFS(E5:E300, C5:C300, H5#).</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">Every town appears once, A to Z, with its total. A new town shows up as soon as its first sale is added.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="11">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="11">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>What does #SPILL! mean, and how do you fix it?</li><li>How is SORT different from the Sort button?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>The answer has no room to spill. Clear the cells in the way.</li><li>SORT makes a sorted copy that updates when the data changes. The Sort button changes the data itself.</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l11-cheat"><h2>FILTER, SORT and UNIQUE</h2><ul><li>=FILTER(range, test, &quot;None&quot;). Both tests: (a)*(b). Either: (a)+(b).</li><li>=SORT(range, col, -1) for largest first. SORTBY sorts by another column.</li><li>=UNIQUE(range). =ROWS(H5#) counts a spill. H5# means the whole spill.</li><li>#SPILL!: clear the way. #CALC!: add a &quot;None&quot; part.</li><li>Excel 2021 or Microsoft 365 only.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="11">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:11:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in the program. Windows, Mac, and the program for the web can look a little different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-level-2-canada/lesson-11-practice.xlsx" download="lesson-11-practice.xlsx">Practice file: lesson-11-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 6.9 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-11-answers.xlsx" download="lesson-11-answers.xlsx">Answer file: lesson-11-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 8.1 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l11-tryit" id="l11-tryit">
+  <h2>Try it: Filter and sort the sales</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Sales has the 12 sales from Lesson 9 in B5:E16.</p><ol><li>In H5, use FILTER to show the Mapleford rows, with "None" for no match. In N2, count the rows with ROWS(H5#).</li><li>In H12, use SORT to sort B5:E16 by Amount, largest first.</li><li>In M5, use UNIQUE on the towns, and in M10 count them with ROWS.</li></ol><p>Type the answers you see after you build the formulas. You need the open file; the answers are not in these steps. The # in a formula like H5# needs Excel 2021 or Microsoft 365. In LibreOffice or Google Sheets the answer file may show #NAME? in those cells.</p></div>
+  <form class="tryit-form" data-tryit="l11-tryit" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l11-tryit-1">Number of Mapleford rows</label>
+    <input id="f-l11-tryit-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l11-tryit-1" data-hash="7c50f33ef980621c0612f290" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l11-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l11-tryit-2">Biggest amount at the top of the sorted list</label>
+    <input id="f-l11-tryit-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l11-tryit-2" data-hash="d0bc5716580f7b7f547029bc" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l11-tryit-2" role="status"></span></p><p class="tryit-field"><label for="f-l11-tryit-3">Number of towns in M10</label>
+    <input id="f-l11-tryit-3" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l11-tryit-3" data-hash="6dc16c93f9d90a3031b16515" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l11-tryit-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l11-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l11-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l11-more" id="l11-more">
+  <h2>Practice more: Two conditions</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. It has the same 12 sales. H2 holds the amount 50. The # in a formula like H5# needs Excel 2021 or Microsoft 365. In LibreOffice or Google Sheets the answer file may show #NAME? in those cells.</p><ol><li>In H5, use FILTER to show rows where the amount is H2 or more.</li><li>In M5, count those rows with ROWS(H5#).</li><li>In M6, add the amounts in the Quillbrook rows using SUM and FILTER.</li></ol><p>Type the answers you see.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-level-2-canada/lesson-11-more-practice.xlsx" download="lesson-11-more-practice.xlsx">Practice file: lesson-11-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7 KB</span></li><li data-extra-solved="l11-more" hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-11-more-answers.xlsx" download="lesson-11-more-answers.xlsx">Answer file: lesson-11-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 8 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l11-more" data-extra="1" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l11-more-1">Rows with 50 or more in M5</label>
+    <input id="f-l11-more-1" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l11-more-1" data-hash="5a3a895129aa585b5902ed2f" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l11-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l11-more-2">Quillbrook total in M6</label>
+    <input id="f-l11-more-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l11-more-2" data-hash="2cdbb666cd6d72b6f7836cc8" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l11-more-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-extra-tried="l11-more">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l11-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-us/office/filter-function-f4f7cb66-82eb-4767-8f7c-4877ad80c759" target="_blank" rel="noopener noreferrer">Microsoft Support, FILTER function <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/sort-function-22f63bd0-ccc8-492f-953d-c20e8e44b86c" target="_blank" rel="noopener noreferrer">Microsoft Support, SORT function <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/unique-function-c5ab87fd-30a3-4ce9-9d1a-40204fb85e1e" target="_blank" rel="noopener noreferrer">Microsoft Support, UNIQUE function <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../terms/">Terms</a> · <a href="../../../refunds/">Refunds</a> · <a href="../../../privacy/">Privacy</a><span data-backend-only> · <a href="../../../verify/">Verify certificate</a></span> · <a href="../../../walkthrough/">For councils</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/phase1-app.js"></script>
+</body>
+</html>

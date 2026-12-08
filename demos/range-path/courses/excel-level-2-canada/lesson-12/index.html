@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="Find and fix formula errors">
+  <title>Lesson 12 — Find and fix formula errors · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-12/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 12 — Find and fix formula errors · LearnHere">
+  <meta property="og:description" content="Find and fix formula errors">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-12/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="stylesheet" href="../../../assets/phase1.css">
+  <script src="../../../assets/backend-config.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-level-2-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel Level 2</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Level 2 (Canada)</a><span class="crumb-here">Lesson 12</span></p>
+<p class="step-label">Lesson 12 of 14 · about 62 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="12" aria-label="Lesson 12 of 14"><span style="width:86%"></span></div>
+<h1>Find and fix formula errors</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 10</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-why-audit">Previous section</a> <a class="btn" data-section-next href="#section-error-codes">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-why-audit" data-section-link="1">Every sheet has mistakes</a> <span class="meta">2 min</span></li><li><a href="#section-error-codes" data-section-link="2">What the error codes mean</a> <span class="meta">2 min</span></li><li><a href="#section-error-checking" data-section-link="3">Green triangles and Error Checking</a> <span class="meta">2 min</span></li><li><a href="#section-trace" data-section-link="4">Trace Precedents and Dependents</a> <span class="meta">2 min</span></li><li><a href="#section-show-evaluate" data-section-link="5">Show Formulas and Evaluate Formula</a> <span class="meta">2 min</span></li><li><a href="#section-check-habits" data-section-link="6">A five-minute check before you share</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="8">Worked example 1. A total that is off by $250</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="9">Worked example 2. Where does this rate come from?</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-why-audit">
+  <h2>Every sheet has mistakes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Any sheet that many people have touched over the years can hold a mistake, and big sheets are the hardest to check by eye. A wrong total can send the wrong invoice, order too much stock, or put a wrong number in front of a board.</p><p>The good news is that Excel has tools to find mistakes, and most errors fall into a few patterns. This lesson covers what each error code means, and four tools on the <strong>Formulas</strong> tab that show how a sheet works:</p><ul><li><strong>Error Checking</strong></li><li><strong>Trace Precedents</strong> and <strong>Trace Dependents</strong></li><li><strong>Show Formulas</strong></li><li><strong>Evaluate Formula</strong></li></ul><p>Checking is a normal part of the job, not a sign that you did something wrong. Build the habit of checking before you share.</p></div>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="why-audit" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-error-codes" data-read-section="why-audit" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:why-audit">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-error-codes">
+  <h2>What the error codes mean</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>#DIV/0!</strong> You divided by zero or by an empty cell. Check the cell you divide by, or use IFERROR with a clear message once you know the formula is right.</li><li><strong>#N/A</strong> A lookup found nothing. Check the value for spaces or a text versus number mix, or add "Not found" to XLOOKUP.</li><li><strong>#NAME?</strong> Excel does not know a word in the formula. A function name is misspelled, such as =SUMM(), a name was deleted, or text is missing its quote marks.</li><li><strong>#REF!</strong> The formula points at a cell that was deleted. Undo the delete if you can. If not, rewrite the reference.</li><li><strong>#VALUE!</strong> The wrong kind of data, such as text in a sum with + signs, or ranges of different sizes in SUMIFS.</li><li><strong>#SPILL!</strong> A dynamic array has no room. Clear the way.</li><li><strong>######</strong> Not an error. The column is too narrow, or a date is negative. Widen the column.</li></ul><p>Knowing the code tells you where to look first.</p></div>
+<form class="block block-instant" data-block="check" data-check="l12-check-codes" id="l12-check-codes">
+  <fieldset class="q"><legend>After a coworker deleted column C, a total that used to work now shows #REF!. What happened?</legend><label class="option"><input type="radio" name="l12-check-codes" value="A"> <span>The formula still points at a cell that was deleted</span></label><label class="option"><input type="radio" name="l12-check-codes" value="B"> <span>The column is too narrow to show the result</span></label><label class="option"><input type="radio" name="l12-check-codes" value="C"> <span>A number in the total is stored as text now</span></label><label class="option"><input type="radio" name="l12-check-codes" value="D"> <span>The total divides by a cell that is now empty</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"ace7414c8991a5e07fdf999b","sealed":"389465e226bea35cf94407cff4199fd193a999789d5d995e8c8653f259046a9e0550774d3813cafec344b695b616d2cd4a6248b2a1e4d313d5e8d045b500f33fa0343abbd9995f2e7887e85ec83ddcdc431fe778894cb53fc6f20c4136c8a45280980d690991c4f522f9304d684032ff24cc00e1546aae551eff8155f109fdf455f77e3f93c0a88b002c570520aeae22366252","course":"excel-level-2-canada","qid":"l12-check-codes"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-why-audit">Previous section</a>
+    <button type="button" class="btn" data-read-section="error-codes" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-error-checking" data-read-section="error-codes" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:error-codes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-error-checking">
+  <h2>Green triangles and Error Checking</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>A small green triangle in the top-left corner of a cell means Excel thinks something may be wrong. Click the cell and then the warning icon to see why. Common reasons are a number stored as text, or a formula that is different from the ones around it.</p><p>The second one is important. If every cell in a column says =C5*D5, =C6*D6 and so on, and one says =C9*0.05, that cell is probably a mistake or a typed-over number. Excel flags it as <strong>Inconsistent Formula</strong>.</p><p>To check the whole sheet, click <strong>Formulas &gt; Error Checking</strong>. Excel steps through each flagged cell. For each one, you can fix it, get help, or click <strong>Ignore Error</strong> if you are sure it is fine.</p><p>Do not ignore warnings without reading them. A green triangle on a total is worth one minute of your time.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l12-error-checking">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: A green triangle marks a cell Excel thinks is wrong. Error Checking steps thr… (scroll sideways)"><img src="../../../media/excel-level-2-canada/l12-error-checking.svg" alt="Drawing of Formulas &gt; Error Checking. Cell E9 shows 1250 with a green triangle, and the formula bar shows the typed number 1250 instead of a formula. The Error Checking box says Inconsistent Formula and offers Copy Formula from Above." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">A green triangle marks a cell Excel thinks is wrong. Error Checking steps through each one.</p><ol class="callouts"><li><span>Formulas &gt; Error Checking.</span></li><li><span>The green triangle on E9.</span></li><li><span>Excel says why: this cell does not match its neighbours.</span></li><li><span>Copy Formula from Above puts =C9*D9 back.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l12-error-checking.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-error-codes">Previous section</a>
+    <button type="button" class="btn" data-read-section="error-checking" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-trace" data-read-section="error-checking" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:error-checking">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-trace">
+  <h2>Trace Precedents and Dependents</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Click a cell with a formula, then click <strong>Formulas &gt; Trace Precedents</strong>. Blue arrows point from every cell the formula uses. A dotted line with a sheet icon means the formula uses another sheet.</p><p><strong>Trace Dependents</strong> goes the other way. Click a cell, such as a tax rate, and the arrows show every formula that uses it. Use this before you change or delete a cell, so you know what will be affected.</p><p>Click <strong>Remove Arrows</strong> to clear them.</p><p>Tracing is the fastest way to answer "Where does this number come from?" when you open someone else's workbook.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-error-checking">Previous section</a>
+    <button type="button" class="btn" data-read-section="trace" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-show-evaluate" data-read-section="trace" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:trace">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-show-evaluate">
+  <h2>Show Formulas and Evaluate Formula</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p><strong>Show Formulas</strong> shows every formula on the sheet instead of its result. Press <kbd>Ctrl</kbd>+<kbd>`</kbd> (the key to the left of 1) or click <strong>Formulas &gt; Show Formulas</strong>. Press it again to go back.</p><p>This makes typed-over numbers easy to spot. In a column of formulas, a cell that shows 1250 instead of =C9*D9 is a typed value. Someone may have typed over the formula to "fix" a total, and now it will never update.</p><p><strong>Evaluate Formula</strong> walks through a long formula one step at a time. Click the cell, then <strong>Formulas &gt; Evaluate Formula</strong>, and click <strong>Evaluate</strong> to see each part worked out. It is the best tool for nested IF, IFS and lookups that give a strange result.</p><p><strong>On the web:</strong> Microsoft's help page for Evaluate Formula lists the Excel apps only (checked December 2026), so the button may be missing in your browser. If it is, use the Excel app, or test the parts of the formula in spare cells.</p><p>You can also select part of a formula in the formula bar and press <kbd>F9</kbd> to see what that part gives. Press <kbd>Esc</kbd> afterwards, or the result replaces that part of the formula.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l12-show-formulas">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: Show Formulas shows the formulas instead of the results. A plain number stand… (scroll sideways)"><img src="../../../media/excel-level-2-canada/l12-show-formulas.svg" alt="Drawing of Show Formulas turned on. Column E shows =C5*D5, =C6*D6 and =C8*D8, but E9 shows the plain number 1250, so it is a typed-over value." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Show Formulas shows the formulas instead of the results. A plain number stands out.</p><ol class="callouts"><li><span>Formulas &gt; Show Formulas, or Ctrl with the grave accent key (left of 1).</span></li><li><span>A real formula.</span></li><li><span>A typed number where a formula should be.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l12-show-formulas.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-trace">Previous section</a>
+    <button type="button" class="btn" data-read-section="show-evaluate" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-check-habits" data-read-section="show-evaluate" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:show-evaluate">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-check-habits">
+  <h2>A five-minute check before you share</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>Press <kbd>Ctrl</kbd>+<kbd>`</kbd> and scan for typed numbers in formula columns.</li><li>Run Error Checking.</li><li>Check one total by hand or with a different method, such as a PivotTable or the status bar sum.</li><li>Test edge values in any IF or IFS, as in Lesson 4.</li><li>Look at the ends of ranges. Does the total include the last row?</li></ol><p>The status bar at the bottom of the window shows the Sum, Average and Count of any cells you select. It is a quick second opinion on a total.</p><p>If you find a mistake in someone else's sheet, tell them what you found and how you checked it. Add a comment on the cell, as Lesson 13 shows, rather than quietly changing their work.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-show-evaluate">Previous section</a>
+    <button type="button" class="btn" data-read-section="check-habits" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="check-habits" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:check-habits">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>A total never changes.</strong> It was typed over. Show Formulas finds it.</li><li><strong>Ignoring green triangles.</strong> Read each one before you click Ignore.</li><li><strong>Deleting a cell other formulas use.</strong> Trace Dependents first.</li><li><strong>F9 left a number in the formula.</strong> Press Esc instead of Enter.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-check-habits">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. A total that is off by $250</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. A total that is off by $250</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Willowbend hall booking sheet totals $4,150, but the receipts add to $4,400.</p></div>
+      <p class="block-label">Steps</p><ol><li>Click Formulas &gt; Show Formulas and look down the Amount column.</li><li>Row 18 shows 0 where the other rows show a formula.</li><li>Retype the formula from the row above.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The total is now $4,400. Someone had typed 0 over a $250 booking.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. Where does this rate come from?</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Where does this rate come from?</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Mapleford store's price sheet uses a rate nobody can find.</p></div>
+      <p class="block-label">Steps</p><ol><li>Click a price and use Trace Precedents.</li><li>A dotted arrow points to another sheet. Double-click the arrow and pick the cell.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">The rate is on a hidden sheet called Old. The owner moves it to the Inputs sheet and names it.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="12">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="12">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>What does #NAME? usually mean?</li><li>Why check Trace Dependents before deleting a cell?</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>Excel does not know a word in the formula, often a misspelled function or a deleted name.</li><li>It shows which formulas use the cell, so you know what would break.</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l12-cheat"><h2>Find and fix formula errors</h2><ul><li>#DIV/0! divide by zero. #N/A not found. #NAME? unknown word. #REF! deleted cell. #VALUE! wrong data type.</li><li>Formulas &gt; Error Checking. Read green triangles.</li><li>Trace Precedents: where it comes from. Trace Dependents: what uses it.</li><li>Ctrl+ Show Formulas. Evaluate Formula steps through. F9 then Esc.</li><li>Status bar sum is a quick second check.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="12">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:12:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in the program. Windows, Mac, and the program for the web can look a little different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-level-2-canada/lesson-12-practice.xlsx" download="lesson-12-practice.xlsx">Practice file: lesson-12-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7.2 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-12-answers.xlsx" download="lesson-12-answers.xlsx">Answer file: lesson-12-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7.2 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l12-tryit" id="l12-tryit">
+  <h2>Try it: Find the broken cells</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Budget has a column of formulas with two problems.</p><ol><li>Click Formulas &gt; Show Formulas and find the typed-over cell in column E.</li><li>Run Error Checking and find the cell with #DIV/0!.</li><li>Fix both, then read the new total in E15.</li></ol><p>Type the answers you see after you make the fixes. You need the open file; the answers are not in these steps.</p></div>
+  <form class="tryit-form" data-tryit="l12-tryit" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l12-tryit-1">Typed-over cell</label>
+    <input id="f-l12-tryit-1" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l12-tryit-1" data-hash="5629576771108d8be981f5da,86b56983c22baf90a0d0cb73" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l12-tryit-2">Cell with #DIV/0!</label>
+    <input id="f-l12-tryit-2" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l12-tryit-2" data-hash="21faa60279aa257602e38224,78a3e542a1ac4efafc3756e9" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-tryit-2" role="status"></span></p><p class="tryit-field"><label for="f-l12-tryit-3">New total in E15</label>
+    <input id="f-l12-tryit-3" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l12-tryit-3" data-hash="7934291eb65d4f147d209acb" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-tryit-3" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l12-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l12-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l12-more" id="l12-more">
+  <h2>Practice more: Read an error code</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Errors has five formulas in C5:C9, each with a different error.</p><ol><li>For each, write the error code in column D.</li><li>Fix each formula using the hint in column B.</li><li>Read the fixed result in C7.</li></ol><p>Type the answers you see.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-level-2-canada/lesson-12-more-practice.xlsx" download="lesson-12-more-practice.xlsx">Practice file: lesson-12-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7 KB</span></li><li data-extra-solved="l12-more" hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-12-more-answers.xlsx" download="lesson-12-more-answers.xlsx">Answer file: lesson-12-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l12-more" data-extra="1" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l12-more-1">Error code in C6 before the fix</label>
+    <input id="f-l12-more-1" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l12-more-1" data-hash="f66bfdec0ba0ab066f50af48,bb9f1b4432842f29218fc72c,13d805eacd1831b6de52c436,09dc2a98b77f131b1bd27232" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l12-more-2">Fixed result in C7</label>
+    <input id="f-l12-more-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l12-more-2" data-hash="2b8fd8194d12882c70f5aeed" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l12-more-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-extra-tried="l12-more">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l12-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-us/office/evaluate-a-nested-formula-one-step-at-a-time-59a201ae-d1dc-4b15-8586-a70aa409b8a7" target="_blank" rel="noopener noreferrer">Microsoft Support, Evaluate a nested formula one step at a time <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/display-the-relationships-between-formulas-and-cells-a59bef2b-3701-46bf-8ff1-d3518771d507" target="_blank" rel="noopener noreferrer">Microsoft Support, Display the relationships between formulas and cells <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../terms/">Terms</a> · <a href="../../../refunds/">Refunds</a> · <a href="../../../privacy/">Privacy</a><span data-backend-only> · <a href="../../../verify/">Verify certificate</a></span> · <a href="../../../walkthrough/">For councils</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/phase1-app.js"></script>
+</body>
+</html>

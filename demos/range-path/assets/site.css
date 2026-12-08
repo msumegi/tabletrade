@@ -1345,6 +1345,12 @@ kbd { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.9em; p
   .figure-pan-hint { display: block; }
 }
 
+/* Excel Level 2 (QA X2-m3): the drawings are 720 wide with 12.5 px type, so the phone scroller is 960 px
+   (a 1.33 scale) and the smallest type in a drawing renders at about 16.7 px. Overflow stays in the scroller. */
+@media (max-width: 640px) {
+  body[data-course-gate="excel-level-2-canada"] .figure-scroll--pan img { width: 960px; min-width: 960px; }
+}
+
 /* Outlook & Workplace Email: phone-legible drawings, do not shrink a wide SVG to 320px. */
 body[data-course-gate="outlook-workplace-email"] .figure-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 body[data-course-gate="outlook-workplace-email"] .block-figure .figure-scroll > img { display: block; width: 100%; height: auto; }

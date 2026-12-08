@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#123c2e">
+  <meta name="application-name" content="LearnHere">
+  <meta name="description" content="Split and join text">
+  <title>Lesson 2 — Split and join text · LearnHere</title>
+  <link rel="canonical" href="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-2/">
+  <meta property="og:site_name" content="LearnHere">
+  <meta property="og:title" content="Lesson 2 — Split and join text · LearnHere">
+  <meta property="og:description" content="Split and join text">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rangeroadtech.com/demos/range-path/courses/excel-level-2-canada/lesson-2/">
+  <meta property="og:image" content="https://rangeroadtech.com/demos/range-path/og.jpg">
+  <meta property="og:image:alt" content="LearnHere — a grain terminal on the prairie">
+  <meta property="og:locale" content="en_CA">
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../../favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../apple-touch.png">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="stylesheet" href="../../../assets/phase1.css">
+  <script src="../../../assets/backend-config.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-course-gate="excel-level-2-canada">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="site-bar">
+      <a class="brand" href="../../../">
+        <svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>
+        <span class="brand-text"><span class="brand-name">LearnHere</span><span class="brand-sub">Practical skills for rural adult learners</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
+    <nav id="site-nav" class="is-collapsed" aria-label="Main">
+      <div class="site-bar"><ul><li><a href="../../../courses/">Courses</a></li><li><a href="../">Excel Level 2</a></li><li><a href="../../../privacy/">Privacy</a></li></ul></div>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap">
+<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">Microsoft Excel Level 2 (Canada)</a><span class="crumb-here">Lesson 2</span></p>
+<p class="step-label">Lesson 2 of 14 · about 62 min with practice and quiz</p>
+<div class="bar" role="progressbar" aria-valuemin="1" aria-valuemax="14" aria-valuenow="2" aria-label="Lesson 2 of 14"><span style="width:14%"></span></div>
+<h1>Split and join text</h1>
+<div class="section-picker">
+  <p class="section-now">Section <span data-section-now>1</span> of 11</p>
+  <p class="actions"><a class="btn btn-secondary" data-section-prev href="#section-why-split">Previous section</a> <a class="btn" data-section-next href="#section-text-to-columns">Next section</a></p>
+  <details>
+    <summary>Sections in this lesson</summary>
+    <ol><li><a href="#section-why-split" data-section-link="1">Why split and join text</a> <span class="meta">2 min</span></li><li><a href="#section-text-to-columns" data-section-link="2">Text to Columns</a> <span class="meta">2 min</span></li><li><a href="#section-flash-fill" data-section-link="3">Flash Fill</a> <span class="meta">2 min</span></li><li><a href="#section-left-right-len" data-section-link="4">LEFT, RIGHT, MID and LEN</a> <span class="meta">2 min</span></li><li><a href="#section-join" data-section-link="5">Join text with &amp; and TEXTJOIN</a> <span class="meta">2 min</span></li><li><a href="#section-substitute" data-section-link="6">Swap part of the text with SUBSTITUTE</a> <span class="meta">2 min</span></li><li><a href="#section-which-tool" data-section-link="7">Pick the right tool</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="8">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="9">Worked example 1. Split full names for a mailing list</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="10">Worked example 2. Pull the colour from a product code</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="11">Self-check</a> <span class="meta">5 min</span></li></ol>
+  </details>
+</div>
+<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<section class="lesson-section longform reading" id="section-why-split">
+  <h2>Why split and join text</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Data often comes with too much in one cell, or too little. A sign-up form puts "Dana Okafor" in one cell, but you need first and last names apart to sort by last name. A product list has a code like "HW-2041-RED" and you need the colour on its own. A report needs three town names joined in one cell for a heading.</p><p>Excel has three main ways to do this: <strong>Text to Columns</strong>, <strong>Flash Fill</strong> and text formulas. Each one fits a different job. This lesson shows when to use which, and how to check that the result is right before you rely on it.</p><p>Work on a copy, or leave empty columns to the right of the data before you start. Splitting text writes into the next columns and can cover data that is already there.</p></div>
+  <p class="actions">
+    
+    <button type="button" class="btn" data-read-section="why-split" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-text-to-columns" data-read-section="why-split" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:why-split">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-text-to-columns">
+  <h2>Text to Columns</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p><strong>Text to Columns</strong> splits one column into several, using a character such as a space, a comma or a dash.</p><ol><li>Select the column to split.</li><li>Click <strong>Data &gt; Text to Columns</strong>.</li><li>Pick <strong>Delimited</strong>, then <strong>Next</strong>.</li><li>Tick the character that separates the parts, such as <strong>Space</strong> or <strong>Other</strong> with a dash typed in.</li><li>Click <strong>Next</strong>, choose where the results go in <strong>Destination</strong>, then <strong>Finish</strong>.</li></ol><p>The result is plain values, not formulas. If the original data changes, the split does not update.</p><p>Watch for names with more than two parts, such as "Mary Anne Fehr" or "Van der Berg". A space split puts them into three columns. Check the result and fix those rows by hand.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l2-text-to-columns">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: Data &gt; Text to Columns splits one column into several at a character you pick. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l2-text-to-columns.svg" alt="Drawing of the Text to Columns wizard, step 2 of 3, open over a list of full names. Space is ticked as the separator, and the preview shows Dana and Okafor in two parts." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Data &gt; Text to Columns splits one column into several at a character you pick.</p><ol class="callouts"><li><span>Select the names, then Data &gt; Text to Columns. Pick Delimited.</span></li><li><span>Tick Space as the separator.</span></li><li><span>Check the preview.</span></li><li><span>Click Next, set the Destination, then Finish.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l2-text-to-columns.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-why-split">Previous section</a>
+    <button type="button" class="btn" data-read-section="text-to-columns" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-flash-fill" data-read-section="text-to-columns" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:text-to-columns">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-flash-fill">
+  <h2>Flash Fill</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p><strong>Flash Fill</strong> watches a pattern you type and fills the rest of the column for you.</p><ol><li>Next to the data, type the result you want for the first row. For "Dana Okafor", type "dana.okafor@example.org".</li><li>Start typing the second one, or press <kbd>Ctrl</kbd>+<kbd>E</kbd>, or click <strong>Data &gt; Flash Fill</strong>.</li><li>Excel fills the column with the same pattern.</li></ol><p>Flash Fill is fast for names, codes and emails. Like Text to Columns, it gives values, not formulas, so it does not update when the data changes.</p><p>Always check a few rows. If Excel guessed wrong, type one or two more examples and run Flash Fill again. It learns from the extra examples.</p></div>
+<form class="block block-instant" data-block="check" data-check="l2-check-flash" id="l2-check-flash">
+  <fieldset class="q"><legend>You typed &quot;dana.okafor@example.org&quot; next to &quot;Dana Okafor&quot;. Which key runs Flash Fill for the rest of the column?</legend><label class="option"><input type="radio" name="l2-check-flash" value="A"> <span>Ctrl+D, which copies the cell above down the column</span></label><label class="option"><input type="radio" name="l2-check-flash" value="B"> <span>Ctrl+F, which opens the Find box for the sheet</span></label><label class="option"><input type="radio" name="l2-check-flash" value="C"> <span>Ctrl+E, which fills the column from your example</span></label><label class="option"><input type="radio" name="l2-check-flash" value="D"> <span>Ctrl+R, which copies the cell on the left to the right</span></label></fieldset>
+  <p class="actions"><button type="submit" class="btn">Check my answer</button></p>
+  <p class="feedback" role="status" hidden></p>
+  <script type="application/json" class="check-key">{"hash":"15b9659b4a373a81853f6156","sealed":"92f3b657638defb78470a14f7d1e2f174f4134cb950f717861dc343610628ffe563695443f5cc7b50bfdd855ce04d0bdf5a753a6959336cd46c532fb5bda91e05712d1f8ea33cc1cdf46d62cbcff1dda0188fdd7bd6429e8f4233d881eeb2b4c6bfaaa1b24f16a5780138bb7a866416a3b","course":"excel-level-2-canada","qid":"l2-check-flash"}</script>
+</form>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-text-to-columns">Previous section</a>
+    <button type="button" class="btn" data-read-section="flash-fill" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-left-right-len" data-read-section="flash-fill" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:flash-fill">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-left-right-len">
+  <h2>LEFT, RIGHT, MID and LEN</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Text formulas update when the data changes. Use them when the data will keep coming in.</p><ul><li><strong>LEFT(text, n)</strong> gives the first n characters. =LEFT("HW-2041-RED", 2) gives "HW".</li><li><strong>RIGHT(text, n)</strong> gives the last n characters. =RIGHT("HW-2041-RED", 3) gives "RED".</li><li><strong>MID(text, start, n)</strong> gives n characters from a start position. =MID("HW-2041-RED", 4, 4) gives "2041".</li><li><strong>LEN(text)</strong> counts the characters, including spaces and dashes. =LEN("HW-2041-RED") gives 11.</li></ul><p>These work well when every code has the same shape. If the parts change length, Text to Columns or Flash Fill may be easier.</p><p>A number that comes out of LEFT, RIGHT or MID is text. To use it in maths, wrap it in VALUE: =VALUE(MID(B5, 4, 4)).</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-flash-fill">Previous section</a>
+    <button type="button" class="btn" data-read-section="left-right-len" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-join" data-read-section="left-right-len" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:left-right-len">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-join">
+  <h2>Join text with &amp; and TEXTJOIN</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>To join text, use the <strong>&amp;</strong> sign. =C5&amp;" "&amp;D5 joins a first name, a space and a last name. The space goes in quotes.</p><p>You can mix in other text: ="Hi "&amp;C5&amp;"," gives "Hi Dana,".</p><p><strong>TEXTJOIN</strong> joins a whole range with a separator. It can skip empty cells.</p><p>=TEXTJOIN(", ", TRUE, C5:C8)</p><p>The first part is the separator, here a comma and a space. TRUE means skip empty cells. The last part is the range. If C5:C8 holds Willowbend, an empty cell, Quillbrook and Mapleford, the result is "Willowbend, Quillbrook, Mapleford".</p><p>TEXTJOIN needs Excel 2019 or later. In older Excel, use the &amp; sign. This was checked on Microsoft Support in December 2026.</p></div>
+<figure class="block block-figure block-illustration" data-block="figure" id="fig-l2-textjoin">
+  <div class="figure-scroll figure-scroll--pan" tabindex="0" role="region" aria-label="Drawing: TEXTJOIN puts a separator between each part. TRUE skips the empty cell. (scroll sideways)"><img src="../../../media/excel-level-2-canada/l2-textjoin.svg" alt="Drawing of TEXTJOIN in Excel. C5 to C8 hold Willowbend, an empty cell, Quillbrook and Mapleford. E5 is selected, the formula bar shows =TEXTJOIN(&quot;, &quot;, TRUE, C5:C8), and E5 shows Willowbend, Quillbrook, Mapleford." loading="lazy" decoding="async"></div>
+  <p class="figure-pan-hint">Swipe or scroll sideways to see the whole drawing.</p>
+  <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">TEXTJOIN puts a separator between each part. TRUE skips the empty cell.</p><ol class="callouts"><li><span>The separator, then TRUE, then the range.</span></li><li><span>C6 is empty. TRUE means it is skipped, so there is no double comma.</span></li><li><span>The joined text.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l2-textjoin.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+</figure>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-left-right-len">Previous section</a>
+    <button type="button" class="btn" data-read-section="join" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-substitute" data-read-section="join" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:join">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-substitute">
+  <h2>Swap part of the text with SUBSTITUTE</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Sometimes you need to change one character inside text, in a formula. <strong>SUBSTITUTE</strong> does that.</p><p>=SUBSTITUTE(B5, "-", " ") turns "HW-2041-RED" into "HW 2041 RED". The parts are: the text, what to find, and what to put in its place.</p><p>To remove a character, replace it with nothing, shown as two quote marks with nothing between: =SUBSTITUTE(B5, "-", "") gives "HW2041RED".</p><p>Phone numbers are a common use. A list might mix "403-555-0172", "403 555 0172" and "(403) 555-0172". Removing the dashes, spaces and brackets with a few SUBSTITUTE steps gives every number the same shape, so you can sort them or find duplicates.</p><p>SUBSTITUTE matches capitals exactly. "red" and "RED" are different to it.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-join">Previous section</a>
+    <button type="button" class="btn" data-read-section="substitute" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-which-tool" data-read-section="substitute" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:substitute">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-which-tool">
+  <h2>Pick the right tool</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><p>Use this rule of thumb:</p><ul><li><strong>One-time clean-up, simple split:</strong> Text to Columns.</li><li><strong>One-time clean-up, a pattern that is easy to show:</strong> Flash Fill.</li><li><strong>Data that will keep changing, or a sheet others will reuse:</strong> formulas such as LEFT, RIGHT, MID, &amp; and TEXTJOIN.</li></ul><p>When in doubt, use formulas. They show how you got the answer, and they update by themselves. You can always paste them as values later.</p></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-substitute">Previous section</a>
+    <button type="button" class="btn" data-read-section="which-tool" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-mistakes" data-read-section="which-tool" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:which-tool">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-mistakes">
+  <h2>Common mistakes and fixes</h2>
+  <p class="meta">About 2 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ul><li><strong>Text to Columns wrote over the next column.</strong> Leave empty columns, or set the Destination first.</li><li><strong>Flash Fill guessed the wrong pattern.</strong> Give it one or two more examples.</li><li><strong>No space between joined names.</strong> Add " " between the parts: =C5&amp;" "&amp;D5.</li><li><strong>Maths on a code part gives an error.</strong> Wrap it in VALUE.</li></ul></div>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-which-tool">Previous section</a>
+    <button type="button" class="btn" data-read-section="mistakes" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:mistakes">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-1">
+  <h2>Worked example 1. Split full names for a mailing list</h2>
+  <p class="meta">About 6 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 1. Split full names for a mailing list</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>A Quillbrook seniors centre has full names in column B and needs last names to sort the list.</p></div>
+      <p class="block-label">Steps</p><ol><li>Insert two empty columns after column B.</li><li>Select column B and use Data &gt; Text to Columns, Delimited, with Space ticked.</li><li>Set Destination to C5, then Finish.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">First names are in column C and last names in column D. Two names with three parts are fixed by hand.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:worked-example-1">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-worked-example-2">
+  <h2>Worked example 2. Pull the colour from a product code</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <aside class="block block-example" data-block="workedExample"><h3>Worked example 2. Pull the colour from a product code</h3>
+      <p class="block-label">Problem</p><div class="block-body"><p>Mapleford Hardware codes look like "HW-2041-RED". The colour is always the last three letters.</p></div>
+      <p class="block-label">Steps</p><ol><li>In C5, type =RIGHT(B5, 3) and fill down.</li><li>In D5, type =LEN(B5) to check that every code has 11 characters.</li></ol>
+      <p class="block-label">Result</p><div class="block-body"><p class="result-line">Column C shows the colours. One code shows 12 in column D, which points to a typing mistake to fix.</p></div>
+    </aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="2">Mark this section as read</button>
+    <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="2">Next section</a>
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:worked-example-2">Not read yet.</p>
+</section>
+<section class="lesson-section longform reading" id="section-self-check">
+  <h2>Self-check</h2>
+  <p class="meta">About 5 minutes.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block" data-block="prose"><ol><li>When should you use formulas instead of Text to Columns or Flash Fill?</li><li>Write a formula that joins a first name in C5 and a last name in D5 with a space between.</li></ol></div>
+<aside class="block block-check" data-block="check">
+  <p class="block-prompt">Answer in your own words first, then compare.</p>
+  <details>
+    <summary>Show a sample answer</summary>
+    <div class="block-body"><ol><li>When the data will keep changing or others will reuse the sheet, because formulas update by themselves.</li><li>=C5&amp;" "&amp;D5</li></ol></div>
+  </details>
+</aside>
+<aside class="cheat-sheet block" data-block="cheatSheet" id="l2-cheat"><h2>Split and join text</h2><ul><li>Data &gt; Text to Columns: split by space, comma or dash. Gives values.</li><li>Flash Fill: type one example, then Ctrl+E. Gives values. Check a few rows.</li><li>=LEFT(B5,2), =RIGHT(B5,3), =MID(B5,4,4), =LEN(B5). Wrap numbers in VALUE.</li><li>Join: =C5&amp;&quot; &quot;&amp;D5. =TEXTJOIN(&quot;, &quot;, TRUE, C5:C9) skips empty cells (Excel 2019 or later).</li><li>One-time job: Text to Columns or Flash Fill. Changing data: formulas.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
+  <p class="actions">
+    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn" data-read-section="self-check" data-lesson="2">Mark this section as read</button>
+    
+  </p>
+  <p class="meta" data-section-status="excel-level-2-canada:2:self-check">Not read yet.</p>
+</section>
+<h2>Practice files</h2>
+<p>Download a practice file and open it in the program. Windows, Mac, and the program for the web can look a little different. Each lesson's answer file shows up after you tick “I tried this” or get every answer right. The files are not locked: anyone can download them. Hiding them at first is only a nudge to try the task yourself.</p>
+<ul class="file-list"><li><a class="btn" href="../../../practice/excel-level-2-canada/lesson-02-practice.xlsx" download="lesson-02-practice.xlsx">Practice file: lesson-02-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7.3 KB</span></li><li data-solved-file hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-02-answers.xlsx" download="lesson-02-answers.xlsx">Answer file: lesson-02-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7.5 KB</span></li></ul>
+<section class="block block-assignment block-tryit" data-block="assignment" data-block-id="l2-tryit" id="l2-tryit">
+  <h2>Try it: Split names and build emails</h2>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file.</p><ol><li>On the sheet called Split, use Text to Columns to split the names in column B into first names in column C and last names in column D.</li><li>In column E, use Flash Fill to build emails in the pattern first.last@example.org, all in small letters.</li><li>On the sheet called Codes, use LEFT in C5 and LEN in E5 for the code in B5.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p></div>
+  <form class="tryit-form" data-tryit="l2-tryit" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l2-tryit-1">Last name in D7</label>
+    <input id="f-l2-tryit-1" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l2-tryit-1" data-hash="e96b438fa656cccf98ababc6" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l2-tryit-1" role="status"></span></p><p class="tryit-field"><label for="f-l2-tryit-2">Email in E7</label>
+    <input id="f-l2-tryit-2" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l2-tryit-2" data-hash="14ecb99c6181686c9c1f84a5" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l2-tryit-2" role="status"></span></p><p class="tryit-field"><label for="f-l2-tryit-3">First two letters of the code in C5</label>
+    <input id="f-l2-tryit-3" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l2-tryit-3" data-hash="0bb02932713f2fcaf012252b" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l2-tryit-3" role="status"></span></p><p class="tryit-field"><label for="f-l2-tryit-4">Length of the code in E5</label>
+    <input id="f-l2-tryit-4" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l2-tryit-4" data-hash="dd07d11f8d73f9a0e5eb24a2" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l2-tryit-4" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-assignment-done="l2-tryit">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-assignment-status="l2-tryit">Not marked done yet.</p>
+  <p class="meta">The answer file shows in Practice files after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+<section class="block block-tryit block-extra" data-block="extra-practice" data-block-id="l2-more" id="l2-more">
+  <h2>Practice more: Join town names for a heading</h2>
+  <p class="meta">About 15 minutes. Harder than the Try it. Extra practice: it does not change your certificate.</p>
+  <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
+  <div class="block-body"><p>Open the practice file. The sheet called Join lists the towns in a sample library co-op, with two empty cells.</p><ol><li>In C10, use TEXTJOIN to join C5:C9 with a comma and a space, skipping empty cells.</li><li>In C11, use &amp; to build the heading "Library co-op: " followed by the result in C10.</li><li>In C12, use LEN to count the characters in C11.</li></ol><p>Type the answers you see after you build the formulas.</p></div>
+  <ul class="file-list"><li><a class="btn btn-secondary" href="../../../practice/excel-level-2-canada/lesson-02-more-practice.xlsx" download="lesson-02-more-practice.xlsx">Practice file: lesson-02-more-practice.xlsx</a> <span class="meta">Excel workbook (.xlsx) · 7 KB</span></li><li data-extra-solved="l2-more" hidden><a class="btn" href="../../../practice/excel-level-2-canada/lesson-02-more-answers.xlsx" download="lesson-02-more-answers.xlsx">Answer file: lesson-02-more-answers.xlsx</a> <span class="meta">Excel workbook (.xlsx) · answer file · 7 KB</span></li></ul>
+  <form class="tryit-form" data-tryit="l2-more" data-extra="1" data-course="excel-level-2-canada" novalidate>
+    <fieldset><legend>Your answers</legend><p class="tryit-field"><label for="f-l2-more-1">Result in C10</label>
+    <input id="f-l2-more-1" type="text" inputmode="text" autocomplete="off" data-tryit-input data-qid="l2-more-1" data-hash="277f6e59d5733dc4e1589bbb" data-numeric="0" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l2-more-1" role="status"></span></p><p class="tryit-field"><label for="f-l2-more-2">Number of characters in C11</label>
+    <input id="f-l2-more-2" type="text" inputmode="decimal" autocomplete="off" data-tryit-input data-qid="l2-more-2" data-hash="b2fb96c5fd7edc0e021c7672" data-numeric="1" data-tol="0">
+    <span class="tryit-mark" data-tryit-mark="l2-more-2" role="status"></span></p></fieldset>
+    <p class="actions"><button type="submit" class="btn">Check my answers</button> <button type="button" class="btn btn-secondary" data-extra-tried="l2-more">I tried this</button></p>
+    <p class="feedback" role="status" aria-live="polite" data-tryit-result></p>
+  </form>
+  <p class="block-status" data-extra-status="l2-more">Not finished yet.</p>
+  <p class="meta">The answer file shows here after you tick “I tried this” or get every answer right. It is not locked. Try the task first.</p>
+</section>
+
+<h2>Official sources</h2>
+<p>These links open official sites in a new tab.</p>
+<ul class="sources">
+<li><a href="https://support.microsoft.com/en-us/office/split-text-into-different-columns-with-the-convert-text-to-columns-wizard-30b14928-5550-41f5-97ca-7a3e9c363ed7" target="_blank" rel="noopener noreferrer">Microsoft Support, Split text into different columns with the Convert Text to Columns Wizard <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-us/office/using-flash-fill-in-excel-3f9bcf1e-db93-4890-94a0-1578341f73f7" target="_blank" rel="noopener noreferrer">Microsoft Support, Using Flash Fill in Excel <span>(opens in a new tab)</span></a></li>
+<li><a href="https://support.microsoft.com/en-au/office/textjoin-function-357b449a-ec91-49d0-80c3-0e8fc845691c" target="_blank" rel="noopener noreferrer">Microsoft Support, TEXTJOIN function <span>(opens in a new tab)</span></a></li>
+</ul>
+<div class="actions">
+  <a class="btn" href="quiz/">Take the quiz</a>
+  <a class="btn btn-secondary" href="../">Back to course</a>
+</div>
+      <p data-storage-note hidden>Progress could not be saved on this device. You can still read the course.</p>
+    </div>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p class="disclaimer">This course is general information for adult learners in Canada. It is not legal, tax, financial, medical, driving-instruction, or immigration advice. Always check official pages on Canada.ca, Alberta.ca, or your council staff for your situation.</p>
+      <p class="credit"><a href="https://rangeroadtech.com/" target="_blank" rel="noopener noreferrer">A product of Range Road Technologies.</a> · <a href="../../../terms/">Terms</a> · <a href="../../../refunds/">Refunds</a> · <a href="../../../privacy/">Privacy</a><span data-backend-only> · <a href="../../../verify/">Verify certificate</a></span> · <a href="../../../walkthrough/">For councils</a></p>
+    </div>
+  </footer>
+  <script src="../../../assets/brand.js"></script>
+  <script>
+    (function () {
+      var demo = /(?:\?|&)demo=1(?:&|$)/.test(location.search);
+      var staff = /\/admin\//.test(location.pathname);
+      if (demo || staff) document.write('<script src="../../../assets/demo-seed.js"><\/script>');
+    })();
+  </script>
+  <script src="../../../assets/billing.js"></script>
+  <script src="../../../assets/data.js"></script>
+  <script src="../../../assets/report-fields.js"></script>
+  <script src="../../../assets/catalogue.js"></script>
+  <script src="../../../assets/player-blocks.js"></script>
+  <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/phase1-app.js"></script>
+</body>
+</html>
