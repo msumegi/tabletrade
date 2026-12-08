@@ -1617,3 +1617,19 @@ body.cheat-sheet-doc .cheat-print-brand { display: none; }
 @media print {
   body:has([data-phase1-cert]) { page: learnhere-cert; }
 }
+
+/* New courses 2026-12-07 (QA m6): printed cheat-sheet brand line with the site logo mark.
+   Scoped to body.cheat-sheet-branded, so every other course's print layout is unchanged. */
+body.cheat-sheet-branded .cheat-print-brand { display: none; }
+@media print {
+  body.cheat-sheet-branded .cheat-print-brand {
+    display: flex !important;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0 0 0.5rem;
+    font-size: 13pt;
+    font-weight: 700;
+    color: #123c2e;
+  }
+  body.cheat-sheet-branded .cheat-print-brand svg { width: 30px; height: 30px; }
+}

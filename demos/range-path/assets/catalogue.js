@@ -11561,6 +11561,1398 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "ai-everyday-life-work",
+      "title": "AI for Everyday Life and Work (Canada)",
+      "shortTitle": "AI for everyday life & work",
+      "navLabel": "AI basics",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or AI certification. It is not legal, privacy, tax, health or employment advice.",
+      "plan": {
+        "id": "ai-everyday-life-work",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.8,
+        "hoursLabel": "About 16.8 hours in total: 14 lessons of about 60 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 2.9 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Meet AI tools in plain words",
+            "sections": [
+              {
+                "id": "what-ai-is",
+                "title": "What an AI chat tool is",
+                "optional": false
+              },
+              {
+                "id": "good-fit",
+                "title": "Tasks where AI can help",
+                "optional": false
+              },
+              {
+                "id": "needs-a-person",
+                "title": "Tasks that need a person",
+                "optional": false
+              },
+              {
+                "id": "first-habits",
+                "title": "Your first safe habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Draft a volunteer thank-you note",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Spot a task that needs a person",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Why AI gets things wrong",
+            "sections": [
+              {
+                "id": "made-up",
+                "title": "Made-up facts and fake sources",
+                "optional": false
+              },
+              {
+                "id": "old-info",
+                "title": "Old information",
+                "optional": false
+              },
+              {
+                "id": "wrong-country",
+                "title": "American answers to Canadian questions",
+                "optional": false
+              },
+              {
+                "id": "what-to-do",
+                "title": "What to do with a doubtful answer",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Catch a fake source",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix an American answer",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Privacy first - what never to paste",
+            "sections": [
+              {
+                "id": "why-privacy",
+                "title": "Why privacy comes first",
+                "optional": false
+              },
+              {
+                "id": "never-paste",
+                "title": "What never to paste",
+                "optional": false
+              },
+              {
+                "id": "remove-details",
+                "title": "Remove details before you paste",
+                "optional": false
+              },
+              {
+                "id": "settings",
+                "title": "Settings and chat history",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Remove names from a request",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Decide not to use AI",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Write a clear request",
+            "sections": [
+              {
+                "id": "four-parts",
+                "title": "The four parts of a clear request",
+                "optional": false
+              },
+              {
+                "id": "level-and-voice",
+                "title": "Set the reading level and the voice",
+                "optional": false
+              },
+              {
+                "id": "follow-up",
+                "title": "Ask follow-up questions",
+                "optional": false
+              },
+              {
+                "id": "request-mistakes",
+                "title": "Common request mistakes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn a vague request into a clear one",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use follow-ups to fix the tone",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Check an AI answer",
+            "sections": [
+              {
+                "id": "three-questions",
+                "title": "Three questions for every answer",
+                "optional": false
+              },
+              {
+                "id": "official-sources",
+                "title": "Go to official sources yourself",
+                "optional": false
+              },
+              {
+                "id": "names-numbers",
+                "title": "Names, numbers and links",
+                "optional": false
+              },
+              {
+                "id": "ask-a-person",
+                "title": "When to ask a person",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a benefit amount",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Turn a big question into good questions",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Draft emails and notices at work",
+            "sections": [
+              {
+                "id": "good-uses",
+                "title": "Where AI drafting helps at work",
+                "optional": false
+              },
+              {
+                "id": "your-facts",
+                "title": "Give the tool your facts, not private details",
+                "optional": false
+              },
+              {
+                "id": "review-lines",
+                "title": "Review every line before you send",
+                "optional": false
+              },
+              {
+                "id": "honest-drafting",
+                "title": "Be honest about AI drafting",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Draft a closure notice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Decide when not to draft with AI",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Summaries you can trust",
+            "sections": [
+              {
+                "id": "when-summaries-help",
+                "title": "When a summary helps",
+                "optional": false
+              },
+              {
+                "id": "ask-well",
+                "title": "Ask for the summary you need",
+                "optional": false
+              },
+              {
+                "id": "check-summary",
+                "title": "Check the summary against the original",
+                "optional": false
+              },
+              {
+                "id": "share-summary",
+                "title": "Share a summary responsibly",
+                "optional": false
+              },
+              {
+                "id": "summary-mistakes",
+                "title": "Common summary mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Summarize a newsletter for yourself",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Check a summary of meeting notes",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Everyday life - plans, letters and learning",
+            "sections": [
+              {
+                "id": "plans-lists",
+                "title": "Plans and lists at home",
+                "optional": false
+              },
+              {
+                "id": "letters-forms",
+                "title": "Letters and forms",
+                "optional": false
+              },
+              {
+                "id": "learning",
+                "title": "Learning and language",
+                "optional": false
+              },
+              {
+                "id": "limits",
+                "title": "Where AI help stops",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Plan suppers on a budget",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Practise English safely",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "AI and numbers - check the math",
+            "sections": [
+              {
+                "id": "math-slips",
+                "title": "Why AI math slips",
+                "optional": false
+              },
+              {
+                "id": "redo-it",
+                "title": "Redo the math yourself",
+                "optional": false
+              },
+              {
+                "id": "canadian-money",
+                "title": "Canadian money and GST",
+                "optional": false
+              },
+              {
+                "id": "spreadsheets",
+                "title": "Spreadsheet formulas",
+                "optional": false
+              },
+              {
+                "id": "number-mistakes",
+                "title": "Common number mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a supply list total",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Add GST to a quote",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Fake pictures, voices and videos",
+            "sections": [
+              {
+                "id": "what-deepfakes-are",
+                "title": "What AI-made content is",
+                "optional": false
+              },
+              {
+                "id": "spot-signs",
+                "title": "Warning signs to look for",
+                "optional": false
+              },
+              {
+                "id": "check-source",
+                "title": "Check the source before you share",
+                "optional": false
+              },
+              {
+                "id": "voice-scams",
+                "title": "Fake voices and urgent calls",
+                "optional": false
+              },
+              {
+                "id": "fake-mistakes",
+                "title": "Common mistakes with fakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a shocking photo",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Handle a voice call that sounds like family",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Honest use at work and school",
+            "sections": [
+              {
+                "id": "follow-rules",
+                "title": "Follow the rules where you are",
+                "optional": false
+              },
+              {
+                "id": "be-open",
+                "title": "Be open about AI use",
+                "optional": false
+              },
+              {
+                "id": "own-work",
+                "title": "Keep your name on your own work",
+                "optional": false
+              },
+              {
+                "id": "copyright",
+                "title": "Other people's work",
+                "optional": false
+              },
+              {
+                "id": "honest-mistakes",
+                "title": "Common honesty mistakes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Add an honest note to a report",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Keep a resume honest",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Fair and kind - bias in AI",
+            "sections": [
+              {
+                "id": "where-bias",
+                "title": "Where bias comes from",
+                "optional": false
+              },
+              {
+                "id": "how-it-shows",
+                "title": "How bias shows up",
+                "optional": false
+              },
+              {
+                "id": "fix-it",
+                "title": "Ask for fair wording and check it",
+                "optional": false
+              },
+              {
+                "id": "decisions",
+                "title": "Keep decisions about people with people",
+                "optional": false
+              },
+              {
+                "id": "bias-mistakes",
+                "title": "Common bias mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a poster image request",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix a job ad",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "AI inside the apps you already use",
+            "sections": [
+              {
+                "id": "where-it-is",
+                "title": "Where AI shows up without a chat box",
+                "optional": false
+              },
+              {
+                "id": "read-labels",
+                "title": "Read the labels",
+                "optional": false
+              },
+              {
+                "id": "settings",
+                "title": "Change the settings",
+                "optional": false
+              },
+              {
+                "id": "meetings",
+                "title": "Meetings, recordings and note-takers",
+                "optional": false
+              },
+              {
+                "id": "app-mistakes",
+                "title": "Common app mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn off a feature you do not need",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ask before an AI note-taker",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Your AI use plan",
+            "sections": [
+              {
+                "id": "build-plan",
+                "title": "Build a one-page plan",
+                "optional": false
+              },
+              {
+                "id": "plan-example",
+                "title": "A sample plan",
+                "optional": false
+              },
+              {
+                "id": "helping-others",
+                "title": "Helping someone else start",
+                "optional": false
+              },
+              {
+                "id": "keep-learning",
+                "title": "Keep learning as tools change",
+                "optional": false
+              },
+              {
+                "id": "plan-mistakes",
+                "title": "Common plan mistakes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: whole course",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Write a first plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Help a parent start safely",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "learners-licence-reading-prep",
+      "title": "Learner's Licence Test Reading Prep (Alberta)",
+      "shortTitle": "Learner's licence reading prep",
+      "navLabel": "Licence reading",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a driver's licence, a learner's licence, a test pass, a driver training course, or a college credit. It is not run by or linked to the Government of Alberta or any registry agent.",
+      "certificatePrintNote": "This certificate is not a licence and is not linked to the Government of Alberta or any registry agent.",
+      "plan": {
+        "id": "learners-licence-reading-prep",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.6,
+        "hoursLabel": "About 16.6 hours in total: 14 lessons of about 59 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 2.9 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Know the test and this course",
+            "sections": [
+              {
+                "id": "the-test",
+                "title": "The knowledge test in plain words",
+                "optional": false
+              },
+              {
+                "id": "this-course",
+                "title": "What this course is and is not",
+                "optional": false
+              },
+              {
+                "id": "languages",
+                "title": "Languages and support",
+                "optional": false
+              },
+              {
+                "id": "who-for",
+                "title": "Who this course is for",
+                "optional": false
+              },
+              {
+                "id": "check-claims",
+                "title": "Check what people tell you",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a cousin's advice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Choose a support option",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Get the official guide and find your way in it",
+            "sections": [
+              {
+                "id": "get-guide",
+                "title": "Get the free guide",
+                "optional": false
+              },
+              {
+                "id": "chapters",
+                "title": "The ten chapters",
+                "optional": false
+              },
+              {
+                "id": "contents",
+                "title": "Use the contents page",
+                "optional": false
+              },
+              {
+                "id": "search",
+                "title": "Search inside the PDF",
+                "optional": false
+              },
+              {
+                "id": "read-page",
+                "title": "Read a guide page well",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find a topic with the contents page",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Search when the word is different",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Make a study plan that sticks",
+            "sections": [
+              {
+                "id": "short-sessions",
+                "title": "Short sessions work better",
+                "optional": false
+              },
+              {
+                "id": "self-tests",
+                "title": "Test yourself, do not just reread",
+                "optional": false
+              },
+              {
+                "id": "spacing",
+                "title": "Space it out and review",
+                "optional": false
+              },
+              {
+                "id": "track",
+                "title": "Track what you do",
+                "optional": false
+              },
+              {
+                "id": "plan-time",
+                "title": "How long to plan for",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a cramming plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Add a self-test",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Rule words - must, must not, may, cannot",
+            "sections": [
+              {
+                "id": "why-rule-words",
+                "title": "Why small words matter",
+                "optional": false
+              },
+              {
+                "id": "must",
+                "title": "Must and must not",
+                "optional": false
+              },
+              {
+                "id": "may",
+                "title": "May, can and cannot",
+                "optional": false
+              },
+              {
+                "id": "who-when",
+                "title": "Who, when and where",
+                "optional": false
+              },
+              {
+                "id": "rule-mistakes",
+                "title": "Common rule-word mistakes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a dock rule",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. May is not must",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Limit words - unless, except, at least, no more than",
+            "sections": [
+              {
+                "id": "what-limits",
+                "title": "What a limit word does",
+                "optional": false
+              },
+              {
+                "id": "unless-except",
+                "title": "Unless and except",
+                "optional": false
+              },
+              {
+                "id": "only-amounts",
+                "title": "Only, at least and no more than",
+                "optional": false
+              },
+              {
+                "id": "time-limits",
+                "title": "Before, after and within",
+                "optional": false
+              },
+              {
+                "id": "put-together",
+                "title": "Put the rule together",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Unless creates a way out",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. At least and no more than",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Numbers, times and distances in rules",
+            "sections": [
+              {
+                "id": "why-numbers",
+                "title": "Why numbers need care",
+                "optional": false
+              },
+              {
+                "id": "clock-times",
+                "title": "Clock times and the 24-hour day",
+                "optional": false
+              },
+              {
+                "id": "lengths-of-time",
+                "title": "Lengths of time",
+                "optional": false
+              },
+              {
+                "id": "distances",
+                "title": "Distances and amounts",
+                "optional": false
+              },
+              {
+                "id": "number-mistakes",
+                "title": "Common number mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a time range that crosses midnight",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Change the unit first",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Road words 1 - places and people",
+            "sections": [
+              {
+                "id": "learn-words",
+                "title": "How to learn road words",
+                "optional": false
+              },
+              {
+                "id": "road-places",
+                "title": "Places on the road",
+                "optional": false
+              },
+              {
+                "id": "road-people",
+                "title": "People who use the road",
+                "optional": false
+              },
+              {
+                "id": "tricky-words",
+                "title": "Words that look alike",
+                "optional": false
+              },
+              {
+                "id": "first-language",
+                "title": "Use your first language wisely",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Make a word card",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Sort look-alike words",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Road words 2 - actions",
+            "sections": [
+              {
+                "id": "action-words",
+                "title": "Action words in rules",
+                "optional": false
+              },
+              {
+                "id": "moving-words",
+                "title": "Words for moving",
+                "optional": false
+              },
+              {
+                "id": "sharing-words",
+                "title": "Words for sharing the road",
+                "optional": false
+              },
+              {
+                "id": "action-mistakes",
+                "title": "Common action-word mistakes",
+                "optional": false
+              },
+              {
+                "id": "who-does",
+                "title": "Who does the action",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a sentence with three actions",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Right-of-way is not the right side",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Read signs by shape and colour",
+            "sections": [
+              {
+                "id": "shape-colour",
+                "title": "Shape and colour carry meaning",
+                "optional": false
+              },
+              {
+                "id": "regulatory",
+                "title": "Signs that control what you can do",
+                "optional": false
+              },
+              {
+                "id": "warning",
+                "title": "Warning, school and construction signs",
+                "optional": false
+              },
+              {
+                "id": "information",
+                "title": "Information and guide signs",
+                "optional": false
+              },
+              {
+                "id": "study-signs",
+                "title": "How to study signs",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort two diamond signs",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Permitted or not permitted",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "How test questions are built",
+            "sections": [
+              {
+                "id": "parts",
+                "title": "The parts of a multiple-choice question",
+                "optional": false
+              },
+              {
+                "id": "read-stem",
+                "title": "Read the stem first",
+                "optional": false
+              },
+              {
+                "id": "rule-out",
+                "title": "Rule out wrong choices",
+                "optional": false
+              },
+              {
+                "id": "best-answer",
+                "title": "Choose the best answer",
+                "optional": false
+              },
+              {
+                "id": "question-mistakes",
+                "title": "Common question mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the key words",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Rule out two choices",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Tricky question patterns",
+            "sections": [
+              {
+                "id": "patterns",
+                "title": "Know the patterns",
+                "optional": false
+              },
+              {
+                "id": "not-except",
+                "title": "NOT and EXCEPT questions",
+                "optional": false
+              },
+              {
+                "id": "scenes",
+                "title": "Scene questions",
+                "optional": false
+              },
+              {
+                "id": "two-part",
+                "title": "Two-part choices",
+                "optional": false
+              },
+              {
+                "id": "pattern-mistakes",
+                "title": "Common pattern mistakes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Solve an EXCEPT question",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ignore extra details",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Read pictures and maps",
+            "sections": [
+              {
+                "id": "why-pictures",
+                "title": "Why pictures matter",
+                "optional": false
+              },
+              {
+                "id": "from-above",
+                "title": "Read a picture from above",
+                "optional": false
+              },
+              {
+                "id": "arrows",
+                "title": "Arrows, labels and keys",
+                "optional": false
+              },
+              {
+                "id": "picture-questions",
+                "title": "Pictures in questions",
+                "optional": false
+              },
+              {
+                "id": "picture-mistakes",
+                "title": "Common picture mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find your vehicle and its direction",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use the key",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Test day - what to bring and expect",
+            "sections": [
+              {
+                "id": "before",
+                "title": "Before test day",
+                "optional": false
+              },
+              {
+                "id": "id",
+                "title": "Identification",
+                "optional": false
+              },
+              {
+                "id": "support",
+                "title": "Language and support options",
+                "optional": false
+              },
+              {
+                "id": "on-the-day",
+                "title": "On the day",
+                "optional": false
+              },
+              {
+                "id": "if-not",
+                "title": "If you do not pass",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build an ID checklist",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan support",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Practice plan, error log and next steps",
+            "sections": [
+              {
+                "id": "error-log",
+                "title": "Keep an error log",
+                "optional": false
+              },
+              {
+                "id": "practice-plan",
+                "title": "Plan your practice",
+                "optional": false
+              },
+              {
+                "id": "learner-conditions",
+                "title": "Conditions of a learner's licence",
+                "optional": false
+              },
+              {
+                "id": "next-steps",
+                "title": "After you pass",
+                "optional": false
+              },
+              {
+                "id": "whole-course",
+                "title": "Your reading toolkit",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 11 to 13",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort two mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read a learner condition",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",

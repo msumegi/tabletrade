@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 853" width="1280" height="853" role="img" aria-labelledby="t">
+  <title id="t">A simple drawing of an open study book, a road and a check mark.</title>
+  <rect width="1280" height="853" fill="#e7f0eb"/>
+  <rect x="96" y="86" width="1080" height="681" rx="36" fill="#fffdf8" stroke="#123c2e" stroke-width="10"/>
+  <!-- open book -->
+  <path d="M200 240 Q370 200 520 250 L520 640 Q370 590 200 630 Z" fill="#fff" stroke="#123c2e" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M840 240 Q670 200 520 250 L520 640 Q670 590 840 630 Z" fill="#fff" stroke="#123c2e" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M250 320 L470 330 M250 380 L470 390 M250 440 L470 450 M570 330 L790 320 M570 390 L790 380 M570 450 L790 440" stroke="#2b6b55" stroke-width="6" stroke-linecap="round"/>
+  <!-- road -->
+  <path d="M900 700 L990 320 L1060 320 L1120 700 Z" fill="#e7f0eb" stroke="#123c2e" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M1025 360 L1025 420 M1025 470 L1025 540 M1025 590 L1025 670" stroke="#123c2e" stroke-width="8" stroke-linecap="round"/>
+  <!-- check badge -->
+  <circle cx="1040" cy="230" r="70" fill="#123c2e"/>
+  <path d="M1008 230 l22 22 40-48" fill="none" stroke="#fffdf8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -2006,3 +2006,73 @@
   setupDashboard();
   paintProgress();
 })();
+
+/* Phone figures that pan (2026-12-08, QA m7): when a drawing has a wide, mostly empty left badge
+   column (content card starts at x=200 of 960), open the sideways scroller at the card, not the empty
+   margin. Drawings whose content already starts near the left edge are left alone. Only the two
+   2026-12-07 courses, only on phones (<= 640 px), and only until the learner scrolls the figure.
+   Needs no markup change, so shared pages are the same. */
+(function () {
+  var gate = document.body && document.body.getAttribute("data-course-gate");
+  if (gate !== "ai-everyday-life-work" && gate !== "learners-licence-reading-prep") return;
+  var pans = Array.prototype.slice.call(document.querySelectorAll(".figure-scroll--pan"));
+  if (!pans.length) return;
+  var phone = window.matchMedia("(max-width: 640px)");
+  /* Left edge of the drawn content, ignoring the numbered side badges and their leader lines. */
+  function contentLeft(svgText) {
+    var doc;
+    try { doc = new DOMParser().parseFromString(svgText, "image/svg+xml"); } catch (e) { return null; }
+    var svg = doc && doc.querySelector("svg");
+    if (!svg || svg.querySelector("parsererror")) return null;
+    var vb = (svg.getAttribute("viewBox") || "0 0 960 560").trim().split(/\s+/).map(Number);
+    var host = document.createElement("div");
+    host.style.cssText = "position:absolute;left:-99999px;top:0;width:960px;visibility:hidden";
+    host.appendChild(svg);
+    document.body.appendChild(host);
+    var best = null;
+    try {
+      Array.prototype.forEach.call(svg.querySelectorAll("rect,text"), function (el) {
+        if (el.tagName === "rect") {
+          var w = Number(el.getAttribute("width") || 0);
+          if (w >= vb[2] - 5) return; /* background */
+        } else {
+          if (el.getAttribute("text-anchor") === "middle" && /^\d+$/.test(el.textContent.trim())) return; /* badge number */
+          if (el.closest("defs")) return;
+        }
+        var x = el.getBBox().x;
+        if (best === null || x < best) best = x;
+      });
+    } catch (e) { best = null; }
+    host.remove();
+    return best === null ? null : { x: best - vb[0], w: vb[2] };
+  }
+  function place(pan) {
+    if (pan.dataset.panUser === "1") return;
+    if (!phone.matches) { if (pan.dataset.panPlaced === "1") { pan.scrollLeft = 0; pan.dataset.panPlaced = ""; } return; }
+    var img = pan.querySelector("img");
+    if (!img) return;
+    var apply = function (info) {
+      if (!info || pan.dataset.panUser === "1") return;
+      var scale = img.getBoundingClientRect().width / info.w;
+      /* Only when there is a wide empty left margin (more than 1/8 of the drawing). */
+      var target = info.x > info.w / 8 ? Math.max(0, (info.x - 10) * scale) : 0;
+      var max = pan.scrollWidth - pan.clientWidth;
+      if (target > max) target = max;
+      pan.scrollLeft = target;
+      pan.dataset.panPlaced = target > 0 ? "1" : "";
+    };
+    if (pan._panInfo) return apply(pan._panInfo);
+    fetch(img.getAttribute("src")).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
+      pan._panInfo = contentLeft(t) || { x: 0, w: 960 };
+      if (img.complete) apply(pan._panInfo); else img.addEventListener("load", function () { apply(pan._panInfo); }, { once: true });
+    }).catch(function () {});
+  }
+  pans.forEach(function (pan) {
+    ["pointerdown", "touchstart", "wheel", "keydown"].forEach(function (ev) {
+      pan.addEventListener(ev, function () { pan.dataset.panUser = "1"; }, { passive: true });
+    });
+    place(pan);
+  });
+  var onResize = function () { pans.forEach(place); };
+  if (phone.addEventListener) phone.addEventListener("change", onResize); else window.addEventListener("resize", onResize);
+})();

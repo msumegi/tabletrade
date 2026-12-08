@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 853" width="1280" height="853" role="img" aria-labelledby="t">
+  <title id="t">A simple drawing of a chat window, a magnifying glass and a check mark.</title>
+  <rect width="1280" height="853" fill="#e7f0eb"/>
+  <rect x="96" y="86" width="1080" height="681" rx="36" fill="#fffdf8" stroke="#123c2e" stroke-width="10"/>
+  <!-- chat window -->
+  <rect x="200" y="180" width="560" height="480" rx="28" fill="#fff" stroke="#123c2e" stroke-width="8"/>
+  <rect x="240" y="230" width="320" height="70" rx="20" fill="#e7f0eb" stroke="#123c2e" stroke-width="4"/>
+  <rect x="400" y="330" width="320" height="70" rx="20" fill="#fff" stroke="#123c2e" stroke-width="4"/>
+  <rect x="240" y="430" width="380" height="70" rx="20" fill="#e7f0eb" stroke="#123c2e" stroke-width="4"/>
+  <rect x="240" y="560" width="480" height="56" rx="14" fill="#fff" stroke="#123c2e" stroke-width="4"/>
+  <!-- magnifying glass -->
+  <circle cx="900" cy="420" r="110" fill="#fff" stroke="#123c2e" stroke-width="12"/>
+  <path d="M980 500 L1080 600" stroke="#123c2e" stroke-width="22" stroke-linecap="round"/>
+  <!-- check badge -->
+  <circle cx="1040" cy="230" r="70" fill="#123c2e"/>
+  <path d="M1008 230 l22 22 40-48" fill="none" stroke="#fffdf8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -851,7 +851,10 @@ const CHEAT_SHEET_VARIANTS = {
   "sin-cra-getting-paid": "sincra",
   "invoices-expenses-gst-canada": "named-page",
   "everyday-work-english": "named-page",
-  "everyday-computers-smartphones": "computers"
+  "everyday-computers-smartphones": "computers",
+  // New courses 2026-12-07 (QA m6): LearnHere brand line in the printed cheat sheet.
+  "ai-everyday-life-work": "branded-page",
+  "learners-licence-reading-prep": "branded-page"
 };
 function cssString(v) {
   return String(v).replace(/\\/g, "\\\\").replace(/"/g, "\\'");
@@ -953,6 +956,26 @@ ${printBtn}`
 }
 </style>`,
       main: defaultMain
+    };
+  }
+  if (variant === "branded-page") {
+    // Page 1 opens with the site brand (logo mark + "LearnHere"); every page carries
+    // "LearnHere · <course>" at the top and "Page N" at the bottom right.
+    return {
+      bodyClass: "cheat-sheet-doc cheat-sheet-branded",
+      extraHead: `<style>
+@media print {
+  body.cheat-sheet-branded { page: cheat-sheet-branded; }
+  @page cheat-sheet-branded {
+    size: letter;
+    margin: 18mm 16mm 22mm 16mm;
+    @top-center { content: "LearnHere · ${cssString(course.title)}"; font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #123c2e; }
+    @bottom-right { content: "Page " counter(page); font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #333; }
+    @bottom-center { content: none; }
+  }
+}
+</style>`,
+      main: `${crumbs}<div class="cheat-print-brand">${MARK}<span>LearnHere</span></div>${defaultMain}`
     };
   }
   if (variant === "writing") {
