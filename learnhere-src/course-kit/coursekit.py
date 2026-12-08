@@ -219,7 +219,7 @@ def topic_key(slug):
 def lesson_topic_field(slug, meta):
     if slug in NO_LESSON_TOPIC:
         return {}
-    val = meta.get(topic_key(slug)) or meta.get("topic") or meta.get("benchmark") or meta.get("ed2go", "")
+    val = meta.get(topic_key(slug)) or meta.get("topic") or meta.get("benchmark")
     return {topic_key(slug): val}
 
 
