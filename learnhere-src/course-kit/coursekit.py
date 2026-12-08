@@ -207,6 +207,9 @@ TOPIC_KEY = {
     "everyday-work-english": "topic",
     # Wave 4
     "powerpoint-basics-canada": "benchmark",
+    # New courses (2026-12-07)
+    "ai-everyday-life-work": "benchmark",
+    "learners-licence-reading-prep": "benchmark",
 }
 # Bookkeeping and Everyday Math drop the per-lesson comparison field entirely.
 NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}
@@ -881,6 +884,43 @@ def load_module(path, name):
     sys.path.insert(0, HERE)
     spec.loader.exec_module(mod)
     return mod
+
+
+def normalize_office_meta(pdir, author="LearnHere"):
+    """File > Info tidy for the practice files: no tool name in docProps/app.xml (xlsx says
+    "Microsoft Excel", docx "Microsoft Office Word") and the creator / last-modified-by is the
+    brand. Same values the 2026-12-08 live-fix batch set on the older courses; safe to re-run."""
+    import zipfile, shutil, tempfile
+    for name in sorted(os.listdir(pdir)):
+        ext = name.rsplit(".", 1)[-1].lower()
+        if ext not in ("xlsx", "docx"):
+            continue
+        path = os.path.join(pdir, name)
+        app_name = "Microsoft Excel" if ext == "xlsx" else "Microsoft Office Word"
+        with zipfile.ZipFile(path) as zin:
+            infos = zin.infolist()
+            data = {i.filename: zin.read(i.filename) for i in infos}
+        app = data.get("docProps/app.xml", b"").decode("utf8")
+        new_app = re.sub(r"<Application>[^<]*</Application>", "<Application>" + app_name + "</Application>", app)
+        core = data.get("docProps/core.xml", b"").decode("utf8")
+        new_core = core
+        if "<dc:creator" in core:
+            new_core = re.sub(r"(<dc:creator[^>]*>)[^<]*(</dc:creator>)", lambda m: m.group(1) + author + m.group(2), new_core)
+        if "<cp:lastModifiedBy" in core:
+            new_core = re.sub(r"(<cp:lastModifiedBy[^>]*>)[^<]*(</cp:lastModifiedBy>)", lambda m: m.group(1) + author + m.group(2), new_core)
+        if new_app == app and new_core == core:
+            continue
+        data["docProps/app.xml"] = new_app.encode("utf8")
+        data["docProps/core.xml"] = new_core.encode("utf8")
+        fd, tmp = tempfile.mkstemp(suffix="." + ext, dir=pdir)
+        os.close(fd)
+        with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+            for i in infos:
+                zi = zipfile.ZipInfo(i.filename, date_time=i.date_time)
+                zi.compress_type = zipfile.ZIP_DEFLATED
+                zi.external_attr = i.external_attr
+                zout.writestr(zi, data[i.filename])
+        shutil.move(tmp, path)
 
 
 def build(slug, private):
