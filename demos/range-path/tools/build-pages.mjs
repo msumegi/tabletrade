@@ -1154,6 +1154,8 @@ function main() {
       extra: Boolean(entry.extra),
       shortGuide: Boolean(entry.shortGuide),
       certificateNote: course.certificateNote || "",
+      // Optional per-course line printed on the certificate (only when the course JSON sets it).
+      ...(course.certificatePrintNote ? { certificatePrintNote: course.certificatePrintNote } : {}),
       plan: coursePlan(course)
     }))
   };

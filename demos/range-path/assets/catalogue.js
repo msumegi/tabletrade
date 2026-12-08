@@ -7171,6 +7171,865 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "customer-service-teamwork-canada",
+      "title": "Customer Service and Teamwork at Work (Canada)",
+      "shortTitle": "Customer service and teamwork",
+      "navLabel": "Customer service",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or a de-escalation, security or safety certification. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "Not a diploma, trade ticket, licence, or de-escalation, security or safety certification.",
+      "plan": {
+        "id": "customer-service-teamwork-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.4,
+        "hoursLabel": "About 17.4 hours in total: 14 lessons of about 63 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "What good customer service looks like",
+            "sections": [
+              {
+                "id": "what-service-is",
+                "title": "What customer service is",
+                "optional": false
+              },
+              {
+                "id": "needs",
+                "title": "What customers need",
+                "optional": false
+              },
+              {
+                "id": "moments",
+                "title": "First and last moments",
+                "optional": false
+              },
+              {
+                "id": "standards",
+                "title": "Your workplace's service standard",
+                "optional": false
+              },
+              {
+                "id": "team",
+                "title": "You and your team",
+                "optional": false
+              },
+              {
+                "id": "why-it-matters",
+                "title": "Why service matters to you",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Name the need at a grocery till",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix the last moment at a front desk",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Greet and open with a customer",
+            "sections": [
+              {
+                "id": "why-open-well",
+                "title": "Why the opening matters",
+                "optional": false
+              },
+              {
+                "id": "in-person",
+                "title": "Greeting in person",
+                "optional": false
+              },
+              {
+                "id": "when-busy",
+                "title": "When you are busy",
+                "optional": false
+              },
+              {
+                "id": "phone-opening",
+                "title": "Opening a phone call",
+                "optional": false
+              },
+              {
+                "id": "chat-opening",
+                "title": "Opening a chat or message",
+                "optional": false
+              },
+              {
+                "id": "names-and-close",
+                "title": "Using names and closing well",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Open well with a line at the till",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Open a phone call at a hardware store",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Listen and ask good questions",
+            "sections": [
+              {
+                "id": "active-listening",
+                "title": "Listen to understand",
+                "optional": false
+              },
+              {
+                "id": "open-closed",
+                "title": "Open and closed questions",
+                "optional": false
+              },
+              {
+                "id": "repeat-back",
+                "title": "Repeat back what you heard",
+                "optional": false
+              },
+              {
+                "id": "check-before-act",
+                "title": "Check before you act",
+                "optional": false
+              },
+              {
+                "id": "barriers",
+                "title": "What gets in the way",
+                "optional": false
+              },
+              {
+                "id": "listen-phone-chat",
+                "title": "Listening on the phone and in chat",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the real need for a tap part",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Take down a phone number the safe way",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Help customers find and choose",
+            "sections": [
+              {
+                "id": "product-knowledge",
+                "title": "Know what you sell",
+                "optional": false
+              },
+              {
+                "id": "show-the-way",
+                "title": "Show, do not point",
+                "optional": false
+              },
+              {
+                "id": "what-for",
+                "title": "Ask what it is for",
+                "optional": false
+              },
+              {
+                "id": "honest-answers",
+                "title": "Honest answers and \"I'll find out\"",
+                "optional": false
+              },
+              {
+                "id": "out-of-stock",
+                "title": "When it is out of stock",
+                "optional": false
+              },
+              {
+                "id": "no-misleading",
+                "title": "Say only what is true about a product",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Help a customer choose a snow shovel",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Turn \"We're out\" into a next step",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Serve customers by phone, chat and email",
+            "sections": [
+              {
+                "id": "hold",
+                "title": "Putting someone on hold",
+                "optional": false
+              },
+              {
+                "id": "transfer",
+                "title": "Transferring a call",
+                "optional": false
+              },
+              {
+                "id": "messages",
+                "title": "Taking a message",
+                "optional": false
+              },
+              {
+                "id": "call-backs",
+                "title": "Call-backs and promises",
+                "optional": false
+              },
+              {
+                "id": "chat-email",
+                "title": "Chat and email service",
+                "optional": false
+              },
+              {
+                "id": "many-channels",
+                "title": "Several customers at once",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A warm transfer at a pharmacy counter",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Keep a call-back promise",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Handle a complaint step by step",
+            "sections": [
+              {
+                "id": "why-complaints",
+                "title": "A complaint is a chance",
+                "optional": false
+              },
+              {
+                "id": "five-steps",
+                "title": "The five steps",
+                "optional": false
+              },
+              {
+                "id": "own-it",
+                "title": "Owning it without blame",
+                "optional": false
+              },
+              {
+                "id": "authority",
+                "title": "Stay inside your authority",
+                "optional": false
+              },
+              {
+                "id": "log-it",
+                "title": "Log the complaint",
+                "optional": false
+              },
+              {
+                "id": "follow-up",
+                "title": "Follow up and close the loop",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A wrong price at the till",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A late special order",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Stay calm with upset and difficult customers",
+            "sections": [
+              {
+                "id": "why-upset",
+                "title": "Why people get upset",
+                "optional": false
+              },
+              {
+                "id": "stay-calm",
+                "title": "Keep yourself calm",
+                "optional": false
+              },
+              {
+                "id": "set-limits",
+                "title": "Set a limit, calmly",
+                "optional": false
+              },
+              {
+                "id": "get-help",
+                "title": "When to get a lead",
+                "optional": false
+              },
+              {
+                "id": "safety-first",
+                "title": "Safety comes first",
+                "optional": false
+              },
+              {
+                "id": "after-incident",
+                "title": "After a hard moment",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Calm a customer about a broken heater",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Set a limit and get a lead",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Returns, refunds and store policy",
+            "sections": [
+              {
+                "id": "know-policy",
+                "title": "Know the return policy",
+                "optional": false
+              },
+              {
+                "id": "faulty-vs-mind",
+                "title": "Faulty item or change of mind",
+                "optional": false
+              },
+              {
+                "id": "receipts",
+                "title": "Receipts and proof of purchase",
+                "optional": false
+              },
+              {
+                "id": "say-what-you-can",
+                "title": "Say what you can do",
+                "optional": false
+              },
+              {
+                "id": "exchanges-credit",
+                "title": "Exchanges, store credit and gift cards",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A faulty kettle past the time limit",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Say no to a final sale and offer a next step",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Take payments at the till with care",
+            "sections": [
+              {
+                "id": "till-basics",
+                "title": "The till is part of service",
+                "optional": false
+              },
+              {
+                "id": "cash",
+                "title": "Taking cash and counting change back",
+                "optional": false
+              },
+              {
+                "id": "cards",
+                "title": "Card and debit payments",
+                "optional": false
+              },
+              {
+                "id": "receipts-tax",
+                "title": "Receipts and what is on them",
+                "optional": false
+              },
+              {
+                "id": "till-errors",
+                "title": "Fixing a till error the right way",
+                "optional": false
+              },
+              {
+                "id": "end-of-shift",
+                "title": "Ending the shift at the till",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Count change back for a cash sale",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix a double scan before the sale ends",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Privacy and respect at the counter",
+            "sections": [
+              {
+                "id": "personal-info",
+                "title": "What counts as personal information",
+                "optional": false
+              },
+              {
+                "id": "at-the-counter",
+                "title": "Privacy at the counter",
+                "optional": false
+              },
+              {
+                "id": "talk-and-social",
+                "title": "What you say and post",
+                "optional": false
+              },
+              {
+                "id": "respect",
+                "title": "Respect for every customer",
+                "optional": false
+              },
+              {
+                "id": "accessibility",
+                "title": "Accessible service",
+                "optional": false
+              },
+              {
+                "id": "service-dogs",
+                "title": "Service dogs",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check an order without saying details out loud",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Serve a customer with a service dog",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Teamwork basics on a shift",
+            "sections": [
+              {
+                "id": "why-teams",
+                "title": "Why teamwork matters in service",
+                "optional": false
+              },
+              {
+                "id": "roles",
+                "title": "Know your role and theirs",
+                "optional": false
+              },
+              {
+                "id": "ask-for-help",
+                "title": "Ask for help early",
+                "optional": false
+              },
+              {
+                "id": "breaks-and-cover",
+                "title": "Breaks and covering for each other",
+                "optional": false
+              },
+              {
+                "id": "share-the-load",
+                "title": "Share the load fairly",
+                "optional": false
+              },
+              {
+                "id": "in-front-of-customers",
+                "title": "Teamwork in front of customers",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Ask for help at a busy deli",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Cover a break well",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Hand over a shift clearly",
+            "sections": [
+              {
+                "id": "why-handover",
+                "title": "Why handovers matter",
+                "optional": false
+              },
+              {
+                "id": "what-to-pass",
+                "title": "What to pass on",
+                "optional": false
+              },
+              {
+                "id": "sort-it",
+                "title": "Put the most urgent first",
+                "optional": false
+              },
+              {
+                "id": "handover-log",
+                "title": "Use the handover log",
+                "optional": false
+              },
+              {
+                "id": "spoken-check",
+                "title": "The spoken check",
+                "optional": false
+              },
+              {
+                "id": "receiving",
+                "title": "Receiving a handover",
+                "optional": false
+              },
+              {
+                "id": "mid-shift",
+                "title": "Handing a task to someone mid-shift",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. An end-of-day handover at a grocery store",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Receive a handover with a question",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Work through conflict with a coworker",
+            "sections": [
+              {
+                "id": "normal-conflict",
+                "title": "Conflict is normal",
+                "optional": false
+              },
+              {
+                "id": "talk-early",
+                "title": "Talk early and in private",
+                "optional": false
+              },
+              {
+                "id": "facts-not-blame",
+                "title": "Facts, not blame",
+                "optional": false
+              },
+              {
+                "id": "next-step",
+                "title": "Agree on a next step",
+                "optional": false
+              },
+              {
+                "id": "when-a-lead",
+                "title": "When to go to a lead",
+                "optional": false
+              },
+              {
+                "id": "harassment",
+                "title": "Harassment and violence are different",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a change problem at a café till",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Go to a lead with facts",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Put it all together on a busy shift",
+            "sections": [
+              {
+                "id": "one-shift",
+                "title": "One shift, many skills",
+                "optional": false
+              },
+              {
+                "id": "start-of-shift",
+                "title": "Start of the shift",
+                "optional": false
+              },
+              {
+                "id": "busy-hour",
+                "title": "The busy hour",
+                "optional": false
+              },
+              {
+                "id": "the-complaint",
+                "title": "A complaint at the till",
+                "optional": false
+              },
+              {
+                "id": "end-of-shift",
+                "title": "End of the shift",
+                "optional": false
+              },
+              {
+                "id": "self-check-habits",
+                "title": "Check your own habits",
+                "optional": false
+              },
+              {
+                "id": "next-steps",
+                "title": "Feedback and next steps",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Catch a slip on a busy morning",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pick one habit to work on",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "writing-simple-grant-application-canada",
       "title": "Writing a Simple Grant Application (Canada)",
       "shortTitle": "Grant writing",
