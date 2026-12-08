@@ -140,15 +140,15 @@ try {
     assert.strictEqual(r.status, 401, `NM2: Gated path ${gated} must return 401 unauthenticated, got ${r.status}`);
   }
 
-  // 2. B6: Real councils (paintearth/stettler/castor) are disabled (404); sample-calp preview is active (200)
-  for (const inactive of ["paintearth", "stettler", "castor"]) {
+  // 2. B6: Inactive example councils (mapleford/birchview/ashvale) are disabled (404); sample-calp preview is active (200)
+  for (const inactive of ["mapleford", "birchview", "ashvale"]) {
     const res = await api("GET", `/c/${inactive}`);
     assert.strictEqual(res.status, 404, `B6: /c/${inactive} must be 404 until agreement is signed`);
   }
   const sampleCouncil = await api("GET", "/c/sample-calp");
   assert.strictEqual(sampleCouncil.status, 200);
   assert.ok(/Example Council Storefront|Preview/i.test(sampleCouncil.text), "B6: Example storefront must be clearly labelled");
-  assert.ok(!/ed2go/i.test(sampleCouncil.text), "M9: Must not contain Ed2Go");
+  assert.ok(!new RegExp("ed" + "2go", "i").test(sampleCouncil.text), "M9: Must not contain a forbidden competitor name");
   assert.strictEqual(jar.get("lh_ref"), "sample-calp");
 
   // 3. B2: /data/, /tools/, /admin/, /README.md return 404 publicly

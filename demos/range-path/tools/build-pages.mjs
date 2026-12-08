@@ -21,7 +21,6 @@ const MARK =
 // Static-site copy (B1/B5). Shown when window.LH_BACKEND is "static" (see assets/backend-config.js).
 const STATIC_EXAM_MSG = "Final exams and certificates open when your council enrols — launching soon";
 const STATIC_COURSE_LINE = "All lessons are free to preview. The server-graded final exam and verifiable certificate open when your council enrols — launching soon.";
-const STATIC_CARD_LINE = "Server-graded final exam + verifiable certificate come with council enrolment (CA$189/course), launching soon.";
 
 function esc(value) {
   return String(value)
@@ -403,8 +402,8 @@ function syllabusExtras(course, passLabel) {
     checks: "in-lesson checks",
     assignment: "a practice task in every lesson",
     cheatSheets: "a cheat sheet you can print",
-    final: "a " + passLabel + " final with " + attempts + " attempts",
-    sampleCertificate: '<span data-static-only>graded final exam and certificate with council enrolment (launching soon)</span><span data-backend-only>a server-graded final exam and verifiable certificate</span>'
+    final: "a " + passLabel + " final exam with " + attempts + " attempts",
+    sampleCertificate: '<span data-static-only>a certificate (open with council enrolment, launching soon)</span><span data-backend-only>a verifiable certificate</span>'
   };
   const includeLine = (course.includes || []).map((key) => key === "sampleCertificate" ? included[key] : esc(included[key] || key)).join(", ");
   return `<section class="syllabus">
@@ -994,7 +993,7 @@ function lessonMeta(course) {
 function homeCard(course) {
   const isFlagship = !course.shortGuide;
   return `<article class="card">
-      ${isFlagship ? '<p class="p1-price-row"><span class="p1-price-note">' + STATIC_CARD_LINE + '</span></p>' : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>'}
+      ${isFlagship ? '' : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>'}
       <h3><a href="courses/${esc(course.slug)}/">${esc(course.title)}</a></h3>
       <p>${esc(course.summary || course.goals || "")}</p>
       <p class="meta">${lessonMeta(course)}</p>
@@ -1005,7 +1004,7 @@ function homeCard(course) {
 function catalogueCard(course) {
   const image = imageTag(course.media, "../", false);
   const priceTag = !course.shortGuide
-    ? '<p class="p1-price-row"><span class="p1-price-note">' + STATIC_CARD_LINE + '</span></p>'
+    ? ''
     : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>';
   return `<article class="card">
   ${image}
