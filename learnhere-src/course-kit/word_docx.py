@@ -27,7 +27,7 @@ from docx.shared import Cm, Emu, Inches, Pt, RGBColor, Twips
 W_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 CT_NS = "http://schemas.openxmlformats.org/package/2006/content-types"
-DEFAULT_AUTHOR = "Castor Community Hall"
+DEFAULT_AUTHOR = "LearnHere"
 
 
 def _paras(doc):
@@ -214,7 +214,7 @@ def inspect(path):
     out["words"] = word_count_bits(bits)
     for w in ("colour", "center", "centre", "centerpieces", "centrepieces", "color",
               "favorite", "favourite", "organization", "organisation", "practice",
-              "practise", "Castor", "Paintearth", "Stettler",
+              "practise", "Mapleford", "Birchview", "Goldcreek",
               "cheque", "check", "neighbour", "neighbor", "honour", "honor",
               "programme", "program", "licence", "license", "grey", "gray",
               "utilize", "facilitate", "subsequent", "applicant",

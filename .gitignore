@@ -6,3 +6,6 @@ learnhere-server/.env
 *.sqlite
 *.sqlite-wal
 *.sqlite-shm
+
+# Real council records stay private (Fix 8). The server falls back to councils.example.json.
+learnhere-server/councils.json
