@@ -203,6 +203,8 @@ TOPIC_KEY = {
     "invoices-expenses-gst-canada": "benchmark",
     "everyday-computers-smartphones": "benchmark",
     "everyday-work-english": "topic",
+    # Wave 4
+    "powerpoint-basics-canada": "benchmark",
 }
 # Bookkeeping and Everyday Math drop the per-lesson comparison field entirely.
 NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}
@@ -642,6 +644,9 @@ def file_kind(name, slug=""):
         "txt": "Text file (.txt)",
         "vcf": "Contact card (.vcf)",
         "eml": "Email message (.eml)",
+        "pptx": "PowerPoint presentation (.pptx)",
+        "jpg": "Picture (.jpg)",
+        "png": "Picture (.png)",
     }
     base = kinds.get(ext, (f"File (.{ext})" if ext else "File"))
     return base + (" · answer file" if "answers" in name else "")

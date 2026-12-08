@@ -9085,6 +9085,749 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "powerpoint-basics-canada",
+      "title": "Microsoft PowerPoint Basics (Canada)",
+      "shortTitle": "PowerPoint basics",
+      "navLabel": "PowerPoint",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or Microsoft Office Specialist certification. A pass means you passed a knowledge exam on this course.",
+      "plan": {
+        "id": "powerpoint-basics-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.3,
+        "hoursLabel": "About 17.3 hours in total: 14 lessons of about 62 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Get to know PowerPoint",
+            "sections": [
+              {
+                "id": "what-it-is-for",
+                "title": "What PowerPoint is for",
+                "optional": false
+              },
+              {
+                "id": "window-parts",
+                "title": "The parts of the window",
+                "optional": false
+              },
+              {
+                "id": "views",
+                "title": "The main views",
+                "optional": false
+              },
+              {
+                "id": "which-powerpoint",
+                "title": "Which PowerPoint you have",
+                "optional": false
+              },
+              {
+                "id": "zoom-and-move",
+                "title": "Zoom and move around",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find your place in a hall supper deck",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read the whole talk in Outline View",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Start, save and reopen a presentation",
+            "sections": [
+              {
+                "id": "start",
+                "title": "Start from blank or from a template",
+                "optional": false
+              },
+              {
+                "id": "save-and-name",
+                "title": "Save and name the file",
+                "optional": false
+              },
+              {
+                "id": "autosave",
+                "title": "AutoSave and OneDrive",
+                "optional": false
+              },
+              {
+                "id": "reopen",
+                "title": "Reopen and find a file",
+                "optional": false
+              },
+              {
+                "id": "file-info",
+                "title": "File Info and private details",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Save a notice with a clear name",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Make a copy before a big change",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Add slides and choose layouts",
+            "sections": [
+              {
+                "id": "new-slide",
+                "title": "Add a new slide",
+                "optional": false
+              },
+              {
+                "id": "layouts",
+                "title": "Layouts and placeholders",
+                "optional": false
+              },
+              {
+                "id": "organize",
+                "title": "Duplicate, move, hide and delete",
+                "optional": false
+              },
+              {
+                "id": "sections",
+                "title": "Group slides into sections",
+                "optional": false
+              },
+              {
+                "id": "reuse",
+                "title": "Reuse slides from another file",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build a supper notice from a duplicate",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Keep a backup slide hidden",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Write slide text people can read",
+            "sections": [
+              {
+                "id": "short-text",
+                "title": "Short text works best",
+                "optional": false
+              },
+              {
+                "id": "bullets",
+                "title": "Bullets and levels",
+                "optional": false
+              },
+              {
+                "id": "font-size",
+                "title": "Font size and text that fits",
+                "optional": false
+              },
+              {
+                "id": "text-boxes",
+                "title": "Text boxes, alignment and spacing",
+                "optional": false
+              },
+              {
+                "id": "outline",
+                "title": "Plan in Outline View",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Cut a paragraph down to lines",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Make a detail a second-level bullet",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Use themes, variants and Design Suggestions",
+            "sections": [
+              {
+                "id": "themes",
+                "title": "What a theme does",
+                "optional": false
+              },
+              {
+                "id": "variants",
+                "title": "Variants, colours and fonts",
+                "optional": false
+              },
+              {
+                "id": "slide-size",
+                "title": "Slide size",
+                "optional": false
+              },
+              {
+                "id": "design-suggestions",
+                "title": "Design Suggestions",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Give a plain deck one look",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Try Design Suggestions on a photo slide",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Add, crop and describe pictures",
+            "sections": [
+              {
+                "id": "insert",
+                "title": "Insert a picture",
+                "optional": false
+              },
+              {
+                "id": "size-and-crop",
+                "title": "Resize, move and crop",
+                "optional": false
+              },
+              {
+                "id": "alt-text",
+                "title": "Alt text",
+                "optional": false
+              },
+              {
+                "id": "compress",
+                "title": "Keep the file small",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Add and crop a supper photo",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Shrink a deck for email",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Shapes, icons and SmartArt",
+            "sections": [
+              {
+                "id": "shapes",
+                "title": "Draw and format shapes",
+                "optional": false
+              },
+              {
+                "id": "icons",
+                "title": "Icons",
+                "optional": false
+              },
+              {
+                "id": "smartart",
+                "title": "SmartArt",
+                "optional": false
+              },
+              {
+                "id": "arrange",
+                "title": "Align, group and the Selection Pane",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Show the steps to book the hall",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Line up three icons",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Put a table and a chart on a slide",
+            "sections": [
+              {
+                "id": "tables",
+                "title": "Insert a table",
+                "optional": false
+              },
+              {
+                "id": "format-table",
+                "title": "Make a table easy to read",
+                "optional": false
+              },
+              {
+                "id": "charts",
+                "title": "Insert a chart",
+                "optional": false
+              },
+              {
+                "id": "chart-from-excel",
+                "title": "Use a chart from Excel",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A small price table",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A column chart of fundraiser totals",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Set up the slide master, footers and slide numbers",
+            "sections": [
+              {
+                "id": "what-master",
+                "title": "What the slide master is",
+                "optional": false
+              },
+              {
+                "id": "logo-and-fonts",
+                "title": "Add a logo and change fonts once",
+                "optional": false
+              },
+              {
+                "id": "footers",
+                "title": "Footers, slide numbers and dates",
+                "optional": false
+              },
+              {
+                "id": "reset",
+                "title": "When a slide does not follow the master",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Put a hall logo on every slide",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Number the slides for a board meeting",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Use transitions and animations with care",
+            "sections": [
+              {
+                "id": "why-care",
+                "title": "Movement should help, not distract",
+                "optional": false
+              },
+              {
+                "id": "transitions",
+                "title": "Transitions between slides",
+                "optional": false
+              },
+              {
+                "id": "animations",
+                "title": "Animations on one item",
+                "optional": false
+              },
+              {
+                "id": "timing",
+                "title": "Start, duration and the Animation Pane",
+                "optional": false
+              },
+              {
+                "id": "test-it",
+                "title": "Test the movement before the meeting",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. One quiet transition for the whole deck",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Bring in bullets one at a time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Present with notes and Presenter View",
+            "sections": [
+              {
+                "id": "notes",
+                "title": "Write speaker notes",
+                "optional": false
+              },
+              {
+                "id": "start-show",
+                "title": "Start, move through and end a show",
+                "optional": false
+              },
+              {
+                "id": "presenter-view",
+                "title": "Presenter View",
+                "optional": false
+              },
+              {
+                "id": "rehearse",
+                "title": "Rehearse with Speaker Coach",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Short notes for a budget slide",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pause the room with a black screen",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Check spelling and accessibility",
+            "sections": [
+              {
+                "id": "spelling",
+                "title": "Spelling in English (Canada)",
+                "optional": false
+              },
+              {
+                "id": "checker",
+                "title": "The Accessibility Checker",
+                "optional": false
+              },
+              {
+                "id": "titles-and-order",
+                "title": "Unique titles and reading order",
+                "optional": false
+              },
+              {
+                "id": "colour-and-links",
+                "title": "Colour, contrast and links",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix Canadian spelling on a deck",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Clear the top items in the checker",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Share, print and review a presentation",
+            "sections": [
+              {
+                "id": "pdf",
+                "title": "Save a PDF copy",
+                "optional": false
+              },
+              {
+                "id": "print",
+                "title": "Print slides, notes and handouts",
+                "optional": false
+              },
+              {
+                "id": "comments",
+                "title": "Review with comments",
+                "optional": false
+              },
+              {
+                "id": "share",
+                "title": "Share a link or a copy",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Send slides after a meeting",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Print speaker copies and a handout",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Plan and build a short presentation",
+            "sections": [
+              {
+                "id": "plan",
+                "title": "Plan before you open PowerPoint",
+                "optional": false
+              },
+              {
+                "id": "shape",
+                "title": "Give the talk a shape",
+                "optional": false
+              },
+              {
+                "id": "build",
+                "title": "Build one slide at a time",
+                "optional": false
+              },
+              {
+                "id": "final-check",
+                "title": "A final checklist",
+                "optional": false
+              },
+              {
+                "id": "on-the-day",
+                "title": "On the day",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Plan a roof repair update",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Do a last check the night before",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",

@@ -22,6 +22,8 @@ python3 learnhere-src/course-kit/verify_practice.py demos/range-path/practice/ex
 python3 learnhere-src/course-kit/lint_course.py demos/range-path excel-basics-canada --links     # needs textstat 0.7.3 (pyphen)
 python3 learnhere-src/course-kit/lint_course.py demos/range-path --all --symbols-only            # site-wide stray symbols
 python3 learnhere-src/course-kit/hours.py [--apply] demos/range-path/data/courses/*.json          # honest hours
+python3 learnhere-src/course-kit/validate_ppt_figures.py demos/range-path/media/powerpoint-basics-canada            # leader lines must not touch any text
+python3 learnhere-src/course-kit/validate_pptx_metadata.py demos/range-path/practice/powerpoint-basics-canada      # no tool names in File > Info
 ```
 
 ## Hours rules (one rule set for every course)
