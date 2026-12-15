@@ -33,6 +33,11 @@ import { dashboardView, labView, offsetText } from "./labview.js";
 import { HOUR } from "./world.js";
 import { migrateState, skuFor } from "./state.js";
 import { hoursText } from "./format.js";
+import { bookOfBids, narrate, replayPlan, unitsUntilPrice } from "./replay.js";
+import { FEE_TIERS as FEE_ROWS, feeTable, saleFee } from "./fees.js";
+import { salesByStep } from "./stats.js";
+import { statsCard } from "./statsview.js";
+import { cleanDetails, defaultDetails, detailsFor, linesToList, linesToSpecs, specsToLines } from "./productinfo.js";
 import { defaultBuyers, forecast as runForecast } from "./sim.js";
 import { MAX_ROWS, productRowsFromCsv, productsToCsv, templateCsv } from "./csv.js";
 import { draftFromProduct, stockLedger, validateProduct } from "./catalog.js";
@@ -172,19 +177,23 @@ const TOUR = [
   { title: "This menu picks who you are", body: "There is no login. This menu picks a sample person. Morgan sells wholesale. Jordan runs a shop and can bid on those lots.", target: "role", hash: "#/" },
   { title: "The catalogue", body: "Every card is a lot of the same item. Most are wholesalers selling to shops. Open a card to see the price and how much time is left.", target: "catalogue", hash: "#/" },
   { title: "Start with the shop towels", body: "Open Shop towel cases, then press Play the price clock. The price starts at $100 and steps down as sample bids come in.", target: "start", hash: "#/" },
-  { title: "The price clock", body: "The big number is the price right now. It drops when more units are claimed. The boxes show the price at each quantity. Press Play the price clock to watch it move.", target: "clock", hash: "#/listing/lot-example" },
+  { title: "The price clock", body: "The big number is the price right now. Under it: the next price, the units left at this price, and the time left. Start and floor sit beside it. Press Play the price clock to watch it move.", target: "clock", hash: "#/listing/lot-example" },
   { title: "Placing a bid", body: "You are now Jordan, a shop owner. Enter how many you want and the most you will pay per unit. If that is at least the price on the clock, you are in right away.", target: "bid", hash: "#/listing/lot-example", user: "u-jordan" },
   { title: "Pending bids", body: "A lower bid waits. On the glove lot, some bids are waiting. If enough waiting bids reach their price together, they all get in and the price drops. If time runs out first, they do not get the item, unless the lot has last call (next step).", target: "pending", hash: "#/listing/lot-gloves", user: "u-jordan" },
-  { title: "Last call", body: "When time runs out with units left, everyone who bid on the lot is offered what is left at the final price. It is a new offer you choose to take: tap Claim and pick how many. Here, press Jump to close, then Claim. Claims fill in the order of the original bids.", target: "lastcall", hash: "#/listing/lot-lastcall", user: "u-jordan" },
+  { title: "Early bids", body: "Any bid inside the price range stays open until the lot ends. At the clock price it is accepted at once. Lower, it waits as Pending and is accepted on its own as the clock falls. Everyone pays the final price. Press Add the next bid to replay the earbuds example.", target: "replay", hash: "#/listing/lot-earbuds", user: "u-jordan" },
+  { title: "About this item", body: "Each lot carries the maker's details, like a store page: a description, key points, specs, what is in the box and a link to the maker. Sellers fill them in once on the product.", target: "details", hash: "#/listing/lot-earbuds", user: "u-jordan" },
+  { title: "Last call", body: "When time runs out with units left, the leftovers are offered at the final price. Only buyers who bid on this lot are offered leftovers. It is a new offer you choose to take: tap Claim and pick how many. Here, press Jump to close, then Claim. Claims fill in the order of the original bids.", target: "lastcall", hash: "#/listing/lot-lastcall", user: "u-jordan" },
   { title: "The bell", body: "The bell tells you when last call opens on a lot you bid on, and when your claim is settled. Tap an alert to jump to the lot. It also tells you when a wish you saved matches a new lot.", target: "bell", hash: "#/listing/lot-lastcall", user: "u-jordan" },
   { title: "Your products", body: "You are Morgan, a seller. Your stock lives here. Each product has a SKU, a code you choose, plus your cost and how many you have. The line under each one shows what is on hand, in live lots, sold, and left to list.", target: "products", hash: "#/products", user: "u-morgan" },
   { title: "Add many at once", body: "Have a spreadsheet? Save it as a CSV file and choose it here. You see a preview first, and rows with a problem say what to fix. Press Try the sample file to see it work. Nothing is saved until you press Import.", target: "csv", hash: "#/products/import", user: "u-morgan" },
   { title: "Photos", body: "Add up to five photos from your phone or computer. They are shrunk and kept only in this browser, never uploaded. Buyers can swipe through them on the lot page.", target: "photos", hash: "#/products/p-lot-example", user: "u-morgan" },
   { title: "List a lot from a product", body: "Pick a product and the details, photos, your cost and suggested prices fill in. Then set how many, the high price, the lowest price, who may buy, and shipping. The unit cost stays private. You cannot list more than you have left.", target: "sell-product", hash: "#/sell", user: "u-morgan", sellStep: 0 },
   { title: "The forecast", body: "While you set prices, sample buyers bid on your steps hundreds of times. You see a typical result, a range, how long to run it, and what happens if you move the start or floor by 10%. It is a sample model, not a prediction.", target: "forecast", hash: "#/sell", user: "u-morgan", sellStep: 1 },
-  { title: "Last call settings", body: "Choose whether to offer leftover units at last call, how long it stays open, and an optional limit on how many units to offer. Units nobody claims come back to you.", target: "lc-settings", hash: "#/sell", user: "u-morgan", sellStep: 2 },
+  { title: "Last call settings", body: "Choose whether to offer leftover units at last call, how long it stays open, and an optional limit on how many units to offer. Only buyers who bid on this lot are offered leftovers. Units nobody claims come back to you.", target: "lc-settings", hash: "#/sell", user: "u-morgan", sellStep: 2 },
   { title: "Forecast and profit", body: "Open any lot you have listed to see its forecast and compare setups side by side. Only the seller sees this. The figures are a sample, not a promise.", target: "calc", hash: "#/calculator/lot-example", user: "u-morgan" },
   { title: "The seller dashboard", body: "How your finished lots did: units sold, sell-through, revenue, profit after fees, and revenue by day. Only you see it.", target: "kpis", hash: "#/dashboard", user: "u-morgan" },
+  { title: "Sales by price step", body: "For each product: the price range you used, how many units sold at each price, the average sale price, sell-through and what you keep after fees. A simple bar chart sits beside the table.", target: "stats", hash: "#/dashboard", user: "u-morgan" },
+  { title: "Fees", body: "The Fees page shows what the platform takes, with a worked example. It is a demo fee schedule for discussion. The fee also shows on each sale in Orders.", target: "fees", hash: "#/fees", user: "u-morgan" },
   { title: "Autopilot", body: "A store that sells by itself. When a lot ends, it lists more from your stock using your rules, and never goes under your floor or your cost plus your margin. It asks you first by default. It runs on a simulated clock here.", target: "autopilot", hash: "#/dashboard", user: "u-morgan" },
   { title: "The Test Lab", body: "Load a ready-made scenario, play as anyone, and fast-forward the clock to watch whole weeks happen. The sample shops and buyers have invented names; any match with a real business is a coincidence. It is in the More menu too.", target: "lab-scen", hash: "#/lab", user: "u-morgan" },
   { title: "The wish list", body: "Buyers write what they want and how many. Sellers see the same counts. When a matching lot appears, a buyer who asked for an alert gets one.", target: "wishlist", hash: "#/wishlist", user: "u-morgan" },
@@ -634,7 +643,7 @@ function routeOf() {
   if (head === "label" && parts[1] && parts[2]) return { name: "label", listingId: parts[1], userId: parts[2] };
   if (head === "calculator") return { name: "calculator", id: parts[1] || "" };
   if (head === "products") return { name: "products", id: parts[1] || "" };
-  if (["wishlist", "sell", "orders", "how", "lab", "dashboard"].includes(head)) return { name: head };
+  if (["wishlist", "sell", "orders", "how", "lab", "dashboard", "fees"].includes(head)) return { name: head };
   return { name: "catalogue" };
 }
 
@@ -745,6 +754,7 @@ function shell(title, body) {
     seller ? ["products", "#/products", "Products"] : null,
     seller ? ["sell", "#/sell", "Sell"] : null,
     ["orders", "#/orders", "Orders"],
+    ["fees", "#/fees", "Fees"],
     seller ? ["calculator", "#/calculator", "Forecast"] : null,
   ].filter(Boolean);
   const groups = [
@@ -859,6 +869,11 @@ function howView() {
     <p class="screen-hint">The price starts high, drops as more units are claimed, and everyone pays the final price.</p>
     <div class="guide">
       <section class="panel"><h2>The price falls as the lot fills</h2><p>Reverse Auction Marketing offers a set of the same item. The price starts at the top. Each time more units are claimed, the price can step down. When the sale ends, everyone who got units pays that one lowest price. You never pay more than the most you offered.</p></section>
+      <section class="panel"><h2>The clock and the price range</h2><p>Every lot shows a big clock: the price right now, the next price and how many units it takes to get there, the units left at this price, and the time left. Beside it is the range: <strong>Start</strong> is the top price and <strong>floor</strong> is the lowest the price will go.</p></section>
+      <section class="panel"><h2>Early bids and Pending</h2><p>A bid anywhere inside the range is never turned away while the lot is open. At or above the clock price it is <strong>Accepted</strong> at once. Below the clock it is <strong>Pending</strong> and is accepted on its own as the price falls, which can set off a chain of accepted bids. Everyone pays the final price. Bidding at the clock guarantees units; bidding low may save money, but other buyers can fill the lot first. Only a bid the clock never reached ends as <strong>Not filled</strong>, after the lot closes. <a href="#/listing/lot-earbuds">Replay the earbuds example</a>.</p></section>
+      <section class="panel"><h2>Leftovers</h2><p>Only buyers who bid on this lot are offered leftovers.</p></section>
+      <section class="panel"><h2>About the item</h2><p>Each lot has a details section like a store page: brand, model, description, key points, a spec table, what is in the box and a link to the maker.</p></section>
+      <section class="panel"><h2>Fees</h2><p>No fee to list. The platform takes a percent of what sells. <a href="#/fees">See the fees</a>, a demo schedule for discussion.</p></section>
       <section class="panel">
         <h2>Ten units, from $100 down to $70</h2>
         <p>This is the sample used on the shop-towel lot. The price depends on how many units are claimed.</p>
@@ -879,6 +894,7 @@ function howView() {
       </section>
       <section class="panel">
         <h2>Last call for unsold units</h2>
+        <p><strong>Only buyers who bid on this lot are offered leftovers.</strong></p>
         <p>Sometimes time runs out with units left. With last call on, <strong>everyone who bid on the lot</strong> is offered what is left at the <strong>final price</strong>, the same price filled buyers already pay. That includes buyers who filled and want more, and buyers whose maximum was below that price. The price never goes below the seller’s floor.</p>
         <p>It is a <strong>new, optional offer at a price you choose to take</strong>, separate from your bid. In the auction itself you still never pay more than the most you offered. Tap <strong>Claim</strong> and pick how many, from 1 up to the units left. Nothing is charged without that tap, and passing costs nothing.</p>
         <p>When last call ends, or once everyone has answered, claims are filled in the order of the original bids: highest maximum first, then earliest. If the units run out before your turn you may get fewer than you asked for, or none, and the page says so. Whatever is not claimed goes back to the seller. A claim is a normal order with a <em>Last call</em> tag.</p>
@@ -989,12 +1005,39 @@ function card(listing, first) {
       ${phase === "closeout" ? `<p class="seller-line"><strong>Last call:</strong> anyone who bid can claim what is left at ${money(book.clockPrice)}</p>` : ""}
       <p class="model">${esc(listing.brand)} · ${esc(listing.model)}${listing.sku ? ` · SKU ${esc(listing.sku)}` : ""}</p>
       <p class="price">${money(shown)}</p>
+      <p class="range-line">Start ${money(listing.schedule[0].price)} · floor ${money(listing.floorPrice)}${phase === "live" && upcoming ? `<span> · next ${money(upcoming.price)} in ${upcoming.unitsNeeded} more${upcoming.unitsNeeded === 1 ? "" : ""}</span>` : ""}</p>
       ${phase === "upcoming" ? "" : `<div class="meter card-meter" role="img" aria-label="${book.units} of ${listing.quantity} claimed"><span style="width:${Math.max(0, Math.min(100, (book.units / listing.quantity) * 100))}%"></span></div>`}
       <p class="seller-line">${esc(seller.company)} · ${esc(SELLER_LABEL[seller.sellerType])}${rating ? ` · <span class="stars" aria-label="${rating.toFixed(1)} stars">${stars(rating)}</span>` : ""}</p>
       <dl class="meta">${facts}</dl>
       ${phase === "live" && canSeePending(listing) && pendingUnits(listing, book) ? `<p class="seller-line">${countUnits(pendingUnits(listing, book))} waiting below the clock</p>` : ""}
     </div>
   </a>`;
+}
+
+/** The big clock: price now, the next price, units left at this price, and time left. */
+function clockHero(listing, phase, book, call, upcoming, left, priceLabel, priceValue) {
+  const claimed = book.units + (phase === "closed" ? call.awardedUnits : 0);
+  const pctDone = Math.max(0, Math.min(100, (book.units / listing.quantity) * 100));
+  const range = `Start ${money(listing.schedule[0].price)} · floor ${money(listing.floorPrice)}`;
+  const time = phase === "live" ? `<time data-clock data-phase="live" data-start="${listing.start}" data-end="${listing.end}">${esc(clockText("live", listing.start, listing.end))}</time>`
+    : phase === "upcoming" ? `<time data-clock data-phase="upcoming" data-start="${listing.start}" data-end="${listing.end}">${esc(clockText("upcoming", listing.start, listing.end))}</time>`
+    : phase === "closeout" ? `<time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time>` : "Closed";
+  const timeLabel = phase === "upcoming" ? "Opens in" : phase === "closeout" ? "Last call ends in" : "Time left";
+  const tiles = phase === "live"
+    ? `<div><span>Next price</span><b id="next-step">${upcoming ? money(upcoming.price) : "At the floor"}</b><small>${upcoming ? `after ${upcoming.unitsNeeded} more ${upcoming.unitsNeeded === 1 ? "unit" : "units"}` : "it cannot go lower"}</small></div>
+      <div><span>Units left</span><b id="qty-left">${left}</b><small>of ${listing.quantity}${upcoming ? `, ${upcoming.unitsNeeded} at this price` : ""}</small></div>
+      <div><span>${timeLabel}</span><b>${time}</b><small>${esc(stamp(listing.end))}</small></div>`
+    : `<div><span>Claimed</span><b>${claimed}</b><small>of ${listing.quantity}</small></div>
+      <div><span>Floor</span><b>${money(listing.floorPrice)}</b><small>lowest it goes</small></div>
+      <div><span>${timeLabel}</span><b>${time}</b><small>${phase === "closed" ? (book.soldOut ? "sold out" : "time expired") : ""}</small></div>`;
+  return `<section class="clock-hero ${phase}" data-tour="clock" aria-label="Price clock">
+    <div class="ch-top"><span class="pill ${phase}">${phase === "live" ? "Live" : phase === "upcoming" ? "Upcoming" : phase === "closeout" ? "Last call" : "Closed"}</span><span class="ch-range">${range}</span></div>
+    <p class="kicker">${priceLabel}</p>
+    <p class="now-price" id="clock-price">${money(priceValue)}</p>
+    <div class="ch-tiles">${tiles}</div>
+    <div class="stock-row"><b>${claimed} of ${listing.quantity} claimed</b><span>${phase === "live" ? `${left} left` : phase === "closeout" ? "last call open" : phase === "upcoming" ? "not open yet" : "finished"}</span></div>
+    <div class="meter" role="img" aria-label="${book.units} of ${listing.quantity} claimed"><span style="width:${pctDone}%"></span></div>
+  </section>`;
 }
 
 function listingView(id) {
@@ -1024,21 +1067,17 @@ function listingView(id) {
     ${pageHead(listing.title)}
     <p class="screen-hint">${listing.example ? "This is the $100 to $70 example. Press Play the price clock." : "The big price is what a filled buyer would pay right now."}</p>
     <p class="lede">${esc(listing.manufacturer)} · ${esc(listing.brand)} · <span class="model">${esc(listing.model)}</span> · ${esc(listing.packaging)}</p>
+    ${clockHero(listing, phase, book, call, upcoming, left, priceLabel, priceValue)}
     ${picture(listing, "(min-width: 800px) 720px, 100vw", true, "listing-hero")}
     <div class="listing-layout">
       <section class="clock-card">
         <div class="card-top"><span class="pill ${phase}">${phase === "live" ? "Live" : phase === "upcoming" ? "Upcoming" : phase === "closeout" ? "Last call" : "Closed"}</span><span class="seller-line">${esc(seller.company)}</span></div>
-        <p class="kicker">${priceLabel}</p>
-        <p class="now-price" id="clock-price" data-tour="clock">${money(priceValue)}</p>
-        <div class="stock-row"><b>${book.units + (phase === "closed" ? call.awardedUnits : 0)} of ${listing.quantity} claimed</b><span>${phase === "live" ? `${left} left` : phase === "closeout" ? "last call open" : "finished"}</span></div>
-        <div class="meter" role="img" aria-label="${book.units} of ${listing.quantity} claimed"><span style="width:${Math.max(0, Math.min(100, (book.units / listing.quantity) * 100))}%"></span></div>
         <dl class="meta">
           <div><dt>Start</dt><dd>${esc(stamp(listing.start))}</dd></div>
           <div><dt>End</dt><dd>${esc(stamp(listing.end))}</dd></div>
           <div><dt>Quantity</dt><dd>${listing.quantity} · ${esc(listing.packaging)}</dd></div>
           <div><dt>Start price</dt><dd>${money(listing.schedule[0].price)}</dd></div>
           <div><dt>Floor</dt><dd>${money(listing.floorPrice)}</dd></div>
-          ${phase === "live" ? `<div><dt>Left</dt><dd id="qty-left">${left}</dd></div><div><dt>Time left</dt><dd><time data-clock data-phase="live" data-start="${listing.start}" data-end="${listing.end}">${esc(clockText("live", listing.start, listing.end))}</time></dd></div><div><dt>Next step</dt><dd id="next-step">${upcoming ? `${money(upcoming.price)} · ${upcoming.unitsNeeded === 1 ? "1 more" : `${upcoming.unitsNeeded} more`}` : "Floor reached"}</dd></div>` : ""}
           ${phase === "upcoming" ? `<div><dt>Opens in</dt><dd><time data-clock data-phase="upcoming" data-start="${listing.start}" data-end="${listing.end}">${esc(clockText("upcoming", listing.start, listing.end))}</time></dd></div>` : ""}
           ${phase === "closeout" ? `<div><dt>Filled</dt><dd>${book.units} of ${listing.quantity}</dd></div><div><dt>Last call</dt><dd><time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time></dd></div>` : ""}
           ${phase === "closed" ? `<div><dt>Filled</dt><dd>${book.units + call.awardedUnits} of ${listing.quantity}${call.awardedUnits ? ` (${call.awardedUnits} at last call)` : ""}</dd></div><div><dt>Reason</dt><dd>${book.soldOut ? "Sold out" : "Time expired"}</dd></div>` : ""}
@@ -1066,12 +1105,15 @@ function listingView(id) {
           ${listing.extended ? `<div><dt>Extended warranty</dt><dd>${esc(listing.extended.label)} · ${money(listing.extended.perUnit)} / unit</dd></div>` : ""}
         </dl>
         ${isOwnListing(listing) ? `<p class="private">Your private unit cost is ${money(listing.unitCost)}. Buyers do not see this. <a href="#/calculator/${esc(listing.id)}">Open the profit calculator</a>.</p>` : ""}
+        ${productInfo(listing)}
         ${listing.example ? exampleTable(listing, book, isOwnListing(listing)) : ""}
+        ${listing.replay ? replayPanel(listing, book) : ""}
         <div>
           <h2 class="section-title">Bids</h2>
-          <p class="field-hint">Higher offers fill first. The same offer goes to whoever bid earlier.</p>
+          <p class="field-hint">Every bid inside the price range stays open until the lot ends. Waiting bids are accepted on their own as the clock falls. Higher offers fill first; the same offer goes to whoever bid earlier.</p>
           ${bidHistory(listing, book, phase)}
         </div>
+        ${isOwnListing(listing) ? lotStats(listing) : ""}
         ${comments.length ? `<h2 class="section-title">Comments</h2>${comments.map((row) => `<p class="comment"><span class="stars">${stars(row.stars)}</span> ${esc(userById(row.fromUserId)?.name || "Buyer")} — ${esc(row.comment)}</p>`).join("")}` : ""}
         ${phase === "closed" ? orderBlock(listing) : ""}
       </section>
@@ -1090,7 +1132,86 @@ function exampleTable(listing, book, sellerView) {
     <table class="preview-table" id="example-table"><thead><tr><th>Units</th><th>Clearing price</th><th>Gross</th></tr></thead><tbody>${rows.join("")}</tbody></table>`;
 }
 
+/** Manufacturer details, like the section under a store listing. */
+function productInfo(listing) {
+  const d = detailsFor(listing);
+  const link = safeLinkText(d);
+  return `<section class="product-info" data-tour="details" aria-label="Product details">
+    <h2 class="section-title">Product details</h2>
+    <p class="seller-line">Brand <b>${esc(listing.brand || "—")}</b> · Model / part number <b>${esc(listing.model || "—")}</b>${listing.sku ? ` · SKU <b>${esc(listing.sku)}</b>` : ""}</p>
+    ${d.bullets.length ? `<h3>About this item</h3><ul class="about-list">${d.bullets.map((row) => `<li>${esc(row)}</li>`).join("")}</ul>` : ""}
+    ${d.specs.length ? `<h3>Specifications</h3><div class="table-wrap"><table class="spec-table"><tbody>${d.specs.map(([name, value]) => `<tr><th scope="row">${esc(name)}</th><td>${esc(value)}</td></tr>`).join("")}</tbody></table></div>` : ""}
+    ${d.inBox.length ? `<h3>What is in the box</h3><ul class="about-list">${d.inBox.map((row) => `<li>${esc(row)}</li>`).join("")}</ul>` : ""}
+    ${link}
+    ${d.sample ? `<p class="field-hint">Sample details, made up for this demo.</p>` : ""}
+  </section>`;
+}
+
+function safeLinkText(d) {
+  if (!d.link) return "";
+  if (d.sample) return `<p>Manufacturer page: <span class="link-text">${esc(d.link)}</span> <span class="field-hint">(a sample address, not a live site)</span></p>`;
+  return `<p>Manufacturer page: <a href="${esc(d.link)}" target="_blank" rel="noopener noreferrer nofollow">${esc(d.link)}</a></p>`;
+}
+
+/** Seller view: how earlier lots of the same product sold, by price step. */
+function lotStats(listing) {
+  const key = listing.productId || listing.sku || listing.title;
+  const group = salesByStep(state, listing.sellerId, nowMs()).find((row) => row.key === key);
+  return `<section class="stats-lot" data-tour="stats"><h2 class="section-title">Your sales stats for this product</h2>${group ? statsCard(labHelpers(), group) : `<p class="empty">No finished lots of this product yet. When one closes, its sales by price step appear here.</p>`}</section>`;
+}
+
+/** The client's early-bid example, played one bid at a time on the earbuds lot. */
+function replayPanel(listing, book) {
+  const plan = replayPlan(listing);
+  if (!plan.length) return "";
+  const phase = phaseOf(listing);
+  const sims = bidsFor(listing).filter((bid) => bid.simulated);
+  const done = sims.length;
+  const note = ui.replayNote && ui.replayNote[listing.id];
+  const finished = done >= plan.length;
+  const rows = plan.map((row, index) => {
+    const state_ = index < done ? "done" : index === done ? "next" : "";
+    return `<li class="${state_}"><b>${countUnits(row.quantity)}</b> at ${money(row.maxPrice)}<span>${row.kind === "floor" ? "the lowest price" : "the price for this many units"}${index < done ? " · added" : index === done ? " · next" : ""}</span></li>`;
+  }).join("");
+  return `<section class="replay-panel" data-tour="replay" aria-label="Early bids example">
+    <h2 class="section-title">Watch early bids fill</h2>
+    <p class="field-hint">Bids at the lowest price wait as Pending. When a bigger bid pulls the clock down, they are accepted on their own. Everyone pays the final clock price.</p>
+    <ol class="replay-steps">${rows}</ol>
+    <p class="replay-note" id="replay-note" aria-live="polite">${note ? esc(note) : "Press Add the next bid to start. These are sample shoppers, not you."}</p>
+    <div class="btn-row">
+      ${finished || phase === "closed" ? "" : `<button type="button" class="btn primary" data-action="replay-next" data-id="${esc(listing.id)}">Add the next bid</button>`}
+      ${done ? `<button type="button" class="btn" data-action="replay-reset" data-id="${esc(listing.id)}">Start over</button>` : ""}
+    </div>
+  </section>`;
+}
+
+function replayNext(listing) {
+  const plan = replayPlan(listing);
+  const sims = bidsFor(listing).filter((bid) => bid.simulated);
+  const step = plan[sims.length];
+  if (!step || phaseOf(listing) !== "live") return;
+  const before = bookOfBids(listing, bidsFor(listing));
+  const user = makeSimUser(listing);
+  const bid = {
+    id: `sim-bid-${state.simSerial}-${nowMs().toString(36)}`,
+    listingId: listing.id, userId: user.id, quantity: step.quantity, maxPrice: step.maxPrice,
+    time: nowMs() + sims.length, shippingMethodId: listing.shipping[0].id, extendedWarranty: false, simulated: true,
+  };
+  state.bids.push(bid);
+  const after = bookOfBids(listing, bidsFor(listing));
+  ui.replayNote = { ...(ui.replayNote || {}), [listing.id]: narrate({ listing, before, after, bid, number: sims.length + 1, total: plan.length }) };
+  persist();
+}
+
+function replayReset(listing) {
+  const ids = new Set(bidsFor(listing).filter((bid) => bid.simulated).map((bid) => bid.id));
+  state.bids = state.bids.filter((bid) => !ids.has(bid.id));
+  ui.replayNote = { ...(ui.replayNote || {}), [listing.id]: "" };
+  persist();
+}
+
 function showDemo(listing) {
+  if (listing.replay) return false;
   if (phaseOf(listing) !== "live") return false;
   if (listing.example || ui.presenter) return true;
   return bidsFor(listing).some((bid) => bid.simulated);
@@ -1149,7 +1270,7 @@ function bidQuoteInner(listing, phase, book) {
   const atMax = orderMoney({ unitPrice: maxPrice, quantity, shippingCost: method.cost, insuranceRate: listing.insuranceRate, insuranceMin: listing.insuranceMin, warrantyPerUnit: warranty });
   const atClock = orderMoney({ unitPrice: book.clockPrice, quantity, shippingCost: method.cost, insuranceRate: listing.insuranceRate, insuranceMin: listing.insuranceMin, warrantyPerUnit: warranty });
   const immediate = maxPrice + 0.001 >= book.clockPrice && maxPrice <= listing.schedule[0].price + 0.001;
-  return `<p>${immediate ? `<span class="ok">Immediate bid.</span> Your maximum meets the current ${money(book.clockPrice)}.` : `<span class="warn">Pending bid.</span> It waits until the clock reaches ${money(maxPrice)}.`}</p>
+  return `<p>${immediate ? `<span class="ok">Immediate bid.</span> Your maximum meets the current ${money(book.clockPrice)}.` : `<span class="pend">Pending bid.</span> It stays open and is accepted on its own when the clock falls to ${money(maxPrice)}.`}</p>
     <p>The most the goods can cost: ${money(atMax.gross)} at your maximum.</p>
     <p>Shipping ${money(atMax.shipping)} · insurance ${money(atMax.insurance)}${warranty ? ` · warranty ${money(atMax.warranty)}` : ""}</p>
     <p><strong>Highest total ${money(atMax.total)}</strong>${immediate ? ` · about ${money(atClock.total)} if it cleared right now` : ""}</p>
@@ -1165,7 +1286,7 @@ function lastCallText(listing) {
 }
 
 function lastCallNote() {
-  return `<p class="callout" data-tour="lastcall"><strong>Last call is on.</strong> If time runs out with units left, everyone who bid on this lot is offered what is left at the final price. It is a new, optional offer: they tap Claim and pick how many. Your bid itself never pays more than your maximum.</p>`;
+  return `<p class="callout" data-tour="lastcall"><strong>Last call is on.</strong> Only buyers who bid on this lot are offered leftovers. If time runs out with units left, everyone who bid on this lot is offered what is left at the final price. It is a new, optional offer: they tap Claim and pick how many. Your bid itself never pays more than your maximum.</p>`;
 }
 
 /** One plain sentence for how many units are left, saying so when the seller's cap offers fewer. */
@@ -1180,7 +1301,7 @@ function lastCallBox(listing, book) {
   const call = lastCallOf(listing, nowMs(), book);
   const ends = `<time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time>`;
   const head = `<h2 class="section-title">Last call</h2>
-    <p class="field-hint">${leftoverLine(call)} Everyone who bid on this lot can claim them at the final price, ${money(call.price)}, the same price filled buyers already pay. ${ends}.</p>`;
+    <p class="field-hint">${leftoverLine(call)} Only buyers who bid on this lot are offered leftovers. They can claim them at the final price, ${money(call.price)}, the same price filled buyers already pay. ${ends}.</p>`;
   const shortcut = `<p><button type="button" class="btn" data-action="lc-end" data-id="${esc(listing.id)}">Demo shortcut: end last call now</button></p>`;
   if (isOwnListing(listing)) {
     // Sample buyers answer on their own, so only the other bidders count as having answered.
@@ -1266,6 +1387,7 @@ function bidBox(listing, phase, book) {
   const label = problems.length ? (existing ? "Update bid" : "Place a bid") : existing ? "Update bid" : immediate ? "Place immediate bid" : "Place pending bid";
   return `<h2 class="section-title">${existing ? "Update your bid" : "Place a bid"}</h2>
     <p class="seller-line">${esc(user.company)} · ${esc(BUYER_LABEL[user.buyerType])} · ${esc(user.city)}, ${esc(user.region)}</p>
+    <p class="bid-tip"><strong>Tip:</strong> bid at the clock price and your units are guaranteed. Bid lower and you may pay less, but other buyers can fill the lot first.</p>
     ${user.approved ? `<p class="ok">Approved buyer for this demo.</p>` : ""}
     <form data-form="bid" data-listing="${esc(listing.id)}" class="stack" autocomplete="off" novalidate>
       <div id="bid-fields" data-tour="bid">
@@ -1280,6 +1402,10 @@ function bidBox(listing, phase, book) {
 }
 
 const STATUS_TEXT = {
+  pending: "Pending",
+  accepted: "Accepted",
+  partial: "Partly accepted",
+  "not-filled": "Not filled",
   offered: "last call offered",
   claimed: "last call claimed",
   declined: "last call declined",
@@ -1303,8 +1429,20 @@ function bidHistory(listing, book, phase) {
     const showPrice = row.status !== "pending" || isOwnListing(listing) || bid.userId === me().id;
     const pendingMark = index === 0 || row.status === "pending" ? ' data-tour="pending"' : "";
     const useMark = row.status === "pending" && !visible.slice(0, index).some((item) => item.status === "pending");
-    return `<li${useMark || (index === 0 && !visible.some((item) => item.status === "pending")) ? pendingMark : ""}><strong>${esc(buyer?.name || "Buyer")}</strong> · ${esc(buyer?.company || "")}<br />${countUnits(row.quantity || bid.quantity)} · ${esc(STATUS_TEXT[row.status] || row.status)}${showPrice ? ` · max ${money(bid.maxPrice)}` : ""} · ${esc(stamp(bid.time))}${bid.simulated ? " · sample" : ""}</li>`;
+    return `<li${useMark || (index === 0 && !visible.some((item) => item.status === "pending")) ? pendingMark : ""}><strong>${esc(buyer?.name || "Buyer")}</strong> · ${esc(buyer?.company || "")}<br />${countUnits(row.quantity || bid.quantity)} · <span class="bid-status ${esc(row.status)}">${esc(STATUS_TEXT[row.status] || row.status)}</span>${showPrice ? ` · max ${money(bid.maxPrice)}` : ""} · ${esc(stamp(bid.time))}${bid.simulated ? " · sample" : ""}<br /><span class="bid-why">${esc(bidReason(listing, row, bid, book, showPrice))}</span></li>`;
   }).join("")}</ul>`;
+}
+
+/** One plain line on why a bid is Pending, Accepted or Not filled. Never "rejected": the bid was inside the range. */
+function bidReason(listing, row, bid, book, showPrice) {
+  const clock = book.clockPrice;
+  if (row.status === "accepted" || row.status === "partial") return `Accepted. It pays the clock price, ${money(clock)}${showPrice && bid.maxPrice > clock + 0.004 ? `, not the ${money(bid.maxPrice)} offered` : ""}.`;
+  if (row.status === "pending") {
+    const need = unitsUntilPrice(listing.schedule, bid.maxPrice, book.units);
+    return `Waiting. It is accepted on its own when the clock falls to ${showPrice ? money(bid.maxPrice) : "its price"}${need ? `, after ${need} more ${need === 1 ? "unit is" : "units are"} accepted` : ""}.`;
+  }
+  if (row.status === "not-filled") return `The lot ended before the clock fell to ${showPrice ? money(bid.maxPrice) : "this bid's price"}, so it was not filled. Nothing is charged.`;
+  return "";
 }
 
 function orderBlock(listing) {
@@ -1322,11 +1460,46 @@ function orderCard(listing, order) {
     ${order.lastCallQty ? `<p><span class="tag">Last call</span> ${order.lastCallQty === order.fill.quantity ? "All of these units were" : `${order.lastCallQty} of these units were`} claimed at last call, at the final price.${order.lastCallAsked > order.lastCallQty ? ` Asked for ${order.lastCallAsked}, got ${order.lastCallQty}: the units ran out before their turn in the bid order.` : ""}</p>` : ""}
     <p>${order.fill.quantity} × ${money(order.bill.gross / order.fill.quantity)} = ${money(order.bill.gross)}${order.reward ? ` · bonus −${money(order.reward.amountOff)}` : ""}</p>
     <p>Shipping ${esc(order.method.name)} ${money(order.bill.shipping)} · insurance ${money(order.bill.insurance)}${order.bill.warranty ? ` · warranty ${money(order.bill.warranty)}` : ""}</p>
+    ${seller ? feeLine(order) : ""}
     <p class="seller-line">${esc(order.buyer.address1)}, ${esc(order.buyer.city)} ${esc(order.buyer.region)} ${esc(order.buyer.postal)}</p>
     ${order.reward ? `<p class="ok">${esc(order.reward.note)}</p>` : ""}
     ${seller ? `<p><a class="btn" href="#/label/${esc(listing.id)}/${esc(order.buyer.id)}">Mailing label</a></p>` : ""}
     ${ratingForm(listing, order)}
   </article>`;
+}
+
+function feeLine(order) {
+  const sale = saleFee({ unitPrice: order.bill.gross / Math.max(1, order.fill.quantity), quantity: order.fill.quantity });
+  return `<p class="fee-line">Platform fee (demo): ${money(sale.fee)} (${pct(sale.rate)} of ${money(sale.gross)}). You keep ${money(sale.net)}. <a href="#/fees">How fees work</a></p>`;
+}
+
+function feesView() {
+  const rows = feeTable();
+  const seller = me().role === "seller";
+  const a = saleFee({ unitPrice: 70, quantity: 10 });
+  const b = saleFee({ unitPrice: 19.99, quantity: 3 });
+  return `${pageHead("Fees")}
+    <p class="screen-hint">A demo fee schedule, shown for discussion. The rates are not final.</p>
+    <div class="guide">
+      <section class="panel" data-tour="fees">
+        <h2>What a seller pays</h2>
+        <p>No fee to list and no sign-up fee. The platform takes a percent of the goods that sell, charged at the final clock price. Buyers pay no fee. The percent is higher when the unit price is small.</p>
+        <div class="table-wrap"><table class="fee-table">
+          <thead><tr><th scope="col">Unit price</th><th scope="col">Fee</th><th scope="col">Example: 10 units</th></tr></thead>
+          <tbody>${rows.map((row) => `<tr><th scope="row">${esc(row.label)}</th><td>${pct(row.rate)}</td><td>${money(row.example.gross)} sold at ${money(row.example.unitPrice)}: fee ${money(row.example.fee)}, you keep ${money(row.example.net)}</td></tr>`).join("")}</tbody>
+        </table></div>
+      </section>
+      <section class="panel">
+        <h2>A sample calculation</h2>
+        <p>${a.quantity} units sell at ${money(a.unitPrice)}. The goods come to ${money(a.gross)}. At ${pct(a.rate)} the fee is ${money(a.fee)}. The seller keeps ${money(a.net)} before their own costs.</p>
+        <p>${b.quantity} units sell at ${money(b.unitPrice)}. The goods come to ${money(b.gross)}. At ${pct(b.rate)} the fee is ${money(b.fee)}. The seller keeps ${money(b.net)}.</p>
+        <p class="field-hint">Shipping and insurance are paid by the buyer and are not part of the fee.</p>
+      </section>
+      <section class="panel">
+        <h2>Where you see fees</h2>
+        <p>On each sale in <a href="#/orders">Orders</a>, in the sales stats on the <a href="#/dashboard">dashboard</a>${seller ? `, and in the <a href="#/calculator">Forecast</a>` : ""}. Planning a lot? <a href="#/how">How it works</a>.</p>
+      </section>
+    </div>`;
 }
 
 function ratingForm(listing, order) {
@@ -1437,7 +1610,7 @@ function sellView() {
   const draft = ensureSell();
   const steps = ["Goods", "Price", "Buyers", "Cost"];
   return `${pageHead("List a lot")}
-    <p class="screen-hint">Four short steps. There is no fee to list, and buyers never see your cost.</p>
+    <p class="screen-hint">Four short steps. There is no fee to list, and buyers never see your cost. <a href="#/fees">See the fees</a>.</p>
     <ol class="stepper">${steps.map((label, index) => `<li><button type="button" data-action="sell-goto" data-step="${index}"${draft.step === index ? ' aria-current="step"' : ""}>${index + 1} ${label}</button></li>`).join("")}</ol>
     ${draft.errors.length ? `<div class="errors" id="sell-errors">${draft.errors.map((error) => `<p>${esc(error)}</p>`).join("")}</div>` : ""}
     <form data-form="sell" id="sell-pane" class="stack" autocomplete="off" novalidate>${sellPane(draft)}</form>`;
@@ -1495,6 +1668,7 @@ function sellPane(draft) {
         <legend class="kicker">Last call</legend>
         <p class="field-hint">If time runs out with units left, everyone who bid on the lot is offered what is left at the final price. It is a new offer they can take or pass on, so nobody pays more than their maximum in the auction itself. Units nobody claims come back to you.</p>
         <label class="check"><input type="checkbox" data-sell="lcEnabled"${draft.lcEnabled ? " checked" : ""} /> Offer leftover units at last call</label>
+        <p class="field-hint">Only buyers who bid on this lot are offered leftovers.</p>
         ${draft.lcEnabled ? `<div class="form-grid">
           ${fieldBlock({ id: "sell-lc-window", label: "How long last call stays open", hint: "Buyers can claim until then, or until everyone has answered.", control: `<select id="sell-lc-window" data-sell="lcWindow">${LAST_CALL_WINDOWS.map((row) => `<option value="${row.ms}"${Number(draft.lcWindow) === row.ms ? " selected" : ""}>${esc(row.label)}</option>`).join("")}</select>` })}
           ${fieldBlock({ id: "sell-lc-max", label: "Most units to offer", hint: "Optional. Leave blank to offer everything that is left.", control: `<input id="sell-lc-max" data-sell="lcMax" type="number" min="1" step="1" inputmode="numeric" value="${esc(draft.lcMax)}" placeholder="No limit" />` })}
@@ -1605,6 +1779,7 @@ function publish() {
     model: draft.model.trim(),
     packaging: draft.packaging.trim(),
     description: draft.description.trim() || draft.title.trim(),
+    ...(draft.details ? { details: draft.details } : {}),
     quantity,
     floorPrice: roundMoney(draft.floorPrice),
     schedule,
@@ -1895,7 +2070,7 @@ function placeBid(listingId) {
   if (closed) toast("The lot sold out. Everyone filled pays the final price.");
   else if (existing) toast("Bid updated. Your original time still stands.");
   else if (immediate) toast("Immediate bid placed at the current price.");
-  else toast("Pending bid placed. It clears only if the group reaches your price.");
+  else toast("Pending bid placed. It is accepted on its own when the clock falls to your price.");
   render({ keepScroll: true });
 }
 
@@ -2102,6 +2277,12 @@ function onClick(event) {
   }
   if (action === "native-share") { navigator.share?.({ title: "Reverse Auction Marketing", text: el.dataset.text, url: el.dataset.url }).catch(() => {}); return; }
   if (action === "print") { window.print(); return; }
+  if (action === "replay-next" || action === "replay-reset") {
+    const listing = findListing(el.dataset.id);
+    if (listing) { if (action === "replay-next") replayNext(listing); else replayReset(listing); }
+    render({ keepScroll: true });
+    return;
+  }
   if (action === "sim-play") { startPlay(el.dataset.id); return; }
   if (action === "sim-stop") { stopPlay(); render({ keepScroll: true }); return; }
   if (action === "sim-one" || action === "sim-floor") {
@@ -2117,7 +2298,7 @@ function onClick(event) {
     stopPlay();
     persist();
     const callNow = lastCallOf(listing);
-    toast(callNow.open ? "Jumped to the close. Last call is open: anyone who bid can claim what is left." : "Jumped to the close. Pending bids that never reached their price are rejected.");
+    toast(callNow.open ? "Jumped to the close. Last call is open: anyone who bid can claim what is left." : "Jumped to the close. Bids the clock never reached end as Not filled.");
     render({ keepScroll: true });
     return;
   }
@@ -2538,6 +2719,11 @@ function ensurePform(product) {
   const base = product || { sku: "", title: "", brand: "", manufacturer: me().sellerType === "manufacturer" ? me().company : "", model: "", packaging: "", category: "", description: "", onHand: "", unitCost: "", referencePrice: "", photos: [] };
   const form = {};
   for (const name of ["sku", "title", "brand", "manufacturer", "model", "packaging", "category", "description", "onHand", "unitCost", "referencePrice"]) form[name] = base[name] ?? "";
+  const info = detailsFor(base);
+  form.detBullets = info.bullets.join("\n");
+  form.detSpecs = specsToLines(info.specs);
+  form.detInBox = info.inBox.join("\n");
+  form.detLink = info.link || "";
   ui.pform = { key, id: product ? product.id : null, form, photos: [...(base.photos || [])], added: [], errors: [], confirmDelete: false };
   return ui.pform;
 }
@@ -2583,6 +2769,10 @@ function productFormView(product) {
         ${input("unitCost", "Unit cost", "What one unit costs you. Private. Buyers never see it.", `type="number" min="0" step="0.01" inputmode="decimal"`)}
         ${input("referencePrice", "Reference price", "About what one unit is worth to buyers. Private. It suggests start and floor prices and feeds the forecast.", `type="number" min="0" step="0.01" inputmode="decimal"`)}
         ${fieldBlock({ id: "pf-description", label: "Description", hint: "A sentence or two. Say if it is new and sealed.", wide: true, control: `<textarea id="pf-description" data-pf="description">${esc(f.description)}</textarea>` })}
+        ${fieldBlock({ id: "pf-bullets", label: "About this item", hint: "Key points, one per line. They show on the lot page.", wide: true, control: `<textarea id="pf-bullets" data-pf="detBullets" rows="4">${esc(f.detBullets)}</textarea>` })}
+        ${fieldBlock({ id: "pf-specs", label: "Specifications", hint: "One per line, written Name: value. For example Battery life: 6 hours.", wide: true, control: `<textarea id="pf-specs" data-pf="detSpecs" rows="4">${esc(f.detSpecs)}</textarea>` })}
+        ${fieldBlock({ id: "pf-inbox", label: "What is in the box", hint: "One item per line.", wide: true, control: `<textarea id="pf-inbox" data-pf="detInBox" rows="3">${esc(f.detInBox)}</textarea>` })}
+        ${fieldBlock({ id: "pf-link", label: "Manufacturer link", hint: "The maker's page for this item. Starts with https://.", wide: true, control: `<input id="pf-link" data-pf="detLink" type="url" inputmode="url" value="${esc(f.detLink)}" />` })}
         ${photoEditor(pf.photos, "product")}
       </div>
       <div class="btn-row"><button class="btn primary" type="submit">Save product</button><a class="btn" href="#/products">Cancel</a></div>
@@ -2608,6 +2798,10 @@ function saveProduct() {
     onHand: Math.max(0, Math.floor(Number(f.onHand) || 0)), unitCost: roundMoney(Number(f.unitCost) || 0), referencePrice: roundMoney(Number(f.referencePrice) || 0),
     photos: [...pf.photos],
   };
+  const typed = cleanDetails({ bullets: linesToList(f.detBullets), specs: linesToSpecs(f.detSpecs), inBox: linesToList(f.detInBox), link: f.detLink });
+  const sample = cleanDetails(defaultDetails(data));
+  if (JSON.stringify(typed) !== JSON.stringify(sample)) data.details = typed;
+  else if (pf.id) data.details = undefined;
   let removed = [];
   if (pf.id) {
     const row = productOf(pf.id);
@@ -2835,6 +3029,12 @@ function fcControls(ctx) {
 
 function forecastOut(ctx, compact) {
   if (ctx.error) return `<p class="warn">${esc(ctx.error)}</p>`;
+  const real = ctx.listing && ctx.listing.id ? findListing(ctx.listing.id) : null;
+  if (real && phaseOf(real) === "closed") {
+    const book = bookOf(real);
+    const sold = book.units + lastCallOf(real, nowMs(), book).awardedUnits;
+    return `<div class="forecast"><p class="kicker">Forecast, only you see this</p><p class="fc-headline"><strong>This lot has finished.</strong> ${sold ? `It sold ${sold} of ${real.quantity} units at ${money(book.clockPrice)} each.` : "It sold nothing."} A forecast is for a lot that is open or being planned, so there is none here. Your sales stats for this product are on the <a href="#/dashboard">dashboard</a>.</p></div>`;
+  }
   const f = fcRun(ctx);
   const s = f.summary;
   const n = ctx.listing.quantity;
@@ -2909,10 +3109,11 @@ function render(options = {}) {
   else if (route.name === "orders") { title = "Orders"; body = ordersView(); }
   else if (route.name === "label") { title = "Mailing label"; body = labelView(); }
   else if (route.name === "calculator") { title = "Profit calculator"; body = calculatorView(); }
+  else if (route.name === "fees") { title = "Fees"; body = feesView(); }
   else if (route.name === "how") { title = "How it works"; body = howView(); }
   else if (route.name === "products") { title = "Products"; body = productsView(); }
   else if (route.name === "lab") { title = "Test Lab"; body = labView(labHelpers(), state, runText()); }
-  else if (route.name === "dashboard") { title = "Dashboard"; body = dashboardView(labHelpers(), state, me(), dashboardFor(state, me().id, nowMs()), runText()); }
+  else if (route.name === "dashboard") { title = "Dashboard"; body = dashboardView(labHelpers(), state, me(), { ...dashboardFor(state, me().id, nowMs()), byStep: salesByStep(state, me().id, nowMs()) }, runText()); }
   else body = catalogue();
   document.getElementById("app").innerHTML = shell(title, body);
   viewMemo = null;

@@ -56,6 +56,7 @@ export function draftFromProduct(product, ledger) {
     model: product.model,
     packaging: product.packaging,
     description: product.description || "",
+    ...(product.details ? { details: product.details } : {}),
     unitCost: product.unitCost || product.unitCost === 0 ? product.unitCost : "",
     quantity: Math.max(1, Math.min(ledger.available, 10)),
     ...(prices || {}),

@@ -840,3 +840,63 @@ a { color: var(--brass-deep); }
 /* Keep "No thanks" reachable under the sticky Claim bar */
 html { scroll-padding-bottom: 110px; }
 .claim-bar ~ .btn-row { padding-bottom: 4px; }
+
+
+/* ---- Update 3: dominant clock, price range, early bids, fees, stats, product details ---- */
+.clock-hero { margin-top: 10px; padding: 14px 14px 12px; border-radius: 22px; background: var(--navy); color: #ffffff; box-shadow: var(--shadow); }
+.clock-hero .ch-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.clock-hero .ch-range { font-size: 0.86rem; font-weight: 650; color: #d9dcf5; }
+.clock-hero .kicker { color: #aeb3dc; margin: 10px 0 0; }
+.clock-hero .now-price { color: #ffffff; font-size: clamp(3.4rem, 17vw, 6rem); line-height: 0.95; margin: 2px 0 10px; overflow-wrap: anywhere; }
+.clock-hero.closed .now-price { color: #d9dcf5; }
+.ch-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.ch-tiles > div { background: rgba(255, 255, 255, 0.09); border-radius: 14px; padding: 8px 8px 7px; min-width: 0; }
+.ch-tiles span { display: block; font-size: 0.7rem; letter-spacing: 0.04em; text-transform: uppercase; color: #aeb3dc; }
+.ch-tiles b { display: block; font-size: 1.12rem; font-weight: 700; line-height: 1.2; margin-top: 1px; overflow-wrap: anywhere; }
+.ch-tiles small { display: block; font-size: 0.72rem; color: #c9cdee; line-height: 1.25; margin-top: 1px; }
+.clock-hero .stock-row span { color: #c9cdee; }
+.clock-hero .meter { background: rgba(255, 255, 255, 0.16); }
+.clock-hero .meter span { background: #ffffff; }
+.clock-hero .pill { background: #ffffff; }
+@media (max-width: 340px) { .ch-tiles b { font-size: 1rem; } .ch-tiles > div { padding: 7px 6px; } }
+@media (min-width: 800px) { .clock-hero { padding: 20px 22px 16px; } .ch-tiles b { font-size: 1.5rem; } .ch-tiles small { font-size: 0.82rem; } }
+.range-line { margin: 2px 0 6px; font-size: 0.84rem; color: var(--muted); }
+.range-line span { color: var(--ink); font-weight: 600; }
+.bid-tip { margin: 6px 0; padding: 8px 10px; border-radius: 12px; background: var(--accent-soft); border: 1px solid var(--accent-line); font-size: 0.9rem; }
+.pend { color: var(--soon); font-weight: 700; }
+.bid-status { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; background: var(--closed-bg); color: var(--closed); }
+.bid-status.accepted, .bid-status.partial, .bid-status.claimed, .bid-status.last-call { background: var(--live-bg); color: var(--live); }
+.bid-status.pending, .bid-status.offered { background: var(--soon-bg); color: var(--soon); }
+.bid-why { font-size: 0.86rem; color: var(--muted); }
+.replay-panel { border: 1px solid var(--accent-line); background: var(--accent-soft); border-radius: 16px; padding: 12px; margin: 10px 0; }
+.replay-panel .section-title { margin-top: 0; }
+.replay-steps { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 4px; counter-reset: rp; }
+.replay-steps li { counter-increment: rp; display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); column-gap: 6px; padding: 6px 8px; border-radius: 10px; background: #ffffff; border: 1px solid var(--line); font-size: 0.92rem; }
+.replay-steps li::before { content: counter(rp); font-weight: 700; color: var(--accent); grid-row: 1 / 3; }
+.replay-steps li span { grid-column: 2; font-size: 0.78rem; color: var(--muted); }
+.replay-steps li.done { opacity: 0.7; }
+.replay-steps li.next { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-line); }
+.replay-note { margin: 6px 0 10px; font-weight: 600; min-height: 2.6em; }
+.product-info { margin: 12px 0; padding-top: 6px; border-top: 1px solid var(--line); }
+.product-info h3 { font-size: 0.98rem; margin: 12px 0 4px; }
+.about-list { margin: 0; padding-left: 1.2rem; display: grid; gap: 3px; }
+.link-text { word-break: break-all; font-weight: 600; }
+.table-wrap { overflow-x: auto; max-width: 100%; }
+.spec-table, .fee-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.spec-table th, .spec-table td, .fee-table th, .fee-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.spec-table th { width: 38%; font-weight: 600; color: var(--muted); }
+.fee-table thead th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.fee-line { margin: 4px 0; font-size: 0.9rem; color: var(--muted); }
+.stat-card { margin-top: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper-2); }
+.stat-card h3 { margin: 0 0 2px; font-size: 1.05rem; }
+.bars { list-style: none; margin: 10px 0; padding: 0; display: grid; gap: 5px; }
+.bars li { display: grid; grid-template-columns: 4.6rem minmax(0, 1fr) 2.2rem; gap: 8px; align-items: center; font-size: 0.88rem; }
+.bars .bar { height: 14px; border-radius: 7px; background: var(--line); overflow: hidden; }
+.bars .bar i { display: block; height: 100%; background: var(--accent); border-radius: 7px; }
+.bars b { text-align: right; }
+.stats-lot { margin-top: 12px; }
+.nav a { white-space: nowrap; }
+/* QA L-m1: the sticky Claim bar must stay above the Bids list when the page is scrolled to the bottom */
+.bid-card { position: relative; z-index: 3; }
+.lastcall-card { position: relative; z-index: 2; }
+.claim-bar { z-index: 6; }

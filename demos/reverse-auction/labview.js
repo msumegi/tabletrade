@@ -95,6 +95,8 @@ function chart(h, series) {
     <p class="seller-line">Revenue by day, last 14 days, ending ${h.esc(h.shortDay(series[series.length - 1].day))}. Tallest bar ${h.esc(h.money(max))}.</p>`;
 }
 
+import { statsSection } from "./statsview.js";
+
 export function dashboardView(h, state, user, dash, running) {
   if (user.role !== "seller") return `${h.pageHead("Dashboard")}<p class="screen-hint">The dashboard is for sellers.</p><p class="empty">Switch to a seller, or pick a sample shop in the <a href="#/lab">Test Lab</a>.</p>`;
   const rule = state.autopilot.rules[user.id];
@@ -120,6 +122,7 @@ export function dashboardView(h, state, user, dash, running) {
       </dl>
       ${chart(h, dash.series)}
     </section>
+    ${statsSection(h, dash.byStep || [])}
     <section class="panel">
       <h2 class="section-title">Autopilot</h2>
       <p class="callout" data-tour="autopilot"><strong>Simulated clock.</strong> A real store would have a server running this around the clock. Here it runs while you move the demo clock. It never prices below your floor, never lists more than you have, and never opens more lots than you allow.</p>

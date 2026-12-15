@@ -150,7 +150,7 @@ test("everyone declines: nothing sold, nothing charged, all units go back", () =
   assert.equal(call.leftover, 3);
   assert.ok(call.statuses.every((row) => row.status === "declined"));
   const rows = settlement({ closed: true, book, bids, lastCall: call });
-  assert.equal(rows.find((row) => row.bidId === "jordan").status, "rejected");
+  assert.equal(rows.find((row) => row.bidId === "jordan").status, "not-filled");
   assert.equal(rows.find((row) => row.bidId === "dana").status, "accepted");
 });
 
