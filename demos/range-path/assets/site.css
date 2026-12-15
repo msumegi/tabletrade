@@ -506,8 +506,10 @@ textarea { min-height: 8rem; resize: vertical; }
 }
 
 .sources { padding-left: 1.15rem; }
+/* QA kp-2: a block link, so the list bullet sits on the link's first line when a long title wraps
+   (inline-block put it on the last line). Each link is still a 44px tap target. */
 .sources a {
-  display: inline-block;
+  display: block;
   max-width: 100%;
   min-height: 44px;
   padding: 0.55rem 0 0.15rem;
