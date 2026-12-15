@@ -2307,7 +2307,7 @@ function onField(event) {
     patchForecast();
     return;
   }
-  if (el.dataset.ap) { setRule(el); return; }
+  if (el.dataset.ap) { setRule(el, event.type); return; }
   if (el.dataset.lab === "demand") { ensureLab(state).demand = Number(el.value); persist(); return; }
   if (el.dataset.filter) {
     ui[el.dataset.filter] = el.value;
@@ -2920,9 +2920,7 @@ function stopRun() {
   if (ui.run) window.clearTimeout(ui.run.timer);
   ui.run = null;
 }
-function safePersist() {
-  try { persist(); return true; } catch (err) { return false; }
-}
+function safePersist() { return persist(); }
 function startRun(ms) {
   stopRun();
   ui.run = { total: ms, left: ms, timer: 0 };
@@ -2933,7 +2931,7 @@ function stepRun() {
   const chunk = Math.min(ui.run.left, 6 * HOUR);
   advance(state, chunk);
   ui.run.left -= chunk;
-  const saved = safePersist();
+  const saved = persist(true);
   if (!saved) { stopRun(); render({ keepScroll: true }); toast("Stopped: this browser has no more room to save. Load a scenario to start fresh."); return; }
   if (ui.run.left <= 0) { stopRun(); render({ keepScroll: true }); toast("The week is done. Look at the dashboard to see how it went."); return; }
   render({ keepScroll: true });
@@ -2946,20 +2944,47 @@ function freshUi() {
   ui.q = ""; ui.manufacturer = ""; ui.brand = ""; ui.model = ""; ui.sellerType = ""; ui.status = "";
 }
 function goTo(hash) { if (location.hash !== hash) location.hash = hash; else render({ top: true }); }
-function setRule(el) {
+const RULE_RANGE = {
+  lotHours: [1, 168, "Lot length is kept between 1 and 168 hours."],
+  lotSize: [1, 100000, "Units per lot must be at least 1."],
+  maxLive: [1, 10, "Most lots open at once is kept between 1 and 10."],
+  startPct: [0, 100, "Start price is kept between 0% and 100% above the reference."],
+  floorPct: [0, 60, "Lowest price is kept between 0% and 60% below the reference."],
+  minMargin: [0, 200, "Minimum margin is kept between 0% and 200%."],
+};
+function ruleNote(el, text) {
+  const id = `${el.id}-note`;
+  let note = document.getElementById(id);
+  if (!text) { if (note) note.remove(); return; }
+  if (!note) {
+    note = document.createElement("p");
+    note.id = id;
+    note.className = "warn";
+    note.setAttribute("role", "status");
+    const hint = document.getElementById(`${el.id}-hint`);
+    (hint || el).insertAdjacentElement("afterend", note);
+  }
+  note.textContent = text;
+}
+function setRule(el, type) {
   const rule = ensureRule(state, me().id);
   const key = el.dataset.ap;
   if (el.type === "checkbox") {
     rule[key] = el.checked;
-    if (key === "enabled") toast(el.checked ? "Autopilot is on. It works when the clock moves." : "Autopilot is off.");
+    safePersist();
+    if (key === "enabled") { render({ keepScroll: true }); toast(el.checked ? "Autopilot is on. It works when the clock moves." : "Autopilot is off."); }
+    return;
   } else if (key === "mode") {
     rule.mode = el.value === "auto" ? "auto" : "approve";
   } else {
-    const range = { lotHours: [1, 168], lotSize: [1, 100000], maxLive: [1, 10], startPct: [0, 100], floorPct: [0, 60], minMargin: [0, 200] }[key];
+    const range = RULE_RANGE[key];
     const n = Math.round(Number(el.value));
     if (!range || el.value === "" || !Number.isFinite(n)) return;
-    rule[key] = Math.max(range[0], Math.min(range[1], n));
-    if (el.type === "number" && rule[key] !== n && document.activeElement !== el) el.value = rule[key];
+    const next = Math.max(range[0], Math.min(range[1], n));
+    rule[key] = next;
+    if (type === "change") {
+      if (next !== n) { el.value = next; ruleNote(el, `Changed to ${next}. ${range[2]}`); } else ruleNote(el, "");
+    }
   }
   safePersist();
 }
@@ -2995,14 +3020,14 @@ function labAction(action, el) {
   }
   if (action === "lab-adv") { advance(state, Number(el.dataset.ms) || HOUR); safePersist(); render({ keepScroll: true }); return true; }
   if (action === "lab-run") { startRun(7 * DAY_MS); return true; }
-  if (action === "lab-stop") { stopRun(); render({ keepScroll: true }); return true; }
+  if (action === "lab-stop") { stopRun(); safePersist(); render({ keepScroll: true }); return true; }
   if (action === "lab-realtime") {
     stopRun();
     setClockOffset(0);
     ensureLab(state).clockOffset = 0;
     safePersist();
     render({ keepScroll: true });
-    toast("Back to real time. Lots opened in fast-forward now look not-yet-open. To start over, load a scenario.");
+    toast("The clock is back to real time. Lots opened in fast-forward now look not-yet-open. To start fresh, load a scenario.");
     return true;
   }
   if (action === "lab-buyers") {

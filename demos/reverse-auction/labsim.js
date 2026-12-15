@@ -10,7 +10,11 @@ import { groupBids, lotResult } from "./results.js";
 import { mulberry32 } from "./sim.js";
 
 export function ensureLab(state) {
-  state.lab = { clockOffset: 0, seed: 1, tick: 0, demand: 1, buyerSerial: 0, storeSerial: 0, worldSerial: 0, ...(state.lab || {}) };
+  // Fill in gaps on the same object. Making a new one each call left a run holding a stale copy,
+  // which lost hours of the clock and the tick count when the state was saved.
+  const defaults = { clockOffset: 0, seed: 1, tick: 0, demand: 1, buyerSerial: 0, storeSerial: 0, worldSerial: 0 };
+  if (!state.lab || typeof state.lab !== "object") state.lab = {};
+  for (const [key, value] of Object.entries(defaults)) if (state.lab[key] === undefined) state.lab[key] = value;
   if (!state.autopilot) state.autopilot = newAutopilot();
   return state.lab;
 }
