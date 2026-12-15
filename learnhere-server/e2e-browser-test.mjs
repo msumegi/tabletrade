@@ -108,6 +108,8 @@ ws.onmessage = (ev) => {
     if (msg.params.response.status >= 400) {
       httpErrors.push({ url: msg.params.response.url, status: msg.params.response.status });
     }
+  } else if (msg.method === "Fetch.requestPaused") {
+    onRequestPaused(msg.params);
   } else if (msg.method === "Page.javascriptDialogOpening") {
     send("Page.handleJavaScriptDialog", { accept: true }).catch(() => {});
   } else if (msg.method === "Runtime.exceptionThrown") {
@@ -121,6 +123,20 @@ function send(method, params = {}) {
     pending.set(id, { resolve, reject });
     ws.send(JSON.stringify({ id, method, params }));
   });
+}
+
+// QA sy-1: cancel GET /api/auth/me in the browser, the way Chrome does under load (net::ERR_ABORTED).
+// failAuthMe = how many of the next /api/auth/me requests to cancel (Infinity = all of them).
+let failAuthMe = 0;
+let authMeCancelled = 0;
+function onRequestPaused(p) {
+  if (failAuthMe > 0 && /\/api\/auth\/me(?:\?|$)/.test(p.request.url)) {
+    failAuthMe -= 1;
+    authMeCancelled += 1;
+    send("Fetch.failRequest", { requestId: p.requestId, errorReason: "Aborted" }).catch(() => {});
+  } else {
+    send("Fetch.continueRequest", { requestId: p.requestId }).catch(() => {});
+  }
 }
 
 async function evalJs(expression) {
@@ -161,6 +177,53 @@ try {
       path: "/",
     });
   }
+
+  // QA lp-1: just opening lessons must not complete them. Open three lessons without clicking anything,
+  // then check the account has no completed lesson and the final exam is still locked.
+  for (const n of [1, 2, 3]) {
+    await goto(`/courses/outlook-workplace-email/lesson-${n}/`, 300);
+    const st = await evalJs(`(async () => {
+      const deadline = Date.now() + 15000;
+      const textOf = () => (document.querySelector('[data-sync-text]') || {}).textContent || '';
+      while (Date.now() < deadline && !/sections? left/.test(textOf())) await new Promise(r => setTimeout(r, 50));
+      await new Promise(r => setTimeout(r, 300));
+      return { txt: textOf(), statuses: Array.from(document.querySelectorAll('[data-section-status]')).map(e => e.textContent.trim()) };
+    })()`);
+    assert.ok(/sections? left/.test(st.txt), `lp-1: Lesson ${n} should ask for its sections to be read: ${JSON.stringify(st)}`);
+    assert.ok(st.statuses.length > 0 && st.statuses.every((s) => s === "Not read yet"), `lp-1: Lesson ${n} sections should be unread: ${JSON.stringify(st.statuses)}`);
+  }
+  const unreadProgress = await api("GET", "/api/me/progress?course=outlook-workplace-email");
+  assert.deepStrictEqual(unreadProgress.json.completedLessons, [], `lp-1: opening lessons saved progress: ${JSON.stringify(unreadProgress.json)}`);
+  const lockedExam = await api("GET", "/api/courses/outlook-workplace-email/exam");
+  assert.notStrictEqual(lockedExam.status, 200, "lp-1: the final exam unlocked before any lesson was read");
+  console.log(`E2E STEP 0a (lp-1): opening lessons 1-3 without reading saved nothing; exam locked (HTTP ${lockedExam.status})`);
+
+  // QA sy-1: the browser cancels the account check. One cancel: the page asks again and the progress bar
+  // still appears. Every try cancelled: the page says it couldn't reach the server, with a reload button.
+  await send("Fetch.enable", { patterns: [{ urlPattern: "*/api/auth/me*" }] });
+  failAuthMe = 1;
+  await goto("/courses/outlook-workplace-email/lesson-4/", 300);
+  const retried = await evalJs(`(async () => {
+    const deadline = Date.now() + 15000;
+    while (Date.now() < deadline && !document.querySelector('[data-lesson-sync-status] [data-sync-text]')) await new Promise(r => setTimeout(r, 50));
+    return { hasBar: Boolean(document.querySelector('[data-lesson-sync-status]')), unreachable: Boolean(document.querySelector('[data-lesson-sync-unreachable]')), txt: (document.querySelector('[data-sync-text]') || {}).textContent || '' };
+  })()`);
+  assert.strictEqual(authMeCancelled, 1, `sy-1: expected 1 cancelled /api/auth/me, got ${authMeCancelled}`);
+  assert.ok(retried.hasBar && !retried.unreachable, `sy-1: after one cancelled /api/auth/me the progress bar should still appear: ${JSON.stringify(retried)}`);
+  failAuthMe = Infinity;
+  await goto("/courses/outlook-workplace-email/lesson-4/", 300);
+  const unreachable = await evalJs(`(async () => {
+    const deadline = Date.now() + 15000;
+    while (Date.now() < deadline && !document.querySelector('[data-lesson-sync-unreachable]')) await new Promise(r => setTimeout(r, 50));
+    const box = document.querySelector('[data-lesson-sync-unreachable]');
+    const btn = box && box.querySelector('[data-sync-reload]');
+    return { txt: box ? box.textContent : '', hasBar: Boolean(document.querySelector('[data-lesson-sync-status]')), btnH: btn ? btn.getBoundingClientRect().height : 0 };
+  })()`);
+  assert.ok(unreachable.txt.includes("We couldn't reach the server. Reload the page to save your progress."), `sy-1: no message when every /api/auth/me was cancelled: ${JSON.stringify(unreachable)}`);
+  assert.ok(!unreachable.hasBar && unreachable.btnH >= 44, `sy-1: expected the reload message and a 44px reload button: ${JSON.stringify(unreachable)}`);
+  failAuthMe = 0;
+  await send("Fetch.disable");
+  console.log(`E2E STEP 0b (sy-1): 1 cancelled account check -> retried, progress bar shown; all cancelled (${authMeCancelled} total) -> "We couldn't reach the server" + reload button`);
 
   // 2. RB1: Visit all 8 lessons of outlook-workplace-email in Chrome & click every "Mark this section as read" button
   for (let n = 1; n <= OUTLOOK_LESSONS; n++) {
