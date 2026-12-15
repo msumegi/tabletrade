@@ -26,6 +26,10 @@ import {
 import { createSeed } from "./seed.js";
 import { nowMs, setClockOffset } from "./clock.js";
 import { migrateState, skuFor } from "./state.js";
+import { defaultBuyers, forecast as runForecast } from "./sim.js";
+import { productRowsFromCsv, productsToCsv, templateCsv } from "./csv.js";
+import { draftFromProduct, stockLedger, validateProduct } from "./catalog.js";
+import * as photos from "./photos.js";
 import { TONES } from "./images/tones.js";
 
 const KEY = "ram.prototype.v1";
@@ -82,6 +86,12 @@ const ui = {
   welcome: false,
   about: false,
   tour: null,
+  pform: null,
+  csv: null,
+  pq: "",
+  lightbox: null,
+  photoMsg: "",
+  fc: { reference: "", buyers: "", target: 90 },
 };
 let route = { name: "catalogue" };
 let playTimer = 0;
@@ -142,8 +152,14 @@ const TOUR = [
   { title: "Placing a bid", body: "You are now Jordan, a shop owner. Enter how many you want and the most you will pay per unit. If that is at least the price on the clock, you are in right away.", target: "bid", hash: "#/listing/lot-example", user: "u-jordan" },
   { title: "Pending bids", body: "A lower bid waits. On the glove lot, some bids are waiting. If enough waiting bids reach their price together, they all get in and the price drops. If time runs out first, they do not get the item, unless the lot has last call (next step).", target: "pending", hash: "#/listing/lot-gloves", user: "u-jordan" },
   { title: "Last call", body: "When time runs out with units left, everyone who bid on the lot is offered what is left at the final price. It is a new offer you choose to take: tap Claim and pick how many. Here, press Jump to close, then Claim. Claims fill in the order of the original bids.", target: "lastcall", hash: "#/listing/lot-lastcall", user: "u-jordan" },
-  { title: "Sellers list a lot", body: "You are Morgan again. A seller sets how many, the high price, the lowest price, who may buy, and shipping. The unit cost stays private.", target: "sell", hash: "#/sell", user: "u-morgan" },
-  { title: "The profit calculator", body: "Only the seller sees this. It estimates the final price, the profit per day, and what happens if 20% fewer units sell. The figures are a sample, not a forecast.", target: "calc", hash: "#/calculator/lot-example", user: "u-morgan" },
+  { title: "The bell", body: "The bell tells you when last call opens on a lot you bid on, and when your claim is settled. Tap an alert to jump to the lot. It also tells you when a wish you saved matches a new lot.", target: "bell", hash: "#/listing/lot-lastcall", user: "u-jordan" },
+  { title: "Your products", body: "You are Morgan, a seller. Your stock lives here. Each product has a SKU, a code you choose, plus your cost and how many you have. The line under each one shows what is on hand, in live lots, sold, and left to list.", target: "products", hash: "#/products", user: "u-morgan" },
+  { title: "Add many at once", body: "Have a spreadsheet? Save it as a CSV file and choose it here. You see a preview first, and rows with a problem say what to fix. Press Try the sample file to see it work. Nothing is saved until you press Import.", target: "csv", hash: "#/products/import", user: "u-morgan" },
+  { title: "Photos", body: "Add up to five photos from your phone or computer. They are shrunk and kept only in this browser, never uploaded. Buyers can swipe through them on the lot page.", target: "photos", hash: "#/products/p-lot-example", user: "u-morgan" },
+  { title: "List a lot from a product", body: "Pick a product and the details, photos, your cost and suggested prices fill in. Then set how many, the high price, the lowest price, who may buy, and shipping. The unit cost stays private. You cannot list more than you have left.", target: "sell-product", hash: "#/sell", user: "u-morgan", sellStep: 0 },
+  { title: "The forecast", body: "While you set prices, sample buyers bid on your steps hundreds of times. You see a typical result, a range, how long to run it, and what happens if you move the start or floor by 10%. It is a sample model, not a prediction.", target: "forecast", hash: "#/sell", user: "u-morgan", sellStep: 1 },
+  { title: "Last call settings", body: "Choose whether to offer leftover units at last call, how long it stays open, and an optional limit on how many units to offer. Units nobody claims come back to you.", target: "lc-settings", hash: "#/sell", user: "u-morgan", sellStep: 2 },
+  { title: "Forecast and profit", body: "Open any lot you have listed to see its forecast and compare setups side by side. Only the seller sees this. The figures are a sample, not a promise.", target: "calc", hash: "#/calculator/lot-example", user: "u-morgan" },
   { title: "The wish list", body: "Buyers write what they want and how many. Sellers see the same counts. When a matching lot appears, a buyer who asked for an alert gets one.", target: "wishlist", hash: "#/wishlist", user: "u-morgan" },
 ];
 
@@ -292,13 +308,29 @@ function mark() {
   return `<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#172033"/><path d="M14 20h36L32 38 14 20z" fill="#c9853a"/><path d="M22 42h20M26 48h12" stroke="#f4efe6" stroke-width="3" stroke-linecap="round"/></svg>`;
 }
 
-function picture(listing, sizes, eager, frame) {
-  const media = LOT_MEDIA[listing.id];
-  if (!media) {
-    const initials = String(listing.brand || listing.title || "RAM").split(/\s+/).slice(0, 2).map((word) => word[0] || "").join("").toUpperCase() || "RAM";
-    return `<div class="${frame} ph" role="img" aria-label="${esc(listing.title)}"><span>${esc(initials)}</span></div>`;
-  }
-  const [file, alt] = media;
+const BUILT_IN = new Set(Object.keys(TONES));
+const photoTried = new Set();
+let photoWant = new Set();
+let photoTimer = 0;
+
+function wantPhotos(refs) {
+  for (const ref of refs) if (!photos.isBuiltIn(ref) && !photoTried.has(ref) && !photos.photoUrl(ref, "thumb")) photoWant.add(ref);
+  if (!photoWant.size || photoTimer) return;
+  photoTimer = window.setTimeout(async () => {
+    const list = [...photoWant];
+    photoWant = new Set();
+    photoTimer = 0;
+    list.forEach((ref) => photoTried.add(ref));
+    await photos.loadPhotos(list);
+    render({ keepScroll: true });
+  }, 0);
+}
+
+function initialsOf(listing) {
+  return String(listing.brand || listing.title || "RAM").split(/\s+/).slice(0, 2).map((word) => word[0] || "").join("").toUpperCase() || "RAM";
+}
+
+function builtShot(file, alt, sizes, eager, frame) {
   const tone = TONES[file] || { color: "#e7e1d6", blur: "" };
   const style = `background-color:${tone.color}${tone.blur ? `;background-image:url(&quot;${tone.blur}&quot;)` : ""}`;
   const set = (ext) => [480, 800, 1200].map((w) => `images/${file}-${w}.${ext} ${w}w`).join(", ");
@@ -307,6 +339,61 @@ function picture(listing, sizes, eager, frame) {
     <source type="image/webp" srcset="${set("webp")}" sizes="${sizes}">
     <img class="shot-img" src="images/${file}-800.webp" alt="${esc(alt)}" width="1200" height="900" decoding="async"${eager ? "" : " loading=\"lazy\""}>
   </picture></div>`;
+}
+
+function holder(alt, frame, text) {
+  return `<div class="${frame} ph" role="img" aria-label="${esc(alt)}"><span>${esc(text)}</span></div>`;
+}
+
+/** One photo in a frame. A ref is "img:name" for the built-in pictures, or the id of a photo saved in this browser. */
+function photoFrame(ref, alt, sizes, eager, frame) {
+  if (photos.isBuiltIn(ref)) {
+    const file = photos.builtInName(ref);
+    return BUILT_IN.has(file) ? builtShot(file, alt, sizes, eager, frame) : holder(alt, frame, "RAM");
+  }
+  const big = frame === "listing-hero" || frame === "lightbox-photo";
+  const url = photos.photoUrl(ref, big ? "full" : "thumb");
+  if (!url) { wantPhotos([ref]); return holder(alt, frame, "…"); }
+  return `<div class="${frame} upl"><img class="shot-img is-ready" src="${url}" alt="${esc(alt)}" decoding="async"${eager ? "" : " loading=\"lazy\""}></div>`;
+}
+
+function gallery(listing, refs, sizes) {
+  const n = refs.length;
+  const alt = (i) => (n > 1 ? `${listing.title}, photo ${i + 1} of ${n}` : listing.title);
+  return `<div class="gallery" data-gallery>
+    <div class="gallery-track" data-track role="group" aria-label="Photos of ${esc(listing.title)}"${n > 1 ? ' tabindex="0"' : ""}>
+      ${refs.map((ref, i) => `<button type="button" class="gallery-slide" data-action="photo-open" data-id="${esc(listing.id)}" data-index="${i}" aria-label="${esc(alt(i))}. Open larger">${photoFrame(ref, alt(i), sizes, i === 0, "listing-hero")}</button>`).join("")}
+    </div>
+    ${n > 1 ? `<div class="dots" role="group" aria-label="Choose a photo">${refs.map((_, i) => `<button type="button" class="dot" data-action="photo-go" data-index="${i}" aria-label="Photo ${i + 1} of ${n}"${i === 0 ? ' aria-current="true"' : ""}></button>`).join("")}</div>` : ""}
+  </div>`;
+}
+
+function picture(listing, sizes, eager, frame) {
+  const refs = Array.isArray(listing.photos) ? listing.photos : [];
+  if (refs.length && frame === "listing-hero") return gallery(listing, refs, sizes);
+  if (refs.length) return photoFrame(refs[0], listing.title, sizes, eager, frame);
+  const media = LOT_MEDIA[listing.id];
+  if (!media) return holder(listing.title, frame, initialsOf(listing));
+  return builtShot(media[0], media[1], sizes, eager, frame);
+}
+
+function lightboxDialog() {
+  const lb = ui.lightbox;
+  const listing = findListing(lb.id);
+  const refs = (listing && listing.photos) || [];
+  if (!refs.length) return "";
+  const i = Math.max(0, Math.min(lb.index, refs.length - 1));
+  return `<div class="modal-root" data-dialog="photos">
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo ${i + 1} of ${refs.length}, ${esc(listing.title)}">
+      <div class="lightbox-view">${photoFrame(refs[i], `${listing.title}, photo ${i + 1} of ${refs.length}`, "100vw", true, "lightbox-photo")}</div>
+      <p class="seller-line" aria-live="polite">Photo ${i + 1} of ${refs.length}</p>
+      <div class="btn-row">
+        <button type="button" class="btn" data-action="photo-step" data-dir="-1"${i === 0 ? " disabled" : ""}>Back</button>
+        <button type="button" class="btn" data-action="photo-step" data-dir="1"${i === refs.length - 1 ? " disabled" : ""}>Next</button>
+        <button type="button" class="btn primary" data-autofocus data-action="photo-close">Close</button>
+      </div>
+    </div>
+  </div>`;
 }
 
 function fieldBlock({ id, label, hint, control, wide = false }) {
@@ -339,6 +426,13 @@ function resetDemo() {
   stopPlay();
   setClockOffset(0);
   state = createSeed();
+  photos.clearPhotos();
+  photoTried.clear();
+  ui.pform = null;
+  ui.csv = null;
+  ui.lightbox = null;
+  ui.photoMsg = "";
+  ui.fc = { reference: "", buyers: "", target: 90 };
   ui.sell = null;
   ui.calc = null;
   ui.bid = {};
@@ -469,6 +563,7 @@ function routeOf() {
   if (head === "listing" && parts[1]) return { name: "listing", id: parts[1] };
   if (head === "label" && parts[1] && parts[2]) return { name: "label", listingId: parts[1], userId: parts[2] };
   if (head === "calculator") return { name: "calculator", id: parts[1] || "" };
+  if (head === "products") return { name: "products", id: parts[1] || "" };
   if (["wishlist", "sell", "orders", "how"].includes(head)) return { name: head };
   return { name: "catalogue" };
 }
@@ -511,6 +606,7 @@ function applyTourStep() {
     ui.calc = null;
     persist();
   }
+  if (step.sellStep != null) { const draft = ensureSell(); draft.step = step.sellStep; draft.errors = []; }
   const hash = step.hash || "#/";
   if (location.hash !== hash) {
     location.hash = hash;
@@ -566,21 +662,22 @@ function aboutCopy() {
 function shell(title, body) {
   document.title = `${title} · Reverse Auction Marketing`;
   const user = me();
-  const unread = state.notifications.filter((note) => note.userId === user.id && !note.read);
+  const notes = alertsFor(user);
+  const unread = notes.filter((note) => !note.read);
   const seller = user.role === "seller";
   const nav = [
     ["how", "#/how", "How it works"],
     ["catalogue", "#/", "Catalogue"],
     ["wishlist", "#/wishlist", "Wish list"],
+    seller ? ["products", "#/products", "Products"] : null,
     seller ? ["sell", "#/sell", "Sell"] : null,
     ["orders", "#/orders", "Orders"],
-    seller ? ["calculator", "#/calculator", "Calculator"] : null,
+    seller ? ["calculator", "#/calculator", "Forecast"] : null,
   ].filter(Boolean);
   const groups = [
     ["Sellers", state.users.filter((row) => row.switchable && row.role === "seller")],
     ["Buyers", state.users.filter((row) => row.switchable && row.role === "buyer")],
   ];
-  const notes = state.notifications.filter((note) => note.userId === user.id);
   const open = (name) => ui.menu === name;
   const panel = (name) => open(name) ? "" : " hidden";
   return `<div class="shell" id="shell">
@@ -589,9 +686,9 @@ function shell(title, body) {
         <a class="brand" href="#/">${mark()}<span class="brand-lockup"><span class="brand-ram">RAM</span><span class="brand-name">Reverse Auction Marketing</span></span></a>
         <div class="tools">
           <div class="pop">
-            <button type="button" class="icon-btn" data-menu="alerts" aria-expanded="${open("alerts") ? "true" : "false"}" aria-label="Alerts">${icon("bell")}${unread.length ? `<span class="count">${unread.length}</span>` : ""}</button>
+            <button type="button" class="icon-btn" data-tour="bell" data-menu="alerts" aria-expanded="${open("alerts") ? "true" : "false"}" aria-label="Alerts">${icon("bell")}${unread.length ? `<span class="count">${unread.length}</span>` : ""}</button>
             <div class="pop-panel notif-list" data-panel="alerts"${panel("alerts")}>
-              ${notes.length ? notes.map((note) => `<a class="${note.read ? "" : "unread"}" href="#/listing/${esc(note.listingId)}" data-action="read-note" data-id="${esc(note.id)}"><strong>${esc(note.title)}</strong><span class="menu-note">${esc(note.body)}</span></a>`).join("") : `<p class="menu-note">No alerts yet. A buyer is notified when a wish matches a new lot.</p>`}
+              ${notes.length ? notes.map((note) => `<a class="${note.read ? "" : "unread"}" href="#/listing/${esc(note.listingId)}" data-action="read-note" data-id="${esc(note.id)}"><strong>${esc(note.title)}</strong><span class="menu-note">${esc(note.body)}</span></a>`).join("") : `<p class="menu-note">No alerts yet. You are told when a wish matches a new lot, and when last call opens on a lot you bid on.</p>`}
               ${notes.some((note) => !note.read) ? `<button type="button" class="btn" data-action="read-all">Mark all read</button>` : ""}
             </div>
           </div>
@@ -632,6 +729,7 @@ function shell(title, body) {
   <div id="toast" class="toast" role="status">${esc(ui.toast)}</div>
   ${ui.welcome ? welcomeDialog() : ""}
   ${ui.about ? aboutDialog() : ""}
+  ${ui.lightbox ? lightboxDialog() : ""}
   ${ui.tour ? tourDialog() : ""}`;
 }
 
@@ -710,7 +808,11 @@ function howView() {
         <p>When last call ends, or once everyone has answered, claims are filled in the order of the original bids: highest maximum first, then earliest. If the units run out before your turn you may get fewer than you asked for, or none, and the page says so. Whatever is not claimed goes back to the seller. A claim is a normal order with a <em>Last call</em> tag.</p>
         <p>New lots have last call on for 2 hours. <a href="#/listing/lot-lastcall">Try it on the headphone lot</a>: press Jump to close, switch to Jordan Blake, and claim.</p>
       </section>
-      <section class="panel"><h2>What a seller sets</h2><p>How many units, how they are packed, the high price, the lowest price they will take, and the steps in between. Also when it starts, how long it runs, who may buy, where it ships, the shipping choices, the warranty, and an optional thank-you for the first bidder if the lot sells out at the lowest price. The seller’s own cost is private. There is no fee to list.</p></section>
+      <section class="panel"><h2>Products and SKUs</h2><p>A seller keeps a list of products. Each has a <strong>SKU</strong>, which is your own code for it, like TOW-12. It also has a title, brand, model, how it is packed, a private unit cost, a reference price and how many you have. Under each product you see what is on hand, what is in live lots, what has sold, and what is <strong>left to list</strong>. Units that do not sell when a lot ends come back to your stock.</p><p>Start a lot from a product and the details, photos and suggested prices fill in. Buyers see the SKU on the lot. Your cost stays private. <a href="#/products">Open Products</a> as Morgan.</p></section>
+      <section class="panel"><h2>Adding many products with a CSV</h2><p>Save your spreadsheet as a CSV file. The first row is the column names: sku, title, brand, manufacturer, model, packaging, qty_on_hand, unit_cost, reference_price, image_file_or_url and category. Only sku and title are needed. Choose the file on the Import page and check the preview. Rows with a problem say what to fix and are skipped, and the good rows still import. There is a template to download and a sample file to try. The file is read on your device and never uploaded.</p></section>
+      <section class="panel"><h2>Photos</h2><p>Add up to five photos to a product or a lot. They are shrunk and kept only in this browser, never uploaded. Buyers swipe through them on the lot page and tap one to see it larger. Clearing your browser data, or using Reset demo, removes them.</p></section>
+      <section class="panel"><h2>The forecast</h2><p>While you set prices, the forecast tries your plan against a crowd of sample buyers, each with their own top price, hundreds of times. It shows a typical result and a range: units sold, final price, profit, and the chance of selling out. It also shows how long to run the lot and what happens if you move the start price or the floor by 10%. It is a model with sample buyers, <strong>not a prediction</strong>. Real demand will differ. The Forecast page does the same for a lot you have already listed.</p></section>
+      <section class="panel"><h2>What a seller sets</h2><p>How many units, how they are packed, the high price, the lowest price they will take, and the steps in between. Also when it starts, how long it runs, who may buy, where it ships, the shipping choices, the warranty, and an optional thank-you for the first bidder if the lot sells out at the lowest price. Last call is on or off, with how long it stays open and an optional limit on units. The seller’s own cost is private. There is no fee to list.</p></section>
       <section class="panel"><h2>What a buyer does</h2><p>Look through the catalogue. Check the lowest price before you bid. Enter a quantity and the most you will pay. Shipping and insurance are shown first, then added to the final price. You can also list what you want. Sellers see how many people asked, and you can be told when a match is listed.</p></section>
       <section class="panel"><h2>Why both sides use it</h2><p>Buyers pool their orders and are not afraid of overpaying: the price only goes down, and never above the max they set. Sellers move a group of units at once, choose who they sell to, and can check the profit before they publish.</p><p><button type="button" class="btn" data-action="tour-start">Take the tour</button></p></section>
     </div>`;
@@ -1163,7 +1265,8 @@ function blankSell() {
     shipping: [{ id: "ground", name: "Ground", cost: 12, eta: "4–7 days" }],
     insuranceRate: 2, insuranceMin: 1.5, warranty: "Manufacturer warranty, 1 year, on new sealed goods.",
     extendedLabel: "", extendedPerUnit: "", bonusType: "none", bonusAmount: 10, bonusPercent: 10,
-    showPending: true, unitCost: "", expectedUnits: 10, expectedDays: 1, errors: [], step: 0,
+    showPending: true, unitCost: "", productId: "", photos: [],
+    lcEnabled: LAST_CALL_DEFAULTS.enabled, lcWindow: LAST_CALL_DEFAULTS.windowMs, lcMax: "", errors: [], step: 0,
   };
 }
 
@@ -1195,6 +1298,11 @@ function goodsErrors(draft) {
   if (!String(draft.manufacturer).trim() || !String(draft.brand).trim() || !String(draft.model).trim()) errors.push("Manufacturer, brand, and model are how the catalogue is indexed.");
   if (!String(draft.packaging).trim()) errors.push("Describe the packaging.");
   if (!(Math.floor(Number(draft.quantity)) >= 1)) errors.push("Quantity has to be at least 1.");
+  const product = productOf(draft.productId);
+  if (product) {
+    const left = ledgerFor(product).available;
+    if (Math.floor(Number(draft.quantity)) > left) errors.push(`You have ${left} of ${product.sku} left to list. Lower the quantity, or add stock on the Products page.`);
+  }
   return errors;
 }
 function priceErrors(draft) {
@@ -1211,6 +1319,7 @@ function buyerErrors(draft) {
   if (!audience || audience.sellerType !== me().sellerType) errors.push("Choose an audience that matches your seller type.");
   if (!draft.shipping.length || draft.shipping.some((method) => !String(method.name).trim() || !(Number(method.cost) >= 0))) errors.push("Each shipping method needs a name and a cost.");
   if (!String(draft.warranty).trim()) errors.push("State the warranty.");
+  if (draft.lcEnabled && String(draft.lcMax).trim() !== "" && !(Number.isInteger(Number(draft.lcMax)) && Number(draft.lcMax) >= 1)) errors.push("The last call limit has to be a whole number of units, 1 or more. Leave it blank for no limit.");
   return errors;
 }
 function costErrors(draft) {
@@ -1241,6 +1350,7 @@ function sellPane(draft) {
   const choices = audiencesForSeller(me().sellerType);
   if (draft.step === 0) {
     return `<p class="field-hint">What you are selling. Buyers see this on the card.</p>
+      ${productPicker(draft)}
       <div class="form-grid" data-tour="sell">
         ${fieldBlock({ id: "sell-title", label: "Title", hint: "The name on the catalogue card.", control: `<input id="sell-title" data-sell="title" value="${esc(draft.title)}" placeholder="e.g. Shop towel cases" />` })}
         ${fieldBlock({ id: "sell-packaging", label: "Packaging", hint: "How one unit is packed.", control: `<input id="sell-packaging" data-sell="packaging" value="${esc(draft.packaging)}" placeholder="e.g. Case of 12 rolls" />` })}
@@ -1249,6 +1359,7 @@ function sellPane(draft) {
         ${fieldBlock({ id: "sell-model", label: "Model", hint: "The model code.", control: `<input id="sell-model" data-sell="model" value="${esc(draft.model)}" placeholder="e.g. ST-12" />` })}
         ${fieldBlock({ id: "sell-quantity", label: "Quantity", hint: "How many units are for sale.", control: `<input id="sell-quantity" data-sell="quantity" type="number" min="1" step="1" value="${esc(draft.quantity)}" />` })}
         ${fieldBlock({ id: "sell-description", label: "Description", hint: "A sentence or two. Say if it is new and sealed.", wide: true, control: `<textarea id="sell-description" data-sell="description" placeholder="e.g. Bleached shop towels in sealed cases.">${esc(draft.description)}</textarea>` })}
+        ${photoEditor(draft.photos, "sell", draft.productId ? "These start as the product's photos. Changes here only affect this lot." : "")}
       </div>
       <div class="btn-row"><button class="btn primary" type="button" data-action="sell-next">Continue</button></div>`;
   }
@@ -1265,6 +1376,12 @@ function sellPane(draft) {
           <div id="step-extra">${draft.stepMode === "linear" ? fieldBlock({ id: "sell-steps", label: "Number of downward steps", hint: "How many times the price drops.", control: `<input id="sell-steps" data-sell="stepCount" type="number" min="1" max="12" step="1" value="${esc(draft.stepCount)}" />` }) : stepEditor(draft)}</div>
         </fieldset>
         <div class="wide" id="schedule-preview">${schedulePreview(draft)}</div>
+        <div class="wide" data-tour="forecast">
+          <h2 class="section-title">Forecast</h2>
+          <p class="field-hint">What these prices and this run time might do, from sample buyers. It updates as you type.</p>
+          ${fcControls(fcFromDraft(draft))}
+          <div id="forecast-out" aria-live="polite">${forecastOut(fcFromDraft(draft), false)}</div>
+        </div>
         ${fieldBlock({ id: "sell-start-time", label: "Start time", hint: "When bids can begin.", control: `<input id="sell-start-time" data-sell="start" type="datetime-local" value="${esc(draft.start)}" />` })}
         ${fieldBlock({ id: "sell-hours", label: "Duration in hours", hint: "How long the sale stays open. Example: 24 for one day.", control: `<input id="sell-hours" data-sell="hours" type="number" min="0.5" max="336" step="0.5" value="${esc(draft.hours)}" />` })}
       </div>
@@ -1276,6 +1393,15 @@ function sellPane(draft) {
         <legend class="kicker">Who can buy</legend>
         <p class="field-hint">The choices depend on your seller type. Switch person in the header to see the others.</p>
         ${choices.map((choice) => `<label class="check"><input type="radio" name="audience" data-sell="audienceId" value="${esc(choice.id)}"${draft.audienceId === choice.id ? " checked" : ""} /> ${esc(choice.label)}</label>`).join("")}
+      </fieldset>
+      <fieldset style="border:0;padding:0" data-tour="lc-settings">
+        <legend class="kicker">Last call</legend>
+        <p class="field-hint">If time runs out with units left, everyone who bid on the lot is offered what is left at the final price. It is a new offer they can take or pass on, so nobody pays more than their maximum in the auction itself. Units nobody claims come back to you.</p>
+        <label class="check"><input type="checkbox" data-sell="lcEnabled"${draft.lcEnabled ? " checked" : ""} /> Offer leftover units at last call</label>
+        ${draft.lcEnabled ? `<div class="form-grid">
+          ${fieldBlock({ id: "sell-lc-window", label: "How long last call stays open", hint: "Buyers can claim until then, or until everyone has answered.", control: `<select id="sell-lc-window" data-sell="lcWindow">${LAST_CALL_WINDOWS.map((row) => `<option value="${row.ms}"${Number(draft.lcWindow) === row.ms ? " selected" : ""}>${esc(row.label)}</option>`).join("")}</select>` })}
+          ${fieldBlock({ id: "sell-lc-max", label: "Most units to offer", hint: "Optional. Leave blank to offer everything that is left.", control: `<input id="sell-lc-max" data-sell="lcMax" type="number" min="1" step="1" inputmode="numeric" value="${esc(draft.lcMax)}" placeholder="No limit" />` })}
+        </div>` : `<p class="field-hint">Off. Units left at the close stay with you and are not offered again.</p>`}
       </fieldset>
       <fieldset style="border:0;padding:0">
         <legend class="kicker">Where it can ship</legend>
@@ -1313,10 +1439,11 @@ function sellPane(draft) {
       ${draft.bonusType === "percent" ? fieldBlock({ id: "sell-bonus-pct", label: "Bonus percent", hint: "Extra percent off the first bidder’s goods.", control: `<input id="sell-bonus-pct" data-sell="bonusPercent" type="number" min="0" step="1" value="${esc(draft.bonusPercent)}" />` }) : ""}
       <div class="field wide"><label class="check" for="sell-pending"><input id="sell-pending" data-sell="showPending" type="checkbox"${draft.showPending ? " checked" : ""} /><span>Show buyers how many units are waiting</span></label><p class="field-hint">You always see the count. Buyers see it only if this is on.</p></div>
       ${fieldBlock({ id: "sell-cost", label: "Private unit cost", hint: "Only you see this. Buyers never do.", control: `<input id="sell-cost" data-sell="unitCost" type="number" min="0" step="0.01" value="${esc(draft.unitCost)}" placeholder="e.g. 50" />` })}
-      ${fieldBlock({ id: "sell-units", label: "Expected units for the snapshot", hint: "How many you think will sell.", control: `<input id="sell-units" data-sell="expectedUnits" type="number" min="0" step="1" value="${esc(draft.expectedUnits)}" />` })}
-      ${fieldBlock({ id: "sell-days", label: "Expected days", hint: "How long you think the sale will take.", control: `<input id="sell-days" data-sell="expectedDays" type="number" min="0.25" step="0.25" value="${esc(draft.expectedDays)}" />` })}
     </div>
-    <div id="sell-snapshot">${sellSnapshot(draft)}</div>
+    <div data-tour="forecast-profit">
+      ${fcControls(fcFromDraft(draft))}
+      <div id="forecast-out" aria-live="polite">${forecastOut(fcFromDraft(draft), true)}</div>
+    </div>
     <div class="btn-row"><button class="btn" type="button" data-action="sell-back">Back</button><button class="btn primary" type="submit">Publish listing</button></div>`;
 }
 
@@ -1336,17 +1463,6 @@ function schedulePreview(draft) {
   if (errors.length || quantity < 1) return `<p class="warn">${esc(errors[0] || "Set a quantity and a price range to preview the clock.")}</p>`;
   const bands = priceBands(schedule, quantity);
   return `<table class="preview-table"><thead><tr><th>Units filled</th><th>Clock price</th></tr></thead><tbody>${bands.map((band) => `<tr><td>${unitSpan(band.from, band.to)}</td><td>${money(band.price)}</td></tr>`).join("")}</tbody></table>`;
-}
-
-function sellSnapshot(draft) {
-  const quantity = Math.floor(Number(draft.quantity)) || 0;
-  const schedule = currentSchedule(draft);
-  const errors = validateSchedule(schedule, { startPrice: Number(draft.startPrice), floorPrice: Number(draft.floorPrice), quantity });
-  if (errors.length || draft.unitCost === "" || !(Number(draft.unitCost) >= 0)) {
-    return `<div class="private"><strong>Private snapshot.</strong> Enter a unit cost and a valid clock to see an illustrative profit. The full comparison is on the calculator after you publish.</div>`;
-  }
-  const projection = projectSale({ unitCost: Number(draft.unitCost), schedule, quantity, expectedUnits: Number(draft.expectedUnits), expectedDays: Number(draft.expectedDays) });
-  return `<div class="private"><strong>Illustrative, only you see this.</strong> At ${countUnits(projection.units)} the clock would be ${money(projection.clearingPrice)}. Profit after the sample fee is ${money(projection.profit)} · ${money(projection.profitPerDay)} per day. Fee ${money(projection.fees)} (${pct(projection.feeRate)}). No listing fee.</div>`;
 }
 
 function syncLinear(draft) {
@@ -1408,8 +1524,10 @@ function publish() {
     extended: draft.extendedLabel.trim() && Number(draft.extendedPerUnit) > 0 ? { label: draft.extendedLabel.trim(), perUnit: roundMoney(draft.extendedPerUnit) } : null,
     bonus,
     showPending: !!draft.showPending,
-    sku: nextSku(),
-    lastCall: { ...LAST_CALL_DEFAULTS },
+    sku: productOf(draft.productId) ? productOf(draft.productId).sku : nextSku(),
+    ...(productOf(draft.productId) ? { productId: draft.productId } : {}),
+    photos: [...(draft.photos || [])],
+    lastCall: { enabled: !!draft.lcEnabled, windowMs: Number(draft.lcWindow) || LAST_CALL_DEFAULTS.windowMs, maxUnits: Number(draft.lcMax) >= 1 ? Math.floor(Number(draft.lcMax)) : null },
   };
   state.listings.unshift(listing);
   const beforeNotes = state.notifications.length;
@@ -1489,9 +1607,10 @@ function calculatorView() {
   const calc = ensureCalc();
   if (!calc) return `${pageHead("Profit calculator")}<p class="screen-hint">The calculator needs a lot you listed.</p><p class="empty">No lot yet. <a href="#/sell">List one</a>, or switch to Morgan Hale.</p>`;
   const mine = state.listings.filter((listing) => listing.sellerId === me().id);
-  return `${pageHead("Private profit calculator")}
-    <p class="screen-hint">A sample estimate of the final price, profit per day, and a 20% miss. Not a forecast.</p>
-    <div class="calc-head" data-tour="calc">
+  const fcCtx = fcFromLot(findListing(calc.listingId));
+  return `${pageHead("Forecast and profit")}
+    <p class="screen-hint">First the forecast: what to expect and how long to run. Under it, set up your own comparisons by hand. Sample figures, not a promise.</p>
+    <div class="calc-head">
       ${fieldBlock({ id: "calc-listing", label: "Lot", hint: "One of your listings.", control: `<select id="calc-listing">${mine.map((listing) => `<option value="${esc(listing.id)}"${listing.id === calc.listingId ? " selected" : ""}>${esc(listing.title)}</option>`).join("")}</select>` })}
       ${fieldBlock({ id: "calc-annual", label: "If this money earned something else, % per year", hint: "What this money could earn somewhere else, as a yearly percent.", control: `<input id="calc-annual" data-calc-global="annual" type="number" min="0" step="0.5" value="${esc(calc.annual)}" />` })}
       <div class="btn-row wide">
@@ -1499,6 +1618,13 @@ function calculatorView() {
         <button type="button" class="btn" data-action="calc-paper">Load the three sample strategies used in How it works</button>
       </div>
     </div>
+    <section class="panel" data-tour="calc" style="margin-top:12px">
+      <h2 class="section-title">Forecast for this lot</h2>
+      <p class="field-hint">Sample buyers bid on your price steps hundreds of times. You see a typical result and a range. It tests your plan, not the bids already on the lot.</p>
+      ${fcControls(fcCtx)}
+      <div id="forecast-out" aria-live="polite">${forecastOut(fcCtx, false)}</div>
+    </section>
+    <h2 class="section-title" style="margin-top:16px">Compare setups by hand</h2>
     <div class="private" style="margin-top:12px">No listing fee and no registration fee. The sample fee is a percent of the goods only, higher on small unit prices: ${FEE_TIERS.map((tier) => `${esc(tier.label)} ${pct(tier.rate)}`).join(" · ")}. Shipping is charged to the buyer and is not in this profit.</div>
     <div class="calc-grid">${calc.columns.map((column, index) => calcCard(column, index, Number(calc.annual) || 0)).join("")}</div>`;
 }
@@ -1824,12 +1950,15 @@ function onClick(event) {
   if (action === "read-note") {
     const note = state.notifications.find((row) => row.id === el.dataset.id);
     if (note) note.read = true;
+    else markAlertRead([el.dataset.id]);
     ui.menu = null;
     persist();
+    window.setTimeout(() => render({ keepScroll: true }), 0);
     return;
   }
   if (action === "read-all") {
     state.notifications.forEach((note) => { if (note.userId === me().id) note.read = true; });
+    markAlertRead(alertsFor(me()).map((row) => row.id));
     persist();
     render({ keepScroll: true });
     return;
@@ -1964,6 +2093,55 @@ function onClick(event) {
     render({ keepScroll: true });
     return;
   }
+  if (action === "photo-open") {
+    ui.lightbox = { id: el.dataset.id, index: Number(el.dataset.index) || 0 };
+    render({ keepScroll: true, focusDialog: true });
+    return;
+  }
+  if (action === "photo-close") { ui.lightbox = null; render({ keepScroll: true }); return; }
+  if (action === "photo-step") {
+    const listing = ui.lightbox && findListing(ui.lightbox.id);
+    const last = ((listing && listing.photos) || []).length - 1;
+    ui.lightbox.index = Math.max(0, Math.min(last, ui.lightbox.index + Number(el.dataset.dir)));
+    render({ keepScroll: true, focusDialog: true });
+    return;
+  }
+  if (action === "photo-go") {
+    const track = el.closest("[data-gallery]")?.querySelector("[data-track]");
+    if (track) track.scrollTo({ left: Number(el.dataset.index) * track.clientWidth, behavior: "smooth" });
+    return;
+  }
+  if (action === "photo-first" || action === "photo-remove") {
+    const holderOf = photoHolder(el.dataset.scope);
+    const i = Number(el.dataset.index);
+    if (!holderOf || !holderOf.photos[i]) return;
+    const [ref] = holderOf.photos.splice(i, 1);
+    if (action === "photo-first") holderOf.photos.unshift(ref);
+    else if (!savedPhotoRefs().has(ref)) photos.removePhoto(ref);
+    ui.photoMsg = "";
+    render({ keepScroll: true });
+    return;
+  }
+  if (action === "product-list") { startLotFrom(el.dataset.id); return; }
+  if (action === "product-delete") { deleteProduct(); return; }
+  if (action === "products-export") { exportProducts(); return; }
+  if (action === "csv-template") { downloadBlob(new Blob([templateCsv()], { type: "text/csv" }), "products-template.csv"); return; }
+  if (action === "csv-sample") {
+    fetch("sample/products.csv").then((reply) => { if (!reply.ok) throw new Error("missing"); return reply.text(); }).then((text) => {
+      ui.csv = { text, name: "sample/products.csv", previewed: true, note: "" };
+      render({ keepScroll: true, restore: "csv-preview" });
+    }).catch(() => {
+      ui.csv = { text: "", name: "", previewed: false, note: "The sample file could not be loaded here. Use the template instead." };
+      render({ keepScroll: true });
+    });
+    return;
+  }
+  if (action === "csv-preview") {
+    ui.csv.previewed = true;
+    render({ keepScroll: true });
+    return;
+  }
+  if (action === "csv-import") { importCsv(); return; }
   if (action === "calc-paper") {
     const calc = ensureCalc();
     ui.calc = makeCalc(calc.listingId, "addendum");
@@ -2007,8 +2185,7 @@ function patchSell() {
   const draft = ensureSell();
   const preview = document.getElementById("schedule-preview");
   if (preview) preview.innerHTML = schedulePreview(draft);
-  const snap = document.getElementById("sell-snapshot");
-  if (snap) snap.innerHTML = sellSnapshot(draft);
+  patchForecast();
   if (!draft.errors.length) document.getElementById("sell-errors")?.remove();
 }
 
@@ -2025,6 +2202,32 @@ function patchCalc() {
 function onField(event) {
   const el = event.target;
   if (!(el instanceof HTMLElement)) return;
+  if (el.dataset.photoInput) {
+    if (event.type === "change" && el.files && el.files.length) { const files = [...el.files]; el.value = ""; addPhotos(el.dataset.photoInput, files); }
+    return;
+  }
+  if (el.dataset.csvFile != null) {
+    const file = el.files && el.files[0];
+    if (event.type === "change" && file) {
+      file.text().then((text) => { ui.csv = { text, name: file.name, previewed: true, note: "" }; render({ keepScroll: true, restore: "csv-preview" }); })
+        .catch(() => { ui.csv = { text: "", name: "", previewed: false, note: "That file could not be read." }; render({ keepScroll: true }); });
+    }
+    return;
+  }
+  if (el.dataset.csvText != null) { if (ui.csv) ui.csv.text = el.value; else ui.csv = { text: el.value, name: "", previewed: false, note: "" }; return; }
+  if (el.dataset.pf) { if (ui.pform) { ui.pform.form[el.dataset.pf] = el.value; if (ui.pform.errors.length) { ui.pform.errors = []; document.getElementById("pf-errors")?.remove(); } } return; }
+  if (el.dataset.pq != null) {
+    ui.pq = el.value;
+    const results = document.getElementById("product-results");
+    if (results) results.innerHTML = productCards();
+    return;
+  }
+  if (el.dataset.sellProduct != null) { if (event.type === "change") pickProduct(el.value); return; }
+  if (el.dataset.fc) {
+    ui.fc[el.dataset.fc] = el.value;
+    patchForecast();
+    return;
+  }
   if (el.dataset.filter) {
     ui[el.dataset.filter] = el.value;
     patchCatalogue();
@@ -2048,7 +2251,7 @@ function onField(event) {
     const draft = ensureSell();
     draft.errors = [];
     draft[el.dataset.sell] = el.type === "checkbox" ? el.checked : el.type === "radio" ? el.value : el.value;
-    const structural = el.dataset.sell === "stepMode" || el.dataset.sell === "bonusType";
+    const structural = el.dataset.sell === "stepMode" || el.dataset.sell === "bonusType" || el.dataset.sell === "lcEnabled";
     if (draft.stepMode === "linear" && ["startPrice", "floorPrice", "quantity", "stepCount", "stepMode"].includes(el.dataset.sell)) syncLinear(draft);
     if (draft.stepMode === "custom" && el.dataset.sell === "startPrice" && draft.schedule[0]) draft.schedule[0].price = roundMoney(el.value);
     if (draft.stepMode === "custom" && el.dataset.sell === "floorPrice") draft.schedule[draft.schedule.length - 1].price = roundMoney(el.value);
@@ -2099,6 +2302,7 @@ function onSubmit(event) {
   event.preventDefault();
   if (form.dataset.form === "bid") placeBid(form.dataset.listing);
   if (form.dataset.form === "sell") publish();
+  if (form.dataset.form === "product") saveProduct();
   if (form.dataset.form === "wish") addWish(form);
   if (form.dataset.form === "rate") saveRating(form);
 }
@@ -2110,8 +2314,446 @@ function updateClocks() {
   });
 }
 
+
+// ---------- M2: alerts, products, photos, forecast ----------
+let pidSerial = 0;
+let fcCache = { key: "", result: null };
+let fcTimer = 0;
+
+function markAlertRead(ids) {
+  state.alertsRead = [...new Set([...(state.alertsRead || []), ...ids])];
+  persist();
+}
+
+/** Last-call alerts are worked out from the lots, so they are always true to the clock. Reading one is remembered. */
+function lastCallAlerts(user) {
+  if (user.role !== "buyer") return [];
+  const read = new Set(state.alertsRead || []);
+  const out = [];
+  for (const listing of state.listings) {
+    if (!bidsFor(listing).some((bid) => bid.userId === user.id)) continue;
+    const call = lastCallOf(listing);
+    if (!call.applies) continue;
+    const mine = call.statuses.filter((row) => row.userId === user.id);
+    if (call.open && mine.some((row) => row.status === "offered")) {
+      const id = `lc-open:${listing.id}`;
+      out.push({ id, listingId: listing.id, createdAt: listing.end, read: read.has(id), title: `Last call: ${countUnits(call.capacity)} left`, body: `${listing.title}. Claim them at ${money(call.price)} each if you want them. Closes ${stamp(call.windowEnd)}` });
+    } else if (call.settled) {
+      const asked = mine.reduce((sum, row) => sum + row.qtyClaimed, 0);
+      const got = mine.reduce((sum, row) => sum + row.qtyAwarded, 0);
+      if (!asked) continue;
+      const id = `lc-done:${listing.id}`;
+      out.push({ id, listingId: listing.id, createdAt: call.windowEnd, read: read.has(id), title: got >= asked ? "Last call: you got your units" : got > 0 ? "Last call: you got some" : "Last call: you missed out",
+        body: `${listing.title}. You asked for ${asked}, got ${got} at ${money(call.price)}.` });
+    }
+  }
+  return out;
+}
+
+function alertsFor(user) {
+  const stored = state.notifications.filter((note) => note.userId === user.id);
+  return [...lastCallAlerts(user), ...stored].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+}
+
+// ----- products -----
+function sellerProducts() { return (state.products || []).filter((row) => row.sellerId === me().id); }
+function productOf(id) { return id ? (state.products || []).find((row) => row.id === id) : null; }
+function ledgerFor(product) {
+  return stockLedger({
+    product,
+    listings: state.listings.filter((row) => row.productId === product.id),
+    soldOf: (listing) => { const book = bookOf(listing); return book.units + lastCallOf(listing, nowMs(), book).awardedUnits; },
+    isClosed: (listing) => phaseOf(listing) === "closed",
+  });
+}
+function savedPhotoRefs() {
+  const refs = new Set();
+  for (const row of [...(state.products || []), ...state.listings]) for (const ref of row.photos || []) refs.add(ref);
+  return refs;
+}
+function stockLine(ledger) {
+  return `On hand ${ledger.received} · In live lots ${ledger.inLots} · Sold ${ledger.sold} · Left to list ${ledger.available}`;
+}
+
+function thumbOf(product) {
+  const ref = (product.photos || [])[0];
+  return ref ? photoFrame(ref, `${product.title}`, "96px", false, "thumb-photo") : holder(product.title, "thumb-photo", initialsOf(product));
+}
+
+function productCards() {
+  const q = ui.pq.trim().toLowerCase();
+  const rows = sellerProducts().filter((row) => !q || `${row.sku} ${row.title} ${row.brand} ${row.model}`.toLowerCase().includes(q));
+  if (!rows.length) return `<p class="empty">${sellerProducts().length ? "No product matches that." : "No products yet. Add one, or import a CSV."}</p>`;
+  return `<ul class="products">${rows.map((product) => {
+    const ledger = ledgerFor(product);
+    return `<li class="product">
+      <span class="thumb">${thumbOf(product)}</span>
+      <div class="product-body">
+        <p class="product-title"><strong>${esc(product.title)}</strong> <span class="model">${esc(product.sku)}</span></p>
+        <p class="seller-line">${esc([product.brand, product.model, product.packaging].filter(Boolean).join(" · "))}</p>
+        <p class="stock">${esc(stockLine(ledger))}</p>
+        <div class="btn-row"><a class="btn" href="#/products/${encodeURIComponent(product.id)}">Edit</a><button type="button" class="btn primary" data-action="product-list" data-id="${esc(product.id)}"${ledger.available < 1 ? " disabled" : ""}>List a lot</button></div>
+      </div>
+    </li>`;
+  }).join("")}</ul>`;
+}
+
+function productsView() {
+  if (me().role !== "seller") {
+    return `${pageHead("Products")}<p class="screen-hint">Only a seller keeps products.</p><p class="empty">Switch to Morgan Hale. Morgan is the sample wholesaler with products ready.</p>`;
+  }
+  if (route.id === "import") return csvView();
+  if (route.id === "new") return productFormView(null);
+  if (route.id) {
+    const product = productOf(route.id);
+    if (product && product.sellerId === me().id) return productFormView(product);
+    return `${pageHead("Product not found")}<p class="empty"><a href="#/products">Back to your products</a></p>`;
+  }
+  const all = sellerProducts();
+  return `${pageHead("Products")}
+    <p class="screen-hint">What you sell, one row for each SKU. A SKU is your own code for a product. List a lot straight from a product.</p>
+    <div class="btn-row" data-tour="products"><a class="btn primary" href="#/products/new">Add a product</a><a class="btn" href="#/products/import">Import a CSV</a><button type="button" class="btn" data-action="products-export"${all.length ? "" : " disabled"}>Export a CSV</button></div>
+    ${all.length > 4 ? fieldBlock({ id: "product-q", label: "Find a product", hint: "Search by SKU, title, brand or model.", control: `<input id="product-q" type="search" data-pq value="${esc(ui.pq)}" placeholder="e.g. TOW-12" />` }) : ""}
+    <div id="product-results">${productCards()}</div>
+    <p class="field-hint">Left to list is what you have on hand, minus units in live lots, minus units already sold. Units that did not sell when a lot ends come back to your stock.</p>`;
+}
+
+function ensurePform(product) {
+  const key = product ? product.id : "new";
+  if (ui.pform && ui.pform.key === key) return ui.pform;
+  discardPform();
+  const base = product || { sku: "", title: "", brand: "", manufacturer: me().sellerType === "manufacturer" ? me().company : "", model: "", packaging: "", category: "", description: "", onHand: "", unitCost: "", referencePrice: "", photos: [] };
+  const form = {};
+  for (const name of ["sku", "title", "brand", "manufacturer", "model", "packaging", "category", "description", "onHand", "unitCost", "referencePrice"]) form[name] = base[name] ?? "";
+  ui.pform = { key, id: product ? product.id : null, form, photos: [...(base.photos || [])], added: [], errors: [], confirmDelete: false };
+  return ui.pform;
+}
+
+function discardPform() {
+  const pf = ui.pform;
+  ui.pform = null;
+  if (!pf) return;
+  const keep = savedPhotoRefs();
+  for (const ref of pf.added) if (!keep.has(ref)) photos.removePhoto(ref);
+}
+
+function photoEditor(list, scope, note) {
+  const full = list.length >= photos.MAX_PHOTOS_PER_PRODUCT;
+  return `<div class="field wide" data-tour="photos">
+    <span class="kicker">Photos</span>
+    <p class="field-hint">${esc(note || "Up to 5 photos from your phone or computer. They are shrunk and kept only in this browser. Nothing is uploaded. The first one is the cover.")}</p>
+    ${list.length ? `<ul class="thumbs">${list.map((ref, i) => `<li><span class="thumb">${photoFrame(ref, `Photo ${i + 1} of ${list.length}`, "96px", false, "thumb-photo")}</span><span class="thumb-btns">${i === 0 ? `<span class="tag">Cover</span>` : `<button type="button" class="btn" data-action="photo-first" data-scope="${scope}" data-index="${i}">Make cover</button>`}<button type="button" class="btn" data-action="photo-remove" data-scope="${scope}" data-index="${i}" aria-label="Remove photo ${i + 1}">Remove</button></span></li>`).join("")}</ul>` : `<p class="empty">No photos yet.</p>`}
+    <label class="btn file-btn${full ? " is-off" : ""}">${full ? "Photo limit reached (5)" : "Add a photo"}<input type="file" accept="image/*" multiple data-photo-input="${scope}"${full ? " disabled" : ""} /></label>
+    <p id="photo-msg" class="field-hint" role="status">${esc(ui.photoMsg)}</p>
+  </div>`;
+}
+
+function productFormView(product) {
+  const pf = ensurePform(product);
+  const f = pf.form;
+  const ledger = product ? ledgerFor(product) : null;
+  const input = (name, label, hint, extra = "") => fieldBlock({ id: `pf-${name}`, label, hint, control: `<input id="pf-${name}" data-pf="${name}" value="${esc(f[name])}" ${extra} />` });
+  return `${pageHead(product ? "Edit product" : "Add a product")}
+    <p class="screen-hint">${product ? `SKU ${esc(product.sku)}. ${esc(stockLine(ledger))}.` : "Fill in the first two boxes at least. You can add the rest later."}</p>
+    <p class="crumbs"><a href="#/products">Back to products</a></p>
+    ${pf.errors.length ? `<div class="errors" id="pf-errors">${pf.errors.map((error) => `<p>${esc(error)}</p>`).join("")}</div>` : ""}
+    <form data-form="product" class="stack" autocomplete="off" novalidate>
+      <div class="form-grid">
+        ${input("sku", "SKU", "Your own code for this product, like TOW-12. Letters, numbers and - _ . / only. Each one is unique.", `placeholder="e.g. TOW-12"`)}
+        ${input("title", "Title", "The name buyers see on the catalogue card.", `placeholder="e.g. Shop towel cases"`)}
+        ${input("brand", "Brand", "The brand on the package.")}
+        ${input("manufacturer", "Manufacturer", "Who made it.")}
+        ${input("model", "Model", "The model code.")}
+        ${input("packaging", "Packaging", "How one unit is packed, like Case of 12 rolls.")}
+        ${input("category", "Category", "Optional. Any word that helps you sort.")}
+        ${input("onHand", "Units on hand", "How many units you have in stock right now.", `type="number" min="0" step="1" inputmode="numeric"`)}
+        ${input("unitCost", "Unit cost", "What one unit costs you. Private. Buyers never see it.", `type="number" min="0" step="0.01" inputmode="decimal"`)}
+        ${input("referencePrice", "Reference price", "About what one unit is worth to buyers. Private. It suggests start and floor prices and feeds the forecast.", `type="number" min="0" step="0.01" inputmode="decimal"`)}
+        ${fieldBlock({ id: "pf-description", label: "Description", hint: "A sentence or two. Say if it is new and sealed.", wide: true, control: `<textarea id="pf-description" data-pf="description">${esc(f.description)}</textarea>` })}
+        ${photoEditor(pf.photos, "product")}
+      </div>
+      <div class="btn-row"><button class="btn primary" type="submit">Save product</button><a class="btn" href="#/products">Cancel</a></div>
+    </form>
+    ${product ? `<section class="panel">
+      <h2 class="section-title">Lots from this product</h2>
+      ${state.listings.filter((row) => row.productId === product.id).map((row) => `<p><a href="#/listing/${esc(row.id)}">${esc(row.title)}</a> · ${row.quantity} units · ${phaseOf(row) === "closed" ? "closed" : phaseOf(row) === "closeout" ? "last call" : phaseOf(row)}</p>`).join("") || `<p class="seller-line">No lots yet.</p>`}
+      <div class="btn-row"><button type="button" class="btn primary" data-action="product-list" data-id="${esc(product.id)}"${ledger.available < 1 ? " disabled" : ""}>List a lot</button>
+      <button type="button" class="btn" data-action="product-delete">${pf.confirmDelete ? "Tap again to delete" : "Delete this product"}</button></div>
+      ${pf.confirmDelete ? `<p class="warn">This removes the product and its photos from this browser. Lots already made from it stay as they are.</p>` : ""}
+    </section>` : ""}`;
+}
+
+function saveProduct() {
+  const pf = ui.pform;
+  if (!pf) return;
+  const f = pf.form;
+  const errors = validateProduct(f, { sellerId: me().id, products: state.products || [], selfId: pf.id });
+  if (errors.length) { pf.errors = errors; render({ keepScroll: true }); window.scrollTo(0, 0); return; }
+  const data = {
+    sku: String(f.sku).trim(), title: String(f.title).trim(), brand: String(f.brand).trim(), manufacturer: String(f.manufacturer).trim(),
+    model: String(f.model).trim(), packaging: String(f.packaging).trim(), category: String(f.category).trim(), description: String(f.description).trim(),
+    onHand: Math.max(0, Math.floor(Number(f.onHand) || 0)), unitCost: roundMoney(Number(f.unitCost) || 0), referencePrice: roundMoney(Number(f.referencePrice) || 0),
+    photos: [...pf.photos],
+  };
+  let removed = [];
+  if (pf.id) {
+    const row = productOf(pf.id);
+    removed = (row.photos || []).filter((ref) => !data.photos.includes(ref));
+    Object.assign(row, data);
+  } else {
+    state.products = state.products || [];
+    state.products.push({ id: `p-${nowMs().toString(36)}${(++pidSerial).toString(36)}`, sellerId: me().id, createdAt: nowMs(), ...data });
+  }
+  pf.added = [];
+  persist();
+  const keep = savedPhotoRefs();
+  for (const ref of removed) if (!keep.has(ref)) photos.removePhoto(ref);
+  ui.pform = null;
+  location.hash = "#/products";
+  window.setTimeout(() => toast(pf.id ? "Product saved." : "Product added."), 60);
+}
+
+function deleteProduct() {
+  const pf = ui.pform;
+  const product = pf && productOf(pf.id);
+  if (!product) return;
+  if (!pf.confirmDelete) { pf.confirmDelete = true; render({ keepScroll: true }); return; }
+  state.products = state.products.filter((row) => row.id !== product.id);
+  persist();
+  const keep = savedPhotoRefs();
+  for (const ref of product.photos || []) if (!keep.has(ref)) photos.removePhoto(ref);
+  ui.pform = null;
+  location.hash = "#/products";
+  window.setTimeout(() => toast("Product deleted."), 60);
+}
+
+function startLotFrom(id) {
+  const product = productOf(id);
+  if (!product) return;
+  const ledger = ledgerFor(product);
+  ui.sell = { ...blankSell(), sellerId: me().id, ...draftFromProduct(product, ledger), photos: [...(product.photos || [])], step: 0 };
+  syncLinear(ui.sell);
+  if (location.hash !== "#/sell") location.hash = "#/sell";
+  else render({ top: true });
+}
+
+function pickProduct(id) {
+  const draft = ensureSell();
+  const product = productOf(id);
+  draft.errors = [];
+  if (!product) { draft.productId = ""; render({ keepScroll: true, restore: "sell-product" }); return; }
+  Object.assign(draft, draftFromProduct(product, ledgerFor(product)), { photos: [...(product.photos || [])], stepMode: "linear" });
+  syncLinear(draft);
+  render({ keepScroll: true, restore: "sell-product" });
+}
+
+function productPicker(draft) {
+  const mine = sellerProducts();
+  if (!mine.length) return "";
+  const product = productOf(draft.productId);
+  const ledger = product ? ledgerFor(product) : null;
+  return `<div class="stack" data-tour="sell-product">
+    ${fieldBlock({ id: "sell-product", label: "Start from a product", hint: "Picks the details, photos, your cost and suggested prices for you. Or leave it empty for a one-off lot.", control: `<select id="sell-product" data-sell-product><option value="">No product, a one-off lot</option>${mine.map((row) => `<option value="${esc(row.id)}"${row.id === draft.productId ? " selected" : ""}>${esc(row.sku)} · ${esc(row.title)} (${ledgerFor(row).available} left)</option>`).join("")}</select>` })}
+    ${product ? `<p class="seller-line">SKU ${esc(product.sku)} · ${esc(stockLine(ledger))}. Prices below are suggestions from the product's reference price. Change them freely.</p>` : ""}
+  </div>`;
+}
+
+function exportProducts() {
+  const blob = new Blob([productsToCsv(sellerProducts())], { type: "text/csv" });
+  downloadBlob(blob, "products.csv");
+}
+function downloadBlob(blob, name) {
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = name;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+
+// ----- CSV import -----
+function csvView() {
+  const c = ui.csv || (ui.csv = { text: "", name: "", previewed: false, note: "" });
+  const out = c.previewed && c.text.trim() ? productRowsFromCsv(c.text, { existingSkus: sellerProducts().map((row) => row.sku), knownImages: [...BUILT_IN] }) : null;
+  let preview = "";
+  if (out) {
+    const bad = out.rows.length - out.valid;
+    preview = `<section class="panel" id="csv-preview">
+      <h2 class="section-title">3. Check the preview</h2>
+      ${out.headerErrors.length ? `<div class="errors">${out.headerErrors.map((error) => `<p>${esc(error)}</p>`).join("")}</div>` : `<p><strong>${out.valid} of ${out.rows.length} rows are ready.</strong> ${bad ? `${bad} need fixing and will be skipped. Fix them in your file and choose it again, or import the rest now.` : "Nothing is saved until you press Import."}</p>`}
+      ${out.unknownColumns.length ? `<p class="field-hint">These columns are not used: ${esc(out.unknownColumns.join(", "))}.</p>` : ""}
+      <ul class="csv-rows">${out.rows.slice(0, 40).map((row) => `<li class="csv-row ${row.errors.length ? "bad" : "ok"}"><span class="csv-line">Row ${row.line}</span> <strong>${esc(row.product.sku || "(no SKU)")}</strong> ${esc(row.product.title)}
+        <span class="seller-line">${row.product.onHand} on hand · cost ${money(row.product.unitCost)} · reference ${money(row.product.referencePrice)}</span>
+        ${row.errors.map((error) => `<span class="warn">${esc(error)}</span>`).join("")}${row.warnings.map((warning) => `<span class="field-hint">${esc(warning)}</span>`).join("")}</li>`).join("")}</ul>
+      ${out.rows.length > 40 ? `<p class="field-hint">And ${out.rows.length - 40} more rows.</p>` : ""}
+      <div class="btn-row"><button type="button" class="btn primary" data-action="csv-import"${out.valid ? "" : " disabled"}>Import ${out.valid} ${out.valid === 1 ? "product" : "products"}</button><a class="btn" href="#/products">Cancel</a></div>
+    </section>`;
+  }
+  return `${pageHead("Import products")}
+    <p class="screen-hint">Add many products at once from a spreadsheet saved as CSV. The file is read on this device only, and nothing is saved until you press Import.</p>
+    <p class="crumbs"><a href="#/products">Back to products</a></p>
+    <section class="panel" data-tour="csv">
+      <h2 class="section-title">1. Start from the template</h2>
+      <p>The first row is the column names. Only <strong>sku</strong> and <strong>title</strong> are required. The rest are brand, manufacturer, model, packaging, qty_on_hand, unit_cost, reference_price, image_file_or_url and category.</p>
+      <p class="field-hint">image_file_or_url takes the name of a built-in picture, like towels or mugs. A web address is noted but not loaded in this demo.</p>
+      <div class="btn-row"><button type="button" class="btn" data-action="csv-template">Download the template</button><button type="button" class="btn" data-action="csv-sample">Try the sample file</button></div>
+      <h2 class="section-title">2. Choose your file</h2>
+      <label class="btn file-btn">Choose a CSV file<input type="file" accept=".csv,text/csv,text/plain" data-csv-file /></label>
+      ${c.name ? `<p class="field-hint">Loaded: ${esc(c.name)}</p>` : ""}${c.note ? `<p class="warn">${esc(c.note)}</p>` : ""}
+      <details class="fc-controls"><summary>Or paste rows here</summary>
+        <div class="field"><label for="csv-text">CSV text</label><textarea id="csv-text" data-csv-text rows="5" placeholder="sku,title&#10;TOW-12,Shop towel cases">${esc(c.text)}</textarea></div>
+        <button type="button" class="btn" data-action="csv-preview">Preview pasted rows</button>
+      </details>
+    </section>
+    ${preview}`;
+}
+
+function importCsv() {
+  const c = ui.csv;
+  if (!c || !c.text) return;
+  const out = productRowsFromCsv(c.text, { existingSkus: sellerProducts().map((row) => row.sku), knownImages: [...BUILT_IN] });
+  const good = out.rows.filter((row) => !row.errors.length);
+  if (!good.length) { render({ keepScroll: true }); return; }
+  state.products = state.products || [];
+  for (const row of good) state.products.push({ id: `p-${nowMs().toString(36)}${(++pidSerial).toString(36)}`, sellerId: me().id, description: "", createdAt: nowMs(), ...row.product });
+  persist();
+  ui.csv = null;
+  location.hash = "#/products";
+  const said = `Imported ${good.length} ${good.length === 1 ? "product" : "products"}.` + (out.rows.length > good.length ? ` ${out.rows.length - good.length} skipped.` : "");
+  window.setTimeout(() => toast(said), 60);
+}
+
+async function addPhotos(scope, files) {
+  const holderOf = scope === "product" ? ui.pform : ensureSell();
+  if (!holderOf) return;
+  const list = holderOf.photos;
+  const notes = [];
+  ui.photoMsg = "Saving photo…";
+  const msg = document.getElementById("photo-msg");
+  if (msg) msg.textContent = ui.photoMsg;
+  for (const file of files) {
+    if (list.length >= photos.MAX_PHOTOS_PER_PRODUCT) { notes.push("That is the limit of 5 photos."); break; }
+    const saved = await photos.savePhoto(file);
+    if (saved.error) { notes.push(saved.error); continue; }
+    list.push(saved.id);
+    if (holderOf.added) holderOf.added.push(saved.id);
+  }
+  ui.photoMsg = notes.join(" ");
+  render({ keepScroll: true });
+}
+
+function photoHolder(scope) { return scope === "product" ? ui.pform : ensureSell(); }
+
+// ----- forecast -----
+function fcInputs(base) {
+  const ref = Number(ui.fc.reference);
+  const buyers = Number(ui.fc.buyers);
+  const target = Math.max(10, Math.min(100, Number(ui.fc.target) || 90));
+  return { reference: ref > 0 ? ref : base.reference, buyers: buyers >= 1 ? Math.floor(buyers) : undefined, target };
+}
+
+function fcFromDraft(draft) {
+  const quantity = Math.floor(Number(draft.quantity));
+  const schedule = currentSchedule(draft);
+  const errors = validateSchedule(schedule, { startPrice: Number(draft.startPrice), floorPrice: Number(draft.floorPrice), quantity });
+  if (errors.length || !(quantity >= 1)) return { error: errors[0] || "Set a quantity and a price range to see the forecast." };
+  const hours = Number(draft.hours) >= 0.5 ? Number(draft.hours) : 24;
+  const cap = Number(draft.lcMax);
+  const product = productOf(draft.productId);
+  const listing = {
+    quantity, floorPrice: schedule[schedule.length - 1].price, schedule, start: 0, end: hours * 3600000,
+    lastCall: { enabled: !!draft.lcEnabled, windowMs: Number(draft.lcWindow) || LAST_CALL_DEFAULTS.windowMs, maxUnits: cap >= 1 ? Math.floor(cap) : null },
+  };
+  const unitCost = draft.unitCost !== "" && Number(draft.unitCost) >= 0 ? Number(draft.unitCost) : null;
+  return { listing, hours, unitCost, refSource: product && product.referencePrice > 0 ? "product" : "start", ...fcInputs({ reference: product && product.referencePrice > 0 ? product.referencePrice : undefined }) };
+}
+
+function fcFromLot(listing) {
+  const product = productOf(listing.productId);
+  const hours = Math.max(0.5, (listing.end - listing.start) / 3600000);
+  const unitCost = Number(listing.unitCost) >= 0 ? Number(listing.unitCost) : null;
+  return { listing, hours, unitCost, refSource: product && product.referencePrice > 0 ? "product" : "start", ...fcInputs({ reference: product && product.referencePrice > 0 ? product.referencePrice : undefined }) };
+}
+
+function fcRun(ctx) {
+  const key = JSON.stringify([ctx.listing.quantity, ctx.listing.floorPrice, ctx.listing.schedule, ctx.listing.lastCall, ctx.hours, ctx.unitCost, ctx.reference, ctx.buyers, ctx.target]);
+  if (fcCache.key !== key) {
+    const t0 = performance.now();
+    const result = runForecast({ listing: ctx.listing, unitCost: ctx.unitCost ?? 0, reference: ctx.reference, buyers: ctx.buyers, target: ctx.target, hours: ctx.hours });
+    window.__ramForecastMs = Math.round((performance.now() - t0) * 10) / 10;
+    fcCache = { key, result };
+  }
+  return fcCache.result;
+}
+
+function fcControls(ctx) {
+  const qty = ctx.listing ? ctx.listing.quantity : 10;
+  const defaultRef = ctx.listing ? roundMoney(ctx.listing.schedule[0].price * 0.85) : "";
+  return `<details class="fc-controls"><summary>Adjust the sample buyers</summary>
+    <div class="form-grid">
+      ${fieldBlock({ id: "fc-reference", label: "What buyers think one unit is worth", hint: `The price they bid around. Blank uses ${ctx.refSource === "product" ? "the product's reference price" : "85% of your start price"}.`, control: `<input id="fc-reference" data-fc="reference" type="number" min="0" step="0.01" inputmode="decimal" value="${esc(ui.fc.reference)}" placeholder="${defaultRef}" />` })}
+      ${fieldBlock({ id: "fc-buyers", label: "How many buyers might see it", hint: "Blank picks a number from the size of your lot.", control: `<input id="fc-buyers" data-fc="buyers" type="number" min="1" step="1" inputmode="numeric" value="${esc(ui.fc.buyers)}" placeholder="${defaultBuyers(qty)}" />` })}
+      ${fieldBlock({ id: "fc-target", label: "Goal: sell at least this % of the lot", hint: "Used to suggest how long to run it.", control: `<input id="fc-target" data-fc="target" type="number" min="10" max="100" step="5" inputmode="numeric" value="${esc(ui.fc.target)}" />` })}
+    </div></details>`;
+}
+
+function hoursText(h) { return h < 48 ? `${h} hours` : `${Math.round(h / 24)} days`; }
+
+function forecastOut(ctx, compact) {
+  if (ctx.error) return `<p class="warn">${esc(ctx.error)}</p>`;
+  const f = fcRun(ctx);
+  const s = f.summary;
+  const n = ctx.listing.quantity;
+  const known = ctx.unitCost != null;
+  const range = (r, fmt = (x) => x) => (r.p10 === r.p90 ? fmt(r.p50) : `${fmt(r.p10)} to ${fmt(r.p90)}`);
+  const head = s.units.p50 < 1
+    ? `<p class="fc-headline"><strong>Most runs sell nothing</strong> at these prices. Try a lower floor or a longer run.</p>`
+    : `<p class="fc-headline">Typical result: <strong>${s.units.p50} of ${n} units</strong> sell at about <strong>${money(s.finalPrice.p50)}</strong> each.</p>`;
+  const stats = `<dl class="meta fc-stats">
+    <div><dt>Units sold</dt><dd>${range(s.units)}</dd></div>
+    <div><dt>Final price</dt><dd>${s.finalPrice ? range(s.finalPrice, money) : "No sale"}</dd></div>
+    <div><dt>Chance it sells out</dt><dd>${Math.round(s.sellOutChance * 100)}%</dd></div>
+    <div><dt>Sales</dt><dd>${money(s.revenue.p50)}</dd></div>
+    <div><dt>Profit after fee</dt><dd>${known ? `${money(s.profit.p50)} (${range(s.profit, money)})` : "Add your unit cost"}</dd></div>
+    <div><dt>Profit per day</dt><dd>${known ? money(s.profitPerDay.p50) : "Add your unit cost"}</dd></div>
+    ${ctx.listing.lastCall && ctx.listing.lastCall.enabled ? `<div><dt>Last call adds</dt><dd>${s.lastCallUnits.p50} ${s.lastCallUnits.p50 === 1 ? "unit" : "units"} typically</dd></div>` : ""}
+  </dl>`;
+  const foot = `<p class="field-hint">${esc(s.label)}. ${f.runs} sample runs with ${s.assumptions.buyers} possible buyers who value the item near ${money(s.assumptions.reference)}. Real demand will differ.</p>`;
+  if (compact) return `<div class="forecast"><p class="kicker">Forecast, only you see this</p>${head}${stats}${foot}</div>`;
+  const near = f.curve.rows.reduce((best, row) => (Math.abs(row.hours - ctx.hours) < Math.abs(best.hours - ctx.hours) ? row : best), f.curve.rows[0]);
+  const curve = `<h3 class="fc-sub">How long should it run?</h3>
+    <table class="plain fc-table"><thead><tr><th>Run for</th><th>Units sold</th><th>Sold</th><th>Sells out</th></tr></thead><tbody>${f.curve.rows.map((row) => `<tr${row.hours === near.hours ? ` class="on"` : ""}><td>${hoursText(row.hours)}</td><td>${row.units.p50}</td><td>${Math.round(row.sellThrough.p50)}%</td><td>${Math.round(row.sellOutChance * 100)}%</td></tr>`).join("")}</tbody></table>
+    <p class="seller-line">${f.curve.bestHours ? `Shortest run that typically sells at least ${f.curve.target}%: <strong>${hoursText(f.curve.bestHours)}</strong>.` : `No run up to 7 days typically sells ${f.curve.target}% at these prices. Try a lower floor.`} The highlighted row is closest to your run time.</p>`;
+  const sens = `<h3 class="fc-sub">If you move the prices 10%</h3>
+    <table class="plain fc-table"><thead><tr><th>If</th><th>Units</th><th>Price</th><th>${known ? "Profit" : "Sales"}</th></tr></thead><tbody>${f.sensitivity.map((row) => row.invalid ? `<tr><td>${esc(row.label)}</td><td colspan="3">Not valid</td></tr>` : `<tr${row.label === "As set" ? ` class="on"` : ""}><td>${esc(row.label)}</td><td>${row.units.p50}<small>${Math.round(row.sellOutChance * 100)}% sell out</small></td><td>${row.finalPrice ? money(row.finalPrice.p50) : "none"}</td><td>${money((known ? row.profit : row.revenue).p50)}</td></tr>`).join("")}</tbody></table>`;
+  return `<div class="forecast"><p class="kicker">Forecast, only you see this</p>${head}${stats}${curve}${sens}${foot}</div>`;
+}
+
+function currentFcCtx() {
+  if (route.name === "sell") return fcFromDraft(ensureSell());
+  const calc = ensureCalc();
+  const listing = calc && findListing(calc.listingId);
+  return listing ? fcFromLot(listing) : { error: "Pick a lot first." };
+}
+
+function patchForecast(delay = 220) {
+  const out = document.getElementById("forecast-out");
+  if (!out) return;
+  out.classList.add("is-stale");
+  window.clearTimeout(fcTimer);
+  fcTimer = window.setTimeout(() => {
+    const node = document.getElementById("forecast-out");
+    if (!node) return;
+    node.innerHTML = forecastOut(currentFcCtx(), route.name === "sell" && ensureSell().step === 3);
+    node.classList.remove("is-stale");
+  }, delay);
+}
+
 function render(options = {}) {
   route = routeOf();
+  if (ui.pform && route.name !== "products") discardPform();
   const focus = document.activeElement;
   const focusId = options.restore || (focus && focus.id ? focus.id : "");
   const selection = focus && typeof focus.selectionStart === "number" ? [focus.selectionStart, focus.selectionEnd] : null;
@@ -2128,6 +2770,7 @@ function render(options = {}) {
   else if (route.name === "label") { title = "Mailing label"; body = labelView(); }
   else if (route.name === "calculator") { title = "Profit calculator"; body = calculatorView(); }
   else if (route.name === "how") { title = "How it works"; body = howView(); }
+  else if (route.name === "products") { title = "Products"; body = productsView(); }
   else body = catalogue();
   document.getElementById("app").innerHTML = shell(title, body);
   const header = document.querySelector(".topbar");
@@ -2153,6 +2796,12 @@ function render(options = {}) {
 
 const root = document.getElementById("app");
 root.addEventListener("click", onClick);
+root.addEventListener("scroll", (event) => {
+  const track = event.target;
+  if (!(track instanceof HTMLElement) || !track.matches("[data-track]")) return;
+  const index = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+  track.closest("[data-gallery]")?.querySelectorAll(".dot").forEach((dot, i) => { if (i === index) dot.setAttribute("aria-current", "true"); else dot.removeAttribute("aria-current"); });
+}, true);
 root.addEventListener("input", onField);
 root.addEventListener("change", onField);
 root.addEventListener("submit", onSubmit);
@@ -2168,6 +2817,7 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
     if (dialog?.dataset.dialog === "welcome") { event.preventDefault(); dismissWelcome(); return; }
     if (dialog?.dataset.dialog === "tour") { event.preventDefault(); endTour(); return; }
+    if (dialog?.dataset.dialog === "photos") { event.preventDefault(); ui.lightbox = null; render({ keepScroll: true }); return; }
     if (dialog?.dataset.dialog === "about") { event.preventDefault(); ui.about = false; render({ keepScroll: true, restore: "about-open" }); return; }
     if (ui.menu) { ui.menu = null; syncMenus(); }
     return;
@@ -2224,6 +2874,7 @@ window.addEventListener("hashchange", () => {
   ui.toast = "";
   window.clearTimeout(toastTimer);
   if (routeOf().name !== "listing") stopPlay();
+  ui.photoMsg = "";
   render(ui.tour ? { tour: true, top: true } : { top: true });
 });
 window.addEventListener("resize", () => { if (ui.tour) placeTour(false); });
@@ -2232,6 +2883,7 @@ loadPresenter();
 ui.welcome = !tourSeen();
 render({ welcome: ui.welcome, focusDialog: ui.welcome });
 if (loadNote) toast(loadNote);
+photos.pruneExcept(savedPhotoRefs());
 window.setInterval(() => {
   updateClocks();
   const sig = signature();

@@ -728,8 +728,11 @@ export function createSeed(now = nowMs()) {
     listing.lastCall = listing.id === "lot-closed" ? { ...LAST_CALL_DEFAULTS, enabled: false } : { ...LAST_CALL_DEFAULTS };
   });
 
+  const products = makeProducts(listings, now);
+
   return {
     version: STATE_VERSION,
+    products,
     skuSerial: listings.length,
     lab: { clockOffset: 0 },
     activeUserId: "u-morgan",
@@ -758,4 +761,48 @@ function bid(id, listingId, userId, quantity, maxPrice, time, simulated = false)
 
 function note(id, userId, listingId, title, body, createdAt) {
   return { id, userId, listingId, title, body, createdAt, read: false };
+}
+
+/** Pictures for the sample lots, by lot id. These are the built-in photos and drawn marks. */
+const SEED_IMAGES = {
+  "lot-example": "towels", "lot-gloves": "gloves", "lot-lights": "lights", "lot-paint": "paint", "lot-cases": "cases",
+  "lot-batteries": "batteries", "lot-oil": "oil", "lot-filters": "filters", "lot-closed": "paper", "lot-bottles": "bottles",
+  "lot-mugs": "mugs", "lot-lamp": "lamp", "lot-tumbler": "tumbler", "lot-earbuds": "earbuds", "lot-headphones": "headphones",
+  "lot-lastcall": "headphones",
+};
+
+/**
+ * The wholesaler's sample catalogue: one product for each of Morgan's lots (the lot takes the product's SKU),
+ * plus three products with no lot yet, so "List a lot" from a SKU has something to start from.
+ */
+function makeProducts(listings, now) {
+  const products = [];
+  for (const listing of listings.filter((row) => row.sellerId === "u-morgan")) {
+    const key = SEED_IMAGES[listing.id];
+    const sold = listing.id === "lot-closed" ? listing.quantity : 0;
+    const product = {
+      id: `p-${listing.id}`,
+      sellerId: "u-morgan",
+      sku: `${String(listing.brand).replace(/[^A-Za-z0-9]/g, "").slice(0, 4).toUpperCase()}-${String(listing.model).replace(/[^A-Za-z0-9]/g, "")}`,
+      title: listing.title, brand: listing.brand, manufacturer: listing.manufacturer, model: listing.model, packaging: listing.packaging,
+      description: listing.description, unitCost: listing.unitCost,
+      referencePrice: Math.round(listing.schedule[Math.floor(listing.schedule.length / 2)].price),
+      onHand: listing.quantity * 2 + sold, category: "Wholesale", photos: key ? [`img:${key}`] : [], createdAt: now,
+    };
+    products.push(product);
+    listing.productId = product.id;
+    listing.sku = product.sku;
+  }
+  const extra = [
+    ["MUG-24", "Ceramic mugs, case of 24", "Hearth & Co", "Hearth Ceramics", "HM-11", "Case of 24", 9.5, 15, 96, "mugs", "Kitchen"],
+    ["LAMP-06", "Metal desk lamps, case of 6", "Brightside", "Brightside Lighting", "BL-6", "Case of 6", 18, 29, 60, "lamp", "Office"],
+    ["CASE-50", "Silicone phone cases, box of 50", "Tideline", "Tideline Accessories", "TC-50", "Box of 50", 2.1, 4.5, 400, "cases", "Electronics"],
+  ];
+  for (const [sku, title, brand, manufacturer, model, packaging, unitCost, referencePrice, onHand, image, category] of extra) {
+    products.push({
+      id: `p-${sku.toLowerCase()}`, sellerId: "u-morgan", sku, title, brand, manufacturer, model, packaging,
+      description: `${title}. Sample product with no lot yet.`, unitCost, referencePrice, onHand, category, photos: [`img:${image}`], createdAt: now,
+    });
+  }
+  return products;
 }

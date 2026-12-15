@@ -16,7 +16,10 @@ export function migrateState(saved) {
   if (!saved || typeof saved !== "object" || !Array.isArray(saved.listings) || !Array.isArray(saved.users)) {
     throw new Error("Saved data is not a RAM state");
   }
-  if (saved.version === STATE_VERSION) return saved;
+  if (saved.version === STATE_VERSION) {
+    if (!Array.isArray(saved.products)) saved.products = [];
+    return saved;
+  }
   if (saved.version !== 1) throw new Error(`Unknown saved-state version ${saved.version}`);
   const next = JSON.parse(JSON.stringify(saved));
   let serial = 0;
@@ -29,6 +32,7 @@ export function migrateState(saved) {
     if (!listing.lastCall) listing.lastCall = { ...LAST_CALL_DEFAULTS, enabled: false };
   }
   next.skuSerial = serial;
+  next.products = Array.isArray(next.products) ? next.products : [];
   next.lab = { clockOffset: 0, ...(saved.lab || {}) };
   next.version = STATE_VERSION;
   return next;

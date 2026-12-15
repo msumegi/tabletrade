@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { CURVE_HOURS, defaultBuyers, durationCurve, mulberry32, simulate, suggestedRuns } from "../sim.js";
+import { CURVE_HOURS, defaultBuyers, durationCurve, forecast, mulberry32, reshapeSchedule, sensitivityTable, simulate, suggestedRuns } from "../sim.js";
 import { LAST_CALL_DEFAULTS } from "../engine.js";
 
 const SCHEDULE = [
@@ -102,4 +102,32 @@ test("mulberry32 is repeatable and stays in [0, 1)", () => {
     assert.equal(x, b());
     assert.ok(x >= 0 && x < 1);
   }
+});
+
+test("reshapeSchedule moves start and floor and keeps the steps in order", () => {
+  const moved = reshapeSchedule(SCHEDULE, { start: 132, floor: 72 });
+  assert.equal(moved[0].price, 132);
+  assert.equal(moved[moved.length - 1].price, 72);
+  assert.deepEqual(moved.map((row) => row.qty), SCHEDULE.map((row) => row.qty));
+  for (let i = 1; i < moved.length; i += 1) assert.ok(moved[i].price < moved[i - 1].price);
+  assert.equal(reshapeSchedule(SCHEDULE, { start: 70, floor: 80 }), null);
+  assert.deepEqual(reshapeSchedule(SCHEDULE, {}), SCHEDULE);
+});
+
+test("the sensitivity table has the five cases and a higher floor never sells below itself", () => {
+  const rows = sensitivityTable({ listing: listing(), unitCost: 60, reference: 95, runs: 80 });
+  assert.deepEqual(rows.map((row) => row.label), ["As set", "Start price 10% lower", "Start price 10% higher", "Floor 10% lower", "Floor 10% higher"]);
+  assert.ok(rows.every((row) => !row.invalid));
+  const higher = rows[4];
+  assert.equal(higher.floor, 88);
+  if (higher.finalPrice) assert.ok(higher.finalPrice.p10 >= 88);
+});
+
+test("forecast bundles the summary, the curve and the table, repeatably", () => {
+  const a = forecast({ listing: listing(), unitCost: 60, reference: 90, target: 80 });
+  const b = forecast({ listing: listing(), unitCost: 60, reference: 90, target: 80 });
+  assert.deepEqual(a, b);
+  assert.equal(a.curve.rows.length, CURVE_HOURS.length);
+  assert.equal(a.sensitivity.length, 5);
+  assert.match(a.summary.label, /not a prediction/);
 });

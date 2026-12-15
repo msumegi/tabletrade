@@ -9,6 +9,7 @@ const v1 = () => {
   const seed = JSON.parse(JSON.stringify(createSeed(1_700_000_000_000)));
   delete seed.lab;
   delete seed.skuSerial;
+  delete seed.products;
   seed.version = 1;
   for (const listing of seed.listings) {
     delete listing.sku;
@@ -50,7 +51,8 @@ test("the sample data is version 2: unique SKUs, last call on except the finishe
   assert.equal(seed.version, 2);
   const skus = seed.listings.map((row) => row.sku);
   assert.equal(new Set(skus).size, skus.length);
-  assert.ok(skus.every((sku) => /^RAM-\d{6}$/.test(sku)));
+  assert.ok(skus.every((sku) => /^[A-Za-z0-9][A-Za-z0-9._\-\/]*$/.test(sku)));
+  for (const listing of seed.listings.filter((row) => !row.productId)) assert.match(listing.sku, /^RAM-\d{6}$/, "one-off lots get an automatic SKU");
   for (const listing of seed.listings) {
     assert.equal(listing.lastCall.enabled, listing.id !== "lot-closed", listing.id);
   }
@@ -59,6 +61,13 @@ test("the sample data is version 2: unique SKUs, last call on except the finishe
   assert.equal(book.units, 7);
   assert.equal(book.clockPrice, 90);
   assert.equal(book.pendingBidIds.length, 2);
+});
+
+test("a version 2 save from before products gains an empty product list", () => {
+  const saved = createSeed(1_700_000_000_000);
+  delete saved.products;
+  assert.deepEqual(migrateState(saved).products, []);
+  assert.deepEqual(migrateState(v1()).products, []);
 });
 
 test("one clock: nowMs follows the offset", () => {
