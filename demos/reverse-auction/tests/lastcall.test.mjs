@@ -36,7 +36,7 @@ const clientBids = () => [
 const bookOf = (listing, bids) => clearBook({ quantity: listing.quantity, schedule: listing.schedule, bids });
 const after = END + 1;
 
-test("client example: 7 sold at 90, the bidders who did not fill are offered 90", () => {
+test("client example: 7 sold at 90, the last 3 are offered at 90 to everyone who bid", () => {
   const listing = lot();
   const bids = clientBids();
   const book = bookOf(listing, bids);
@@ -47,80 +47,85 @@ test("client example: 7 sold at 90, the bidders who did not fill are offered 90"
   assert.equal(call.applies, true);
   assert.equal(call.open, true);
   assert.equal(call.price, 90);
-  assert.deepEqual(call.offers.map((row) => [row.bidId, row.qtyOffered, row.price]), [["jordan", 1, 90], ["casey", 1, 90]]);
-  assert.ok(call.offers.every((row) => row.aboveBid), "90 is above both 85 and 82, so the offer says so");
   assert.equal(call.capacity, 3);
+  assert.deepEqual(call.offers.map((row) => row.bidId), ["dana", "chris", "avery", "jordan", "casey"], "all five bidders, in original bid order");
+  assert.ok(call.offers.every((row) => row.qtyOffered === 3 && row.price === 90), "each may claim up to all 3, at 90");
+  const flags = Object.fromEntries(call.offers.map((row) => [row.bidId, row.aboveBid]));
+  assert.deepEqual(flags, { dana: false, chris: false, avery: false, jordan: true, casey: true }, "90 is above only the two lower maximums");
   assert.equal(listingPhase(listing, book, after, call), "closeout");
 });
 
-test("both claim: they pay 90, rank order, the unclaimed unit goes back to the seller", () => {
+test("buyers who already won can claim more, and claims fill in bid order", () => {
   const listing = lot();
   const bids = clientBids();
   const book = bookOf(listing, bids);
-  const call = closeOut({ listing, book, bids, claims: { jordan: { quantity: 1 }, casey: 1 }, now: after });
-  assert.equal(call.allAnswered, true);
-  assert.equal(call.open, false, "everyone answered, so it settles early");
-  assert.deepEqual(call.awards.map((row) => [row.bidId, row.quantity, row.price]), [["jordan", 1, 90], ["casey", 1, 90]]);
-  assert.equal(call.awardedUnits, 2);
-  assert.equal(call.leftover, 1);
-  assert.equal((7 + call.awardedUnits) * 90, 810);
+  const call = closeOut({ listing, book, bids, claims: { dana: 2, jordan: 2, casey: 2, chris: 0, avery: 0 }, now: after });
+  assert.equal(call.open, false, "everyone answered");
+  assert.deepEqual(call.awards.map((row) => [row.bidId, row.quantity, row.price]), [["dana", 2, 90], ["jordan", 1, 90]], "dana (a winner) is first in line; jordan gets the last unit");
+  const by = Object.fromEntries(call.statuses.map((row) => [row.bidId, row.status]));
+  assert.deepEqual(by, { dana: "claimed", chris: "declined", avery: "declined", jordan: "partly-claimed", casey: "outranked" });
+  assert.equal(call.statuses.find((row) => row.bidId === "jordan").qtyClaimed, 2);
+  assert.equal(call.statuses.find((row) => row.bidId === "jordan").qtyAwarded, 1, "the partial fill is reported");
+  assert.equal(call.leftover, 0);
+  assert.equal((7 + call.awardedUnits) * 90, 900);
   assert.equal(listingPhase(listing, book, after, call), "closed");
 });
 
-test("claims above the units left go in bid order, not click order", () => {
-  // A hand-built book: 8 of 10 sold at 90, so 2 units are left, but 4 units are offered.
+test("click order does not matter: a later claim from a higher-ranked bid still wins", () => {
   const listing = lot();
-  const bids = [
-    bid("a", "ua", 8, 100, 1),
-    bid("late-high", "u1", 2, 88, 50),
-    bid("early-low", "u2", 2, 85, 10),
-    bid("late-low", "u3", 2, 85, 20),
-  ];
-  const book = { units: 8, clockPrice: 90, soldOut: false, fills: [{ bidId: "a", userId: "ua", quantity: 8, maxPrice: 100, time: 1 }], pendingBidIds: [] };
-  // Claims arrive in the opposite order to rank.
-  const claims = { "late-low": 2, "early-low": 2, "late-high": 2 };
-  const call = closeOut({ listing, book, bids, claims, now: after, autoClaim: () => 0 });
-  const order = [...bids.slice(1)].sort(compareBids).map((row) => row.id);
-  assert.deepEqual(order, ["late-high", "early-low", "late-low"]);
-  assert.deepEqual(call.awards.map((row) => [row.bidId, row.quantity]), [["late-high", 2]]);
-  const byId = Object.fromEntries(call.statuses.map((row) => [row.bidId, row.status]));
-  assert.deepEqual(byId, { "late-high": "claimed", "early-low": "outranked", "late-low": "outranked" });
-  assert.equal(call.leftover, 0);
+  const bids = clientBids();
+  const book = bookOf(listing, bids);
+  const first = closeOut({ listing, book, bids, claims: { casey: { quantity: 3, at: 1 }, jordan: { quantity: 3, at: 9 }, dana: 0, chris: 0, avery: 0 }, now: after });
+  assert.deepEqual(first.awards.map((row) => [row.bidId, row.quantity]), [["jordan", 3]]);
+  assert.equal(first.statuses.find((row) => row.bidId === "casey").status, "outranked");
 });
 
-test("a buyer who claims less frees units for the next in rank", () => {
+test("a claim can be bigger than the buyer's original bid, up to the units left", () => {
   const listing = lot();
-  const bids = [bid("a", "ua", 8, 100, 1), bid("b", "ub", 3, 88, 2), bid("c", "uc", 2, 85, 3)];
-  const book = { units: 8, clockPrice: 90, soldOut: false, fills: [{ bidId: "a", userId: "ua", quantity: 8, maxPrice: 100, time: 1 }], pendingBidIds: [] };
-  const call = closeOut({ listing, book, bids, claims: { b: 1, c: 2 }, now: after });
-  assert.deepEqual(call.awards.map((row) => [row.bidId, row.quantity]), [["b", 1], ["c", 1]]);
-  const c = call.statuses.find((row) => row.bidId === "c");
-  assert.equal(c.status, "partly-claimed");
-  assert.equal(call.leftover, 0);
+  const bids = clientBids();
+  const book = bookOf(listing, bids);
+  const call = closeOut({ listing, book, bids, claims: { casey: 99, dana: 0, chris: 0, avery: 0, jordan: 0 }, now: after });
+  assert.deepEqual(call.awards.map((row) => [row.bidId, row.quantity]), [["casey", 3]], "casey bid for 1 and may claim all 3");
 });
 
 test("the seller's unit cap limits what is offered, and rank decides who gets it", () => {
   const listing = lot({ lastCall: { ...LAST_CALL_DEFAULTS, maxUnits: 1 } });
   const bids = clientBids();
   const book = bookOf(listing, bids);
-  const call = closeOut({ listing, book, bids, claims: { jordan: 1, casey: 1 }, now: after });
+  const call = closeOut({ listing, book, bids, claims: { jordan: 1, casey: 1, dana: 0, chris: 0, avery: 0 }, now: after });
   assert.equal(call.capacity, 1);
-  assert.deepEqual(call.awards.map((row) => row.bidId), ["jordan"], "higher original maximum wins");
+  assert.ok(call.offers.every((row) => row.qtyOffered === 1));
+  assert.deepEqual(call.awards.map((row) => row.bidId), ["jordan"]);
   assert.equal(call.statuses.find((row) => row.bidId === "casey").status, "outranked");
   assert.equal(call.leftover, 2);
 });
 
-test("a partly filled bid is offered only its unfilled part", () => {
-  const listing = lot({ quantity: 10 });
-  const bids = [bid("a", "ua", 6, 100, 1), bid("b", "ub", 4, 90, 2)];
-  // 6 at 100 plus 4 at 90 would fill 10 at the floor, so cut the lot to make b partial.
-  const small = lot({ quantity: 8, schedule: [{ qty: 0, price: 120 }, { qty: 8, price: 80 }] });
-  const sold = clearBook({ quantity: 8, schedule: small.schedule, bids: [bid("a", "ua", 6, 100, 1), bid("b", "ub", 4, 100, 2)] });
-  assert.equal(sold.soldOut, true, "sanity: this book sells out");
-  const half = { units: 7, clockPrice: 90, soldOut: false, fills: [{ bidId: "a", userId: "ua", quantity: 6, maxPrice: 100, time: 1 }, { bidId: "b", userId: "ub", quantity: 1, maxPrice: 90, time: 2 }], pendingBidIds: [] };
-  const call = closeOut({ listing, book: half, bids, now: after });
-  assert.deepEqual(call.offers.map((row) => [row.bidId, row.qtyOffered]), [["b", 3]]);
-  assert.equal(call.offers[0].aboveBid, false, "90 is not above b's maximum of 90");
+test("units run out: a buyer further back in the order can get a partial fill or none", () => {
+  const listing = lot();
+  const bids = [bid("a", "ua", 8, 100, 1), bid("b", "ub", 3, 88, 2), bid("c", "uc", 2, 85, 3)];
+  const book = { units: 8, clockPrice: 90, soldOut: false, fills: [{ bidId: "a", userId: "ua", quantity: 8, maxPrice: 100, time: 1 }], pendingBidIds: [] };
+  const call = closeOut({ listing, book, bids, claims: { a: 0, b: 1, c: 2 }, now: after });
+  assert.deepEqual(call.awards.map((row) => [row.bidId, row.quantity]), [["b", 1], ["c", 1]]);
+  assert.equal(call.statuses.find((row) => row.bidId === "c").status, "partly-claimed");
+  assert.equal(call.leftover, 0);
+});
+
+test("settlement shows claimed units on the bid while open, and last-call units once settled", () => {
+  const listing = lot();
+  const bids = clientBids();
+  const book = bookOf(listing, bids);
+  const open = closeOut({ listing, book, bids, claims: { jordan: 2 }, now: END + H });
+  const row = (call, id) => settlement({ closed: false, book, bids, lastCall: call }).find((r) => r.bidId === id);
+  assert.equal(row(open, "jordan").status, "claimed");
+  assert.equal(row(open, "jordan").quantity, 2);
+  assert.equal(row(open, "dana").status, "accepted", "a winner keeps their win while being offered more");
+  assert.equal(row(open, "casey").status, "offered");
+  const done = closeOut({ listing, book, bids, claims: { jordan: 2, dana: 0, chris: 0, avery: 0, casey: 0 }, now: after });
+  assert.equal(row(done, "jordan").status, "last-call");
+  assert.equal(row(done, "jordan").quantity, 2);
+  const dana = row(done, "dana");
+  assert.equal(dana.status, "accepted");
+  assert.equal(dana.quantity, 3);
 });
 
 test("no sales means no last call, and a sold-out lot has nothing to offer", () => {
@@ -132,23 +137,21 @@ test("no sales means no last call, and a sold-out lot has nothing to offer", () 
   const soldOut = closeOut({ listing, book: bookOf(listing, full), bids: full, now: after });
   assert.equal(soldOut.applies, false);
   assert.equal(soldOut.reason, "sold-out");
-  const noBidders = [bid("a", "ua", 7, 95, 1)];
-  const quiet = closeOut({ listing, book: bookOf(listing, noBidders), bids: noBidders, now: after });
-  assert.equal(quiet.applies, false, "everyone who bid already filled, so nobody is offered anything");
-  assert.equal(quiet.reason, "no-bidders");
 });
 
 test("everyone declines: nothing sold, nothing charged, all units go back", () => {
   const listing = lot();
   const bids = clientBids();
   const book = bookOf(listing, bids);
-  const call = closeOut({ listing, book, bids, claims: { jordan: 0, casey: { quantity: 0 } }, now: after });
+  const claims = Object.fromEntries(bids.map((row) => [row.id, 0]));
+  const call = closeOut({ listing, book, bids, claims, now: after });
   assert.equal(call.open, false);
   assert.deepEqual(call.awards, []);
   assert.equal(call.leftover, 3);
-  assert.deepEqual(call.statuses.map((row) => row.status), ["declined", "declined"]);
+  assert.ok(call.statuses.every((row) => row.status === "declined"));
   const rows = settlement({ closed: true, book, bids, lastCall: call });
   assert.equal(rows.find((row) => row.bidId === "jordan").status, "rejected");
+  assert.equal(rows.find((row) => row.bidId === "dana").status, "accepted");
 });
 
 test("unanswered offers expire when the window ends and are untouched before", () => {
@@ -158,11 +161,10 @@ test("unanswered offers expire when the window ends and are untouched before", (
   const during = closeOut({ listing, book, bids, claims: {}, now: END + H });
   assert.equal(during.open, true);
   assert.equal(during.windowEnd, END + 2 * H);
-  assert.deepEqual(during.statuses.map((row) => row.status), ["offered", "offered"]);
-  assert.equal(settlement({ closed: false, book, bids, lastCall: during }).find((row) => row.bidId === "jordan").status, "offered");
+  assert.ok(during.statuses.every((row) => row.status === "offered"));
   const over = closeOut({ listing, book, bids, claims: {}, now: END + 2 * H });
   assert.equal(over.open, false);
-  assert.deepEqual(over.statuses.map((row) => row.status), ["expired", "expired"]);
+  assert.ok(over.statuses.every((row) => row.status === "expired"));
   assert.equal(over.leftover, 3);
 });
 
@@ -198,29 +200,10 @@ test("nobody pays more than the final price, and it never drops below the floor"
     if (!call.applies) continue;
     assert.ok(call.price >= floor);
     assert.equal(call.price, book.clockPrice, "same price as every first-round buyer");
-    for (const award of call.awards) {
-      assert.equal(award.price, call.price);
-      const own = bids.find((row) => row.id === award.bidId);
-      assert.ok(award.quantity <= own.quantity, "never more than the buyer asked for");
-    }
-    assert.ok(call.awardedUnits <= listing.quantity - book.units);
+    for (const award of call.awards) assert.equal(award.price, call.price);
+    assert.ok(call.awardedUnits <= listing.quantity - book.units, "never more than the units left");
+    assert.equal(call.awardedUnits + call.leftover, listing.quantity - book.units);
   }
-});
-
-test("with the real clearing rules, fewer units are offered than are left (so rank only decides under a cap)", () => {
-  const rng = mulberry32(99);
-  let checked = 0;
-  for (let round = 0; round < 400; round += 1) {
-    const listing = lot();
-    const bids = Array.from({ length: 1 + Math.floor(rng() * 8) }, (_, i) => bid(`b${i}`, `u${i}`, 1 + Math.floor(rng() * 4), 80 + Math.floor(rng() * 41), i + 1));
-    const book = bookOf(listing, bids);
-    const call = closeOut({ listing, book, bids, now: after });
-    if (!call.applies) continue;
-    checked += 1;
-    const offered = call.offers.reduce((sum, row) => sum + row.qtyOffered, 0);
-    assert.ok(offered < listing.quantity - book.units, `offered ${offered} of ${listing.quantity - book.units} left`);
-  }
-  assert.ok(checked > 20);
 });
 
 test("last call does not change the first round: the book and its price are untouched", () => {
@@ -241,8 +224,8 @@ test("a last-call order uses the usual fee tier and order maths at the final pri
   assert.equal(feeRate(price), 0.05);
 });
 
-test("sample buyers claim when the price is within 10% above their bid", () => {
-  assert.equal(simulatedClaim({ bid: { maxPrice: 85 }, qtyOffered: 2, price: 90 }), 2);
-  assert.equal(simulatedClaim({ bid: { maxPrice: 80 }, qtyOffered: 2, price: 90 }), 0);
-  assert.equal(simulatedClaim({ bid: { maxPrice: 82 }, qtyOffered: 1, price: 90 }), 1);
+test("sample buyers claim only their unfilled part, and only when the price is within 10% above their bid", () => {
+  assert.equal(simulatedClaim({ bid: { maxPrice: 85 }, unfilled: 2, price: 90 }), 2);
+  assert.equal(simulatedClaim({ bid: { maxPrice: 80 }, unfilled: 2, price: 90 }), 0);
+  assert.equal(simulatedClaim({ bid: { maxPrice: 95 }, unfilled: 0, price: 90 }), 0, "a buyer who filled is not chased");
 });

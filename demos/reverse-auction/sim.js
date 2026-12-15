@@ -115,7 +115,7 @@ function oneRun(rng, listing, params, lastCall) {
       book: final,
       bids: used,
       now: 1,
-      autoClaim: ({ bid, qtyOffered, price: offered }) => simulatedClaim({ bid, qtyOffered, price: offered, tolerance: params.claimTolerance }),
+      autoClaim: ({ bid, unfilled, price: offered }) => simulatedClaim({ bid, unfilled, price: offered, tolerance: params.claimTolerance }),
     });
     recovered = result.awardedUnits;
     units += recovered;

@@ -141,7 +141,7 @@ const TOUR = [
   { title: "The price clock", body: "The big number is the price right now. It drops when more units are claimed. The boxes show the price at each quantity. Press Play the price clock to watch it move.", target: "clock", hash: "#/listing/lot-example" },
   { title: "Placing a bid", body: "You are now Jordan, a shop owner. Enter how many you want and the most you will pay per unit. If that is at least the price on the clock, you are in right away.", target: "bid", hash: "#/listing/lot-example", user: "u-jordan" },
   { title: "Pending bids", body: "A lower bid waits. On the glove lot, some bids are waiting. If enough waiting bids reach their price together, they all get in and the price drops. If time runs out first, they do not get the item, unless the lot has last call (next step).", target: "pending", hash: "#/listing/lot-gloves", user: "u-jordan" },
-  { title: "Last call", body: "When time runs out with units left, buyers who bid but did not fill are offered those units at the final price. Here, press Jump to close, then Claim. You tap to claim because the price can be above your bid. Units go in the order of the original bids.", target: "lastcall", hash: "#/listing/lot-lastcall", user: "u-jordan" },
+  { title: "Last call", body: "When time runs out with units left, everyone who bid on the lot is offered what is left at the final price. It is a new offer you choose to take: tap Claim and pick how many. Here, press Jump to close, then Claim. Claims fill in the order of the original bids.", target: "lastcall", hash: "#/listing/lot-lastcall", user: "u-jordan" },
   { title: "Sellers list a lot", body: "You are Morgan again. A seller sets how many, the high price, the lowest price, who may buy, and shipping. The unit cost stays private.", target: "sell", hash: "#/sell", user: "u-morgan" },
   { title: "The profit calculator", body: "Only the seller sees this. It estimates the final price, the profit per day, and what happens if 20% fewer units sell. The figures are a sample, not a forecast.", target: "calc", hash: "#/calculator/lot-example", user: "u-morgan" },
   { title: "The wish list", body: "Buyers write what they want and how many. Sellers see the same counts. When a matching lot appears, a buyer who asked for an alert gets one.", target: "wishlist", hash: "#/wishlist", user: "u-morgan" },
@@ -165,7 +165,7 @@ function lastCallOf(listing, now = nowMs(), book = bookOf(listing)) {
     bids: bidsFor(listing),
     claims: (listing.lastCall && listing.lastCall.claims) || {},
     now,
-    autoClaim: ({ bid, qtyOffered, price }) => (userById(bid.userId)?.simulated ? simulatedClaim({ bid, qtyOffered, price }) : undefined),
+    autoClaim: ({ bid, unfilled, price }) => (userById(bid.userId)?.simulated ? simulatedClaim({ bid, unfilled, price }) : undefined),
   });
 }
 function phaseOf(listing, now = nowMs()) {
@@ -432,7 +432,8 @@ function ordersFor(listing) {
       unitPrice: book.clockPrice, quantity: fill.quantity, bonusOff,
       shippingCost: method.cost, insuranceRate: listing.insuranceRate, insuranceMin: listing.insuranceMin, warrantyPerUnit: warranty,
     });
-    return { fill, bid, buyer, method, reward: bonusOff ? reward : null, bill, lastCallQty };
+    const asked = (call.statuses.find((row) => row.bidId === fill.bidId) || {}).qtyClaimed || 0;
+    return { fill, bid, buyer, method, reward: bonusOff ? reward : null, bill, lastCallQty, lastCallAsked: asked };
   };
   const rows = book.fills.map((fill) => {
     const extra = awarded.get(fill.bidId) || 0;
@@ -704,8 +705,9 @@ function howView() {
       </section>
       <section class="panel">
         <h2>Last call for unsold units</h2>
-        <p>Sometimes time runs out with units left. With last call on, every buyer who bid but did not fill gets one more chance. They are offered their unfilled units at the <strong>final price</strong>, the same price everyone already paid. The price never goes below the seller’s floor.</p>
-        <p>A buyer has to tap <strong>Claim</strong>, because the final price can be above what they bid. Nobody is charged without that tap, and passing costs nothing. If more units are claimed than are left, they go in the order of the original bids: highest maximum first, then earliest. A claim is a normal order with a <em>Last call</em> tag.</p>
+        <p>Sometimes time runs out with units left. With last call on, <strong>everyone who bid on the lot</strong> is offered what is left at the <strong>final price</strong>, the same price filled buyers already pay. That includes buyers who filled and want more, and buyers whose maximum was below that price. The price never goes below the seller’s floor.</p>
+        <p>It is a <strong>new, optional offer at a price you choose to take</strong>, separate from your bid. In the auction itself you still never pay more than the most you offered. Tap <strong>Claim</strong> and pick how many, from 1 up to the units left. Nothing is charged without that tap, and passing costs nothing.</p>
+        <p>When last call ends, or once everyone has answered, claims are filled in the order of the original bids: highest maximum first, then earliest. If the units run out before your turn you may get fewer than you asked for, or none, and the page says so. Whatever is not claimed goes back to the seller. A claim is a normal order with a <em>Last call</em> tag.</p>
         <p>New lots have last call on for 2 hours. <a href="#/listing/lot-lastcall">Try it on the headphone lot</a>: press Jump to close, switch to Jordan Blake, and claim.</p>
       </section>
       <section class="panel"><h2>What a seller sets</h2><p>How many units, how they are packed, the high price, the lowest price they will take, and the steps in between. Also when it starts, how long it runs, who may buy, where it ships, the shipping choices, the warranty, and an optional thank-you for the first bidder if the lot sells out at the lowest price. The seller’s own cost is private. There is no fee to list.</p></section>
@@ -800,7 +802,7 @@ function card(listing, first) {
     <div class="card-body">
       <div class="card-top"><p class="kicker">${esc(AUDIENCE_SHORT[listing.audienceId] || "")}</p><span class="pill ${phase}">${phase === "closeout" ? "last call" : phase}</span></div>
       <h2>${esc(listing.title)}</h2>
-      ${phase === "closeout" ? `<p class="seller-line"><strong>Last call:</strong> bidders who didn't fill can claim at ${money(book.clockPrice)}</p>` : ""}
+      ${phase === "closeout" ? `<p class="seller-line"><strong>Last call:</strong> anyone who bid can claim what is left at ${money(book.clockPrice)}</p>` : ""}
       <p class="model">${esc(listing.brand)} · ${esc(listing.model)}</p>
       <p class="price">${money(shown)}</p>
       <p class="seller-line">${esc(seller.company)} · ${esc(SELLER_LABEL[seller.sellerType])}${rating ? ` · <span class="stars" aria-label="${rating.toFixed(1)} stars">${stars(rating)}</span>` : ""}</p>
@@ -973,11 +975,11 @@ function lastCallText(listing) {
   if (!lc || !lc.enabled) return "Off. Units left at the close are not offered again.";
   const win = LAST_CALL_WINDOWS.find((row) => row.ms === lc.windowMs);
   const cap = Number(lc.maxUnits) >= 1 ? ` Up to ${lc.maxUnits} units.` : "";
-  return `On. If units are left, bidders who did not fill can claim them at the final price for ${win ? win.label : "a set time"}.${cap}`;
+  return `On. If units are left, everyone who bid can claim them at the final price for ${win ? win.label : "a set time"}.${cap}`;
 }
 
 function lastCallNote() {
-  return `<p class="callout" data-tour="lastcall"><strong>Last call is on.</strong> If time runs out with units left, buyers who bid but did not fill are offered them at the final price. They tap to claim. Nobody pays more than that final price.</p>`;
+  return `<p class="callout" data-tour="lastcall"><strong>Last call is on.</strong> If time runs out with units left, everyone who bid on this lot is offered what is left at the final price. It is a new, optional offer: they tap Claim and pick how many. Your bid itself never pays more than your maximum.</p>`;
 }
 
 function lastCallBox(listing, book) {
@@ -985,40 +987,50 @@ function lastCallBox(listing, book) {
   const call = lastCallOf(listing, nowMs(), book);
   const ends = `<time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time>`;
   const head = `<h2 class="section-title">Last call</h2>
-    <p class="field-hint">Time ran out with ${countUnits(listing.quantity - book.units)} unsold. Buyers who bid but did not fill can claim units at the final price, ${money(call.price)}, the same price everyone else pays. ${ends}.</p>`;
+    <p class="field-hint">Time ran out with ${countUnits(call.capacity)} left. Everyone who bid on this lot can claim them at the final price, ${money(call.price)}, the same price filled buyers already pay. ${ends}.</p>`;
   const shortcut = `<p><button type="button" class="btn" data-action="lc-end" data-id="${esc(listing.id)}">Demo shortcut: end last call now</button></p>`;
   if (isOwnListing(listing)) {
     const answered = call.statuses.filter((row) => row.status !== "offered").length;
-    return `${head}<p>${call.offers.length === 1 ? "1 buyer was" : `${call.offers.length} buyers were`} offered units. ${answered} answered. ${countUnits(call.awardedUnits)} claimed so far at ${money(call.price)}.</p>
+    return `${head}<p>${call.offers.length === 1 ? "1 bidder was" : `${call.offers.length} bidders were`} offered the leftover units. ${answered} answered. ${countUnits(call.awardedUnits)} claimed so far at ${money(call.price)}.</p>
       <p class="private">Anything not claimed when last call ends goes back to your stock. The price never drops below your floor of ${money(listing.floorPrice)}.</p>${shortcut}`;
   }
   const offer = call.offers.find((row) => row.userId === user.id);
-  if (!offer) return `${head}<p>Only buyers who bid on this lot and did not fill are offered units. That is not you, so there is nothing to do here.</p>${shortcut}`;
+  if (!offer) return `${head}<p>Only buyers who bid on this lot are offered the leftover units. You did not bid, so there is nothing to do here.</p>${shortcut}`;
   const mine = call.statuses.find((row) => row.bidId === offer.bidId);
   const bid = state.bids.find((row) => row.id === offer.bidId);
   const method = listing.shipping.find((row) => row.id === bid.shippingMethodId) || listing.shipping[0];
-  const quote = orderMoney({ unitPrice: call.price, quantity: offer.qtyOffered, shippingCost: method.cost, insuranceRate: listing.insuranceRate, insuranceMin: listing.insuranceMin });
-  const chosen = mine && mine.qtyClaimed > 0 ? mine.qtyClaimed : offer.qtyOffered;
+  const money1 = (n) => orderMoney({ unitPrice: call.price, quantity: n, shippingCost: method.cost, insuranceRate: listing.insuranceRate, insuranceMin: listing.insuranceMin });
+  const chosen = mine && mine.qtyClaimed > 0 ? mine.qtyClaimed : Math.min(offer.qtyOffered, Math.max(1, offer.wanted - offer.filled));
   const options = Array.from({ length: offer.qtyOffered }, (_, i) => i + 1).map((n) => `<option value="${n}"${n === chosen ? " selected" : ""}>${n}</option>`).join("");
   const picker = offer.qtyOffered > 1
-    ? `<div class="field"><label for="lc-qty">How many do you want?</label><select id="lc-qty">${options}</select></div>`
+    ? `<div class="field"><label for="lc-qty">How many do you want? (1 to ${offer.qtyOffered})</label><select id="lc-qty">${options}</select></div>`
     : `<input type="hidden" id="lc-qty" value="1" />`;
-  const state2 = !mine || mine.status === "offered" ? "" : mine.status === "declined" ? `<p class="ok">You passed. Nothing is charged.</p>` : `<p class="ok">You claimed ${countUnits(mine.qtyClaimed)}. It is settled when last call ends, or once everyone offered has answered. You can change your answer until then.</p>`;
-  const above = offer.aboveBid
-    ? `<p class="callout"><strong>This is ${money(offer.price - offer.maxPrice)} above your bid.</strong> You bid up to ${money(offer.maxPrice)} and the final price is ${money(offer.price)}. You only pay it if you tap Claim.</p>`
-    : `<p class="callout">The final price, ${money(offer.price)}, is within your bid of ${money(offer.maxPrice)}.</p>`;
+  let state2 = "";
+  if (mine && mine.status === "declined") state2 = `<p class="ok">You passed. Nothing is charged.</p>`;
+  else if (mine && mine.qtyClaimed > 0) {
+    const short = mine.qtyAwarded < mine.qtyClaimed
+      ? ` As it stands you would get ${mine.qtyAwarded === 0 ? "none" : mine.qtyAwarded}, because buyers ahead of you in the bid order are claiming first.`
+      : "";
+    state2 = `<p class="ok">You asked for ${countUnits(mine.qtyClaimed)}.${short} It is settled when last call ends, or once everyone offered has answered. You can change your answer until then.</p>`;
+  }
+  const where = offer.filled
+    ? `You already won ${countUnits(offer.filled)} of the ${countUnits(offer.wanted)} you bid for at ${money(call.price)}.`
+    : `Your bid was ${countUnits(offer.wanted)} at up to ${money(offer.maxPrice)}, so you did not fill.`;
+  const price = offer.aboveBid
+    ? `The final price ${money(offer.price)} is ${money(offer.price - offer.maxPrice)} above your maximum of ${money(offer.maxPrice)}.`
+    : `The final price ${money(offer.price)} is within your maximum of ${money(offer.maxPrice)}.`;
   return `${head}
     <div class="lastcall-card" data-tour="lastcall-claim">
-      <p><strong>You bid for ${countUnits(bid.quantity)} and did not fill. ${countUnits(offer.qtyOffered)} ${offer.qtyOffered === 1 ? "is" : "are"} on offer to you at ${money(offer.price)} each.</strong></p>
-      ${above}
-      <p class="seller-line">For ${offer.qtyOffered}: goods ${money(quote.gross)} · shipping ${money(quote.shipping)} · insurance ${money(quote.insurance)} · total ${money(quote.total)}</p>
+      <p><strong>${where} ${countUnits(offer.qtyOffered)} ${offer.qtyOffered === 1 ? "is" : "are"} left.</strong></p>
+      <p class="callout"><strong>This is a new offer at a new price, and it is your choice.</strong> ${price} Your bid itself is unchanged and never pays more than your maximum. You pay the last-call price only for units you tap Claim on.</p>
+      <p class="seller-line">1 unit: ${money(money1(1).total)} with shipping and insurance${offer.qtyOffered > 1 ? ` · all ${offer.qtyOffered}: ${money(money1(offer.qtyOffered).total)}` : ""}</p>
       ${state2}
       ${picker}
       <div class="btn-row">
         <button type="button" class="btn primary" data-action="lc-claim" data-id="${esc(listing.id)}">${mine && mine.qtyClaimed > 0 ? "Update my claim" : `Claim at ${money(offer.price)} each`}</button>
         <button type="button" class="btn" data-action="lc-pass" data-id="${esc(listing.id)}">No thanks</button>
       </div>
-      <p class="seller-line">If more units are claimed than are left, they go in the order of the original bids: highest maximum first, then earliest.</p>
+      <p class="seller-line">Claims are filled in the order of the original bids: highest maximum first, then earliest. If the units run out before your turn you may get fewer than you asked for, or none, and the page will say so.</p>
     </div>${shortcut}`;
 }
 
@@ -1029,7 +1041,11 @@ function bidBox(listing, phase, book) {
   if (phase === "closed") {
     const call = lastCallOf(listing, nowMs(), book);
     const more = call.awardedUnits ? ` ${countUnits(call.awardedUnits)} more were claimed at last call, at the same price.` : "";
-    return `<h2 class="section-title">This lot has closed</h2><p class="field-hint">No more bids. Filled buyers all pay the final price.</p><p>${book.units ? `${countUnits(book.units)} sold at ${money(book.clockPrice)}.` : "No bids were filled."}${more} ${book.soldOut ? "It sold out." : "Time ran out."}</p><p><a href="#/orders">See the orders</a></p>`;
+    const mineRow = call.applies ? call.statuses.find((row) => row.userId === me().id) : null;
+    const mineLine = mineRow && mineRow.qtyClaimed > 0
+      ? `<p class="ok">Last call: you asked for ${countUnits(mineRow.qtyClaimed)} and got ${mineRow.qtyAwarded === 0 ? "none" : countUnits(mineRow.qtyAwarded)}${mineRow.qtyAwarded < mineRow.qtyClaimed ? ", because the units ran out before your turn in the bid order" : ""}.</p>`
+      : "";
+    return `<h2 class="section-title">This lot has closed</h2><p class="field-hint">No more bids. Filled buyers all pay the final price.</p><p>${book.units ? `${countUnits(book.units)} sold at ${money(book.clockPrice)}.` : "No bids were filled."}${more} ${book.soldOut ? "It sold out." : "Time ran out."}</p>${mineLine}<p><a href="#/orders">See the orders</a></p>`;
   }
   if (user.role !== "buyer") {
     const who = suggestEntrant(listing);
@@ -1104,7 +1120,7 @@ function orderCard(listing, order) {
   const seller = isOwnListing(listing);
   return `<article class="panel" style="margin-top:10px">
     <div class="spread"><strong>${esc(order.buyer.company)}</strong><span>${money(order.bill.total)}</span></div>
-    ${order.lastCallQty ? `<p><span class="tag">Last call</span> ${order.lastCallQty === order.fill.quantity ? "All of these units were" : `${order.lastCallQty} of these units were`} claimed at last call, at the final price.</p>` : ""}
+    ${order.lastCallQty ? `<p><span class="tag">Last call</span> ${order.lastCallQty === order.fill.quantity ? "All of these units were" : `${order.lastCallQty} of these units were`} claimed at last call, at the final price.${order.lastCallAsked > order.lastCallQty ? ` Asked for ${order.lastCallAsked}, got ${order.lastCallQty}: the units ran out before their turn in the bid order.` : ""}</p>` : ""}
     <p>${order.fill.quantity} × ${money(order.bill.gross / order.fill.quantity)} = ${money(order.bill.gross)}${order.reward ? ` · bonus −${money(order.reward.amountOff)}` : ""}</p>
     <p>Shipping ${esc(order.method.name)} ${money(order.bill.shipping)} · insurance ${money(order.bill.insurance)}${order.bill.warranty ? ` · warranty ${money(order.bill.warranty)}` : ""}</p>
     <p class="seller-line">${esc(order.buyer.address1)}, ${esc(order.buyer.city)} ${esc(order.buyer.region)} ${esc(order.buyer.postal)}</p>
@@ -1865,7 +1881,7 @@ function onClick(event) {
     stopPlay();
     persist();
     const callNow = lastCallOf(listing);
-    toast(callNow.open ? "Jumped to the close. Last call is open for bidders who did not fill." : "Jumped to the close. Pending bids that never reached their price are rejected.");
+    toast(callNow.open ? "Jumped to the close. Last call is open: anyone who bid can claim what is left." : "Jumped to the close. Pending bids that never reached their price are rejected.");
     render({ keepScroll: true });
     return;
   }
