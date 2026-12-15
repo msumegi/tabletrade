@@ -2,7 +2,9 @@
  * Product CSV: parse, check every row, and write back out. Runs in the browser,
  * nothing is sent anywhere. Pure, so it is tested in Node.
  */
-export const PRODUCT_COLUMNS = ["sku", "title", "brand", "manufacturer", "model", "packaging", "qty_on_hand", "unit_cost", "reference_price", "image_file_or_url", "category"];
+import { detailsFromCsv, detailsToCsv, hasDetails } from "./productinfo.js";
+
+export const PRODUCT_COLUMNS = ["sku", "title", "brand", "manufacturer", "model", "packaging", "qty_on_hand", "unit_cost", "reference_price", "image_file_or_url", "category", "description", "about_bullets", "specs", "in_the_box", "manufacturer_url"];
 const REQUIRED = ["sku", "title"];
 /** More than this many data rows is too big for this browser-only demo. */
 export const MAX_ROWS = 2000;
@@ -90,13 +92,15 @@ export function productRowsFromCsv(text, { existingSkus = [], knownImages = [] }
       if (knownImages.includes(key)) photos = [`img:${key}`];
       else warnings.push(`Picture "${image}" is not loaded here. Add the photo on the product afterwards.`);
     }
+    const info = detailsFromCsv({ about_bullets: get("about_bullets"), specs: get("specs"), in_the_box: get("in_the_box"), manufacturer_url: get("manufacturer_url") });
+    warnings.push(...info.warnings);
     rows.push({
       line: index + 2,
       errors,
       warnings,
       product: {
         sku, title, brand: get("brand"), manufacturer: get("manufacturer"), model: get("model"), packaging: get("packaging"),
-        category: get("category"), onHand: onHand ?? 0, unitCost: unitCost ?? 0, referencePrice: referencePrice ?? 0, photos,
+        category: get("category"), description: get("description"), ...(hasDetails(info.details) ? { details: info.details } : {}), onHand: onHand ?? 0, unitCost: unitCost ?? 0, referencePrice: referencePrice ?? 0, photos,
       },
     });
   });
@@ -112,11 +116,11 @@ export function productsToCsv(products) {
   const lines = [PRODUCT_COLUMNS.join(",")];
   for (const p of products) {
     const image = (p.photos || []).find((ref) => String(ref).startsWith("img:"));
-    lines.push([p.sku, p.title, p.brand, p.manufacturer, p.model, p.packaging, p.onHand, p.unitCost, p.referencePrice, image ? String(image).slice(4) : "", p.category].map(cell).join(","));
+    lines.push([p.sku, p.title, p.brand, p.manufacturer, p.model, p.packaging, p.onHand, p.unitCost, p.referencePrice, image ? String(image).slice(4) : "", p.category, p.description, ...Object.values(detailsToCsv(p.details))].map(cell).join(","));
   }
   return lines.join("\n") + "\n";
 }
 
 export function templateCsv() {
-  return PRODUCT_COLUMNS.join(",") + "\nDEMO-001,Sample product title,Brand,Maker,Model 1,Case of 12,48,6.50,9.99,,Kitchen\n";
+  return PRODUCT_COLUMNS.join(",") + "\nDEMO-001,Sample product title,Brand,Maker,Model 1,Case of 12,48,6.50,9.99,,Kitchen,A sentence about the product.,First bullet|Second bullet,Weight=250 g|Colour=Blue,Product|Cable,https://www.example.com/product\n";
 }

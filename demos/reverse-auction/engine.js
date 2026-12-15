@@ -452,9 +452,9 @@ export function settlement({ closed, book, bids, lastCall }) {
         return { bidId: bid.id, status: "claimed", quantity: call.qtyClaimed };
       }
       if (call.qtyAwarded > 0) return { bidId: bid.id, status: "last-call", quantity: call.qtyAwarded, lastCallQuantity: call.qtyAwarded };
-      return { bidId: bid.id, status: "rejected", quantity: 0 };
+      return { bidId: bid.id, status: "not-filled", quantity: 0 };
     }
-    return { bidId: bid.id, status: closed ? "rejected" : "pending", quantity: 0 };
+    return { bidId: bid.id, status: closed ? "not-filled" : "pending", quantity: 0 };
   });
 }
 

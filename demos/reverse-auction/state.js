@@ -10,6 +10,20 @@ import { createSeed } from "./seed.js";
 
 export const STATE_VERSION = 3;
 
+/**
+ * The wireless-earbuds lot replays the client's example: 10 units, price steps at 5 and 10 units, no bids to start.
+ * A save made before this update gets the lot brought up to date. Bids from real visitors stay; sample bids go.
+ */
+export function ensureReplayLot(next, now = Date.now()) {
+  const lot = next.listings.find((listing) => listing.id === "lot-earbuds");
+  if (!lot || lot.replay) return next;
+  const fresh = createSeed(now).listings.find((listing) => listing.id === "lot-earbuds");
+  if (!fresh) return next;
+  Object.assign(lot, { quantity: fresh.quantity, floorPrice: fresh.floorPrice, schedule: fresh.schedule, stepMode: fresh.stepMode, replay: true, showPending: true });
+  if (Array.isArray(next.bids)) next.bids = next.bids.filter((bid) => bid.listingId !== "lot-earbuds" || !bid.simulated);
+  return next;
+}
+
 export function skuFor(n) {
   return `RAM-${String(Math.max(0, Math.floor(Number(n) || 0))).padStart(6, "0")}`;
 }
@@ -52,7 +66,7 @@ export function migrateState(saved) {
   const offset = Number(saved.lab && saved.lab.clockOffset) || 0;
   if (saved.version === STATE_VERSION) {
     if (!Array.isArray(saved.products)) saved.products = [];
-    return ensureLastCallLot(saved, Date.now() + offset);
+    return ensureReplayLot(ensureLastCallLot(saved, Date.now() + offset));
   }
   if (saved.version !== 1 && saved.version !== 2) throw new Error(`Unknown saved-state version ${saved.version}`);
   const next = JSON.parse(JSON.stringify(saved));
@@ -78,5 +92,5 @@ function finishV3(next) {
   next.lab = { clockOffset: 0, seed: 1, tick: 0, demand: 1, buyerSerial: 0, storeSerial: 0, worldSerial: 0, ...(next.lab || {}) };
   if (!next.autopilot) next.autopilot = newAutopilot();
   next.version = STATE_VERSION;
-  return ensureLastCallLot(next, Date.now() + (Number(next.lab.clockOffset) || 0));
+  return ensureReplayLot(ensureLastCallLot(next, Date.now() + (Number(next.lab.clockOffset) || 0)));
 }

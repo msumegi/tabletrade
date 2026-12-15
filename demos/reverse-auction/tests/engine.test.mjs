@@ -110,7 +110,7 @@ test("pending bids that cannot reach their price stay pending", () => {
   const rows = settlement({ closed: false, book: result, bids: unitBids(4, 70) });
   assert.ok(rows.every((row) => row.status === "pending"));
   const rejected = settlement({ closed: true, book: result, bids: unitBids(4, 70) });
-  assert.ok(rejected.every((row) => row.status === "rejected"));
+  assert.ok(rejected.every((row) => row.status === "not-filled"));
 });
 
 test("rank is price, then time; only the units that fit are filled", () => {
