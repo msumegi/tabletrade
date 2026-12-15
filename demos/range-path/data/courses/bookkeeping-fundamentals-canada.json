@@ -859,7 +859,7 @@
       },
       {
        "id": "D",
-       "text": "Assets = Liabilities + Equity"
+       "text": "Assets = Liabilities + Owner's equity"
       }
      ],
      "answerHash": "bda5ade4a992401f707d993b",
@@ -875,7 +875,7 @@
       },
       {
        "id": "B",
-       "text": "A revenue account"
+       "text": "A revenue account of the shop"
       },
       {
        "id": "C",
@@ -3317,7 +3317,7 @@
       },
       {
        "id": "D",
-       "text": "A list of bank statement lines, used in place of the ledger's account balances for that same period"
+       "text": "A list of bank statement lines, used in place of the ledger balances"
       }
      ],
      "answerHash": "86e96ffcdc2e7ce6b3d450de",
@@ -3353,7 +3353,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$100, which is half the misplaced amount"
+       "text": "CA$100, which is just half the misplaced amount"
       },
       {
        "id": "B",
@@ -3365,7 +3365,7 @@
       },
       {
        "id": "D",
-       "text": "CA$200, which is the misplaced amount once"
+       "text": "CA$200, which is just the misplaced amount once"
       }
      ],
      "answerHash": "014389dcc5a65163aadb5f32",
@@ -3776,7 +3776,7 @@
         },
         {
          "id": "D",
-         "text": "On the right side"
+         "text": "The right side"
         }
        ],
        "answerHash": "e939f25ebaa912aebd5f494d",
@@ -3839,7 +3839,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "Delete the opening balances so the two columns can be forced to match"
+         "text": "Delete the opening balances"
         },
         {
          "id": "B",
@@ -4910,11 +4910,11 @@
       },
       {
        "id": "B",
-       "text": "GST collected on sales, listed as service revenue for the period"
+       "text": "GST collected on sales, listed as service income for the period"
       },
       {
        "id": "C",
-       "text": "Assets, liabilities and equity on one reporting date of the shop"
+       "text": "Assets, liabilities and equity on one reporting date of the shop, as a snapshot"
       },
       {
        "id": "D",
@@ -4938,7 +4938,7 @@
       },
       {
        "id": "C",
-       "text": "On the balance sheet, as a current liability owed to suppliers"
+       "text": "On the balance sheet, as a current liability owed on the owner's account"
       },
       {
        "id": "D",
@@ -5362,7 +5362,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "CA$30,000 of total assets on the balance sheet, with no look at taxable supplies"
+         "text": "CA$30,000 of total assets on the balance sheet"
         },
         {
          "id": "B",
@@ -6506,7 +6506,7 @@
       },
       {
        "id": "D",
-       "text": "Service revenue for the fee, and leave GST out of the entry until the customer pays"
+       "text": "Service revenue for the fee, and leave GST out of the entry on the taxable sale until the customer pays"
       }
      ],
      "answerHash": "816aab450a595cf2e2fba622",
@@ -6590,7 +6590,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "From 1 January 2026 to the invoice date, ignoring the stated aging date"
+       "text": "From 1 January 2026 to the invoice date, ignoring the stated aging date of 30 November 2026"
       },
       {
        "id": "B",
@@ -6837,7 +6837,7 @@
         },
         {
          "id": "D",
-         "text": "Bank, equipment and accounts payable"
+         "text": "Bank and accounts payable"
         }
        ],
        "answerHash": "467f544f99615cd35c53d186",
@@ -6991,7 +6991,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "CA$30,000 of total assets on the balance sheet, with no look at taxable supplies"
+         "text": "CA$30,000 of total assets on the balance sheet"
         },
         {
          "id": "B",
@@ -7066,7 +7066,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "Accumulated depreciation and GST payable"
+         "text": "Equipment and GST payable"
         },
         {
          "id": "B",
@@ -7653,7 +7653,7 @@
       },
       {
        "id": "D",
-       "text": "CA$30.00, matching the worker's EI with no extra employer amount"
+       "text": "CA$30.00, matching the worker's EI in the usual case, with no extra employer amount"
       }
      ],
      "answerHash": "80f7dd224458433088293962",
@@ -7737,7 +7737,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Once a year, in place of a T4, whether or not insurable earnings have stopped"
+       "text": "Once a year, issued in place of a T4, whether or not insurable employment has stopped"
       },
       {
        "id": "B",
