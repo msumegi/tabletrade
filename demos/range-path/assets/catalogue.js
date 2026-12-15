@@ -10818,6 +10818,865 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "alberta-renting-tenant-rights",
+      "title": "Alberta Renting and Tenant Rights",
+      "shortTitle": "Alberta renting",
+      "navLabel": "Alberta renting",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "This course gives general legal information about Alberta law, not legal advice. For your situation, contact CPLEA, a legal clinic or a lawyer. It is not a college diploma, degree, licence or legal credential. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This course gives general legal information about Alberta law, not legal advice. For your situation, contact CPLEA, a legal clinic or a lawyer. Not a legal credential.",
+      "plan": {
+        "id": "alberta-renting-tenant-rights",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.9,
+        "hoursLabel": "About 16.9 hours in total: 14 lessons of about 63 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "The Residential Tenancies Act and who it covers",
+            "sections": [
+              {
+                "id": "about",
+                "title": "What this course is, and what it is not",
+                "optional": false
+              },
+              {
+                "id": "act",
+                "title": "The Residential Tenancies Act",
+                "optional": false
+              },
+              {
+                "id": "who",
+                "title": "Who the Act covers",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Landlord, tenant and agent",
+                "optional": false
+              },
+              {
+                "id": "official",
+                "title": "Where the official words are",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "More words to know",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "How to use the official pages",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Is it covered?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A long motel stay",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Rental agreements: written, spoken and implied",
+            "sections": [
+              {
+                "id": "kinds",
+                "title": "Three kinds of agreement",
+                "optional": false
+              },
+              {
+                "id": "written",
+                "title": "What a written agreement should have",
+                "optional": false
+              },
+              {
+                "id": "rights",
+                "title": "A lease cannot take away your rights",
+                "optional": false
+              },
+              {
+                "id": "landlord",
+                "title": "The notice of landlord",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about agreements",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits when you sign",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A deal on the phone",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A clause that clashes",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Fixed term and periodic tenancies",
+            "sections": [
+              {
+                "id": "two",
+                "title": "Two main kinds",
+                "optional": false
+              },
+              {
+                "id": "hybrid",
+                "title": "Fixed first, then periodic",
+                "optional": false
+              },
+              {
+                "id": "tenancy",
+                "title": "Tenancy weeks and months",
+                "optional": false
+              },
+              {
+                "id": "hint",
+                "title": "Plan before the end of a fixed term",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about the length of a tenancy",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Reading your own tenancy",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A year-long lease",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Staying on",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Security deposits: how much, and where it is held",
+            "sections": [
+              {
+                "id": "what",
+                "title": "What a security deposit is",
+                "optional": false
+              },
+              {
+                "id": "limit",
+                "title": "The limit: one month's rent",
+                "optional": false
+              },
+              {
+                "id": "where",
+                "title": "Where the money goes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about deposits",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits with deposits",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Is it too much?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A fee on top",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Deposit interest, deductions and getting it back",
+            "sections": [
+              {
+                "id": "interest",
+                "title": "Interest on a deposit",
+                "optional": false
+              },
+              {
+                "id": "deduct",
+                "title": "What may come off the deposit",
+                "optional": false
+              },
+              {
+                "id": "return",
+                "title": "Getting the deposit back",
+                "optional": false
+              },
+              {
+                "id": "problem",
+                "title": "If it does not come back",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about getting a deposit back",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits when you move out",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Interest, one year at a time",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Worn or damaged?",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Move-in and move-out inspection reports",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Why the reports matter",
+                "optional": false
+              },
+              {
+                "id": "when",
+                "title": "When and how",
+                "optional": false
+              },
+              {
+                "id": "statements",
+                "title": "What the report must say",
+                "optional": false
+              },
+              {
+                "id": "tenant",
+                "title": "What a tenant can do",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about reports",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "How to do a good inspection",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Before the move-in day",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A tenant who cannot come",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Rent and rent increases",
+            "sections": [
+              {
+                "id": "rent",
+                "title": "Paying rent",
+                "optional": false
+              },
+              {
+                "id": "limit",
+                "title": "How much, and how often",
+                "optional": false
+              },
+              {
+                "id": "notice",
+                "title": "The written notice",
+                "optional": false
+              },
+              {
+                "id": "help",
+                "title": "Rent help",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about rent",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits about rent",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Counting the wait",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A bad notice",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Repairs and minimum housing standards",
+            "sections": [
+              {
+                "id": "duty",
+                "title": "The landlord's duty",
+                "optional": false
+              },
+              {
+                "id": "rent",
+                "title": "Pay rent while you wait for a repair",
+                "optional": false
+              },
+              {
+                "id": "steps",
+                "title": "What tenants can do about a repair",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about repairs",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "What to do when something is broken",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Who looks after it?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A small job",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Landlord entry, privacy and locks",
+            "sections": [
+              {
+                "id": "home",
+                "title": "Your home is private",
+                "optional": false
+              },
+              {
+                "id": "ways",
+                "title": "Four ways a landlord may enter",
+                "optional": false
+              },
+              {
+                "id": "notice",
+                "title": "What the notice must say",
+                "optional": false
+              },
+              {
+                "id": "locks",
+                "title": "Locks and keys",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about entry and privacy",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits about privacy",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A visit to fix the sink",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Smoke",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Roommates, subletting and building rules",
+            "sections": [
+              {
+                "id": "who",
+                "title": "Who may live there",
+                "optional": false
+              },
+              {
+                "id": "sublet",
+                "title": "Subletting and assigning",
+                "optional": false
+              },
+              {
+                "id": "building",
+                "title": "Condos and building rules",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about shared homes",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits in shared homes",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A friend moves in",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Who is still there?",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Ending a tenancy with notice",
+            "sections": [
+              {
+                "id": "fixed",
+                "title": "A fixed term ends on its date",
+                "optional": false
+              },
+              {
+                "id": "periodic",
+                "title": "Ending a periodic tenancy",
+                "optional": false
+              },
+              {
+                "id": "late",
+                "title": "Late notice",
+                "optional": false
+              },
+              {
+                "id": "serve",
+                "title": "How to give notice",
+                "optional": false
+              },
+              {
+                "id": "safer",
+                "title": "Leaving because of domestic violence",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about ending a tenancy",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits when you end a tenancy",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. On time",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A landlord's reason",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Evictions and notices to leave",
+            "sections": [
+              {
+                "id": "rent",
+                "title": "The most common reason",
+                "optional": false
+              },
+              {
+                "id": "kinds",
+                "title": "Three kinds of notice",
+                "optional": false
+              },
+              {
+                "id": "must",
+                "title": "What every notice must have",
+                "optional": false
+              },
+              {
+                "id": "path",
+                "title": "What happens next",
+                "optional": false
+              },
+              {
+                "id": "goods",
+                "title": "Belongings left behind",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about evictions",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Reading a notice to leave",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Which notice?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A threat",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Solving a problem: letters, complaints and the RTDRS",
+            "sections": [
+              {
+                "id": "first",
+                "title": "Try to solve it first",
+                "optional": false
+              },
+              {
+                "id": "complaint",
+                "title": "Service Alberta",
+                "optional": false
+              },
+              {
+                "id": "rtdrs",
+                "title": "The RTDRS",
+                "optional": false
+              },
+              {
+                "id": "how",
+                "title": "How it works",
+                "optional": false
+              },
+              {
+                "id": "advice",
+                "title": "Not advice",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about solving problems",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "A calm path to solve a problem",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Which fee?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. What the RTDRS cannot do",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Getting help, and a tenancy from start to end",
+            "sections": [
+              {
+                "id": "help",
+                "title": "Where to get help",
+                "optional": false
+              },
+              {
+                "id": "clinics",
+                "title": "Free legal help and lawyers",
+                "optional": false
+              },
+              {
+                "id": "timeline",
+                "title": "A tenancy from start to end",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "next",
+                "title": "Where to go next",
+                "optional": false
+              },
+              {
+                "id": "terms",
+                "title": "Words to know about getting help",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "A tenancy from start to end",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Start of a tenancy",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. End of a tenancy",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "powerpoint-basics-canada",
       "title": "Microsoft PowerPoint Basics (Canada)",
       "shortTitle": "PowerPoint basics",

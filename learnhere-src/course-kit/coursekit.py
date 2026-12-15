@@ -214,6 +214,7 @@ TOPIC_KEY = {
     "learners-licence-reading-prep": "benchmark",
     "google-workspace-canada": "benchmark",
     "health-care-words-canada": "benchmark",
+    "alberta-renting-tenant-rights": "benchmark",
 }
 # Bookkeeping and Everyday Math drop the per-lesson comparison field entirely.
 NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}
