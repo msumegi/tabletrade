@@ -11570,6 +11570,7 @@ window.LEARNHERE = {
       "extra": false,
       "shortGuide": false,
       "certificateNote": "It is not a college diploma, degree, licence, or financial, legal or credit counselling advice. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "Not financial, legal or credit counselling advice; not a credit counselling certificate.",
       "plan": {
         "id": "money-basics-canada",
         "requireAllLessons": true,
