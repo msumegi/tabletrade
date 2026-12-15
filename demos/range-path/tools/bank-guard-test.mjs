@@ -28,7 +28,7 @@ const item = (id) => ({
 
 function mini(mutate) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "bank-guard-"));
-  const put = (rel, contents) => { const f = path.join(dir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, typeof contents === "string" ? contents : JSON.stringify(contents)); };
+  const put = (rel, contents) => { const f = path.join(dir, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, typeof contents === "string" || Buffer.isBuffer(contents) ? contents : JSON.stringify(contents)); };
   const course = JSON.parse(JSON.stringify(courseJson));
   mutate({ course, put, dir });
   put("data/courses/" + slug + ".json", course);
@@ -72,14 +72,63 @@ for (const [label, mutate] of Object.entries(variants)) {
   assert.deepStrictEqual(findBankLeaks(dir, { ...NOPRIV, skipSourceTools: true }), [], "the source tools/ folder is skipped");
 }
 
-// Private cross-check: a bank hash or a long bank prompt in public output fails, whatever the key names.
+// Extra carriers and names (QA recheck d206a65c): encodings, gzip, 64-hex, escaped JSON, file names.
+import zlib from "zlib";
+const jsBank = "window.BANK=" + JSON.stringify([item("x1")]) + ";";
+const utf16 = (str, bom = true) => Buffer.concat([bom ? Buffer.from([0xff, 0xfe]) : Buffer.alloc(0), Buffer.from(str, "utf16le")]);
+const more = {
+  "N3b UTF-16LE .js": ({ put }) => put("assets/e.js", utf16(jsBank)),
+  "N3e UTF-16LE .html with id=exam-bank": ({ put }) => put("courses/" + slug + "/final/index.html", utf16("<script id=exam-bank type=application/json>[]</script>")),
+  "N3c UTF-8 BOM .json bank": ({ put }) => put("data/b.json", Buffer.concat([Buffer.from([0xef, 0xbb, 0xbf]), Buffer.from(JSON.stringify({ bank: [item("x1")] }))])),
+  "N4a gzipped .json.gz": ({ put }) => put("data/b.json.gz", zlib.gzipSync(JSON.stringify({ bank: [item("x1")] }))),
+  "N4c gzipped course JSON with finalExam.bank": ({ put, course }) => { const c = JSON.parse(JSON.stringify(course)); c.finalExam.bank = [item("x1")]; put("data/courses/z.json.gz", zlib.gzipSync(JSON.stringify(c))); },
+  "X1 64-hex hash plus markers in .js": ({ put }) => put("assets/e.js", jsBank.replace("0123456789abcdef01234567", "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef")),
+  "X11 .map with escaped JSON": ({ put }) => put("assets/e.js.map", JSON.stringify({ version: 3, sourcesContent: [jsBank] })),
+  "X11b JSON-escaped (backslash-u 0022) quotes in a .js string": ({ put }) => put("assets/e.js", "var s='" + JSON.stringify([item("x1")]).replace(/"/g, "\\u0022") + "';"),
+  "X2 exam_bank.json": ({ put }) => put("data/exam_bank.json", {}),
+  "X3 answer-key.json": ({ put }) => put("data/answer-key.json", {}),
+  "questions.md (1)": ({ put }) => put("questions (1).md", "x"),
+  "exam-bank.json.gz by name": ({ put }) => put("exam-bank.json.gz", "x"),
+};
+for (const [label, mutate] of Object.entries(more)) {
+  assert.ok(findBankLeaks(mini(mutate), NOPRIV).length > 0, label + " must fail the guard");
+}
+// Names that are not private files must not hard-fail on name alone.
+for (const ok of ["questions.html", "exam-key.svg", "exam-banking.html", "questions-for-council.html"]) {
+  assert.deepStrictEqual(findBankLeaks(mini(({ put }) => put(ok, ok.endsWith(".svg") ? '<svg xmlns="http://www.w3.org/2000/svg"></svg>' : "<!doctype html><title>x</title><p>fine</p>")), NOPRIV), [], ok + " must not fail on its name");
+}
+
+// Private cross-check. A bank question counts as leaked only with its answerHash or with at least two of its own choices.
 {
   const priv = fs.mkdtempSync(path.join(os.tmpdir(), "bank-priv-"));
   fs.mkdirSync(path.join(priv, slug));
-  fs.writeFileSync(path.join(priv, slug, "exam-bank.json"), JSON.stringify({ slug, bank: [{ id: "x1", prompt: "A long private exam question that no public page should ever contain.", answerHash: "feedfacefeedfacefeedface" }] }));
-  assert.deepStrictEqual(findBankLeaks(mini(() => {}), { privateDir: priv }), [], "mini clean site passes with the private folder present");
-  assert.ok(findBankLeaks(mini(({ put }) => put("assets/z.js", "var q={zz:'feedfacefeedfacefeedface'}")), { privateDir: priv }).length > 0, "private hash in public output must fail");
-  assert.ok(findBankLeaks(mini(({ put }) => put("media/z.svg", "<svg><text>A long private exam question that no public page should ever contain.</text></svg>")), { privateDir: priv }).length > 0, "private question text in public output must fail");
+  const prompt = "Why does a full payment credit the receivable for the invoice total, not only the fee?";
+  const choices = [{ id: "A", text: "Because the whole invoice is paid" }, { id: "B", text: "Because fees are never charged" }, { id: "C", text: "Because the bank says so" }, { id: "D", text: "Because it is rounded up" }];
+  fs.writeFileSync(path.join(priv, slug, "exam-bank.json"), JSON.stringify({ slug, bank: [
+    { id: "x62", prompt, choices, answerHash: "feedfacefeedfacefeedface" },
+    { id: "x7", prompt: "Which app is it?", choices: [{ id: "A", text: "Alpha answer" }, { id: "B", text: "Beta answer" }], answerHash: "deadbeefdeadbeefdeadbeef" },
+  ] }));
+  const P = { privateDir: priv };
+  const page = (body) => "<!doctype html><title>x</title><main>" + body + "</main>";
+  const withPage = (body) => mini(({ put }) => put("courses/" + slug + "/lesson-13/index.html", page(body)));
+  assert.deepStrictEqual(findBankLeaks(mini(() => {}), P), [], "clean mini site passes with the private folder present");
+  assert.deepStrictEqual(findBankLeaks(demoRoot, { skipSourceTools: true, ...P }), [], "the real clean site passes with this sidecar present");
+  // Self-check prose quoting the exam question (and even one sample answer) is legitimate.
+  assert.deepStrictEqual(findBankLeaks(withPage('<p class="check-q">' + prompt + "</p><p>Sample answer: Because the whole invoice is paid.</p>"), P), [], "prompt in self-check prose must pass");
+  assert.deepStrictEqual(findBankLeaks(withPage("<p>" + prompt + "</p>"), P), [], "prompt alone must pass");
+  // Two of its choice texts elsewhere in a big course file (far from the prompt) are just course text.
+  assert.deepStrictEqual(findBankLeaks(withPage("<p>" + prompt + "</p>" + "<p>filler text about invoices.</p>".repeat(200) + "<li>Because the whole invoice is paid</li><li>Because fees are never charged</li>"), P), [], "choices far from the prompt must pass");
+  // The same prompt next to two of its choices is a dump of the item.
+  assert.ok(findBankLeaks(withPage("<p>" + prompt + "</p><li>Because the whole invoice is paid</li><li>Because fees are never charged</li>"), P).length > 0, "prompt plus its choices must fail");
+  // Tags, entities, case and spacing do not hide it.
+  assert.ok(findBankLeaks(withPage("<p>WHY does a  full payment credit the <em>receivable</em> for the invoice total, not only the&nbsp;fee?</p><li>BECAUSE the whole invoice is paid</li><li>Because fees are never charged</li>"), P).length > 0, "tags, entities and case must not hide a dumped item");
+  assert.ok(findBankLeaks(mini(({ put }) => put("assets/q.js", "var q='" + JSON.stringify({ p: prompt, c: ["Because the whole invoice is paid", "Because it is rounded up"] }).replace(/"/g, '\\"') + "';")), P).length > 0, "escaped JSON dump must fail");
+  // A short prompt is covered when its choices come with it.
+  assert.ok(findBankLeaks(withPage("<p>Which app is it?</p><li>Alpha answer</li><li>Beta answer</li>"), P).length > 0, "short prompt plus choices must fail");
+  assert.deepStrictEqual(findBankLeaks(withPage("<p>Which app is it?</p>"), P), [], "short prompt alone must pass");
+  // The answer hash alone is always a leak, whatever the key names and file type.
+  assert.ok(findBankLeaks(mini(({ put }) => put("assets/z.js", "var q={zz:'feedfacefeedfacefeedface'}")), P).length > 0, "private hash in public output must fail");
+  assert.ok(findBankLeaks(mini(({ put }) => put("data/z.txt", "FEEDFACEFEEDFACEFEEDFACE")), P).length > 0, "private hash (upper case) must fail");
 }
 
-console.log("bank-guard tests passed: clean site passes, " + (Object.keys(variants).length + 1) + " leak variants and the private cross-check fail the guard");
+console.log("bank-guard tests passed: clean site passes, " + (Object.keys(variants).length + Object.keys(more).length + 1) + " leak variants fail the guard; self-check prose passes; the private cross-check passes and fails where it should");

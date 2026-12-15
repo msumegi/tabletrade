@@ -74,37 +74,68 @@ def fix_file(path, check=False):
     return changed
 
 
-PIN_STAMP = "2026-01-01T00:00:00Z"
-PIN_ZIP_DATE = (2026, 1, 1, 0, 0, 0)
+# Reproducible rebuilds. coursekit build calls pin_dates on every practice file it makes. Dates are set to the
+# neutral zip epoch (1980-01-01), so nobody can read a made-up "saved on" date as real. This touches zip entry dates,
+# docProps/core.xml created/modified, PDF CreationDate/ModDate, and the same inside nested files (pptx chart
+# workbooks, the files inside a practice .zip). It is not used by normalise_dir, so live files are never touched.
+PIN_ZIP_DATE = (1980, 1, 1, 0, 0, 0)
+PIN_STAMP = "1980-01-01T00:00:00Z"
+PIN_EXTS = (".xlsx", ".xltx", ".xlsm", ".docx", ".pptx", ".zip")
 
 
-def pin_dates(path):
-    """Make a rebuilt practice file byte-for-byte reproducible: fixed dcterms:created / dcterms:modified in
-    docProps/core.xml and a fixed zip entry date. Used by coursekit build only (not by normalise_dir, so
-    live files are never touched). Safe to re-run; returns True when it rewrote the file."""
-    ext = os.path.splitext(path)[1].lower()
-    if ext not in APPS:
-        return False
-    with zipfile.ZipFile(path) as zin:
-        infos = zin.infolist()
-        data = {i.filename: zin.read(i.filename) for i in infos}
-    core = data.get("docProps/core.xml")
-    if core is not None:
-        xml = core.decode("utf-8")
-        for tag in ("dcterms:created", "dcterms:modified"):
-            xml = re.sub(r"(<%s(?:\s[^>]*)?>)[^<]*(</%s>)" % (re.escape(tag), re.escape(tag)),
-                         lambda m: m.group(1) + PIN_STAMP + m.group(2), xml)
-        data["docProps/core.xml"] = xml.encode("utf-8")
-    if all(i.date_time == PIN_ZIP_DATE for i in infos) and core == data.get("docProps/core.xml"):
-        return False
-    tmp = path + ".tmp"
-    with zipfile.ZipFile(tmp, "w") as zout:
-        for i in infos:
+def _pin_pdf(data):
+    """Same-length replacement so the PDF's xref offsets stay valid."""
+    def fix(m):
+        inner = m.group(2)
+        return m.group(1) + (b"D:19800101000000" + inner[16:]) + m.group(3)
+    data = re.sub(rb"(/(?:CreationDate|ModDate)\s*\()(D:[^)]*)(\))", lambda m: fix(m) if len(m.group(2)) >= 16 else m.group(0), data)
+    # fpdf2 derives the trailer /ID from the content and the date, so fix it to a hash of the pinned file (same length).
+    import hashlib
+    idre = re.compile(rb"(/ID\s*\[\s*<)([0-9A-Fa-f]+)(>\s*<)([0-9A-Fa-f]+)(>\s*\])")
+    if idre.search(data):
+        blank = idre.sub(lambda m: m.group(1) + b"0" * len(m.group(2)) + m.group(3) + b"0" * len(m.group(4)) + m.group(5), data)
+        digest = hashlib.md5(blank).hexdigest().upper().encode()
+        data = idre.sub(lambda m: m.group(1) + (digest * 4)[:len(m.group(2))] + m.group(3) + (digest * 4)[:len(m.group(4))] + m.group(5), data)
+    return data
+
+
+def _pin_zip_bytes(data):
+    import io
+    zin = zipfile.ZipFile(io.BytesIO(data))
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w") as zout:
+        for i in zin.infolist():
+            d = zin.read(i.filename)
+            low = i.filename.lower()
+            if i.filename == "docProps/core.xml":
+                xml = d.decode("utf-8")
+                for tag in ("dcterms:created", "dcterms:modified"):
+                    xml = re.sub(r"(<%s(?:\s[^>]*)?>)[^<]*(</%s>)" % (re.escape(tag), re.escape(tag)),
+                                 lambda m: m.group(1) + PIN_STAMP + m.group(2), xml)
+                d = xml.encode("utf-8")
+            elif low.endswith(PIN_EXTS) and zipfile.is_zipfile(io.BytesIO(d)):
+                d = _pin_zip_bytes(d)
+            elif low.endswith(".pdf"):
+                d = _pin_pdf(d)
             zi = zipfile.ZipInfo(i.filename, PIN_ZIP_DATE)
             zi.compress_type = i.compress_type
             zi.external_attr = i.external_attr
             zi.create_system = i.create_system
-            zout.writestr(zi, data[i.filename])
+            zout.writestr(zi, d)
+    return out.getvalue()
+
+
+def pin_dates(path):
+    """Rewrite one practice file (any of PIN_EXTS) with fixed dates. Idempotent; returns True when it rewrote the file."""
+    if os.path.splitext(path)[1].lower() not in PIN_EXTS:
+        return False
+    data = open(path, "rb").read()
+    new = _pin_zip_bytes(data)
+    if new == data:
+        return False
+    tmp = path + ".tmp"
+    with open(tmp, "wb") as f:
+        f.write(new)
     os.replace(tmp, path)
     return True
 
