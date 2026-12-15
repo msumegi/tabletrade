@@ -50,12 +50,12 @@ test("a current save passes through; junk throws so the app can reseed", () => {
 test("the sample data is version 3: unique SKUs, last call on except the finished lot", () => {
   const seed = createSeed(1_700_000_000_000);
   assert.equal(seed.version, 3);
-  const skus = seed.listings.map((row) => row.sku);
+  const skus = seed.listings.filter((row) => !row.id.startsWith("lot-closed-wk")).map((row) => row.sku); // earlier runs of the paper product share its SKU
   assert.equal(new Set(skus).size, skus.length);
   assert.ok(skus.every((sku) => /^[A-Za-z0-9][A-Za-z0-9._\-\/]*$/.test(sku)));
   for (const listing of seed.listings.filter((row) => !row.productId)) assert.match(listing.sku, /^RAM-\d{6}$/, "one-off lots get an automatic SKU");
   for (const listing of seed.listings) {
-    assert.equal(listing.lastCall.enabled, listing.id !== "lot-closed", listing.id);
+    assert.equal(listing.lastCall.enabled, !listing.id.startsWith("lot-closed"), listing.id);
   }
   const call = seed.listings.find((row) => row.id === "lot-lastcall");
   const book = clearBook({ quantity: call.quantity, schedule: call.schedule, bids: seed.bids.filter((row) => row.listingId === call.id) });

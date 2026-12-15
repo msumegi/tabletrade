@@ -87,4 +87,7 @@ ImageDraw.Draw(mask).rounded_rectangle([0, 0, 2047, 2047], radius=448, fill=255)
 rounded = full.copy()
 rounded.putalpha(mask.resize((512, 512), Image.LANCZOS))
 rounded.save(os.path.join(APP, "icon-512.png"), optimize=True)
+
+# Apple touch icon: the supersampled 512 mark, downscaled, so the strokes stay smooth (QA F-n1).
+full.convert("RGB").resize((180, 180), Image.LANCZOS).save(os.path.join(APP, "apple-touch-icon.png"), optimize=True)
 print("done")

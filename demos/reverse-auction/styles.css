@@ -871,9 +871,9 @@ html { scroll-padding-bottom: 110px; }
 .replay-panel { border: 1px solid var(--accent-line); background: var(--accent-soft); border-radius: 16px; padding: 12px; margin: 10px 0; }
 .replay-panel .section-title { margin-top: 0; }
 .replay-steps { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 4px; counter-reset: rp; }
-.replay-steps li { counter-increment: rp; display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); column-gap: 6px; padding: 6px 8px; border-radius: 10px; background: #ffffff; border: 1px solid var(--line); font-size: 0.92rem; }
-.replay-steps li::before { content: counter(rp); font-weight: 700; color: var(--accent); grid-row: 1 / 3; }
-.replay-steps li span { grid-column: 2; font-size: 0.78rem; color: var(--muted); }
+.replay-steps li { counter-increment: rp; position: relative; display: block; padding: 6px 8px 6px 2rem; border-radius: 10px; background: #ffffff; border: 1px solid var(--line); font-size: 0.92rem; }
+.replay-steps li::before { content: counter(rp); position: absolute; left: 10px; top: 6px; font-weight: 700; color: var(--accent); }
+.replay-steps li span { display: block; font-size: 0.78rem; color: var(--muted); }
 .replay-steps li.done { opacity: 0.7; }
 .replay-steps li.next { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-line); }
 .replay-note { margin: 6px 0 10px; font-weight: 600; min-height: 2.6em; }

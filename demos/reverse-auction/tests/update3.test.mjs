@@ -161,3 +161,15 @@ test("CSV import and export carry the manufacturer details", () => {
   assert.ok(bad.rows[0].warnings.length >= 1);
   assert.equal(bad.rows[0].product.details, undefined);
 });
+
+test("the seeded copy-paper history gives the seller three price steps", () => {
+  const now = 1_700_000_000_000;
+  const seed = createSeed(now);
+  const groups = salesByStep(seed, "u-morgan", now);
+  const paper = groups.find((row) => row.title === "Copy paper cases");
+  assert.ok(paper);
+  assert.equal(paper.lots, 3);
+  assert.deepEqual(paper.steps.map((row) => [row.price, row.units]).sort((a, b) => a[0] - b[0]), [[40, 20], [46, 14], [50, 7]]);
+  assert.equal(paper.units, 41);
+  assert.equal(paper.revenue, 800 + 644 + 350);
+});

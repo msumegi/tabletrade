@@ -732,6 +732,20 @@ export function createSeed(now = nowMs()) {
 
   const products = makeProducts(listings, now);
 
+  // Two earlier finished runs of the copy-paper product, so the seller stats show more than one price step.
+  const paper = listings.find((row) => row.id === "lot-closed");
+  const history = [
+    { id: "lot-closed-wk2", ago: 10, bids: [["u-jordan", 8, 55], ["u-dana", 6, 46]] },
+    { id: "lot-closed-wk3", ago: 17, bids: [["u-casey", 7, 55]] },
+  ];
+  for (const row of history) {
+    listings.push({
+      ...paper, id: row.id, start: now - row.ago * day, end: now - (row.ago - 1) * day, bonus: { type: "none" },
+      lastCall: { ...LAST_CALL_DEFAULTS, enabled: false }, schedule: paper.schedule.map((step) => ({ ...step })),
+    });
+    row.bids.forEach(([userId, quantity, maxPrice], index) => bids.push(bid(`${row.id}-b${index + 1}`, row.id, userId, quantity, maxPrice, now - row.ago * day + (index + 1) * hour)));
+  }
+
   return {
     version: STATE_VERSION,
     products,
