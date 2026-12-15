@@ -24,6 +24,22 @@ export function ensureReplayLot(next, now = Date.now()) {
   return next;
 }
 
+/** Older saves get the two earlier copy-paper runs, so the seller stats have price steps to show. */
+export function ensureHistoryLots(next, now = Date.now()) {
+  const paper = next.listings.find((listing) => listing.id === "lot-closed");
+  if (!paper || next.listings.some((listing) => listing.id === "lot-closed-wk2")) return next;
+  const seed = createSeed(now);
+  for (const id of ["lot-closed-wk2", "lot-closed-wk3"]) {
+    const lot = seed.listings.find((listing) => listing.id === id);
+    if (!lot) continue;
+    next.listings.push({ ...lot, productId: paper.productId, sku: paper.sku });
+    if (!Array.isArray(next.bids)) next.bids = [];
+    const have = new Set(next.bids.map((bid) => bid.id));
+    for (const bid of seed.bids.filter((row) => row.listingId === id && !have.has(row.id))) next.bids.push(bid);
+  }
+  return next;
+}
+
 export function skuFor(n) {
   return `RAM-${String(Math.max(0, Math.floor(Number(n) || 0))).padStart(6, "0")}`;
 }
@@ -66,7 +82,7 @@ export function migrateState(saved) {
   const offset = Number(saved.lab && saved.lab.clockOffset) || 0;
   if (saved.version === STATE_VERSION) {
     if (!Array.isArray(saved.products)) saved.products = [];
-    return ensureReplayLot(ensureLastCallLot(saved, Date.now() + offset));
+    return ensureHistoryLots(ensureReplayLot(ensureLastCallLot(saved, Date.now() + offset)));
   }
   if (saved.version !== 1 && saved.version !== 2) throw new Error(`Unknown saved-state version ${saved.version}`);
   const next = JSON.parse(JSON.stringify(saved));
@@ -92,5 +108,5 @@ function finishV3(next) {
   next.lab = { clockOffset: 0, seed: 1, tick: 0, demand: 1, buyerSerial: 0, storeSerial: 0, worldSerial: 0, ...(next.lab || {}) };
   if (!next.autopilot) next.autopilot = newAutopilot();
   next.version = STATE_VERSION;
-  return ensureReplayLot(ensureLastCallLot(next, Date.now() + (Number(next.lab.clockOffset) || 0)));
+  return ensureHistoryLots(ensureReplayLot(ensureLastCallLot(next, Date.now() + (Number(next.lab.clockOffset) || 0))));
 }
