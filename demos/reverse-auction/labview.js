@@ -87,10 +87,10 @@ function chart(h, series) {
   if (!max) return `<p class="empty">No finished lots in the last 14 days yet. Run the clock and this fills in.</p>`;
   const bars = series.map((row, i) => {
     const hgt = Math.max(1, Math.round((row.revenue / max) * 76));
-    return `<rect x="${i * 20 + 2}" y="${94 - hgt}" width="16" height="${hgt}" rx="2" fill="${row.revenue ? "#0d5c48" : "#ddd4c6"}"><title>${h.esc(h.shortDay(row.day))}: ${h.esc(h.money(row.revenue))}</title></rect>`;
+    return `<rect x="${i * 20 + 2}" y="${94 - hgt}" width="16" height="${hgt}" rx="2" fill="${row.revenue ? "#4338ff" : "#dfe2ee"}"><title>${h.esc(h.shortDay(row.day))}: ${h.esc(h.money(row.revenue))}</title></rect>`;
   }).join("");
   const total = series.reduce((sum, row) => sum + row.revenue, 0);
-  const axis = `<text x="2" y="112" font-size="10" fill="#5b5648">${h.esc(h.shortDay(series[0].day))}</text><text x="280" y="112" font-size="10" fill="#5b5648" text-anchor="end">${h.esc(h.shortDay(series[series.length - 1].day))}</text><text x="280" y="10" font-size="10" fill="#5b5648" text-anchor="end">${h.esc(h.money(max))}</text><line x1="0" y1="94.5" x2="282" y2="94.5" stroke="#bfb6a5" stroke-width="0.5"/>`;
+  const axis = `<text x="2" y="112" font-size="10" fill="#5d6378">${h.esc(h.shortDay(series[0].day))}</text><text x="280" y="112" font-size="10" fill="#5d6378" text-anchor="end">${h.esc(h.shortDay(series[series.length - 1].day))}</text><text x="280" y="10" font-size="10" fill="#5d6378" text-anchor="end">${h.esc(h.money(max))}</text><line x1="0" y1="94.5" x2="282" y2="94.5" stroke="#bfb6a5" stroke-width="0.5"/>`;
   return `<svg class="chart" viewBox="0 0 282 116" role="img" aria-label="Revenue by day for the last 14 days, ${h.esc(h.money(total))} in all. The best day was ${h.esc(h.money(max))}.">${bars}${axis}</svg>
     <p class="seller-line">Revenue by day, last 14 days, ending ${h.esc(h.shortDay(series[series.length - 1].day))}. Tallest bar ${h.esc(h.money(max))}.</p>`;
 }
