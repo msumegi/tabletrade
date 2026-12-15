@@ -74,6 +74,41 @@ def fix_file(path, check=False):
     return changed
 
 
+PIN_STAMP = "2026-01-01T00:00:00Z"
+PIN_ZIP_DATE = (2026, 1, 1, 0, 0, 0)
+
+
+def pin_dates(path):
+    """Make a rebuilt practice file byte-for-byte reproducible: fixed dcterms:created / dcterms:modified in
+    docProps/core.xml and a fixed zip entry date. Used by coursekit build only (not by normalise_dir, so
+    live files are never touched). Safe to re-run; returns True when it rewrote the file."""
+    ext = os.path.splitext(path)[1].lower()
+    if ext not in APPS:
+        return False
+    with zipfile.ZipFile(path) as zin:
+        infos = zin.infolist()
+        data = {i.filename: zin.read(i.filename) for i in infos}
+    core = data.get("docProps/core.xml")
+    if core is not None:
+        xml = core.decode("utf-8")
+        for tag in ("dcterms:created", "dcterms:modified"):
+            xml = re.sub(r"(<%s(?:\s[^>]*)?>)[^<]*(</%s>)" % (re.escape(tag), re.escape(tag)),
+                         lambda m: m.group(1) + PIN_STAMP + m.group(2), xml)
+        data["docProps/core.xml"] = xml.encode("utf-8")
+    if all(i.date_time == PIN_ZIP_DATE for i in infos) and core == data.get("docProps/core.xml"):
+        return False
+    tmp = path + ".tmp"
+    with zipfile.ZipFile(tmp, "w") as zout:
+        for i in infos:
+            zi = zipfile.ZipInfo(i.filename, PIN_ZIP_DATE)
+            zi.compress_type = i.compress_type
+            zi.external_attr = i.external_attr
+            zi.create_system = i.create_system
+            zout.writestr(zi, data[i.filename])
+    os.replace(tmp, path)
+    return True
+
+
 def normalise_dir(root, check=False):
     hits = []
     for base, _dirs, files in os.walk(root):

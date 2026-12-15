@@ -77,7 +77,7 @@ fs.writeFileSync(
 
 const errors = [];
 // Hard fail: no exam bank or answer hashes may ship in the published folder.
-findBankLeaks(dest).forEach((message) => errors.push(message));
+findBankLeaks(dest, { skipSourceTools: false }).forEach((message) => errors.push(message));
 walk(dest).forEach((file) => {
   if (!TEXT.has(path.extname(file))) return;
   const text = fs.readFileSync(file, "utf8");

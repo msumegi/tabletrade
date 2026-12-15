@@ -975,6 +975,7 @@ def build(slug, private, with_bank=False):
         for made in os.listdir(pdir):
             if re.match(r"(lesson-\d\d-|capstone-|project-)", made):
                 office_meta.fix_file(os.path.join(pdir, made))
+                office_meta.pin_dates(os.path.join(pdir, made))  # fixed saved-date stamp: rebuilds are byte-identical
         json.dump(expected, open(os.path.join(private, slug, "expected-answers.json"), "w"), indent=1, default=str)
     legacy_path = os.path.join(src, "legacy-blocks.json")
     legacy = json.load(open(legacy_path)) if os.path.exists(legacy_path) else {}

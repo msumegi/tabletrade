@@ -172,6 +172,8 @@ def main(argv):
             _side = os.path.join(os.environ.get("LEARNHERE_PRIVATE", "/workspace/handoffs/learnhere-private"), slug, "exam-bank.json")
             if os.path.exists(_side):
                 _fe["bank"] = json.load(open(_side, encoding="utf8")).get("bank", [])
+            else:
+                _fe["_sidecarMissing"] = _side
         pages = []
         for dp, _, fs in os.walk(cdir):
             pages += [os.path.join(dp, f) for f in fs if f == "index.html"]
@@ -518,7 +520,10 @@ def main(argv):
         # structure + reading level for course-kit courses
         if course.get("player", {}).get("version") == 3:
             draw = course["finalExam"].get("draw", 30)
-            if len(course["finalExam"].get("bank", [])) < 2 * draw:
+            if course["finalExam"].get("_sidecarMissing") and not course["finalExam"].get("bank"):
+                errors.append(f"{slug}: cannot check the exam bank: no exam-bank.json at {course['finalExam']['_sidecarMissing']}. "
+                              "Run coursekit.py build (default) or set LEARNHERE_PRIVATE to the private folder.")
+            elif len(course["finalExam"].get("bank", [])) < 2 * draw:
                 errors.append(f"{slug}: exam bank {len(course['finalExam'].get('bank', []))} < 2 x draw {draw}")
             for L in course["lessons"]:
                 n = L["number"]
