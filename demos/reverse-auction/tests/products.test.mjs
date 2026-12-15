@@ -42,9 +42,9 @@ test("row errors: missing SKU or title, duplicate SKU, SKU already saved, bad nu
   assert.equal(msgs[2], "");
   assert.match(msgs[3], /Duplicate SKU/);
   assert.match(msgs[4], /already in your products/);
-  assert.match(msgs[5], /qty_on_hand must be a number/);
-  assert.match(msgs[5], /unit_cost must be a number/);
-  assert.match(msgs[5], /reference_price must be a number/);
+  assert.match(msgs[5], /qty_on_hand must be a plain number/);
+  assert.match(msgs[5], /unit_cost must be a plain number/);
+  assert.match(msgs[5], /reference_price must be a plain number/);
   assert.match(msgs[6], /letters, numbers/);
   assert.match(msgs[7], /whole number/);
   assert.equal(msgs[8], "");
@@ -56,7 +56,7 @@ test("a file with no sku or title column is refused with a plain message", () =>
   const out = productRowsFromCsv("name,price\nx,1\n");
   assert.equal(out.valid, 0);
   assert.equal(out.headerErrors.length, 2);
-  assert.equal(productRowsFromCsv("").headerErrors[0], "The file is empty.");
+  assert.match(productRowsFromCsv("").headerErrors[0], /The file is empty/);
 });
 
 test("an unknown picture gives a warning, not an error, and unknown columns are listed", () => {
@@ -140,4 +140,52 @@ test("the sample wholesaler has products for each lot, and the lot carries the p
   assert.equal(ledger.inLots, 10);
   assert.ok(ledger.available > 0);
   assert.ok(clearBook({ quantity: call.quantity, schedule: call.schedule, bids: seed.bids.filter((b) => b.listingId === call.id) }).units === 7);
+});
+
+import { MAX_ROWS } from "../csv.js";
+
+const head = "sku,title,qty_on_hand,unit_cost";
+
+test("every bad row is returned, in file order, with its row number and a plain reason", () => {
+  const lines = [head];
+  for (let i = 1; i <= 300; i += 1) lines.push(i === 150 || i === 280 ? `SKU-${i},Thing ${i},abc,2` : `SKU-${i},Thing ${i},5,2`);
+  const out = productRowsFromCsv(lines.join("\n"));
+  const bad = out.rows.filter((row) => row.errors.length);
+  assert.equal(out.rows.length, 300);
+  assert.deepEqual(bad.map((row) => row.line), [151, 281], "row numbers count the column-names row as row 1");
+  assert.ok(bad.every((row) => /qty_on_hand must be a plain number/.test(row.errors[0])));
+  assert.equal(out.valid, 298);
+});
+
+test("numbers are plain decimals only: no hex, exponents, negatives or thousands commas", () => {
+  for (const bad of ["0x10", "1e3", "-5", "1,000", "Infinity", "5.", ".5", "1_000"]) {
+    const out = productRowsFromCsv(`${head}\nA-1,Thing,1,"${bad}"`);
+    assert.equal(out.rows[0].errors.length, 1, bad);
+  }
+  for (const ok of ["12", "6.50", "$6.50", "0", "0.99"]) {
+    const out = productRowsFromCsv(`${head}\nA-1,Thing,1,${ok}`);
+    assert.deepEqual(out.rows[0].errors, [], ok);
+  }
+  assert.equal(productRowsFromCsv(`${head}\nA-1,Thing,1.5,2`).rows[0].errors.length, 1, "whole units only");
+});
+
+test("an empty file, a semicolon file and extra cells each say so plainly", () => {
+  assert.match(productRowsFromCsv("").headerErrors[0], /empty/);
+  assert.match(productRowsFromCsv("  \n \n").headerErrors[0], /empty/);
+  const semi = productRowsFromCsv("sku;title\nA-1;Thing");
+  assert.ok(semi.headerErrors.some((e) => /semicolons or tabs/.test(e)));
+  const extra = productRowsFromCsv(`${head}\nA-1,Thing,1,2,oops,more`);
+  assert.equal(extra.rows[0].errors.length, 0);
+  assert.match(extra.rows[0].warnings[0], /2 more cells/);
+  assert.equal(productRowsFromCsv(`${head}\nA-1,Thing,1,2,`).rows[0].warnings.length, 0, "a trailing comma with nothing in it is fine");
+});
+
+test("a huge file is cut at the row limit and says how many were not read", () => {
+  const lines = [head];
+  for (let i = 1; i <= MAX_ROWS + 25; i += 1) lines.push(`S-${i},T,1,1`);
+  const out = productRowsFromCsv(lines.join("\n"));
+  assert.equal(out.rows.length, MAX_ROWS);
+  assert.equal(out.totalRows, MAX_ROWS + 25);
+  assert.equal(out.skippedRows, 25);
+  assert.equal(MAX_ROWS, 2000);
 });

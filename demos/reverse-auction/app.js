@@ -33,7 +33,7 @@ import { dashboardView, labView, offsetText } from "./labview.js";
 import { HOUR } from "./world.js";
 import { migrateState, skuFor } from "./state.js";
 import { defaultBuyers, forecast as runForecast } from "./sim.js";
-import { productRowsFromCsv, productsToCsv, templateCsv } from "./csv.js";
+import { MAX_ROWS, productRowsFromCsv, productsToCsv, templateCsv } from "./csv.js";
 import { draftFromProduct, stockLedger, validateProduct } from "./catalog.js";
 import * as photos from "./photos.js";
 import { TONES } from "./images/tones.js";
@@ -132,8 +132,17 @@ function loadPresenter() {
   try { ui.presenter = localStorage.getItem(PRESENTER_KEY) === "1"; } catch (err) { ui.presenter = false; }
 }
 
-function persist() {
-  localStorage.setItem(KEY, JSON.stringify(state));
+let saveWarned = false;
+/** Saves the demo in this browser. Returns false, with a plain note, if the browser has no room. */
+function persist(quiet = false) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(state));
+    saveWarned = false;
+    return true;
+  } catch (err) {
+    if (!quiet && !saveWarned) { saveWarned = true; window.setTimeout(() => toast("This browser has no more room to save the demo, so your latest change may be lost on reload. Use Reset demo in the menu to clear space."), 0); }
+    return false;
+  }
 }
 
 function esc(value) {
@@ -759,7 +768,9 @@ function shell(title, body) {
         </div>
       </div>
       <p class="prototype">Sample data · fictional companies · no real payments${clockOffset() > 0 ? `<span class="clock-note"><a href="#/lab">Demo clock: ${esc(offsetText())}</a></span>` : ""}</p>
-      <nav class="nav" aria-label="Demo">${nav.map(([name, href, label]) => `<a href="${href}"${navOn(name) ? ' aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
+      <div class="nav-wrap"><nav class="nav" aria-label="Demo">${nav.map(([name, href, label]) => `<a href="${href}"${navOn(name) ? ' aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
+        <button type="button" class="nav-arrow left" data-action="nav-scroll" data-dir="-1" aria-label="Show earlier menu items" hidden>‹</button>
+        <button type="button" class="nav-arrow right" data-action="nav-scroll" data-dir="1" aria-label="Show more menu items" hidden>›</button></div>
     </header>
     <main id="main">${body}</main>
     <footer class="foot">
@@ -1131,16 +1142,29 @@ function lastCallNote() {
   return `<p class="callout" data-tour="lastcall"><strong>Last call is on.</strong> If time runs out with units left, everyone who bid on this lot is offered what is left at the final price. It is a new, optional offer: they tap Claim and pick how many. Your bid itself never pays more than your maximum.</p>`;
 }
 
+/** One plain sentence for how many units are left, saying so when the seller's cap offers fewer. */
+function leftoverLine(call) {
+  const unsold = call.unsold || call.capacity;
+  if (unsold > call.capacity) return `Time ran out with ${countUnits(unsold)} unsold. ${call.capacity} of the ${unsold} leftover units ${call.capacity === 1 ? "is" : "are"} offered (the seller's limit); ${unsold - call.capacity} go back to the seller.`;
+  return `Time ran out with ${countUnits(call.capacity)} left.`;
+}
+
 function lastCallBox(listing, book) {
   const user = me();
   const call = lastCallOf(listing, nowMs(), book);
   const ends = `<time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time>`;
   const head = `<h2 class="section-title">Last call</h2>
-    <p class="field-hint">Time ran out with ${countUnits(call.capacity)} left. Everyone who bid on this lot can claim them at the final price, ${money(call.price)}, the same price filled buyers already pay. ${ends}.</p>`;
+    <p class="field-hint">${leftoverLine(call)} Everyone who bid on this lot can claim them at the final price, ${money(call.price)}, the same price filled buyers already pay. ${ends}.</p>`;
   const shortcut = `<p><button type="button" class="btn" data-action="lc-end" data-id="${esc(listing.id)}">Demo shortcut: end last call now</button></p>`;
   if (isOwnListing(listing)) {
-    const answered = call.statuses.filter((row) => row.status !== "offered").length;
-    return `${head}<p>${call.offers.length === 1 ? "1 bidder was" : `${call.offers.length} bidders were`} offered the leftover units. ${answered} answered. ${countUnits(call.awardedUnits)} claimed so far at ${money(call.price)}.</p>
+    // Sample buyers answer on their own, so only the other bidders count as having answered.
+    const people = call.offers.filter((row) => !userById(row.userId)?.simulated);
+    const ids = new Set(people.map((row) => row.bidId));
+    const answered = call.statuses.filter((row) => ids.has(row.bidId) && row.status !== "offered").length;
+    const samples = call.offers.length - people.length;
+    const who = `${call.offers.length === 1 ? "1 bidder was" : `${call.offers.length} bidders were`} offered the leftover units.${samples ? ` ${samples} of them ${samples === 1 ? "is a sample buyer who answers" : "are sample buyers who answer"} on their own.` : ""}`;
+    const tally = people.length ? `${answered} of the ${samples ? "other " : ""}${people.length} ${answered === 1 && people.length === 1 ? "has" : "have"} answered.` : "No one else needs to answer.";
+    return `${head}<p>${who} ${tally} ${countUnits(call.awardedUnits)} claimed so far at ${money(call.price)}.</p>
       <p class="private">Anything not claimed when last call ends goes back to your stock. The price never drops below your floor of ${money(listing.floorPrice)}.</p>${shortcut}`;
   }
   const offer = call.offers.find((row) => row.userId === user.id);
@@ -1342,8 +1366,8 @@ function currentSchedule(draft) {
 function goodsErrors(draft) {
   const errors = [];
   if (!String(draft.title).trim()) errors.push("Add a title.");
-  if (!String(draft.manufacturer).trim() || !String(draft.brand).trim() || !String(draft.model).trim()) errors.push("Manufacturer, brand, and model are how the catalogue is indexed.");
-  if (!String(draft.packaging).trim()) errors.push("Describe the packaging.");
+  const missing = [["brand", draft.brand], ["manufacturer", draft.manufacturer], ["model", draft.model], ["packaging", draft.packaging]].filter(([, value]) => !String(value ?? "").trim()).map(([name]) => name);
+  if (missing.length) errors.push(`Add the ${missing.join(", ")} for this lot. ${NEEDS_RULE}`);
   if (!(Math.floor(Number(draft.quantity)) >= 1)) errors.push("Quantity has to be at least 1.");
   const product = productOf(draft.productId);
   if (product) {
@@ -1970,6 +1994,11 @@ function onClick(event) {
     openDeveloperSite();
     return;
   }
+  if (action === "nav-scroll") {
+    const navEl = document.querySelector(".nav");
+    if (navEl) navEl.scrollBy({ left: Number(el.dataset.dir) * Math.max(120, navEl.clientWidth * 0.6), behavior: "smooth" });
+    return;
+  }
   if (action === "tour-start") { startTour(); return; }
   if (action === "tour-dismiss") { dismissWelcome(); return; }
   if (action === "tour-skip") { endTour(); return; }
@@ -2390,7 +2419,7 @@ function lastCallAlerts(user) {
     const mine = call.statuses.filter((row) => row.userId === user.id);
     if (call.open && mine.some((row) => row.status === "offered")) {
       const id = `lc-open:${listing.id}`;
-      out.push({ id, listingId: listing.id, createdAt: listing.end, read: read.has(id), title: `Last call: ${countUnits(call.capacity)} left`, body: `${listing.title}. Claim them at ${money(call.price)} each if you want them. Closes ${stamp(call.windowEnd)}` });
+      out.push({ id, listingId: listing.id, createdAt: listing.end, read: read.has(id), title: call.unsold > call.capacity ? `Last call: ${call.capacity} of ${call.unsold} leftover units offered` : `Last call: ${countUnits(call.capacity)} left`, body: `${listing.title}. Claim them at ${money(call.price)} each if you want them. Closes ${stamp(call.windowEnd)}` });
     } else if (call.settled) {
       const asked = mine.reduce((sum, row) => sum + row.qtyClaimed, 0);
       const got = mine.reduce((sum, row) => sum + row.qtyAwarded, 0);
@@ -2507,7 +2536,7 @@ function productFormView(product) {
   const ledger = product ? ledgerFor(product) : null;
   const input = (name, label, hint, extra = "") => fieldBlock({ id: `pf-${name}`, label, hint, control: `<input id="pf-${name}" data-pf="${name}" value="${esc(f[name])}" ${extra} />` });
   return `${pageHead(product ? "Edit product" : "Add a product")}
-    <p class="screen-hint">${product ? `SKU ${esc(product.sku)}. ${esc(stockLine(ledger))}.` : "Fill in the first two boxes at least. You can add the rest later."}</p>
+    <p class="screen-hint">${product ? `SKU ${esc(product.sku)}. ${esc(stockLine(ledger))}.` : "Fill in the first two boxes at least. You can add the rest later."} ${esc(NEEDS_RULE)}</p>
     <p class="crumbs"><a href="#/products">Back to products</a></p>
     ${pf.errors.length ? `<div class="errors" id="pf-errors">${pf.errors.map((error) => `<p>${esc(error)}</p>`).join("")}</div>` : ""}
     <form data-form="product" class="stack" autocomplete="off" novalidate>
@@ -2627,21 +2656,35 @@ function downloadBlob(blob, name) {
 }
 
 // ----- CSV import -----
+const NEEDS_RULE = "Saving a product needs a SKU and a title. Listing a lot also needs a brand, manufacturer, model and packaging.";
+
+function csvRowItem(row) {
+  return `<li class="csv-row ${row.errors.length ? "bad" : "ok"}"><span class="csv-line">Row ${row.line}</span> <strong>${esc(row.product.sku || "(no SKU)")}</strong> ${esc(row.product.title)}
+        <span class="seller-line">${row.product.onHand} on hand · cost ${money(row.product.unitCost)} · reference ${money(row.product.referencePrice)}</span>
+        ${row.errors.map((error) => `<span class="warn">${esc(error)}</span>`).join("")}${row.warnings.map((warning) => `<span class="field-hint">${esc(warning)}</span>`).join("")}</li>`;
+}
+
 function csvView() {
   const c = ui.csv || (ui.csv = { text: "", name: "", previewed: false, note: "" });
-  const out = c.previewed && c.text.trim() ? productRowsFromCsv(c.text, { existingSkus: sellerProducts().map((row) => row.sku), knownImages: [...BUILT_IN] }) : null;
+  const out = c.previewed ? productRowsFromCsv(c.text, { existingSkus: sellerProducts().map((row) => row.sku), knownImages: [...BUILT_IN] }) : null;
   let preview = "";
   if (out) {
-    const bad = out.rows.length - out.valid;
+    const bad = out.rows.filter((row) => row.errors.length);
+    const good = out.rows.filter((row) => !row.errors.length);
+    const noun = (n) => (n === 1 ? "row" : "rows");
+    const summary = out.headerErrors.length
+      ? `<div class="errors">${out.headerErrors.map((error) => `<p>${esc(error)}</p>`).join("")}</div>`
+      : `<p><strong>${good.length} of ${out.rows.length} ${noun(out.rows.length)} ${good.length === 1 ? "is" : "are"} ready.</strong> ${bad.length ? `${bad.length} ${bad.length === 1 ? "row needs" : "rows need"} fixing and will be skipped. They are listed first, below. Fix them in your file and choose it again, or import the rest now.` : "Nothing is saved until you press Import."}</p>`;
+    const fixList = bad.length ? `<h3 class="fc-sub" id="csv-fix-title">Rows to fix (${bad.length})</h3><p class="field-hint">Row numbers match your spreadsheet, where the column names are row 1.</p><ul class="csv-rows" id="csv-fix">${bad.map(csvRowItem).join("")}</ul>` : "";
+    const goodList = good.length ? `<details class="csv-good"${bad.length ? "" : " open"}><summary>Ready to import (${good.length})</summary><ul class="csv-rows">${good.slice(0, 20).map(csvRowItem).join("")}</ul>${good.length > 20 ? `<p class="field-hint">And ${good.length - 20} more ready ${noun(good.length - 20)}.</p>` : ""}</details>` : "";
     preview = `<section class="panel" id="csv-preview">
       <h2 class="section-title">3. Check the preview</h2>
-      ${out.headerErrors.length ? `<div class="errors">${out.headerErrors.map((error) => `<p>${esc(error)}</p>`).join("")}</div>` : `<p><strong>${out.valid} of ${out.rows.length} rows are ready.</strong> ${bad ? `${bad} need fixing and will be skipped. Fix them in your file and choose it again, or import the rest now.` : "Nothing is saved until you press Import."}</p>`}
+      ${summary}
+      ${out.skippedRows ? `<p class="warn">Your file has ${out.totalRows} rows. This demo checks the first ${MAX_ROWS} only. The other ${out.skippedRows} were not read. Split the file into smaller ones to import them.</p>` : ""}
       ${out.unknownColumns.length ? `<p class="field-hint">These columns are not used: ${esc(out.unknownColumns.join(", "))}.</p>` : ""}
-      <ul class="csv-rows">${out.rows.slice(0, 40).map((row) => `<li class="csv-row ${row.errors.length ? "bad" : "ok"}"><span class="csv-line">Row ${row.line}</span> <strong>${esc(row.product.sku || "(no SKU)")}</strong> ${esc(row.product.title)}
-        <span class="seller-line">${row.product.onHand} on hand · cost ${money(row.product.unitCost)} · reference ${money(row.product.referencePrice)}</span>
-        ${row.errors.map((error) => `<span class="warn">${esc(error)}</span>`).join("")}${row.warnings.map((warning) => `<span class="field-hint">${esc(warning)}</span>`).join("")}</li>`).join("")}</ul>
-      ${out.rows.length > 40 ? `<p class="field-hint">And ${out.rows.length - 40} more rows.</p>` : ""}
-      <div class="btn-row"><button type="button" class="btn primary" data-action="csv-import"${out.valid ? "" : " disabled"}>Import ${out.valid} ${out.valid === 1 ? "product" : "products"}</button><a class="btn" href="#/products">Cancel</a></div>
+      ${fixList}
+      ${goodList}
+      <div class="btn-row"><button type="button" class="btn primary" data-action="csv-import"${good.length ? "" : " disabled"}>Import ${good.length} ${good.length === 1 ? "product" : "products"}</button><a class="btn" href="#/products">Cancel</a></div>
     </section>`;
   }
   return `${pageHead("Import products")}
@@ -2649,7 +2692,7 @@ function csvView() {
     <p class="crumbs"><a href="#/products">Back to products</a></p>
     <section class="panel" data-tour="csv">
       <h2 class="section-title">1. Start from the template</h2>
-      <p>The first row is the column names. Only <strong>sku</strong> and <strong>title</strong> are required. The rest are brand, manufacturer, model, packaging, qty_on_hand, unit_cost, reference_price, image_file_or_url and category.</p>
+      <p>The first row is the column names. Only <strong>sku</strong> and <strong>title</strong> are required to import. To list a lot from a product later it also needs a brand, manufacturer, model and packaging. The rest are brand, manufacturer, model, packaging, qty_on_hand, unit_cost, reference_price, image_file_or_url and category.</p>
       <p class="field-hint">image_file_or_url takes the name of a built-in picture, like towels or mugs. A web address is noted but not loaded in this demo.</p>
       <div class="btn-row"><button type="button" class="btn" data-action="csv-template">Download the template</button><button type="button" class="btn" data-action="csv-sample">Try the sample file</button></div>
       <h2 class="section-title">2. Choose your file</h2>
@@ -2665,13 +2708,19 @@ function csvView() {
 
 function importCsv() {
   const c = ui.csv;
-  if (!c || !c.text) return;
+  if (!c) return;
   const out = productRowsFromCsv(c.text, { existingSkus: sellerProducts().map((row) => row.sku), knownImages: [...BUILT_IN] });
   const good = out.rows.filter((row) => !row.errors.length);
   if (!good.length) { render({ keepScroll: true }); return; }
   state.products = state.products || [];
+  const before = state.products.length;
   for (const row of good) state.products.push({ id: `p-${nowMs().toString(36)}${(++pidSerial).toString(36)}`, sellerId: me().id, description: "", createdAt: nowMs(), ...row.product });
-  persist();
+  if (!persist(true)) {
+    state.products.length = before;
+    c.note = "That is too much to keep in this browser, so nothing was imported. Try a smaller file.";
+    render({ keepScroll: true });
+    return;
+  }
   ui.csv = null;
   location.hash = "#/products";
   const said = `Imported ${good.length} ${good.length === 1 ? "product" : "products"}.` + (out.rows.length > good.length ? ` ${out.rows.length - good.length} skipped.` : "");
@@ -2761,13 +2810,14 @@ function forecastOut(ctx, compact) {
   const n = ctx.listing.quantity;
   const known = ctx.unitCost != null;
   const range = (r, fmt = (x) => x) => (r.p10 === r.p90 ? fmt(r.p50) : `${fmt(r.p10)} to ${fmt(r.p90)}`);
+  const chance = Math.round(s.sellOutChance * 100);
   const head = s.units.p50 < 1
-    ? `<p class="fc-headline"><strong>Most runs sell nothing</strong> at these prices. Try a lower floor or a longer run.</p>`
-    : `<p class="fc-headline">Typical result: <strong>${s.units.p50} of ${n} units</strong> sell at about <strong>${money(s.finalPrice.p50)}</strong> each.</p>`;
+    ? `<p class="fc-headline"><strong>Most runs sell nothing</strong> at these prices (${chance}% chance it sells out). Try a lower floor or a longer run.</p>`
+    : `<p class="fc-headline"><strong>${chance}% chance it sells out.</strong> Typical: <strong>${s.units.p50} of ${n} units</strong> at about <strong>${money(s.finalPrice.p50)}</strong> each · could be anywhere from ${s.units.p10} to ${s.units.p90}. It swings, so treat it as a rough guide.</p>`;
   const stats = `<dl class="meta fc-stats">
     <div><dt>Units sold</dt><dd>${range(s.units)}</dd></div>
     <div><dt>Final price</dt><dd>${s.finalPrice ? range(s.finalPrice, money) : "No sale"}</dd></div>
-    <div><dt>Chance it sells out</dt><dd>${Math.round(s.sellOutChance * 100)}%</dd></div>
+    <div><dt>Chance it sells out</dt><dd>${chance}%</dd></div>
     <div><dt>Sales</dt><dd>${money(s.revenue.p50)}</dd></div>
     <div><dt>Profit after fee</dt><dd>${known ? `${money(s.profit.p50)} (${range(s.profit, money)})` : "Add your unit cost"}</dd></div>
     <div><dt>Profit per day</dt><dd>${known ? money(s.profitPerDay.p50) : "Add your unit cost"}</dd></div>
@@ -2779,9 +2829,14 @@ function forecastOut(ctx, compact) {
   const curve = `<h3 class="fc-sub">How long should it run?</h3>
     <table class="plain fc-table"><thead><tr><th>Run for</th><th>Units sold</th><th>Sold</th><th>Sells out</th></tr></thead><tbody>${f.curve.rows.map((row) => `<tr${row.hours === near.hours ? ` class="on"` : ""}><td>${hoursText(row.hours)}</td><td>${row.units.p50}</td><td>${Math.round(row.sellThrough.p50)}%</td><td>${Math.round(row.sellOutChance * 100)}%</td></tr>`).join("")}</tbody></table>
     <p class="seller-line">${f.curve.bestHours ? `Shortest run that typically sells at least ${f.curve.target}%: <strong>${hoursText(f.curve.bestHours)}</strong>.` : `No run up to 7 days typically sells ${f.curve.target}% at these prices. Try a lower floor.`} The highlighted row is closest to your run time.</p>`;
+  const base = f.sensitivity[0];
+  const sameAsBase = (row) => !row.invalid && row.label !== "As set" && base && !base.invalid && row.units.p50 === base.units.p50 && row.sellOutChance === base.sellOutChance && (row.finalPrice ? row.finalPrice.p50 : null) === (base.finalPrice ? base.finalPrice.p50 : null);
+  const flat = f.sensitivity.filter(sameAsBase);
+  const shownSens = f.sensitivity.filter((row) => !sameAsBase(row));
+  const flatNote = flat.length ? `<p class="seller-line">Left out because they change nothing: ${esc(flat.map((row) => row.label.toLowerCase()).join(", "))}. Most runs sell down to the floor, so the floor is what sets your price.</p>` : "";
   const sens = `<h3 class="fc-sub">If you move the prices 10%</h3>
-    <table class="plain fc-table"><thead><tr><th>If</th><th>Units</th><th>Price</th><th>${known ? "Profit" : "Sales"}</th></tr></thead><tbody>${f.sensitivity.map((row) => row.invalid ? `<tr><td>${esc(row.label)}</td><td colspan="3">Not valid</td></tr>` : `<tr${row.label === "As set" ? ` class="on"` : ""}><td>${esc(row.label)}</td><td>${row.units.p50}<small>${Math.round(row.sellOutChance * 100)}% sell out</small></td><td>${row.finalPrice ? money(row.finalPrice.p50) : "none"}</td><td>${money((known ? row.profit : row.revenue).p50)}</td></tr>`).join("")}</tbody></table>`;
-  return `<div class="forecast"><p class="kicker">Forecast, only you see this</p>${head}${stats}${curve}${sens}${foot}</div>`;
+    <table class="plain fc-table"><thead><tr><th>If</th><th>Units</th><th>Price</th><th>${known ? "Profit" : "Sales"}</th></tr></thead><tbody>${shownSens.map((row) => row.invalid ? `<tr><td>${esc(row.label)}</td><td colspan="3">Not valid</td></tr>` : `<tr${row.label === "As set" ? ` class="on"` : ""}><td>${esc(row.label)}</td><td>${row.units.p50}<small>${Math.round(row.sellOutChance * 100)}% sell out</small></td><td>${row.finalPrice ? money(row.finalPrice.p50) : "none"}</td><td>${money((known ? row.profit : row.revenue).p50)}</td></tr>`).join("")}</tbody></table>`;
+  return `<div class="forecast"><p class="kicker">Forecast, only you see this</p>${head}${stats}${curve}${sens}${flatNote}${foot}</div>`;
 }
 
 function currentFcCtx() {
@@ -3037,6 +3092,19 @@ function alignNav(navEl) {
   navEl.style.clipPath = clipLeft > 0.5 || clipRight > 0.5
     ? `inset(0px ${Math.max(0, clipRight)}px 0px ${Math.max(0, clipLeft)}px)`
     : "";
+  navCue(navEl);
+  if (!navEl.dataset.cue) { navEl.dataset.cue = "1"; navEl.addEventListener("scroll", () => navCue(navEl), { passive: true }); }
+}
+
+/** Shows the little arrows only when there are more menu items off that edge. */
+function navCue(navEl) {
+  const wrap = navEl.parentElement;
+  if (!wrap) return;
+  const max = navEl.scrollWidth - navEl.clientWidth;
+  const left = wrap.querySelector(".nav-arrow.left");
+  const right = wrap.querySelector(".nav-arrow.right");
+  if (left) left.hidden = !(navEl.scrollLeft > 4);
+  if (right) right.hidden = !(max > 4 && navEl.scrollLeft < max - 4);
 }
 
 function armPhotos() {

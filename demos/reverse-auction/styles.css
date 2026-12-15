@@ -451,7 +451,7 @@ a:hover { color: var(--ink); }
   padding: 8px 0;
 }
 .check input { width: 22px; height: 22px; margin-top: 2px; flex: 0 0 auto; }
-.stepper { display: flex; gap: 6px; list-style: none; margin: 8px 0 12px; padding: 0; overflow-x: auto; }
+.stepper { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 8px 0 12px; padding: 0; }
 .stepper button {
   min-height: 44px;
   padding: 0 10px;
@@ -696,3 +696,14 @@ a:hover { color: var(--ink); }
 .panel .field-hint + .stack { margin-top: 8px; }
 @media (min-width: 700px) { .kpis { grid-template-columns: repeat(3, 1fr); } }
 .clock-note { display: block; }
+/* Menu strip: arrows show when there are more items off an edge (M2 QA) */
+.nav-wrap { position: relative; }
+.nav-arrow {
+  position: absolute; top: 2px; bottom: 2px; width: 40px; border: 0; padding: 0; cursor: pointer;
+  font-size: 1.7rem; line-height: 1; font-weight: 700; color: var(--ink); z-index: 2;
+}
+.nav-arrow[hidden] { display: none; }
+.nav-arrow.right { right: 0; border-radius: 0 999px 999px 0; background: linear-gradient(to right, transparent, #ece6dc 62%); text-align: right; padding-right: 8px; }
+.nav-arrow.left { left: 0; border-radius: 999px 0 0 999px; background: linear-gradient(to left, transparent, #ece6dc 62%); text-align: left; padding-left: 8px; }
+.csv-good { margin-top: 10px; }
+.csv-good summary { cursor: pointer; font-weight: 650; min-height: 32px; }

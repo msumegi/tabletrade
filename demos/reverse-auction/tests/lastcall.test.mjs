@@ -229,3 +229,19 @@ test("sample buyers claim only their unfilled part, and only when the price is w
   assert.equal(simulatedClaim({ bid: { maxPrice: 80 }, unfilled: 2, price: 90 }), 0);
   assert.equal(simulatedClaim({ bid: { maxPrice: 95 }, unfilled: 0, price: 90 }), 0, "a buyer who filled is not chased");
 });
+
+test("cap 2 and 7 unsold: 2 offered, 5 go back to the seller", () => {
+  const bids = [bid("a", "u-a", 3, 120, 1)];
+  const listing = lot({ lastCall: { ...LAST_CALL_DEFAULTS, maxUnits: 2 } });
+  const result = closeOut({ listing, book: clearBook({ quantity: 10, schedule: SCHEDULE, bids }), bids, now: END + 1 });
+  assert.equal(result.unsold, 7);
+  assert.equal(result.capacity, 2);
+  assert.equal(result.leftover, 7);
+});
+
+test("with no cap, unsold and capacity are the same", () => {
+  const bids = [bid("a", "u-a", 3, 120, 1)];
+  const result = closeOut({ listing: lot(), book: clearBook({ quantity: 10, schedule: SCHEDULE, bids }), bids, now: END + 1 });
+  assert.equal(result.unsold, 7);
+  assert.equal(result.capacity, 7);
+});
