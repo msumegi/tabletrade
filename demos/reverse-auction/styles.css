@@ -900,3 +900,7 @@ html { scroll-padding-bottom: 110px; }
 .bid-card { position: relative; z-index: 3; }
 .lastcall-card { position: relative; z-index: 2; }
 .claim-bar { z-index: 6; }
+
+/* QA M5 nits: tap targets and scroll margins */
+.fee-line a, .field-hint a, .screen-hint a { display: inline-block; min-height: 24px; line-height: 24px; }
+.claim-bar, .lastcall-card, .replay-panel { scroll-margin-top: calc(var(--header, 120px) + 16px); }

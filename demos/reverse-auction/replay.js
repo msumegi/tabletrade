@@ -42,7 +42,7 @@ export function narrate({ listing, before, after, bid, number, total }) {
       : "Accepted at the clock price, " + dollars(after.clockPrice) + ".");
   } else {
     const need = unitsUntilPrice(listing.schedule, bid.maxPrice, after.units);
-    parts.push("Pending. The clock is " + dollars(after.clockPrice) + " and this bid waits for " + dollars(bid.maxPrice) + (need ? " (" + need + " more " + (need === 1 ? "unit" : "units") + " to accept first)." : "."));
+    parts.push("Pending. The clock is " + dollars(after.clockPrice) + " and this bid waits for " + dollars(bid.maxPrice) + (need ? ", the price the clock reaches once " + (after.units + need) + " of the " + listing.quantity + " units are claimed." : "."));
   }
   if (alsoFilled.length) parts.push(alsoFilled.length + " waiting " + (alsoFilled.length === 1 ? "bid" : "bids") + " (" + alsoUnits + " " + (alsoUnits === 1 ? "unit" : "units") + ") " + (alsoFilled.length === 1 ? "is" : "are") + " accepted now that the clock has reached " + (alsoFilled.length === 1 ? "it" : "them") + ".");
   if (after.soldOut) parts.push("All " + listing.quantity + " units are sold. Everyone pays " + dollars(after.clockPrice) + ".");
@@ -52,4 +52,23 @@ export function narrate({ listing, before, after, bid, number, total }) {
 /** The book for a list of bids, as the engine sees it. */
 export function bookOfBids(listing, bids) {
   return clearBook({ quantity: listing.quantity, schedule: listing.schedule, bids });
+}
+
+const WINDOW_AFTER = 5 * 60 * 60 * 1000;
+const WINDOW_BEFORE = 18 * 60 * 1000;
+
+/**
+ * The early-bid example must always be playable. If its time window has run out (or never started)
+ * and the lot is not sold out, give it a fresh one. Existing sample bids stay. force=true also restarts the start time.
+ * Returns true when it changed the lot.
+ */
+export function reopenReplay(listing, bids, now, force = false) {
+  if (!listing || !listing.replay) return false;
+  const mine = (bids || []).filter((bid) => bid.listingId === listing.id);
+  const book = clearBook({ quantity: listing.quantity, schedule: listing.schedule, bids: mine });
+  const outside = now >= listing.end || now < listing.start;
+  if (!force && (book.soldOut || !outside)) return false;
+  if (force || !mine.length || now < listing.start) listing.start = now - WINDOW_BEFORE;
+  listing.end = now + WINDOW_AFTER;
+  return true;
 }

@@ -82,7 +82,7 @@ export const specsToLines = (specs) => (specs || []).map((row) => row[0] + ": " 
 
 /** CSV cells: bullets and box items split on |, specs as Name=Value|Name=Value. */
 export function detailsFromCsv({ about_bullets = "", specs = "", in_the_box = "", manufacturer_url = "" }) {
-  const split = (value) => String(value ?? "").split("|").map(text).filter(Boolean);
+  const split = (value) => String(value ?? "").split(/(?<!\\)\|/).map((part) => text(part.replaceAll("\\|", "|"))).filter(Boolean);
   const pairs = split(specs).map((part) => {
     const at = part.indexOf("=");
     return at > 0 ? [text(part.slice(0, at)), text(part.slice(at + 1))] : [part, ""];
@@ -93,7 +93,8 @@ export function detailsFromCsv({ about_bullets = "", specs = "", in_the_box = ""
   if (text(manufacturer_url) && !link) warnings.push("manufacturer_url must start with http:// or https://. It was left out.");
   return { details: cleanDetails({ bullets: split(about_bullets), specs: pairs, inBox: split(in_the_box), link }), warnings };
 }
+const pipe = (value) => String(value ?? "").replaceAll("|", "\\|");
 export const detailsToCsv = (d) => ({
-  about_bullets: (d?.bullets || []).join("|"), specs: (d?.specs || []).map((row) => row[0] + "=" + row[1]).join("|"),
-  in_the_box: (d?.inBox || []).join("|"), manufacturer_url: d?.link || "",
+  about_bullets: (d?.bullets || []).map(pipe).join("|"), specs: (d?.specs || []).map((row) => pipe(row[0]) + "=" + pipe(row[1])).join("|"),
+  in_the_box: (d?.inBox || []).map(pipe).join("|"), manufacturer_url: d?.link || "",
 });

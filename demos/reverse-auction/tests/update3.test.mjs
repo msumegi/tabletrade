@@ -4,9 +4,13 @@ import { buildLinearSchedule, clearBook, feeRate, settlement, FEE_TIERS } from "
 import { replayPlan, narrate, unitsUntilPrice, bookOfBids } from "../replay.js";
 import { saleFee, feeTable } from "../fees.js";
 import { salesByStep } from "../stats.js";
-import { defaultDetails, detailsFor, detailsFromCsv, safeLink, linesToSpecs } from "../productinfo.js";
+import { detailsToCsv, defaultDetails, detailsFor, detailsFromCsv, safeLink, linesToSpecs } from "../productinfo.js";
 import { productRowsFromCsv, productsToCsv, PRODUCT_COLUMNS } from "../csv.js";
 import { createSeed } from "../seed.js";
+import { ensureReplayLot, migrateState } from "../state.js";
+import { reopenReplay } from "../replay.js";
+import { listingPhase } from "../engine.js";
+import { readFileSync } from "node:fs";
 
 // The client's example: 10 units, price steps at 0, 5 and 10 units.
 const lot = { id: "ex", quantity: 10, floorPrice: 39, schedule: [{ qty: 0, price: 59 }, { qty: 5, price: 49 }, { qty: 10, price: 39 }] };
@@ -172,4 +176,66 @@ test("the seeded copy-paper history gives the seller three price steps", () => {
   assert.deepEqual(paper.steps.map((row) => [row.price, row.units]).sort((a, b) => a[0] - b[0]), [[40, 20], [46, 14], [50, 7]]);
   assert.equal(paper.units, 41);
   assert.equal(paper.revenue, 800 + 644 + 350);
+});
+
+const liveAt = (state, now) => {
+  const lot = state.listings.find((row) => row.id === "lot-earbuds");
+  const book = bookOfBids(lot, state.bids.filter((row) => row.listingId === lot.id));
+  return listingPhase(lot, book, now, null);
+};
+
+test("an older real save gets a fresh, playable earbuds window", () => {
+  const saved = JSON.parse(readFileSync(new URL("./fixtures/older-save-v1.json", import.meta.url), "utf8"));
+  const old = saved.listings.find((row) => row.id === "lot-earbuds");
+  assert.equal(old.quantity, 6, "the saved lot is the old 6-unit one");
+  const now = old.end + 3 * 60 * 60 * 1000; // visiting hours after the old window ended
+  const next = ensureReplayLot(JSON.parse(JSON.stringify(migrateState(saved))), now);
+  const lot = next.listings.find((row) => row.id === "lot-earbuds");
+  assert.equal(lot.quantity, 10);
+  assert.equal(lot.replay, true);
+  assert.ok(lot.start <= now && lot.end > now, "the window covers now");
+  assert.equal(liveAt(next, now), "live");
+  assert.equal(next.bids.filter((row) => row.listingId === "lot-earbuds" && row.simulated).length, 0);
+});
+
+test("a first visit more than 5 hours ago still opens the replay", () => {
+  const t0 = 1_700_000_000_000;
+  const seed = createSeed(t0);
+  assert.equal(liveAt(seed, t0 + 60_000), "live");
+  const later = t0 + 9 * 60 * 60 * 1000;
+  assert.notEqual(liveAt(seed, later), "live", "the old window really has run out");
+  ensureReplayLot(seed, later);
+  assert.equal(liveAt(seed, later), "live");
+});
+
+test("Start over reopens a finished replay; a sold-out one is left alone until then", () => {
+  const t0 = 1_700_000_000_000;
+  const seed = createSeed(t0);
+  const lot = seed.listings.find((row) => row.id === "lot-earbuds");
+  const plan = replayPlan(lot);
+  plan.forEach((step, index) => seed.bids.push({ id: "r" + index, listingId: lot.id, userId: "u" + index, quantity: step.quantity, maxPrice: step.maxPrice, time: t0 + index, simulated: true }));
+  const later = t0 + 9 * 60 * 60 * 1000;
+  assert.equal(reopenReplay(lot, seed.bids, later), false, "sold out: nothing to reopen");
+  seed.bids = seed.bids.filter((row) => !row.simulated);
+  assert.equal(reopenReplay(lot, seed.bids, later, true), true);
+  assert.equal(liveAt(seed, later), "live");
+});
+
+test("a pending bid says how many units must be claimed, not 'more units'", () => {
+  const lot = createSeed(1_700_000_000_000).listings.find((row) => row.id === "lot-earbuds");
+  const bid = { id: "x", listingId: lot.id, userId: "u", quantity: 1, maxPrice: 39, time: 1 };
+  const before = bookOfBids(lot, []);
+  const after = bookOfBids(lot, [bid]);
+  const text = narrate({ listing: lot, before, after, bid, number: 1, total: 6 });
+  assert.match(text, /once 10 of the 10 units are claimed/);
+  assert.doesNotMatch(text, /more units/);
+});
+
+test("CSV details keep a pipe typed inside a bullet or spec", () => {
+  const d = { bullets: ["Fast | light", "Plain"], specs: [["Size", "S | M"]], inBox: ["Case | cable"], link: "" };
+  const cells = detailsToCsv(d);
+  const back = detailsFromCsv({ about_bullets: cells.about_bullets, specs: cells.specs, in_the_box: cells.in_the_box, manufacturer_url: "" });
+  assert.deepEqual(back.details.bullets, d.bullets);
+  assert.deepEqual(back.details.specs, d.specs);
+  assert.deepEqual(back.details.inBox, d.inBox);
 });

@@ -7,6 +7,7 @@
 import { LAST_CALL_DEFAULTS } from "./engine.js";
 import { newAutopilot } from "./autopilot.js";
 import { createSeed } from "./seed.js";
+import { reopenReplay } from "./replay.js";
 
 export const STATE_VERSION = 3;
 
@@ -16,11 +17,13 @@ export const STATE_VERSION = 3;
  */
 export function ensureReplayLot(next, now = Date.now()) {
   const lot = next.listings.find((listing) => listing.id === "lot-earbuds");
-  if (!lot || lot.replay) return next;
+  if (!lot) return next;
+  if (lot.replay) { reopenReplay(lot, next.bids, now); return next; }
   const fresh = createSeed(now).listings.find((listing) => listing.id === "lot-earbuds");
   if (!fresh) return next;
   Object.assign(lot, { quantity: fresh.quantity, floorPrice: fresh.floorPrice, schedule: fresh.schedule, stepMode: fresh.stepMode, replay: true, showPending: true });
   if (Array.isArray(next.bids)) next.bids = next.bids.filter((bid) => bid.listingId !== "lot-earbuds" || !bid.simulated);
+  reopenReplay(lot, next.bids, now, true); // the old window belonged to the old 6-unit lot: start a fresh one
   return next;
 }
 
