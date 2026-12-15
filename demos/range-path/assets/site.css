@@ -507,10 +507,11 @@ textarea { min-height: 8rem; resize: vertical; }
 
 .sources { padding-left: 1.15rem; }
 .sources a {
-  display: inline-flex;
-  align-items: center;
+  display: inline-block;
+  max-width: 100%;
   min-height: 44px;
-  padding: 0.35rem 0;
+  padding: 0.55rem 0 0.15rem;
+  overflow-wrap: anywhere;
 }
 
 .q { padding: 0.9rem; margin: 0 0 0.8rem; }
