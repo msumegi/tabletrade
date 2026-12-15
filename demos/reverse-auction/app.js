@@ -179,7 +179,7 @@ const TOUR = [
   { title: "Forecast and profit", body: "Open any lot you have listed to see its forecast and compare setups side by side. Only the seller sees this. The figures are a sample, not a promise.", target: "calc", hash: "#/calculator/lot-example", user: "u-morgan" },
   { title: "The seller dashboard", body: "How your finished lots did: units sold, sell-through, revenue, profit after fees, and revenue by day. Only you see it.", target: "kpis", hash: "#/dashboard", user: "u-morgan" },
   { title: "Autopilot", body: "A store that sells by itself. When a lot ends, it lists more from your stock using your rules, and never goes under your floor or your cost plus your margin. It asks you first by default. It runs on a simulated clock here.", target: "autopilot", hash: "#/dashboard", user: "u-morgan" },
-  { title: "The Test Lab", body: "Load a ready-made scenario, play as anyone, and fast-forward the clock to watch whole weeks happen. The sample shops and buyers are all made up. It is in the More menu too.", target: "lab-scen", hash: "#/lab", user: "u-morgan" },
+  { title: "The Test Lab", body: "Load a ready-made scenario, play as anyone, and fast-forward the clock to watch whole weeks happen. The sample shops and buyers have invented names; any match with a real business is a coincidence. It is in the More menu too.", target: "lab-scen", hash: "#/lab", user: "u-morgan" },
   { title: "The wish list", body: "Buyers write what they want and how many. Sellers see the same counts. When a matching lot appears, a buyer who asked for an alert gets one.", target: "wishlist", hash: "#/wishlist", user: "u-morgan" },
 ];
 
@@ -349,7 +349,7 @@ function icon(name) {
 }
 
 function mark() {
-  return `<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#172033"/><path d="M14 20h36L32 38 14 20z" fill="#c9853a"/><path d="M22 42h20M26 48h12" stroke="#f4efe6" stroke-width="3" stroke-linecap="round"/></svg>`;
+  return `<svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#4338ff"/><path d="M14 20h36L32 38 14 20z" fill="#ffffff"/><path d="M22 42h20M26 48h12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/></svg>`;
 }
 
 const BUILT_IN = new Set(Object.keys(TONES));
@@ -375,7 +375,7 @@ function initialsOf(listing) {
 }
 
 function builtShot(file, alt, sizes, eager, frame) {
-  const tone = TONES[file] || { color: "#e7e1d6", blur: "" };
+  const tone = TONES[file] || { color: "#edeef5", blur: "" };
   const style = `background-color:${tone.color}${tone.blur ? `;background-image:url(&quot;${tone.blur}&quot;)` : ""}`;
   const set = (ext) => [480, 800, 1200].map((w) => `images/${file}-${w}.${ext} ${w}w`).join(", ");
   return `<div class="${frame} shot" style="${style}"><picture>
@@ -864,7 +864,7 @@ function howView() {
       <section class="panel"><h2>Adding many products with a CSV</h2><p>Save your spreadsheet as a CSV file. The first row is the column names: sku, title, brand, manufacturer, model, packaging, qty_on_hand, unit_cost, reference_price, image_file_or_url and category. Only sku and title are needed. Choose the file on the Import page and check the preview. Rows with a problem say what to fix and are skipped, and the good rows still import. There is a template to download and a sample file to try. The file is read on your device and never uploaded.</p></section>
       <section class="panel"><h2>Photos</h2><p>Add up to five photos to a product or a lot. They are shrunk and kept only in this browser, never uploaded. Buyers swipe through them on the lot page and tap one to see it larger. Clearing your browser data, or using Reset demo, removes them.</p></section>
       <section class="panel"><h2>The forecast</h2><p>While you set prices, the forecast tries your plan against a crowd of sample buyers, each with their own top price, hundreds of times. It shows a typical result and a range: units sold, final price, profit, and the chance of selling out. It also shows how long to run the lot and what happens if you move the start price or the floor by 10%. It is a model with sample buyers, <strong>not a prediction</strong>. Real demand will differ. The Forecast page does the same for a lot you have already listed.</p></section>
-      <section class="panel"><h2>The demo world</h2><p>The demo comes with about 30 sample shops and 80 sample buyers, all made up. Their lots sit next to the classic ones. Each buyer is one of four kinds: a bargain hunter, a stock-up buyer, an impulse buyer, or a group bidder. They behave differently, so lots fill in different ways. Prices are estimates for the demo, not real market prices.</p></section>
+      <section class="panel"><h2>The demo world</h2><p>The demo comes with about 30 sample shops and 80 sample buyers, with invented names; any match with a real business is a coincidence. Their lots sit next to the classic ones. Each buyer is one of four kinds: a bargain hunter, a stock-up buyer, an impulse buyer, or a group bidder. They behave differently, so lots fill in different ways. Prices are estimates for the demo, not real market prices.</p></section>
       <section class="panel"><h2>The Test Lab</h2><p>Open <a href="#/lab">Test Lab</a> from the More menu. Load a ready-made scenario in one tap, play as any seller or buyer, add more buyers, make your own test store, and move the clock forward an hour, a day, or a whole week. The clock is simulated. In a real store a server would run it around the clock. Reset demo, or load the classic demo, puts everything back.</p></section>
       <section class="panel"><h2>Autopilot</h2><p>Autopilot is a store that sells by itself. When a lot ends it lists more of the same product from your stock, using simple rules you set: how long a lot runs, how many units, how high to start, and how low to go. It never prices below your floor or your cost plus your minimum margin, never lists more than you have, and never opens more lots than you allow. It lowers its start price after two weak lots and raises it after a quick sell-out. By default it asks you to approve each batch. You can stop it at any time. You see what it did in the <a href="#/dashboard">Dashboard</a>.</p></section>
       <section class="panel"><h2>The seller dashboard</h2><p>Units sold, how much of each lot sold, revenue, profit after fees, the average price compared with your start and floor, units recovered at last call, how long it takes to sell out, and a chart of revenue by day. Only the seller sees it.</p></section>
@@ -965,6 +965,7 @@ function card(listing, first) {
       ${phase === "closeout" ? `<p class="seller-line"><strong>Last call:</strong> anyone who bid can claim what is left at ${money(book.clockPrice)}</p>` : ""}
       <p class="model">${esc(listing.brand)} · ${esc(listing.model)}${listing.sku ? ` · SKU ${esc(listing.sku)}` : ""}</p>
       <p class="price">${money(shown)}</p>
+      ${phase === "upcoming" ? "" : `<div class="meter card-meter" role="img" aria-label="${book.units} of ${listing.quantity} claimed"><span style="width:${Math.max(0, Math.min(100, (book.units / listing.quantity) * 100))}%"></span></div>`}
       <p class="seller-line">${esc(seller.company)} · ${esc(SELLER_LABEL[seller.sellerType])}${rating ? ` · <span class="stars" aria-label="${rating.toFixed(1)} stars">${stars(rating)}</span>` : ""}</p>
       <dl class="meta">${facts}</dl>
       ${phase === "live" && canSeePending(listing) && pendingUnits(listing, book) ? `<p class="seller-line">${countUnits(pendingUnits(listing, book))} waiting below the clock</p>` : ""}
@@ -1005,7 +1006,8 @@ function listingView(id) {
         <div class="card-top"><span class="pill ${phase}">${phase === "live" ? "Live" : phase === "upcoming" ? "Upcoming" : phase === "closeout" ? "Last call" : "Closed"}</span><span class="seller-line">${esc(seller.company)}</span></div>
         <p class="kicker">${priceLabel}</p>
         <p class="now-price" id="clock-price" data-tour="clock">${money(priceValue)}</p>
-        <div class="meter" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, (book.units / listing.quantity) * 100))}%"></span></div>
+        <div class="stock-row"><b>${book.units + (phase === "closed" ? call.awardedUnits : 0)} of ${listing.quantity} claimed</b><span>${phase === "live" ? `${left} left` : phase === "closeout" ? "last call open" : "finished"}</span></div>
+        <div class="meter" role="img" aria-label="${book.units} of ${listing.quantity} claimed"><span style="width:${Math.max(0, Math.min(100, (book.units / listing.quantity) * 100))}%"></span></div>
         <dl class="meta">
           <div><dt>Start</dt><dd>${esc(stamp(listing.start))}</dd></div>
           <div><dt>End</dt><dd>${esc(stamp(listing.end))}</dd></div>
@@ -1194,14 +1196,16 @@ function lastCallBox(listing, book) {
     : `The final price ${money(offer.price)} is within your maximum of ${money(offer.maxPrice)}.`;
   return `${head}
     <div class="lastcall-card" data-tour="lastcall-claim">
-      <p><strong>${where} ${countUnits(offer.qtyOffered)} ${offer.qtyOffered === 1 ? "is" : "are"} left.</strong></p>
+      <p><strong>${where} ${countUnits(offer.qtyOffered)} ${offer.qtyOffered === 1 ? "is" : "are"} available to claim.</strong></p>
       <p class="callout"><strong>This is a new offer at a new price, and it is your choice.</strong> ${price} Your bid itself is unchanged and never pays more than your maximum. You pay the last-call price only for units you tap Claim on.</p>
       <p class="seller-line">1 unit: ${money(money1(1).total)} with shipping and insurance${offer.qtyOffered > 1 ? ` · all ${offer.qtyOffered}: ${money(money1(offer.qtyOffered).total)}` : ""}</p>
       ${state2}
-      ${picker}
-      <div class="btn-row">
-        <button type="button" class="btn primary" data-action="lc-claim" data-id="${esc(listing.id)}">${mine && mine.qtyClaimed > 0 ? "Update my claim" : `Claim at ${money(offer.price)} each`}</button>
-        <button type="button" class="btn" data-action="lc-pass" data-id="${esc(listing.id)}">No thanks</button>
+      <div class="claim-bar">
+        ${picker}
+        <div class="btn-row">
+          <button type="button" class="btn primary" data-action="lc-claim" data-id="${esc(listing.id)}">${mine && mine.qtyClaimed > 0 ? "Update my claim" : `Claim at ${money(offer.price)} each`}</button>
+          <button type="button" class="btn" data-action="lc-pass" data-id="${esc(listing.id)}">No thanks</button>
+        </div>
       </div>
       <p class="seller-line">Claims are filled in the order of the original bids: highest maximum first, then earliest. If the units run out before your turn you may get fewer than you asked for, or none, and the page will say so.</p>
     </div>${shortcut}`;
@@ -2468,8 +2472,10 @@ function productCards() {
   if (!rows.length) return `<p class="empty">${sellerProducts().length ? "No product matches that." : "No products yet. Add one, or import a CSV."}</p>`;
   return `<ul class="products">${rows.map((product) => {
     const ledger = ledgerFor(product);
+    const status = ledger.inLots > 0 ? ["live", "In a live lot"] : ledger.available < 1 ? ["closed", "None left"] : ledger.available <= 3 ? ["upcoming", "Low stock"] : ["closed", "Ready to list"];
     return `<li class="product">
       <span class="thumb">${thumbOf(product)}</span>
+      <div class="product-qty"><b>${ledger.available}</b><span>left to list</span><span class="pill ${status[0]}">${status[1]}</span></div>
       <div class="product-body">
         <p class="product-title"><strong>${esc(product.title)}</strong> <span class="model">${esc(product.sku)}</span></p>
         <p class="seller-line">${esc([product.brand, product.model, product.packaging].filter(Boolean).join(" · "))}</p>
@@ -2982,9 +2988,10 @@ function setRule(el, type) {
     if (!range || el.value === "" || !Number.isFinite(n)) return;
     const next = Math.max(range[0], Math.min(range[1], n));
     rule[key] = next;
-    if (type === "change") {
-      if (next !== n) { el.value = next; ruleNote(el, `Changed to ${next}. ${range[2]}`); } else ruleNote(el, "");
-    }
+    if (next !== n) {
+      if (type === "change") el.value = next;
+      ruleNote(el, `Changed to ${next}. ${range[2]}`);
+    } else ruleNote(el, "");
   }
   safePersist();
 }
@@ -3096,13 +3103,30 @@ document.addEventListener("keydown", (event) => {
   }
 });
 function alignNav(navEl) {
-  const current = navEl.querySelector("[aria-current='page']");
-  if (!current) return;
-  const viewOf = () => navEl.getBoundingClientRect();
-  const max = Math.max(0, navEl.scrollWidth - navEl.clientWidth);
-  const delta = current.getBoundingClientRect().left - viewOf().left;
-  navEl.scrollLeft = Math.max(0, Math.min(max, navEl.scrollLeft + delta));
-  const view = viewOf();
+  const align = () => {
+    const current = navEl.querySelector("[aria-current='page']");
+    if (!current) return;
+    const max = Math.max(0, navEl.scrollWidth - navEl.clientWidth);
+    const delta = current.getBoundingClientRect().left - navEl.getBoundingClientRect().left;
+    navEl.scrollLeft = Math.max(0, Math.min(max, navEl.scrollLeft + delta));
+  };
+  // The arrows sit beside the strip, not on it, so showing one changes the strip's width: settle twice.
+  navCue(navEl);
+  align();
+  navCue(navEl);
+  align();
+  navCue(navEl);
+  clipNav(navEl);
+  if (!navEl.dataset.cue) {
+    navEl.dataset.cue = "1";
+    navEl.addEventListener("scroll", () => { navCue(navEl); clipNav(navEl); }, { passive: true });
+  }
+}
+
+/** Hides a half-visible tab so no word is cut in two. */
+function clipNav(navEl) {
+  navEl.style.clipPath = "";
+  const view = navEl.getBoundingClientRect();
   let clipLeft = 0;
   let clipRight = 0;
   for (const chip of navEl.querySelectorAll("a")) {
@@ -3117,8 +3141,6 @@ function alignNav(navEl) {
   navEl.style.clipPath = clipLeft > 0.5 || clipRight > 0.5
     ? `inset(0px ${Math.max(0, clipRight)}px 0px ${Math.max(0, clipLeft)}px)`
     : "";
-  navCue(navEl);
-  if (!navEl.dataset.cue) { navEl.dataset.cue = "1"; navEl.addEventListener("scroll", () => navCue(navEl), { passive: true }); }
 }
 
 /** Shows the little arrows only when there are more menu items off that edge. */
