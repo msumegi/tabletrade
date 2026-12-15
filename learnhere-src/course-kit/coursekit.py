@@ -15,6 +15,8 @@ serves the repo root and these files hold the answers):
   projects.md, practice_more.py, legacy-blocks.json
 Also private:
   <private>/<slug>/questions.md   lesson quizzes + final exam bank
+  The build writes the bank to <private>/<slug>/exam-bank.json (private). Public JSON gets
+  finalExam.serverGraded = true and no bank. check-demo and publish-learnhere fail on any public bank.
 
 Outputs:
   demos/range-path/data/courses/<slug>.json
@@ -212,6 +214,7 @@ TOPIC_KEY = {
     "learners-licence-reading-prep": "benchmark",
     "google-workspace-canada": "benchmark",
     "health-care-words-canada": "benchmark",
+    "alberta-renting-tenant-rights": "benchmark",
 }
 # Bookkeeping and Everyday Math drop the per-lesson comparison field entirely.
 NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}
@@ -925,7 +928,7 @@ def normalize_office_meta(pdir, author="LearnHere"):
         shutil.move(tmp, path)
 
 
-def build(slug, private):
+def build(slug, private, with_bank=False):
     src = os.path.join(private, slug, "content")
     if not os.path.isdir(src):
         sys.exit(f"coursekit: no course source at {src}. Course source is private (it holds the answers) "
@@ -973,6 +976,7 @@ def build(slug, private):
         for made in os.listdir(pdir):
             if re.match(r"(lesson-\d\d-|capstone-|project-)", made):
                 office_meta.fix_file(os.path.join(pdir, made))
+                office_meta.pin_dates(os.path.join(pdir, made))  # fixed saved-date stamp: rebuilds are byte-identical
         json.dump(expected, open(os.path.join(private, slug, "expected-answers.json"), "w"), indent=1, default=str)
     legacy_path = os.path.join(src, "legacy-blocks.json")
     legacy = json.load(open(legacy_path)) if os.path.exists(legacy_path) else {}
@@ -1054,8 +1058,9 @@ def build(slug, private):
             "requireAllLessons": True,
             "draw": draw,
             "perLessonMin": int(course_meta.get("exam-per-lesson", 2)),
-            "bank": bank,
-            "questions": [],
+            # Public JSON never carries the bank (answerHash is an unsalted SHA-256: a public bank is an answer key).
+            # The full bank goes to <private>/<slug>/exam-bank.json instead. --with-bank is for scratch copies only.
+            **({"bank": bank, "questions": []} if with_bank else {"serverGraded": True}),
         },
         "lessons": lessons,
         "projects": projects,
@@ -1153,6 +1158,10 @@ def build(slug, private):
     meta_badges = parse_course_badges(course_meta)
     if meta_badges:
         course["badges"] = meta_badges
+    if not with_bank:
+        json.dump({"slug": slug, "draw": draw, "bank": bank}, open(os.path.join(private, slug, "exam-bank.json"), "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    else:
+        print("WARNING: --with-bank writes the exam bank into public JSON. Scratch copies only; tools/check-demo.mjs and publish-learnhere.mjs will refuse it.")
     out = os.path.join(DEMO, "data", "courses", slug + ".json")
     json.dump(course, open(out, "w", encoding="utf8"), indent=1, ensure_ascii=False)
     print(f"Wrote {out}: {len(lessons)} lessons, {sum(len(l['quiz']) for l in lessons)} quiz questions, "
@@ -1209,9 +1218,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["build", "sync-bytes"])
     ap.add_argument("slug")
+    ap.add_argument("--with-bank", action="store_true", help="scratch only: write the exam bank into public JSON (publish and check-demo refuse it)")
     ap.add_argument("--private", default=os.environ.get("LEARNHERE_PRIVATE", "/workspace/handoffs/learnhere-private"))
     a = ap.parse_args()
     if a.cmd == "sync-bytes":
         sync_bytes(a.slug)
     else:
-        build(a.slug, a.private)
+        build(a.slug, a.private, a.with_bank)

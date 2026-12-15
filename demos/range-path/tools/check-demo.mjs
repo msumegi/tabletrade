@@ -4,6 +4,7 @@ import fs from "fs";
 import crypto from "crypto";
 import path from "path";
 import { fileURLToPath } from "url";
+import { findBankLeaks } from "./bank-guard.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DISCLAIMER =
@@ -11,6 +12,8 @@ const DISCLAIMER =
 const SHORT = "Demo. Sample data. Not accredited.";
 const LIVE_SHORT = "LearnHere offers self-paced non-credit courses in Canada. Not accredited. Not legal, tax, financial, or medical advice.";
 const errors = [];
+// Hard fail: no exam bank or answer hashes may ship in any public file.
+findBankLeaks(root, { skipSourceTools: true }).forEach((message) => errors.push(message));
 
 function walk(dir, files = []) {
   fs.readdirSync(dir, { withFileTypes: true }).forEach((entry) => {
