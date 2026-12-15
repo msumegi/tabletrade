@@ -721,6 +721,9 @@ try {
   const mode = fs.statSync(path.join(tmpBackupDir, gzFiles[0])).mode & 0o777;
   assert.strictEqual(mode, 0o600, `Minor 12: Backup file mode must be 0600, got ${mode.toString(8)}`);
 
+  // Exam-bank leak guard: the clean site passes and every known leak variant fails (QA 2026-12-15).
+  execFileSync(process.execPath, [path.join(path.dirname(new URL(import.meta.url).pathname), "..", "demos", "range-path", "tools", "bank-guard-test.mjs")], { stdio: "inherit" });
+
   console.log("ALL 13 QA-HARDENED END-TO-END TESTS PASSED (B1-B7, M1-M12, MINORS):", {
     certId,
     coursesLoaded: health.json.coursesLoaded,
