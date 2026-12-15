@@ -604,7 +604,7 @@ export function createSeed(now = nowMs()) {
       brand: "Tideline",
       model: "TL-40",
       packaging: "Case of 10 retail boxes",
-      description: "The last-call example. Seven units are filled at $90 and two shops bid lower. Press Jump to close, then switch to Jordan Blake and claim the last-call offer.",
+      description: "The last-call example. Seven units are filled at $90 and three are left. Press Jump to close: everyone who bid can claim the last 3 at $90. Then switch to Jordan Blake or Casey Diaz and claim.",
       quantity: 10,
       floorPrice: 80,
       schedule: [

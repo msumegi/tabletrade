@@ -326,13 +326,17 @@ export function clearBook({ quantity, schedule, bids }) {
 /**
  * Last call.
  *
- * When a lot ends on time with units unsold, each bidder who did not fully
- * fill may claim their unfilled units at the final clearing price. That price
- * is the one every filled buyer already pays, and never below the floor, so
- * nobody is repriced and the seller never sells below the floor. A buyer
- * must tap to claim, because the price can be above their own maximum.
- * Claims are settled in the original bid order (compareBids), not by click
- * speed, when the window ends or as soon as everyone offered has answered.
+ * When a lot ends on time with units left, every buyer who bid on the lot is
+ * offered the leftover units at the final clearing price: buyers who filled
+ * (and may want more), buyers who filled part, and buyers whose maximum was
+ * below the price. It is a new, optional offer at a price the buyer chooses to
+ * take, separate from their bid, so a bid still never pays above its maximum.
+ * The price is the one every filled buyer already pays, and never below the
+ * floor. A buyer taps Claim and picks 1 up to the units left (or the seller's
+ * cap). Claims are filled in the original bid order (compareBids), not click
+ * speed, when the window ends or as soon as everyone offered has answered; a
+ * claim near the end of the line may be filled in part, or not at all.
+ * Units nobody claims go back to the seller.
  */
 export const LAST_CALL_WINDOWS = [
   { ms: 30 * 60 * 1000, label: "30 minutes" },
@@ -351,9 +355,10 @@ export function lastCallSettings(listing) {
   return { windowMs, maxUnits: cap >= 1 ? cap : null, endedAt: Number.isFinite(endedAt) ? endedAt : null };
 }
 
-/** When a sample buyer is offered the price: claim if it is within `tolerance` above their maximum. */
-export function simulatedClaim({ bid, qtyOffered, price, tolerance = 0.1 }) {
-  return cents(price) <= cents(Number(bid.maxPrice) * (1 + tolerance)) ? qtyOffered : 0;
+/** Sample buyers claim the part of their bid that did not fill, if the price is within `tolerance` above their maximum. */
+export function simulatedClaim({ bid, unfilled, price, tolerance = 0.1 }) {
+  if (!(unfilled > 0)) return 0;
+  return cents(price) <= cents(Number(bid.maxPrice) * (1 + tolerance)) ? unfilled : 0;
 }
 
 function claimQuantity(entry) {
@@ -370,7 +375,7 @@ const NO_LAST_CALL = Object.freeze({
 
 /**
  * Pure close-out. `claims` maps bid id to a quantity (0 = decline) or {quantity}.
- * `autoClaim({ bid, qtyOffered, price })` may answer for sample buyers.
+ * `autoClaim({ bid, qtyOffered, unfilled, price })` may answer for sample buyers.
  */
 export function closeOut({ listing, book, bids, claims = {}, now, autoClaim = null }) {
   const settings = lastCallSettings(listing);
@@ -386,18 +391,19 @@ export function closeOut({ listing, book, bids, claims = {}, now, autoClaim = nu
     .filter((bid) => bid.quantity > 0 && bid.id != null)
     .sort(compareBids);
   const price = roundMoney(Math.max(book.clockPrice, listing.floorPrice));
-  const offers = [];
-  for (const bid of ranked) {
-    const qtyOffered = bid.quantity - (filled.get(bid.id) || 0);
-    if (qtyOffered > 0) offers.push({ bidId: bid.id, userId: bid.userId, qtyOffered, price, maxPrice: bid.maxPrice, aboveBid: cents(price) > cents(bid.maxPrice) });
-  }
+  const unsold = quantity - book.units;
+  const capacity = settings.maxUnits == null ? unsold : Math.min(unsold, settings.maxUnits);
+  const offers = ranked.map((bid) => ({
+    bidId: bid.id, userId: bid.userId, qtyOffered: capacity, price, maxPrice: bid.maxPrice,
+    aboveBid: cents(price) > cents(bid.maxPrice), filled: filled.get(bid.id) || 0, wanted: bid.quantity,
+  }));
   if (!offers.length) return { ...NO_LAST_CALL, reason: "no-bidders" };
 
   const bidById = new Map(ranked.map((bid) => [bid.id, bid]));
   const answers = new Map();
   for (const offer of offers) {
     let ask = claimQuantity(claims[offer.bidId]);
-    if (ask === undefined && autoClaim) ask = claimQuantity(autoClaim({ bid: bidById.get(offer.bidId), qtyOffered: offer.qtyOffered, price }));
+    if (ask === undefined && autoClaim) ask = claimQuantity(autoClaim({ bid: bidById.get(offer.bidId), qtyOffered: offer.qtyOffered, unfilled: Math.max(0, offer.wanted - offer.filled), price }));
     if (ask !== undefined) answers.set(offer.bidId, Math.min(ask, offer.qtyOffered));
   }
   const allAnswered = offers.every((offer) => answers.has(offer.bidId));
@@ -405,8 +411,6 @@ export function closeOut({ listing, book, bids, claims = {}, now, autoClaim = nu
   const windowEnd = settings.endedAt == null ? natural : Math.min(natural, Math.max(Number(listing.end), settings.endedAt));
   const open = Number(now) < windowEnd && !allAnswered;
 
-  const unsold = quantity - book.units;
-  const capacity = settings.maxUnits == null ? unsold : Math.min(unsold, settings.maxUnits);
   let room = capacity;
   const awards = [];
   const statuses = offers.map((offer) => {
