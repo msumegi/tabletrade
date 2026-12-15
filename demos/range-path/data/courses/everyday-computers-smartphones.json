@@ -593,6 +593,7 @@
       "id": "l1-tryit-1",
       "label": "Number of laptops",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "56eec0ca6e21d07bd4754083"
      },
@@ -600,6 +601,7 @@
       "id": "l1-tryit-2",
       "label": "Kind for Duty phone",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a7ef7e022d82d25ff6e9ca37"
      }
@@ -616,6 +618,7 @@
       "id": "l1-more-1",
       "label": "Blank 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f5dde1036c8a6c571eb43745"
      },
@@ -623,6 +626,7 @@
       "id": "l1-more-2",
       "label": "Blank 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9acfb684972593e7d7c57233"
      },
@@ -630,6 +634,7 @@
       "id": "l1-more-3",
       "label": "Blank 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "137919434818dee3e5a18e72"
      }
@@ -1068,6 +1073,7 @@
       "id": "l2-tryit-1",
       "label": "Windows short-break shortcut",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c82f7d7a41071d0d977cb4cc"
      },
@@ -1075,6 +1081,7 @@
       "id": "l2-tryit-2",
       "label": "Mac short-break shortcut",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b9561c580c3a30bb3577f006"
      },
@@ -1082,6 +1089,7 @@
       "id": "l2-tryit-3",
       "label": "Settings category for updates",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fc505e08b596c6cc8d3df4ca"
      }
@@ -1098,6 +1106,7 @@
       "id": "l2-more-1",
       "label": "Moment A",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "74859ec449b534bce84db78e"
      },
@@ -1105,6 +1114,7 @@
       "id": "l2-more-2",
       "label": "Moment B",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e9d0a339da6eb42ad2487056"
      },
@@ -1112,6 +1122,7 @@
       "id": "l2-more-3",
       "label": "Moment C",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "727f1def40111639b9e77390"
      }
@@ -1547,6 +1558,7 @@
       "id": "l3-tryit-1",
       "label": "Lock this Windows PC",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f4a1414049eb728d087d90f9"
      },
@@ -1554,6 +1566,7 @@
       "id": "l3-tryit-2",
       "label": "Open File Explorer",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5ed68ed72233d999e211d89b"
      },
@@ -1561,6 +1574,7 @@
       "id": "l3-tryit-3",
       "label": "Quit the current app on a Mac",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0e4b88fff6bf7f4be7b9290d"
      }
@@ -1577,6 +1591,7 @@
       "id": "l3-more-1",
       "label": "Task 1 shortcut",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e90d13f26ac289299d93ad32"
      },
@@ -1584,6 +1599,7 @@
       "id": "l3-more-2",
       "label": "Task 2 shortcut",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "be6473a44a1587f01b7ad5eb"
      },
@@ -1591,6 +1607,7 @@
       "id": "l3-more-3",
       "label": "Task 3 shortcut",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "76455ef9297982e771a33a40"
      }
@@ -2163,6 +2180,7 @@
       "id": "l4-tryit-1",
       "label": "New name for the scan",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b7a52ff3d45e24a454a4c4f2"
      },
@@ -2170,6 +2188,7 @@
       "id": "l4-tryit-2",
       "label": "Number of PDF files in the inbox list",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f538c3d7ac645b23547fadd8"
      },
@@ -2177,6 +2196,7 @@
       "id": "l4-tryit-3",
       "label": "Empty folder name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c242f680a89c5a13f3dc55cd"
      }
@@ -2193,6 +2213,7 @@
       "id": "l4-more-1",
       "label": "Name that follows the rule",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "41e3f1272374df975f3742af"
      },
@@ -2200,6 +2221,7 @@
       "id": "l4-more-2",
       "label": "Reason code for the good name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3cfbb5df73aa2ebe34227e94"
      },
@@ -2207,6 +2229,7 @@
       "id": "l4-more-3",
       "label": "Reason code for the private number",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c2bd49ff39daea7d67e7c367"
      }
@@ -2645,6 +2668,7 @@
       "id": "l5-tryit-1",
       "label": "Number of files on USB only",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fcb136602a9241490e8e88f2"
      },
@@ -2652,6 +2676,7 @@
       "id": "l5-tryit-2",
       "label": "File saved only on this PC",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "bafd009da783992e50edba83"
      },
@@ -2659,6 +2684,7 @@
       "id": "l5-tryit-3",
       "label": "CSV file on USB only",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "df51ff3b2f24684259d1b512"
      }
@@ -2675,6 +2701,7 @@
       "id": "l5-more-1",
       "label": "Place for file A",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a977baa1013e86bc1dd60fb4"
      },
@@ -2682,6 +2709,7 @@
       "id": "l5-more-2",
       "label": "Place for file B",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "855fbc9bd0baf0878d8470c2"
      },
@@ -2689,6 +2717,7 @@
       "id": "l5-more-3",
       "label": "Place for file C",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5e1d43222d1d8721b194a2c6"
      }
@@ -3125,6 +3154,7 @@
       "id": "l6-tryit-1",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ba12b2d5e8725cf4e919589b"
      },
@@ -3132,6 +3162,7 @@
       "id": "l6-tryit-2",
       "label": "Attachment file name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cda5d720425dc7d698aa54ed"
      },
@@ -3139,6 +3170,7 @@
       "id": "l6-tryit-3",
       "label": "Number of Bcc addresses",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "1ce52090257974e8f15e2425"
      }
@@ -3155,6 +3187,7 @@
       "id": "l6-more-1",
       "label": "Missing item",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "033ed180206f6c23222860bf"
      },
@@ -3162,6 +3195,7 @@
       "id": "l6-more-2",
       "label": "Safer subject",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f1ad349e397456dea8ce16ba"
      },
@@ -3169,6 +3203,7 @@
       "id": "l6-more-3",
       "label": "Save-to folder",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "18efc992880b154e8cd9342f"
      }
@@ -3607,6 +3642,7 @@
       "id": "l7-tryit-1",
       "label": "Number of https tabs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "773da7fa69bdd2a605464aa4"
      },
@@ -3614,6 +3650,7 @@
       "id": "l7-tryit-2",
       "label": "Job Bank bookmark host",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c9c10667704fea70386986a6"
      },
@@ -3621,6 +3658,7 @@
       "id": "l7-tryit-3",
       "label": "Look-alike tab address",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a9d35302793e9d790875c3be"
      }
@@ -3637,6 +3675,7 @@
       "id": "l7-more-1",
       "label": "Official address",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6e2f9f9a51be4459ccac73f6"
      },
@@ -3644,6 +3683,7 @@
       "id": "l7-more-2",
       "label": "Look-alike reason code",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8279a9f408b36820bcebf642"
      },
@@ -3651,6 +3691,7 @@
       "id": "l7-more-3",
       "label": "New-tab shortcut",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f8e49d91dbdfddc22dfec6fd"
      }
@@ -4250,6 +4291,7 @@
       "id": "l8-tryit-1",
       "label": "Form number",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "64c42ddc9ee31b32f12f2425"
      },
@@ -4257,6 +4299,7 @@
       "id": "l8-tryit-2",
       "label": "Event name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3366e7085f1fb865f8afb7d2"
      },
@@ -4264,6 +4307,7 @@
       "id": "l8-tryit-3",
       "label": "Fee",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "439c67400eced782c5cb7fca"
      }
@@ -4280,6 +4324,7 @@
       "id": "l8-more-1",
       "label": "Folder",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cc47b774aaa346b04816dfb2"
      },
@@ -4287,6 +4332,7 @@
       "id": "l8-more-2",
       "label": "File name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b9b3bcce68a31b6c466f6e9a"
      },
@@ -4294,6 +4340,7 @@
       "id": "l8-more-3",
       "label": "Last step",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "625e64e40fe6f157c3d38635"
      }
@@ -4737,6 +4784,7 @@
       "id": "l9-tryit-1",
       "label": "Number of apps that need an update",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f08ce7f1e09cb510ccf1e622"
      },
@@ -4744,6 +4792,7 @@
       "id": "l9-tryit-2",
       "label": "Official Android store",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "915dd0e4cb84b66022c8bf17"
      },
@@ -4751,6 +4800,7 @@
       "id": "l9-tryit-3",
       "label": "Account type for hall email",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ec1953d0221bee286512911b"
      },
@@ -4758,6 +4808,7 @@
       "id": "l9-tryit-4",
       "label": "iPhone Settings item for a system update",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fcea098a010b3af42476e02e"
      }
@@ -4774,6 +4825,7 @@
       "id": "l9-more-1",
       "label": "Action for request A",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1b1e0bdda5b83f38d6c1c03d"
      },
@@ -4781,6 +4833,7 @@
       "id": "l9-more-2",
       "label": "Action for request B",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4798a25e8fe90a1a6af07f3d"
      },
@@ -4788,6 +4841,7 @@
       "id": "l9-more-3",
       "label": "Action for request C",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d1387d7fdbf80409416bf7e5"
      }
@@ -5226,6 +5280,7 @@
       "id": "l10-tryit-1",
       "label": "Minimum password length",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "6ebe6fdba080ed4b06fa6b87"
      },
@@ -5233,6 +5288,7 @@
       "id": "l10-tryit-2",
       "label": "Number of accounts with 2FA off",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "1063d48b990f98ee469c7478"
      },
@@ -5240,6 +5296,7 @@
       "id": "l10-tryit-3",
       "label": "Account with reuse found",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7d530a11c7151a447c7b17ed"
      }
@@ -5256,6 +5313,7 @@
       "id": "l10-more-1",
       "label": "Action for moment A",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "75650d4e44d0f396b3677c50"
      },
@@ -5263,6 +5321,7 @@
       "id": "l10-more-2",
       "label": "Action for moment B",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2f76beb60422852257bc3fc7"
      },
@@ -5270,6 +5329,7 @@
       "id": "l10-more-3",
       "label": "Action for moment C",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a4c292b16d733793d43d8be7"
      }
@@ -5869,6 +5929,7 @@
       "id": "l11-tryit-1",
       "label": "Number of scam messages",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b1c63d381b0e4c71db471c67"
      },
@@ -5876,6 +5937,7 @@
       "id": "l11-tryit-2",
       "label": "Safe sender",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "17cf93b9030508fbfb3dd124"
      },
@@ -5883,6 +5945,7 @@
       "id": "l11-tryit-3",
       "label": "Warning phrase in message 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9c0c793faa89a5fa15eda1ac"
      }
@@ -5899,6 +5962,7 @@
       "id": "l11-more-1",
       "label": "Action for message A",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "838e324f55ff285da03636b9"
      },
@@ -5906,6 +5970,7 @@
       "id": "l11-more-2",
       "label": "Action for message B",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5cba5f8d3261a32be62b7dcc"
      },
@@ -5913,6 +5978,7 @@
       "id": "l11-more-3",
       "label": "Action for message C",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b24b0b900b11b11ee4e5d302"
      }
@@ -6351,6 +6417,7 @@
       "id": "l12-tryit-1",
       "label": "Staff network",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2783cadecef90e8fe22399c2"
      },
@@ -6358,6 +6425,7 @@
       "id": "l12-tryit-2",
       "label": "Number of open networks",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2802a5453c949047b42a2c93"
      },
@@ -6365,6 +6433,7 @@
       "id": "l12-tryit-3",
       "label": "Look-alike network",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7e48fc65eb21110138d0d25c"
      }
@@ -6381,6 +6450,7 @@
       "id": "l12-more-1",
       "label": "Network for job A",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cd2e7837fb4caed91ca7ffc5"
      },
@@ -6388,6 +6458,7 @@
       "id": "l12-more-2",
       "label": "Network for job B",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a3d0a4f9e49b7ffa62e2d82d"
      },
@@ -6395,6 +6466,7 @@
       "id": "l12-more-3",
       "label": "Network for job C",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0c2c4a37148eeabd910d3764"
      }
@@ -6833,6 +6905,7 @@
       "id": "l13-tryit-1",
       "label": "First check",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "52d8721494c2f20506c34795"
      },
@@ -6840,6 +6913,7 @@
       "id": "l13-tryit-2",
       "label": "Ask who",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e66762f0714852551c8cfcbb"
      },
@@ -6847,6 +6921,7 @@
       "id": "l13-tryit-3",
       "label": "Action for the pop-up",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4327d78443ee584018e35349"
      }
@@ -6863,6 +6938,7 @@
       "id": "l13-more-1",
       "label": "First check for A",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cdb0aa3d230033c2960c12f2"
      },
@@ -6870,6 +6946,7 @@
       "id": "l13-more-2",
       "label": "First check for B",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8a625323c35045afd7f498c2"
      },
@@ -6877,6 +6954,7 @@
       "id": "l13-more-3",
       "label": "First check for C",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "695402e6c1844de2381fcb72"
      }
@@ -7476,6 +7554,7 @@
       "id": "l14-tryit-1",
       "label": "Number of private details to remove",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e21af081066d16992f84f96d"
      },
@@ -7483,6 +7562,7 @@
       "id": "l14-tryit-2",
       "label": "Safer file name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0bb24a90876bbdb21cac4f36"
      },
@@ -7490,6 +7570,7 @@
       "id": "l14-tryit-3",
       "label": "Public contact line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "44a9c18dfd4bd81ac6a22f44"
      }
@@ -7506,6 +7587,7 @@
       "id": "l14-more-1",
       "label": "Blank 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a8ad389067966645b26e83c2"
      },
@@ -7513,6 +7595,7 @@
       "id": "l14-more-2",
       "label": "Blank 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cc3cc337f9fb8e4dc04cb1e7"
      },
@@ -7520,6 +7603,7 @@
       "id": "l14-more-3",
       "label": "Blank 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9f17e1a39ba286d36d37f9ab"
      }
@@ -7564,6 +7648,7 @@
       "id": "p1-folder-kit-1",
       "label": "Number of inbox files that belong in Invoices",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "d5b8f663792594aa1da32a8d"
      },
@@ -7571,6 +7656,7 @@
       "id": "p1-folder-kit-2",
       "label": "New name for the scan file",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "84fcc1b941aeec389511a530"
      },
@@ -7578,6 +7664,7 @@
       "id": "p1-folder-kit-3",
       "label": "Number of files saved on USB only",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "bd08720795e5022348e33884"
      },
@@ -7585,6 +7672,7 @@
       "id": "p1-folder-kit-4",
       "label": "Folder for the craft sale form",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e0c2d2a5359fe3f5e41f4dfe"
      }
@@ -7623,6 +7711,7 @@
       "id": "p2-booking-package-1",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3a90a96946e0a48d087383b3"
      },
@@ -7630,6 +7719,7 @@
       "id": "p2-booking-package-2",
       "label": "Attachment file name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "37db6feacb7a4f679e29a08c"
      },
@@ -7637,6 +7727,7 @@
       "id": "p2-booking-package-3",
       "label": "Form number",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5b1ab95d5ac323fc735c8a9c"
      },
@@ -7644,6 +7735,7 @@
       "id": "p2-booking-package-4",
       "label": "Fee",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "70a01a7371483f96ffe4b389"
      }
@@ -7682,6 +7774,7 @@
       "id": "p3-safer-shift-1",
       "label": "Mac lock shortcut",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9ffdb3600dca0c6b3694b486"
      },
@@ -7689,6 +7782,7 @@
       "id": "p3-safer-shift-2",
       "label": "Number of scam messages",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9f1ee8c01f22bae9d7c10cca"
      },
@@ -7696,6 +7790,7 @@
       "id": "p3-safer-shift-3",
       "label": "Staff Wi-Fi name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7f17bd5bc7d44f98edd22013"
      },
@@ -7703,6 +7798,7 @@
       "id": "p3-safer-shift-4",
       "label": "Number of apps that need an update",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3ea9f5fa38eaa95439a5e876"
      }

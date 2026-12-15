@@ -161,6 +161,11 @@
     // appended last, so every earlier match is unchanged; the sign itself is never dropped.
     var money = raw.trim().match(/^(?:[-\u2212]\s*CA\s*\$|\(\s*(?:CA\s*)?\$?)\s*(\d[\d,]*(?:\.\d+)?)\s*(\)?)$/i);
     if (money && (/^\(/.test(money[0]) === (money[2] === ")"))) add(toFixedNumber("-" + money[1].replace(/,/g, "")));
+    // A percent sign after a number ("62.86%", "62.86 %", "-5%") is read as the plain number. Match-only
+    // and appended last: the "%" is only dropped when it is the final character (an end mark may follow
+    // it), and the sign, bracket and CA$ handling above is untouched.
+    var pct = raw.trim().match(/^(.*?\d[\d.,]*)\s*%\s*[.!?]?$/);
+    if (pct) { add(normText(pct[1])); add(normTextLoose(pct[1])); }
     return cands;
   }
   // Wave 3 fallbacks (Everyday Math, Project Management, SIN/CRA, GST/HST, Computers, Work English).

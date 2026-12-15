@@ -578,6 +578,7 @@
       "id": "l1-tryit-1",
       "label": "Number of slides",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "bfbd471989f760d5f24a563c"
      },
@@ -585,6 +586,7 @@
       "id": "l1-tryit-2",
       "label": "First word of the note on slide 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f8c54904a4cf3a20e84f3865"
      },
@@ -592,6 +594,7 @@
       "id": "l1-tryit-3",
       "label": "Title of the last slide",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1b253d0293c47a924a18c40f"
      }
@@ -608,6 +611,7 @@
       "id": "l1-more-1",
       "label": "Number of slides",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "aded1fd86e9ec6f224364f53"
      },
@@ -615,6 +619,7 @@
       "id": "l1-more-2",
       "label": "Slide number with the map",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7ee4d9ad28732872263ce166"
      },
@@ -622,6 +627,7 @@
       "id": "l1-more-3",
       "label": "Time in the note on that slide",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "172aaa09547c8326ba1d83cc"
      }
@@ -1049,6 +1055,7 @@
       "id": "l2-tryit-1",
       "label": "Year in the file name",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "171cb2d7aaffa5b25f004903"
      },
@@ -1056,6 +1063,7 @@
       "id": "l2-tryit-2",
       "label": "Date on the title slide",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ecdf8670e7fe7bee16cb4e02"
      },
@@ -1063,6 +1071,7 @@
       "id": "l2-tryit-3",
       "label": "Number of slides",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dddf388375e9eec10c8b63ed"
      }
@@ -1079,6 +1088,7 @@
       "id": "l2-more-1",
       "label": "Letter of the best file name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5cfce9ee434bd38ab9314e90"
      },
@@ -1086,6 +1096,7 @@
       "id": "l2-more-2",
       "label": "Number of names that break at least one rule",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "521f169978cbca7624f0da16"
      }
@@ -1515,6 +1526,7 @@
       "id": "l3-tryit-1",
       "label": "Number of slides after you delete the copy",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "418b9b7ec9cabc79d6fb5368"
      },
@@ -1522,6 +1534,7 @@
       "id": "l3-tryit-2",
       "label": "Title of slide 3 after your changes",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "86a9f485be3b56487d05ee06"
      },
@@ -1529,6 +1542,7 @@
       "id": "l3-tryit-3",
       "label": "Number of hidden slides",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b592fdee5041588f6b7358e1"
      }
@@ -1545,6 +1559,7 @@
       "id": "l3-more-1",
       "label": "Number of slides in the Money section",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b04ffe68ede6d5d683349b8f"
      },
@@ -1552,6 +1567,7 @@
       "id": "l3-more-2",
       "label": "Title of the first slide in Next Steps",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5886f728a64529007e68d4df"
      },
@@ -1559,6 +1575,7 @@
       "id": "l3-more-3",
       "label": "Total number of sections, including Default Section",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "eb3acc540140ec757cf4927d"
      }
@@ -2000,6 +2017,7 @@
       "id": "l4-tryit-1",
       "label": "Number of second-level bullets on slide 2",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "12a0cfb956899912633ce187"
      },
@@ -2007,6 +2025,7 @@
       "id": "l4-tryit-2",
       "label": "Number of slides after the split",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e723d836f20e9ff11e60c682"
      },
@@ -2014,6 +2033,7 @@
       "id": "l4-tryit-3",
       "label": "Last word on the new slide",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c8cbc64f9d06ae00d8519707"
      }
@@ -2030,6 +2050,7 @@
       "id": "l4-more-1",
       "label": "Number of slides after you finish",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "14e4f56df37988a40e6a4384"
      },
@@ -2037,6 +2058,7 @@
       "id": "l4-more-2",
       "label": "Title of slide 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b359f221f5c7328279f211f6"
      },
@@ -2044,6 +2066,7 @@
       "id": "l4-more-3",
       "label": "Number of bullets on slide 4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "05ac82ffb0660c270d571d09"
      }
@@ -2464,6 +2487,7 @@
       "id": "l5-tryit-1",
       "label": "Theme name from the note on slide 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "80a18d38ef029d50deb5b8d3"
      },
@@ -2471,6 +2495,7 @@
       "id": "l5-tryit-2",
       "label": "Slide width in inches after the change",
       "numeric": true,
+      "money": false,
       "tolerance": 0.01,
       "hash": "da6d6ee223a3388bae099191"
      },
@@ -2478,6 +2503,7 @@
       "id": "l5-tryit-3",
       "label": "Number of slides with a different title font from slide 1",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e6dc67f0e1d6127b6409c072"
      }
@@ -2494,6 +2520,7 @@
       "id": "l5-more-1",
       "label": "Slide number with the low-contrast text",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2c6e4325c558385484e7288e"
      },
@@ -2501,6 +2528,7 @@
       "id": "l5-more-2",
       "label": "Title font name after the change",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c0fd41631e1bf21a69607544"
      },
@@ -2508,6 +2536,7 @@
       "id": "l5-more-3",
       "label": "Number of slides with the dark blue background",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ca8ce5f2ab06ec7ec04aa1a9"
      }
@@ -2936,6 +2965,7 @@
       "id": "l6-tryit-1",
       "label": "Number of pictures on slide 2",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "229c9065e31f4345d7138e9a"
      },
@@ -2943,6 +2973,7 @@
       "id": "l6-tryit-2",
       "label": "Year named in the alt text on slide 4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7b470704da2e1f9457bd5132"
      },
@@ -2950,6 +2981,7 @@
       "id": "l6-tryit-3",
       "label": "Number of pictures marked decorative in the file",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ad7402d948d6b45c3ae131ce"
      }
@@ -2966,6 +2998,7 @@
       "id": "l6-more-1",
       "label": "Slide number of the slide photo with no alt text",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c5ffefd0913fe4f01433d1a6"
      },
@@ -2973,6 +3006,7 @@
       "id": "l6-more-2",
       "label": "Slide number of the picture with a file name as alt text",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ca7c0bc7e3bd6bd799e83f28"
      },
@@ -2980,6 +3014,7 @@
       "id": "l6-more-3",
       "label": "Slide number of the decorative picture",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0afb244447879398d53b8c18"
      }
@@ -3400,6 +3435,7 @@
       "id": "l7-tryit-1",
       "label": "Number of shapes in the process diagram",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fa2adf1121979df3c0733b1f"
      },
@@ -3407,6 +3443,7 @@
       "id": "l7-tryit-2",
       "label": "Name of the hidden item on slide 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9418c9304cbcb570d8bd192f"
      },
@@ -3414,6 +3451,7 @@
       "id": "l7-tryit-3",
       "label": "Number of groups on slide 4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f45655b360cfd12d8fb11a1d"
      }
@@ -3430,6 +3468,7 @@
       "id": "l7-more-1",
       "label": "Number of items on slide 2 after you finish",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "bd18044266a92ce8ea936564"
      },
@@ -3437,6 +3476,7 @@
       "id": "l7-more-2",
       "label": "Label in the shape nearest the door",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ef8572fe9c859e4ff39de77e"
      }
@@ -3881,6 +3921,7 @@
       "id": "l8-tryit-1",
       "label": "Number of rows in the table, with the header row",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "439da77d8313fe8cc21a4d4e"
      },
@@ -3888,6 +3929,7 @@
       "id": "l8-tryit-2",
       "label": "Event with the largest total",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e01be17546d5406c2ad5ecb9"
      },
@@ -3895,6 +3937,7 @@
       "id": "l8-tryit-3",
       "label": "Total of all four events (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "08d5b70bd8d38f0499baec92"
      }
@@ -3911,6 +3954,7 @@
       "id": "l8-more-1",
       "label": "Number of charts you changed",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "453320c74ab5790e5fdfc993"
      },
@@ -3918,6 +3962,7 @@
       "id": "l8-more-2",
       "label": "Month with the most visits",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cfc5448208cd3088f6c458bb"
      },
@@ -3925,6 +3970,7 @@
       "id": "l8-more-3",
       "label": "Number of visits in that month",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "8b357433b5d8d113c3755dfd"
      }
@@ -4365,6 +4411,7 @@
       "id": "l9-tryit-1",
       "label": "Font named in the note on slide 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c8eb469bba17c703aaf1f139"
      },
@@ -4372,6 +4419,7 @@
       "id": "l9-tryit-2",
       "label": "Slide number that shows on the last slide",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "57376254043d40ff6200cac8"
      },
@@ -4379,6 +4427,7 @@
       "id": "l9-tryit-3",
       "label": "Number of slides that show a slide number",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b0d73d3fc12a3a65884aa804"
      }
@@ -4395,6 +4444,7 @@
       "id": "l9-more-1",
       "label": "Date in the note on slide 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e9c3a75372f45cdf8267cbed"
      },
@@ -4402,6 +4452,7 @@
       "id": "l9-more-2",
       "label": "Footer text from the note",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "01acf4118735af2bfec2167e"
      },
@@ -4409,6 +4460,7 @@
       "id": "l9-more-3",
       "label": "Number of logos left on the top slide master",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "4f53ac3423ed580c1d15f705"
      }
@@ -4838,6 +4890,7 @@
       "id": "l10-tryit-1",
       "label": "Number of slides with a transition other than Fade",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9d4afa234de01df34e207a8f"
      },
@@ -4845,6 +4898,7 @@
       "id": "l10-tryit-2",
       "label": "Number of animations left on slide 3",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "edcb1da5879811e01dcd0f59"
      },
@@ -4852,6 +4906,7 @@
       "id": "l10-tryit-3",
       "label": "Start setting of the photo on slide 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8fee28a83b544962fdce6663"
      }
@@ -4868,6 +4923,7 @@
       "id": "l10-more-1",
       "label": "Seconds per slide from the note",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "cd809e7d5dcc98bff01f7d45"
      },
@@ -4875,6 +4931,7 @@
       "id": "l10-more-2",
       "label": "Slide number that had a sound",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "673dd1b1365b7dbe3c29c3eb"
      },
@@ -4882,6 +4939,7 @@
       "id": "l10-more-3",
       "label": "Total time for the loop in seconds",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "060e492a92ecd13eaacbe7fd"
      }
@@ -5323,6 +5381,7 @@
       "id": "l11-tryit-1",
       "label": "Amount in the note on slide 4 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "2f0cbdd02c554004b5567e82"
      },
@@ -5330,6 +5389,7 @@
       "id": "l11-tryit-2",
       "label": "Title of slide 6",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "984e798e4e69fcb9a589e94f"
      },
@@ -5337,6 +5397,7 @@
       "id": "l11-tryit-3",
       "label": "Slide number with no notes",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2b6703f72548ee7ce9227c2f"
      }
@@ -5353,6 +5414,7 @@
       "id": "l11-more-1",
       "label": "Date in the script",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "327d980650fa11dfd84e7547"
      },
@@ -5360,6 +5422,7 @@
       "id": "l11-more-2",
       "label": "Time in the script",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a2f528a86e84b4b85d84b720"
      },
@@ -5367,6 +5430,7 @@
       "id": "l11-more-3",
       "label": "Phone number in the script",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b854cfe87c159d2cdade10fd"
      }
@@ -5787,6 +5851,7 @@
       "id": "l12-tryit-1",
       "label": "The misspelled word, as you fixed it",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fff028a3da06177ae06840b7"
      },
@@ -5794,6 +5859,7 @@
       "id": "l12-tryit-2",
       "label": "Number of slides with no title",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b4b18188885a8682cb5b4f7d"
      },
@@ -5801,6 +5867,7 @@
       "id": "l12-tryit-3",
       "label": "The title used twice",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "476f1bbc043bf8144bc6839f"
      }
@@ -5817,6 +5884,7 @@
       "id": "l12-more-1",
       "label": "Item read first before your fix",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0e3a40874068bdb0105f0a20"
      },
@@ -5824,6 +5892,7 @@
       "id": "l12-more-2",
       "label": "Item read first after your fix",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e190222fc480662f8ba3e9d8"
      },
@@ -5831,6 +5900,7 @@
       "id": "l12-more-3",
       "label": "Word to add to the red bar from the note",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "bc03c5979a7c7c35b00fd7f1"
      }
@@ -6255,6 +6325,7 @@
       "id": "l13-tryit-1",
       "label": "Comments not resolved before your change",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e8cf5e1b9e6ea1f1f1002920"
      },
@@ -6262,6 +6333,7 @@
       "id": "l13-tryit-2",
       "label": "Name of the person who wrote the comment on slide 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1ccfb3e51fb194eb279a73e4"
      },
@@ -6269,6 +6341,7 @@
       "id": "l13-tryit-3",
       "label": "Pages in the 3 Slides handout preview",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "045698a1aae4a65f5171b11c"
      }
@@ -6285,6 +6358,7 @@
       "id": "l13-more-1",
       "label": "Old author name in File Info",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "39393027e11aa846163d103f"
      },
@@ -6292,6 +6366,7 @@
       "id": "l13-more-2",
       "label": "Group name from slide 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ea8f00cd17d4457a6f3382d4"
      },
@@ -6299,6 +6374,7 @@
       "id": "l13-more-3",
       "label": "Number of slides in the deck",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "08ec5987540b3decb2deda48"
      }
@@ -6731,6 +6807,7 @@
       "id": "l14-tryit-1",
       "label": "Slide number with the weak title",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "cbdc26647a93342632b810b2"
      },
@@ -6738,6 +6815,7 @@
       "id": "l14-tryit-2",
       "label": "Number of accessibility errors",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a6da605cbf95f1325fd601f4"
      },
@@ -6745,6 +6823,7 @@
       "id": "l14-tryit-3",
       "label": "Date in the ask",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6f164b04185ce69c03dec816"
      }
@@ -6761,6 +6840,7 @@
       "id": "l14-more-1",
       "label": "Number of slides when you finish",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "1095cac451102b4d8bca7cc7"
      },
@@ -6768,6 +6848,7 @@
       "id": "l14-more-2",
       "label": "Title of the second-last slide",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "380b7b73fc91b34a10b25076"
      },
@@ -6775,6 +6856,7 @@
       "id": "l14-more-3",
       "label": "Number of slides that show a slide number",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f0841e1fa89796eaa13c6791"
      }
@@ -6819,6 +6901,7 @@
       "id": "p1-agm-update-1",
       "label": "Number of slides when you finish",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f1b2189160d116c91c1761d0"
      },
@@ -6826,6 +6909,7 @@
       "id": "p1-agm-update-2",
       "label": "Year with the highest total in the chart",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9e9bd6f6bb9344cd2bdd5d3c"
      },
@@ -6833,6 +6917,7 @@
       "id": "p1-agm-update-3",
       "label": "Errors left in the Accessibility Checker",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fa6970937199c514b1032464"
      }
@@ -6880,6 +6965,7 @@
       "id": "p2-safety-huddle-1",
       "label": "Number of slides when you finish",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "117c6b4d93ba0725b7e14130"
      },
@@ -6887,6 +6973,7 @@
       "id": "p2-safety-huddle-2",
       "label": "Number of shapes in the ladder diagram",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f892ca399828e9cf6e84184f"
      },
@@ -6894,6 +6981,7 @@
       "id": "p2-safety-huddle-3",
       "label": "Pages in the 3 Slides handout",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "52fb591c2387fa0f303e0c61"
      }

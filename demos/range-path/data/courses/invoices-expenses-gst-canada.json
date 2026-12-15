@@ -523,6 +523,7 @@
       "id": "l1-tryit-1",
       "label": "Number of sales invoices",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a59c00de83d124258100df4a"
      },
@@ -530,6 +531,7 @@
       "id": "l1-tryit-2",
       "label": "Number of quotes",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "be748197d0d4ac82d98ad6fd"
      },
@@ -537,6 +539,7 @@
       "id": "l1-tryit-3",
       "label": "Number of purchase invoices or receipts",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "639dbb92539b3375c147afa4"
      }
@@ -553,6 +556,7 @@
       "id": "l1-more-1",
       "label": "Number of sales invoices",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "15f2b410ca1fa217cb1a4499"
      },
@@ -560,6 +564,7 @@
       "id": "l1-more-2",
       "label": "Number of quotes",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7a0fea85c64a04650dc61ece"
      },
@@ -567,6 +572,7 @@
       "id": "l1-more-3",
       "label": "Number of purchase invoices or receipts",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "685eaf5c49a917b4ce01513b"
      }
@@ -963,6 +969,7 @@
       "id": "l2-tryit-1",
       "label": "GST 5% (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1ac3649ff595e8cd85f919cc"
      },
@@ -970,6 +977,7 @@
       "id": "l2-tryit-2",
       "label": "Total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "38f594885c59ad3a88224b99"
      },
@@ -977,6 +985,7 @@
       "id": "l2-tryit-3",
       "label": "Due date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "eba56c05642222d08b762646"
      }
@@ -993,6 +1002,7 @@
       "id": "l2-more-1",
       "label": "GST 5% (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "15e9ff891c594ae90609f113"
      },
@@ -1000,6 +1010,7 @@
       "id": "l2-more-2",
       "label": "Total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "9a6b2b988e9e1f9d61a42174"
      },
@@ -1007,6 +1018,7 @@
       "id": "l2-more-3",
       "label": "Due date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f0756deff3e3c9a9fa12f98e"
      }
@@ -1397,6 +1409,7 @@
       "id": "l3-tryit-1",
       "label": "GST/HST number required on the small sale?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6420a77817089d2bdbb689c8"
      },
@@ -1404,6 +1417,7 @@
       "id": "l3-tryit-2",
       "label": "GST/HST number required on the mid-size sale?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b8dc742942fba095e73c28ac"
      },
@@ -1411,6 +1425,7 @@
       "id": "l3-tryit-3",
       "label": "Buyer name required on the large sale?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "76468376e12dfcf5f9bdc8b1"
      }
@@ -1427,6 +1442,7 @@
       "id": "l3-more-1",
       "label": "GST/HST number required on the small sale?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6fde5576ac8d4efa9bb7ad02"
      },
@@ -1434,6 +1450,7 @@
       "id": "l3-more-2",
       "label": "GST/HST number required on the mid-size sale?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "26fbe6279c6b5fb2edd0da8b"
      },
@@ -1441,6 +1458,7 @@
       "id": "l3-more-3",
       "label": "Buyer name required on the large sale?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "dc61eee8d4532622de1dd9a8"
      }
@@ -1990,6 +2008,7 @@
       "id": "l4-tryit-1",
       "label": "GST on the tax-added bill (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1499fdaa8bd98db45bccc962"
      },
@@ -1997,6 +2016,7 @@
       "id": "l4-tryit-2",
       "label": "Total of the tax-added bill (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "713a8bf2fc98d783c9a7c9ce"
      },
@@ -2004,6 +2024,7 @@
       "id": "l4-tryit-3",
       "label": "GST inside the tax-included total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6203b67151909077c7d614e9"
      }
@@ -2020,6 +2041,7 @@
       "id": "l4-more-1",
       "label": "GST on the tax-added bill (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c10d858f5fc02e94573cb771"
      },
@@ -2027,6 +2049,7 @@
       "id": "l4-more-2",
       "label": "Total of the tax-added bill (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "9804cfe5d61bd1fc5e622270"
      },
@@ -2034,6 +2057,7 @@
       "id": "l4-more-3",
       "label": "GST inside the tax-included total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "004b6adf3ee3735bcfa29992"
      }
@@ -2428,6 +2452,7 @@
       "id": "l5-tryit-1",
       "label": "Alberta GST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "144b9cfc30bf5c77ef27df17"
      },
@@ -2435,6 +2460,7 @@
       "id": "l5-tryit-2",
       "label": "Ontario HST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a845887d22fd16b2b1428f50"
      },
@@ -2442,6 +2468,7 @@
       "id": "l5-tryit-3",
       "label": "Nova Scotia HST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d30985166d7009a1c68b0bf9"
      }
@@ -2458,6 +2485,7 @@
       "id": "l5-more-1",
       "label": "Alberta GST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "acc363bbc8724b27927ad303"
      },
@@ -2465,6 +2493,7 @@
       "id": "l5-more-2",
       "label": "P.E.I. HST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "71d977fd620a0c9c420812a5"
      },
@@ -2472,6 +2501,7 @@
       "id": "l5-more-3",
       "label": "Saskatchewan total with GST and PST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6d8d9ec9ef84e193402d0991"
      }
@@ -2866,6 +2896,7 @@
       "id": "l6-tryit-1",
       "label": "Four-quarter total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "33f77ef2cb7481bd060adbdc"
      },
@@ -2873,6 +2904,7 @@
       "id": "l6-tryit-2",
       "label": "Four-quarter total over CA$30,000?",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "881271a36167b51902166002"
      },
@@ -2880,6 +2912,7 @@
       "id": "l6-tryit-3",
       "label": "Single-quarter total over CA$30,000?",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "7346e4b3f70b857cce9187fa"
      }
@@ -2896,6 +2929,7 @@
       "id": "l6-more-1",
       "label": "Four-quarter total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "def415174767c3aa02cbe1bc"
      },
@@ -2903,6 +2937,7 @@
       "id": "l6-more-2",
       "label": "Four-quarter total over CA$30,000?",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "0f542154d4a93f587790e025"
      },
@@ -2910,6 +2945,7 @@
       "id": "l6-more-3",
       "label": "Single-quarter total over CA$30,000?",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "75ae4d326f58f202ceb94ea4"
      }
@@ -3298,6 +3334,7 @@
       "id": "l7-tryit-1",
       "label": "First nine digits",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3a97ee9281948b86570d9887"
      },
@@ -3305,6 +3342,7 @@
       "id": "l7-tryit-2",
       "label": "Program identifier",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "282501b80b105edc3bfd30ee"
      }
@@ -3321,6 +3359,7 @@
       "id": "l7-more-1",
       "label": "First nine digits",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c73744ab09d51aa7fa83d1dc"
      },
@@ -3328,6 +3367,7 @@
       "id": "l7-more-2",
       "label": "Program identifier",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "79f23cdd87ec15c7e00d21ef"
      }
@@ -3875,6 +3915,7 @@
       "id": "l8-tryit-1",
       "label": "GST on purchase A (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "199d456490420ea30da58cdb"
      },
@@ -3882,6 +3923,7 @@
       "id": "l8-tryit-2",
       "label": "GST on purchase B (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "23fb2eb5769fa69bb3afafe3"
      },
@@ -3889,6 +3931,7 @@
       "id": "l8-tryit-3",
       "label": "Teaching ITC total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f4369d59566e7d78ca48664a"
      }
@@ -3905,6 +3948,7 @@
       "id": "l8-more-1",
       "label": "GST on purchase A (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e229959d7fe037c48587a73b"
      },
@@ -3912,6 +3956,7 @@
       "id": "l8-more-2",
       "label": "GST on purchase B (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6b6d9fc580bc610db1d50d6b"
      },
@@ -3919,6 +3964,7 @@
       "id": "l8-more-3",
       "label": "Teaching ITC total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "0bb1cf9bb2d628f3e6cbe961"
      }
@@ -4315,6 +4361,7 @@
       "id": "l9-tryit-1",
       "label": "GST on the fuel row (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1b986a6f0aad3701e0eee765"
      },
@@ -4322,6 +4369,7 @@
       "id": "l9-tryit-2",
       "label": "GST on the fee row (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "dcc1b09b06df9d06084c7f2c"
      },
@@ -4329,6 +4377,7 @@
       "id": "l9-tryit-3",
       "label": "GST total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f0e22d26a043d023c35f564a"
      }
@@ -4345,6 +4394,7 @@
       "id": "l9-more-1",
       "label": "GST on the first row (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "48627f372993df722b474781"
      },
@@ -4352,6 +4402,7 @@
       "id": "l9-more-2",
       "label": "GST on the second row (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "34c66ac618d88c410bae0c63"
      },
@@ -4359,6 +4410,7 @@
       "id": "l9-more-3",
       "label": "GST total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "340593d676d348150aa0608c"
      }
@@ -4755,6 +4807,7 @@
       "id": "l10-tryit-1",
       "label": "Total kilometres",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fefebb91af95b226c8f59b0f"
      },
@@ -4762,6 +4815,7 @@
       "id": "l10-tryit-2",
       "label": "Kilometres on 19 November",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e06b86f61e1f83830f65045b"
      },
@@ -4769,6 +4823,7 @@
       "id": "l10-tryit-3",
       "label": "Kilometres on 21 November",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "1d42bcfe85f5ba36c8204188"
      }
@@ -4785,6 +4840,7 @@
       "id": "l10-more-1",
       "label": "Total kilometres",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a761e9d22dbb000c7bb54f59"
      },
@@ -4792,6 +4848,7 @@
       "id": "l10-more-2",
       "label": "Kilometres on 22 November",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "866a52e7a181ea82ca6573f5"
      },
@@ -4799,6 +4856,7 @@
       "id": "l10-more-3",
       "label": "Kilometres on 20 November",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "205e45202fc17c4729fb1571"
      }
@@ -5358,6 +5416,7 @@
       "id": "l11-tryit-1",
       "label": "GST collected (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "4db8a9ad9606468bce4536ad"
      },
@@ -5365,6 +5424,7 @@
       "id": "l11-tryit-2",
       "label": "Input tax credits (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "8f0fcae25be755b231e85c4f"
      },
@@ -5372,6 +5432,7 @@
       "id": "l11-tryit-3",
       "label": "Net tax (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "99ee4809e4bf9a3c1c3628d9"
      }
@@ -5388,6 +5449,7 @@
       "id": "l11-more-1",
       "label": "GST collected (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "93925ff1f190f2e29b92d6a3"
      },
@@ -5395,6 +5457,7 @@
       "id": "l11-more-2",
       "label": "Input tax credits (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "cecde36f7cb81ba7f98a91a2"
      },
@@ -5402,6 +5465,7 @@
       "id": "l11-more-3",
       "label": "Net tax (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ea4325fcdcedf93428cdfd18"
      }
@@ -5798,6 +5862,7 @@
       "id": "l12-tryit-1",
       "label": "Keep until for 2019",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "20ee85695b8bbb755f8553ed"
      },
@@ -5805,6 +5870,7 @@
       "id": "l12-tryit-2",
       "label": "Keep until for 2020",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6d188cf7f59f00f7ecc99526"
      },
@@ -5812,6 +5878,7 @@
       "id": "l12-tryit-3",
       "label": "Keep until for 2021",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5d9af01bc2a5785df0aaa1d4"
      }
@@ -5828,6 +5895,7 @@
       "id": "l12-more-1",
       "label": "Keep until for 2017",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cf0ff9e308e7f4b7af170a1d"
      },
@@ -5835,6 +5903,7 @@
       "id": "l12-more-2",
       "label": "Keep until for 2019",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0b8ea304695d5c2aff884841"
      },
@@ -5842,6 +5911,7 @@
       "id": "l12-more-3",
       "label": "Keep until for 2022",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "636c73e11f12129c759abbf8"
      }
@@ -6238,6 +6308,7 @@
       "id": "l13-tryit-1",
       "label": "Corrected rate",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "17c380aaec8e4b9e537155e6"
      },
@@ -6245,6 +6316,7 @@
       "id": "l13-tryit-2",
       "label": "Corrected heading",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "95078fcb06d5b64e92b56092"
      },
@@ -6252,6 +6324,7 @@
       "id": "l13-tryit-3",
       "label": "Cleaned GST/HST number",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3fe16330c60b0424bba302fc"
      }
@@ -6268,6 +6341,7 @@
       "id": "l13-more-1",
       "label": "Corrected rate",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d00a9d4b28bd356288cd789e"
      },
@@ -6275,6 +6349,7 @@
       "id": "l13-more-2",
       "label": "Corrected heading",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2f0afd438ed96acf2799e7b9"
      },
@@ -6282,6 +6357,7 @@
       "id": "l13-more-3",
       "label": "Cleaned GST/HST number",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cc0846df3aa070fe1e3ea827"
      }
@@ -6841,6 +6917,7 @@
       "id": "l14-tryit-1",
       "label": "Number of sales invoices",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f0b06a1675ce8ef3e167ddb4"
      },
@@ -6848,6 +6925,7 @@
       "id": "l14-tryit-2",
       "label": "Number of unpaid sales invoices",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a1214acbe67aaafc5f72662e"
      },
@@ -6855,6 +6933,7 @@
       "id": "l14-tryit-3",
       "label": "Net GST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6107e2c5743af177bfd299cf"
      }
@@ -6871,6 +6950,7 @@
       "id": "l14-more-1",
       "label": "Number of sales invoices",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a13eae290f4de23c20e575c9"
      },
@@ -6878,6 +6958,7 @@
       "id": "l14-more-2",
       "label": "Number of unpaid sales invoices",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "097c9adcd4aeaa16878b3404"
      },
@@ -6885,6 +6966,7 @@
       "id": "l14-more-3",
       "label": "Net GST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "de2e948d51aa4e635ba75529"
      }
@@ -6929,6 +7011,7 @@
       "id": "p1-invoices-1",
       "label": "Invoice A corrected total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "57d3f46865b93d2001c199b5"
      },
@@ -6936,6 +7019,7 @@
       "id": "p1-invoices-2",
       "label": "Invoice B GST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "5589f01b94fc00b1157a9ba7"
      },
@@ -6943,6 +7027,7 @@
       "id": "p1-invoices-3",
       "label": "Invoice C heading",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2469cc3afc77186551c58037"
      }
@@ -6981,6 +7066,7 @@
       "id": "p2-tracker-1",
       "label": "GST collected (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "5515464a5dafe088f1962267"
      },
@@ -6988,6 +7074,7 @@
       "id": "p2-tracker-2",
       "label": "Input tax credits (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "eb156c465a541dd2d589fa3f"
      },
@@ -6995,6 +7082,7 @@
       "id": "p2-tracker-3",
       "label": "Net tax (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d8c41475721b30d6f3afc4ac"
      }

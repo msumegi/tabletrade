@@ -539,6 +539,7 @@
       "id": "l1-tryit-1",
       "label": "Number of digits",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "12d645604f4ee721f9e2ca0d"
      },
@@ -546,6 +547,7 @@
       "id": "l1-tryit-2",
       "label": "Does this sample SIN start with 9?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "25a24231ec382c0bb56813c8"
      },
@@ -553,6 +555,7 @@
       "id": "l1-tryit-3",
       "label": "Permanent or temporary",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9b627ba2442a26970a789cac"
      }
@@ -569,6 +572,7 @@
       "id": "l1-more-1",
       "label": "Number of digits",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9465b943ba017c8484c4e6b6"
      },
@@ -576,6 +580,7 @@
       "id": "l1-more-2",
       "label": "Does this sample SIN start with 9?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a81b685cb917d205b294dce3"
      },
@@ -583,6 +588,7 @@
       "id": "l1-more-3",
       "label": "Permanent or temporary",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1d9de8a947cc677c6aa75365"
      }
@@ -995,6 +1001,7 @@
       "id": "l2-tryit-1",
       "label": "Valid on the check date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c13ee24db6ee07fa04c6710e"
      },
@@ -1002,6 +1009,7 @@
       "id": "l2-tryit-2",
       "label": "Do the two expiry dates match?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6d6836790c0c4046caf5ba90"
      },
@@ -1009,6 +1017,7 @@
       "id": "l2-tryit-3",
       "label": "Temporary or permanent",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5062ffa95d41e373580ba73e"
      }
@@ -1025,6 +1034,7 @@
       "id": "l2-more-1",
       "label": "Valid on the check date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7e23ca71741d1f2aa71621a7"
      },
@@ -1032,6 +1042,7 @@
       "id": "l2-more-2",
       "label": "Do the two expiry dates match?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6608b1c2b422abda45aec676"
      },
@@ -1039,6 +1050,7 @@
       "id": "l2-more-3",
       "label": "Temporary or permanent",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1487895918464d8d5ff71704"
      }
@@ -1445,6 +1457,7 @@
       "id": "l3-tryit-1",
       "label": "Situation 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4196dadcb9e8e7efd4039d80"
      },
@@ -1452,6 +1465,7 @@
       "id": "l3-tryit-2",
       "label": "Situation 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "332f3d018944f927e150980c"
      },
@@ -1459,6 +1473,7 @@
       "id": "l3-tryit-3",
       "label": "Situation 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6643bbbcfa3704bc9bd8f3e4"
      },
@@ -1466,6 +1481,7 @@
       "id": "l3-tryit-4",
       "label": "Situation 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "33c45c664f929e1df3ccdcb2"
      },
@@ -1473,6 +1489,7 @@
       "id": "l3-tryit-5",
       "label": "Situation 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "01029a111eab614d4454d6e6"
      },
@@ -1480,6 +1497,7 @@
       "id": "l3-tryit-6",
       "label": "Number to refuse",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "621a1223f666c5c7151b9e10"
      }
@@ -1496,6 +1514,7 @@
       "id": "l3-more-1",
       "label": "Situation 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b8d2ae86cb60dfab6b9111dd"
      },
@@ -1503,6 +1522,7 @@
       "id": "l3-more-2",
       "label": "Situation 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9f9ba0baa830b8856d59448f"
      },
@@ -1510,6 +1530,7 @@
       "id": "l3-more-3",
       "label": "Situation 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5f151f1d24d76c5ba5d5efd1"
      },
@@ -1517,6 +1538,7 @@
       "id": "l3-more-4",
       "label": "Situation 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cf36b55bfef6ed0cec504951"
      },
@@ -1524,6 +1546,7 @@
       "id": "l3-more-5",
       "label": "Situation 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0706e29fcaef93d635f31857"
      },
@@ -1531,6 +1554,7 @@
       "id": "l3-more-6",
       "label": "Number to refuse",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5bc0940aeea988c451aebdc0"
      }
@@ -1952,6 +1976,7 @@
       "id": "l4-tryit-1",
       "label": "Message 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b2b297e0abb279060dcfd43f"
      },
@@ -1959,6 +1984,7 @@
       "id": "l4-tryit-2",
       "label": "Message 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "48ed3ac9f6849043d1c857c9"
      },
@@ -1966,6 +1992,7 @@
       "id": "l4-tryit-3",
       "label": "Message 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8a109d4b85b65ffaab113a52"
      },
@@ -1973,6 +2000,7 @@
       "id": "l4-tryit-4",
       "label": "Message 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0184410cb3a90dbce019b5eb"
      },
@@ -1980,6 +2008,7 @@
       "id": "l4-tryit-5",
       "label": "Number of scams",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "bfe309559c6d1a8e29aa4d12"
      }
@@ -1996,6 +2025,7 @@
       "id": "l4-more-1",
       "label": "Message 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4a41c2a5120d72827dfa02a3"
      },
@@ -2003,6 +2033,7 @@
       "id": "l4-more-2",
       "label": "Message 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5a15dd8bf43539ba7641a9a2"
      },
@@ -2010,6 +2041,7 @@
       "id": "l4-more-3",
       "label": "Message 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "42550cc59c37fb2401f290d8"
      },
@@ -2017,6 +2049,7 @@
       "id": "l4-more-4",
       "label": "Message 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d2386b76727c3d14ab5c2340"
      },
@@ -2024,6 +2057,7 @@
       "id": "l4-more-5",
       "label": "Number of canada.ca paths",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "15045de0bca783662d4d472a"
      }
@@ -2435,6 +2469,7 @@
       "id": "l5-tryit-1",
       "label": "Item 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2ef6431e9b075ee1fef0b477"
      },
@@ -2442,6 +2477,7 @@
       "id": "l5-tryit-2",
       "label": "Item 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "57680d2f9771d88be6d0737b"
      },
@@ -2449,6 +2485,7 @@
       "id": "l5-tryit-3",
       "label": "Item 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b8183ada823d7ea8cd65eaaf"
      },
@@ -2456,6 +2493,7 @@
       "id": "l5-tryit-4",
       "label": "Item 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "03ec4d4bde10d0b868ace32d"
      },
@@ -2463,6 +2501,7 @@
       "id": "l5-tryit-5",
       "label": "Item 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "de58a9809b3743482b607b74"
      },
@@ -2470,6 +2509,7 @@
       "id": "l5-tryit-6",
       "label": "Number that should be no",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fa2eb8ba44a7ec90f161ec5b"
      }
@@ -2486,6 +2526,7 @@
       "id": "l5-more-1",
       "label": "Item 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4e1de50929f7d711cb09e376"
      },
@@ -2493,6 +2534,7 @@
       "id": "l5-more-2",
       "label": "Item 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0bf3a8a1d2adc9dbe01d6f42"
      },
@@ -2500,6 +2542,7 @@
       "id": "l5-more-3",
       "label": "Item 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "da37c6c868a55c9cedc94411"
      },
@@ -2507,6 +2550,7 @@
       "id": "l5-more-4",
       "label": "Item 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "558217c1f534324e2467c9ec"
      },
@@ -2514,6 +2558,7 @@
       "id": "l5-more-5",
       "label": "Item 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e9b45d79bd90a4a15327737d"
      },
@@ -2521,6 +2566,7 @@
       "id": "l5-more-6",
       "label": "Number that should be yes",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "515a3f362b0d9192ac9f6410"
      }
@@ -2931,6 +2977,7 @@
       "id": "l6-tryit-1",
       "label": "Federal total claim (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b02c6af27996e64ce8ef367e"
      },
@@ -2938,6 +2985,7 @@
       "id": "l6-tryit-2",
       "label": "Alberta total claim (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ca72e0fa08b4002a18724251"
      },
@@ -2945,6 +2993,7 @@
       "id": "l6-tryit-3",
       "label": "Second employer total claim (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "2a2e34f6ab88111f9273e920"
      }
@@ -2961,6 +3010,7 @@
       "id": "l6-more-1",
       "label": "Federal total claim (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "10728eef9df78089a2ef8ce8"
      },
@@ -2968,6 +3018,7 @@
       "id": "l6-more-2",
       "label": "Alberta total claim (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a43ece4f07e0205ff95d69b0"
      }
@@ -3375,6 +3426,7 @@
       "id": "l7-tryit-1",
       "label": "Total deductions (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "19193944e070f11bb5759665"
      },
@@ -3382,6 +3434,7 @@
       "id": "l7-tryit-2",
       "label": "Net pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "bc7bec33b80e5c4468118cbf"
      }
@@ -3398,6 +3451,7 @@
       "id": "l7-more-1",
       "label": "Total deductions (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ae499ba13b72f52120c2f88a"
      },
@@ -3405,6 +3459,7 @@
       "id": "l7-more-2",
       "label": "Net pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1af95ed505199ef7cd0fd0a3"
      }
@@ -3821,6 +3876,7 @@
       "id": "l8-tryit-1",
       "label": "Contributory earnings (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "60a54e2e75d0615425f3ed62"
      },
@@ -3828,6 +3884,7 @@
       "id": "l8-tryit-2",
       "label": "The CPP you pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f8cb77b2aa0e36168f8c6823"
      },
@@ -3835,6 +3892,7 @@
       "id": "l8-tryit-3",
       "label": "Employee EI (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "06c7a14331aef771d8868722"
      }
@@ -3851,6 +3909,7 @@
       "id": "l8-more-1",
       "label": "Contributory earnings (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "88cabcc4ed4c1afa7e797f4a"
      },
@@ -3858,6 +3917,7 @@
       "id": "l8-more-2",
       "label": "The CPP you pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "9db90768681a285567ba5751"
      },
@@ -3865,6 +3925,7 @@
       "id": "l8-more-3",
       "label": "Employee EI (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "19fa32e55895823e4382a2da"
      }
@@ -4272,6 +4333,7 @@
       "id": "l9-tryit-1",
       "label": "Missing hours",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "6f446959abe44823f7a47076"
      },
@@ -4279,6 +4341,7 @@
       "id": "l9-tryit-2",
       "label": "Missing gross pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "205fcd46cd089c4ba743a610"
      },
@@ -4286,6 +4349,7 @@
       "id": "l9-tryit-3",
       "label": "Do the two transit numbers match?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7523a74656b71723388cde7d"
      }
@@ -4302,6 +4366,7 @@
       "id": "l9-more-1",
       "label": "Missing hours",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0aaec14ecf7c45d33b813a78"
      },
@@ -4309,6 +4374,7 @@
       "id": "l9-more-2",
       "label": "Missing gross pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "3169f0d3c4d25bfcb865bad7"
      },
@@ -4316,6 +4382,7 @@
       "id": "l9-more-3",
       "label": "Correct gross pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a6a6104b4f8c5bf4acd8289b"
      }
@@ -4723,6 +4790,7 @@
       "id": "l10-tryit-1",
       "label": "Year gross from the four quarter totals (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "28bdc22dff640b53bc296c78"
      },
@@ -4730,6 +4798,7 @@
       "id": "l10-tryit-2",
       "label": "Box 14 minus the stub total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6eec1b1d54e68dc4c967b66c"
      },
@@ -4737,6 +4806,7 @@
       "id": "l10-tryit-3",
       "label": "Do the stub total and box 14 match?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "79b054a9f77ff6c3993b498d"
      }
@@ -4753,6 +4823,7 @@
       "id": "l10-more-1",
       "label": "Year gross from the stubs (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f7f2c5e08b1bd0614be119d5"
      },
@@ -4760,6 +4831,7 @@
       "id": "l10-more-2",
       "label": "Box 14 minus the stub total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1ccad5a627c7ac58a8b14468"
      },
@@ -4767,6 +4839,7 @@
       "id": "l10-more-3",
       "label": "Do the stub total and box 14 match?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "491b0586550c8498cda5515d"
      }
@@ -5178,6 +5251,7 @@
       "id": "l11-tryit-1",
       "label": "Correct insurable hours",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dafeb75854f64357c77392f8"
      },
@@ -5185,6 +5259,7 @@
       "id": "l11-tryit-2",
       "label": "Timesheet total minus the hours printed on the ROE",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "97883501b9df88cdea974950"
      },
@@ -5192,6 +5267,7 @@
       "id": "l11-tryit-3",
       "label": "Does the printed ROE hour total match the timesheets?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "45a3cf3df4f521cc539d171d"
      }
@@ -5208,6 +5284,7 @@
       "id": "l11-more-1",
       "label": "Correct insurable hours",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ed1ee9fe338831b46723a5e1"
      },
@@ -5215,6 +5292,7 @@
       "id": "l11-more-2",
       "label": "Timesheet total minus the hours printed on the ROE",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f280ea61060bda1aa8a94e94"
      },
@@ -5222,6 +5300,7 @@
       "id": "l11-more-3",
       "label": "Does the printed ROE hour total match the timesheets?",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e2209bbd78dea82dc38126e6"
      }
@@ -5633,6 +5712,7 @@
       "id": "l12-tryit-1",
       "label": "Task 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8f45642d005f2273fd3217b6"
      },
@@ -5640,6 +5720,7 @@
       "id": "l12-tryit-2",
       "label": "Task 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a7c3f0e7380d1e1fc17e53bd"
      },
@@ -5647,6 +5728,7 @@
       "id": "l12-tryit-3",
       "label": "Task 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ba2ab05a87cfe8be58f18403"
      },
@@ -5654,6 +5736,7 @@
       "id": "l12-tryit-4",
       "label": "Task 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fa9f6773a2c65368e496e215"
      },
@@ -5661,6 +5744,7 @@
       "id": "l12-tryit-5",
       "label": "Task 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8dbbdaf123d3c07b52a29a7c"
      },
@@ -5668,6 +5752,7 @@
       "id": "l12-tryit-6",
       "label": "Number that should be yes",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e42b5dc60f47a26a06ba3b6e"
      }
@@ -5684,6 +5769,7 @@
       "id": "l12-more-1",
       "label": "Task 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2355fef6c564911b6bc878ce"
      },
@@ -5691,6 +5777,7 @@
       "id": "l12-more-2",
       "label": "Task 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e891c7791a620fb6c5e60a73"
      },
@@ -5698,6 +5785,7 @@
       "id": "l12-more-3",
       "label": "Task 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1a41af33cd9a6f3a32bda27e"
      },
@@ -5705,6 +5793,7 @@
       "id": "l12-more-4",
       "label": "Task 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "48ef7cb32e68ef8f45bfd29a"
      },
@@ -5712,6 +5801,7 @@
       "id": "l12-more-5",
       "label": "Task 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "bd51b283164eca00b660d2b3"
      },
@@ -5719,6 +5809,7 @@
       "id": "l12-more-6",
       "label": "Number that should be no",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f211904a39c8e7868a846b28"
      }
@@ -6134,6 +6225,7 @@
       "id": "l13-tryit-1",
       "label": "Refund or amount owing (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "33155040b5769f13405686ac"
      },
@@ -6141,6 +6233,7 @@
       "id": "l13-tryit-2",
       "label": "RRSP deduction limit (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "295f60e99b21e25f74507fe8"
      },
@@ -6148,6 +6241,7 @@
       "id": "l13-tryit-3",
       "label": "Result wording",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ab129ca4f4001321e9615440"
      }
@@ -6164,6 +6258,7 @@
       "id": "l13-more-1",
       "label": "Amount owing (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f6436719d788a4bc0e447f81"
      },
@@ -6171,6 +6266,7 @@
       "id": "l13-more-2",
       "label": "RRSP deduction limit (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "59c4d871fcee5f6484c9f5d5"
      },
@@ -6178,6 +6274,7 @@
       "id": "l13-more-3",
       "label": "Result wording",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "790f8b77e990140125bc4ac6"
      }
@@ -6604,6 +6701,7 @@
       "id": "l14-tryit-1",
       "label": "Item 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "db2495c295991d431b7c7c93"
      },
@@ -6611,6 +6709,7 @@
       "id": "l14-tryit-2",
       "label": "Item 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c9fbfd1374e0fa22faa90a9c"
      },
@@ -6618,6 +6717,7 @@
       "id": "l14-tryit-3",
       "label": "Item 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4ced2724867965a33aee1a44"
      },
@@ -6625,6 +6725,7 @@
       "id": "l14-tryit-4",
       "label": "Item 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cfd0010d8ece0b62478f37ee"
      },
@@ -6632,6 +6733,7 @@
       "id": "l14-tryit-5",
       "label": "Item 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a82125de18be66df197ed5f1"
      },
@@ -6639,6 +6741,7 @@
       "id": "l14-tryit-6",
       "label": "Number to keep",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "bfa46a5fa6582abe7f3b18e4"
      }
@@ -6655,6 +6758,7 @@
       "id": "l14-more-1",
       "label": "Item 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ca4c89b3ca86c6a4fdd08791"
      },
@@ -6662,6 +6766,7 @@
       "id": "l14-more-2",
       "label": "Item 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9acfb89879cc385f60050249"
      },
@@ -6669,6 +6774,7 @@
       "id": "l14-more-3",
       "label": "Item 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1027acf58154a6babd4de56f"
      },
@@ -6676,6 +6782,7 @@
       "id": "l14-more-4",
       "label": "Item 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "66ec4128d48929593810c83b"
      },
@@ -6683,6 +6790,7 @@
       "id": "l14-more-5",
       "label": "Item 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "58c4de31ebd7f1e08fa043e4"
      },
@@ -6690,6 +6798,7 @@
       "id": "l14-more-6",
       "label": "Number to skip",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ef65817d7dcee7cfd3d8d0fe"
      }
@@ -6734,6 +6843,7 @@
       "id": "p1-new-hire-1",
       "label": "Federal total claim (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "3e382b7a9d3fad9300370d89"
      },
@@ -6741,6 +6851,7 @@
       "id": "p1-new-hire-2",
       "label": "Alberta total claim (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e5dee7a91bd54312cc224db8"
      },
@@ -6748,6 +6859,7 @@
       "id": "p1-new-hire-3",
       "label": "Missing gross pay on the first stub (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "468cf7ba7a0c8e09270f72da"
      }
@@ -6786,6 +6898,7 @@
       "id": "p2-t4-verify-1",
       "label": "Year gross from the stubs (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "76f6c893ace74987d5cebabc"
      },
@@ -6793,6 +6906,7 @@
       "id": "p2-t4-verify-2",
       "label": "Year CPP from the stubs (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "04d2d1adf92060f268edaf23"
      },
@@ -6800,6 +6914,7 @@
       "id": "p2-t4-verify-3",
       "label": "Year gross matches box 14",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5d6103ae9465867dcd20c4cc"
      }

@@ -582,6 +582,7 @@
       "id": "l1-tryit-1",
       "label": "Clean name in C5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e4434771d7a31b4cb976ea54"
      },
@@ -589,6 +590,7 @@
       "id": "l1-tryit-2",
       "label": "Clean name in C7",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a0e9386f98fd4cb557609bd0"
      },
@@ -596,6 +598,7 @@
       "id": "l1-tryit-3",
       "label": "Unique names left",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a1004190e631763b39209eea"
      },
@@ -603,6 +606,7 @@
       "id": "l1-tryit-4",
       "label": "Duplicates removed",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a578c2b183a7f2a9b6448152"
      }
@@ -619,6 +623,7 @@
       "id": "l1-more-1",
       "label": "Cells changed to Willowbend",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3fd1c3f505181d5d05915677"
      },
@@ -626,6 +631,7 @@
       "id": "l1-more-2",
       "label": "Cells changed to Quillbrook",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "1a10a929cdc7b68dea352820"
      },
@@ -633,6 +639,7 @@
       "id": "l1-more-3",
       "label": "Rows for Willowbend after the fix",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "4aade3bf89b8b3eb360f3001"
      }
@@ -1085,6 +1092,7 @@
       "id": "l2-tryit-1",
       "label": "Last name in D7",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e96b438fa656cccf98ababc6"
      },
@@ -1092,6 +1100,7 @@
       "id": "l2-tryit-2",
       "label": "Email in E7",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "14ecb99c6181686c9c1f84a5"
      },
@@ -1099,6 +1108,7 @@
       "id": "l2-tryit-3",
       "label": "First two letters of the code in C5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0bb02932713f2fcaf012252b"
      },
@@ -1106,6 +1116,7 @@
       "id": "l2-tryit-4",
       "label": "Length of the code in E5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dd07d11f8d73f9a0e5eb24a2"
      }
@@ -1122,6 +1133,7 @@
       "id": "l2-more-1",
       "label": "Result in C10",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "277f6e59d5733dc4e1589bbb"
      },
@@ -1129,6 +1141,7 @@
       "id": "l2-more-2",
       "label": "Number of characters in C11",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b2fb96c5fd7edc0e021c7672"
      }
@@ -1571,6 +1584,7 @@
       "id": "l3-tryit-1",
       "label": "Days between",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "d0742bdc942c9774ac3bb414"
      },
@@ -1578,6 +1592,7 @@
       "id": "l3-tryit-2",
       "label": "Date 3 months after the start",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "480f87151684e353d42c1f51,ca7f1f84c626608f68137ca0,02eaa268787ce2d44da2d302,2e732a8b7ad9eae8a05ec70e,d48d2b0640319fd18c192d55,92c85f45e926bd1eb8a04dc0"
      },
@@ -1585,6 +1600,7 @@
       "id": "l3-tryit-3",
       "label": "Workdays to the date in H5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f4fcd300c74a8ae2b4fbbb4a"
      },
@@ -1592,6 +1608,7 @@
       "id": "l3-tryit-4",
       "label": "Day name of the start date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f3a5b4d9a870deb5bc853c0a,1c8aee43d8f489710b1bd355"
      }
@@ -1608,6 +1625,7 @@
       "id": "l3-more-1",
       "label": "Workdays without holidays",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "402d4da874517fdbaa6a93f7"
      },
@@ -1615,6 +1633,7 @@
       "id": "l3-more-2",
       "label": "Workdays with Family Day left out",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3b12dd9c21277f36be63f5ec"
      },
@@ -1622,6 +1641,7 @@
       "id": "l3-more-3",
       "label": "Date 5 workdays after February 12",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6fd367a45a2b5348c3df94e8,cbed5b19ab6bc7eda96c70fa,07ed7700d345ba10dbf8237e,70fceb8b011a2de9b986b566,7152b0849b6c6797014e6990,f6f16f2ac8ab0d1dd535cabe,621064f8af101c3420a1e5f5"
      }
@@ -2081,6 +2101,7 @@
       "id": "l4-tryit-1",
       "label": "Shipping in E5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "8dff54f24b6a1686b7bd69e9"
      },
@@ -2088,6 +2109,7 @@
       "id": "l4-tryit-2",
       "label": "Shipping in E7",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5f82ce9f81b93e217f8a3cba"
      },
@@ -2095,6 +2117,7 @@
       "id": "l4-tryit-3",
       "label": "Result in F6",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "82d46958458bbbc1fb6feaec,82d46958458bbbc1fb6feaec"
      },
@@ -2102,6 +2125,7 @@
       "id": "l4-tryit-4",
       "label": "Result in G7",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "806a76be4730f434c0282e93"
      }
@@ -2118,6 +2142,7 @@
       "id": "l4-more-1",
       "label": "Result in D7",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f4983079346fc892144b7e87"
      },
@@ -2125,6 +2150,7 @@
       "id": "l4-more-2",
       "label": "Result in E8",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c1eba4aa405e9c32ca2c6649"
      },
@@ -2132,6 +2158,7 @@
       "id": "l4-more-3",
       "label": "Number of Review rows in D11",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ca4f71212203f3bfa676f9e0"
      }
@@ -2580,6 +2607,7 @@
       "id": "l5-tryit-1",
       "label": "Willowbend coffee sales in H5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "790bfb34e77352dd856e8971"
      },
@@ -2587,6 +2615,7 @@
       "id": "l5-tryit-2",
       "label": "Willowbend total in H6",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "048ddbd5ad3a14f02300b875"
      },
@@ -2594,6 +2623,7 @@
       "id": "l5-tryit-3",
       "label": "Average coffee sale in H7",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c9dad9f8323a5545d1a8c6b9"
      },
@@ -2601,6 +2631,7 @@
       "id": "l5-tryit-4",
       "label": "Biggest muffin sale in H8",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5b26bdb79ea552740c280978"
      }
@@ -2617,6 +2648,7 @@
       "id": "l5-more-1",
       "label": "Sales of 30 or more in H5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "13c6b45cc83c9df248ac67b7"
      },
@@ -2624,6 +2656,7 @@
       "id": "l5-more-2",
       "label": "Mapleford sales of 30 or more in H6",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "53ac35c36ceb867a07d9105c"
      },
@@ -2631,6 +2664,7 @@
       "id": "l5-more-3",
       "label": "Sales that are not coffee in H7",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "1ad21c87282ca080d114eb97"
      }
@@ -3067,6 +3101,7 @@
       "id": "l6-tryit-1",
       "label": "Name in C5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "862be2a51d10231c09d4ff14"
      },
@@ -3074,6 +3109,7 @@
       "id": "l6-tryit-2",
       "label": "Result in C7",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fd1430616a329af034b76ea4"
      },
@@ -3081,6 +3117,7 @@
       "id": "l6-tryit-3",
       "label": "Discount in E5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4206496b809b83d0a591880d,cf82547032e601ca657562b8,0dd0750c1f0f68ed78522fc5"
      }
@@ -3097,6 +3134,7 @@
       "id": "l6-more-1",
       "label": "What H5 shows before the fix",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5d388f7cc56be15cc04e3b2c,4205b4f7166827cf73c2b7c3"
      },
@@ -3104,6 +3142,7 @@
       "id": "l6-more-2",
       "label": "Price after the fix",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b5120e140e9ede1ab3b8599e"
      }
@@ -3536,6 +3575,7 @@
       "id": "l7-tryit-1",
       "label": "Late unpaid invoices in H5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "281cc96c19d34bb73569a793"
      },
@@ -3543,6 +3583,7 @@
       "id": "l7-tryit-2",
       "label": "Invoice number that shows as a duplicate",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d104a082dfbca6ccbd45e732,686d42911842444e4e9d8d7b,40abab429eea9e79e0606410"
      }
@@ -3559,6 +3600,7 @@
       "id": "l7-more-1",
       "label": "Counts under 10 in G5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9a65b22cbbafee4db73dc7a3"
      },
@@ -3566,6 +3608,7 @@
       "id": "l7-more-2",
       "label": "Item with the biggest count in G6",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "360b1b2c8760fc3122d6506d,8bfdfc565d0be7d6b04ae277"
      }
@@ -4010,6 +4053,7 @@
       "id": "l8-tryit-1",
       "label": "Discount on the first order",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c0d89deba72300980410e776"
      },
@@ -4017,6 +4061,7 @@
       "id": "l8-tryit-2",
       "label": "Total of the Discount column",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "8023941221a108552b50c846"
      }
@@ -4033,6 +4078,7 @@
       "id": "l8-more-1",
       "label": "Senior members after the new rows",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ed4936f497c157b54143ed7b"
      },
@@ -4040,6 +4086,7 @@
       "id": "l8-more-2",
       "label": "Total members after the new rows",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "79ebd2d20e06ae8429365c41"
      }
@@ -4482,6 +4529,7 @@
       "id": "l9-tryit-1",
       "label": "Sum of Amount for Mapleford",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a7d56fd177b786ff4ad03d9f"
      },
@@ -4489,6 +4537,7 @@
       "id": "l9-tryit-2",
       "label": "Count of Amount for Quillbrook",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b8940de9f4654f04334668ac"
      },
@@ -4496,6 +4545,7 @@
       "id": "l9-tryit-3",
       "label": "Grand Total of Amount",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "283bcac6d21bfb0a782fad86"
      }
@@ -4512,6 +4562,7 @@
       "id": "l9-more-1",
       "label": "Total for February",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "96c399719afb032df82f5af6"
      },
@@ -4519,6 +4570,7 @@
       "id": "l9-more-2",
       "label": "Month with the biggest total",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6c643fe10697ad54408c8472,1e2dfda817c10550c0a44fd1"
      }
@@ -4959,6 +5011,7 @@
       "id": "l10-tryit-1",
       "label": "Grand Total with Quillbrook picked",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "652c9405856ace3897fd0cbf"
      },
@@ -4966,6 +5019,7 @@
       "id": "l10-tryit-2",
       "label": "Grand Total with Quillbrook and Coffee",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "56aed0e75b1ee59abf699f65"
      },
@@ -4973,6 +5027,7 @@
       "id": "l10-tryit-3",
       "label": "Grand Total after the new row and refresh",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "48b1c729e9adfb3972087979"
      }
@@ -4989,6 +5044,7 @@
       "id": "l10-more-1",
       "label": "Willowbend total for March",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "cbb2d5f441c6c554df040438"
      },
@@ -4996,6 +5052,7 @@
       "id": "l10-more-2",
       "label": "Highest month with Willowbend picked",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "52839e645b78275981d1a0ba,a187255a8f79a34a5f97984e"
      }
@@ -5447,6 +5504,7 @@
       "id": "l11-tryit-1",
       "label": "Number of Mapleford rows",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7c50f33ef980621c0612f290"
      },
@@ -5454,6 +5512,7 @@
       "id": "l11-tryit-2",
       "label": "Biggest amount at the top of the sorted list",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d0bc5716580f7b7f547029bc"
      },
@@ -5461,6 +5520,7 @@
       "id": "l11-tryit-3",
       "label": "Number of towns in M10",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "6dc16c93f9d90a3031b16515"
      }
@@ -5477,6 +5537,7 @@
       "id": "l11-more-1",
       "label": "Rows with 50 or more in M5",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5a3a895129aa585b5902ed2f"
      },
@@ -5484,6 +5545,7 @@
       "id": "l11-more-2",
       "label": "Quillbrook total in M6",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2cdbb666cd6d72b6f7836cc8"
      }
@@ -5921,6 +5983,7 @@
       "id": "l12-tryit-1",
       "label": "Typed-over cell",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5629576771108d8be981f5da,86b56983c22baf90a0d0cb73"
      },
@@ -5928,6 +5991,7 @@
       "id": "l12-tryit-2",
       "label": "Cell with #DIV/0!",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "21faa60279aa257602e38224,78a3e542a1ac4efafc3756e9"
      },
@@ -5935,6 +5999,7 @@
       "id": "l12-tryit-3",
       "label": "New total in E15",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7934291eb65d4f147d209acb"
      }
@@ -5951,6 +6016,7 @@
       "id": "l12-more-1",
       "label": "Error code in C6 before the fix",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f66bfdec0ba0ab066f50af48,bb9f1b4432842f29218fc72c,13d805eacd1831b6de52c436,09dc2a98b77f131b1bd27232"
      },
@@ -5958,6 +6024,7 @@
       "id": "l12-more-2",
       "label": "Fixed result in C7",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2b8fd8194d12882c70f5aeed"
      }
@@ -6393,6 +6460,7 @@
       "id": "l13-tryit-1",
       "label": "Can you type in D8 after protecting? (Yes/No)",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a0ba171a48bc27f000b491bd,cf39e44cf10a0579adce3764"
      },
@@ -6400,6 +6468,7 @@
       "id": "l13-tryit-2",
       "label": "New total hours in D12",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "841c843e2a8a4851694f67a8"
      }
@@ -6416,6 +6485,7 @@
       "id": "l13-more-1",
       "label": "Cell the thread asks about",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "029662c3d1d265192cf93175,4bed0f7c2b18e56cc4094a41"
      },
@@ -6423,6 +6493,7 @@
       "id": "l13-more-2",
       "label": "Cells with a comment",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0afe1319d83425af42cb7e5c"
      }
@@ -6884,6 +6955,7 @@
       "id": "l14-tryit-1",
       "label": "Rows left after removing the duplicate",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "86d2c7833bab08338d3ea9ae"
      },
@@ -6891,6 +6963,7 @@
       "id": "l14-tryit-2",
       "label": "February total for Mapleford",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e2881ea06f877c51417c8f43"
      },
@@ -6898,6 +6971,7 @@
       "id": "l14-tryit-3",
       "label": "February grand total",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7a17bfba2594b331ee627f51"
      }
@@ -6914,6 +6988,7 @@
       "id": "l14-more-1",
       "label": "March grand total",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "d1ba67f86dfe1f652ca4250f"
      },
@@ -6921,6 +6996,7 @@
       "id": "l14-more-2",
       "label": "March total for Willowbend",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a6816f2110e964a62a0fca0e"
      }
@@ -6965,6 +7041,7 @@
       "id": "p1-bake-sale-report-1",
       "label": "Rows left after removing the duplicate",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "bbf6df39f03eb281f4f432f8"
      },
@@ -6972,6 +7049,7 @@
       "id": "p1-bake-sale-report-2",
       "label": "Total for Mapleford",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3c2a3cb3eb9fa37b0fd7425a"
      },
@@ -6979,6 +7057,7 @@
       "id": "p1-bake-sale-report-3",
       "label": "Status for Willowbend",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9576bf678d6d19b8be7f9f6b,00547993738202e70ff76737"
      },
@@ -6986,6 +7065,7 @@
       "id": "p1-bake-sale-report-4",
       "label": "Grand total",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "af5cdcd0dd27496e029fe0b2"
      }
@@ -7024,6 +7104,7 @@
       "id": "p2-rec-dashboard-1",
       "label": "Number of programs in the UNIQUE list",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f9d47f072122a92eadd34f6e"
      },
@@ -7031,6 +7112,7 @@
       "id": "p2-rec-dashboard-2",
       "label": "Program with the most sign-ups",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3141d26ad4e278aa4515b9f4,b1d96111fb9428d2e6f2c2b0"
      },
@@ -7038,6 +7120,7 @@
       "id": "p2-rec-dashboard-3",
       "label": "Month with the most sign-ups",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a2d21c71d9bb0e994fba14d4,12513ca1a6844c612f66dfb8"
      },
@@ -7045,6 +7128,7 @@
       "id": "p2-rec-dashboard-4",
       "label": "Senior sign-ups in March",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5bcf29e01a9eefbd928063c9"
      }

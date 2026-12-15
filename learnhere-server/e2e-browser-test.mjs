@@ -133,6 +133,16 @@ async function evalJs(expression) {
 
 async function goto(urlPath, waitMs = 600) {
   await send("Page.navigate", { url: `${baseUrl}${urlPath}` });
+  // Wait (up to 15 s) until the new page itself has loaded, so a script never runs on the old page.
+  const wantPath = urlPath.split("?")[0];
+  const until = Date.now() + 15000;
+  while (Date.now() < until) {
+    try {
+      const st = await evalJs("({ p: location.pathname, s: document.readyState })");
+      if (st && st.p === wantPath && st.s === "complete") break;
+    } catch {}
+    await new Promise((r) => setTimeout(r, 50));
+  }
   await new Promise((r) => setTimeout(r, waitMs));
 }
 
@@ -155,18 +165,24 @@ try {
   // 2. RB1: Visit all 8 lessons of outlook-workplace-email in Chrome & click every "Mark this section as read" button
   for (let n = 1; n <= OUTLOOK_LESSONS; n++) {
     await goto(`/courses/outlook-workplace-email/lesson-${n}/`, 500);
+    // Wait for the sync text itself (15 s), not a fixed sleep. Clicking is safe to repeat, so a click that
+    // lands before the page has attached its handler is simply sent again until the text says saved.
     const syncResult = await evalJs(`(async () => {
-      for (let w = 0; w < 30 && !document.querySelector('[data-sync-text]'); w++) await new Promise(r => setTimeout(r, 100));
+      const textOf = () => (document.querySelector('[data-sync-text]') || {}).textContent || '';
+      const deadline = Date.now() + 15000;
+      while (Date.now() < deadline && !document.querySelector('[data-sync-text]')) await new Promise(r => setTimeout(r, 50));
       const btns = Array.from(document.querySelectorAll('button[data-read-section]'));
-      for (const b of btns) b.click();
-      for (let i = 0; i < 30; i++) {
-        const txt = (document.querySelector('[data-sync-text]') || {}).textContent || '';
-        if (txt.includes('complete — saved to your account')) return { ok: true, btns: btns.length, txt };
-        await new Promise(r => setTimeout(r, 100));
+      let lastClick = 0;
+      while (Date.now() < deadline) {
+        const txt = textOf();
+        if (txt.includes('Lesson ${n} complete — saved to your account')) return { ok: true, btns: btns.length, txt };
+        if (Date.now() - lastClick > 1000) { for (const b of btns) b.click(); lastClick = Date.now(); }
+        await new Promise(r => setTimeout(r, 50));
       }
-      return { ok: false, btns: btns.length, txt: (document.querySelector('[data-sync-text]') || {}).textContent || '' };
+      const me = await fetch('/api/auth/me').then(r => r.status).catch(() => 'fetch-failed');
+      return { ok: false, btns: btns.length, txt: textOf(), backend: window.LH_BACKEND, path: location.pathname, ready: document.readyState, meStatus: me, hasBar: Boolean(document.querySelector('[data-lesson-sync-status]')) };
     })()`);
-    assert.strictEqual(syncResult.ok, true, `RB1: Lesson ${n} did not sync to server: ${JSON.stringify(syncResult)}`);
+    assert.strictEqual(syncResult.ok, true, `RB1: Lesson ${n} did not sync to server: ${JSON.stringify(syncResult)} httpErrors=${JSON.stringify(httpErrors.slice(-5))} jsErrors=${JSON.stringify(jsErrors.slice(-5))}`);
   }
   console.log(`E2E STEP 1 (RB1): All ${OUTLOOK_LESSONS} Outlook lessons clicked & synced to server via real browser UI`);
 

@@ -510,6 +510,7 @@
       "id": "l1-tryit-1",
       "label": "First five words of Heading 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a008491bfed4d4bbbbc000bc"
      },
@@ -517,6 +518,7 @@
       "id": "l1-tryit-2",
       "label": "Header text",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cb50ac1658a6c82229fbd712"
      }
@@ -533,6 +535,7 @@
       "id": "l1-more-1",
       "label": "First five words of Heading 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9dc9d5e18db607d697450d82"
      },
@@ -540,6 +543,7 @@
       "id": "l1-more-2",
       "label": "Header text",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "675f00648edcf4f12bd2e69a"
      },
@@ -547,6 +551,7 @@
       "id": "l1-more-3",
       "label": "First five words of the last line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "da27c1282cb8b1d35e18c791"
      }
@@ -918,6 +923,7 @@
       "id": "l2-tryit-1",
       "label": "Heading 1 text",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c883fb88bc2674fa22174d9e"
      },
@@ -925,6 +931,7 @@
       "id": "l2-tryit-2",
       "label": "First body sentence",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b4eaefa0b6208921401d46ee",
       "alsoHashes": [
@@ -935,6 +942,7 @@
       "id": "l2-tryit-3",
       "label": "Next sentence",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8c7f8c13bb7f947cc9c7fdcf",
       "keepCommas": true,
@@ -957,6 +965,7 @@
       "id": "l2-more-1",
       "label": "Heading 1 text",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8a88370991546110e243c04f"
      },
@@ -964,6 +973,7 @@
       "id": "l2-more-2",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a84bb4481d5bf571a4f2c461",
       "keepCommas": true,
@@ -975,6 +985,7 @@
       "id": "l2-more-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a281ba6b94733c5b49ea3b3e",
       "keepCommas": true
@@ -1352,6 +1363,7 @@
       "id": "l3-tryit-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "74fff232efa8e3125b66b124"
      },
@@ -1359,6 +1371,7 @@
       "id": "l3-tryit-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "14d2ae9a8c62207cef64869b",
       "keepCommas": true
@@ -1367,6 +1380,7 @@
       "id": "l3-tryit-3",
       "label": "Number of times centre appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b95eafeb25105b76f572d16a"
      }
@@ -1383,6 +1397,7 @@
       "id": "l3-more-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "6c72ed16691101aecc2b5e2b"
      },
@@ -1390,6 +1405,7 @@
       "id": "l3-more-2",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b9b8d23a4566bd4361b60176"
      },
@@ -1397,6 +1413,7 @@
       "id": "l3-more-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c8e47bfb80e1020cd31cdb96",
       "keepCommas": true
@@ -1933,6 +1950,7 @@
       "id": "l4-tryit-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dc03cf16abbcc1939917eb2c"
      },
@@ -1940,6 +1958,7 @@
       "id": "l4-tryit-2",
       "label": "First five words of the second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9707d01de9df7846d33926de",
       "keepCommas": true
@@ -1948,6 +1967,7 @@
       "id": "l4-tryit-3",
       "label": "First five words of the third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7c05a17709103a77144120be"
      }
@@ -1964,6 +1984,7 @@
       "id": "l4-more-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c5c363c860e5d8e7f7121402",
       "keepCommas": true
@@ -1972,6 +1993,7 @@
       "id": "l4-more-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ee82a98611ab512300d285ed"
      },
@@ -1979,6 +2001,7 @@
       "id": "l4-more-3",
       "label": "Last line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "52bd45a4c798c71d3a73a9e2"
      }
@@ -2364,6 +2387,7 @@
       "id": "l5-tryit-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "e10613b378b2baa73cab5382",
       "keepCommas": true
@@ -2372,6 +2396,7 @@
       "id": "l5-tryit-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "efcb4cceae0826eba804f4e6",
       "keepCommas": true
@@ -2380,6 +2405,7 @@
       "id": "l5-tryit-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "08527ba50c72961767386ac3",
       "keepCommas": true
@@ -2397,6 +2423,7 @@
       "id": "l5-more-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b3fbf5d355c60a66bf2d8f7f",
       "keepCommas": true
@@ -2405,6 +2432,7 @@
       "id": "l5-more-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e0e68e30f43b772133e45158",
       "keepCommas": true
@@ -2413,6 +2441,7 @@
       "id": "l5-more-3",
       "label": "Last line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "de41c0d3c5689681fa139c0f",
       "keepCommas": true
@@ -2784,6 +2813,7 @@
       "id": "l6-tryit-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "59b910f404850371a9b3bde0"
      },
@@ -2791,6 +2821,7 @@
       "id": "l6-tryit-2",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a54d0368d5ab8d35acc434b0",
       "alsoHashes": [
@@ -2803,6 +2834,7 @@
       "id": "l6-tryit-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fbb49b404305d780a6f8dc48",
       "alsoHashes": [
@@ -2822,6 +2854,7 @@
       "id": "l6-more-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c6e37817f3471261cb09df4b"
      },
@@ -2829,6 +2862,7 @@
       "id": "l6-more-2",
       "label": "First three words of the second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "566ef6190a9aed55ceb5712e"
      },
@@ -2836,6 +2870,7 @@
       "id": "l6-more-3",
       "label": "Number of times reply appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2a9f93cf4dacf32b8831e85d"
      }
@@ -3207,6 +3242,7 @@
       "id": "l7-tryit-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9b60f439fe8664baf7d6d47f"
      },
@@ -3214,6 +3250,7 @@
       "id": "l7-tryit-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e8f1ae471e9c945b676e5874"
      },
@@ -3221,6 +3258,7 @@
       "id": "l7-tryit-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "43e9bca52aa89569115d905d"
      }
@@ -3237,6 +3275,7 @@
       "id": "l7-more-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "439deadd81bc9f44318a7ad6",
       "keepCommas": true,
@@ -3246,6 +3285,7 @@
       "id": "l7-more-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "bced6d3f6ad12b4b0aafac30",
       "keepCommas": true
@@ -3254,6 +3294,7 @@
       "id": "l7-more-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "83dabe68d49d8751e15e288a",
       "keepCommas": true
@@ -3789,6 +3830,7 @@
       "id": "l8-tryit-1",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9d1ede22217779e7da75beb9"
      },
@@ -3796,6 +3838,7 @@
       "id": "l8-tryit-2",
       "label": "Greeting",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "902619faa70b9ccd513bd7c9",
       "keepCommas": true
@@ -3804,6 +3847,7 @@
       "id": "l8-tryit-3",
       "label": "Number of times needed appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "36581d30f7ba37e9e2006935"
      }
@@ -3820,6 +3864,7 @@
       "id": "l8-more-1",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e971fe1f8337f44f2ae42024"
      },
@@ -3827,6 +3872,7 @@
       "id": "l8-more-2",
       "label": "Greeting",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7f624e809dea4a63c9194514",
       "keepCommas": true
@@ -3835,6 +3881,7 @@
       "id": "l8-more-3",
       "label": "Number of times needed appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0abd9e824f0ee288ca1eb0a9"
      }
@@ -4208,6 +4255,7 @@
       "id": "l9-tryit-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7f2cae826312243f24e33e6a"
      },
@@ -4215,6 +4263,7 @@
       "id": "l9-tryit-2",
       "label": "To line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "601c1605c256ad174014bb4c"
      },
@@ -4222,6 +4271,7 @@
       "id": "l9-tryit-3",
       "label": "First five words of the Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a59e6fd0235b628c413bd2ca"
      },
@@ -4229,6 +4279,7 @@
       "id": "l9-tryit-4",
       "label": "First five words of the Action line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "39523ec0d59d6d8af69f6beb"
      }
@@ -4245,6 +4296,7 @@
       "id": "l9-more-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "18839e326db072255e502e02"
      },
@@ -4252,6 +4304,7 @@
       "id": "l9-more-2",
       "label": "To line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "46e91168b69165c39c6cd7f4"
      },
@@ -4259,6 +4312,7 @@
       "id": "l9-more-3",
       "label": "First five words of the Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a63be03cc01eecce53e45414"
      },
@@ -4266,6 +4320,7 @@
       "id": "l9-more-4",
       "label": "First five words of the Action line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5485ebedef80296ece11088f"
      }
@@ -4637,6 +4692,7 @@
       "id": "l10-tryit-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ea729c3fc493608cddbd501c"
      },
@@ -4644,6 +4700,7 @@
       "id": "l10-tryit-2",
       "label": "Number of times cannot appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ada962ce1c44e4e76e5acbb5"
      },
@@ -4651,6 +4708,7 @@
       "id": "l10-tryit-3",
       "label": "Last line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1b6cf4e3b129e44d953befea"
      }
@@ -4667,6 +4725,7 @@
       "id": "l10-more-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ddd1d38fa4d4429e89e6ccb2"
      },
@@ -4674,6 +4733,7 @@
       "id": "l10-more-2",
       "label": "Number of times cannot appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a55b7ca6d6e3238961769ada"
      },
@@ -4681,6 +4741,7 @@
       "id": "l10-more-3",
       "label": "Last line",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "274777d4bfc94e998da8d194"
      }
@@ -5219,6 +5280,7 @@
       "id": "l11-tryit-1",
       "label": "First five words of the Present line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7c072f82473ed3060f75cd74",
       "keepCommas": true
@@ -5227,6 +5289,7 @@
       "id": "l11-tryit-2",
       "label": "First five words of the Motion line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8bfeba9a3f9cad85403aa948"
      },
@@ -5234,6 +5297,7 @@
       "id": "l11-tryit-3",
       "label": "First five words of the Action line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8755232e2b1aef8e6ee62a6c"
      }
@@ -5250,6 +5314,7 @@
       "id": "l11-more-1",
       "label": "First five words of the Present line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fc4df400a6eba602c1004e06",
       "keepCommas": true
@@ -5258,6 +5323,7 @@
       "id": "l11-more-2",
       "label": "First five words of the Motion line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b771b097957d29e8affe9760"
      },
@@ -5265,6 +5331,7 @@
       "id": "l11-more-3",
       "label": "First five words of the Action line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "05b6c77d7af05baa3c2418b2"
      }
@@ -5644,6 +5711,7 @@
       "id": "l12-tryit-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "62f40637165d41a45eb328b0"
      },
@@ -5651,6 +5719,7 @@
       "id": "l12-tryit-2",
       "label": "First five words of the Findings line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "64124ff54ebc4f1dca49356f"
      },
@@ -5658,6 +5727,7 @@
       "id": "l12-tryit-3",
       "label": "First five words of the Recommendation line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4c8e7509acec32c2f5682b1d"
      }
@@ -5674,6 +5744,7 @@
       "id": "l12-more-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "62227fd99aeb2a8c692e83af"
      },
@@ -5681,6 +5752,7 @@
       "id": "l12-more-2",
       "label": "First five words of the Need line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a9a176ae68c1ce1c116b56f4"
      },
@@ -5688,6 +5760,7 @@
       "id": "l12-more-3",
       "label": "First five words of the Ask line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "da331fce554616ae73b2f72e"
      }
@@ -6059,6 +6132,7 @@
       "id": "l13-tryit-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "40524d6ecb61e192edb99f76"
      },
@@ -6066,6 +6140,7 @@
       "id": "l13-tryit-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3f0e6fb543d952a1abac73d5"
      },
@@ -6073,6 +6148,7 @@
       "id": "l13-tryit-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": true,
       "tolerance": 0,
       "hash": "2f4a902f2749d8849626a13c"
      }
@@ -6089,6 +6165,7 @@
       "id": "l13-more-1",
       "label": "Second paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b4a72cb6240747cd52f8ba9a"
      },
@@ -6096,6 +6173,7 @@
       "id": "l13-more-2",
       "label": "Third paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a69809365437f00adb908a5b"
      },
@@ -6103,6 +6181,7 @@
       "id": "l13-more-3",
       "label": "Last paragraph",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3b2545ee82525a0caee9dd0e"
      }
@@ -6639,6 +6718,7 @@
       "id": "l14-tryit-1",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ce89e9f285f5302d1f174e75"
      },
@@ -6646,6 +6726,7 @@
       "id": "l14-tryit-2",
       "label": "Greeting",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "973140cd8b72bb519e9249ae",
       "keepCommas": true
@@ -6654,6 +6735,7 @@
       "id": "l14-tryit-3",
       "label": "Number of times centre appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3393ceda80a4c71020b37d31"
      }
@@ -6670,6 +6752,7 @@
       "id": "l14-more-1",
       "label": "First five words of the subject",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2623039494107af9698a66af"
      },
@@ -6677,6 +6760,7 @@
       "id": "l14-more-2",
       "label": "Greeting",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "262ff53e2b08c2d4be4c766a",
       "keepCommas": true
@@ -6685,6 +6769,7 @@
       "id": "l14-more-3",
       "label": "Word-choice sentence",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3d0f8ff2d0e9bf6d4e77f408",
       "alsoHashes": [
@@ -6732,6 +6817,7 @@
       "id": "p1-booking-email-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3e1a22aacaeaeb754506e936"
      },
@@ -6739,6 +6825,7 @@
       "id": "p1-booking-email-2",
       "label": "Greeting",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e0753a64cf8712aa3474b9b9",
       "keepCommas": true
@@ -6747,6 +6834,7 @@
       "id": "p1-booking-email-3",
       "label": "Number of times book appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7e3f46ff4dcc4d755520ea31"
      },
@@ -6754,6 +6842,7 @@
       "id": "p1-booking-email-4",
       "label": "Number of times fee appears",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "4b35d8104ae8edbaa08685ee"
      }
@@ -6792,6 +6881,7 @@
       "id": "p2-kitchen-memo-1",
       "label": "Number of Heading 1 paragraphs",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dd51b88f216127d0f9e9aa44"
      },
@@ -6799,6 +6889,7 @@
       "id": "p2-kitchen-memo-2",
       "label": "To line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "020f8497b0d5c7d9ca8d2604"
      },
@@ -6806,6 +6897,7 @@
       "id": "p2-kitchen-memo-3",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c781cf008538e3b2852395b9"
      },
@@ -6813,6 +6905,7 @@
       "id": "p2-kitchen-memo-4",
       "label": "First two words of the Action line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0da17d9d770504c461d4b79d"
      }
@@ -6851,6 +6944,7 @@
       "id": "p3-council-minutes-1",
       "label": "First five words of the Present line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6487e812fb0b7f37dfddbcfb",
       "keepCommas": true
@@ -6859,6 +6953,7 @@
       "id": "p3-council-minutes-2",
       "label": "First five words of the Motion line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fddc3fcd9b8e1b11ed2a84b6"
      },
@@ -6866,6 +6961,7 @@
       "id": "p3-council-minutes-3",
       "label": "First five words of the Action line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0dd9040d89ca420fab9dc10e"
      },
@@ -6873,6 +6969,7 @@
       "id": "p3-council-minutes-4",
       "label": "First five words of the Recommendation line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c5ec69987534974593330e62"
      }

@@ -579,6 +579,7 @@
       "id": "l1-tryit-1",
       "label": "Line 1 need",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b64e24f24ac372c4bb2baa28,b14c71cbf7df57b3d2835263"
      },
@@ -586,6 +587,7 @@
       "id": "l1-tryit-2",
       "label": "Line 2 need",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5e4575a43612ce40b42c0ec8"
      },
@@ -593,6 +595,7 @@
       "id": "l1-tryit-3",
       "label": "Line 3 need",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2821bd0de71c02ae1721c7d8"
      },
@@ -600,6 +603,7 @@
       "id": "l1-tryit-4",
       "label": "Line 4 need",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b3a9765ecb00f6e57616692a"
      },
@@ -607,6 +611,7 @@
       "id": "l1-tryit-5",
       "label": "Line 5 need",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b1250e15be18adbe3e44bb64"
      },
@@ -614,6 +619,7 @@
       "id": "l1-tryit-6",
       "label": "Number of fix lines",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "74838c6432476b363375da5f"
      }
@@ -630,6 +636,7 @@
       "id": "l1-more-1",
       "label": "Action 1 moment",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "47048b8128647066660a4591"
      },
@@ -637,6 +644,7 @@
       "id": "l1-more-2",
       "label": "Action 6 moment",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "dd2c42dd305d4626720f6156"
      },
@@ -644,6 +652,7 @@
       "id": "l1-more-3",
       "label": "Number of actions to fix",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3d45f060848724889a57eacf"
      }
@@ -1081,6 +1090,7 @@
       "id": "l2-tryit-1",
       "label": "Opening 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f16a8bf09d5889e1b1958eb0"
      },
@@ -1088,6 +1098,7 @@
       "id": "l2-tryit-2",
       "label": "Opening 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1ec2c2855325a754a2253ae7"
      },
@@ -1095,6 +1106,7 @@
       "id": "l2-tryit-3",
       "label": "Step missed in opening 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d2c39ff29961d9aeafd7a23f"
      },
@@ -1102,6 +1114,7 @@
       "id": "l2-tryit-4",
       "label": "Opening 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cad225e246146d1d5f2f1e5c"
      },
@@ -1109,6 +1122,7 @@
       "id": "l2-tryit-5",
       "label": "Step missed in opening 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8c79e08ca7f7d45506261c73"
      },
@@ -1116,6 +1130,7 @@
       "id": "l2-tryit-6",
       "label": "Number of good openings",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c720f1a7269d6a17cce5102d"
      }
@@ -1132,6 +1147,7 @@
       "id": "l2-more-1",
       "label": "Parts given in opening 1",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a81fa8dac268b4b8ffdda34d"
      },
@@ -1139,6 +1155,7 @@
       "id": "l2-more-2",
       "label": "Parts given in opening 3",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "6da18593acfa5adbf4ebcacd"
      },
@@ -1146,6 +1163,7 @@
       "id": "l2-more-3",
       "label": "Opening with all three parts",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "4b8ff4e0e7b90d466094ded6"
      }
@@ -1579,6 +1597,7 @@
       "id": "l3-tryit-1",
       "label": "Question 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "aaf4a3629a3eac4286c3b222"
      },
@@ -1586,6 +1605,7 @@
       "id": "l3-tryit-2",
       "label": "Question 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0a4ea65e8236b4eb5dcc699e"
      },
@@ -1593,6 +1613,7 @@
       "id": "l3-tryit-3",
       "label": "Question 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5e9e8ecfa47eb41cf29559a6"
      },
@@ -1600,6 +1621,7 @@
       "id": "l3-tryit-4",
       "label": "Number of open questions",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5af1d58fefdcb84978b14777"
      },
@@ -1607,6 +1629,7 @@
       "id": "l3-tryit-5",
       "label": "Best repeat-back",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2aae0e61cf1192e7066e677c"
      }
@@ -1623,6 +1646,7 @@
       "id": "l3-more-1",
       "label": "Line for the pickup day",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7a76dfdf8ea3b74dda58efdf"
      },
@@ -1630,6 +1654,7 @@
       "id": "l3-more-2",
       "label": "Line for the phone number",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "af0e49cfd10a74b64eca1281"
      },
@@ -1637,6 +1662,7 @@
       "id": "l3-more-3",
       "label": "Number of wrong lines",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fb14faaa99ce7380e48b567f"
      }
@@ -2081,6 +2107,7 @@
       "id": "l4-tryit-1",
       "label": "Best reply for request 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ca0a5bf5e9d66e5e4f1d72c9"
      },
@@ -2088,6 +2115,7 @@
       "id": "l4-tryit-2",
       "label": "Best reply for request 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9b309bf141324fe954c46af3"
      },
@@ -2095,6 +2123,7 @@
       "id": "l4-tryit-3",
       "label": "Best reply for request 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d0ffeb113d2f2e176e07f4ff"
      },
@@ -2102,6 +2131,7 @@
       "id": "l4-tryit-4",
       "label": "Best reply for request 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1bc86fb2e4f9d4b75eb4a965"
      },
@@ -2109,6 +2139,7 @@
       "id": "l4-tryit-5",
       "label": "Best reply for request 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4b2c281f30e50a966cdbf1d5"
      },
@@ -2116,6 +2147,7 @@
       "id": "l4-tryit-6",
       "label": "Best replies that start with a question",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3e3497a8179ed5699a5d3d49"
      }
@@ -2132,6 +2164,7 @@
       "id": "l4-more-1",
       "label": "Number of the item in stock today",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b11299d4f17d68e6a1a01303"
      },
@@ -2139,6 +2172,7 @@
       "id": "l4-more-2",
       "label": "Day the next order arrives",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c274e1431b76fea87343fcea,21a76b3b5d7d7210bd78983c,2fe89e152471cdff34bfcc4e"
      },
@@ -2146,6 +2180,7 @@
       "id": "l4-more-3",
       "label": "Closest item in stock",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f15d0721727c79a6407bdfb7,dee171ebcbcf2241c2d450a7,f15d0721727c79a6407bdfb7,a5a8d16a52fd17964aec0e1c,a90c5face241c7e5dd2c7fa4"
      }
@@ -2580,6 +2615,7 @@
       "id": "l5-tryit-1",
       "label": "Missing parts in message 1",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "92918dcfdca25eaaed44ab17"
      },
@@ -2587,6 +2623,7 @@
       "id": "l5-tryit-2",
       "label": "Missing parts in message 2",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "929e3076556bba416c6ee627"
      },
@@ -2594,6 +2631,7 @@
       "id": "l5-tryit-3",
       "label": "Missing parts in message 4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "4ce93da303b97b9b10ebefe0"
      },
@@ -2601,6 +2639,7 @@
       "id": "l5-tryit-4",
       "label": "Number of the complete message",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dbb7bf1c27d9d259dca27046"
      }
@@ -2617,6 +2656,7 @@
       "id": "l5-more-1",
       "label": "Order number for the customer at the desk",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "d9ba7b7ca7643ee77d691a4d"
      },
@@ -2624,6 +2664,7 @@
       "id": "l5-more-2",
       "label": "Order number for the email",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ddb92c8118d5591e631e414e"
      },
@@ -2631,6 +2672,7 @@
       "id": "l5-more-3",
       "label": "Task that gets a quick message",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5581e477fd97bd36276af4fd,af00b294e9e4ddc0a33f4b3c,0af21bde78d19e1fdd071c67"
      }
@@ -3068,6 +3110,7 @@
       "id": "l6-tryit-1",
       "label": "Step number for \"Thanks for letting me know.\"",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c4d806aa9ae6b23a22acc1c0"
      },
@@ -3075,6 +3118,7 @@
       "id": "l6-tryit-2",
       "label": "Step number for \"Does that work for you?\"",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "d345eb3f12276ed36f6d9724"
      },
@@ -3082,6 +3126,7 @@
       "id": "l6-tryit-3",
       "label": "Step number for \"I can swap it now, or give you a refund.\"",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0685654baa3d0a121d73ed2a"
      },
@@ -3089,6 +3134,7 @@
       "id": "l6-tryit-4",
       "label": "Fixes that need a lead",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2294e327448fe139368c51f9"
      }
@@ -3105,6 +3151,7 @@
       "id": "l6-more-1",
       "label": "Entry 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f36ade7f4261323f5dd2432f"
      },
@@ -3112,6 +3159,7 @@
       "id": "l6-more-2",
       "label": "Entry 3 status",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "de964ab9d24e0b28bfbe31cb"
      },
@@ -3119,6 +3167,7 @@
       "id": "l6-more-3",
       "label": "Number of open entries",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "8c6b29914e4b037a9affc51b"
      }
@@ -3555,6 +3604,7 @@
       "id": "l7-tryit-1",
       "label": "Moment 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cff8708ab9538cf7c5abc2eb"
      },
@@ -3562,6 +3612,7 @@
       "id": "l7-tryit-2",
       "label": "Moment 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a11e22c6a4dfbb8e0e3a08c4"
      },
@@ -3569,6 +3620,7 @@
       "id": "l7-tryit-3",
       "label": "Moment 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "67898bc8166430f49e6c0f3d"
      },
@@ -3576,6 +3628,7 @@
       "id": "l7-tryit-4",
       "label": "Moment 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1ee916f44a3992127a7c2358"
      },
@@ -3583,6 +3636,7 @@
       "id": "l7-tryit-5",
       "label": "Number of safety moments",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c996bf1046149bba9cd47812"
      }
@@ -3599,6 +3653,7 @@
       "id": "l7-more-1",
       "label": "Best summary",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1329161efea4601f206169d5"
      },
@@ -3606,6 +3661,7 @@
       "id": "l7-more-2",
       "label": "Key facts in that summary",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e8f6269e223ddcd40569f0bb"
      }
@@ -4043,6 +4099,7 @@
       "id": "l8-tryit-1",
       "label": "Return 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f872e58792a0a564beaa1925"
      },
@@ -4050,6 +4107,7 @@
       "id": "l8-tryit-2",
       "label": "Return 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7a005277f0a4ad363999a882,e8f14b783f3eadd5be120585"
      },
@@ -4057,6 +4115,7 @@
       "id": "l8-tryit-3",
       "label": "Return 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d291f356f3b90336ee30f0b8"
      },
@@ -4064,6 +4123,7 @@
       "id": "l8-tryit-4",
       "label": "Return 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4dcd95effd5121943a2d992a"
      },
@@ -4071,6 +4131,7 @@
       "id": "l8-tryit-5",
       "label": "Return 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "16ec20d80a5ed7b586c9aad1"
      },
@@ -4078,6 +4139,7 @@
       "id": "l8-tryit-6",
       "label": "Returns that need a lead",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "91374a6d027fa7c7207146b5"
      }
@@ -4094,6 +4156,7 @@
       "id": "l8-more-1",
       "label": "Difference for exchange 1",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "14e40e54849364d4b4271b26"
      },
@@ -4101,6 +4164,7 @@
       "id": "l8-more-2",
       "label": "Exchange 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "89f05c34016e923159966823"
      },
@@ -4108,6 +4172,7 @@
       "id": "l8-more-3",
       "label": "Total the customers pay",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "86f1bb3765b8239751ff1279"
      }
@@ -4551,6 +4616,7 @@
       "id": "l9-tryit-1",
       "label": "Change for sale 1",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f6bcbeb8bef35466fb4f67a1"
      },
@@ -4558,6 +4624,7 @@
       "id": "l9-tryit-2",
       "label": "Change for sale 2",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a95ee5d7f8fd72419bc80ef4"
      },
@@ -4565,6 +4632,7 @@
       "id": "l9-tryit-3",
       "label": "Change for sale 4",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "7de48f9bc7d56560b6cfba8f"
      },
@@ -4572,6 +4640,7 @@
       "id": "l9-tryit-4",
       "label": "Sale with the wrong change",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "30ab69c1ab35016d0d204e17"
      }
@@ -4588,6 +4657,7 @@
       "id": "l9-more-1",
       "label": "Drawer total",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1f7c6aa3088c94c8b05550f2"
      },
@@ -4595,6 +4665,7 @@
       "id": "l9-more-2",
       "label": "Over, short or even",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f9456c628caf0c36008e6d39"
      },
@@ -4602,6 +4673,7 @@
       "id": "l9-more-3",
       "label": "Amount over or short",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "360fe63a6599e5ffdcab2e05"
      }
@@ -5050,6 +5122,7 @@
       "id": "l10-tryit-1",
       "label": "Action 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cb898e9becc18b8bc437f758"
      },
@@ -5057,6 +5130,7 @@
       "id": "l10-tryit-2",
       "label": "Action 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "074b78b16e8f07ed6039381a,4cc673d3eb0e767e062710cb"
      },
@@ -5064,6 +5138,7 @@
       "id": "l10-tryit-3",
       "label": "Action 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ee92fd4e4652f9d8fecb10d9"
      },
@@ -5071,6 +5146,7 @@
       "id": "l10-tryit-4",
       "label": "Number of breaches",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3572850d9ffe3976297ada3a"
      }
@@ -5087,6 +5163,7 @@
       "id": "l10-more-1",
       "label": "Moment 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a205a47010bafe3652156228"
      },
@@ -5094,6 +5171,7 @@
       "id": "l10-more-2",
       "label": "Moment 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ae37632d0c8dd6f823d64b2d"
      },
@@ -5101,6 +5179,7 @@
       "id": "l10-more-3",
       "label": "Moments about speaking to the customer",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c5df3c4da04510e186b542ee"
      }
@@ -5544,6 +5623,7 @@
       "id": "l11-tryit-1",
       "label": "Request 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7a8c96f236a236de276abe63"
      },
@@ -5551,6 +5631,7 @@
       "id": "l11-tryit-2",
       "label": "Request 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e9be4a43624a25e16b8004a8"
      },
@@ -5558,6 +5639,7 @@
       "id": "l11-tryit-3",
       "label": "Request 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d75f81fbd0a3a83cf8f7d95a"
      },
@@ -5565,6 +5647,7 @@
       "id": "l11-tryit-4",
       "label": "Number of clear requests",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "148bddeb5dbcdbfdb38c6cb9"
      }
@@ -5581,6 +5664,7 @@
       "id": "l11-more-1",
       "label": "Time when two breaks overlap",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a9943a9a84f48ee26498904e,bd02867e3cc388aa18bd942f,8cb1666a126052d91885ba96,8cb1666a126052d91885ba96"
      },
@@ -5588,6 +5672,7 @@
       "id": "l11-more-2",
       "label": "New start time for Kofi's break",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1908f40bf1a52661261ef965,7f2aadb5e19fd9d2dd535250,8c9f11578b72870a46f46dfe,d02df19ec0f39c61a9d7e49f,d02df19ec0f39c61a9d7e49f,ee356bf629766eb858a28c88,cf511326bfe8dcac0bdee4b2,7b7e3573fc8116678d060ea0"
      },
@@ -5595,6 +5680,7 @@
       "id": "l11-more-3",
       "label": "Who covers the till during Mei's break",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c6f9574e236b2b67ded76e37"
      }
@@ -6042,6 +6128,7 @@
       "id": "l12-tryit-1",
       "label": "Item 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3319437209943020485cf2ea"
      },
@@ -6049,6 +6136,7 @@
       "id": "l12-tryit-2",
       "label": "Order number for the wet floor",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "8835a3a5f32e9da2f549d20b"
      },
@@ -6056,6 +6144,7 @@
       "id": "l12-tryit-3",
       "label": "Order number for the call-back",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "85a66e669fbd6265027c9699"
      },
@@ -6063,6 +6152,7 @@
       "id": "l12-tryit-4",
       "label": "Number of items to pass on",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9c5eca3b2eb7ba5cf729f5c4"
      }
@@ -6079,6 +6169,7 @@
       "id": "l12-more-1",
       "label": "Missing parts in line 1",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e91b6eaefdabdcde6e0ee3fa"
      },
@@ -6086,6 +6177,7 @@
       "id": "l12-more-2",
       "label": "Missing parts in line 4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "269c805020c5993e12157e97"
      },
@@ -6093,6 +6185,7 @@
       "id": "l12-more-3",
       "label": "Number of the complete line",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7709e75f9370d7543e7a5ec4"
      }
@@ -6526,6 +6619,7 @@
       "id": "l13-tryit-1",
       "label": "Opening 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "63cbbcb4f960194605f680cb"
      },
@@ -6533,6 +6627,7 @@
       "id": "l13-tryit-2",
       "label": "Opening 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "87907098615e876c1e825f28,a3e8ea8944e8101696138187"
      },
@@ -6540,6 +6635,7 @@
       "id": "l13-tryit-3",
       "label": "Opening 5",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "191725bf8fcee977810042bd"
      },
@@ -6547,6 +6643,7 @@
       "id": "l13-tryit-4",
       "label": "Number of facts openings",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c02a562efda6ee9fc93e34b9"
      }
@@ -6563,6 +6660,7 @@
       "id": "l13-more-1",
       "label": "Problem 1",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "036d706db763da28760c0cd6"
      },
@@ -6570,6 +6668,7 @@
       "id": "l13-more-2",
       "label": "Problem 3",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0cccc492d8bca8f27f1927a4"
      },
@@ -6577,6 +6676,7 @@
       "id": "l13-more-3",
       "label": "Problem 4",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "81f76ca19b5d578d728a79eb"
      },
@@ -6584,6 +6684,7 @@
       "id": "l13-more-4",
       "label": "Number to report",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "19c9b0db1db6daf741bf5272"
      }
@@ -7038,6 +7139,7 @@
       "id": "l14-tryit-1",
       "label": "Lesson for moment 1",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "89943b04013a94ceacd74de0"
      },
@@ -7045,6 +7147,7 @@
       "id": "l14-tryit-2",
       "label": "Lesson for moment 3",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "effb5879b3174bafcf2ad6ce"
      },
@@ -7052,6 +7155,7 @@
       "id": "l14-tryit-3",
       "label": "Lesson for moment 6",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "948dc66da9a54f0d6082ab0b"
      },
@@ -7059,6 +7163,7 @@
       "id": "l14-tryit-4",
       "label": "Moments that use lesson 12",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7fbb7d7385f759b50614519c"
      }
@@ -7075,6 +7180,7 @@
       "id": "l14-more-1",
       "label": "Number of yes answers",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b2325f50efd6d26bfb303920"
      },
@@ -7082,6 +7188,7 @@
       "id": "l14-more-2",
       "label": "First question with a no",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a49549921e92b834df940e00"
      }
@@ -7126,6 +7233,7 @@
       "id": "p1-busy-saturday-1",
       "label": "Time the first promise is due",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a369d54a48ffd789390a4328,69a1cb58ffb15ff7e93022ff,b8d77652539ab17e30a1ed0e,b8d77652539ab17e30a1ed0e,832409c8c818f57e80c48a00,bad00e569727db7f1b61abb9"
      },
@@ -7133,6 +7241,7 @@
       "id": "p1-busy-saturday-2",
       "label": "Number of events that need a lead",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a1c2f4d5bc2bd2a562d83b49"
      },
@@ -7140,6 +7249,7 @@
       "id": "p1-busy-saturday-3",
       "label": "Number of open complaints",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "068d19ffe98d95d1cdf81f9e"
      },
@@ -7147,6 +7257,7 @@
       "id": "p1-busy-saturday-4",
       "label": "First item in your handover",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d427ca8105fc2f38a9e13f92,384ec1b5351d4573850a0f8e,78ddfc243373498aa273375b,704a6df8144b8339908e10b7,1daadd2be23e8c9d40075088,00d621698fee881ef064dbcb,3286bbd5ee816b0e4cf9d871"
      }
@@ -7185,6 +7296,7 @@
       "id": "p2-buddy-week-1",
       "label": "Items needed on day one",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0f6b0fd27f108afbe2bf70f3"
      },
@@ -7192,6 +7304,7 @@
       "id": "p2-buddy-week-2",
       "label": "Day you are not on shift with Arjun",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "be2fd005ba215bbfccf68c55,5473ed292e9cd72cf0048a21,efc110a6c98e9335a8cef780"
      },
@@ -7199,6 +7312,7 @@
       "id": "p2-buddy-week-3",
       "label": "Buddy that day",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b1aa3b326162f6855433978f"
      },
@@ -7206,6 +7320,7 @@
       "id": "p2-buddy-week-4",
       "label": "Best way to raise the problem",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fd96d915d04f71ad7584025b"
      }

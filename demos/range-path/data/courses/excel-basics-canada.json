@@ -533,6 +533,7 @@
       "id": "l1-tryit-1",
       "label": "Number in D4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "13d34f62257fa35eb3ac1bb2"
      },
@@ -540,6 +541,7 @@
       "id": "l1-tryit-2",
       "label": "Number in F12",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "a240ea2e40b8e81aab2b3196"
      },
@@ -547,6 +549,7 @@
       "id": "l1-tryit-3",
       "label": "Number of sheets",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9daa4c2b07b075ff716661b7"
      }
@@ -563,6 +566,7 @@
       "id": "l1-more-1",
       "label": "Fee in E37 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "56615b4f5277941cad251243"
      },
@@ -570,6 +574,7 @@
       "id": "l1-more-2",
       "label": "Row number of the last booking",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9da926b620c1c406a9651551"
      },
@@ -577,6 +582,7 @@
       "id": "l1-more-3",
       "label": "Number in Z100 on Rates",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5351414c9f1930f99df6e177"
      }
@@ -998,6 +1004,7 @@
       "id": "l2-tryit-1",
       "label": "Total in B7 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b3197bf4cf938e0a6c9ead0a"
      },
@@ -1005,6 +1012,7 @@
       "id": "l2-tryit-2",
       "label": "Day in cell A8",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ca4c355fc7442aed41228bbf"
      }
@@ -1021,6 +1029,7 @@
       "id": "l2-more-1",
       "label": "Total in B8 after B5 is 10 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "85c4216f203c2bba284ce739"
      },
@@ -1028,6 +1037,7 @@
       "id": "l2-more-2",
       "label": "Total in B8 after Ctrl+Z (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "39b1a548cb97888794c2128b"
      },
@@ -1035,6 +1045,7 @@
       "id": "l2-more-3",
       "label": "Text in D9",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4956aeb7182f51f4f2d45607"
      }
@@ -1453,6 +1464,7 @@
       "id": "l3-tryit-1",
       "label": "Row number that Evans is on now",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "90b777176a0ad7e24e696ba7"
      },
@@ -1460,6 +1472,7 @@
       "id": "l3-tryit-2",
       "label": "Column letter of the Phone header now",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1ea3908785fcb3ad7a4593bb"
      }
@@ -1476,6 +1489,7 @@
       "id": "l3-more-1",
       "label": "Member count",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e9393f8d53f627de275c4fd9"
      },
@@ -1483,6 +1497,7 @@
       "id": "l3-more-2",
       "label": "Last name in A12",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3ef47d3189538a13c409ffa1"
      },
@@ -1490,6 +1505,7 @@
       "id": "l3-more-3",
       "label": "Column letter that Phone is in now",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3735969cfd69fee36dbc499d"
      }
@@ -2169,6 +2185,7 @@
       "id": "l4-tryit-1",
       "label": "Rental in B4 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c5afdcff4b8fb95d25ab45d9"
      },
@@ -2176,6 +2193,7 @@
       "id": "l4-tryit-2",
       "label": "Total in B6 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c425b5c81b12ce09f37d0898"
      }
@@ -2192,6 +2210,7 @@
       "id": "l4-more-1",
       "label": "Raj's claim in D3 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "8c036290dc8889d1d0ad2bda"
      },
@@ -2199,6 +2218,7 @@
       "id": "l4-more-2",
       "label": "Total claims in D5 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "9b28ba0fd586ece7a4c0063d"
      },
@@ -2206,6 +2226,7 @@
       "id": "l4-more-3",
       "label": "Money left after the hall in B5 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "aceb84917057c645c296cc26"
      }
@@ -2708,6 +2729,7 @@
       "id": "l5-tryit-1",
       "label": "Total in B10",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3b322d56d5285bbb7330a226"
      },
@@ -2715,6 +2737,7 @@
       "id": "l5-tryit-2",
       "label": "Average in B11",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c5b5112b118393d73f62706c"
      },
@@ -2722,6 +2745,7 @@
       "id": "l5-tryit-3",
       "label": "Biggest minus smallest in B14",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "8da47c9d32d418af9098b44e"
      }
@@ -2738,6 +2762,7 @@
       "id": "l5-more-1",
       "label": "Average low in E2 (°C)",
       "numeric": true,
+      "money": false,
       "tolerance": 0.05,
       "hash": "a1ddddd3fa5fb3f71fecd911"
      },
@@ -2745,6 +2770,7 @@
       "id": "l5-more-2",
       "label": "Coldest low in E3 (°C)",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2ecfd32f715597f8e0543113"
      },
@@ -2752,6 +2778,7 @@
       "id": "l5-more-3",
       "label": "Days with a reading in E4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "92cdf7bc1d8cdfbfd3f3339f"
      }
@@ -3226,6 +3253,7 @@
       "id": "l6-tryit-1",
       "label": "GST in C2 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c5c9957c52380a03090b75b5"
      },
@@ -3233,6 +3261,7 @@
       "id": "l6-tryit-2",
       "label": "Total GST in C8 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "6e16aa40240d6e65a3e37541"
      }
@@ -3249,6 +3278,7 @@
       "id": "l6-more-1",
       "label": "GST on the toques in E7 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e0d0015803e2a118fc3a8462"
      },
@@ -3256,6 +3286,7 @@
       "id": "l6-more-2",
       "label": "Total in F12 with 5% GST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "98b1bd5605b234ff7e727162"
      },
@@ -3263,6 +3294,7 @@
       "id": "l6-more-3",
       "label": "Total in F12 with 13% HST (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "874baac9dfc9d4239cc1e0f5"
      }
@@ -3686,6 +3718,7 @@
       "id": "l7-tryit-1",
       "label": "Number of highlighted amounts",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c8a05d129ac19f2b016c6cb9"
      },
@@ -3693,6 +3726,7 @@
       "id": "l7-tryit-2",
       "label": "Total in B10 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "803d4fda8dcbae309495239b"
      }
@@ -3709,6 +3743,7 @@
       "id": "l7-more-1",
       "label": "Number of red cells",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c640cd2d53a19f0ac95320e3"
      },
@@ -3716,6 +3751,7 @@
       "id": "l7-more-2",
       "label": "Total in B14 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a5e44e4d6d9f1b7b14e061d0"
      },
@@ -3723,6 +3759,7 @@
       "id": "l7-more-3",
       "label": "Biggest bill as a percent (type the number, like 12.5)",
       "numeric": true,
+      "money": false,
       "tolerance": 0.05,
       "hash": "ccbdc2efbaa4915304076ccf"
      }
@@ -4400,6 +4437,7 @@
       "id": "l8-tryit-1",
       "label": "Biggest fee after sorting (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b74694f4db0d06689f21900e"
      },
@@ -4407,6 +4445,7 @@
       "id": "l8-tryit-2",
       "label": "Total of wedding fees (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b179ec669e8b4ee643d16769"
      }
@@ -4423,6 +4462,7 @@
       "id": "l8-more-1",
       "label": "Birchview sales total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "88b2b487dcc98e58ecb0ba0f"
      },
@@ -4430,6 +4470,7 @@
       "id": "l8-more-2",
       "label": "Number of Birchview rows",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "8588eb64480f6cddbb8f4e18"
      },
@@ -4437,6 +4478,7 @@
       "id": "l8-more-3",
       "label": "Member with the heaviest calf",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "87e2c749b8b57681d74eccbb"
      }
@@ -4868,6 +4910,7 @@
       "id": "l9-tryit-1",
       "label": "November total in B3 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ed7f1f196ce41e432fb685a1"
      },
@@ -4875,6 +4918,7 @@
       "id": "l9-tryit-2",
       "label": "Quarter total in B5 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "5a1d19820a254765f3d691a6"
      }
@@ -4891,6 +4935,7 @@
       "id": "l9-more-1",
       "label": "Rentals for the three months in B2 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "bfd07329157b799f9ef48931"
      },
@@ -4898,6 +4943,7 @@
       "id": "l9-more-2",
       "label": "Costs for the three months in B4 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ea51b4a58b73fcb88effd4bf"
      },
@@ -4905,6 +4951,7 @@
       "id": "l9-more-3",
       "label": "Net in B5 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "3863485612354ab0ad223620"
      }
@@ -5411,6 +5458,7 @@
       "id": "l10-tryit-1",
       "label": "Number on the tallest column (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "39c38b1039e413be19ab2452"
      },
@@ -5418,6 +5466,7 @@
       "id": "l10-tryit-2",
       "label": "Month of the tallest column (type the full month name)",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3047f43820f9e4884c4765ea"
      }
@@ -5434,6 +5483,7 @@
       "id": "l10-more-1",
       "label": "Month with the tallest column",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3218c7f9daa643e580f006f2"
      },
@@ -5441,6 +5491,7 @@
       "id": "l10-more-2",
       "label": "Month with the shortest column",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5479c91f04b537a437bc5cba"
      },
@@ -5448,6 +5499,7 @@
       "id": "l10-more-3",
       "label": "Highest minus lowest in E2 (kWh)",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "089f75b5916821ce379d5323"
      }
@@ -6035,6 +6087,7 @@
       "id": "l11-tryit-1",
       "label": "Number of players owing",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3074d7425d9a53c6432323ff"
      },
@@ -6042,6 +6095,7 @@
       "id": "l11-tryit-2",
       "label": "Total still owing (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "9cb6350061421d10c9144d8d"
      }
@@ -6058,6 +6112,7 @@
       "id": "l11-more-1",
       "label": "Players owing in I2",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "becd2436fc1752199679d7a8"
      },
@@ -6065,6 +6120,7 @@
       "id": "l11-more-2",
       "label": "U13 fees in I3 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d6e569ff80b75eb3e72a6fe5"
      },
@@ -6072,6 +6128,7 @@
       "id": "l11-more-3",
       "label": "Total still owed in I4 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b1a5c7a0069a3e8449a16a55"
      }
@@ -6510,6 +6567,7 @@
       "id": "l12-tryit-1",
       "label": "Subtotal in D12 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "67ad7d6e6c08500ef0d10f6a"
      },
@@ -6517,6 +6575,7 @@
       "id": "l12-tryit-2",
       "label": "Total with GST in D14 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "900693c8d1ad6a8c08194acf"
      }
@@ -6533,6 +6592,7 @@
       "id": "l12-more-1",
       "label": "Number of circled cells",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b1a91e3127e2fe8d3a0dda9a"
      },
@@ -6540,6 +6600,7 @@
       "id": "l12-more-2",
       "label": "Row number of the first circle",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "57e288e688c08883feb56e17"
      },
@@ -6547,6 +6608,7 @@
       "id": "l12-more-3",
       "label": "Total in B12 after the fixes",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "43fadd1174a42b32e87d9520"
      }
@@ -6981,6 +7043,7 @@
       "id": "excel-capstone-1",
       "label": "Total income in D7 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "aea2de53324ca6ac13c1a92d"
      },
@@ -6988,6 +7051,7 @@
       "id": "excel-capstone-2",
       "label": "Total expenses in D15 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "bd2ad97c278ca02c6689c22d"
      },
@@ -6995,6 +7059,7 @@
       "id": "excel-capstone-3",
       "label": "Net in D19 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1bd0e40cc30212b5af0529ba"
      }
@@ -7011,6 +7076,7 @@
       "id": "l13-more-1",
       "label": "Name of the hidden sheet",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "34979d25f7ce6eb9d799f930"
      },
@@ -7018,6 +7084,7 @@
       "id": "l13-more-2",
       "label": "Phone numbers on it",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3f6d21d54f647ecf94a325a3"
      },
@@ -7025,6 +7092,7 @@
       "id": "l13-more-3",
       "label": "Sheets left after you delete it",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "54cc9582404cc7ffc5679f43"
      }
@@ -7641,6 +7709,7 @@
       "id": "l14-tryit-1",
       "label": "Monthly payment in B5 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "481d6352dbc1c1dbe9bacd4f"
      },
@@ -7648,6 +7717,7 @@
       "id": "l14-tryit-2",
       "label": "Total interest in B6 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.2,
       "hash": "d0805c19744f2c911c5915cb"
      },
@@ -7655,6 +7725,7 @@
       "id": "l14-tryit-3",
       "label": "Price of the sound system (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c978fb8a3d62b1a98e1e6edc"
      }
@@ -7671,6 +7742,7 @@
       "id": "l14-more-1",
       "label": "Credit union payment in D2 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "d5700bff45825eb590e29a6b"
      },
@@ -7678,6 +7750,7 @@
       "id": "l14-more-2",
       "label": "Dealer interest plus fee in E4 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "0e875af71202224dfc24c64d"
      },
@@ -7685,6 +7758,7 @@
       "id": "l14-more-3",
       "label": "Lender with the cheapest total",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a4888ad202265b0c1ec096eb"
      }
@@ -7729,6 +7803,7 @@
       "id": "p1-4h-budget-1",
       "label": "Total income in D8 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "72967a92f8d002ada78643bb"
      },
@@ -7736,6 +7811,7 @@
       "id": "p1-4h-budget-2",
       "label": "Hall rental with GST in D11 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e0926c14450b31a64cf20344"
      },
@@ -7743,6 +7819,7 @@
       "id": "p1-4h-budget-3",
       "label": "Total expenses in D16 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "97e954f896a850f755350be5"
      },
@@ -7750,6 +7827,7 @@
       "id": "p1-4h-budget-4",
       "label": "Balance in D18 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c32fd7ce5c2925d071dbbe60"
      },
@@ -7757,6 +7835,7 @@
       "id": "p1-4h-budget-5",
       "label": "The bus as a share of expenses (type the number, like 12.5)",
       "numeric": true,
+      "money": false,
       "tolerance": 0.05,
       "hash": "fd8c0f9d610a0f1c4b3176a1"
      }
@@ -7795,6 +7874,7 @@
       "id": "p2-gst-tracker-1",
       "label": "December sales in B4 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d30b8a39a293965ffc48f388"
      },
@@ -7802,6 +7882,7 @@
       "id": "p2-gst-tracker-2",
       "label": "GST collected in B6 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "bf2cdb5c388bc09648eda980"
      },
@@ -7809,6 +7890,7 @@
       "id": "p2-gst-tracker-3",
       "label": "GST paid on expenses in B7 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ff93dbdc879fc9bf3333019f"
      },
@@ -7816,6 +7898,7 @@
       "id": "p2-gst-tracker-4",
       "label": "Net GST to send in B8 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "68b03e5628f67908b1c42f24"
      }
@@ -7854,6 +7937,7 @@
       "id": "p3-household-1",
       "label": "Needs, actual, in H2 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "597410ffb70fe9ff297bc9c5"
      },
@@ -7861,6 +7945,7 @@
       "id": "p3-household-2",
       "label": "Wants, actual, in H3 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "00aa3cacc402d86d0c3bfb75"
      },
@@ -7868,6 +7953,7 @@
       "id": "p3-household-3",
       "label": "Categories over budget in H4",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "495c324c233afa371914b4db"
      },
@@ -7875,6 +7961,7 @@
       "id": "p3-household-4",
       "label": "Car payment in B5 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "fd7f49c19e17a839daccc74c"
      },
@@ -7882,6 +7969,7 @@
       "id": "p3-household-5",
       "label": "Money left in H6 (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0.01,
       "hash": "4e6fae35e0e1bb0f51d3833b"
      }

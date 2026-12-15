@@ -553,6 +553,7 @@
       "id": "l1-tryit-1",
       "label": "Number of events that need a record",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fce875dde1863fb911c42be7"
      },
@@ -560,6 +561,7 @@
       "id": "l1-tryit-2",
       "label": "Source document for 5 December",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "cedf56c970085ffe1dad3a00"
      },
@@ -567,6 +569,7 @@
       "id": "l1-tryit-3",
       "label": "Source document for 6 December",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b3acefc0023d8feddcf22dad"
      }
@@ -583,6 +586,7 @@
       "id": "l1-more-1",
       "label": "Number of events that need a record",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "8e53b291845540edd853e8d5"
      },
@@ -590,6 +594,7 @@
       "id": "l1-more-2",
       "label": "Source document for the 16 December bank fee",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "09bf4693243c5a83d7e905cf"
      },
@@ -597,6 +602,7 @@
       "id": "l1-more-3",
       "label": "Source document for the 2 December pump deposit",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4fc132eae0771638eb4cc093"
      }
@@ -1016,6 +1022,7 @@
       "id": "l2-tryit-1",
       "label": "Assets (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "70eab80961f0b9b2a16129c7"
      },
@@ -1023,6 +1030,7 @@
       "id": "l2-tryit-2",
       "label": "Liabilities (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6af0d254c1aef0b9b5b1a051"
      },
@@ -1030,6 +1038,7 @@
       "id": "l2-tryit-3",
       "label": "Equity (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "2fb4adaea01aaeca6313b4fe"
      }
@@ -1046,6 +1055,7 @@
       "id": "l2-more-1",
       "label": "Assets (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "4024fb937b31ac6f9788e3b2"
      },
@@ -1053,6 +1063,7 @@
       "id": "l2-more-2",
       "label": "Liabilities (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "aabd9c8809148acf0ab1669a"
      },
@@ -1060,6 +1071,7 @@
       "id": "l2-more-3",
       "label": "Equity (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e1d1f855dc7d1dc09b7cacd5"
      }
@@ -1471,6 +1483,7 @@
       "id": "l3-tryit-1",
       "label": "Account number for the e-transfer into the bank",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9e2a08d48dac2c8bf98adc5d"
      },
@@ -1478,6 +1491,7 @@
       "id": "l3-tryit-2",
       "label": "Account name for supplies bought on account",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1641b4724d9bc43c6d09c113"
      },
@@ -1485,6 +1499,7 @@
       "id": "l3-tryit-3",
       "label": "Account number for GST charged on a sale",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "4ad49ccba7a8177168f90105"
      },
@@ -1492,6 +1507,7 @@
       "id": "l3-tryit-4",
       "label": "Account number for shop rent",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "643199abb9bbd4403f15309c"
      }
@@ -1508,6 +1524,7 @@
       "id": "l3-more-1",
       "label": "Account number for a bill not yet paid by the customer",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "94778fb7eb19ce7f81fe0309"
      },
@@ -1515,6 +1532,7 @@
       "id": "l3-more-2",
       "label": "Account name for GST paid that can be recovered",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "233ceb4c92efa09ce16e69ef"
      },
@@ -1522,6 +1540,7 @@
       "id": "l3-more-3",
       "label": "Account number for a personal withdrawal",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "633dc6b7f07ba52fbfedc31f"
      },
@@ -1529,6 +1548,7 @@
       "id": "l3-more-4",
       "label": "Account name for the fee on a cash sale",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "0ab360d84fd2dd8e5fc792c4"
      }
@@ -2097,6 +2117,7 @@
       "id": "l4-tryit-1",
       "label": "Bank ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e97e5c8cb02d4156f0c7d2cb"
      },
@@ -2104,6 +2125,7 @@
       "id": "l4-tryit-2",
       "label": "Bank loan ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "918d2e524de58b6844c069e3"
      },
@@ -2111,6 +2133,7 @@
       "id": "l4-tryit-3",
       "label": "Total of all journal debits (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e2a95db9678b60c1ed8e433e"
      }
@@ -2127,6 +2150,7 @@
       "id": "l4-more-1",
       "label": "Bank ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "07a2a075df7babcf699b9682"
      },
@@ -2134,6 +2158,7 @@
       "id": "l4-more-2",
       "label": "Equipment (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "16f9d73469a385cb6ba09270"
      },
@@ -2141,6 +2166,7 @@
       "id": "l4-more-3",
       "label": "Total of all journal debits (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b1032a0371488f2862d9fae6"
      }
@@ -2555,6 +2581,7 @@
       "id": "l5-tryit-1",
       "label": "Journal debit total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "052cce14f18a1a59547a8949"
      },
@@ -2562,6 +2589,7 @@
       "id": "l5-tryit-2",
       "label": "Accounts receivable for the 3 December job (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "864ffa8dc9398fcdbbd590c3"
      },
@@ -2569,6 +2597,7 @@
       "id": "l5-tryit-3",
       "label": "Account credited for the rent payment",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "64e083fa022574efffb493df"
      }
@@ -2585,6 +2614,7 @@
       "id": "l5-more-1",
       "label": "Journal debit total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d4d3f89d3d729cf53dc0e23b"
      },
@@ -2592,6 +2622,7 @@
       "id": "l5-more-2",
       "label": "Bank debit for the cash sale (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "2df2c41cd30c007b6aa4594c"
      },
@@ -2599,6 +2630,7 @@
       "id": "l5-more-3",
       "label": "Accounts payable for the supplies purchase (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "11122f51ab4ed1cd5efb42c4"
      }
@@ -3017,6 +3049,7 @@
       "id": "l6-tryit-1",
       "label": "Bank ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "4ec06b0243066ae14024be52"
      },
@@ -3024,6 +3057,7 @@
       "id": "l6-tryit-2",
       "label": "Accounts receivable ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "3dccacb2b959ed71fae492b0"
      },
@@ -3031,6 +3065,7 @@
       "id": "l6-tryit-3",
       "label": "Service revenue ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "0bce5fce2e4173a0bd86b05c"
      },
@@ -3038,6 +3073,7 @@
       "id": "l6-tryit-4",
       "label": "GST/HST payable ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c24b460db3f40164c493139b"
      }
@@ -3054,6 +3090,7 @@
       "id": "l6-more-1",
       "label": "Bank ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f1af89da139629b1850b7a02"
      },
@@ -3061,6 +3098,7 @@
       "id": "l6-more-2",
       "label": "Accounts receivable ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "62d5c4ffc535b8c6236e01e6"
      },
@@ -3068,6 +3106,7 @@
       "id": "l6-more-3",
       "label": "Service revenue ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "41492af09bf64b046cff7b12"
      }
@@ -3474,6 +3513,7 @@
       "id": "l7-tryit-1",
       "label": "Debit column total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "07bba51c16b18608442d2b30"
      },
@@ -3481,6 +3521,7 @@
       "id": "l7-tryit-2",
       "label": "Credit column total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1ee570131f29c088261e2daa"
      },
@@ -3488,6 +3529,7 @@
       "id": "l7-tryit-3",
       "label": "Number of accounts with a debit balance",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7140447dfab579a423f10e79"
      }
@@ -3504,6 +3546,7 @@
       "id": "l7-more-1",
       "label": "Debit column total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "5987a986d1ace34c65ef1aee"
      },
@@ -3511,6 +3554,7 @@
       "id": "l7-more-2",
       "label": "Credit column total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "2230f6ddcd33f7ac35d6ac80"
      },
@@ -3518,6 +3562,7 @@
       "id": "l7-more-3",
       "label": "Number of accounts with a debit balance",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dea3c96e03e037afc8c07066"
      }
@@ -4109,6 +4154,7 @@
       "id": "l8-tryit-1",
       "label": "GST collected (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "564c5a18790940bd31b3defd"
      },
@@ -4116,6 +4162,7 @@
       "id": "l8-tryit-2",
       "label": "Input tax credit (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e063f9ac82dc995e99c4afb6"
      },
@@ -4123,6 +4170,7 @@
       "id": "l8-tryit-3",
       "label": "Net GST owing (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ccdab42c67213e57e4b909fe"
      },
@@ -4130,6 +4178,7 @@
       "id": "l8-tryit-4",
       "label": "Four-quarter taxable supplies (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "bcb222183bbb1bf449fbda33"
      },
@@ -4137,6 +4186,7 @@
       "id": "l8-tryit-5",
       "label": "Must the unregistered shop register? (Yes or No)",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "672e1ed74400a5291d4034c3"
      }
@@ -4153,6 +4203,7 @@
       "id": "l8-more-1",
       "label": "GST collected (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "7a2547e073d4413a35cce4bf"
      },
@@ -4160,6 +4211,7 @@
       "id": "l8-more-2",
       "label": "Input tax credit (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "25ad954bea62d206ef90c8dc"
      },
@@ -4167,6 +4219,7 @@
       "id": "l8-more-3",
       "label": "Net GST owing (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "f6fd2bf97ed859fb481178c6"
      },
@@ -4174,6 +4227,7 @@
       "id": "l8-more-4",
       "label": "Four-quarter taxable supplies (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "8720f5b1ada41707b87eea3c"
      },
@@ -4181,6 +4235,7 @@
       "id": "l8-more-5",
       "label": "Must the unregistered shop register? (Yes or No)",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "11ed3455a02c2009447194b9"
      }
@@ -4602,6 +4657,7 @@
       "id": "l9-tryit-1",
       "label": "Insurance expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c567c399a7e0ca3d7170be9d"
      },
@@ -4609,6 +4665,7 @@
       "id": "l9-tryit-2",
       "label": "Prepaid insurance remaining (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "de670d629d04ff711cfdc585"
      },
@@ -4616,6 +4673,7 @@
       "id": "l9-tryit-3",
       "label": "Supplies expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d08775fc55568aae61dcefe0"
      },
@@ -4623,6 +4681,7 @@
       "id": "l9-tryit-4",
       "label": "Depreciation expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "abb72f25b945bb97476a9021"
      }
@@ -4639,6 +4698,7 @@
       "id": "l9-more-1",
       "label": "Insurance expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "75b24201f95d392709e91318"
      },
@@ -4646,6 +4706,7 @@
       "id": "l9-more-2",
       "label": "Prepaid insurance remaining (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6414ce748f24d2333678e084"
      },
@@ -4653,6 +4714,7 @@
       "id": "l9-more-3",
       "label": "Supplies expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b7d4d8872b210c0684eb090c"
      },
@@ -4660,6 +4722,7 @@
       "id": "l9-more-4",
       "label": "Depreciation expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "30dd9a42e1a144df2efe2b15"
      }
@@ -5075,6 +5138,7 @@
       "id": "l10-tryit-1",
       "label": "Total expenses (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a245b0ec0bd7f5e64d14c8fd"
      },
@@ -5082,6 +5146,7 @@
       "id": "l10-tryit-2",
       "label": "Net income (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "0eadb548ec6ecdcde8f68033"
      },
@@ -5089,6 +5154,7 @@
       "id": "l10-tryit-3",
       "label": "Ending capital (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "73663c96979c6319d8792645"
      }
@@ -5105,6 +5171,7 @@
       "id": "l10-more-1",
       "label": "Total expenses (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "5a21e984bd7c230f5fdf2bb7"
      },
@@ -5112,6 +5179,7 @@
       "id": "l10-more-2",
       "label": "Net income (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "96212587b27af4175f267adf"
      },
@@ -5119,6 +5187,7 @@
       "id": "l10-more-3",
       "label": "Ending capital (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b0a1f20a12af94eb0894b96b"
      }
@@ -5695,6 +5764,7 @@
       "id": "l11-tryit-1",
       "label": "Equipment, net (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d2a2452525df45436037dd72"
      },
@@ -5702,6 +5772,7 @@
       "id": "l11-tryit-2",
       "label": "Total assets (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "0e3475613ba63f0957782772"
      },
@@ -5709,6 +5780,7 @@
       "id": "l11-tryit-3",
       "label": "Total liabilities (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "5e3a62b3e604e6aa2a4b3da1"
      },
@@ -5716,6 +5788,7 @@
       "id": "l11-tryit-4",
       "label": "Owner's equity (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d5a6419c4fc677b62c83e467"
      },
@@ -5723,6 +5796,7 @@
       "id": "l11-tryit-5",
       "label": "Net increase in cash (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a8742939d7099b1dfe7de44a"
      }
@@ -5739,6 +5813,7 @@
       "id": "l11-more-1",
       "label": "Total assets (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1b5ee671e8bdf52c47c4bd8d"
      },
@@ -5746,6 +5821,7 @@
       "id": "l11-more-2",
       "label": "Total liabilities (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "17bcb853d3059eb7abe8adc5"
      },
@@ -5753,6 +5829,7 @@
       "id": "l11-more-3",
       "label": "Owner's equity (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "fd0df4012a818b8345f36a9d"
      },
@@ -5760,6 +5837,7 @@
       "id": "l11-more-4",
       "label": "Net increase in cash (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e5166eb4f9a9b6ca1bf0a56b"
      }
@@ -6165,6 +6243,7 @@
       "id": "l12-tryit-1",
       "label": "Total outstanding cheques (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "6e8cb567a54ec78d4f089fbe"
      },
@@ -6172,6 +6251,7 @@
       "id": "l12-tryit-2",
       "label": "Adjusted bank balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c2a872c4d7b47fd1e0a59afe"
      },
@@ -6179,6 +6259,7 @@
       "id": "l12-tryit-3",
       "label": "Adjusted book balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "60a12a238eebfdb26659ccc2"
      },
@@ -6186,6 +6267,7 @@
       "id": "l12-tryit-4",
       "label": "Account number debited for the bank fee",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "faf58e3263938869bdcdffbb"
      },
@@ -6193,6 +6275,7 @@
       "id": "l12-tryit-5",
       "label": "Account number debited for the NSF cheque",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "192f719efc86f6148cd707e9"
      },
@@ -6200,6 +6283,7 @@
       "id": "l12-tryit-6",
       "label": "Account number credited in both book-adjustment entries",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "39e1939bf068df71b06175a2"
      }
@@ -6216,6 +6300,7 @@
       "id": "l12-more-1",
       "label": "Total outstanding cheques (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "01e577fc49f54649fef8aec5"
      },
@@ -6223,6 +6308,7 @@
       "id": "l12-more-2",
       "label": "Adjusted bank balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "0863330e063fdd356cd0035f"
      },
@@ -6230,6 +6316,7 @@
       "id": "l12-more-3",
       "label": "Adjusted book balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "992439ff513a7a8cc27dfa58"
      },
@@ -6237,6 +6324,7 @@
       "id": "l12-more-4",
       "label": "Account number debited for the bank fee",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0fdd1f6c9e86701c2cb51f46"
      },
@@ -6244,6 +6332,7 @@
       "id": "l12-more-5",
       "label": "Account number credited for the interest earned",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "bcb47c7afc834474a0d42871"
      }
@@ -6663,6 +6752,7 @@
       "id": "l13-tryit-1",
       "label": "Current (0–30 days) total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "aa881d4788d2fa401168618b"
      },
@@ -6670,6 +6760,7 @@
       "id": "l13-tryit-2",
       "label": "Total accounts receivable (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "01076ad35d35c9bfcd6674ef"
      },
@@ -6677,6 +6768,7 @@
       "id": "l13-tryit-3",
       "label": "Number of invoices over 30 days",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "f74bc3123fce0832929f51c4"
      },
@@ -6684,6 +6776,7 @@
       "id": "l13-tryit-4",
       "label": "Amount over 30 days (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "55c1cdffe30b549f78266f78"
      }
@@ -6700,6 +6793,7 @@
       "id": "l13-more-1",
       "label": "Current (0–30 days) total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "501d5a722abab63fa4c45890"
      },
@@ -6707,6 +6801,7 @@
       "id": "l13-more-2",
       "label": "Total accounts receivable (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "1f02c88e661daf650d8fa833"
      },
@@ -6714,6 +6809,7 @@
       "id": "l13-more-3",
       "label": "Number of invoices over 30 days",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "d5a868bb8a02db04116dd00f"
      },
@@ -6721,6 +6817,7 @@
       "id": "l13-more-4",
       "label": "Amount over 30 days (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "98adb6efab3c59acab8ffbb3"
      }
@@ -7307,6 +7404,7 @@
       "id": "l14-tryit-1",
       "label": "Net income (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "8c2f89fad433552bd48052eb"
      },
@@ -7314,6 +7412,7 @@
       "id": "l14-tryit-2",
       "label": "Ending capital (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "aa1094c18298ee126ef64ee0"
      },
@@ -7321,6 +7420,7 @@
       "id": "l14-tryit-3",
       "label": "Post-closing trial balance total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "fb0d69e5f6308322d042e616"
      }
@@ -7337,6 +7437,7 @@
       "id": "l14-more-1",
       "label": "Net income (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a2c6cdb4a34535f0f8388244"
      },
@@ -7344,6 +7445,7 @@
       "id": "l14-more-2",
       "label": "Ending capital (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "5803d0aa85ccb0656c3b489b"
      },
@@ -7351,6 +7453,7 @@
       "id": "l14-more-3",
       "label": "Post-closing trial balance total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "7a3dcf0aa89d78b1401a841f"
      }
@@ -7786,6 +7889,7 @@
       "id": "l15-tryit-1",
       "label": "Net pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "0366c26db94c9792442219fb"
      },
@@ -7793,6 +7897,7 @@
       "id": "l15-tryit-2",
       "label": "Employer's EI (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e546dc0bac2c64ee44ef27c7"
      },
@@ -7800,6 +7905,7 @@
       "id": "l15-tryit-3",
       "label": "Employer payroll expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "ea026b04b0b6bd56742eba13"
      },
@@ -7807,6 +7913,7 @@
       "id": "l15-tryit-4",
       "label": "Remittance total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "e6e2447307e39a4a3beca063"
      },
@@ -7814,6 +7921,7 @@
       "id": "l15-tryit-5",
       "label": "CPP payable after both the pay entry and the employer entry (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "23720d3ac4c745a51dd22ead"
      },
@@ -7821,6 +7929,7 @@
       "id": "l15-tryit-6",
       "label": "EI payable after both the pay entry and the employer entry (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d2d7a396303a9e1325d4c6c9"
      }
@@ -7837,6 +7946,7 @@
       "id": "l15-more-1",
       "label": "Net pay (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "306f3387b450aecb27ebf961"
      },
@@ -7844,6 +7954,7 @@
       "id": "l15-more-2",
       "label": "Employer's EI (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "a64b3382d821cc1654acb909"
      },
@@ -7851,6 +7962,7 @@
       "id": "l15-more-3",
       "label": "Remittance total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "feab643f9f5669192dd05593"
      },
@@ -7858,6 +7970,7 @@
       "id": "l15-more-4",
       "label": "CPP payable after both entries (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "3de83e26c2169b522f8e0334"
      }
@@ -7902,6 +8015,7 @@
       "id": "p1-first-week-1",
       "label": "Bank ending balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "4d68b1c520fb3a5224642b8a"
      },
@@ -7909,6 +8023,7 @@
       "id": "p1-first-week-2",
       "label": "Service revenue (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b54a81541dfa5e5ada47c97d"
      },
@@ -7916,6 +8031,7 @@
       "id": "p1-first-week-3",
       "label": "Trial balance total (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "d355f71557de5f134fac3b1d"
      }
@@ -7954,6 +8070,7 @@
       "id": "p2-gst-bank-1",
       "label": "GST collected (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "9d0655e0fe02557473fd71b3"
      },
@@ -7961,6 +8078,7 @@
       "id": "p2-gst-bank-2",
       "label": "Input tax credit (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "7f0705337c0737cc6a4526f7"
      },
@@ -7968,6 +8086,7 @@
       "id": "p2-gst-bank-3",
       "label": "Net GST owing (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "b12efc422b08e9429866a67a"
      },
@@ -7975,6 +8094,7 @@
       "id": "p2-gst-bank-4",
       "label": "Adjusted bank balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "850af6e5f565cf4cfe73ca33"
      },
@@ -7982,6 +8102,7 @@
       "id": "p2-gst-bank-5",
       "label": "Adjusted book balance (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "62d09fb15e99aa7e1e875d1f"
      }
@@ -8020,6 +8141,7 @@
       "id": "p3-year-end-1",
       "label": "Insurance expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "0e10e5619cb16b949dac0bd5"
      },
@@ -8027,6 +8149,7 @@
       "id": "p3-year-end-2",
       "label": "Supplies expense (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "4ed40d45a4f3761be3c6648d"
      },
@@ -8034,6 +8157,7 @@
       "id": "p3-year-end-3",
       "label": "Total expenses (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "758ee7e3ed64f78da940ea3f"
      },
@@ -8041,6 +8165,7 @@
       "id": "p3-year-end-4",
       "label": "Net income (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "948da9cfcf25d963f57a6cd2"
      },
@@ -8048,6 +8173,7 @@
       "id": "p3-year-end-5",
       "label": "Ending capital (CA$)",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "acf0e5f3c37b44917da661d4"
      }

@@ -569,6 +569,7 @@
       "id": "l1-tryit-1",
       "label": "First skill in the Skills list",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ef97816f3f75aef1379c725c"
      },
@@ -576,6 +577,7 @@
       "id": "l1-tryit-2",
       "label": "Number of skill rows",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "2c0f0fb61c9e43b9d4a7f471"
      }
@@ -592,6 +594,7 @@
       "id": "l1-more-1",
       "label": "First skill in the Skills list",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "c350ae3e79393a00c3e064eb"
      },
@@ -599,6 +602,7 @@
       "id": "l1-more-2",
       "label": "Number of skill rows",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7614f26e3e09d5b58ca0a89c"
      }
@@ -1021,6 +1025,7 @@
       "id": "l2-tryit-1",
       "label": "Target job line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6d6ddd61ccb5acd3f4a6e89b"
      },
@@ -1028,6 +1033,7 @@
       "id": "l2-tryit-2",
       "label": "Number of required items",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "fb955134701fc85aabae4036"
      },
@@ -1035,6 +1041,7 @@
       "id": "l2-tryit-3",
       "label": "Shared keyword",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d4c587e44fff6f68c3b08efb"
      }
@@ -1051,6 +1058,7 @@
       "id": "l2-more-1",
       "label": "Target job line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "256ac04ed12952f1c9fa77da"
      },
@@ -1058,6 +1066,7 @@
       "id": "l2-more-2",
       "label": "Number of required items",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "9717d9cc078bb70a792c3d44"
      },
@@ -1065,6 +1074,7 @@
       "id": "l2-more-3",
       "label": "Shared keyword",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e777d759d5df72e6bf8ed540"
      }
@@ -1487,6 +1497,7 @@
       "id": "l3-tryit-1",
       "label": "First line after your edits",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4ad774a792866e9a1d716d9d"
      },
@@ -1494,6 +1505,7 @@
       "id": "l3-tryit-2",
       "label": "Number of personal details removed",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3c1e10d02239099b9f90b24f"
      },
@@ -1501,6 +1513,7 @@
       "id": "l3-tryit-3",
       "label": "SIN digits removed",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c26fe51353ce363713358c25"
      }
@@ -1517,6 +1530,7 @@
       "id": "l3-more-1",
       "label": "First line after your edits",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "a90beae6f6a5ed3809fc22e0"
      },
@@ -1524,6 +1538,7 @@
       "id": "l3-more-2",
       "label": "Number of personal details removed",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7d10160529aadda7bff313b3"
      },
@@ -1531,6 +1546,7 @@
       "id": "l3-more-3",
       "label": "SIN digits removed",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "b1c0fabd21dce075f6324be3"
      }
@@ -2110,6 +2126,7 @@
       "id": "l4-tryit-1",
       "label": "Opening job",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ccecf88fcd83bc1d116fcf5f"
      },
@@ -2117,6 +2134,7 @@
       "id": "l4-tryit-2",
       "label": "Opening employer",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2cb8a05c0d1cd20219a2c399"
      },
@@ -2124,6 +2142,7 @@
       "id": "l4-tryit-3",
       "label": "Hours a week in the proof line",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "dc7481a75061765fac0447f9"
      }
@@ -2140,6 +2159,7 @@
       "id": "l4-more-1",
       "label": "Opening job",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1642c53365bd3bb77fe445d7"
      },
@@ -2147,6 +2167,7 @@
       "id": "l4-more-2",
       "label": "Opening employer",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "207974f84ef4b7ebea159f80"
      },
@@ -2154,6 +2175,7 @@
       "id": "l4-more-3",
       "label": "Hours a week in the proof line",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0bf9397723ac936ad79a3986"
      }
@@ -2578,6 +2600,7 @@
       "id": "l5-tryit-1",
       "label": "Employer in row 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e8bd301d5c8c39479df3adcd"
      },
@@ -2585,6 +2608,7 @@
       "id": "l5-tryit-2",
       "label": "Where found in row 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "66391a05a0712834e4beea92"
      },
@@ -2592,6 +2616,7 @@
       "id": "l5-tryit-3",
       "label": "Status in row 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ed050e69ef313b5217e2b032"
      }
@@ -2608,6 +2633,7 @@
       "id": "l5-more-1",
       "label": "Employer in row 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d675ff3dcb3e7999594225c1"
      },
@@ -2615,6 +2641,7 @@
       "id": "l5-more-2",
       "label": "Where found in row 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "305614e5c603007b94255318"
      },
@@ -2622,6 +2649,7 @@
       "id": "l5-more-3",
       "label": "Status in row 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "168e626a0863f23409d790fe"
      }
@@ -3044,6 +3072,7 @@
       "id": "l6-tryit-1",
       "label": "Headline",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "479ebe917ba0ac939641d837"
      },
@@ -3051,6 +3080,7 @@
       "id": "l6-tryit-2",
       "label": "Group added",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3c2b27309c068223c8057263"
      }
@@ -3067,6 +3097,7 @@
       "id": "l6-more-1",
       "label": "Headline",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "516327679076a29282f5bae7"
      },
@@ -3074,6 +3105,7 @@
       "id": "l6-more-2",
       "label": "Group added",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "130e25d4f44e09a2970c70d8"
      }
@@ -3492,6 +3524,7 @@
       "id": "l7-tryit-1",
       "label": "Number of employers with no public posting",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3caa820b90a5b57a8a0ae9ac"
      },
@@ -3499,6 +3532,7 @@
       "id": "l7-tryit-2",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "f1e6766c91fe922db6193046"
      }
@@ -3515,6 +3549,7 @@
       "id": "l7-more-1",
       "label": "Number of employers with no public posting",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "01c28260a0e3c47dcb621e3e"
      },
@@ -3522,6 +3557,7 @@
       "id": "l7-more-2",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b28c6120d4d6e38ceb380c9d"
      }
@@ -4101,6 +4137,7 @@
       "id": "l8-tryit-1",
       "label": "Number of references that meet the rules",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "6095ec8a6d5dff50d2ef1bb2"
      },
@@ -4108,6 +4145,7 @@
       "id": "l8-tryit-2",
       "label": "First reference name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "228c8aace10fc031991c1509"
      },
@@ -4115,6 +4153,7 @@
       "id": "l8-tryit-3",
       "label": "Relationship of the person you removed",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "1d6915e5514ccdaf5e10c128"
      }
@@ -4131,6 +4170,7 @@
       "id": "l8-more-1",
       "label": "Number of references that meet the rules",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "ebc277e00658761ef1d516f2"
      },
@@ -4138,6 +4178,7 @@
       "id": "l8-more-2",
       "label": "First reference name",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "e747d68c0984df6c234a6e57"
      },
@@ -4145,6 +4186,7 @@
       "id": "l8-more-3",
       "label": "Relationship of the person you removed",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "bab99b0fa417dec62a6ff5ee"
      }
@@ -4559,6 +4601,7 @@
       "id": "l9-tryit-1",
       "label": "Situation line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4f84ffccabe85368b36938b7"
      },
@@ -4566,6 +4609,7 @@
       "id": "l9-tryit-2",
       "label": "Result line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7848c1ae65a9d29e6cdd6ec9"
      },
@@ -4573,6 +4617,7 @@
       "id": "l9-tryit-3",
       "label": "Result number",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3aaa9d8eb46b213cc54cc443"
      }
@@ -4589,6 +4634,7 @@
       "id": "l9-more-1",
       "label": "Situation line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "326fd139687b280e38819351"
      },
@@ -4596,6 +4642,7 @@
       "id": "l9-more-2",
       "label": "Result line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5e5ea0bdd77e07d9f9612962"
      },
@@ -4603,6 +4650,7 @@
       "id": "l9-more-3",
       "label": "Result number",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "3e36db640980f7787a4fe48c"
      }
@@ -5023,6 +5071,7 @@
       "id": "l10-tryit-1",
       "label": "Number of protected-ground questions",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5c37cc89c86043591cae1eec"
      },
@@ -5030,6 +5079,7 @@
       "id": "l10-tryit-2",
       "label": "Protected ground in question 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "963747acba3217fb9a959c99"
      },
@@ -5037,6 +5087,7 @@
       "id": "l10-tryit-3",
       "label": "Wage opening",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fd205bbf48895816a5d44b1d"
      }
@@ -5053,6 +5104,7 @@
       "id": "l10-more-1",
       "label": "Number of protected-ground questions",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "63afc4cde35ad4b94ef03cd0"
      },
@@ -5060,6 +5112,7 @@
       "id": "l10-more-2",
       "label": "Protected ground in question 2",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "3a95a51cff472aaf18d333d2"
      },
@@ -5067,6 +5120,7 @@
       "id": "l10-more-3",
       "label": "Wage opening",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "888c08b623bd8f6c9548d753"
      }
@@ -5646,6 +5700,7 @@
       "id": "l11-tryit-1",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "dc1dca239eb1a0a55fa6a36f"
      },
@@ -5653,6 +5708,7 @@
       "id": "l11-tryit-2",
       "label": "Specific detail",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "15f97abe2496730b081cf91f"
      },
@@ -5660,6 +5716,7 @@
       "id": "l11-tryit-3",
       "label": "Body sentence count",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "af5d7268d212787e3ff1708a"
      }
@@ -5676,6 +5733,7 @@
       "id": "l11-more-1",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "482d366035388d20e36f3172"
      },
@@ -5683,6 +5741,7 @@
       "id": "l11-more-2",
       "label": "Specific detail",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "6fb95da061ac9371b88bdad5"
      },
@@ -5690,6 +5749,7 @@
       "id": "l11-more-3",
       "label": "Body sentence count",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "606b4c3cda6223c995596f26"
      }
@@ -6114,6 +6174,7 @@
       "id": "l12-tryit-1",
       "label": "Offer A weekly pay",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "72329cffaee6fb8c337257f4"
      },
@@ -6121,6 +6182,7 @@
       "id": "l12-tryit-2",
       "label": "Offer with the higher weekly pay",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "5086e2fa2f8e91adf909c44f"
      },
@@ -6128,6 +6190,7 @@
       "id": "l12-tryit-3",
       "label": "Offer A vacation pay",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "ec8233d65dd43d23f838957e"
      }
@@ -6144,6 +6207,7 @@
       "id": "l12-more-1",
       "label": "Offer B weekly pay",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "c2493a7221679345c83fefea"
      },
@@ -6151,6 +6215,7 @@
       "id": "l12-more-2",
       "label": "Offer with the higher weekly pay",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "fe4252d311ee87d4038bfa23"
      },
@@ -6158,6 +6223,7 @@
       "id": "l12-more-3",
       "label": "Offer A vacation pay",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9d15389ec4524cf9cd2876a6"
      }
@@ -6578,6 +6644,7 @@
       "id": "l13-tryit-1",
       "label": "Days 1 to 30 task",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b87013be3875f4a2955c5ae0"
      },
@@ -6585,6 +6652,7 @@
       "id": "l13-tryit-2",
       "label": "Days 31 to 60 task",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "9013f3fd342849fbc2140e7b"
      },
@@ -6592,6 +6660,7 @@
       "id": "l13-tryit-3",
       "label": "Review date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7d141db5057737731f791dfe"
      },
@@ -6599,6 +6668,7 @@
       "id": "l13-tryit-4",
       "label": "Notice rule",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "4cddd7e245c38e8bd9bea0ea"
      }
@@ -6615,6 +6685,7 @@
       "id": "l13-more-1",
       "label": "Days 1 to 30 task",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b6aa757812c8515e372645ba"
      },
@@ -6622,6 +6693,7 @@
       "id": "l13-more-2",
       "label": "Days 31 to 60 task",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "8956218d2992b593e2b0b113"
      },
@@ -6629,6 +6701,7 @@
       "id": "l13-more-3",
       "label": "Review date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2e30a5c1e101bf38c74e9a2b"
      },
@@ -6636,6 +6709,7 @@
       "id": "l13-more-4",
       "label": "Notice rule",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "da38a9b1efe2c3bf41d318a1"
      }
@@ -7223,6 +7297,7 @@
       "id": "l14-tryit-1",
       "label": "Number of Job Bank blocks",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "e03598f0679bd1eaccdefffa"
      },
@@ -7230,6 +7305,7 @@
       "id": "l14-tryit-2",
       "label": "Hidden-market day",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "729c24cd8c9db74ad7d4d592"
      },
@@ -7237,6 +7313,7 @@
       "id": "l14-tryit-3",
       "label": "Total planned hours",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7c63a1174fa1f1bef95fbd1d"
      }
@@ -7253,6 +7330,7 @@
       "id": "l14-more-1",
       "label": "Number of Job Bank blocks",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "239e2a3a1f4037d813cca068"
      },
@@ -7260,6 +7338,7 @@
       "id": "l14-more-2",
       "label": "Hidden-market day",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "288ba956363789324250ef22"
      },
@@ -7267,6 +7346,7 @@
       "id": "l14-more-3",
       "label": "Total planned hours",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "58306bb09ff10cd24f0ef950"
      }
@@ -7311,6 +7391,7 @@
       "id": "p1-job-package-1",
       "label": "Target job",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "b2587a5cc8f0f9a6a1f7fcae"
      },
@@ -7318,6 +7399,7 @@
       "id": "p1-job-package-2",
       "label": "Number of personal details removed",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "d7852de37c28815f5078b6e1"
      },
@@ -7325,6 +7407,7 @@
       "id": "p1-job-package-3",
       "label": "Opening job",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7d29a77896d75f903835fd17"
      },
@@ -7332,6 +7415,7 @@
       "id": "p1-job-package-4",
       "label": "Opening employer",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "d87f78059713cd3717db0091"
      },
@@ -7339,6 +7423,7 @@
       "id": "p1-job-package-5",
       "label": "Hours a week in the proof line",
       "numeric": true,
+      "money": false,
       "tolerance": 0,
       "hash": "df6adb6809965a1b4f5730d8"
      },
@@ -7346,6 +7431,7 @@
       "id": "p1-job-package-6",
       "label": "Tracker employer",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "85f4c068a9b3c3be8ce89760"
      },
@@ -7353,6 +7439,7 @@
       "id": "p1-job-package-7",
       "label": "Tracker source",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "372ea5406b1f0a8027865b44"
      }
@@ -7391,6 +7478,7 @@
       "id": "p2-hidden-market-1",
       "label": "Employer chosen",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "13d429b79a0628f7b7cb3333"
      },
@@ -7398,6 +7486,7 @@
       "id": "p2-hidden-market-2",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "510e0cf436827d5550d73fcf"
      },
@@ -7405,6 +7494,7 @@
       "id": "p2-hidden-market-3",
       "label": "Ask length",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "20f0d2bb9c77f93568f82d2e"
      },
@@ -7412,6 +7502,7 @@
       "id": "p2-hidden-market-4",
       "label": "Follow-up date",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "055401c5084d9ec82ad3f161"
      }
@@ -7450,6 +7541,7 @@
       "id": "p3-interview-offer-1",
       "label": "Situation line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "78c13fbe274342875b222739"
      },
@@ -7457,6 +7549,7 @@
       "id": "p3-interview-offer-2",
       "label": "Result line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "934aaa000fa238f59a6c8da0"
      },
@@ -7464,6 +7557,7 @@
       "id": "p3-interview-offer-3",
       "label": "Subject line",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "2481b5148be03435eca5a800"
      },
@@ -7471,6 +7565,7 @@
       "id": "p3-interview-offer-4",
       "label": "Specific detail",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "07be2b4ad7a320bfcce56a92"
      },
@@ -7478,6 +7573,7 @@
       "id": "p3-interview-offer-5",
       "label": "Offer A weekly pay",
       "numeric": true,
+      "money": true,
       "tolerance": 0,
       "hash": "8c4814ff5e0120fa1120534c"
      },
@@ -7485,6 +7581,7 @@
       "id": "p3-interview-offer-6",
       "label": "Offer with the higher weekly pay",
       "numeric": false,
+      "money": false,
       "tolerance": 0,
       "hash": "7a72504a73e8a6e72e7e8f60"
      }
