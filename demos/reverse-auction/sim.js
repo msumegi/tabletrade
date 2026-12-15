@@ -192,3 +192,55 @@ export function durationCurve({ hoursList = CURVE_HOURS, target = 90, curveRuns 
   const best = rows.find((row) => row.sellThrough.p50 >= target);
   return { rows, target, bestHours: best ? best.hours : null };
 }
+
+/**
+ * Move a schedule's start and/or floor and keep every step in between in proportion,
+ * so a steady schedule stays steady. Returns null if start is not above floor.
+ */
+export function reshapeSchedule(schedule, { start, floor }) {
+  const oldStart = schedule[0].price;
+  const oldFloor = schedule[schedule.length - 1].price;
+  const newStart = roundMoney(start ?? oldStart);
+  const newFloor = roundMoney(floor ?? oldFloor);
+  if (!(newStart > newFloor) || !(oldStart > oldFloor)) return null;
+  const k = (newStart - newFloor) / (oldStart - oldFloor);
+  const rows = schedule.map((row, i) => ({
+    qty: row.qty,
+    price: i === 0 ? newStart : i === schedule.length - 1 ? newFloor : roundMoney(newFloor + (row.price - oldFloor) * k),
+  }));
+  for (let i = 1; i < rows.length - 1; i += 1) {
+    rows[i].price = Math.min(rows[i].price, roundMoney(rows[i - 1].price - 0.01));
+    rows[i].price = Math.max(rows[i].price, roundMoney(newFloor + 0.01));
+  }
+  return rows;
+}
+
+/** How the answer moves if the start price or the floor moves 10 percent. */
+export function sensitivityTable({ listing, runs = 150, move = 0.1, ...params } = {}) {
+  const start = listing.schedule[0].price;
+  const floor = listing.floorPrice;
+  const cases = [
+    { label: "As set", start, floor },
+    { label: "Start price 10% lower", start: start * (1 - move), floor },
+    { label: "Start price 10% higher", start: start * (1 + move), floor },
+    { label: "Floor 10% lower", start, floor: floor * (1 - move) },
+    { label: "Floor 10% higher", start, floor: floor * (1 + move) },
+  ];
+  return cases.map((row) => {
+    const schedule = reshapeSchedule(listing.schedule, { start: row.start, floor: row.floor });
+    if (!schedule) return { label: row.label, start: roundMoney(row.start), floor: roundMoney(row.floor), invalid: true };
+    const shaped = { ...listing, schedule, floorPrice: schedule[schedule.length - 1].price };
+    const r = simulate({ ...params, listing: shaped, runs });
+    return { label: row.label, start: schedule[0].price, floor: shaped.floorPrice, units: r.units, finalPrice: r.finalPrice, revenue: r.revenue, profit: r.profit, sellOutChance: r.sellOutChance };
+  });
+}
+
+/** Everything the forecast screens show, in one call. Same inputs and seed give the same answer. */
+export function forecast({ listing, target = 90, ...params } = {}) {
+  const runs = suggestedRuns(listing.quantity);
+  const curveRuns = Math.max(60, Math.round(runs / 3));
+  const summary = simulate({ ...params, listing, runs });
+  const curve = durationCurve({ ...params, listing, target, curveRuns });
+  const sensitivity = sensitivityTable({ ...params, listing, runs: curveRuns });
+  return { summary, curve, sensitivity, runs };
+}
