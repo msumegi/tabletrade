@@ -1585,6 +1585,7 @@
       "label": "Days between",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "d0742bdc942c9774ac3bb414"
      },
@@ -1601,6 +1602,7 @@
       "label": "Workdays to the date in H5",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "f4fcd300c74a8ae2b4fbbb4a"
      },
@@ -1626,6 +1628,7 @@
       "label": "Workdays without holidays",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "402d4da874517fdbaa6a93f7"
      },
@@ -1634,6 +1637,7 @@
       "label": "Workdays with Family Day left out",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "3b12dd9c21277f36be63f5ec"
      },
@@ -2101,7 +2105,7 @@
       "id": "l4-tryit-1",
       "label": "Shipping in E5",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "8dff54f24b6a1686b7bd69e9"
      },
@@ -2109,7 +2113,7 @@
       "id": "l4-tryit-2",
       "label": "Shipping in E7",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "5f82ce9f81b93e217f8a3cba"
      },
@@ -2615,7 +2619,7 @@
       "id": "l5-tryit-2",
       "label": "Willowbend total in H6",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "048ddbd5ad3a14f02300b875"
      },
@@ -2623,7 +2627,7 @@
       "id": "l5-tryit-3",
       "label": "Average coffee sale in H7",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "c9dad9f8323a5545d1a8c6b9"
      },
@@ -2631,7 +2635,7 @@
       "id": "l5-tryit-4",
       "label": "Biggest muffin sale in H8",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "5b26bdb79ea552740c280978"
      }
@@ -2656,7 +2660,7 @@
       "id": "l5-more-2",
       "label": "Mapleford sales of 30 or more in H6",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "53ac35c36ceb867a07d9105c"
      },
@@ -4562,7 +4566,7 @@
       "id": "l9-more-1",
       "label": "Total for February",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "96c399719afb032df82f5af6"
      },
@@ -5011,7 +5015,7 @@
       "id": "l10-tryit-1",
       "label": "Grand Total with Quillbrook picked",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "652c9405856ace3897fd0cbf"
      },
@@ -5019,7 +5023,7 @@
       "id": "l10-tryit-2",
       "label": "Grand Total with Quillbrook and Coffee",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "56aed0e75b1ee59abf699f65"
      },
@@ -5027,7 +5031,7 @@
       "id": "l10-tryit-3",
       "label": "Grand Total after the new row and refresh",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "48b1c729e9adfb3972087979"
      }
@@ -5044,7 +5048,7 @@
       "id": "l10-more-1",
       "label": "Willowbend total for March",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "cbb2d5f441c6c554df040438"
      },
@@ -5545,7 +5549,7 @@
       "id": "l11-more-2",
       "label": "Quillbrook total in M6",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "2cdbb666cd6d72b6f7836cc8"
      }
@@ -5999,7 +6003,7 @@
       "id": "l12-tryit-3",
       "label": "New total in E15",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "7934291eb65d4f147d209acb"
      }
@@ -6469,6 +6473,7 @@
       "label": "New total hours in D12",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "841c843e2a8a4851694f67a8"
      }
@@ -6963,7 +6968,7 @@
       "id": "l14-tryit-2",
       "label": "February total for Mapleford",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "e2881ea06f877c51417c8f43"
      },
@@ -6971,7 +6976,7 @@
       "id": "l14-tryit-3",
       "label": "February grand total",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "7a17bfba2594b331ee627f51"
      }
@@ -6988,7 +6993,7 @@
       "id": "l14-more-1",
       "label": "March grand total",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "d1ba67f86dfe1f652ca4250f"
      },
@@ -6996,7 +7001,7 @@
       "id": "l14-more-2",
       "label": "March total for Willowbend",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "a6816f2110e964a62a0fca0e"
      }
@@ -7049,7 +7054,7 @@
       "id": "p1-bake-sale-report-2",
       "label": "Total for Mapleford",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "3c2a3cb3eb9fa37b0fd7425a"
      },
@@ -7065,7 +7070,7 @@
       "id": "p1-bake-sale-report-4",
       "label": "Grand total",
       "numeric": true,
-      "money": false,
+      "money": true,
       "tolerance": 0,
       "hash": "af5cdcd0dd27496e029fe0b2"
      }

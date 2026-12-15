@@ -4924,6 +4924,7 @@
       "label": "Seconds per slide from the note",
       "numeric": true,
       "money": false,
+      "unit": "s",
       "tolerance": 0,
       "hash": "cd809e7d5dcc98bff01f7d45"
      },
@@ -4940,6 +4941,7 @@
       "label": "Total time for the loop in seconds",
       "numeric": true,
       "money": false,
+      "unit": "s",
       "tolerance": 0,
       "hash": "060e492a92ecd13eaacbe7fd"
      }

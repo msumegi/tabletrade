@@ -2763,6 +2763,7 @@
       "label": "Average low in E2 (°C)",
       "numeric": true,
       "money": false,
+      "unit": "degC",
       "tolerance": 0.05,
       "hash": "a1ddddd3fa5fb3f71fecd911"
      },
@@ -2771,6 +2772,7 @@
       "label": "Coldest low in E3 (°C)",
       "numeric": true,
       "money": false,
+      "unit": "degC",
       "tolerance": 0,
       "hash": "2ecfd32f715597f8e0543113"
      },
@@ -2779,6 +2781,7 @@
       "label": "Days with a reading in E4",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "92cdf7bc1d8cdfbfd3f3339f"
      }
@@ -3760,6 +3763,7 @@
       "label": "Biggest bill as a percent (type the number, like 12.5)",
       "numeric": true,
       "money": false,
+      "unit": "%",
       "tolerance": 0.05,
       "hash": "ccbdc2efbaa4915304076ccf"
      }

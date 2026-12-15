@@ -4334,6 +4334,7 @@
       "label": "Missing hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "6f446959abe44823f7a47076"
      },
@@ -4367,6 +4368,7 @@
       "label": "Missing hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "0aaec14ecf7c45d33b813a78"
      },
@@ -5252,6 +5254,7 @@
       "label": "Correct insurable hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "dafeb75854f64357c77392f8"
      },
@@ -5260,6 +5263,7 @@
       "label": "Timesheet total minus the hours printed on the ROE",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "97883501b9df88cdea974950"
      },
@@ -5285,6 +5289,7 @@
       "label": "Correct insurable hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "ed1ee9fe338831b46723a5e1"
      },
@@ -5293,6 +5298,7 @@
       "label": "Timesheet total minus the hours printed on the ROE",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "f280ea61060bda1aa8a94e94"
      },

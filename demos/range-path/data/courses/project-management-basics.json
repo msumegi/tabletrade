@@ -2989,6 +2989,7 @@
       "label": "Total days on A-B-C-D-F-G-H",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "ff84d4b8b66421f1b4991388"
      },
@@ -2997,6 +2998,7 @@
       "label": "Total days on A-E",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "43ffbd6edcf05f3947aa88b3"
      },
@@ -3005,6 +3007,7 @@
       "label": "How many days longer is the first path",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "da272d5a10eb396ee3ef4515"
      }
@@ -3022,6 +3025,7 @@
       "label": "Total days on A-B-C-E",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "e76ee196b281f3882c76f558"
      },
@@ -3030,6 +3034,7 @@
       "label": "Total days on A-D",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "e9fbd3679741977e8de7b7ba"
      },
@@ -3038,6 +3043,7 @@
       "label": "How many days longer is the first path",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "a1c1cdbe52e4967c0675b14a"
      }
@@ -4958,6 +4964,7 @@
       "label": "Percent complete",
       "numeric": true,
       "money": false,
+      "unit": "%",
       "tolerance": 0,
       "hash": "3c9d97e62b8d7d6c2703a5f6"
      },
@@ -4991,6 +4998,7 @@
       "label": "Length in minutes",
       "numeric": true,
       "money": false,
+      "unit": "min",
       "tolerance": 0,
       "hash": "edbbb2096162e75a6e700027"
      },
@@ -7254,6 +7262,7 @@
       "label": "Total days on A-B-C-D",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "b22d81da2af50df943c3c9da"
      },

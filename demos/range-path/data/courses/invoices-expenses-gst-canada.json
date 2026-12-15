@@ -2904,7 +2904,7 @@
       "id": "l6-tryit-2",
       "label": "Four-quarter total over CA$30,000?",
       "numeric": false,
-      "money": true,
+      "money": false,
       "tolerance": 0,
       "hash": "881271a36167b51902166002"
      },
@@ -2912,7 +2912,7 @@
       "id": "l6-tryit-3",
       "label": "Single-quarter total over CA$30,000?",
       "numeric": false,
-      "money": true,
+      "money": false,
       "tolerance": 0,
       "hash": "7346e4b3f70b857cce9187fa"
      }
@@ -2937,7 +2937,7 @@
       "id": "l6-more-2",
       "label": "Four-quarter total over CA$30,000?",
       "numeric": false,
-      "money": true,
+      "money": false,
       "tolerance": 0,
       "hash": "0f542154d4a93f587790e025"
      },
@@ -2945,7 +2945,7 @@
       "id": "l6-more-3",
       "label": "Single-quarter total over CA$30,000?",
       "numeric": false,
-      "money": true,
+      "money": false,
       "tolerance": 0,
       "hash": "75ae4d326f58f202ceb94ea4"
      }
@@ -4808,6 +4808,7 @@
       "label": "Total kilometres",
       "numeric": true,
       "money": false,
+      "unit": "km",
       "tolerance": 0,
       "hash": "fefebb91af95b226c8f59b0f"
      },
@@ -4816,6 +4817,7 @@
       "label": "Kilometres on 19 November",
       "numeric": true,
       "money": false,
+      "unit": "km",
       "tolerance": 0,
       "hash": "e06b86f61e1f83830f65045b"
      },
@@ -4824,6 +4826,7 @@
       "label": "Kilometres on 21 November",
       "numeric": true,
       "money": false,
+      "unit": "km",
       "tolerance": 0,
       "hash": "1d42bcfe85f5ba36c8204188"
      }
@@ -4841,6 +4844,7 @@
       "label": "Total kilometres",
       "numeric": true,
       "money": false,
+      "unit": "km",
       "tolerance": 0,
       "hash": "a761e9d22dbb000c7bb54f59"
      },
@@ -4849,6 +4853,7 @@
       "label": "Kilometres on 22 November",
       "numeric": true,
       "money": false,
+      "unit": "km",
       "tolerance": 0,
       "hash": "866a52e7a181ea82ca6573f5"
      },
@@ -4857,6 +4862,7 @@
       "label": "Kilometres on 20 November",
       "numeric": true,
       "money": false,
+      "unit": "km",
       "tolerance": 0,
       "hash": "205e45202fc17c4729fb1571"
      }

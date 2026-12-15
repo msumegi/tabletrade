@@ -91,11 +91,44 @@
   // Word/Excel typeds keep their current match. Fallbacks merged from the Wave 2 courses:
   // trailing-period/dash and quote variants (Bookkeeping, Outlook, Safety, Grants, Job Search) and
   // Workplace Writing's quote-folded / legacy keys.
-  // A number followed by one of these units (or "%"), optionally ending in a full stop. Listed units only.
-  var UNIT_TAIL = new RegExp("^(.*?\\d)\\s*(?:%|percent|per cent|\\u00b0\\s*[cf]?|degrees?(?:\\s*(?:celsius|fahrenheit|[cf]))?|celsius|fahrenheit|" +
-    "km\\/h|kph|mph|m\\/s|kilomet(?:re|er)s?|km|met(?:re|er)s?|m|centimet(?:re|er)s?|cm|millimet(?:re|er)s?|mm|m\\u00b2|m2|m\\u00b3|cm\\u00b2|km\\u00b2|" +
-    "sq\\.?\\s*(?:m|ft|km)|miles?|feet|foot|ft|inch(?:es)?|yards?|yd|kilograms?|kg|grams?|g|pounds?|lbs?|ounces?|oz|" +
-    "millilit(?:re|er)s?|ml|lit(?:re|er)s?|l|hours?|hrs?|h|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|kb|mb|gb|tb)[.!?]?$", "i");
+  // QA kp-1: a unit after the number is dropped only when it is the answer's own unit, named by the
+  // input's data-unit (set by the course kit from the label: "50 km in miles" -> mi). Same unit, any
+  // usual spelling: "31.1 miles", "31.1 mi" and "31.1mi." pass; "31.1 km" does not. A "%" is a unit too,
+  // so it is dropped only on percent answers. Inputs without data-unit (text, money, counts) drop nothing.
+  var UNIT_WORDS = {
+    "%": "%|percent|per\\s*cent|pct",
+    degF: "\\u00b0\\s*f?|degrees?(?:\\s*(?:fahrenheit|f))?|fahrenheit|f",
+    degC: "\\u00b0\\s*c?|degrees?(?:\\s*(?:celsius|centigrade|c))?|celsius|centigrade|c",
+    km: "km|kms|kilomet(?:re|er)s?",
+    m: "m|met(?:re|er)s?",
+    cm: "cm|centimet(?:re|er)s?",
+    mm: "mm|millimet(?:re|er)s?",
+    mi: "mi|miles?",
+    ft: "ft|feet|foot|'",
+    kg: "kg|kgs|kilograms?|kilos?",
+    lb: "lbs?|pounds?",
+    L: "l|lit(?:re|er)s?",
+    h: "h|hrs?|hours?",
+    min: "mins?|minutes?",
+    s: "s|secs?|seconds?",
+    day: "days?|workdays?|business\\s*days?"
+  };
+  function unitTail(unit) {
+    if (!unit || !Object.prototype.hasOwnProperty.call(UNIT_WORDS, unit)) return null;
+    return new RegExp("^(.*?\\d)\\s*(?:" + UNIT_WORDS[unit] + ")\\s*[.!?]?$", "i");
+  }
+  // QA dc-1: in a number, a comma is a thousands separator only in groups of exactly 3 digits
+  // ("1,000", "12,345.50"; not "0,189"). One comma with 1-2 digits after it is a decimal comma ("2,75" = 2.75,
+  // "1,5" = 1.5, never 15). Any other comma in a number ("1,0000", "1,5,0") makes it unreadable.
+  // Returns the value to check: unchanged, with the decimal comma turned into a point, or null.
+  function commaSafe(value) {
+    var v = String(value == null ? "" : value).trim();
+    var m = v.match(/^([-\u2212(]?\s*(?:CA)?\s*\$?\s*)([\d,]*\d(?:\.\d+)?)(\s*\)?\s*[^\d]*)$/i);
+    if (!m || m[2].indexOf(",") === -1) return v;
+    if (/^[1-9]\d{0,2}(?:,\d{3})+(?:\.\d+)?$/.test(m[2])) return v;
+    if (/^\d+,\d{1,2}$/.test(m[2])) return m[1] + m[2].replace(",", ".") + m[3];
+    return null;
+  }
   function textCandidates(value, opts) {
     opts = opts || {};
     // Source answer keys write a numeric answer with its tolerance ("13.333 ± 0.01"). When the
@@ -168,16 +201,15 @@
     if (money && (/^\(/.test(money[0]) === (money[2] === ")"))) add(toFixedNumber("-" + money[1].replace(/,/g, "")));
     // Number forms beyond the classic key, all match-only and appended last (nothing accepted before changes;
     // the key's own tolerance still applies to the value):
-    //  - a percent sign ("62.86%", "62.86 %", "-5%") and a unit from the list below ("12 km", "5 hours",
-    //    "20 °C") after the number are dropped. Only listed units: "5 apples" is still wrong.
+    //  - the answer's own unit after the number ("31.1 miles", "62.86 %", "5 hours") is dropped, and only
+    //    that unit (see UNIT_WORDS / data-unit): "31.1 km" on a miles answer and "5 apples" stay wrong.
     //  - a decimal comma ("2,75") when it cannot be a thousands separator: one comma with 1-2 digits after
     //    it and no other commas or dots. "1,000" stays one thousand.
     //  - simple fractions and mixed numbers ("1/4", "2 1/4", "-1/2") read as their decimal value, and
     //    ordinal suffixes on whole numbers ("3rd", "1st", "2nd", "4th").
-    var pct = raw.trim().match(/^(.*?\d[\d.,]*)\s*%\s*[.!?]?$/);
-    if (pct) { add(normText(pct[1])); add(normTextLoose(pct[1])); }
     var bases = [raw.trim()];
-    var tail = bases[0].match(UNIT_TAIL);
+    var ut = unitTail(opts.unit);
+    var tail = ut ? bases[0].match(ut) : null;
     if (tail) { bases.push(tail[1]); add(normText(tail[1])); add(normTextLoose(tail[1])); }
     bases.forEach(function (b) {
       var dc = b.match(/^([-\u2212]?)\s*(?:CA)?\s*\$?\s*(\d+),(\d{1,2})$/i);
@@ -232,6 +264,8 @@
     });
   }
   function matchesText(slug, qid, value, hash, tol, opts) {
+    value = commaSafe(value);
+    if (value === null) return false;
     var cands = textCandidates(value, opts);
     var i;
     for (i = 0; i < cands.length; i++) {
@@ -553,7 +587,8 @@
           }
           var typedsOpts = {
             keepCommas: input.getAttribute("data-keep-commas") === "1",
-            requireEndMark: input.getAttribute("data-require-end") === "1"
+            requireEndMark: input.getAttribute("data-require-end") === "1",
+            unit: input.getAttribute("data-unit") || ""
           };
           // data-hash may list several accepted hashes (Safety); data-also-hashes adds more (Writing).
           var typedsHashes = String(input.getAttribute("data-hash") || "").split(",")

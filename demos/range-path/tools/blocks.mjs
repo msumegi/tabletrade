@@ -116,6 +116,8 @@ function figure(block, ctx) {
 function typedExtraAttrs(answer, where) {
   if (where === "pre") return "alsoHashes" in answer ? ` data-also-hashes="${esc((answer.alsoHashes || []).join(","))}"` : "";
   if (where === "money") return "money" in answer ? ` data-money="${answer.money ? "1" : "0"}"` : "";
+  // data-unit (QA kp-1): the one unit the checker may drop after the number ("31.1 miles" on a miles answer).
+  if (where === "unit") return answer.unit ? ` data-unit="${esc(answer.unit)}"` : "";
   let out = "";
   if ("keepCommas" in answer) out += ` data-keep-commas="${answer.keepCommas ? "1" : "0"}"`;
   if ("requireEndMark" in answer) out += ` data-require-end="${answer.requireEndMark ? "1" : "0"}"`;
@@ -127,7 +129,7 @@ function tryIt(block, ctx) {
   const fields = (block.answers || []).map((answer, index) => {
     const fid = "f-" + answer.id;
     return `<p class="tryit-field"><label for="${esc(fid)}">${md(answer.label)}</label>
-    <input id="${esc(fid)}" type="text" inputmode="${answer.numeric ? "decimal" : "text"}" autocomplete="off" data-tryit-input data-qid="${esc(answer.id)}" data-hash="${esc(answer.hash)}"${typedExtraAttrs(answer, "pre")} data-numeric="${answer.numeric ? "1" : "0"}"${typedExtraAttrs(answer, "money")} data-tol="${answer.tolerance || 0}"${typedExtraAttrs(answer, "post")}>
+    <input id="${esc(fid)}" type="text" inputmode="${answer.numeric ? "decimal" : "text"}" autocomplete="off" data-tryit-input data-qid="${esc(answer.id)}" data-hash="${esc(answer.hash)}"${typedExtraAttrs(answer, "pre")} data-numeric="${answer.numeric ? "1" : "0"}"${typedExtraAttrs(answer, "money")}${typedExtraAttrs(answer, "unit")} data-tol="${answer.tolerance || 0}"${typedExtraAttrs(answer, "post")}>
     <span class="tryit-mark" data-tryit-mark="${esc(answer.id)}" role="status"></span></p>`;
   }).join("");
   if (block.extra) return extraPractice(block, ctx, fields);

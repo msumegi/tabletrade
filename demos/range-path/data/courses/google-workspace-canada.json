@@ -2005,6 +2005,7 @@
       "label": "Days left for the old poster",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "288636a5f39a90d0bc0340db"
      },
@@ -2013,6 +2014,7 @@
       "label": "Days left for the March minutes",
       "numeric": true,
       "money": false,
+      "unit": "day",
       "tolerance": 0,
       "hash": "3c60fad373b9096af2907120"
      }
@@ -3433,6 +3435,7 @@
       "label": "Hours in C6",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "cf5b73b4ba5addc703f34f3b"
      },
@@ -3441,6 +3444,7 @@
       "label": "Hours in C8",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "91f018ca24f167cd00d10bcc"
      }
@@ -3888,6 +3892,7 @@
       "label": "Total hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "0c84c4000cefe4f1405184f8"
      },
@@ -3896,6 +3901,7 @@
       "label": "Average hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "cbf3514558c3195e0b44ba29"
      },
@@ -3904,6 +3910,7 @@
       "label": "Most hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "3dcbe43798cd7e5cfb5d2077"
      }
@@ -3929,6 +3936,7 @@
       "label": "Hours on the sheet",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "f43f5c755fea6cdc00579082"
      }
@@ -6280,6 +6288,7 @@
       "label": "Total minutes",
       "numeric": true,
       "money": false,
+      "unit": "min",
       "tolerance": 0,
       "hash": "f121e6e09b88c3ba6e4bf592"
      },
@@ -6288,6 +6297,7 @@
       "label": "Total hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "660c539bea2105cdc2c7dd73"
      }
@@ -6832,6 +6842,7 @@
       "label": "Total hours",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "84cc2ec50a60dc9053a5fde1"
      },

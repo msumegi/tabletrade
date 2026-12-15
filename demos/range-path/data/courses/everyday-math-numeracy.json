@@ -1891,6 +1891,7 @@
       "label": "Length of the 2/5 cut (m)",
       "numeric": true,
       "money": false,
+      "unit": "m",
       "tolerance": 0,
       "hash": "f6d3690e876b74cc8ad76acc"
      },
@@ -1916,6 +1917,7 @@
       "label": "5/8 of 480 cm (cm)",
       "numeric": true,
       "money": false,
+      "unit": "cm",
       "tolerance": 0,
       "hash": "40ba431b264470a0ecddf334"
      },
@@ -1924,6 +1926,7 @@
       "label": "2/3 of a 6-hour shift (hours)",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "63c36fcf267b780e5e565b86"
      }
@@ -2384,7 +2387,8 @@
       "id": "l5-more-3",
       "label": "CA$12.00 is what percent of CA$80.00",
       "numeric": true,
-      "money": true,
+      "money": false,
+      "unit": "%",
       "tolerance": 0,
       "hash": "42cb2c7f5070955ca45b3fad"
      }
@@ -3722,6 +3726,7 @@
       "label": "Elapsed time 06:30 to 15:15 (hours)",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "6c3d0974f20a461c7cad1019"
      },
@@ -3730,6 +3735,7 @@
       "label": "Paid hours after a 30-minute unpaid break",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "df5da20f924a19edbf8f13fa"
      },
@@ -3738,6 +3744,7 @@
       "label": "Elapsed time 08:20 to 11:05 (hours)",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "c8ea40734db1aca25d50d136"
      }
@@ -3755,6 +3762,7 @@
       "label": "Elapsed time 14:00 to 22:15 (hours)",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "791cbf7527fe5737dc4a30b9"
      },
@@ -3763,6 +3771,7 @@
       "label": "Paid hours after a 45-minute unpaid break",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "d3a317f3345c7e903b83e0fd"
      },
@@ -3771,6 +3780,7 @@
       "label": "Elapsed time 09:10 to 12:40 (hours)",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "ba4f215c29a49bdf678d1684"
      }
@@ -4618,6 +4628,7 @@
       "label": "255 cm in metres",
       "numeric": true,
       "money": false,
+      "unit": "m",
       "tolerance": 0,
       "hash": "cb5d95c8f8e500b9e8310b74"
      },
@@ -4626,6 +4637,7 @@
       "label": "8 feet in metres, to the nearest 0.01 m",
       "numeric": true,
       "money": false,
+      "unit": "m",
       "tolerance": 0,
       "hash": "9eec235651c03a044662978e"
      },
@@ -4634,6 +4646,7 @@
       "label": "50 km in miles, to one decimal place",
       "numeric": true,
       "money": false,
+      "unit": "mi",
       "tolerance": 0,
       "hash": "397525b28783db78927cd308"
      },
@@ -4642,6 +4655,7 @@
       "label": "5 °C in °F",
       "numeric": true,
       "money": false,
+      "unit": "degF",
       "tolerance": 0,
       "hash": "bba2651e1aedf59e68c52383"
      },
@@ -4650,6 +4664,7 @@
       "label": "2 kg in pounds, to one decimal place",
       "numeric": true,
       "money": false,
+      "unit": "lb",
       "tolerance": 0,
       "hash": "82010af836f29d09a849fb4c"
      }
@@ -4667,6 +4682,7 @@
       "label": "3400 mm in metres",
       "numeric": true,
       "money": false,
+      "unit": "m",
       "tolerance": 0,
       "hash": "f6fe91a8f0cdf5180d3cb3b3"
      },
@@ -4675,6 +4691,7 @@
       "label": "10 miles in kilometres, to one decimal place",
       "numeric": true,
       "money": false,
+      "unit": "km",
       "tolerance": 0,
       "hash": "2a9f85f205af76cc2a0f894b"
      },
@@ -4683,6 +4700,7 @@
       "label": "11 lb in kilograms, to the nearest 0.01 kg",
       "numeric": true,
       "money": false,
+      "unit": "kg",
       "tolerance": 0,
       "hash": "e18653c35d4c639d6ae81559"
      },
@@ -4691,6 +4709,7 @@
       "label": "-10 °C in °F",
       "numeric": true,
       "money": false,
+      "unit": "degF",
       "tolerance": 0,
       "hash": "0103fd95ff38d1508d4f8d9e"
      },
@@ -5108,6 +5127,7 @@
       "label": "Litres of paint needed",
       "numeric": true,
       "money": false,
+      "unit": "L",
       "tolerance": 0,
       "hash": "b23160990b1143d9536ee4bb"
      },
@@ -5141,6 +5161,7 @@
       "label": "Litres of paint to buy (whole litres)",
       "numeric": true,
       "money": false,
+      "unit": "L",
       "tolerance": 0,
       "hash": "313bfc85e836c53a3377604b"
      },
@@ -5539,6 +5560,7 @@
       "label": "Total hours for the week",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "5bb0549023538af7a61da2e6"
      },
@@ -5547,6 +5569,7 @@
       "label": "Average hours a day",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "adf8e5cb056a1028a5cdafaf"
      },
@@ -5580,6 +5603,7 @@
       "label": "Total hours for Mon to Sat",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "fa976d9a44923a0244e38b32"
      },
@@ -5588,6 +5612,7 @@
       "label": "Average hours a day, to one decimal place",
       "numeric": true,
       "money": false,
+      "unit": "h",
       "tolerance": 0,
       "hash": "e0d6fa418b5ca8de1eed8635"
      },

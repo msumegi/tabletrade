@@ -557,19 +557,105 @@ MONEY_WORDS = re.compile(
 )
 NOT_MONEY_WORDS = re.compile(r"\b(number|count|digits?|rows?|hours?|minutes?|days?|percent)\b|%", re.I)
 
+# QA kp-3: money answers whose label has no money word (sales report totals, shipping, a budget total,
+# an exchange difference). Set per item so counts such as "Sales of 30 or more" stay plain numbers.
+MONEY_OVERRIDES = {
+    "excel-level-2-canada": {
+        "l4-tryit-1", "l4-tryit-2", "l5-tryit-2", "l5-tryit-3", "l5-tryit-4", "l5-more-2",
+        "l9-more-1", "l10-tryit-1", "l10-tryit-2", "l10-tryit-3", "l10-more-1", "l11-more-2",
+        "l12-tryit-3", "l14-tryit-2", "l14-tryit-3", "l14-more-1", "l14-more-2",
+        "p1-bake-sale-report-2", "p1-bake-sale-report-4",
+    },
+    "customer-service-teamwork-canada": {"l8-more-1"},
+}
 
-def is_money_answer(label, value):
+
+def is_numeric_answer(value):
+    return re.fullmatch(r"-?[\d,]+(\.\d+)?", value.replace("$", "")) is not None
+
+
+def is_money_answer(label, value, slug="", fid=""):
     """True when a typed answer is a money amount. It drives data-money, so the wrong-answer hint
     "Type numbers without the $ sign" only shows on money, not on counts, percents, measures or text.
+    Only number answers can be money (QA kp-4: a sentence or a Yes/No answer that mentions CA$ is not).
     Money = a "$" or "CA$" in the key or the label, or a number whose label has a money word
-    (price, cost, pay, fee, change for, amount ...) and no count or unit word (number, hours, %)."""
-    if "$" in value or "ca$" in value.lower() or "$" in label:
-        return True
-    if re.fullmatch(r"-?[\d,]+(\.\d+)?", value.strip()) is None:
+    (price, cost, pay, fee, change for, amount ...) and no count or unit word (number, hours, %),
+    or an item listed in MONEY_OVERRIDES."""
+    if not is_numeric_answer(value):
         return False
+    if fid and fid in MONEY_OVERRIDES.get(slug, ()):
+        return True
+    # "CA$12.00 is what percent of CA$80.00": the answer is a percent, not an amount.
+    if re.search(r"\b(what|as a) percent\b", label, re.I):
+        return False
+    if "$" in value or "$" in label:
+        return True
     if NOT_MONEY_WORDS.search(label):
         return False
     return MONEY_WORDS.search(label) is not None
+
+
+# QA kp-1: the unit a number answer is measured in, so the checker drops a unit the learner types only
+# when it is this unit ("31.1 miles" for miles, never "31.1 km"). Read from the label: the target of a
+# conversion ("50 km in miles"), a unit in brackets ("(cm)", "(hours)", "(°C)") or a measure word in the
+# label ("Total hours", "Kilometres on 19 November", "Percent complete"). Money and text answers get none.
+UNIT_WORDS = [
+    ("%", r"percent|per cent|%"),
+    ("degF", r"°\s*f|fahrenheit"),
+    ("degC", r"°\s*c|celsius"),
+    ("km", r"kilomet(?:re|er)s|km"),
+    ("cm", r"centimet(?:re|er)s|cm"),
+    ("mm", r"millimet(?:re|er)s|mm"),
+    ("m", r"met(?:re|er)s|m"),
+    ("mi", r"miles"),
+    ("ft", r"feet"),
+    ("kg", r"kilograms|kg"),
+    ("lb", r"pounds|lbs?"),
+    ("L", r"lit(?:re|er)s"),
+    ("h", r"hours"),
+    ("min", r"minutes"),
+    ("s", r"seconds"),
+    ("day", r"days|workdays"),
+]
+
+
+def _unit_in(text):
+    for unit, pat in UNIT_WORDS:
+        if re.search(r"(?<![\w°])(?:" + pat + r")(?![\w])", text, re.I):
+            return unit
+    return None
+
+
+def answer_unit(label, value, money):
+    if money or not is_numeric_answer(value):
+        return None
+    conv = re.search(r"^\s*-?[\d.,]+\s*\S+.*?\bin\s+(.+?)(?:,|$)", label)
+    if conv:
+        u = _unit_in(conv.group(1))
+        if u:
+            return u
+    br = re.search(r"\(([^)]*)\)\s*$", label)
+    if br:
+        u = _unit_in(br.group(1))
+        if u:
+            return u
+        if "$" in br.group(1):
+            return None
+    if re.search(r"\b(number|count) of\b", label, re.I):
+        return None
+    # "Percent complete", "what percent of", "as a percent"; a % inside the label ("5% GST") is not the answer's unit.
+    if re.search(r"\b(percent|per cent)\b", label, re.I):
+        return "%"
+    # A measure word naming what is counted ("Total hours", "Length in minutes", "Kilometres on 19 November").
+    for unit, pat in UNIT_WORDS:
+        if unit in ("%", "m", "degC", "degF"):
+            continue
+        if re.search(r"(?<![\w-])(?:" + pat + r")\b", label, re.I):
+            # "minutes" of a meeting and "30-minute" breaks are not the answer's unit.
+            if unit == "min" and re.search(r"\b(march|meeting)\s+minutes\b", label, re.I):
+                continue
+            return unit
+    return None
 
 
 def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words=True):
@@ -613,11 +699,15 @@ def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words
                                     {"slug": ctx.slug, "keep_commas": keep_commas, "require_end": require_end}))
             n = len(answers) + 1
             fid = f"{tid}-{n}"
-            numeric = re.fullmatch(r"-?[\d,]+(\.\d+)?", value.replace("$", "")) is not None
+            numeric = is_numeric_answer(value)
             item = {"id": fid, "label": label, "numeric": numeric}
             # data-money gate for every course: only money answers get the "$" hint (not counts,
             # percents, measures or text tasks). See is_money_answer.
-            item["money"] = is_money_answer(label, value)
+            item["money"] = is_money_answer(label, value, ctx.slug, fid)
+            # data-unit: the only unit the checker drops after the number. See answer_unit.
+            unit = answer_unit(label, value, item["money"])
+            if unit:
+                item["unit"] = unit
             item["tolerance"] = float(tol) if tol else 0
             if writing:
                 item["hash"] = answer_hash(ctx.slug, fid, norm_text_writing(value, keep_commas=keep_commas, require_end=require_end))

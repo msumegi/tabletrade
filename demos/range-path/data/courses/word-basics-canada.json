@@ -3006,6 +3006,7 @@
       "label": "Tab position in centimetres",
       "numeric": true,
       "money": false,
+      "unit": "cm",
       "tolerance": 0,
       "hash": "7f2d5ec7bb909e9fb5d239f0"
      },
@@ -3021,7 +3022,7 @@
       "id": "l6-tryit-3",
       "label": "Last line on the page",
       "numeric": false,
-      "money": true,
+      "money": false,
       "tolerance": 0,
       "hash": "5187956dc6dedbfac32caa71"
      }
@@ -3039,6 +3040,7 @@
       "label": "Tab position in centimetres",
       "numeric": true,
       "money": false,
+      "unit": "cm",
       "tolerance": 0,
       "hash": "358526aa1206ca64f975764c"
      },
@@ -3054,7 +3056,7 @@
       "id": "l6-more-3",
       "label": "Last line on the page",
       "numeric": false,
-      "money": true,
+      "money": false,
       "tolerance": 0,
       "hash": "c275c8eb04a34ddc61d848f3"
      }
