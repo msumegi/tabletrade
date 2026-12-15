@@ -12953,6 +12953,845 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "google-workspace-canada",
+      "title": "Google Workspace Basics",
+      "shortTitle": "Google Workspace",
+      "navLabel": "Google Workspace",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "This is not Google training or certification. It is not a Google Workspace certificate, a college credit or a licence. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This certificate is not Google training or certification. LearnHere is not part of Google, and Google has not reviewed this course.",
+      "plan": {
+        "id": "google-workspace-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.1,
+        "hoursLabel": "About 17.1 hours in total: 14 lessons of about 64 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.7 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "The Google apps and your account",
+            "sections": [
+              {
+                "id": "about",
+                "title": "What this course is, and what it is not",
+                "optional": false
+              },
+              {
+                "id": "apps",
+                "title": "Five apps you will use",
+                "optional": false
+              },
+              {
+                "id": "online",
+                "title": "Your files live online",
+                "optional": false
+              },
+              {
+                "id": "accounts",
+                "title": "A personal account or a work account",
+                "optional": false
+              },
+              {
+                "id": "tour",
+                "title": "Find your way around",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pick the app",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Which account?",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Your Google Account, safely",
+            "sections": [
+              {
+                "id": "who",
+                "title": "Who can have an account",
+                "optional": false
+              },
+              {
+                "id": "password",
+                "title": "A strong password",
+                "optional": false
+              },
+              {
+                "id": "twostep",
+                "title": "Turn on 2-Step Verification",
+                "optional": false
+              },
+              {
+                "id": "shared",
+                "title": "A computer that is not yours",
+                "optional": false
+              },
+              {
+                "id": "check",
+                "title": "Check on your account",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A library computer",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A strange alert",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Google Drive basics",
+            "sections": [
+              {
+                "id": "what",
+                "title": "What Drive is for",
+                "optional": false
+              },
+              {
+                "id": "left",
+                "title": "The places on the left",
+                "optional": false
+              },
+              {
+                "id": "new",
+                "title": "The New button",
+                "optional": false
+              },
+              {
+                "id": "storage",
+                "title": "How much space you have",
+                "optional": false
+              },
+              {
+                "id": "details",
+                "title": "Find out about a file",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Upload a poster",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Low on space",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Organize, find and delete files",
+            "sections": [
+              {
+                "id": "folders",
+                "title": "Use folders",
+                "optional": false
+              },
+              {
+                "id": "move",
+                "title": "Rename and move files",
+                "optional": false
+              },
+              {
+                "id": "search",
+                "title": "Search for a file",
+                "optional": false
+              },
+              {
+                "id": "trash",
+                "title": "Delete files and the trash",
+                "optional": false
+              },
+              {
+                "id": "owner",
+                "title": "Who owns a file",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Tidy a messy Drive",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A file deleted by mistake",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Google Docs basics",
+            "sections": [
+              {
+                "id": "create",
+                "title": "Make a new document",
+                "optional": false
+              },
+              {
+                "id": "name",
+                "title": "Give it a good name",
+                "optional": false
+              },
+              {
+                "id": "type",
+                "title": "Type and save",
+                "optional": false
+              },
+              {
+                "id": "styles",
+                "title": "Titles and headings",
+                "optional": false
+              },
+              {
+                "id": "plain",
+                "title": "Write so people can read it",
+                "optional": false
+              },
+              {
+                "id": "find",
+                "title": "Find your document again",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A notice for the kitchen",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Headings for the newsletter",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Check and finish a document",
+            "sections": [
+              {
+                "id": "spell",
+                "title": "Check spelling and grammar",
+                "optional": false
+              },
+              {
+                "id": "dictionary",
+                "title": "Your personal dictionary",
+                "optional": false
+              },
+              {
+                "id": "copy",
+                "title": "Make a copy",
+                "optional": false
+              },
+              {
+                "id": "download",
+                "title": "Download a file",
+                "optional": false
+              },
+              {
+                "id": "print",
+                "title": "Print a document",
+                "optional": false
+              },
+              {
+                "id": "offline",
+                "title": "When the internet is down",
+                "optional": false
+              },
+              {
+                "id": "final",
+                "title": "A last check before you share",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Next month's newsletter",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Send a PDF",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Google Sheets basics",
+            "sections": [
+              {
+                "id": "what",
+                "title": "What a spreadsheet is",
+                "optional": false
+              },
+              {
+                "id": "grid",
+                "title": "Rows, columns and cells",
+                "optional": false
+              },
+              {
+                "id": "type",
+                "title": "Type in the cells",
+                "optional": false
+              },
+              {
+                "id": "format",
+                "title": "Format numbers",
+                "optional": false
+              },
+              {
+                "id": "rows",
+                "title": "Add rows and freeze the header",
+                "optional": false
+              },
+              {
+                "id": "excel",
+                "title": "Open an Excel file in Sheets",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A volunteer list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Money that looks like money",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Sums, sorting and filters in Sheets",
+            "sections": [
+              {
+                "id": "formula",
+                "title": "What a formula is",
+                "optional": false
+              },
+              {
+                "id": "functions",
+                "title": "Five useful functions",
+                "optional": false
+              },
+              {
+                "id": "sort",
+                "title": "Sort a list",
+                "optional": false
+              },
+              {
+                "id": "filter",
+                "title": "Use a filter",
+                "optional": false
+              },
+              {
+                "id": "check",
+                "title": "Check your numbers",
+                "optional": false
+              },
+              {
+                "id": "money",
+                "title": "A small money list",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Total volunteer hours",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Only Saturday",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Share files the right way",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Why sharing needs care",
+                "optional": false
+              },
+              {
+                "id": "roles",
+                "title": "Viewer, Commenter and Editor",
+                "optional": false
+              },
+              {
+                "id": "share",
+                "title": "Share with people",
+                "optional": false
+              },
+              {
+                "id": "link",
+                "title": "Restricted or Anyone with the link",
+                "optional": false
+              },
+              {
+                "id": "stop",
+                "title": "Change or stop sharing",
+                "optional": false
+              },
+              {
+                "id": "owner",
+                "title": "The owner of a shared file",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Share the rules",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A volunteer moves away",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Work together on a file",
+            "sections": [
+              {
+                "id": "together",
+                "title": "Many people, one file",
+                "optional": false
+              },
+              {
+                "id": "comments",
+                "title": "Add a comment",
+                "optional": false
+              },
+              {
+                "id": "suggest",
+                "title": "Suggesting mode in Docs",
+                "optional": false
+              },
+              {
+                "id": "versions",
+                "title": "Version history",
+                "optional": false
+              },
+              {
+                "id": "etiquette",
+                "title": "Good habits for group files",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A note for the treasurer",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A paragraph gone missing",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Gmail basics",
+            "sections": [
+              {
+                "id": "inbox",
+                "title": "The Gmail screen",
+                "optional": false
+              },
+              {
+                "id": "compose",
+                "title": "Write and send a message",
+                "optional": false
+              },
+              {
+                "id": "cc",
+                "title": "To, Cc and Bcc",
+                "optional": false
+              },
+              {
+                "id": "undo",
+                "title": "Undo send",
+                "optional": false
+              },
+              {
+                "id": "attach",
+                "title": "Attach a file",
+                "optional": false
+              },
+              {
+                "id": "archive",
+                "title": "Keep your inbox tidy",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A message to the board",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A big video",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Safe email",
+            "sections": [
+              {
+                "id": "what",
+                "title": "What phishing is",
+                "optional": false
+              },
+              {
+                "id": "signs",
+                "title": "Signs of phishing",
+                "optional": false
+              },
+              {
+                "id": "password",
+                "title": "Links and passwords",
+                "optional": false
+              },
+              {
+                "id": "report",
+                "title": "Report it in Gmail",
+                "optional": false
+              },
+              {
+                "id": "files",
+                "title": "Files and shares from strangers",
+                "optional": false
+              },
+              {
+                "id": "canada",
+                "title": "If you were tricked",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A \"boss\" in a hurry",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A real message",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Google Calendar basics",
+            "sections": [
+              {
+                "id": "what",
+                "title": "What Calendar is for",
+                "optional": false
+              },
+              {
+                "id": "create",
+                "title": "Create an event",
+                "optional": false
+              },
+              {
+                "id": "guests",
+                "title": "Invite guests",
+                "optional": false
+              },
+              {
+                "id": "answer",
+                "title": "Answer an invitation",
+                "optional": false
+              },
+              {
+                "id": "notify",
+                "title": "Notifications",
+                "optional": false
+              },
+              {
+                "id": "share",
+                "title": "Share a calendar",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Book the volunteer night",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A shared club calendar",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "A week of group work",
+            "sections": [
+              {
+                "id": "plan",
+                "title": "The plan for the week",
+                "optional": false
+              },
+              {
+                "id": "monday",
+                "title": "Monday: the folder and the notice",
+                "optional": false
+              },
+              {
+                "id": "tuesday",
+                "title": "Tuesday: the sign-up sheet",
+                "optional": false
+              },
+              {
+                "id": "wednesday",
+                "title": "Wednesday: share and email",
+                "optional": false
+              },
+              {
+                "id": "thursday",
+                "title": "Thursday: the calendar",
+                "optional": false
+              },
+              {
+                "id": "friday",
+                "title": "Friday: tidy up",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "next",
+                "title": "Where to go next",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pick the order",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A last check",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",

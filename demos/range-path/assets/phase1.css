@@ -381,3 +381,8 @@
 
 /* Optional per-course certificate line (new courses 2026-12-07, QA m2). Only rendered when set. */
 .p1-cert-course-note { margin: 0.35rem auto 0; max-width: 46rem; font-size: 0.95rem; color: #333; text-align: center; }
+
+/* Google Workspace restack (QA M1): the two-line per-course certificate note pushed the footer onto a second printed page. Slightly tighter print padding only on certificates that carry a course note. */
+@media print {
+  .p1-cert-frame:has(.p1-cert-course-note) { padding-top: 2rem; padding-bottom: 2rem; }
+}
