@@ -551,6 +551,27 @@ def parse_example(title, body, ctx):
 CELL_CHECKS = []   # (where, answer value, tolerance, "file!Sheet!A1") -> checked against the workbook answers at build time
 
 
+MONEY_WORDS = re.compile(
+    r"\b(price|cost|pay|fees?|refund|wages?|salary|income|revenue|profit|dollars?|discount|drawer|change for|amount)\b",
+    re.I,
+)
+NOT_MONEY_WORDS = re.compile(r"\b(number|count|digits?|rows?|hours?|minutes?|days?|percent)\b|%", re.I)
+
+
+def is_money_answer(label, value):
+    """True when a typed answer is a money amount. It drives data-money, so the wrong-answer hint
+    "Type numbers without the $ sign" only shows on money, not on counts, percents, measures or text.
+    Money = a "$" or "CA$" in the key or the label, or a number whose label has a money word
+    (price, cost, pay, fee, change for, amount ...) and no count or unit word (number, hours, %)."""
+    if "$" in value or "ca$" in value.lower() or "$" in label:
+        return True
+    if re.fullmatch(r"-?[\d,]+(\.\d+)?", value.strip()) is None:
+        return False
+    if NOT_MONEY_WORDS.search(label):
+        return False
+    return MONEY_WORDS.search(label) is not None
+
+
 def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words=True):
     tid, _, title = [x.strip() for x in title_line.partition("|")]
     lines, answers, meta = [], [], {}
@@ -594,9 +615,9 @@ def parse_tryit(title_line, body, ctx, lesson_no, prefix="Try it: ", count_words
             fid = f"{tid}-{n}"
             numeric = re.fullmatch(r"-?[\d,]+(\.\d+)?", value.replace("$", "")) is not None
             item = {"id": fid, "label": label, "numeric": numeric}
-            if "outlook" in ctx.slug:
-                # Outlook: data-money gate so only money answers get the "$" hint.
-                item["money"] = "$" in value or "ca$" in value.lower()
+            # data-money gate for every course: only money answers get the "$" hint (not counts,
+            # percents, measures or text tasks). See is_money_answer.
+            item["money"] = is_money_answer(label, value)
             item["tolerance"] = float(tol) if tol else 0
             if writing:
                 item["hash"] = answer_hash(ctx.slug, fid, norm_text_writing(value, keep_commas=keep_commas, require_end=require_end))
