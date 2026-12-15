@@ -89,13 +89,20 @@ const more = {
   "X3 answer-key.json": ({ put }) => put("data/answer-key.json", {}),
   "questions.md (1)": ({ put }) => put("questions (1).md", "x"),
   "exam-bank.json.gz by name": ({ put }) => put("exam-bank.json.gz", "x"),
+  "answers.txt": ({ put }) => put("data/answers.txt", "Q12: B"),
+  "Answer-Sheet.MD": ({ put }) => put("answer-sheet.MD", "Q12: B"),
+  "solutions.csv": ({ put }) => put("data/solutions.csv", "12,B"),
+  "key.json": ({ put }) => put("data/key.json", {}),
+  "Answers (1).txt": ({ put }) => put("Answers (1).txt", "x"),
+  "answers.txt.bak": ({ put }) => put("answers.txt.bak", "x"),
+  "solutions copy.json": ({ put }) => put("solutions copy.json", {}),
 };
 for (const [label, mutate] of Object.entries(more)) {
   assert.ok(findBankLeaks(mini(mutate), NOPRIV).length > 0, label + " must fail the guard");
 }
 // Names that are not private files must not hard-fail on name alone.
-for (const ok of ["questions.html", "exam-key.svg", "exam-banking.html", "questions-for-council.html"]) {
-  assert.deepStrictEqual(findBankLeaks(mini(({ put }) => put(ok, ok.endsWith(".svg") ? '<svg xmlns="http://www.w3.org/2000/svg"></svg>' : "<!doctype html><title>x</title><p>fine</p>")), NOPRIV), [], ok + " must not fail on its name");
+for (const ok of ["questions.html", "exam-key.svg", "exam-banking.html", "questions-for-council.html", "answers.html", "key.svg", "solutions.html", "keynote.txt"]) {
+  assert.deepStrictEqual(findBankLeaks(mini(({ put }) => put(ok, /\.svg$/.test(ok) ? '<svg xmlns="http://www.w3.org/2000/svg"></svg>' : "<!doctype html><title>x</title><p>fine</p>")), NOPRIV), [], ok + " must not fail on its name");
 }
 
 // Private cross-check. A bank question counts as leaked only with its answerHash or with at least two of its own choices.

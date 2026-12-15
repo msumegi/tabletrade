@@ -76,8 +76,15 @@ fs.writeFileSync(
 );
 
 const errors = [];
-// Hard fail: no exam bank or answer hashes may ship in the published folder.
-findBankLeaks(dest, { skipSourceTools: false }).forEach((message) => errors.push(message));
+// Hard fail: no exam bank or answer hashes may ship in the published folder. Delete the folder when the guard refuses,
+// so nobody can upload a half-checked copy by hand.
+const bankLeaks = findBankLeaks(dest, { skipSourceTools: false });
+if (bankLeaks.length) {
+  fs.rmSync(dest, { recursive: true, force: true });
+  console.error(bankLeaks.join("\n"));
+  console.error("Publish refused: the exam-bank guard failed, and " + dest + " was deleted.");
+  process.exit(1);
+}
 walk(dest).forEach((file) => {
   if (!TEXT.has(path.extname(file))) return;
   const text = fs.readFileSync(file, "utf8");

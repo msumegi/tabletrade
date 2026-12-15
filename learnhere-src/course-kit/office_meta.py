@@ -75,11 +75,12 @@ def fix_file(path, check=False):
 
 
 # Reproducible rebuilds. coursekit build calls pin_dates on every practice file it makes. Dates are set to the
-# neutral zip epoch (1980-01-01), so nobody can read a made-up "saved on" date as real. This touches zip entry dates,
+# fixed date 2026-12-01 (inside the build window, so File > Info does not show a date before the course existed;
+# it is a stamp, not a claim about when a person saved the file). This touches zip entry dates,
 # docProps/core.xml created/modified, PDF CreationDate/ModDate, and the same inside nested files (pptx chart
 # workbooks, the files inside a practice .zip). It is not used by normalise_dir, so live files are never touched.
-PIN_ZIP_DATE = (1980, 1, 1, 0, 0, 0)
-PIN_STAMP = "1980-01-01T00:00:00Z"
+PIN_ZIP_DATE = (2026, 12, 1, 0, 0, 0)
+PIN_STAMP = "2026-12-01T00:00:00Z"
 PIN_EXTS = (".xlsx", ".xltx", ".xlsm", ".docx", ".pptx", ".zip")
 
 
@@ -87,7 +88,7 @@ def _pin_pdf(data):
     """Same-length replacement so the PDF's xref offsets stay valid."""
     def fix(m):
         inner = m.group(2)
-        return m.group(1) + (b"D:19800101000000" + inner[16:]) + m.group(3)
+        return m.group(1) + (b"D:20261201000000" + inner[16:]) + m.group(3)
     data = re.sub(rb"(/(?:CreationDate|ModDate)\s*\()(D:[^)]*)(\))", lambda m: fix(m) if len(m.group(2)) >= 16 else m.group(0), data)
     # fpdf2 derives the trailer /ID from the content and the date, so fix it to a hash of the pinned file (same length).
     import hashlib
@@ -104,7 +105,9 @@ def _pin_zip_bytes(data):
     zin = zipfile.ZipFile(io.BytesIO(data))
     out = io.BytesIO()
     with zipfile.ZipFile(out, "w") as zout:
-        for i in zin.infolist():
+        # Sorted by name, [Content_Types].xml first: some writers emit parts in set order (PYTHONHASHSEED), so the
+        # same document would otherwise change bytes between builds.
+        for i in sorted(zin.infolist(), key=lambda m: (m.filename != "[Content_Types].xml", m.filename)):
             d = zin.read(i.filename)
             low = i.filename.lower()
             if i.filename == "docProps/core.xml":

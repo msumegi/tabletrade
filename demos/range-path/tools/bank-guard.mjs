@@ -7,7 +7,7 @@
  *
  * What it looks at (every file, not just data/courses):
  *  1. Private-looking file names: the exact private stems (questions, published-exam,
- *     expected-answers, exam-bank, exam-key, answer-key) in any case, with copy / backup / .gz suffixes.
+ *     expected-answers, exam-bank, exam-key, answer-key, answers, answer-sheet, solutions, key) in any case, with copy / backup / .gz suffixes.
  *     questions.html or exam-key.svg are not private names; their contents are still scanned.
  *  2. Any JSON (a .json file or a JSON script tag) with an object that has a hash-like field
  *     (24 or 64 hex) plus bank markers: a lesson, topic or review key, or an id like x1.
@@ -30,7 +30,7 @@ import { fileURLToPath } from "url";
 
 // Private file names, matched on the whole name (any case). Anything else is only scanned by content.
 const PRIVATE_NAME = new RegExp(
-  "^(?:questions|published-exam|expected-answers|exam[-_]bank|exam[-_]key|answer[-_]?keys?)" +
+  "^(?:questions|published-exam|expected-answers|exam[-_]bank|exam[-_]key|answer[-_ ]?keys?|answers?|answer[-_ ]?sheets?|solutions?|keys?)" +
     "(?:\\s*\\(\\d+\\)|[ _-]copy(?:\\s*\\(\\d+\\))?|[._-](?:bak|old|orig|tmp|backup))*" +
     "\\.(?:md|json|jsonl|txt|csv|tsv|yml|yaml|gz)" +
     "(?:\\.(?:bak|old|orig|tmp|gz|\\d+)|\\s*\\(\\d+\\))*~?$",
