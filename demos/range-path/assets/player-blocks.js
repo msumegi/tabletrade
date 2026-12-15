@@ -91,6 +91,11 @@
   // Word/Excel typeds keep their current match. Fallbacks merged from the Wave 2 courses:
   // trailing-period/dash and quote variants (Bookkeeping, Outlook, Safety, Grants, Job Search) and
   // Workplace Writing's quote-folded / legacy keys.
+  // A number followed by one of these units (or "%"), optionally ending in a full stop. Listed units only.
+  var UNIT_TAIL = new RegExp("^(.*?\\d)\\s*(?:%|percent|per cent|\\u00b0\\s*[cf]?|degrees?(?:\\s*(?:celsius|fahrenheit|[cf]))?|celsius|fahrenheit|" +
+    "km\\/h|kph|mph|m\\/s|kilomet(?:re|er)s?|km|met(?:re|er)s?|m|centimet(?:re|er)s?|cm|millimet(?:re|er)s?|mm|m\\u00b2|m2|m\\u00b3|cm\\u00b2|km\\u00b2|" +
+    "sq\\.?\\s*(?:m|ft|km)|miles?|feet|foot|ft|inch(?:es)?|yards?|yd|kilograms?|kg|grams?|g|pounds?|lbs?|ounces?|oz|" +
+    "millilit(?:re|er)s?|ml|lit(?:re|er)s?|l|hours?|hrs?|h|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|kb|mb|gb|tb)[.!?]?$", "i");
   function textCandidates(value, opts) {
     opts = opts || {};
     // Source answer keys write a numeric answer with its tolerance ("13.333 ± 0.01"). When the
@@ -161,21 +166,30 @@
     // appended last, so every earlier match is unchanged; the sign itself is never dropped.
     var money = raw.trim().match(/^(?:[-\u2212]\s*CA\s*\$|\(\s*(?:CA\s*)?\$?)\s*(\d[\d,]*(?:\.\d+)?)\s*(\)?)$/i);
     if (money && (/^\(/.test(money[0]) === (money[2] === ")"))) add(toFixedNumber("-" + money[1].replace(/,/g, "")));
-    // A percent sign after a number ("62.86%", "62.86 %", "-5%") is read as the plain number. Match-only
-    // and appended last: the "%" is only dropped when it is the final character (an end mark may follow
-    // it), and the sign, bracket and CA$ handling above is untouched.
+    // Number forms beyond the classic key, all match-only and appended last (nothing accepted before changes;
+    // the key's own tolerance still applies to the value):
+    //  - a percent sign ("62.86%", "62.86 %", "-5%") and a unit from the list below ("12 km", "5 hours",
+    //    "20 °C") after the number are dropped. Only listed units: "5 apples" is still wrong.
+    //  - a decimal comma ("2,75") when it cannot be a thousands separator: one comma with 1-2 digits after
+    //    it and no other commas or dots. "1,000" stays one thousand.
+    //  - simple fractions and mixed numbers ("1/4", "2 1/4", "-1/2") read as their decimal value, and
+    //    ordinal suffixes on whole numbers ("3rd", "1st", "2nd", "4th").
     var pct = raw.trim().match(/^(.*?\d[\d.,]*)\s*%\s*[.!?]?$/);
     if (pct) { add(normText(pct[1])); add(normTextLoose(pct[1])); }
-    // Simple fractions and mixed numbers ("1/4", "2 1/4", "-1/2") are read as their decimal value, and
-    // ordinal suffixes on whole numbers ("3rd", "1st", "2nd", "4th") as the whole number. Match-only and
-    // appended last, so nothing accepted before changes; the key's own tolerance still applies to the value.
-    var frac = raw.trim().match(/^(-?)\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)$/);
-    if (frac && Number(frac[4]) > 0) {
-      var fv = Number(frac[2] || 0) + Number(frac[3]) / Number(frac[4]);
-      add(toFixedNumber(String((frac[1] ? -1 : 1) * fv)));
-    }
-    var ord = raw.trim().match(/^(\d+)\s*(?:st|nd|rd|th)$/i);
-    if (ord) add(toFixedNumber(ord[1]));
+    var bases = [raw.trim()];
+    var tail = bases[0].match(UNIT_TAIL);
+    if (tail) { bases.push(tail[1]); add(normText(tail[1])); add(normTextLoose(tail[1])); }
+    bases.forEach(function (b) {
+      var dc = b.match(/^([-\u2212]?)\s*(?:CA)?\s*\$?\s*(\d+),(\d{1,2})$/i);
+      if (dc) add(toFixedNumber((dc[1] ? "-" : "") + dc[2] + "." + dc[3]));
+      var frac = b.match(/^(-?)\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)$/);
+      if (frac && Number(frac[4]) > 0) {
+        var fv = Number(frac[2] || 0) + Number(frac[3]) / Number(frac[4]);
+        add(toFixedNumber(String((frac[1] ? -1 : 1) * fv)));
+      }
+      var ord = b.match(/^(\d+)\s*(?:st|nd|rd|th)$/i);
+      if (ord) add(toFixedNumber(ord[1]));
+    });
     return cands;
   }
   // Wave 3 fallbacks (Everyday Math, Project Management, SIN/CRA, GST/HST, Computers, Work English).
