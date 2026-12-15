@@ -24,7 +24,13 @@ import {
   validateSchedule,
 } from "./engine.js";
 import { createSeed } from "./seed.js";
-import { nowMs, setClockOffset } from "./clock.js";
+import { clockOffset, nowMs, setClockOffset } from "./clock.js";
+import { buildScenario, addBuyers, addStarterStore } from "./scenarios.js";
+import { advance, approvePending, ensureLab } from "./labsim.js";
+import { ensureRule, stopAll } from "./autopilot.js";
+import { dashboardFor } from "./dashboard.js";
+import { dashboardView, labView, offsetText } from "./labview.js";
+import { HOUR } from "./world.js";
 import { migrateState, skuFor } from "./state.js";
 import { defaultBuyers, forecast as runForecast } from "./sim.js";
 import { productRowsFromCsv, productsToCsv, templateCsv } from "./csv.js";
@@ -69,6 +75,8 @@ const LOT_MEDIA = {
 let loadNote = "";
 let state = loadState();
 const ui = {
+  shown: 24,
+  run: null,
   q: "",
   manufacturer: "",
   brand: "",
@@ -160,6 +168,9 @@ const TOUR = [
   { title: "The forecast", body: "While you set prices, sample buyers bid on your steps hundreds of times. You see a typical result, a range, how long to run it, and what happens if you move the start or floor by 10%. It is a sample model, not a prediction.", target: "forecast", hash: "#/sell", user: "u-morgan", sellStep: 1 },
   { title: "Last call settings", body: "Choose whether to offer leftover units at last call, how long it stays open, and an optional limit on how many units to offer. Units nobody claims come back to you.", target: "lc-settings", hash: "#/sell", user: "u-morgan", sellStep: 2 },
   { title: "Forecast and profit", body: "Open any lot you have listed to see its forecast and compare setups side by side. Only the seller sees this. The figures are a sample, not a promise.", target: "calc", hash: "#/calculator/lot-example", user: "u-morgan" },
+  { title: "The seller dashboard", body: "How your finished lots did: units sold, sell-through, revenue, profit after fees, and revenue by day. Only you see it.", target: "kpis", hash: "#/dashboard", user: "u-morgan" },
+  { title: "Autopilot", body: "A store that sells by itself. When a lot ends, it lists more from your stock using your rules, and never goes under your floor or your cost plus your margin. It asks you first by default. It runs on a simulated clock here.", target: "autopilot", hash: "#/dashboard", user: "u-morgan" },
+  { title: "The Test Lab", body: "Load a ready-made scenario, play as anyone, and fast-forward the clock to watch whole weeks happen. The sample shops and buyers are all made up. It is in the More menu too.", target: "lab-scen", hash: "#/lab", user: "u-morgan" },
   { title: "The wish list", body: "Buyers write what they want and how many. Sellers see the same counts. When a matching lot appears, a buyer who asked for an alert gets one.", target: "wishlist", hash: "#/wishlist", user: "u-morgan" },
 ];
 
@@ -168,12 +179,31 @@ function money(n) {
 }
 function pct(rate) { return `${(rate * 100).toFixed(1)}%`; }
 function me() {
-  return state.users.find((user) => user.id === state.activeUserId && user.switchable) || state.users.find((user) => user.switchable);
+  return state.users.find((user) => user.id === state.activeUserId) || state.users.find((user) => user.switchable);
 }
 function userById(id) { return state.users.find((user) => user.id === id); }
 function findListing(id) { return state.listings.find((listing) => listing.id === id); }
-function bidsFor(listing) { return state.bids.filter((bid) => bid.listingId === listing.id); }
-function bookOf(listing) { return clearBook({ quantity: listing.quantity, schedule: listing.schedule, bids: bidsFor(listing) }); }
+let bidIndex = { src: null, n: -1, map: new Map() };
+function bidsFor(listing) {
+  if (bidIndex.src !== state.bids || bidIndex.n !== state.bids.length) {
+    const map = new Map();
+    for (const bid of state.bids) { const rows = map.get(bid.listingId); if (rows) rows.push(bid); else map.set(bid.listingId, [bid]); }
+    bidIndex = { src: state.bids, n: state.bids.length, map };
+  }
+  return (bidIndex.map.get(listing.id) || []).slice();
+}
+// While one screen is being built nothing changes, so a lot's book and phase are worked out once.
+let viewMemo = null;
+function withMemo(build) {
+  viewMemo = { book: new Map(), phase: new Map() };
+  try { return build(); } finally { viewMemo = null; }
+}
+function bookOf(listing) {
+  if (viewMemo && viewMemo.book.has(listing.id)) return viewMemo.book.get(listing.id);
+  const book = clearBook({ quantity: listing.quantity, schedule: listing.schedule, bids: bidsFor(listing) });
+  if (viewMemo) viewMemo.book.set(listing.id, book);
+  return book;
+}
 function lastCallOf(listing, now = nowMs(), book = bookOf(listing)) {
   return closeOut({
     listing,
@@ -184,11 +214,16 @@ function lastCallOf(listing, now = nowMs(), book = bookOf(listing)) {
     autoClaim: ({ bid, unfilled, price }) => (userById(bid.userId)?.simulated ? simulatedClaim({ bid, unfilled, price }) : undefined),
   });
 }
-function phaseOf(listing, now = nowMs()) {
+function phaseOf(listing, now) {
+  const memoKey = now === undefined && viewMemo ? listing.id : null;
+  if (memoKey && viewMemo.phase.has(memoKey)) return viewMemo.phase.get(memoKey);
+  const at = now === undefined ? nowMs() : now;
   const book = bookOf(listing);
-  return listingPhase(listing, book, now, lastCallOf(listing, now, book));
+  const phase = listingPhase(listing, book, at, lastCallOf(listing, at, book));
+  if (memoKey) viewMemo.phase.set(memoKey, phase);
+  return phase;
 }
-function signature() { return state.listings.map((listing) => `${listing.id}:${phaseOf(listing)}:${listing.end}`).join("|"); }
+function signature() { return withMemo(() => state.listings.map((listing) => `${listing.id}:${phaseOf(listing)}:${listing.end}`).join("|")); }
 function isOwnListing(listing) { return me().id === listing.sellerId; }
 function canSeePending(listing) { return listing.showPending || isOwnListing(listing); }
 function typeLabel(user) { return user.role === "seller" ? SELLER_LABEL[user.sellerType] : BUYER_LABEL[user.buyerType]; }
@@ -424,6 +459,8 @@ function stopPlay() {
 
 function resetDemo() {
   stopPlay();
+  stopRun();
+  ui.shown = 24;
   setClockOffset(0);
   state = createSeed();
   photos.clearPhotos();
@@ -564,7 +601,7 @@ function routeOf() {
   if (head === "label" && parts[1] && parts[2]) return { name: "label", listingId: parts[1], userId: parts[2] };
   if (head === "calculator") return { name: "calculator", id: parts[1] || "" };
   if (head === "products") return { name: "products", id: parts[1] || "" };
-  if (["wishlist", "sell", "orders", "how"].includes(head)) return { name: head };
+  if (["wishlist", "sell", "orders", "how", "lab", "dashboard"].includes(head)) return { name: head };
   return { name: "catalogue" };
 }
 
@@ -654,6 +691,8 @@ function aboutCopy() {
     wishlist: ["About the wish list", "A match uses the brand and model when you fill them in. Example: MedPro and GL-200 matches the glove lot. Leave the alert on if you want a notice under the bell. Sellers see the same demand counts. Share buttons point friends at a matching lot."],
     orders: ["About orders", "Nothing here is a real shipment. The copy-paper lot is already closed, so the seller can open a sample mailing label and both sides can leave a rating. A live bid stays in the list until the lot ends."],
     label: ["About this label", "This is a sample mailing label. It does not book a shipment. Check the ship-to address, the quantity, and the total with shipping and insurance."],
+    lab: ["About the Test Lab", "A sandbox. Pick a scenario, play as anyone, and move the simulated clock. Everything is sample data in this browser. Load the classic demo to put it all back."],
+    dashboard: ["About the dashboard", "How your finished lots did, plus autopilot. Autopilot never prices below your floor or your cost plus margin, and by default waits for your okay on each batch. The clock is simulated here."],
     calculator: ["About the calculator", "Only the seller sees this. Compare up to three setups. Your unit cost stays in this browser. There is no fee to list. The fee in the result is a sample percent of the goods, higher on small prices. Shipping is charged to the buyer and is not in this profit."],
   };
   return pages[route.name] || pages.catalogue;
@@ -669,6 +708,7 @@ function shell(title, body) {
     ["how", "#/how", "How it works"],
     ["catalogue", "#/", "Catalogue"],
     ["wishlist", "#/wishlist", "Wish list"],
+    seller ? ["dashboard", "#/dashboard", "Dashboard"] : null,
     seller ? ["products", "#/products", "Products"] : null,
     seller ? ["sell", "#/sell", "Sell"] : null,
     ["orders", "#/orders", "Orders"],
@@ -698,6 +738,7 @@ function shell(title, body) {
               <button type="button" class="menu-item" data-action="tour-start">Take the tour</button>
               <button type="button" class="menu-item" data-action="presenter" role="menuitemcheckbox" aria-checked="${ui.presenter ? "true" : "false"}">Presenter tools</button>
               <p class="menu-note">Turns sample bids on for every live lot. The shop-towel lesson stays available either way.</p>
+              <button type="button" class="menu-item" data-action="lab-open">Test Lab (sandbox)</button>
               <button type="button" class="menu-item" data-action="about">About this screen</button>
               <button type="button" class="menu-item" data-action="reset-arm">Reset demo</button>
             </div>
@@ -717,7 +758,7 @@ function shell(title, body) {
           </div>
         </div>
       </div>
-      <p class="prototype">Sample data · fictional companies · no real payments</p>
+      <p class="prototype">Sample data · fictional companies · no real payments${clockOffset() > 0 ? `<span class="clock-note"><a href="#/lab">Demo clock: ${esc(offsetText())}</a></span>` : ""}</p>
       <nav class="nav" aria-label="Demo">${nav.map(([name, href, label]) => `<a href="${href}"${navOn(name) ? ' aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
     </header>
     <main id="main">${body}</main>
@@ -812,6 +853,10 @@ function howView() {
       <section class="panel"><h2>Adding many products with a CSV</h2><p>Save your spreadsheet as a CSV file. The first row is the column names: sku, title, brand, manufacturer, model, packaging, qty_on_hand, unit_cost, reference_price, image_file_or_url and category. Only sku and title are needed. Choose the file on the Import page and check the preview. Rows with a problem say what to fix and are skipped, and the good rows still import. There is a template to download and a sample file to try. The file is read on your device and never uploaded.</p></section>
       <section class="panel"><h2>Photos</h2><p>Add up to five photos to a product or a lot. They are shrunk and kept only in this browser, never uploaded. Buyers swipe through them on the lot page and tap one to see it larger. Clearing your browser data, or using Reset demo, removes them.</p></section>
       <section class="panel"><h2>The forecast</h2><p>While you set prices, the forecast tries your plan against a crowd of sample buyers, each with their own top price, hundreds of times. It shows a typical result and a range: units sold, final price, profit, and the chance of selling out. It also shows how long to run the lot and what happens if you move the start price or the floor by 10%. It is a model with sample buyers, <strong>not a prediction</strong>. Real demand will differ. The Forecast page does the same for a lot you have already listed.</p></section>
+      <section class="panel"><h2>The demo world</h2><p>The demo comes with about 30 sample shops and 80 sample buyers, all made up. Their lots sit next to the classic ones. Each buyer is one of four kinds: a bargain hunter, a stock-up buyer, an impulse buyer, or a group bidder. They behave differently, so lots fill in different ways. Prices are estimates for the demo, not real market prices.</p></section>
+      <section class="panel"><h2>The Test Lab</h2><p>Open <a href="#/lab">Test Lab</a> from the More menu. Load a ready-made scenario in one tap, play as any seller or buyer, add more buyers, make your own test store, and move the clock forward an hour, a day, or a whole week. The clock is simulated. In a real store a server would run it around the clock. Reset demo, or load the classic demo, puts everything back.</p></section>
+      <section class="panel"><h2>Autopilot</h2><p>Autopilot is a store that sells by itself. When a lot ends it lists more of the same product from your stock, using simple rules you set: how long a lot runs, how many units, how high to start, and how low to go. It never prices below your floor or your cost plus your minimum margin, never lists more than you have, and never opens more lots than you allow. It lowers its start price after two weak lots and raises it after a quick sell-out. By default it asks you to approve each batch. You can stop it at any time. You see what it did in the <a href="#/dashboard">Dashboard</a>.</p></section>
+      <section class="panel"><h2>The seller dashboard</h2><p>Units sold, how much of each lot sold, revenue, profit after fees, the average price compared with your start and floor, units recovered at last call, how long it takes to sell out, and a chart of revenue by day. Only the seller sees it.</p></section>
       <section class="panel"><h2>What a seller sets</h2><p>How many units, how they are packed, the high price, the lowest price they will take, and the steps in between. Also when it starts, how long it runs, who may buy, where it ships, the shipping choices, the warranty, and an optional thank-you for the first bidder if the lot sells out at the lowest price. Last call is on or off, with how long it stays open and an optional limit on units. The seller’s own cost is private. There is no fee to list.</p></section>
       <section class="panel"><h2>What a buyer does</h2><p>Look through the catalogue. Check the lowest price before you bid. Enter a quantity and the most you will pay. Shipping and insurance are shown first, then added to the final price. You can also list what you want. Sellers see how many people asked, and you can be told when a match is listed.</p></section>
       <section class="panel"><h2>Why both sides use it</h2><p>Buyers pool their orders and are not afraid of overpaying: the price only goes down, and never above the max they set. Sellers move a group of units at once, choose who they sell to, and can check the profit before they publish.</p><p><button type="button" class="btn" data-action="tour-start">Take the tour</button></p></section>
@@ -835,7 +880,7 @@ function filtered() {
     if (ui.sellerType && seller?.sellerType !== ui.sellerType) return false;
     if (ui.status && phase !== ui.status) return false;
     if (!q) return true;
-    return [listing.title, listing.brand, listing.manufacturer, listing.model, listing.description, seller?.company].join(" ").toLowerCase().includes(q);
+    return [listing.title, listing.brand, listing.manufacturer, listing.model, listing.sku, listing.description, seller?.company].join(" ").toLowerCase().includes(q);
   }).sort((a, b) => {
     const diff = rank(a) - rank(b);
     if (diff) return diff;
@@ -860,7 +905,9 @@ function catalogueResults() {
   if (!rows.length) {
     return `<div class="empty" data-tour="catalogue"><p>No lots match. Clear the search and filters, or <a href="#/listing/lot-example">open the shop-towel lot</a> and press Play the price clock.</p><button type="button" class="btn" data-action="filters-clear">Clear filters</button></div>`;
   }
-  return `<div class="grid">${rows.map((listing, index) => card(listing, index === 0)).join("")}</div>`;
+  const shown = rows.slice(0, ui.shown);
+  const more = rows.length - shown.length;
+  return `<div class="grid">${shown.map((listing, index) => card(listing, index === 0)).join("")}</div>${more > 0 ? `<p class="more-row"><button type="button" class="btn" data-action="more-lots">Show ${Math.min(24, more)} more (${more} left)</button></p>` : ""}`;
 }
 function catalogue() {
   const filtersOn = Boolean(ui.manufacturer || ui.brand || ui.model || ui.sellerType);
@@ -905,7 +952,7 @@ function card(listing, first) {
       <div class="card-top"><p class="kicker">${esc(AUDIENCE_SHORT[listing.audienceId] || "")}</p><span class="pill ${phase}">${phase === "closeout" ? "last call" : phase}</span></div>
       <h2>${esc(listing.title)}</h2>
       ${phase === "closeout" ? `<p class="seller-line"><strong>Last call:</strong> anyone who bid can claim what is left at ${money(book.clockPrice)}</p>` : ""}
-      <p class="model">${esc(listing.brand)} · ${esc(listing.model)}</p>
+      <p class="model">${esc(listing.brand)} · ${esc(listing.model)}${listing.sku ? ` · SKU ${esc(listing.sku)}` : ""}</p>
       <p class="price">${money(shown)}</p>
       <p class="seller-line">${esc(seller.company)} · ${esc(SELLER_LABEL[seller.sellerType])}${rating ? ` · <span class="stars" aria-label="${rating.toFixed(1)} stars">${stars(rating)}</span>` : ""}</p>
       <dl class="meta">${facts}</dl>
@@ -1739,7 +1786,7 @@ function ordersView() {
       const row = settlement({ closed: false, book, bids: [bid], lastCall: lastCallOf(listing, nowMs(), book) })[0];
       return `<li><a href="#/listing/${esc(listing.id)}">${esc(listing.title)}</a> · ${countUnits(bid.quantity)} · ${esc(STATUS_TEXT[row.status] || row.status)} · max ${money(bid.maxPrice)}</li>`;
     }).join("")}</ul>` : ""}
-    <div class="orders" style="margin-top:12px">${(user.role === "seller" ? sellerOrders : buyerOrders).map(({ listing, order }) => `<div><p class="kicker">${esc(listing.title)}</p>${orderCard(listing, order)}</div>`).join("") || `<p class="empty">No filled orders yet. ${user.role === "seller" ? "The copy-paper lot is already closed if you want a label and a rating." : "Bid on a live lot, or switch to Jordan Blake to see the finished copy-paper order."}</p>`}</div>`;
+    <div class="orders" style="margin-top:12px">${(user.role === "seller" ? sellerOrders : buyerOrders).map(({ listing, order }) => `<div><p class="kicker">${esc(listing.title)}${listing.sku ? ` · SKU ${esc(listing.sku)}` : ""}</p>${orderCard(listing, order)}</div>`).join("") || `<p class="empty">No filled orders yet. ${user.role === "seller" ? "The copy-paper lot is already closed if you want a label and a rating." : "Bid on a live lot, or switch to Jordan Blake to see the finished copy-paper order."}</p>`}</div>`;
 }
 
 function labelView() {
@@ -1905,6 +1952,7 @@ function syncMenus() {
 }
 
 function onClick(event) {
+  viewMemo = null;
   const menuBtn = event.target.closest("[data-menu]");
   if (menuBtn && !event.target.closest("[data-panel]")) {
     const name = menuBtn.dataset.menu;
@@ -1966,6 +2014,7 @@ function onClick(event) {
   if (action === "reset-arm") { ui.menu = "reset"; menuStamp = performance.now(); syncMenus(); return; }
   if (action === "menu-close") { ui.menu = null; syncMenus(); return; }
   if (action === "reset-confirm") { resetDemo(); return; }
+  if (action.startsWith("lab-") || action.startsWith("ap-") || action === "more-lots") { if (labAction(action, el)) return; }
   if (action === "presenter") {
     ui.presenter = !ui.presenter;
     try { localStorage.setItem(PRESENTER_KEY, ui.presenter ? "1" : "0"); } catch (err) { /* ignore */ }
@@ -2200,6 +2249,7 @@ function patchCalc() {
 }
 
 function onField(event) {
+  viewMemo = null;
   const el = event.target;
   if (!(el instanceof HTMLElement)) return;
   if (el.dataset.photoInput) {
@@ -2228,8 +2278,11 @@ function onField(event) {
     patchForecast();
     return;
   }
+  if (el.dataset.ap) { setRule(el); return; }
+  if (el.dataset.lab === "demand") { ensureLab(state).demand = Number(el.value); persist(); return; }
   if (el.dataset.filter) {
     ui[el.dataset.filter] = el.value;
+    ui.shown = 24;
     patchCatalogue();
     return;
   }
@@ -2758,6 +2811,7 @@ function render(options = {}) {
   const focusId = options.restore || (focus && focus.id ? focus.id : "");
   const selection = focus && typeof focus.selectionStart === "number" ? [focus.selectionStart, focus.selectionEnd] : null;
   const y = options.top ? 0 : (options.keepScroll ? window.scrollY : 0);
+  viewMemo = { book: new Map(), phase: new Map() };
   let body = "";
   let title = "Catalogue";
   if (route.name === "listing") {
@@ -2771,8 +2825,11 @@ function render(options = {}) {
   else if (route.name === "calculator") { title = "Profit calculator"; body = calculatorView(); }
   else if (route.name === "how") { title = "How it works"; body = howView(); }
   else if (route.name === "products") { title = "Products"; body = productsView(); }
+  else if (route.name === "lab") { title = "Test Lab"; body = labView(labHelpers(), state, runText()); }
+  else if (route.name === "dashboard") { title = "Dashboard"; body = dashboardView(labHelpers(), state, me(), dashboardFor(state, me().id, nowMs()), runText()); }
   else body = catalogue();
   document.getElementById("app").innerHTML = shell(title, body);
+  viewMemo = null;
   const header = document.querySelector(".topbar");
   if (header) document.documentElement.style.setProperty("--header", `${header.offsetHeight}px`);
   const navEl = document.querySelector(".nav");
@@ -2792,6 +2849,129 @@ function render(options = {}) {
   lastSig = signature();
   updateClocks();
   if (ui.tour) placeTour(Boolean(options.tour));
+}
+
+// ---- Test Lab and autopilot taps ----
+const DAY_MS = 24 * HOUR;
+function shortDay(ms) { const d = new Date(ms); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`; }
+function productTitle(id) { const p = state.products.find((row) => row.id === id); return p ? p.title : "a product"; }
+function labHelpers() { return { esc, money, pageHead, fieldBlock, stamp, countUnits, shortDay, productTitle }; }
+function runText() {
+  if (!ui.run) return "";
+  const done = ui.run.total - ui.run.left;
+  return `fast-forwarding, day ${Math.min(7, Math.floor(done / DAY_MS) + 1)} of ${Math.round(ui.run.total / DAY_MS)}. Tap Stop any time.`;
+}
+function stopRun() {
+  if (ui.run) window.clearTimeout(ui.run.timer);
+  ui.run = null;
+}
+function safePersist() {
+  try { persist(); return true; } catch (err) { return false; }
+}
+function startRun(ms) {
+  stopRun();
+  ui.run = { total: ms, left: ms, timer: 0 };
+  stepRun();
+}
+function stepRun() {
+  if (!ui.run) return;
+  const chunk = Math.min(ui.run.left, 6 * HOUR);
+  advance(state, chunk);
+  ui.run.left -= chunk;
+  const saved = safePersist();
+  if (!saved) { stopRun(); render({ keepScroll: true }); toast("Stopped: this browser has no more room to save. Load a scenario to start fresh."); return; }
+  if (ui.run.left <= 0) { stopRun(); render({ keepScroll: true }); toast("The week is done. Look at the dashboard to see how it went."); return; }
+  render({ keepScroll: true });
+  ui.run.timer = window.setTimeout(stepRun, 650);
+}
+function freshUi() {
+  ui.pform = null; ui.csv = null; ui.lightbox = null; ui.photoMsg = "";
+  ui.fc = { reference: "", buyers: "", target: 90 };
+  ui.sell = null; ui.calc = null; ui.bid = {}; ui.menu = null; ui.about = false; ui.shown = 24;
+  ui.q = ""; ui.manufacturer = ""; ui.brand = ""; ui.model = ""; ui.sellerType = ""; ui.status = "";
+}
+function goTo(hash) { if (location.hash !== hash) location.hash = hash; else render({ top: true }); }
+function setRule(el) {
+  const rule = ensureRule(state, me().id);
+  const key = el.dataset.ap;
+  if (el.type === "checkbox") {
+    rule[key] = el.checked;
+    if (key === "enabled") toast(el.checked ? "Autopilot is on. It works when the clock moves." : "Autopilot is off.");
+  } else if (key === "mode") {
+    rule.mode = el.value === "auto" ? "auto" : "approve";
+  } else {
+    const range = { lotHours: [1, 168], lotSize: [1, 100000], maxLive: [1, 10], startPct: [0, 100], floorPct: [0, 60], minMargin: [0, 200] }[key];
+    const n = Math.round(Number(el.value));
+    if (!range || el.value === "" || !Number.isFinite(n)) return;
+    rule[key] = Math.max(range[0], Math.min(range[1], n));
+    if (el.type === "number" && rule[key] !== n && document.activeElement !== el) el.value = rule[key];
+  }
+  safePersist();
+}
+function labAction(action, el) {
+  if (action === "more-lots") { ui.shown += 24; patchCatalogue(); return true; }
+  if (action === "lab-open") { ui.menu = null; goTo("#/lab"); return true; }
+  if (action === "lab-scenario") {
+    stopRun();
+    stopPlay();
+    setClockOffset(0);
+    const built = buildScenario(el.dataset.id, nowMs());
+    state = built.state;
+    state.activeUserId = built.userId;
+    photos.clearPhotos();
+    photoTried.clear();
+    freshUi();
+    safePersist();
+    goTo(built.hash);
+    toast(built.run ? "Loaded. A week is running." : "Loaded.");
+    if (built.run) window.setTimeout(() => startRun(7 * DAY_MS), 300);
+    return true;
+  }
+  if (action === "lab-play-as") {
+    const select = document.getElementById("lab-user");
+    if (select && state.users.some((user) => user.id === select.value)) {
+      state.activeUserId = select.value;
+      ui.sell = null; ui.calc = null; ui.menu = null;
+      safePersist();
+      render({ keepScroll: true });
+      toast(`You are now ${me().name}.`);
+    }
+    return true;
+  }
+  if (action === "lab-adv") { advance(state, Number(el.dataset.ms) || HOUR); safePersist(); render({ keepScroll: true }); return true; }
+  if (action === "lab-run") { startRun(7 * DAY_MS); return true; }
+  if (action === "lab-stop") { stopRun(); render({ keepScroll: true }); return true; }
+  if (action === "lab-realtime") {
+    stopRun();
+    setClockOffset(0);
+    ensureLab(state).clockOffset = 0;
+    safePersist();
+    render({ keepScroll: true });
+    toast("Back to real time. Lots opened in fast-forward now look not-yet-open. To start over, load a scenario.");
+    return true;
+  }
+  if (action === "lab-buyers") {
+    const n = Math.max(1, Math.min(50, Number(el.dataset.n) || 5));
+    const mix = document.getElementById("lab-mix");
+    addBuyers(state, n, mix ? mix.value : "mixed");
+    safePersist();
+    render({ keepScroll: true });
+    toast(`Added ${n} sample buyers.`);
+    return true;
+  }
+  if (action === "lab-store") {
+    const store = addStarterStore(state, nowMs());
+    state.activeUserId = store.id;
+    ui.sell = null; ui.calc = null;
+    safePersist();
+    goTo("#/dashboard");
+    toast("Your test store is ready. Turn autopilot on, then run a week.");
+    return true;
+  }
+  if (action === "ap-approve") { const n = approvePending(state, me().id, nowMs()); safePersist(); render({ keepScroll: true }); toast(`${n} ${n === 1 ? "lot" : "lots"} opened.`); return true; }
+  if (action === "ap-skip") { const rule = state.autopilot.rules[me().id]; if (rule) rule.pending = []; safePersist(); render({ keepScroll: true }); toast("Skipped. Autopilot will ask again later."); return true; }
+  if (action === "ap-stop-all") { const n = stopAll(state); safePersist(); stopRun(); render({ keepScroll: true }); toast(n ? `Stopped ${n} ${n === 1 ? "autopilot" : "autopilots"}.` : "No autopilot was running."); return true; }
+  return false;
 }
 
 const root = document.getElementById("app");

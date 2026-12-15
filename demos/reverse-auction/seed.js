@@ -1,6 +1,7 @@
 import { buildLinearSchedule, LAST_CALL_DEFAULTS } from "./engine.js";
 import { nowMs } from "./clock.js";
 import { STATE_VERSION, skuFor } from "./state.js";
+import { newAutopilot } from "./autopilot.js";
 
 const hour = 60 * 60 * 1000;
 const day = 24 * hour;
@@ -734,7 +735,8 @@ export function createSeed(now = nowMs()) {
     version: STATE_VERSION,
     products,
     skuSerial: listings.length,
-    lab: { clockOffset: 0 },
+    lab: { clockOffset: 0, seed: 1, tick: 0, demand: 1, buyerSerial: 0, storeSerial: 0, worldSerial: 0 },
+    autopilot: newAutopilot(),
     activeUserId: "u-morgan",
     users,
     listings,
