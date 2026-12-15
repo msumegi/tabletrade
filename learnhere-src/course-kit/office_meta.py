@@ -74,6 +74,75 @@ def fix_file(path, check=False):
     return changed
 
 
+# Reproducible rebuilds. coursekit build calls pin_dates on every practice file it makes. Dates are set to the
+# fixed date 2026-12-01 (inside the build window, so File > Info does not show a date before the course existed;
+# it is a stamp, not a claim about when a person saved the file). This touches zip entry dates,
+# docProps/core.xml created/modified, PDF CreationDate/ModDate, and the same inside nested files (pptx chart
+# workbooks, the files inside a practice .zip). It is not used by normalise_dir, so live files are never touched.
+PIN_ZIP_DATE = (2026, 12, 1, 0, 0, 0)
+PIN_STAMP = "2026-12-01T00:00:00Z"
+PIN_EXTS = (".xlsx", ".xltx", ".xlsm", ".docx", ".pptx", ".zip")
+
+
+def _pin_pdf(data):
+    """Same-length replacement so the PDF's xref offsets stay valid."""
+    def fix(m):
+        inner = m.group(2)
+        return m.group(1) + (b"D:20261201000000" + inner[16:]) + m.group(3)
+    data = re.sub(rb"(/(?:CreationDate|ModDate)\s*\()(D:[^)]*)(\))", lambda m: fix(m) if len(m.group(2)) >= 16 else m.group(0), data)
+    # fpdf2 derives the trailer /ID from the content and the date, so fix it to a hash of the pinned file (same length).
+    import hashlib
+    idre = re.compile(rb"(/ID\s*\[\s*<)([0-9A-Fa-f]+)(>\s*<)([0-9A-Fa-f]+)(>\s*\])")
+    if idre.search(data):
+        blank = idre.sub(lambda m: m.group(1) + b"0" * len(m.group(2)) + m.group(3) + b"0" * len(m.group(4)) + m.group(5), data)
+        digest = hashlib.md5(blank).hexdigest().upper().encode()
+        data = idre.sub(lambda m: m.group(1) + (digest * 4)[:len(m.group(2))] + m.group(3) + (digest * 4)[:len(m.group(4))] + m.group(5), data)
+    return data
+
+
+def _pin_zip_bytes(data):
+    import io
+    zin = zipfile.ZipFile(io.BytesIO(data))
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w") as zout:
+        # Sorted by name, [Content_Types].xml first: some writers emit parts in set order (PYTHONHASHSEED), so the
+        # same document would otherwise change bytes between builds.
+        for i in sorted(zin.infolist(), key=lambda m: (m.filename != "[Content_Types].xml", m.filename)):
+            d = zin.read(i.filename)
+            low = i.filename.lower()
+            if i.filename == "docProps/core.xml":
+                xml = d.decode("utf-8")
+                for tag in ("dcterms:created", "dcterms:modified"):
+                    xml = re.sub(r"(<%s(?:\s[^>]*)?>)[^<]*(</%s>)" % (re.escape(tag), re.escape(tag)),
+                                 lambda m: m.group(1) + PIN_STAMP + m.group(2), xml)
+                d = xml.encode("utf-8")
+            elif low.endswith(PIN_EXTS) and zipfile.is_zipfile(io.BytesIO(d)):
+                d = _pin_zip_bytes(d)
+            elif low.endswith(".pdf"):
+                d = _pin_pdf(d)
+            zi = zipfile.ZipInfo(i.filename, PIN_ZIP_DATE)
+            zi.compress_type = i.compress_type
+            zi.external_attr = i.external_attr
+            zi.create_system = i.create_system
+            zout.writestr(zi, d)
+    return out.getvalue()
+
+
+def pin_dates(path):
+    """Rewrite one practice file (any of PIN_EXTS) with fixed dates. Idempotent; returns True when it rewrote the file."""
+    if os.path.splitext(path)[1].lower() not in PIN_EXTS:
+        return False
+    data = open(path, "rb").read()
+    new = _pin_zip_bytes(data)
+    if new == data:
+        return False
+    tmp = path + ".tmp"
+    with open(tmp, "wb") as f:
+        f.write(new)
+    os.replace(tmp, path)
+    return True
+
+
 def normalise_dir(root, check=False):
     hits = []
     for base, _dirs, files in os.walk(root):
