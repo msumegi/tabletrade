@@ -116,11 +116,11 @@ function loadState() {
     else {
       const parsed = JSON.parse(raw);
       try {
-        loaded = migrateState(parsed);
+        if (!parsed || !Array.isArray(parsed.listings) || !Array.isArray(parsed.users) || !parsed.listings.length || !parsed.users.length) throw new Error("Saved data has no shops or lots");
         const seed = createSeed();
-        const holes = Object.keys(seed).filter((key) => Array.isArray(seed[key]) && !Array.isArray(loaded[key]));
-        for (const key of holes) loaded[key] = [];
-        if (!loaded.listings.length || !loaded.users.length) throw new Error("Saved data has no shops or lots");
+        const holes = Object.keys(seed).filter((key) => Array.isArray(seed[key]) && !Array.isArray(parsed[key]));
+        for (const key of holes) parsed[key] = [];
+        loaded = migrateState(parsed);
         if (holes.length) loadNote = "Your saved demo was missing some parts, so they were reset.";
       } catch (err) {
         loadNote = "Your saved demo was older or incomplete, so the sample data was restored.";
@@ -2069,7 +2069,7 @@ function onClick(event) {
   if (action === "reset-arm") { ui.menu = "reset"; menuStamp = performance.now(); syncMenus(); return; }
   if (action === "menu-close") { ui.menu = null; syncMenus(); return; }
   if (action === "reset-confirm") { resetDemo(); return; }
-  if (action.startsWith("lab-") || action.startsWith("ap-") || action === "more-lots") { if (labAction(action, el)) return; }
+  if (action.startsWith("lab-") || action.startsWith("ap-") || action === "more-lots" || action === "more-orders") { if (labAction(action, el)) return; }
   if (action === "presenter") {
     ui.presenter = !ui.presenter;
     try { localStorage.setItem(PRESENTER_KEY, ui.presenter ? "1" : "0"); } catch (err) { /* ignore */ }
@@ -2839,8 +2839,9 @@ function forecastOut(ctx, compact) {
   const known = ctx.unitCost != null;
   const range = (r, fmt = (x) => x) => (r.p10 === r.p90 ? fmt(r.p50) : `${fmt(r.p10)} to ${fmt(r.p90)}`);
   const chance = Math.round(s.sellOutChance * 100);
+  const best = f.curve && f.curve.bestHours && f.curve.bestHours > ctx.hours ? f.curve.bestHours : 0;
   const head = s.units.p50 < 1
-    ? `<p class="fc-headline"><strong>Most runs sell nothing</strong> at these prices (${chance}% chance it sells out). Try a lower floor or a longer run.</p>`
+    ? `<p class="fc-headline"><strong>Most runs sell nothing in ${hoursText(ctx.hours)}</strong> at these prices (${chance}% chance it sells out). ${best ? `A longer run does better: about ${hoursText(best)} typically sells at least ${f.curve.target}%, as the table shows.` : "Try a lower floor or a longer run."}</p>`
     : `<p class="fc-headline"><strong>${chance}% chance it sells out.</strong> Typical: <strong>${s.units.p50} of ${n} units</strong> at about <strong>${money(s.finalPrice.p50)}</strong> each · could be anywhere from ${s.units.p10} to ${s.units.p90}. It swings, so treat it as a rough guide.</p>`;
   const stats = `<dl class="meta fc-stats">
     <div><dt>Units sold</dt><dd>${range(s.units)}</dd></div>
@@ -2919,6 +2920,7 @@ function render(options = {}) {
   if (navEl) alignNav(navEl);
   armPhotos();
   window.scrollTo(0, y);
+  liftToast();
   if (focusId) {
     const next = document.getElementById(focusId);
     if (next && !options.focusDialog && !options.tour && !options.welcome) {
