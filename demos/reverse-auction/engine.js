@@ -370,7 +370,7 @@ function claimQuantity(entry) {
 
 const NO_LAST_CALL = Object.freeze({
   applies: false, open: false, settled: true, reason: "none", price: 0, windowEnd: null,
-  capacity: 0, offers: [], awards: [], statuses: [], leftover: 0, awardedUnits: 0, allAnswered: true,
+  capacity: 0, unsold: 0, offers: [], awards: [], statuses: [], leftover: 0, awardedUnits: 0, allAnswered: true,
 });
 
 /**
@@ -429,7 +429,7 @@ export function closeOut({ listing, book, bids, claims = {}, now, autoClaim = nu
   });
   const awardedUnits = capacity - room;
   return {
-    applies: true, open, settled: !open, reason: open ? "open" : "settled", price, windowEnd, capacity,
+    applies: true, open, settled: !open, reason: open ? "open" : "settled", price, windowEnd, capacity, unsold,
     offers, awards, statuses, leftover: unsold - awardedUnits, awardedUnits, allAnswered,
   };
 }
