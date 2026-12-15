@@ -1084,16 +1084,29 @@ function lastCallNote() {
   return `<p class="callout" data-tour="lastcall"><strong>Last call is on.</strong> If time runs out with units left, everyone who bid on this lot is offered what is left at the final price. It is a new, optional offer: they tap Claim and pick how many. Your bid itself never pays more than your maximum.</p>`;
 }
 
+/** One plain sentence for how many units are left, saying so when the seller's cap offers fewer. */
+function leftoverLine(call) {
+  const unsold = call.unsold || call.capacity;
+  if (unsold > call.capacity) return `Time ran out with ${countUnits(unsold)} unsold. ${call.capacity} of the ${unsold} leftover units ${call.capacity === 1 ? "is" : "are"} offered (the seller's limit); ${unsold - call.capacity} go back to the seller.`;
+  return `Time ran out with ${countUnits(call.capacity)} left.`;
+}
+
 function lastCallBox(listing, book) {
   const user = me();
   const call = lastCallOf(listing, nowMs(), book);
   const ends = `<time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time>`;
   const head = `<h2 class="section-title">Last call</h2>
-    <p class="field-hint">Time ran out with ${countUnits(call.capacity)} left. Everyone who bid on this lot can claim them at the final price, ${money(call.price)}, the same price filled buyers already pay. ${ends}.</p>`;
+    <p class="field-hint">${leftoverLine(call)} Everyone who bid on this lot can claim them at the final price, ${money(call.price)}, the same price filled buyers already pay. ${ends}.</p>`;
   const shortcut = `<p><button type="button" class="btn" data-action="lc-end" data-id="${esc(listing.id)}">Demo shortcut: end last call now</button></p>`;
   if (isOwnListing(listing)) {
-    const answered = call.statuses.filter((row) => row.status !== "offered").length;
-    return `${head}<p>${call.offers.length === 1 ? "1 bidder was" : `${call.offers.length} bidders were`} offered the leftover units. ${answered} answered. ${countUnits(call.awardedUnits)} claimed so far at ${money(call.price)}.</p>
+    // Sample buyers answer on their own, so only the other bidders count as having answered.
+    const people = call.offers.filter((row) => !userById(row.userId)?.simulated);
+    const ids = new Set(people.map((row) => row.bidId));
+    const answered = call.statuses.filter((row) => ids.has(row.bidId) && row.status !== "offered").length;
+    const samples = call.offers.length - people.length;
+    const who = `${call.offers.length === 1 ? "1 bidder was" : `${call.offers.length} bidders were`} offered the leftover units.${samples ? ` ${samples} of them ${samples === 1 ? "is a sample buyer who answers" : "are sample buyers who answer"} on their own.` : ""}`;
+    const tally = people.length ? `${answered} of the ${samples ? "other " : ""}${people.length} ${answered === 1 && people.length === 1 ? "has" : "have"} answered.` : "No one else needs to answer.";
+    return `${head}<p>${who} ${tally} ${countUnits(call.awardedUnits)} claimed so far at ${money(call.price)}.</p>
       <p class="private">Anything not claimed when last call ends goes back to your stock. The price never drops below your floor of ${money(listing.floorPrice)}.</p>${shortcut}`;
   }
   const offer = call.offers.find((row) => row.userId === user.id);

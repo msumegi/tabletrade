@@ -77,3 +77,22 @@ test("one clock: nowMs follows the offset", () => {
   assert.ok(nowMs() - a >= 3600_000 - 50);
   setClockOffset(0);
 });
+
+test("an old save without the headphone lot gets it, with its bids and bidders, in any version", () => {
+  const old = v1();
+  old.listings = old.listings.filter((row) => row.id !== "lot-lastcall");
+  old.bids = old.bids.filter((row) => row.listingId !== "lot-lastcall");
+  old.users = old.users.filter((row) => !["u-dana", "u-chris", "u-avery"].includes(row.id));
+  const next = migrateState(old);
+  const lot = next.listings.find((row) => row.id === "lot-lastcall");
+  assert.ok(lot, "lot-lastcall is back");
+  assert.equal(next.bids.filter((row) => row.listingId === "lot-lastcall").length, 5);
+  assert.ok(["u-dana", "u-chris", "u-avery"].every((id) => next.users.some((row) => row.id === id)));
+  const skus = next.listings.map((row) => row.sku);
+  assert.equal(new Set(skus).size, skus.length, "SKUs stay unique");
+  const again = migrateState(JSON.parse(JSON.stringify(next)));
+  assert.equal(again.listings.filter((row) => row.id === "lot-lastcall").length, 1, "never added twice");
+  const current = createSeed(1_700_000_000_000);
+  current.listings = current.listings.filter((row) => row.id !== "lot-lastcall");
+  assert.ok(migrateState(current).listings.some((row) => row.id === "lot-lastcall"), "a current-version save is repaired too");
+});
