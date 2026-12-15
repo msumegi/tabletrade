@@ -25,9 +25,12 @@ test("the web manifest and theme colour agree", () => {
   assert.equal(manifest.theme_color, "#ffffff");
   assert.match(read("index.html"), /name="theme-color" content="#ffffff"/);
   assert.match(read("index.html"), /rel="manifest"/);
+  const sizes = manifest.icons.map((icon) => icon.sizes + ":" + icon.purpose);
+  assert.ok(sizes.includes("192x192:any") && sizes.includes("512x512:any") && sizes.includes("512x512:maskable"));
+  for (const icon of manifest.icons) assert.ok(fs.existsSync(path.join(dir, icon.src)), icon.src);
 });
 
 test("the soft demo-world wording replaced the old line", () => {
-  assert.ok(!/all made up/.test(read("app.js")));
+  assert.ok(!/all made up|fictional/.test(read("app.js")));
   assert.match(read("app.js"), /invented names; any match with a real business is a coincidence/);
 });

@@ -76,6 +76,7 @@ let loadNote = "";
 let state = loadState();
 const ui = {
   shown: 24,
+  ordersShown: 24,
   run: null,
   q: "",
   manufacturer: "",
@@ -116,8 +117,13 @@ function loadState() {
       const parsed = JSON.parse(raw);
       try {
         loaded = migrateState(parsed);
+        const seed = createSeed();
+        const holes = Object.keys(seed).filter((key) => Array.isArray(seed[key]) && !Array.isArray(loaded[key]));
+        for (const key of holes) loaded[key] = [];
+        if (!loaded.listings.length || !loaded.users.length) throw new Error("Saved data has no shops or lots");
+        if (holes.length) loadNote = "Your saved demo was missing some parts, so they were reset.";
       } catch (err) {
-        loadNote = "Your saved demo was from an older version, so the sample data was restored.";
+        loadNote = "Your saved demo was older or incomplete, so the sample data was restored.";
         loaded = createSeed();
       }
     }
@@ -448,11 +454,25 @@ function fieldBlock({ id, label, hint, control, wide = false }) {
   </div>`;
 }
 
+/** Keeps the toast above the sticky Claim bar so it never hides the quantity, Claim or No thanks. */
+function liftToast() {
+  const node = document.getElementById("toast");
+  if (!node) return;
+  const bar = document.querySelector(".claim-bar");
+  let lift = 0;
+  if (bar) {
+    const rect = bar.getBoundingClientRect();
+    if (rect.bottom > 0 && rect.top < window.innerHeight) lift = Math.max(0, window.innerHeight - rect.top + 12);
+  }
+  node.style.bottom = lift ? `${Math.round(lift)}px` : "";
+}
+
 function toast(text) {
   ui.toast = text;
   const node = document.getElementById("toast");
   if (node) node.textContent = text;
   else render({ keepScroll: true });
+  liftToast();
   window.clearTimeout(toastTimer);
   toastTimer = window.setTimeout(() => {
     ui.toast = "";
@@ -470,6 +490,7 @@ function resetDemo() {
   stopPlay();
   stopRun();
   ui.shown = 24;
+  ui.ordersShown = 24;
   setClockOffset(0);
   state = createSeed();
   photos.clearPhotos();
@@ -767,7 +788,7 @@ function shell(title, body) {
           </div>
         </div>
       </div>
-      <p class="prototype">Sample data · fictional companies · no real payments${clockOffset() > 0 ? `<span class="clock-note"><a href="#/lab">Demo clock: ${esc(offsetText())}</a></span>` : ""}</p>
+      <p class="prototype">Sample data · invented names · no real payments${clockOffset() > 0 ? `<span class="clock-note"><a href="#/lab">Demo clock: ${esc(offsetText())}</a></span>` : ""}</p>
       <div class="nav-wrap"><nav class="nav" aria-label="Demo">${nav.map(([name, href, label]) => `<a href="${href}"${navOn(name) ? ' aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
         <button type="button" class="nav-arrow left" data-action="nav-scroll" data-dir="-1" aria-label="Show earlier menu items" hidden>‹</button>
         <button type="button" class="nav-arrow right" data-action="nav-scroll" data-dir="1" aria-label="Show more menu items" hidden>›</button></div>
@@ -1178,7 +1199,7 @@ function lastCallBox(listing, book) {
   const chosen = mine && mine.qtyClaimed > 0 ? mine.qtyClaimed : Math.min(offer.qtyOffered, Math.max(1, offer.wanted - offer.filled));
   const options = Array.from({ length: offer.qtyOffered }, (_, i) => i + 1).map((n) => `<option value="${n}"${n === chosen ? " selected" : ""}>${n}</option>`).join("");
   const picker = offer.qtyOffered > 1
-    ? `<div class="field"><label for="lc-qty">How many do you want? (1 to ${offer.qtyOffered})</label><select id="lc-qty">${options}</select></div>`
+    ? `<div class="field"><label for="lc-qty">How many? (1 to ${offer.qtyOffered})</label><select id="lc-qty">${options}</select></div>`
     : `<input type="hidden" id="lc-qty" value="1" />`;
   let state2 = "";
   if (mine && mine.status === "declined") state2 = `<p class="ok">You passed. Nothing is charged.</p>`;
@@ -1202,11 +1223,9 @@ function lastCallBox(listing, book) {
       ${state2}
       <div class="claim-bar">
         ${picker}
-        <div class="btn-row">
-          <button type="button" class="btn primary" data-action="lc-claim" data-id="${esc(listing.id)}">${mine && mine.qtyClaimed > 0 ? "Update my claim" : `Claim at ${money(offer.price)} each`}</button>
-          <button type="button" class="btn" data-action="lc-pass" data-id="${esc(listing.id)}">No thanks</button>
-        </div>
+        <button type="button" class="btn primary" data-action="lc-claim" data-id="${esc(listing.id)}">${mine && mine.qtyClaimed > 0 ? "Update my claim" : `Claim · ${money(offer.price)} each`}</button>
       </div>
+      <div class="btn-row"><button type="button" class="btn" data-action="lc-pass" data-id="${esc(listing.id)}">No thanks</button></div>
       <p class="seller-line">Claims are filled in the order of the original bids: highest maximum first, then earliest. If the units run out before your turn you may get fewer than you asked for, or none, and the page will say so.</p>
     </div>${shortcut}`;
 }
@@ -1658,7 +1677,7 @@ function ensureCalc() {
   const mine = state.listings.filter((listing) => listing.sellerId === me().id);
   if (!mine.length) return null;
   const routePick = mine.some((listing) => listing.id === route.id) ? route.id : "";
-  if (!ui.calc || !mine.some((listing) => listing.id === ui.calc.listingId)) ui.calc = makeCalc(routePick || mine[0].id);
+  if (!ui.calc || !mine.some((listing) => listing.id === ui.calc.listingId)) ui.calc = makeCalc(routePick || (mine.find((listing) => listing.id === "lot-lastcall") || mine[0]).id);
   else if (routePick && ui.calc.routeStamp !== routePick) ui.calc = makeCalc(routePick);
   return ui.calc;
 }
@@ -1806,6 +1825,9 @@ function ordersView() {
   const sellerOrders = user.role === "seller" ? closed.filter((listing) => listing.sellerId === user.id).flatMap((listing) => ordersFor(listing).map((order) => ({ listing, order }))) : [];
   const buyerOrders = closed.flatMap((listing) => ordersFor(listing).filter((order) => order.buyer.id === user.id).map((order) => ({ listing, order })));
   const liveBids = state.bids.filter((bid) => bid.userId === user.id && ["live", "closeout"].includes(phaseOf(findListing(bid.listingId))));
+  const orderCount = (user.role === "seller" ? sellerOrders : buyerOrders).length;
+  const ordersLeft = orderCount - Math.min(orderCount, ui.ordersShown);
+  const ordersMore = ordersLeft > 0 ? `<p class="more-row"><button type="button" class="btn" data-action="more-orders">Show ${Math.min(24, ordersLeft)} more (${ordersLeft} left)</button></p>` : "";
   return `${pageHead("Orders")}
     <p class="screen-hint">${user.role === "seller" ? "Finished sales, with shipping and insurance, and a sample mailing label." : "Your filled bids, with shipping and insurance added to the final price."}</p>
     ${liveBids.length ? `<h2 class="section-title">Live bids</h2><ul class="bid-list">${liveBids.map((bid) => {
@@ -1814,7 +1836,7 @@ function ordersView() {
       const row = settlement({ closed: false, book, bids: [bid], lastCall: lastCallOf(listing, nowMs(), book) })[0];
       return `<li><a href="#/listing/${esc(listing.id)}">${esc(listing.title)}</a> · ${countUnits(bid.quantity)} · ${esc(STATUS_TEXT[row.status] || row.status)} · max ${money(bid.maxPrice)}</li>`;
     }).join("")}</ul>` : ""}
-    <div class="orders" style="margin-top:12px">${(user.role === "seller" ? sellerOrders : buyerOrders).map(({ listing, order }) => `<div><p class="kicker">${esc(listing.title)}${listing.sku ? ` · SKU ${esc(listing.sku)}` : ""}</p>${orderCard(listing, order)}</div>`).join("") || `<p class="empty">No filled orders yet. ${user.role === "seller" ? "The copy-paper lot is already closed if you want a label and a rating." : "Bid on a live lot, or switch to Jordan Blake to see the finished copy-paper order."}</p>`}</div>`;
+    <div class="orders" id="orders-list" style="margin-top:12px">${(user.role === "seller" ? sellerOrders : buyerOrders).slice(0, ui.ordersShown).map(({ listing, order }) => `<div><p class="kicker">${esc(listing.title)}${listing.sku ? ` · SKU ${esc(listing.sku)}` : ""}</p>${orderCard(listing, order)}</div>`).join("") || `<p class="empty">No filled orders yet. ${user.role === "seller" ? "The copy-paper lot is already closed if you want a label and a rating." : "Bid on a live lot, or switch to Jordan Blake to see the finished copy-paper order."}</p>`}</div>${ordersMore}`;
 }
 
 function labelView() {
@@ -2946,7 +2968,7 @@ function stepRun() {
 function freshUi() {
   ui.pform = null; ui.csv = null; ui.lightbox = null; ui.photoMsg = "";
   ui.fc = { reference: "", buyers: "", target: 90 };
-  ui.sell = null; ui.calc = null; ui.bid = {}; ui.menu = null; ui.about = false; ui.shown = 24;
+  ui.sell = null; ui.calc = null; ui.bid = {}; ui.menu = null; ui.about = false; ui.shown = 24; ui.ordersShown = 24;
   ui.q = ""; ui.manufacturer = ""; ui.brand = ""; ui.model = ""; ui.sellerType = ""; ui.status = "";
 }
 function goTo(hash) { if (location.hash !== hash) location.hash = hash; else render({ top: true }); }
@@ -2989,7 +3011,7 @@ function setRule(el, type) {
     const next = Math.max(range[0], Math.min(range[1], n));
     rule[key] = next;
     if (next !== n) {
-      if (type === "change") el.value = next;
+      el.value = next;
       ruleNote(el, `Changed to ${next}. ${range[2]}`);
     } else ruleNote(el, "");
   }
@@ -2997,6 +3019,7 @@ function setRule(el, type) {
 }
 function labAction(action, el) {
   if (action === "more-lots") { ui.shown += 24; patchCatalogue(); return true; }
+  if (action === "more-orders") { ui.ordersShown += 24; render({ keepScroll: true }); return true; }
   if (action === "lab-open") { ui.menu = null; goTo("#/lab"); return true; }
   if (action === "lab-scenario") {
     stopRun();
