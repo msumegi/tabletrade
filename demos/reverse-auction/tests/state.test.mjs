@@ -1,0 +1,70 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { STATE_VERSION, migrateState, skuFor } from "../state.js";
+import { clearBook } from "../engine.js";
+import { createSeed } from "../seed.js";
+import { nowMs, setClockOffset } from "../clock.js";
+
+const v1 = () => {
+  const seed = JSON.parse(JSON.stringify(createSeed(1_700_000_000_000)));
+  delete seed.lab;
+  delete seed.skuSerial;
+  seed.version = 1;
+  for (const listing of seed.listings) {
+    delete listing.sku;
+    delete listing.lastCall;
+  }
+  seed.listings.unshift({ ...seed.listings[0], id: "lot-mine", title: "My own lot" });
+  seed.bids.push({ id: "mine-1", listingId: "lot-mine", userId: "u-jordan", quantity: 2, maxPrice: 60, time: 5, shippingMethodId: "ground", extendedWarranty: false });
+  return seed;
+};
+
+test("a version 1 save keeps everything and gains SKUs, a lab and classic last-call settings", () => {
+  const old = v1();
+  const next = migrateState(old);
+  assert.equal(next.version, STATE_VERSION);
+  assert.equal(next.version, 2);
+  for (const key of ["users", "bids", "wishes", "notifications", "ratings"]) {
+    assert.deepEqual(next[key], old[key], key);
+  }
+  assert.equal(next.listings.length, old.listings.length);
+  assert.equal(next.listings[0].title, "My own lot");
+  assert.deepEqual(next.listings.map((row) => row.sku), next.listings.map((_, i) => skuFor(i + 1)));
+  assert.equal(skuFor(1), "RAM-000001");
+  assert.equal(next.skuSerial, old.listings.length);
+  assert.deepEqual(next.lab, { clockOffset: 0 });
+  assert.ok(next.listings.every((row) => row.lastCall && row.lastCall.enabled === false), "old lots keep the rules they had");
+  assert.equal(old.version, 1, "the saved object is not changed in place");
+});
+
+test("a version 2 save passes through; junk throws so the app can reseed", () => {
+  const seed = createSeed(1_700_000_000_000);
+  assert.equal(migrateState(seed), seed);
+  assert.throws(() => migrateState(null));
+  assert.throws(() => migrateState({ version: 1 }));
+  assert.throws(() => migrateState({ version: 9, listings: [], users: [] }));
+});
+
+test("the sample data is version 2: unique SKUs, last call on except the finished lot", () => {
+  const seed = createSeed(1_700_000_000_000);
+  assert.equal(seed.version, 2);
+  const skus = seed.listings.map((row) => row.sku);
+  assert.equal(new Set(skus).size, skus.length);
+  assert.ok(skus.every((sku) => /^RAM-\d{6}$/.test(sku)));
+  for (const listing of seed.listings) {
+    assert.equal(listing.lastCall.enabled, listing.id !== "lot-closed", listing.id);
+  }
+  const call = seed.listings.find((row) => row.id === "lot-lastcall");
+  const book = clearBook({ quantity: call.quantity, schedule: call.schedule, bids: seed.bids.filter((row) => row.listingId === call.id) });
+  assert.equal(book.units, 7);
+  assert.equal(book.clockPrice, 90);
+  assert.equal(book.pendingBidIds.length, 2);
+});
+
+test("one clock: nowMs follows the offset", () => {
+  setClockOffset(0);
+  const a = nowMs();
+  setClockOffset(3600_000);
+  assert.ok(nowMs() - a >= 3600_000 - 50);
+  setClockOffset(0);
+});

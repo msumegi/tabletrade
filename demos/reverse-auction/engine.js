@@ -246,6 +246,50 @@ export function compareBids(a, b) {
   return String(a.id).localeCompare(String(b.id));
 }
 
+/** Greedy fill of k units at one price, in rank order. Null if the bids can't cover k. */
+function fillAt(k, price, ranked) {
+  let need = k;
+  const fills = [];
+  for (const bid of ranked) {
+    if (need <= 0) break;
+    if (cents(bid.maxPrice) < cents(price)) continue;
+    const take = Math.min(bid.quantity, need);
+    fills.push({ bidId: bid.id, userId: bid.userId, quantity: take, maxPrice: bid.maxPrice, time: bid.time });
+    need -= take;
+  }
+  return need === 0 ? fills : null;
+}
+
+/**
+ * Largest k whose bidders all pay the price at k. The price is a step function
+ * of k, so inside one price band the answer is the smaller of the band's top
+ * and the units bidders will pay that band's price for. Same answer as trying
+ * every k from the top, without the loop (the tests compare the two).
+ */
+function bestFill(lot, schedule, ranked) {
+  const steps = Array.isArray(schedule) ? schedule : [];
+  const ascending = steps.every((step, i) => i === 0 || Number(step.qty) > Number(steps[i - 1].qty));
+  if (!ascending) {
+    for (let k = lot; k >= 1; k -= 1) {
+      const price = priceAtQuantity(schedule, k);
+      const fills = fillAt(k, price, ranked);
+      if (fills) return { units: k, clockPrice: price, fills };
+    }
+    return null;
+  }
+  for (let i = steps.length - 1; i >= 0; i -= 1) {
+    const from = Math.max(1, Math.floor(Number(steps[i].qty)));
+    const to = Math.min(lot, i + 1 < steps.length ? Math.floor(Number(steps[i + 1].qty)) - 1 : lot);
+    if (from > to) continue;
+    const price = priceAtQuantity(schedule, to);
+    let supply = 0;
+    for (const bid of ranked) if (cents(bid.maxPrice) >= cents(price)) supply += bid.quantity;
+    const k = Math.min(to, supply);
+    if (k >= from) return { units: k, clockPrice: price, fills: fillAt(k, price, ranked) };
+  }
+  return null;
+}
+
 /**
  * Largest fill whose bidders will all pay the clock price for that quantity.
  * Returns the uniform price, who is filled, and which bids are still waiting.
@@ -262,29 +306,7 @@ export function clearBook({ quantity, schedule, bids }) {
     .filter((bid) => bid.quantity > 0 && bid.id != null)
     .sort(compareBids);
 
-  let best = null;
-  for (let k = lot; k >= 1; k -= 1) {
-    const price = priceAtQuantity(schedule, k);
-    let need = k;
-    const fills = [];
-    for (const bid of ranked) {
-      if (need <= 0) break;
-      if (cents(bid.maxPrice) < cents(price)) continue;
-      const take = Math.min(bid.quantity, need);
-      fills.push({
-        bidId: bid.id,
-        userId: bid.userId,
-        quantity: take,
-        maxPrice: bid.maxPrice,
-        time: bid.time,
-      });
-      need -= take;
-    }
-    if (need === 0) {
-      best = { units: k, clockPrice: price, fills };
-      break;
-    }
-  }
+  const best = bestFill(lot, schedule, ranked);
 
   const clockPrice = best ? best.clockPrice : priceAtQuantity(schedule, 0);
   const fills = best ? best.fills : [];
@@ -301,24 +323,142 @@ export function clearBook({ quantity, schedule, bids }) {
   };
 }
 
-export function settlement({ closed, book, bids }) {
+/**
+ * Last call.
+ *
+ * When a lot ends on time with units unsold, each bidder who did not fully
+ * fill may claim their unfilled units at the final clearing price. That price
+ * is the one every filled buyer already pays, and never below the floor, so
+ * nobody is repriced and the seller never sells below the floor. A buyer
+ * must tap to claim, because the price can be above their own maximum.
+ * Claims are settled in the original bid order (compareBids), not by click
+ * speed, when the window ends or as soon as everyone offered has answered.
+ */
+export const LAST_CALL_WINDOWS = [
+  { ms: 30 * 60 * 1000, label: "30 minutes" },
+  { ms: 2 * 60 * 60 * 1000, label: "2 hours" },
+  { ms: 24 * 60 * 60 * 1000, label: "24 hours" },
+];
+export const LAST_CALL_DEFAULTS = { enabled: true, windowMs: 2 * 60 * 60 * 1000, maxUnits: null };
+
+/** Normalised last-call settings, or null when the lot has none (classic lots). */
+export function lastCallSettings(listing) {
+  const raw = listing && listing.lastCall;
+  if (!raw || !raw.enabled) return null;
+  const windowMs = Number(raw.windowMs) > 0 ? Number(raw.windowMs) : LAST_CALL_DEFAULTS.windowMs;
+  const cap = Math.floor(Number(raw.maxUnits));
+  const endedAt = raw.endedAt == null ? null : Number(raw.endedAt);
+  return { windowMs, maxUnits: cap >= 1 ? cap : null, endedAt: Number.isFinite(endedAt) ? endedAt : null };
+}
+
+/** When a sample buyer is offered the price: claim if it is within `tolerance` above their maximum. */
+export function simulatedClaim({ bid, qtyOffered, price, tolerance = 0.1 }) {
+  return cents(price) <= cents(Number(bid.maxPrice) * (1 + tolerance)) ? qtyOffered : 0;
+}
+
+function claimQuantity(entry) {
+  if (entry == null) return undefined;
+  const raw = typeof entry === "object" ? entry.quantity : entry;
+  const n = Math.floor(Number(raw));
+  return Number.isFinite(n) ? Math.max(0, n) : undefined;
+}
+
+const NO_LAST_CALL = Object.freeze({
+  applies: false, open: false, settled: true, reason: "none", price: 0, windowEnd: null,
+  capacity: 0, offers: [], awards: [], statuses: [], leftover: 0, awardedUnits: 0, allAnswered: true,
+});
+
+/**
+ * Pure close-out. `claims` maps bid id to a quantity (0 = decline) or {quantity}.
+ * `autoClaim({ bid, qtyOffered, price })` may answer for sample buyers.
+ */
+export function closeOut({ listing, book, bids, claims = {}, now, autoClaim = null }) {
+  const settings = lastCallSettings(listing);
+  if (!settings) return NO_LAST_CALL;
+  const quantity = Math.max(0, Math.floor(Number(listing.quantity) || 0));
+  if (!book || book.units < 1) return { ...NO_LAST_CALL, reason: "no-sales" };
+  if (book.units >= quantity) return { ...NO_LAST_CALL, reason: "sold-out" };
+  if (!(Number(now) >= Number(listing.end))) return { ...NO_LAST_CALL, reason: "not-ended" };
+
+  const filled = new Map(book.fills.map((row) => [row.bidId, row.quantity]));
+  const ranked = (bids || [])
+    .map((bid) => ({ ...bid, quantity: Math.floor(Number(bid.quantity) || 0), maxPrice: roundMoney(bid.maxPrice), time: Number(bid.time) || 0 }))
+    .filter((bid) => bid.quantity > 0 && bid.id != null)
+    .sort(compareBids);
+  const price = roundMoney(Math.max(book.clockPrice, listing.floorPrice));
+  const offers = [];
+  for (const bid of ranked) {
+    const qtyOffered = bid.quantity - (filled.get(bid.id) || 0);
+    if (qtyOffered > 0) offers.push({ bidId: bid.id, userId: bid.userId, qtyOffered, price, maxPrice: bid.maxPrice, aboveBid: cents(price) > cents(bid.maxPrice) });
+  }
+  if (!offers.length) return { ...NO_LAST_CALL, reason: "no-bidders" };
+
+  const bidById = new Map(ranked.map((bid) => [bid.id, bid]));
+  const answers = new Map();
+  for (const offer of offers) {
+    let ask = claimQuantity(claims[offer.bidId]);
+    if (ask === undefined && autoClaim) ask = claimQuantity(autoClaim({ bid: bidById.get(offer.bidId), qtyOffered: offer.qtyOffered, price }));
+    if (ask !== undefined) answers.set(offer.bidId, Math.min(ask, offer.qtyOffered));
+  }
+  const allAnswered = offers.every((offer) => answers.has(offer.bidId));
+  const natural = Number(listing.end) + settings.windowMs;
+  const windowEnd = settings.endedAt == null ? natural : Math.min(natural, Math.max(Number(listing.end), settings.endedAt));
+  const open = Number(now) < windowEnd && !allAnswered;
+
+  const unsold = quantity - book.units;
+  const capacity = settings.maxUnits == null ? unsold : Math.min(unsold, settings.maxUnits);
+  let room = capacity;
+  const awards = [];
+  const statuses = offers.map((offer) => {
+    const asked = answers.get(offer.bidId);
+    let status;
+    let awarded = 0;
+    if (asked === undefined) status = open ? "offered" : "expired";
+    else if (asked === 0) status = "declined";
+    else {
+      awarded = Math.min(asked, room);
+      room -= awarded;
+      status = awarded === asked ? "claimed" : awarded > 0 ? "partly-claimed" : "outranked";
+    }
+    if (awarded > 0) awards.push({ bidId: offer.bidId, userId: offer.userId, quantity: awarded, price });
+    return { bidId: offer.bidId, userId: offer.userId, status, qtyOffered: offer.qtyOffered, qtyClaimed: asked ?? 0, qtyAwarded: awarded };
+  });
+  const awardedUnits = capacity - room;
+  return {
+    applies: true, open, settled: !open, reason: open ? "open" : "settled", price, windowEnd, capacity,
+    offers, awards, statuses, leftover: unsold - awardedUnits, awardedUnits, allAnswered,
+  };
+}
+
+export function settlement({ closed, book, bids, lastCall }) {
+  const byBid = lastCall && lastCall.applies ? new Map(lastCall.statuses.map((row) => [row.bidId, row])) : null;
   return (bids || []).map((bid) => {
     const fill = book.fills.find((row) => row.bidId === bid.id);
+    const wanted = Math.floor(Number(bid.quantity) || 0);
+    const call = byBid && byBid.get(bid.id);
+    const extra = call && !lastCall.open ? call.qtyAwarded : 0;
     if (fill) {
-      return {
-        bidId: bid.id,
-        status: fill.quantity < Math.floor(Number(bid.quantity) || 0) ? "partial" : "accepted",
-        quantity: fill.quantity,
-      };
+      const quantity = fill.quantity + extra;
+      return { bidId: bid.id, status: quantity < wanted ? "partial" : "accepted", quantity, lastCallQuantity: extra };
+    }
+    if (call) {
+      if (lastCall.open) {
+        if (call.status === "offered") return { bidId: bid.id, status: "offered", quantity: 0 };
+        if (call.status === "declined") return { bidId: bid.id, status: "declined", quantity: 0 };
+        return { bidId: bid.id, status: "claimed", quantity: call.qtyClaimed };
+      }
+      if (call.qtyAwarded > 0) return { bidId: bid.id, status: "last-call", quantity: call.qtyAwarded, lastCallQuantity: call.qtyAwarded };
+      return { bidId: bid.id, status: "rejected", quantity: 0 };
     }
     return { bidId: bid.id, status: closed ? "rejected" : "pending", quantity: 0 };
   });
 }
 
-export function listingPhase(listing, book, now) {
+/** upcoming, live, closeout (last call is open) or closed. `lastCall` is the result of closeOut. */
+export function listingPhase(listing, book, now, lastCall = null) {
   const t = Number(now);
   if (t < listing.start) return "upcoming";
-  if (book.soldOut || t >= listing.end) return "closed";
+  if (book.soldOut || t >= listing.end) return lastCall && lastCall.open ? "closeout" : "closed";
   return "live";
 }
 
