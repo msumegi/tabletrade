@@ -381,3 +381,9 @@
 
 /* Optional per-course certificate line (new courses 2026-12-07, QA m2). Only rendered when set. */
 .p1-cert-course-note { margin: 0.35rem auto 0; max-width: 46rem; font-size: 0.95rem; color: #333; text-align: center; }
+
+/* Health-Care Words (QA m1): its longer certificate print note stays on one line, so the printed
+   certificate fits one Letter landscape page. Scoped to this course; other certificates unchanged. */
+@media print {
+  .p1-cert-frame .p1-cert-course-note[data-course="health-care-words-canada"] { max-width: none; font-size: 0.85rem; }
+}

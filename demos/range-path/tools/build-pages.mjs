@@ -421,7 +421,7 @@ function syllabusExtras(course, passLabel) {
   <h3>${course.shortGuide ? "Final quiz" : "Final exam and certificate"}</h3>
   <p>${course.shortGuide
     ? `The final quiz covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You can try it as many times as you like. Your score is saved on this device only. There is no timer. Free short guides do not issue certificates.`
-    : `The final exam covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. <span data-static-only>The graded final exam and certificate come with council enrolment (CA$189), launching soon. All lessons are free to preview now.</span><span data-backend-only>The exam is graded on LearnHere's server, which also counts your ${attempts} attempts. Resetting your lesson progress does not give attempts back.</span> There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It is issued only after you pass, and it is not an accredited credential.${course.finalExam && course.finalExam.bank ? " For now it is a demo certificate: the exam is marked on this device, not on a server." : ""}`}</p>
+    : `The final exam ${course.examScopeText || `covers all ${course.lessons.length} lessons`}. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. <span data-static-only>The graded final exam and certificate come with council enrolment (CA$189), launching soon. All lessons are free to preview now.</span><span data-backend-only>The exam is graded on LearnHere's server, which also counts your ${attempts} attempts. Resetting your lesson progress does not give attempts back.</span> There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It is issued only after you pass, and it is not an accredited credential.${course.finalExam && course.finalExam.bank ? " For now it is a demo certificate: the exam is marked on this device, not on a server." : ""}`}</p>
   <p class="actions"><button type="button" class="btn btn-secondary" data-reset-course="${esc(course.slug)}" aria-expanded="false" aria-controls="reset-confirm">Reset my progress for this course</button></p>
   <div id="reset-confirm" class="reset-confirm" hidden>
     <p><strong>Clear your lesson progress on this device?</strong> This clears the sections you marked as read, your quiz scores and your practice ticks for this course.${course.shortGuide ? " Your final quiz score stays." : ""}</p>
@@ -851,15 +851,19 @@ const CHEAT_SHEET_VARIANTS = {
   "sin-cra-getting-paid": "sincra",
   "invoices-expenses-gst-canada": "named-page",
   "everyday-work-english": "named-page",
-  "everyday-computers-smartphones": "computers"
+  "everyday-computers-smartphones": "computers",
+  // Health-Care Words: branded "LearnHere · course" running header (QA m2).
+  "health-care-words-canada": "named-page"
 };
+// QA HCW n3: drop the "Sample steps only." opener on these courses' cheat sheets.
+const CHEAT_HINT_NO_SAMPLE = new Set(["health-care-words-canada"]);
 function cssString(v) {
   return String(v).replace(/\\/g, "\\\\").replace(/"/g, "\\'");
 }
 function cheatSheetVariant(course, slug, body) {
   const crumbs = `<p class="crumbs"><a href="../../../">Home</a><a href="../">${esc(course.title)}</a><span>Cheat sheet</span></p>`;
   const printBtn = `<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button></p>`;
-  const defaultMain = `${crumbs}<p class="print-course-title">${esc(course.title)}</p><h1>Cheat sheet</h1><p class="print-dialog-hint">Sample steps only. Use the browser print dialog to save a PDF.</p>${body}${printBtn}`;
+  const defaultMain = `${crumbs}<p class="print-course-title">${esc(course.title)}</p><h1>Cheat sheet</h1><p class="print-dialog-hint">${CHEAT_HINT_NO_SAMPLE.has(slug) ? "" : "Sample steps only. "}Use the browser print dialog to save a PDF.</p>${body}${printBtn}`;
   const variant = CHEAT_SHEET_VARIANTS[slug] || "default";
   if (variant === "bookkeeping") {
     return {
