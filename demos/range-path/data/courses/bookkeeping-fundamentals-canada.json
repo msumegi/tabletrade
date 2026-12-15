@@ -420,7 +420,7 @@
       },
       {
        "id": "D",
-       "text": "The invoice, receipt or bank record that proves an event"
+       "text": "The invoice, receipt or bank record that proves a business event"
       }
      ],
      "answerHash": "c753a3119b6601248cfc7c02",
@@ -456,7 +456,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A supplier brochure about a spring sale"
+       "text": "A supplier brochure about a big spring sale"
       },
       {
        "id": "B",
@@ -468,7 +468,7 @@
       },
       {
        "id": "D",
-       "text": "A plan to raise your rates next year"
+       "text": "A plan to raise your hourly rates early next year"
       }
      ],
      "answerHash": "d04a245a70c77fc590c1a525",
@@ -1310,7 +1310,7 @@
       },
       {
        "id": "C",
-       "text": "A bank statement covering one month of cash items"
+       "text": "A bank statement of one month of cash items"
       },
       {
        "id": "D",
@@ -1402,15 +1402,15 @@
       },
       {
        "id": "B",
-       "text": "4000 Service revenue, a fee account"
+       "text": "4000 Service revenue, an income account"
       },
       {
        "id": "C",
-       "text": "2200 GST/HST payable, a liability"
+       "text": "2200 GST/HST payable, a liability account"
       },
       {
        "id": "D",
-       "text": "1100 Accounts receivable, an asset"
+       "text": "1100 Accounts receivable, an asset account"
       }
      ],
      "answerHash": "5a438afa6757a91960826e12",
@@ -1988,7 +1988,7 @@
       },
       {
        "id": "D",
-       "text": "Debit Rent expense and credit Bank"
+       "text": "Debit Rent expense and credit Bank for the payment"
       }
      ],
      "answerHash": "0e085372e36d8ab2543ae247",
@@ -2386,11 +2386,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Replacing the ledger, so running balances are no longer kept"
+       "text": "Replacing the ledger, so running balances are no longer kept anywhere"
       },
       {
        "id": "B",
-       "text": "Drafting the year-end statements before any events are recorded"
+       "text": "Drafting the year-end statements before any events are recorded in the books"
       },
       {
        "id": "C",
@@ -2398,7 +2398,7 @@
       },
       {
        "id": "D",
-       "text": "Listing customer names and phone numbers, with no amounts"
+       "text": "Listing customer names and phone numbers, with no amounts or dates"
       }
      ],
      "answerHash": "c559367ba287dbafd3a7ae93",
@@ -2434,7 +2434,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Accounts receivable CA$420.00"
+       "text": "Accounts receivable CA$420.00, the total billed"
       },
       {
        "id": "B",
@@ -3972,7 +3972,7 @@
       },
       {
        "id": "C",
-       "text": "CA$30,000, with a single-quarter test and a four-quarter test"
+       "text": "CA$30,000 of taxable supplies, with a single-quarter test and a four-quarter test"
       },
       {
        "id": "D",
@@ -4016,7 +4016,7 @@
       },
       {
        "id": "B",
-       "text": "CA$250,000 of cash on hand at year-end"
+       "text": "CA$250,000 of cash on hand at the end of the year"
       },
       {
        "id": "C",
@@ -4954,7 +4954,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Total assets at the end of the period"
+       "text": "Total assets at the end of the same period"
       },
       {
        "id": "B",
@@ -4966,7 +4966,7 @@
       },
       {
        "id": "D",
-       "text": "Accumulated depreciation at period-end"
+       "text": "Accumulated depreciation at the end of the period"
       }
      ],
      "answerHash": "015d1f0f119e0d1d6d9f16e7",
@@ -4986,7 +4986,7 @@
       },
       {
        "id": "C",
-       "text": "It should not appear as revenue; it is a liability, not a fee"
+       "text": "It should not appear as revenue; it is a liability owed to the CRA, not a fee"
       },
       {
        "id": "D",
@@ -6068,7 +6068,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Subtract it from the book cash balance, then journal the fee"
+       "text": "Subtract it from book cash, then journal the fee"
       },
       {
        "id": "B",
@@ -6570,7 +6570,7 @@
       },
       {
        "id": "B",
-       "text": "Total unpaid invoices, which should also match the accounts receivable ledger"
+       "text": "Total unpaid invoices, which should also match the accounts receivable ledger balance"
       },
       {
        "id": "C",
@@ -7170,11 +7170,11 @@
       },
       {
        "id": "C",
-       "text": "Close Bank to capital"
+       "text": "Close the Bank account to owner's capital"
       },
       {
        "id": "D",
-       "text": "Close equipment to withdrawals"
+       "text": "Close equipment to owner's withdrawals"
       }
      ],
      "answerHash": "e1d23acdaf5b5ea93a270ea9",
@@ -7717,7 +7717,7 @@
       },
       {
        "id": "B",
-       "text": "Net pay, sent to the CRA instead of to the worker"
+       "text": "Net pay, sent to the CRA instead of being paid to the worker"
       },
       {
        "id": "C",
