@@ -6,7 +6,10 @@ import {
   buildLinearSchedule,
   buyerInGeo,
   buyerMayEnter,
+  LAST_CALL_DEFAULTS,
+  LAST_CALL_WINDOWS,
   clearBook,
+  closeOut,
   firstBidderReward,
   listingPhase,
   nextStep,
@@ -17,9 +20,12 @@ import {
   roundMoney,
   sensitivityCheck,
   settlement,
+  simulatedClaim,
   validateSchedule,
 } from "./engine.js";
 import { createSeed } from "./seed.js";
+import { nowMs, setClockOffset } from "./clock.js";
+import { migrateState, skuFor } from "./state.js";
 import { TONES } from "./images/tones.js";
 
 const KEY = "ram.prototype.v1";
@@ -38,6 +44,7 @@ const AUDIENCE_SHORT = {
 };
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const LOT_MEDIA = {
+  "lot-lastcall": ["headphones", "Black over-ear headphones"],
   "lot-example": ["towels", "Drawn mark for Millhouse shop towels"],
   "lot-gloves": ["gloves", "Drawn mark for MedPro nitrile gloves"],
   "lot-lights": ["lights", "Drawn mark for Northbeam shop lights"],
@@ -55,6 +62,7 @@ const LOT_MEDIA = {
   "lot-headphones": ["headphones", "Black over-ear headphones"],
 };
 
+let loadNote = "";
 let state = loadState();
 const ui = {
   q: "",
@@ -82,15 +90,24 @@ let lastSig = "";
 let menuStamp = 0;
 
 function loadState() {
+  let loaded;
   try {
     const raw = localStorage.getItem(KEY);
-    if (!raw) return createSeed();
-    const parsed = JSON.parse(raw);
-    if (!parsed || parsed.version !== 1 || !Array.isArray(parsed.listings) || !Array.isArray(parsed.users)) return createSeed();
-    return parsed;
+    if (!raw) loaded = createSeed();
+    else {
+      const parsed = JSON.parse(raw);
+      try {
+        loaded = migrateState(parsed);
+      } catch (err) {
+        loadNote = "Your saved demo was from an older version, so the sample data was restored.";
+        loaded = createSeed();
+      }
+    }
   } catch (err) {
-    return createSeed();
+    loaded = createSeed();
   }
+  setClockOffset(loaded.lab && loaded.lab.clockOffset);
+  return loaded;
 }
 
 function loadPresenter() {
@@ -123,7 +140,8 @@ const TOUR = [
   { title: "Start with the shop towels", body: "Open Shop towel cases, then press Play the price clock. The price starts at $100 and steps down as sample bids come in.", target: "start", hash: "#/" },
   { title: "The price clock", body: "The big number is the price right now. It drops when more units are claimed. The boxes show the price at each quantity. Press Play the price clock to watch it move.", target: "clock", hash: "#/listing/lot-example" },
   { title: "Placing a bid", body: "You are now Jordan, a shop owner. Enter how many you want and the most you will pay per unit. If that is at least the price on the clock, you are in right away.", target: "bid", hash: "#/listing/lot-example", user: "u-jordan" },
-  { title: "Pending bids", body: "A lower bid waits. On the glove lot, some bids are waiting. If enough waiting bids reach their price together, they all get in and the price drops. If time runs out first, they do not get the item.", target: "pending", hash: "#/listing/lot-gloves", user: "u-jordan" },
+  { title: "Pending bids", body: "A lower bid waits. On the glove lot, some bids are waiting. If enough waiting bids reach their price together, they all get in and the price drops. If time runs out first, they do not get the item, unless the lot has last call (next step).", target: "pending", hash: "#/listing/lot-gloves", user: "u-jordan" },
+  { title: "Last call", body: "When time runs out with units left, buyers who bid but did not fill are offered those units at the final price. Here, press Jump to close, then Claim. You tap to claim because the price can be above your bid. Units go in the order of the original bids.", target: "lastcall", hash: "#/listing/lot-lastcall", user: "u-jordan" },
   { title: "Sellers list a lot", body: "You are Morgan again. A seller sets how many, the high price, the lowest price, who may buy, and shipping. The unit cost stays private.", target: "sell", hash: "#/sell", user: "u-morgan" },
   { title: "The profit calculator", body: "Only the seller sees this. It estimates the final price, the profit per day, and what happens if 20% fewer units sell. The figures are a sample, not a forecast.", target: "calc", hash: "#/calculator/lot-example", user: "u-morgan" },
   { title: "The wish list", body: "Buyers write what they want and how many. Sellers see the same counts. When a matching lot appears, a buyer who asked for an alert gets one.", target: "wishlist", hash: "#/wishlist", user: "u-morgan" },
@@ -140,7 +158,20 @@ function userById(id) { return state.users.find((user) => user.id === id); }
 function findListing(id) { return state.listings.find((listing) => listing.id === id); }
 function bidsFor(listing) { return state.bids.filter((bid) => bid.listingId === listing.id); }
 function bookOf(listing) { return clearBook({ quantity: listing.quantity, schedule: listing.schedule, bids: bidsFor(listing) }); }
-function phaseOf(listing, now = Date.now()) { return listingPhase(listing, bookOf(listing), now); }
+function lastCallOf(listing, now = nowMs(), book = bookOf(listing)) {
+  return closeOut({
+    listing,
+    book,
+    bids: bidsFor(listing),
+    claims: (listing.lastCall && listing.lastCall.claims) || {},
+    now,
+    autoClaim: ({ bid, qtyOffered, price }) => (userById(bid.userId)?.simulated ? simulatedClaim({ bid, qtyOffered, price }) : undefined),
+  });
+}
+function phaseOf(listing, now = nowMs()) {
+  const book = bookOf(listing);
+  return listingPhase(listing, book, now, lastCallOf(listing, now, book));
+}
 function signature() { return state.listings.map((listing) => `${listing.id}:${phaseOf(listing)}:${listing.end}`).join("|"); }
 function isOwnListing(listing) { return me().id === listing.sellerId; }
 function canSeePending(listing) { return listing.showPending || isOwnListing(listing); }
@@ -156,9 +187,9 @@ function formatRemain(ms) {
   return hours > 0 ? `${hours}h ${mins}m ${secs}s` : `${mins}m ${secs}s`;
 }
 
-function clockText(phase, start, end, now = Date.now()) {
+function clockText(phase, start, end, now = nowMs()) {
   if (phase === "upcoming") return `Opens in ${formatRemain(start - now)}`;
-  if (phase === "live") return `${formatRemain(end - now)} left`;
+  if (phase === "live" || phase === "closeout") return `${formatRemain(end - now)} left`;
   return "Closed";
 }
 
@@ -306,6 +337,7 @@ function stopPlay() {
 
 function resetDemo() {
   stopPlay();
+  setClockOffset(0);
   state = createSeed();
   ui.sell = null;
   ui.calc = null;
@@ -354,12 +386,12 @@ function addSampleBid(listing, mode) {
   }
   const user = makeSimUser(listing);
   state.bids.push({
-    id: `sim-bid-${state.simSerial}-${Date.now().toString(36)}`,
+    id: `sim-bid-${state.simSerial}-${nowMs().toString(36)}`,
     listingId: listing.id,
     userId: user.id,
     quantity,
     maxPrice,
-    time: Date.now(),
+    time: nowMs(),
     shippingMethodId: listing.shipping[0].id,
     extendedWarranty: false,
     simulated: true,
@@ -387,8 +419,10 @@ function startPlay(listingId) {
 function ordersFor(listing) {
   if (phaseOf(listing) !== "closed") return [];
   const book = bookOf(listing);
+  const call = lastCallOf(listing, nowMs(), book);
+  const awarded = new Map(call.awards.map((row) => [row.bidId, row.quantity]));
   const reward = firstBidderReward({ bonus: listing.bonus, floorPrice: listing.floorPrice, quantity: listing.quantity, book });
-  return book.fills.map((fill) => {
+  const make = (fill, lastCallQty) => {
     const bid = state.bids.find((row) => row.id === fill.bidId);
     const buyer = userById(bid.userId);
     const method = listing.shipping.find((row) => row.id === bid.shippingMethodId) || listing.shipping[0];
@@ -398,20 +432,31 @@ function ordersFor(listing) {
       unitPrice: book.clockPrice, quantity: fill.quantity, bonusOff,
       shippingCost: method.cost, insuranceRate: listing.insuranceRate, insuranceMin: listing.insuranceMin, warrantyPerUnit: warranty,
     });
-    return { fill, bid, buyer, method, reward: bonusOff ? reward : null, bill };
+    return { fill, bid, buyer, method, reward: bonusOff ? reward : null, bill, lastCallQty };
+  };
+  const rows = book.fills.map((fill) => {
+    const extra = awarded.get(fill.bidId) || 0;
+    return make({ ...fill, quantity: fill.quantity + extra }, extra);
   });
+  const filledIds = new Set(book.fills.map((fill) => fill.bidId));
+  for (const award of call.awards) {
+    if (filledIds.has(award.bidId)) continue;
+    const bid = state.bids.find((row) => row.id === award.bidId);
+    rows.push(make({ bidId: bid.id, userId: bid.userId, quantity: award.quantity, maxPrice: bid.maxPrice, time: bid.time }, award.quantity));
+  }
+  return rows;
 }
 
 function notifyMatches(listing) {
   for (const wish of state.wishes) {
     if (!wish.notify || wish.userId === listing.sellerId || !wishMatches(listing, wish)) continue;
     state.notifications.unshift({
-      id: `n-${Date.now().toString(36)}-${wish.id}`,
+      id: `n-${nowMs().toString(36)}-${wish.id}`,
       userId: wish.userId,
       listingId: listing.id,
       title: `${listing.brand} ${listing.model} is listed`,
       body: `${listing.title} is on the catalogue. You asked for ${wish.quantity}.`,
-      createdAt: Date.now(),
+      createdAt: nowMs(),
       read: false,
     });
   }
@@ -654,8 +699,14 @@ function howView() {
       <section class="panel">
         <h2>A bid now, or a bid that waits</h2>
         <p><strong>Immediate.</strong> Your top price is at least the price on the clock. You are in right away. If the price later falls, you pay the lower price too.</p>
-        <p><strong>Pending.</strong> Your top price is lower than the clock. You wait. If enough waiting bids together reach that price, they are all taken and the price drops. One buyer can even take the whole lot at the lowest price and end it at once. If the sale ends before the price falls that far, a waiting bid does not get the item.</p>
+        <p><strong>Pending.</strong> Your top price is lower than the clock. You wait. If enough waiting bids together reach that price, they are all taken and the price drops. One buyer can even take the whole lot at the lowest price and end it at once. If the sale ends before the price falls that far, a waiting bid does not get the item, unless last call is on (below).</p>
         <p>Higher offers are filled first. If two offers match, the earlier one is first.</p>
+      </section>
+      <section class="panel">
+        <h2>Last call for unsold units</h2>
+        <p>Sometimes time runs out with units left. With last call on, every buyer who bid but did not fill gets one more chance. They are offered their unfilled units at the <strong>final price</strong>, the same price everyone already paid. The price never goes below the seller’s floor.</p>
+        <p>A buyer has to tap <strong>Claim</strong>, because the final price can be above what they bid. Nobody is charged without that tap, and passing costs nothing. If more units are claimed than are left, they go in the order of the original bids: highest maximum first, then earliest. A claim is a normal order with a <em>Last call</em> tag.</p>
+        <p>New lots have last call on for 2 hours. <a href="#/listing/lot-lastcall">Try it on the headphone lot</a>: press Jump to close, switch to Jordan Blake, and claim.</p>
       </section>
       <section class="panel"><h2>What a seller sets</h2><p>How many units, how they are packed, the high price, the lowest price they will take, and the steps in between. Also when it starts, how long it runs, who may buy, where it ships, the shipping choices, the warranty, and an optional thank-you for the first bidder if the lot sells out at the lowest price. The seller’s own cost is private. There is no fee to list.</p></section>
       <section class="panel"><h2>What a buyer does</h2><p>Look through the catalogue. Check the lowest price before you bid. Enter a quantity and the most you will pay. Shipping and insurance are shown first, then added to the final price. You can also list what you want. Sellers see how many people asked, and you can be told when a match is listed.</p></section>
@@ -690,7 +741,7 @@ function filtered() {
 }
 function rank(listing) {
   const phase = phaseOf(listing);
-  return (phase === "live" ? 0 : phase === "upcoming" ? 1 : 2) * 2 + (listing.audienceId === "wh-retail" ? 0 : 1);
+  return (phase === "live" || phase === "closeout" ? 0 : phase === "upcoming" ? 1 : 2) * 2 + (listing.audienceId === "wh-retail" ? 0 : 1);
 }
 function catalogueHint() {
   const rows = filtered();
@@ -714,7 +765,7 @@ function catalogue() {
     <div class="finder">
       <div class="grow"><label class="visually-hidden" for="filter-q">Search</label><input id="filter-q" data-filter="q" value="${esc(ui.q)}" placeholder="Search" /></div>
       <label class="visually-hidden" for="filter-status">Status</label>
-      <select id="filter-status" data-filter="status" aria-label="Status"><option value="">All</option>${[["live", "Live"], ["upcoming", "Upcoming"], ["closed", "Closed"]].map(([key, label]) => `<option value="${key}"${ui.status === key ? " selected" : ""}>${label}</option>`).join("")}</select>
+      <select id="filter-status" data-filter="status" aria-label="Status"><option value="">All</option>${[["live", "Live"], ["closeout", "Last call"], ["upcoming", "Upcoming"], ["closed", "Closed"]].map(([key, label]) => `<option value="${key}"${ui.status === key ? " selected" : ""}>${label}</option>`).join("")}</select>
       <button type="button" class="icon-btn" id="filter-toggle" data-action="filters-toggle" aria-expanded="${ui.filtersOpen ? "true" : "false"}" aria-controls="filter-extra" aria-label="Filter lots">${icon("filter")}${filtersOn ? `<span class="count">•</span>` : ""}</button>
     </div>
     <div id="filter-extra" class="filter-extra"${ui.filtersOpen ? "" : " hidden"}>
@@ -738,7 +789,7 @@ function card(listing, first) {
   const upcoming = nextStep(listing.schedule, book.units);
   const rating = averageStars(listing.sellerId);
   const left = listing.quantity - book.units;
-  const shown = phase === "closed" ? book.clockPrice : phase === "live" ? book.clockPrice : listing.schedule[0].price;
+  const shown = phase === "closed" || phase === "closeout" || phase === "live" ? book.clockPrice : listing.schedule[0].price;
   const facts = phase === "live"
     ? `<div><dt>Left</dt><dd>${left} of ${listing.quantity}</dd></div><div><dt>Time left</dt><dd><time data-clock data-phase="live" data-start="${listing.start}" data-end="${listing.end}">${esc(clockText("live", listing.start, listing.end))}</time></dd></div><div><dt>Now</dt><dd>${money(book.clockPrice)}</dd></div><div><dt>Next step</dt><dd>${upcoming ? `${money(upcoming.price)} at ${upcoming.qty}` : "Floor"}</dd></div>`
     : phase === "upcoming"
@@ -747,8 +798,9 @@ function card(listing, first) {
   return `<a class="card" href="#/listing/${esc(listing.id)}"${first ? ' data-tour="catalogue"' : ""}>
     ${picture(listing, "(min-width: 1100px) 360px, (min-width: 700px) 46vw, 100vw", first, "card-photo")}
     <div class="card-body">
-      <div class="card-top"><p class="kicker">${esc(AUDIENCE_SHORT[listing.audienceId] || "")}</p><span class="pill ${phase}">${phase}</span></div>
+      <div class="card-top"><p class="kicker">${esc(AUDIENCE_SHORT[listing.audienceId] || "")}</p><span class="pill ${phase}">${phase === "closeout" ? "last call" : phase}</span></div>
       <h2>${esc(listing.title)}</h2>
+      ${phase === "closeout" ? `<p class="seller-line"><strong>Last call:</strong> bidders who didn't fill can claim at ${money(book.clockPrice)}</p>` : ""}
       <p class="model">${esc(listing.brand)} · ${esc(listing.model)}</p>
       <p class="price">${money(shown)}</p>
       <p class="seller-line">${esc(seller.company)} · ${esc(SELLER_LABEL[seller.sellerType])}${rating ? ` · <span class="stars" aria-label="${rating.toFixed(1)} stars">${stars(rating)}</span>` : ""}</p>
@@ -777,7 +829,9 @@ function listingView(id) {
     const on = probe >= band.from && probe <= band.to;
     return `<li class="band${on ? " on" : ""}"><span class="price">${money(band.price)}</span><span class="seller-line">${unitSpan(band.from, band.to)}</span></li>`;
   }).join("");
-  const priceLabel = phase === "live" ? "Current price" : phase === "upcoming" ? "Opens at" : "Clearing price";
+  const priceLabel = phase === "live" ? "Current price" : phase === "upcoming" ? "Opens at" : phase === "closeout" ? "Final price on offer" : "Clearing price";
+  const call = lastCallOf(listing, nowMs(), book);
+  const callSet = listing.lastCall && listing.lastCall.enabled ? listing.lastCall : null;
   const priceValue = phase === "upcoming" ? listing.schedule[0].price : book.clockPrice;
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Catalogue</a><span aria-hidden="true">·</span><span>${esc(audience.label)}</span></nav>
     ${pageHead(listing.title)}
@@ -786,7 +840,7 @@ function listingView(id) {
     ${picture(listing, "(min-width: 800px) 720px, 100vw", true, "listing-hero")}
     <div class="listing-layout">
       <section class="clock-card">
-        <div class="card-top"><span class="pill ${phase}">${phase === "live" ? "Live" : phase === "upcoming" ? "Upcoming" : "Closed"}</span><span class="seller-line">${esc(seller.company)}</span></div>
+        <div class="card-top"><span class="pill ${phase}">${phase === "live" ? "Live" : phase === "upcoming" ? "Upcoming" : phase === "closeout" ? "Last call" : "Closed"}</span><span class="seller-line">${esc(seller.company)}</span></div>
         <p class="kicker">${priceLabel}</p>
         <p class="now-price" id="clock-price" data-tour="clock">${money(priceValue)}</p>
         <div class="meter" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, (book.units / listing.quantity) * 100))}%"></span></div>
@@ -798,10 +852,12 @@ function listingView(id) {
           <div><dt>Floor</dt><dd>${money(listing.floorPrice)}</dd></div>
           ${phase === "live" ? `<div><dt>Left</dt><dd id="qty-left">${left}</dd></div><div><dt>Time left</dt><dd><time data-clock data-phase="live" data-start="${listing.start}" data-end="${listing.end}">${esc(clockText("live", listing.start, listing.end))}</time></dd></div><div><dt>Next step</dt><dd id="next-step">${upcoming ? `${money(upcoming.price)} · ${upcoming.unitsNeeded === 1 ? "1 more" : `${upcoming.unitsNeeded} more`}` : "Floor reached"}</dd></div>` : ""}
           ${phase === "upcoming" ? `<div><dt>Opens in</dt><dd><time data-clock data-phase="upcoming" data-start="${listing.start}" data-end="${listing.end}">${esc(clockText("upcoming", listing.start, listing.end))}</time></dd></div>` : ""}
-          ${phase === "closed" ? `<div><dt>Filled</dt><dd>${book.units} of ${listing.quantity}</dd></div><div><dt>Reason</dt><dd>${book.soldOut ? "Sold out" : "Time expired"}</dd></div>` : ""}
+          ${phase === "closeout" ? `<div><dt>Filled</dt><dd>${book.units} of ${listing.quantity}</dd></div><div><dt>Last call</dt><dd><time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time></dd></div>` : ""}
+          ${phase === "closed" ? `<div><dt>Filled</dt><dd>${book.units + call.awardedUnits} of ${listing.quantity}${call.awardedUnits ? ` (${call.awardedUnits} at last call)` : ""}</dd></div><div><dt>Reason</dt><dd>${book.soldOut ? "Sold out" : "Time expired"}</dd></div>` : ""}
         </dl>
         <ol class="bands">${bandHtml}</ol>
         <p id="clock-status" class="seller-line" aria-live="polite">${phase === "live" ? `${countUnits(book.units)} filled · ${canSeePending(listing) ? `${countUnits(pendingUnits(listing, book))} pending` : "Pending count hidden by the seller"}` : ""}</p>
+        ${phase === "live" && callSet ? lastCallNote(listing) : ""}
         ${phase === "live" && showDemo(listing) ? demoBar(listing, book) : ""}
         ${shareRow(publicUrl(`#/listing/${listing.id}`), `${listing.brand} ${listing.model} — ${listing.title} on Reverse Auction Marketing`)}
       </section>
@@ -817,6 +873,8 @@ function listingView(id) {
           <div><dt>Shipping</dt><dd>${listing.shipping.map((method) => `${esc(method.name)} ${money(method.cost)} (${esc(method.eta)})`).join("<br />")}</dd></div>
           <div><dt>Insurance</dt><dd>${pct(listing.insuranceRate)} of the goods, minimum ${money(listing.insuranceMin)}</dd></div>
           <div><dt>First bidder</dt><dd>${esc(bonusText(listing.bonus))}</dd></div>
+          <div><dt>Last call</dt><dd>${esc(lastCallText(listing))}</dd></div>
+          <div><dt>SKU</dt><dd>${esc(listing.sku || "—")}</dd></div>
           ${listing.extended ? `<div><dt>Extended warranty</dt><dd>${esc(listing.extended.label)} · ${money(listing.extended.perUnit)} / unit</dd></div>` : ""}
         </dl>
         ${isOwnListing(listing) ? `<p class="private">Your private unit cost is ${money(listing.unitCost)}. Buyers do not see this. <a href="#/calculator/${esc(listing.id)}">Open the profit calculator</a>.</p>` : ""}
@@ -910,10 +968,69 @@ function bidQuoteInner(listing, phase, book) {
     <p class="seller-line">You pay the final clearing price, never more than your maximum, plus shipping and insurance. ${esc(bonusText(listing.bonus))}</p>`;
 }
 
+function lastCallText(listing) {
+  const lc = listing.lastCall;
+  if (!lc || !lc.enabled) return "Off. Units left at the close are not offered again.";
+  const win = LAST_CALL_WINDOWS.find((row) => row.ms === lc.windowMs);
+  const cap = Number(lc.maxUnits) >= 1 ? ` Up to ${lc.maxUnits} units.` : "";
+  return `On. If units are left, bidders who did not fill can claim them at the final price for ${win ? win.label : "a set time"}.${cap}`;
+}
+
+function lastCallNote() {
+  return `<p class="callout" data-tour="lastcall"><strong>Last call is on.</strong> If time runs out with units left, buyers who bid but did not fill are offered them at the final price. They tap to claim. Nobody pays more than that final price.</p>`;
+}
+
+function lastCallBox(listing, book) {
+  const user = me();
+  const call = lastCallOf(listing, nowMs(), book);
+  const ends = `<time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time>`;
+  const head = `<h2 class="section-title">Last call</h2>
+    <p class="field-hint">Time ran out with ${countUnits(listing.quantity - book.units)} unsold. Buyers who bid but did not fill can claim units at the final price, ${money(call.price)}, the same price everyone else pays. ${ends}.</p>`;
+  const shortcut = `<p><button type="button" class="btn" data-action="lc-end" data-id="${esc(listing.id)}">Demo shortcut: end last call now</button></p>`;
+  if (isOwnListing(listing)) {
+    const answered = call.statuses.filter((row) => row.status !== "offered").length;
+    return `${head}<p>${call.offers.length === 1 ? "1 buyer was" : `${call.offers.length} buyers were`} offered units. ${answered} answered. ${countUnits(call.awardedUnits)} claimed so far at ${money(call.price)}.</p>
+      <p class="private">Anything not claimed when last call ends goes back to your stock. The price never drops below your floor of ${money(listing.floorPrice)}.</p>${shortcut}`;
+  }
+  const offer = call.offers.find((row) => row.userId === user.id);
+  if (!offer) return `${head}<p>Only buyers who bid on this lot and did not fill are offered units. That is not you, so there is nothing to do here.</p>${shortcut}`;
+  const mine = call.statuses.find((row) => row.bidId === offer.bidId);
+  const bid = state.bids.find((row) => row.id === offer.bidId);
+  const method = listing.shipping.find((row) => row.id === bid.shippingMethodId) || listing.shipping[0];
+  const quote = orderMoney({ unitPrice: call.price, quantity: offer.qtyOffered, shippingCost: method.cost, insuranceRate: listing.insuranceRate, insuranceMin: listing.insuranceMin });
+  const chosen = mine && mine.qtyClaimed > 0 ? mine.qtyClaimed : offer.qtyOffered;
+  const options = Array.from({ length: offer.qtyOffered }, (_, i) => i + 1).map((n) => `<option value="${n}"${n === chosen ? " selected" : ""}>${n}</option>`).join("");
+  const picker = offer.qtyOffered > 1
+    ? `<div class="field"><label for="lc-qty">How many do you want?</label><select id="lc-qty">${options}</select></div>`
+    : `<input type="hidden" id="lc-qty" value="1" />`;
+  const state2 = !mine || mine.status === "offered" ? "" : mine.status === "declined" ? `<p class="ok">You passed. Nothing is charged.</p>` : `<p class="ok">You claimed ${countUnits(mine.qtyClaimed)}. It is settled when last call ends, or once everyone offered has answered. You can change your answer until then.</p>`;
+  const above = offer.aboveBid
+    ? `<p class="callout"><strong>This is ${money(offer.price - offer.maxPrice)} above your bid.</strong> You bid up to ${money(offer.maxPrice)} and the final price is ${money(offer.price)}. You only pay it if you tap Claim.</p>`
+    : `<p class="callout">The final price, ${money(offer.price)}, is within your bid of ${money(offer.maxPrice)}.</p>`;
+  return `${head}
+    <div class="lastcall-card" data-tour="lastcall-claim">
+      <p><strong>You bid for ${countUnits(bid.quantity)} and did not fill. ${countUnits(offer.qtyOffered)} ${offer.qtyOffered === 1 ? "is" : "are"} on offer to you at ${money(offer.price)} each.</strong></p>
+      ${above}
+      <p class="seller-line">For ${offer.qtyOffered}: goods ${money(quote.gross)} · shipping ${money(quote.shipping)} · insurance ${money(quote.insurance)} · total ${money(quote.total)}</p>
+      ${state2}
+      ${picker}
+      <div class="btn-row">
+        <button type="button" class="btn primary" data-action="lc-claim" data-id="${esc(listing.id)}">${mine && mine.qtyClaimed > 0 ? "Update my claim" : `Claim at ${money(offer.price)} each`}</button>
+        <button type="button" class="btn" data-action="lc-pass" data-id="${esc(listing.id)}">No thanks</button>
+      </div>
+      <p class="seller-line">If more units are claimed than are left, they go in the order of the original bids: highest maximum first, then earliest.</p>
+    </div>${shortcut}`;
+}
+
 function bidBox(listing, phase, book) {
   const user = me();
   if (phase === "upcoming") return `<h2 class="section-title">Bidding opens later</h2><p class="field-hint">You can read the lowest price now. Bids open when the start time arrives.</p><p>The lowest price is ${money(listing.floorPrice)}. Shipping is quoted once the lot is live.</p>`;
-  if (phase === "closed") return `<h2 class="section-title">This lot has closed</h2><p class="field-hint">No more bids. Filled buyers all pay the final price.</p><p>${book.units ? `${countUnits(book.units)} sold at ${money(book.clockPrice)}.` : "No bids were filled."} ${book.soldOut ? "It sold out." : "Time ran out."}</p><p><a href="#/orders">See the orders</a></p>`;
+  if (phase === "closeout") return lastCallBox(listing, book);
+  if (phase === "closed") {
+    const call = lastCallOf(listing, nowMs(), book);
+    const more = call.awardedUnits ? ` ${countUnits(call.awardedUnits)} more were claimed at last call, at the same price.` : "";
+    return `<h2 class="section-title">This lot has closed</h2><p class="field-hint">No more bids. Filled buyers all pay the final price.</p><p>${book.units ? `${countUnits(book.units)} sold at ${money(book.clockPrice)}.` : "No bids were filled."}${more} ${book.soldOut ? "It sold out." : "Time ran out."}</p><p><a href="#/orders">See the orders</a></p>`;
+  }
   if (user.role !== "buyer") {
     const who = suggestEntrant(listing);
     return `<h2 class="section-title">You are viewing as the seller</h2><p>Sellers do not bid on their own lot. Switch to ${esc(personLine(who))}. Or press Play the price clock and watch sample bids move the price.</p>`;
@@ -947,8 +1064,15 @@ function bidBox(listing, phase, book) {
     </form>`;
 }
 
+const STATUS_TEXT = {
+  offered: "last call offered",
+  claimed: "last call claimed",
+  declined: "last call declined",
+  "last-call": "got units at last call",
+};
+
 function bidHistory(listing, book, phase) {
-  const rows = settlement({ closed: phase === "closed", book, bids: bidsFor(listing) });
+  const rows = settlement({ closed: phase === "closed", book, bids: bidsFor(listing), lastCall: lastCallOf(listing, nowMs(), book) });
   const visible = rows.filter((row) => {
     const bid = state.bids.find((item) => item.id === row.bidId);
     if (row.status === "pending" && !canSeePending(listing) && bid.userId !== me().id) return false;
@@ -964,7 +1088,7 @@ function bidHistory(listing, book, phase) {
     const showPrice = row.status !== "pending" || isOwnListing(listing) || bid.userId === me().id;
     const pendingMark = index === 0 || row.status === "pending" ? ' data-tour="pending"' : "";
     const useMark = row.status === "pending" && !visible.slice(0, index).some((item) => item.status === "pending");
-    return `<li${useMark || (index === 0 && !visible.some((item) => item.status === "pending")) ? pendingMark : ""}><strong>${esc(buyer?.name || "Buyer")}</strong> · ${esc(buyer?.company || "")}<br />${countUnits(row.quantity || bid.quantity)} · ${esc(row.status)}${showPrice ? ` · max ${money(bid.maxPrice)}` : ""} · ${esc(stamp(bid.time))}${bid.simulated ? " · sample" : ""}</li>`;
+    return `<li${useMark || (index === 0 && !visible.some((item) => item.status === "pending")) ? pendingMark : ""}><strong>${esc(buyer?.name || "Buyer")}</strong> · ${esc(buyer?.company || "")}<br />${countUnits(row.quantity || bid.quantity)} · ${esc(STATUS_TEXT[row.status] || row.status)}${showPrice ? ` · max ${money(bid.maxPrice)}` : ""} · ${esc(stamp(bid.time))}${bid.simulated ? " · sample" : ""}</li>`;
   }).join("")}</ul>`;
 }
 
@@ -980,6 +1104,7 @@ function orderCard(listing, order) {
   const seller = isOwnListing(listing);
   return `<article class="panel" style="margin-top:10px">
     <div class="spread"><strong>${esc(order.buyer.company)}</strong><span>${money(order.bill.total)}</span></div>
+    ${order.lastCallQty ? `<p><span class="tag">Last call</span> ${order.lastCallQty === order.fill.quantity ? "All of these units were" : `${order.lastCallQty} of these units were`} claimed at last call, at the final price.</p>` : ""}
     <p>${order.fill.quantity} × ${money(order.bill.gross / order.fill.quantity)} = ${money(order.bill.gross)}${order.reward ? ` · bonus −${money(order.reward.amountOff)}` : ""}</p>
     <p>Shipping ${esc(order.method.name)} ${money(order.bill.shipping)} · insurance ${money(order.bill.insurance)}${order.bill.warranty ? ` · warranty ${money(order.bill.warranty)}` : ""}</p>
     <p class="seller-line">${esc(order.buyer.address1)}, ${esc(order.buyer.city)} ${esc(order.buyer.region)} ${esc(order.buyer.postal)}</p>
@@ -1017,7 +1142,7 @@ function blankSell() {
     title: "", manufacturer: seller.sellerType === "manufacturer" ? seller.company : "", brand: "", model: "", packaging: "", description: "",
     quantity, startPrice, floorPrice, stepMode: "linear", stepCount,
     schedule: buildLinearSchedule({ startPrice, floorPrice, stepCount, quantity }),
-    start: toLocalInput(Date.now() + 15 * 60 * 1000), hours: 24, audienceId: choices[0]?.id || "",
+    start: toLocalInput(nowMs() + 15 * 60 * 1000), hours: 24, audienceId: choices[0]?.id || "",
     countries: ["Canada"], regions: "", cities: "",
     shipping: [{ id: "ground", name: "Ground", cost: 12, eta: "4–7 days" }],
     insuranceRate: 2, insuranceMin: 1.5, warranty: "Manufacturer warranty, 1 year, on new sealed goods.",
@@ -1217,6 +1342,11 @@ function syncLinear(draft) {
   if (start > floor && quantity >= 1) draft.schedule = buildLinearSchedule({ startPrice: start, floorPrice: floor, stepCount, quantity });
 }
 
+function nextSku() {
+  state.skuSerial = (state.skuSerial || state.listings.length) + 1;
+  return skuFor(state.skuSerial);
+}
+
 function publish() {
   const draft = ensureSell();
   const quantity = Math.floor(Number(draft.quantity));
@@ -1238,7 +1368,7 @@ function publish() {
   if (draft.bonusType === "percent") bonus = { type: "percent", percent: Number(draft.bonusPercent) || 0 };
   const startMs = new Date(draft.start).getTime();
   const listing = {
-    id: `lot-${Date.now().toString(36)}`,
+    id: `lot-${nowMs().toString(36)}`,
     sellerId: me().id,
     title: draft.title.trim(),
     manufacturer: draft.manufacturer.trim(),
@@ -1255,13 +1385,15 @@ function publish() {
     audienceId: draft.audienceId,
     unitCost: roundMoney(draft.unitCost),
     geo: { countries: [...draft.countries], regions: splitList(draft.regions), cities: splitList(draft.cities) },
-    shipping: draft.shipping.map((method) => ({ id: method.id || `ship-${Date.now().toString(36)}`, name: String(method.name).trim(), cost: roundMoney(method.cost), eta: String(method.eta).trim() || "See seller" })),
+    shipping: draft.shipping.map((method) => ({ id: method.id || `ship-${nowMs().toString(36)}`, name: String(method.name).trim(), cost: roundMoney(method.cost), eta: String(method.eta).trim() || "See seller" })),
     insuranceRate: Math.max(0, Number(draft.insuranceRate) || 0) / 100,
     insuranceMin: roundMoney(draft.insuranceMin),
     warranty: draft.warranty.trim(),
     extended: draft.extendedLabel.trim() && Number(draft.extendedPerUnit) > 0 ? { label: draft.extendedLabel.trim(), perUnit: roundMoney(draft.extendedPerUnit) } : null,
     bonus,
     showPending: !!draft.showPending,
+    sku: nextSku(),
+    lastCall: { ...LAST_CALL_DEFAULTS },
   };
   state.listings.unshift(listing);
   const beforeNotes = state.notifications.length;
@@ -1456,14 +1588,14 @@ function ordersView() {
   const closed = state.listings.filter((listing) => phaseOf(listing) === "closed");
   const sellerOrders = user.role === "seller" ? closed.filter((listing) => listing.sellerId === user.id).flatMap((listing) => ordersFor(listing).map((order) => ({ listing, order }))) : [];
   const buyerOrders = closed.flatMap((listing) => ordersFor(listing).filter((order) => order.buyer.id === user.id).map((order) => ({ listing, order })));
-  const liveBids = state.bids.filter((bid) => bid.userId === user.id && phaseOf(findListing(bid.listingId)) === "live");
+  const liveBids = state.bids.filter((bid) => bid.userId === user.id && ["live", "closeout"].includes(phaseOf(findListing(bid.listingId))));
   return `${pageHead("Orders")}
     <p class="screen-hint">${user.role === "seller" ? "Finished sales, with shipping and insurance, and a sample mailing label." : "Your filled bids, with shipping and insurance added to the final price."}</p>
     ${liveBids.length ? `<h2 class="section-title">Live bids</h2><ul class="bid-list">${liveBids.map((bid) => {
       const listing = findListing(bid.listingId);
       const book = bookOf(listing);
-      const row = settlement({ closed: false, book, bids: [bid] })[0];
-      return `<li><a href="#/listing/${esc(listing.id)}">${esc(listing.title)}</a> · ${countUnits(bid.quantity)} · ${esc(row.status)} · max ${money(bid.maxPrice)}</li>`;
+      const row = settlement({ closed: false, book, bids: [bid], lastCall: lastCallOf(listing, nowMs(), book) })[0];
+      return `<li><a href="#/listing/${esc(listing.id)}">${esc(listing.title)}</a> · ${countUnits(bid.quantity)} · ${esc(STATUS_TEXT[row.status] || row.status)} · max ${money(bid.maxPrice)}</li>`;
     }).join("")}</ul>` : ""}
     <div class="orders" style="margin-top:12px">${(user.role === "seller" ? sellerOrders : buyerOrders).map(({ listing, order }) => `<div><p class="kicker">${esc(listing.title)}</p>${orderCard(listing, order)}</div>`).join("") || `<p class="empty">No filled orders yet. ${user.role === "seller" ? "The copy-paper lot is already closed if you want a label and a rating." : "Bid on a live lot, or switch to Jordan Blake to see the finished copy-paper order."}</p>`}</div>`;
 }
@@ -1512,7 +1644,7 @@ function placeBid(listingId) {
     existing.extendedWarranty = !!draft.extendedWarranty;
   } else {
     state.bids.push({
-      id: `bid-${Date.now().toString(36)}`, listingId: listing.id, userId: user.id, quantity, maxPrice, time: Date.now(),
+      id: `bid-${nowMs().toString(36)}`, listingId: listing.id, userId: user.id, quantity, maxPrice, time: nowMs(),
       shippingMethodId: draft.shippingMethodId, extendedWarranty: !!draft.extendedWarranty,
     });
   }
@@ -1533,7 +1665,7 @@ function saveRating(form) {
   const to = form.dataset.to;
   const existing = state.ratings.find((row) => row.listingId === listingId && row.fromUserId === me().id && row.toUserId === to);
   if (existing) { existing.stars = starsValue; existing.comment = comment; }
-  else state.ratings.push({ id: `r-${Date.now().toString(36)}`, listingId, fromUserId: me().id, toUserId: to, stars: starsValue, comment, createdAt: Date.now() });
+  else state.ratings.push({ id: `r-${nowMs().toString(36)}`, listingId, fromUserId: me().id, toUserId: to, stars: starsValue, comment, createdAt: nowMs() });
   persist();
   toast("Rating saved");
   render({ keepScroll: true });
@@ -1546,7 +1678,7 @@ function addWish(form) {
   const quantity = Math.floor(Number(data.get("quantity")));
   if (!name || !(quantity >= 1)) return toast("Name the item and a quantity.");
   state.wishes.push({
-    id: `w-${Date.now().toString(36)}`, userId: me().id, name,
+    id: `w-${nowMs().toString(36)}`, userId: me().id, name,
     manufacturer: String(data.get("manufacturer") || "").trim(),
     brand: String(data.get("brand") || "").trim(),
     model: String(data.get("model") || "").trim(),
@@ -1729,15 +1861,39 @@ function onClick(event) {
   }
   if (action === "sim-end") {
     const listing = findListing(el.dataset.id);
-    listing.end = Date.now() - 1000;
+    listing.end = nowMs() - 1000;
     stopPlay();
     persist();
-    toast("Jumped to the close. Pending bids that never reached their price are rejected.");
+    const callNow = lastCallOf(listing);
+    toast(callNow.open ? "Jumped to the close. Last call is open for bidders who did not fill." : "Jumped to the close. Pending bids that never reached their price are rejected.");
     render({ keepScroll: true });
     return;
   }
+  if (action === "lc-claim" || action === "lc-pass") {
+    const listing = findListing(el.dataset.id);
+    const offer = listing && lastCallOf(listing).offers.find((row) => row.userId === me().id);
+    if (!listing || phaseOf(listing) !== "closeout" || !offer) { toast("Last call is not open for you."); render({ keepScroll: true }); return; }
+    const picked = Math.floor(Number(document.getElementById("lc-qty")?.value));
+    const quantity = action === "lc-pass" ? 0 : Math.max(1, Math.min(offer.qtyOffered, picked || offer.qtyOffered));
+    listing.lastCall.claims = { ...(listing.lastCall.claims || {}), [offer.bidId]: { quantity, at: nowMs() } };
+    persist();
+    const done = phaseOf(listing) === "closed";
+    toast(quantity === 0 ? "No problem. Nothing is charged." : done ? "Claimed. Everyone offered has answered, so it is settled and your order is ready." : "Claimed. It is settled when last call ends, in the order of the original bids.");
+    render({ keepScroll: true });
+    return;
+  }
+  if (action === "lc-end") {
+    const listing = findListing(el.dataset.id);
+    if (listing && phaseOf(listing) === "closeout") {
+      listing.lastCall.endedAt = nowMs();
+      persist();
+      toast("Last call ended. Unclaimed units go back to the seller.");
+      render({ keepScroll: true });
+    }
+    return;
+  }
   if (action === "remove-wish") { state.wishes = state.wishes.filter((wish) => wish.id !== el.dataset.id); persist(); render({ keepScroll: true }); return; }
-  if (action === "add-ship") { ensureSell().shipping.push({ id: `ship-${Date.now().toString(36)}`, name: "Freight", cost: 20, eta: "5–8 days" }); render({ keepScroll: true }); return; }
+  if (action === "add-ship") { ensureSell().shipping.push({ id: `ship-${nowMs().toString(36)}`, name: "Freight", cost: 20, eta: "5–8 days" }); render({ keepScroll: true }); return; }
   if (action === "remove-ship") {
     const draft = ensureSell();
     if (draft.shipping.length > 1) draft.shipping.splice(Number(el.dataset.index), 1);
@@ -1932,7 +2088,7 @@ function onSubmit(event) {
 }
 
 function updateClocks() {
-  const now = Date.now();
+  const now = nowMs();
   document.querySelectorAll("[data-clock]").forEach((node) => {
     node.textContent = clockText(node.dataset.phase, Number(node.dataset.start), Number(node.dataset.end), now);
   });
@@ -2059,6 +2215,7 @@ if (!location.hash) history.replaceState(null, "", "#/");
 loadPresenter();
 ui.welcome = !tourSeen();
 render({ welcome: ui.welcome, focusDialog: ui.welcome });
+if (loadNote) toast(loadNote);
 window.setInterval(() => {
   updateClocks();
   const sig = signature();

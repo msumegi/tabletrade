@@ -377,6 +377,10 @@ a:hover { color: var(--ink); }
 .pill.live { background: var(--live-bg); color: var(--live); }
 .pill.upcoming { background: var(--soon-bg); color: var(--soon); }
 .pill.closed { background: var(--closed-bg); color: var(--closed); }
+.pill.closeout { background: #f3e3cf; color: var(--brass-deep); }
+.tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #f3e3cf; color: var(--brass-deep); font-size: 0.8rem; font-weight: 650; }
+.lastcall-card { display: grid; gap: 10px; }
+.lastcall-card p { margin: 0; }
 .price { font-family: var(--serif); font-weight: 560; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; margin: 0; }
 .card .price { font-size: 1.45rem; }
 .now-price { font-size: clamp(2.4rem, 8vw, 4rem); color: var(--live); line-height: 0.9; margin: 2px 0 6px; }
@@ -575,7 +579,7 @@ a:hover { color: var(--ink); }
   .page-title { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-top: 12px; }
   .listing-layout { grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.85fr); align-items: start; }
   .bid-card { position: sticky; top: calc(var(--header, 88px) + 12px); }
-  .detail-card { grid-column: 1 / -1; }
+  .detail-card { grid-column: 1 / -1; position: relative; z-index: 1; }
   .listing-hero { max-height: 320px; grid-column: 1 / -1; }
   .form-grid { grid-template-columns: 1fr 1fr; }
   .form-grid .wide { grid-column: 1 / -1; }

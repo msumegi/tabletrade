@@ -1,4 +1,6 @@
-import { buildLinearSchedule } from "./engine.js";
+import { buildLinearSchedule, LAST_CALL_DEFAULTS } from "./engine.js";
+import { nowMs } from "./clock.js";
+import { STATE_VERSION, skuFor } from "./state.js";
 
 const hour = 60 * 60 * 1000;
 const day = 24 * hour;
@@ -7,7 +9,7 @@ function ship(methods) {
   return methods.map((row) => ({ eta: "3–6 days", ...row }));
 }
 
-export function createSeed(now = Date.now()) {
+export function createSeed(now = nowMs()) {
   const users = [
     {
       id: "u-morgan",
@@ -594,9 +596,46 @@ export function createSeed(now = Date.now()) {
       bonus: { type: "amount", amount: 20 },
       showPending: true,
     },
+    {
+      id: "lot-lastcall",
+      sellerId: "u-morgan",
+      title: "Wireless headphones, case of 10",
+      manufacturer: "Tideline Audio",
+      brand: "Tideline",
+      model: "TL-40",
+      packaging: "Case of 10 retail boxes",
+      description: "The last-call example. Seven units are filled at $90 and two shops bid lower. Press Jump to close, then switch to Jordan Blake and claim the last-call offer.",
+      quantity: 10,
+      floorPrice: 80,
+      schedule: [
+        { qty: 0, price: 120 },
+        { qty: 2, price: 110 },
+        { qty: 4, price: 100 },
+        { qty: 7, price: 90 },
+        { qty: 10, price: 80 },
+      ],
+      stepMode: "custom",
+      start: now - 20 * 60 * 1000,
+      end: now + 3 * hour,
+      audienceId: "wh-retail",
+      unitCost: 62,
+      geo: { countries: ["Canada", "United States"], regions: [], cities: [] },
+      shipping: ground(18, "3–6 days"),
+      insuranceRate: 0.02,
+      insuranceMin: 3,
+      warranty: "Manufacturer warranty, 1 year.",
+      extended: null,
+      bonus: { type: "none" },
+      showPending: true,
+    },
   ];
 
   const bids = [
+    bid("lc1", "lot-lastcall", "u-dana", 3, 100, now - 19 * 60 * 1000, true),
+    bid("lc2", "lot-lastcall", "u-chris", 2, 95, now - 17 * 60 * 1000, true),
+    bid("lc3", "lot-lastcall", "u-avery", 2, 90, now - 14 * 60 * 1000, true),
+    bid("lc4", "lot-lastcall", "u-jordan", 1, 85, now - 9 * 60 * 1000),
+    bid("lc5", "lot-lastcall", "u-casey", 1, 82, now - 6 * 60 * 1000),
     bid("g1", "lot-gloves", "u-jordan", 6, 48, now - 90 * 60 * 1000),
     bid("g2", "lot-gloves", "u-dana", 4, 48, now - 70 * 60 * 1000),
     bid("g3", "lot-gloves", "u-chris", 3, 48, now - 40 * 60 * 1000),
@@ -683,8 +722,16 @@ export function createSeed(now = Date.now()) {
     },
   ];
 
+  // Last call is on for every sample lot except the finished copy-paper lot, which stays as the classic example.
+  listings.forEach((listing, index) => {
+    listing.sku = skuFor(index + 1);
+    listing.lastCall = listing.id === "lot-closed" ? { ...LAST_CALL_DEFAULTS, enabled: false } : { ...LAST_CALL_DEFAULTS };
+  });
+
   return {
-    version: 1,
+    version: STATE_VERSION,
+    skuSerial: listings.length,
+    lab: { clockOffset: 0 },
     activeUserId: "u-morgan",
     users,
     listings,
@@ -695,8 +742,9 @@ export function createSeed(now = Date.now()) {
   };
 }
 
-function bid(id, listingId, userId, quantity, maxPrice, time) {
+function bid(id, listingId, userId, quantity, maxPrice, time, simulated = false) {
   return {
+    ...(simulated ? { simulated: true } : {}),
     id,
     listingId,
     userId,
