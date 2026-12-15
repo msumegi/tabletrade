@@ -242,5 +242,10 @@ export function forecast({ listing, target = 90, ...params } = {}) {
   const summary = simulate({ ...params, listing, runs });
   const curve = durationCurve({ ...params, listing, target, curveRuns });
   const sensitivity = sensitivityTable({ ...params, listing, runs: curveRuns });
+  // The headline, the "As set" row and the matching run-time row come from one run, so they show one number.
+  const pick = (r) => ({ units: r.units, finalPrice: r.finalPrice, revenue: r.revenue, profit: r.profit, sellOutChance: r.sellOutChance });
+  if (sensitivity[0] && !sensitivity[0].invalid) sensitivity[0] = { ...sensitivity[0], ...pick(summary) };
+  const same = curve.rows.find((row) => row.hours === params.hours);
+  if (same) Object.assign(same, { units: summary.units, sellThrough: summary.sellThrough, profit: summary.profit, sellOutChance: summary.sellOutChance });
   return { summary, curve, sensitivity, runs };
 }

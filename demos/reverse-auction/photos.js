@@ -74,11 +74,20 @@ async function shrink(bitmap, maxWidth, maxBytes) {
   return out;
 }
 
+const NO_STORAGE = "Photos can't be saved in this browser or mode. Private or incognito windows often turn this off. Everything else in the demo still works.";
+
+/** True when this browser lets the page keep photos (it is false in some private modes). */
+export async function storageReady() {
+  try { await tx("readonly", (s) => s.count()); return true; } catch (err) { return false; }
+}
+
 /** Shrink and save one picture. Resolves to { id } or { error } in plain words. */
 export async function savePhoto(file) {
+  let stage = "read";
   try {
     if (!file || !/^image\//.test(file.type)) return { error: "That file is not a picture." };
     if (file.size > MAX_INPUT_BYTES) return { error: "That picture is over 15 MB. Pick a smaller one." };
+    if (!(await storageReady())) return { error: NO_STORAGE };
     if ((await countPhotos()) >= MAX_PHOTOS_TOTAL) return { error: "This demo keeps up to 40 photos in your browser. Remove one first." };
     const bitmap = await createImageBitmap(file);
     const full = await shrink(bitmap, 1200, 300 * 1024);
@@ -86,11 +95,13 @@ export async function savePhoto(file) {
     if (bitmap.close) bitmap.close();
     if (!full || !thumb) return { error: "That picture could not be shrunk. Try another." };
     const id = `ph-${crypto.randomUUID().slice(0, 12)}`;
+    stage = "save";
     await tx("readwrite", (s) => { s.put(full, `${id}:full`); s.put(thumb, `${id}:thumb`); });
     urls.set(`${id}:full`, URL.createObjectURL(full));
     urls.set(`${id}:thumb`, URL.createObjectURL(thumb));
     return { id, bytes: full.size + thumb.size };
   } catch (err) {
+    if (stage === "save") return { error: err && err.name === "QuotaExceededError" ? "This browser has no room for more photos. Remove one first." : NO_STORAGE };
     return { error: "That picture could not be read here. Try a JPG or PNG." };
   }
 }
