@@ -96,7 +96,8 @@
     // Source answer keys write a numeric answer with its tolerance ("13.333 ± 0.01"). When the
     // learner (or a checker) types the key exactly as written, drop that "± tolerance" tail so the
     // number itself is matched; the input's own data-tol still decides the allowed range.
-    var pm = String(value || "").match(/^\s*(-?[\d.,]+)\s*(?:±|\+\/-)\s*\d*\.?\d+\s*$/);
+    // Also allow a currency prefix ("CA$12.50 ± 0.01") and a minus before or after it.
+    var pm = String(value || "").match(/^\s*(\(?\s*[-\u2212]?\s*(?:CA)?\s*\$?\s*[-\u2212]?\s*[\d.,]+\s*\)?)\s*(?:±|\+\/-)\s*\d*\.?\d+\s*$/i);
     if (pm) value = pm[1];
     var seen = {};
     var cands = [];
@@ -155,6 +156,11 @@
     add(normText(core + "?"));
     add(normText(core + "!"));
     wave3Candidates(raw, add);
+    // Money written with "CA$" after the minus sign ("-CA$15.75", "- CA$15.75"), or in accounting
+    // brackets ("(CA$15.75)", "($15.75)"), is read as the plain negative number. Match-only, and
+    // appended last, so every earlier match is unchanged; the sign itself is never dropped.
+    var money = raw.trim().match(/^(?:[-\u2212]\s*CA\s*\$|\(\s*(?:CA\s*)?\$?)\s*(\d[\d,]*(?:\.\d+)?)\s*(\)?)$/i);
+    if (money && (/^\(/.test(money[0]) === (money[2] === ")"))) add(toFixedNumber("-" + money[1].replace(/,/g, "")));
     return cands;
   }
   // Wave 3 fallbacks (Everyday Math, Project Management, SIN/CRA, GST/HST, Computers, Work English).
