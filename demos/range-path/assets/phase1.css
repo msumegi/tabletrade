@@ -386,3 +386,8 @@
 @media print {
   .p1-cert-frame:has(.p1-cert-course-note) { padding-top: 2rem; padding-bottom: 2rem; }
 }
+/* Health-Care Words (QA m1): its longer certificate print note stays on one line, so the printed
+   certificate fits one Letter landscape page. Scoped to this course; other certificates unchanged. */
+@media print {
+  .p1-cert-frame .p1-cert-course-note[data-course="health-care-words-canada"] { max-width: none; font-size: 0.85rem; }
+}

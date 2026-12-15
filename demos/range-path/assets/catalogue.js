@@ -13792,6 +13792,800 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "health-care-words-canada",
+      "title": "Health-Care Words for Work",
+      "shortTitle": "Health-care words",
+      "navLabel": "Health-care words",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "This is not clinical or certification training. It is not a college diploma, degree, licence or health care aide certificate, and it does not qualify you to give care. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "Not a nursing, health care aide or other professional credential; not affiliated with Alberta Health Services.",
+      "plan": {
+        "id": "health-care-words-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.3,
+        "hoursLabel": "About 17.3 hours in total: 14 lessons of about 64 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.7 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Health-care workplaces and support roles",
+            "sections": [
+              {
+                "id": "about",
+                "title": "What this course is, and what it is not",
+                "optional": false
+              },
+              {
+                "id": "places",
+                "title": "Four kinds of workplaces",
+                "optional": false
+              },
+              {
+                "id": "names",
+                "title": "Patient, resident and client",
+                "optional": false
+              },
+              {
+                "id": "roles",
+                "title": "Support roles",
+                "optional": false
+              },
+              {
+                "id": "scope",
+                "title": "Your job description",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Name the role",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Name the place and the person",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "The care team, and when to tell",
+            "sections": [
+              {
+                "id": "team",
+                "title": "Who is on the care team",
+                "optional": false
+              },
+              {
+                "id": "tell",
+                "title": "Not my task, so I tell",
+                "optional": false
+              },
+              {
+                "id": "say",
+                "title": "What to say to the person",
+                "optional": false
+              },
+              {
+                "id": "ask",
+                "title": "Ask before you do",
+                "optional": false
+              },
+              {
+                "id": "talk",
+                "title": "Team words you will hear",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Kofi gets a request",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A work question",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Places and signs at work",
+            "sections": [
+              {
+                "id": "rooms",
+                "title": "Rooms and places",
+                "optional": false
+              },
+              {
+                "id": "clean-soiled",
+                "title": "Clean and soiled never mix",
+                "optional": false
+              },
+              {
+                "id": "signs",
+                "title": "Signs on doors and walls",
+                "optional": false
+              },
+              {
+                "id": "directions",
+                "title": "Giving directions",
+                "optional": false
+              },
+              {
+                "id": "codes",
+                "title": "Overhead codes and alarms",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the right room",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A sign on the door",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Words for stopping germs",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Why germs matter more here",
+                "optional": false
+              },
+              {
+                "id": "hands",
+                "title": "Hand hygiene",
+                "optional": false
+              },
+              {
+                "id": "ppe",
+                "title": "PPE words",
+                "optional": false
+              },
+              {
+                "id": "clean-words",
+                "title": "Clean, sanitize, disinfect",
+                "optional": false
+              },
+              {
+                "id": "you",
+                "title": "Coughs, sneezes and coming to work sick",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Before the trays go out",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read the label",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Respectful words with residents, patients and clients",
+            "sections": [
+              {
+                "id": "dignity",
+                "title": "Dignity",
+                "optional": false
+              },
+              {
+                "id": "names",
+                "title": "Names, not labels",
+                "optional": false
+              },
+              {
+                "id": "enter",
+                "title": "Knock, name, ask",
+                "optional": false
+              },
+              {
+                "id": "speak",
+                "title": "Speak clearly and kindly",
+                "optional": false
+              },
+              {
+                "id": "differences",
+                "title": "Language, culture and beliefs",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix the words",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Raj enters a room",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Privacy and confidentiality words",
+            "sections": [
+              {
+                "id": "words",
+                "title": "Privacy words",
+                "optional": false
+              },
+              {
+                "id": "law",
+                "title": "The law in Alberta",
+                "optional": false
+              },
+              {
+                "id": "where",
+                "title": "Where not to talk",
+                "optional": false
+              },
+              {
+                "id": "papers",
+                "title": "Papers and screens",
+                "optional": false
+              },
+              {
+                "id": "asked",
+                "title": "When someone asks you",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A question at the door",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A paper on the counter",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Mealtime and diet words",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Why meals need care",
+                "optional": false
+              },
+              {
+                "id": "card",
+                "title": "The diet card",
+                "optional": false
+              },
+              {
+                "id": "allergy",
+                "title": "Allergy words",
+                "optional": false
+              },
+              {
+                "id": "texture",
+                "title": "Texture and drink words",
+                "optional": false
+              },
+              {
+                "id": "dining",
+                "title": "Dining room words",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Two names",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A texture that does not match",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Housekeeping and cleaning words",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Cleaning is care",
+                "optional": false
+              },
+              {
+                "id": "surfaces",
+                "title": "High-touch surfaces",
+                "optional": false
+              },
+              {
+                "id": "products",
+                "title": "Tools and products",
+                "optional": false
+              },
+              {
+                "id": "report",
+                "title": "Things you do not touch",
+                "optional": false
+              },
+              {
+                "id": "floors",
+                "title": "Wet floors and signs",
+                "optional": false
+              },
+              {
+                "id": "waste",
+                "title": "Linen and waste words",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Plan a room",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A full sharps container",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Mobility and safety words",
+            "sections": [
+              {
+                "id": "aids",
+                "title": "Mobility aids",
+                "optional": false
+              },
+              {
+                "id": "help",
+                "title": "What you can and cannot do",
+                "optional": false
+              },
+              {
+                "id": "bells",
+                "title": "Call bells and alarms",
+                "optional": false
+              },
+              {
+                "id": "falls",
+                "title": "Fall-risk words",
+                "optional": false
+              },
+              {
+                "id": "hazards",
+                "title": "Trip hazards",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Mr. Dumont's walker",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A person on the floor",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Front desk words",
+            "sections": [
+              {
+                "id": "desk",
+                "title": "The front desk",
+                "optional": false
+              },
+              {
+                "id": "appointments",
+                "title": "Appointment words",
+                "optional": false
+              },
+              {
+                "id": "card",
+                "title": "The health card",
+                "optional": false
+              },
+              {
+                "id": "checkin",
+                "title": "Check-in words",
+                "optional": false
+              },
+              {
+                "id": "phone",
+                "title": "Phone words",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Book and read back",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A health question on the phone",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Home support visit words",
+            "sections": [
+              {
+                "id": "home",
+                "title": "Working in a client's home",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Home support words",
+                "optional": false
+              },
+              {
+                "id": "plan",
+                "title": "Stay on the plan",
+                "optional": false
+              },
+              {
+                "id": "log",
+                "title": "Write a good visit log",
+                "optional": false
+              },
+              {
+                "id": "guest",
+                "title": "Be a good guest",
+                "optional": false
+              },
+              {
+                "id": "safety",
+                "title": "Your safety at home visits",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A ride to the bank",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A short visit log",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Noticing and reporting changes",
+            "sections": [
+              {
+                "id": "notice",
+                "title": "Why your eyes matter",
+                "optional": false
+              },
+              {
+                "id": "what",
+                "title": "What to watch for",
+                "optional": false
+              },
+              {
+                "id": "fact",
+                "title": "Facts, not guesses",
+                "optional": false
+              },
+              {
+                "id": "how",
+                "title": "How to tell",
+                "optional": false
+              },
+              {
+                "id": "abuse",
+                "title": "Signs of harm",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn a guess into a fact",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Urgent or not?",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Workplace safety words in care settings",
+            "sections": [
+              {
+                "id": "hazard",
+                "title": "Hazard words",
+                "optional": false
+              },
+              {
+                "id": "sharps",
+                "title": "Sharps and exposures",
+                "optional": false
+              },
+              {
+                "id": "strain",
+                "title": "Lifting and strain",
+                "optional": false
+              },
+              {
+                "id": "violence",
+                "title": "Violence and harassment",
+                "optional": false
+              },
+              {
+                "id": "report",
+                "title": "How to report a safety concern",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A near miss",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A visitor shouts",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "A shift in a care setting",
+            "sections": [
+              {
+                "id": "start",
+                "title": "Start of the shift",
+                "optional": false
+              },
+              {
+                "id": "morning",
+                "title": "The morning",
+                "optional": false
+              },
+              {
+                "id": "midday",
+                "title": "Lunch and the afternoon",
+                "optional": false
+              },
+              {
+                "id": "end",
+                "title": "End of the shift",
+                "optional": false
+              },
+              {
+                "id": "next",
+                "title": "Where to go next",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort Lena's choices",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. One clear report",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",

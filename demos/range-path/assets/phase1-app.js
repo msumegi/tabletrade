@@ -541,7 +541,7 @@
           '<div class="p1-cert-crest" aria-hidden="true"><svg viewBox="0 0 32 32" width="44" height="44"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg></div>' +
           '<p class="p1-cert-org">LearnHere · Certificate of Completion</p>' +
           "<h2>" + esc(c.courseTitle) + "</h2>" +
-          (coursePrintNote(c.courseSlug) ? '<p class="p1-cert-course-note">' + esc(coursePrintNote(c.courseSlug)) + "</p>" : "") +
+          (coursePrintNote(c.courseSlug) ? '<p class="p1-cert-course-note" data-course="' + esc(c.courseSlug) + '">' + esc(coursePrintNote(c.courseSlug)) + "</p>" : "") +
           "<p>Awarded to</p>" +
           '<p class="p1-cert-name">' + esc(c.learnerName) + "</p>" +
           "<p>for completing all course lessons and passing the server-graded final examination.</p>" +
