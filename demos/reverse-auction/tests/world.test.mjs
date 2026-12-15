@@ -170,3 +170,26 @@ test("a version 2 save moves to version 3 with an autopilot and lab settings", (
   assert.equal(next.lab.demand, 1);
   assert.equal(ensureLab(next).tick, 0);
 });
+
+test("after a week the saved state holds the whole clock and tick count, and a reload keeps it", () => {
+  const state = fresh("busy");
+  advance(state, WEEK);
+  assert.equal(state.lab.clockOffset, WEEK, "the saved offset is the full week");
+  assert.equal(state.lab.tick, 168, "one tick per simulated hour");
+  const saved = JSON.parse(JSON.stringify(state));
+  const loaded = migrateState(saved);
+  assert.equal(loaded.lab.clockOffset, WEEK);
+  assert.equal(loaded.lab.tick, 168);
+  setClockOffset(0);
+});
+
+test("advancing in 6-hour chunks, as the run button does, gives the same week as hourly", () => {
+  const a = fresh("busy");
+  advance(a, WEEK);
+  const b = fresh("busy");
+  for (let i = 0; i < 28; i += 1) advance(b, 6 * 3600000);
+  assert.deepEqual(a.lab, b.lab);
+  assert.equal(a.bids.length, b.bids.length);
+  assert.equal(a.listings.length, b.listings.length);
+  setClockOffset(0);
+});

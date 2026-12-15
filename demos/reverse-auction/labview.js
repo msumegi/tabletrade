@@ -20,13 +20,14 @@ export function offsetText() {
 export function clockControls(h, running) {
   const off = clockOffset();
   return `<p><strong>${h.esc(h.stamp(nowMs()))}</strong><br /><span class="seller-line">${h.esc(offsetText())}. Simulated clock. In production a server runs this around the clock.</span></p>
+    <p class="field-hint">Reset the clock only puts the time back to now. It does not undo what happened: lots that opened during the fast-forward will look not-yet-open. To start fresh, load a scenario.</p>
     ${running ? `<p class="ok" role="status">Running: ${h.esc(running)}</p>` : ""}
     <div class="btn-row">
       <button type="button" class="btn" data-action="lab-adv" data-ms="${HOUR}">+1 hour</button>
       <button type="button" class="btn" data-action="lab-adv" data-ms="${DAYS}">+1 day</button>
       <button type="button" class="btn primary" data-action="lab-run">Run a week (about 20 seconds)</button>
       <button type="button" class="btn" data-action="lab-stop"${running ? "" : " disabled"}>Stop</button>
-      <button type="button" class="btn" data-action="lab-realtime"${off > 0 ? "" : " disabled"}>Back to real time</button>
+      <button type="button" class="btn" data-action="lab-realtime"${off > 0 ? "" : " disabled"}>Reset the clock only</button>
     </div>`;
 }
 
@@ -85,11 +86,12 @@ function chart(h, series) {
   const max = Math.max(...series.map((row) => row.revenue), 0);
   if (!max) return `<p class="empty">No finished lots in the last 14 days yet. Run the clock and this fills in.</p>`;
   const bars = series.map((row, i) => {
-    const hgt = Math.max(1, Math.round((row.revenue / max) * 88));
+    const hgt = Math.max(1, Math.round((row.revenue / max) * 76));
     return `<rect x="${i * 20 + 2}" y="${94 - hgt}" width="16" height="${hgt}" rx="2" fill="${row.revenue ? "#0d5c48" : "#ddd4c6"}"><title>${h.esc(h.shortDay(row.day))}: ${h.esc(h.money(row.revenue))}</title></rect>`;
   }).join("");
   const total = series.reduce((sum, row) => sum + row.revenue, 0);
-  return `<svg class="chart" viewBox="0 0 282 100" role="img" aria-label="Revenue by day for the last 14 days, ${h.esc(h.money(total))} in all. The best day was ${h.esc(h.money(max))}.">${bars}</svg>
+  const axis = `<text x="2" y="112" font-size="10" fill="#5b5648">${h.esc(h.shortDay(series[0].day))}</text><text x="280" y="112" font-size="10" fill="#5b5648" text-anchor="end">${h.esc(h.shortDay(series[series.length - 1].day))}</text><text x="280" y="10" font-size="10" fill="#5b5648" text-anchor="end">${h.esc(h.money(max))}</text><line x1="0" y1="94.5" x2="282" y2="94.5" stroke="#bfb6a5" stroke-width="0.5"/>`;
+  return `<svg class="chart" viewBox="0 0 282 116" role="img" aria-label="Revenue by day for the last 14 days, ${h.esc(h.money(total))} in all. The best day was ${h.esc(h.money(max))}.">${bars}${axis}</svg>
     <p class="seller-line">Revenue by day, last 14 days, ending ${h.esc(h.shortDay(series[series.length - 1].day))}. Tallest bar ${h.esc(h.money(max))}.</p>`;
 }
 
@@ -121,7 +123,7 @@ export function dashboardView(h, state, user, dash, running) {
     <section class="panel">
       <h2 class="section-title">Autopilot</h2>
       <p class="callout" data-tour="autopilot"><strong>Simulated clock.</strong> A real store would have a server running this around the clock. Here it runs while you move the demo clock. It never prices below your floor, never lists more than you have, and never opens more lots than you allow.</p>
-      <label class="check"><input type="checkbox" data-ap="enabled"${r.enabled ? " checked" : ""} /> Autopilot is on for ${h.esc(user.company)}</label>
+      <label class="check"><input type="checkbox" data-ap="enabled"${r.enabled ? " checked" : ""} /> ${r.enabled ? "Autopilot is on for" : "Turn autopilot on for"} ${h.esc(user.company)}</label>
       <div class="form-grid">
         ${h.fieldBlock({ id: "ap-mode", label: "How it starts lots", hint: "Approve each batch is safest. Fully automatic opens lots by itself.", control: `<select id="ap-mode" data-ap="mode"><option value="approve"${r.mode === "approve" ? " selected" : ""}>Ask me to approve each batch</option><option value="auto"${r.mode === "auto" ? " selected" : ""}>Fully automatic</option></select>` })}
         ${field("ap-hours", "Lot length in hours", "How long each lot stays open.", "lotHours", 'min="1" max="168"')}
