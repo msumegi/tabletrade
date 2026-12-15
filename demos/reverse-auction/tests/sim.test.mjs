@@ -131,3 +131,12 @@ test("forecast bundles the summary, the curve and the table, repeatably", () => 
   assert.equal(a.sensitivity.length, 5);
   assert.match(a.summary.label, /not a prediction/);
 });
+
+test("the headline, the As set row and the matching run-time row show the same numbers", () => {
+  const f = forecast({ listing: listing(), unitCost: 60, reference: 90, target: 80, hours: 24 });
+  const asSet = f.sensitivity.find((row) => row.label === "As set");
+  assert.equal(asSet.sellOutChance, f.summary.sellOutChance);
+  assert.equal(asSet.units.p50, f.summary.units.p50);
+  const row = f.curve.rows.find((r) => r.hours === 24);
+  if (row) assert.equal(row.sellOutChance, f.summary.sellOutChance);
+});
