@@ -33,11 +33,11 @@ import { dashboardView, labView, offsetText } from "./labview.js";
 import { HOUR } from "./world.js";
 import { migrateState, skuFor } from "./state.js";
 import { hoursText } from "./format.js";
-import { bookOfBids, narrate, replayPlan, unitsUntilPrice } from "./replay.js";
+import { bookOfBids, narrate, reopenReplay, replayPlan, unitsUntilPrice } from "./replay.js";
 import { FEE_TIERS as FEE_ROWS, feeTable, saleFee } from "./fees.js";
 import { salesByStep } from "./stats.js";
 import { statsCard } from "./statsview.js";
-import { cleanDetails, defaultDetails, detailsFor, linesToList, linesToSpecs, specsToLines } from "./productinfo.js";
+import { safeLink, cleanDetails, defaultDetails, detailsFor, linesToList, linesToSpecs, specsToLines } from "./productinfo.js";
 import { defaultBuyers, forecast as runForecast } from "./sim.js";
 import { MAX_ROWS, productRowsFromCsv, productsToCsv, templateCsv } from "./csv.js";
 import { draftFromProduct, stockLedger, validateProduct } from "./catalog.js";
@@ -1024,8 +1024,8 @@ function clockHero(listing, phase, book, call, upcoming, left, priceLabel, price
     : phase === "closeout" ? `<time data-clock data-phase="closeout" data-start="${listing.start}" data-end="${call.windowEnd}">${esc(clockText("closeout", listing.start, call.windowEnd))}</time>` : "Closed";
   const timeLabel = phase === "upcoming" ? "Opens in" : phase === "closeout" ? "Last call ends in" : "Time left";
   const tiles = phase === "live"
-    ? `<div><span>Next price</span><b id="next-step">${upcoming ? money(upcoming.price) : "At the floor"}</b><small>${upcoming ? `after ${upcoming.unitsNeeded} more ${upcoming.unitsNeeded === 1 ? "unit" : "units"}` : "it cannot go lower"}</small></div>
-      <div><span>Units left</span><b id="qty-left">${left}</b><small>of ${listing.quantity}${upcoming ? `, ${upcoming.unitsNeeded} at this price` : ""}</small></div>
+    ? `<div><span>Next price</span><b id="next-step">${upcoming ? money(upcoming.price) : "At the floor"}</b><small>${upcoming ? `when ${book.units + upcoming.unitsNeeded} are claimed` : "it cannot go lower"}</small></div>
+      <div><span>Units left</span><b id="qty-left">${left}</b><small>of ${listing.quantity}${upcoming ? (upcoming.unitsNeeded > 1 ? `, ${upcoming.unitsNeeded - 1} more at this price` : ", the next unit drops it") : ""}</small></div>
       <div><span>${timeLabel}</span><b>${time}</b><small>${esc(stamp(listing.end))}</small></div>`
     : `<div><span>Claimed</span><b>${claimed}</b><small>of ${listing.quantity}</small></div>
       <div><span>Floor</span><b>${money(listing.floorPrice)}</b><small>lowest it goes</small></div>
@@ -1066,8 +1066,9 @@ function listingView(id) {
   return `<nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Catalogue</a><span aria-hidden="true">·</span><span>${esc(audience.label)}</span></nav>
     ${pageHead(listing.title)}
     <p class="screen-hint">${listing.example ? "This is the $100 to $70 example. Press Play the price clock." : "The big price is what a filled buyer would pay right now."}</p>
-    <p class="lede">${esc(listing.manufacturer)} · ${esc(listing.brand)} · <span class="model">${esc(listing.model)}</span> · ${esc(listing.packaging)}</p>
+    <p class="lede">${esc(listing.manufacturer)} · ${listing.brand && listing.brand !== listing.manufacturer ? `${esc(listing.brand)} · ` : ""}<span class="model">${esc(listing.model)}</span> · ${esc(listing.packaging)}</p>
     ${clockHero(listing, phase, book, call, upcoming, left, priceLabel, priceValue)}
+    ${listing.replay ? replayPanel(listing, book) : ""}
     ${picture(listing, "(min-width: 800px) 720px, 100vw", true, "listing-hero")}
     <div class="listing-layout">
       <section class="clock-card">
@@ -1107,7 +1108,6 @@ function listingView(id) {
         ${isOwnListing(listing) ? `<p class="private">Your private unit cost is ${money(listing.unitCost)}. Buyers do not see this. <a href="#/calculator/${esc(listing.id)}">Open the profit calculator</a>.</p>` : ""}
         ${productInfo(listing)}
         ${listing.example ? exampleTable(listing, book, isOwnListing(listing)) : ""}
-        ${listing.replay ? replayPanel(listing, book) : ""}
         <div>
           <h2 class="section-title">Bids</h2>
           <p class="field-hint">Every bid inside the price range stays open until the lot ends. Waiting bids are accepted on their own as the clock falls. Higher offers fill first; the same offer goes to whoever bid earlier.</p>
@@ -1189,6 +1189,7 @@ function replayNext(listing) {
   const plan = replayPlan(listing);
   const sims = bidsFor(listing).filter((bid) => bid.simulated);
   const step = plan[sims.length];
+  if (reopenReplay(listing, state.bids, nowMs())) viewMemo = null;
   if (!step || phaseOf(listing) !== "live") return;
   const before = bookOfBids(listing, bidsFor(listing));
   const user = makeSimUser(listing);
@@ -1206,6 +1207,8 @@ function replayNext(listing) {
 function replayReset(listing) {
   const ids = new Set(bidsFor(listing).filter((bid) => bid.simulated).map((bid) => bid.id));
   state.bids = state.bids.filter((bid) => !ids.has(bid.id));
+  reopenReplay(listing, state.bids, nowMs(), true);
+  viewMemo = null;
   ui.replayNote = { ...(ui.replayNote || {}), [listing.id]: "" };
   persist();
 }
@@ -1248,6 +1251,8 @@ function bidProblems(listing, draft) {
   const maxPrice = Number(draft.maxPrice);
   const start = listing.schedule[0].price;
   if (!(quantity >= 1)) problems.push("Enter at least 1 unit.");
+  else if (Number(draft.quantity) !== quantity) problems.push("Enter a whole number of units, like 1 or 2.");
+  else if (quantity > listing.quantity) problems.push(`This lot has only ${listing.quantity} units. Enter ${listing.quantity} or fewer.`);
   if (!Number.isFinite(maxPrice) || roundMoney(maxPrice) < listing.floorPrice || roundMoney(maxPrice) > start) {
     problems.push(`Your maximum has to sit between ${money(listing.floorPrice)} and ${money(start)}.`);
   }
@@ -1369,7 +1374,7 @@ function bidBox(listing, phase, book) {
   }
   if (user.role !== "buyer") {
     const who = suggestEntrant(listing);
-    return `<h2 class="section-title">You are viewing as the seller</h2><p>Sellers do not bid on their own lot. Switch to ${esc(personLine(who))}. Or press Play the price clock and watch sample bids move the price.</p>`;
+    return `<h2 class="section-title">You are viewing as the seller</h2><p>Sellers do not bid on their own lot. Switch to ${esc(personLine(who))}. ${listing.replay ? "Or press Add the next bid in Watch early bids fill and watch the example play." : "Or press Play the price clock and watch sample bids move the price."}</p>`;
   }
   const audienceOk = buyerMayEnter(listing.audienceId, user.buyerType);
   const geoOk = buyerInGeo(listing.geo, user);
@@ -1421,7 +1426,7 @@ function bidHistory(listing, book, phase) {
   });
   if (!visible.length) {
     const hidden = rows.some((row) => row.status === "pending") && !canSeePending(listing);
-    return `<p class="empty" data-tour="pending">${hidden ? "The seller hid the waiting bids. Your own waiting bid still shows here." : "No bids yet. If this lot is live, press Play the price clock, or place a bid if you are viewing as a buyer."}</p>`;
+    return `<p class="empty" data-tour="pending">${hidden ? "The seller hid the waiting bids. Your own waiting bid still shows here." : ("No bids yet. If this lot is live, " + (listing.replay ? "press Add the next bid in Watch early bids fill" : "press Play the price clock") + ", or place a bid if you are viewing as a buyer.")}</p>`;
   }
   return `<ul class="bid-list">${visible.map((row, index) => {
     const bid = state.bids.find((item) => item.id === row.bidId);
@@ -1429,7 +1434,7 @@ function bidHistory(listing, book, phase) {
     const showPrice = row.status !== "pending" || isOwnListing(listing) || bid.userId === me().id;
     const pendingMark = index === 0 || row.status === "pending" ? ' data-tour="pending"' : "";
     const useMark = row.status === "pending" && !visible.slice(0, index).some((item) => item.status === "pending");
-    return `<li${useMark || (index === 0 && !visible.some((item) => item.status === "pending")) ? pendingMark : ""}><strong>${esc(buyer?.name || "Buyer")}</strong> · ${esc(buyer?.company || "")}<br />${countUnits(row.quantity || bid.quantity)} · <span class="bid-status ${esc(row.status)}">${esc(STATUS_TEXT[row.status] || row.status)}</span>${showPrice ? ` · max ${money(bid.maxPrice)}` : ""} · ${esc(stamp(bid.time))}${bid.simulated ? " · sample" : ""}<br /><span class="bid-why">${esc(bidReason(listing, row, bid, book, showPrice))}</span></li>`;
+    return `<li${useMark || (index === 0 && !visible.some((item) => item.status === "pending")) ? pendingMark : ""}><strong>${esc(buyer?.name || "Buyer")}</strong>${buyer?.company && buyer.company !== buyer.name ? ` · ${esc(buyer.company)}` : ""}<br />${countUnits(row.quantity || bid.quantity)} · <span class="bid-status ${esc(row.status)}">${esc(STATUS_TEXT[row.status] || row.status)}</span>${showPrice ? ` · max ${money(bid.maxPrice)}` : ""} · ${esc(stamp(bid.time))}${bid.simulated ? " · sample" : ""}<br /><span class="bid-why">${esc(bidReason(listing, row, bid, book, showPrice))}</span></li>`;
   }).join("")}</ul>`;
 }
 
@@ -1439,7 +1444,7 @@ function bidReason(listing, row, bid, book, showPrice) {
   if (row.status === "accepted" || row.status === "partial") return `Accepted. It pays the clock price, ${money(clock)}${showPrice && bid.maxPrice > clock + 0.004 ? `, not the ${money(bid.maxPrice)} offered` : ""}.`;
   if (row.status === "pending") {
     const need = unitsUntilPrice(listing.schedule, bid.maxPrice, book.units);
-    return `Waiting. It is accepted on its own when the clock falls to ${showPrice ? money(bid.maxPrice) : "its price"}${need ? `, after ${need} more ${need === 1 ? "unit is" : "units are"} accepted` : ""}.`;
+    return `Waiting. It is accepted on its own when the clock falls to ${showPrice ? money(bid.maxPrice) : "its price"}${need ? `, which happens once ${book.units + need} of the ${listing.quantity} units are claimed` : ""}.`;
   }
   if (row.status === "not-filled") return `The lot ended before the clock fell to ${showPrice ? money(bid.maxPrice) : "this bid's price"}, so it was not filled. Nothing is charged.`;
   return "";
@@ -1470,7 +1475,7 @@ function orderCard(listing, order) {
 
 function feeLine(order) {
   const sale = saleFee({ unitPrice: order.bill.gross / Math.max(1, order.fill.quantity), quantity: order.fill.quantity });
-  return `<p class="fee-line">Platform fee (demo): ${money(sale.fee)} (${pct(sale.rate)} of ${money(sale.gross)}). You keep ${money(sale.net)}. <a href="#/fees">How fees work</a></p>`;
+  return `<p class="fee-line">Platform fee (demo): ${money(sale.fee)} (${pct(sale.rate)} of ${money(sale.gross)}). ${order.reward ? `Less the ${money(order.reward.amountOff)} first-bidder bonus, you keep ${money(sale.net - order.reward.amountOff)}.` : `You keep ${money(sale.net)}.`} <a href="#/fees">How fees work</a></p>`;
 }
 
 function feesView() {
@@ -2772,7 +2777,7 @@ function productFormView(product) {
         ${fieldBlock({ id: "pf-bullets", label: "About this item", hint: "Key points, one per line. They show on the lot page.", wide: true, control: `<textarea id="pf-bullets" data-pf="detBullets" rows="4">${esc(f.detBullets)}</textarea>` })}
         ${fieldBlock({ id: "pf-specs", label: "Specifications", hint: "One per line, written Name: value. For example Battery life: 6 hours.", wide: true, control: `<textarea id="pf-specs" data-pf="detSpecs" rows="4">${esc(f.detSpecs)}</textarea>` })}
         ${fieldBlock({ id: "pf-inbox", label: "What is in the box", hint: "One item per line.", wide: true, control: `<textarea id="pf-inbox" data-pf="detInBox" rows="3">${esc(f.detInBox)}</textarea>` })}
-        ${fieldBlock({ id: "pf-link", label: "Manufacturer link", hint: "The maker's page for this item. Starts with https://.", wide: true, control: `<input id="pf-link" data-pf="detLink" type="url" inputmode="url" value="${esc(f.detLink)}" />` })}
+        ${fieldBlock({ id: "pf-link", label: "Manufacturer link", hint: "The maker's page for this item. Starts with https://. Changes apply to new lots. Lots already listed keep their earlier details.", wide: true, control: `<input id="pf-link" data-pf="detLink" type="url" inputmode="url" value="${esc(f.detLink)}" />` })}
         ${photoEditor(pf.photos, "product")}
       </div>
       <div class="btn-row"><button class="btn primary" type="submit">Save product</button><a class="btn" href="#/products">Cancel</a></div>
@@ -2792,6 +2797,11 @@ function saveProduct() {
   const f = pf.form;
   const errors = validateProduct(f, { sellerId: me().id, products: state.products || [], selfId: pf.id });
   if (errors.length) { pf.errors = errors; render({ keepScroll: true }); window.scrollTo(0, 0); return; }
+  const lost = [];
+  if (String(f.detLink || "").trim() && !safeLink(f.detLink)) lost.push("The manufacturer link has to start with http:// or https://.");
+  const badSpecs = linesToList(f.detSpecs).filter((line) => !(line.indexOf(":") > 0 && line.slice(line.indexOf(":") + 1).trim()));
+  if (badSpecs.length) lost.push(`${badSpecs.length === 1 ? "A specification line is" : "Some specification lines are"} not written as Name: value (for example Battery life: 6 hours): ${badSpecs.map((line) => `"${line}"`).join(", ")}.`);
+  if (lost.length) { pf.errors = lost; render({ keepScroll: true }); window.scrollTo(0, 0); return; }
   const data = {
     sku: String(f.sku).trim(), title: String(f.title).trim(), brand: String(f.brand).trim(), manufacturer: String(f.manufacturer).trim(),
     model: String(f.model).trim(), packaging: String(f.packaging).trim(), category: String(f.category).trim(), description: String(f.description).trim(),
@@ -2817,7 +2827,8 @@ function saveProduct() {
   for (const ref of removed) if (!keep.has(ref)) photos.removePhoto(ref);
   ui.pform = null;
   location.hash = "#/products";
-  window.setTimeout(() => toast(pf.id ? "Product saved." : "Product added."), 60);
+  const listed = pf.id && state.listings.some((row) => row.productId === pf.id);
+  window.setTimeout(() => toast((pf.id ? "Product saved." : "Product added.") + (listed ? " Lots already listed keep their earlier details. New lots use these." : "")), 60);
 }
 
 function deleteProduct() {
@@ -3092,6 +3103,7 @@ function patchForecast(delay = 220) {
 
 function render(options = {}) {
   route = routeOf();
+  if (state.listings.some((row) => row.replay && reopenReplay(row, state.bids, nowMs()))) { viewMemo = null; persist(); }
   if (ui.pform && route.name !== "products") discardPform();
   const focus = document.activeElement;
   const focusId = options.restore || (focus && focus.id ? focus.id : "");
