@@ -166,6 +166,16 @@
     // it), and the sign, bracket and CA$ handling above is untouched.
     var pct = raw.trim().match(/^(.*?\d[\d.,]*)\s*%\s*[.!?]?$/);
     if (pct) { add(normText(pct[1])); add(normTextLoose(pct[1])); }
+    // Simple fractions and mixed numbers ("1/4", "2 1/4", "-1/2") are read as their decimal value, and
+    // ordinal suffixes on whole numbers ("3rd", "1st", "2nd", "4th") as the whole number. Match-only and
+    // appended last, so nothing accepted before changes; the key's own tolerance still applies to the value.
+    var frac = raw.trim().match(/^(-?)\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)$/);
+    if (frac && Number(frac[4]) > 0) {
+      var fv = Number(frac[2] || 0) + Number(frac[3]) / Number(frac[4]);
+      add(toFixedNumber(String((frac[1] ? -1 : 1) * fv)));
+    }
+    var ord = raw.trim().match(/^(\d+)\s*(?:st|nd|rd|th)$/i);
+    if (ord) add(toFixedNumber(ord[1]));
     return cands;
   }
   // Wave 3 fallbacks (Everyday Math, Project Management, SIN/CRA, GST/HST, Computers, Work English).
