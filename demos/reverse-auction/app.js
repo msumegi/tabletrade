@@ -32,6 +32,7 @@ import { dashboardFor } from "./dashboard.js";
 import { dashboardView, labView, offsetText } from "./labview.js";
 import { HOUR } from "./world.js";
 import { migrateState, skuFor } from "./state.js";
+import { hoursText } from "./format.js";
 import { defaultBuyers, forecast as runForecast } from "./sim.js";
 import { MAX_ROWS, productRowsFromCsv, productsToCsv, templateCsv } from "./csv.js";
 import { draftFromProduct, stockLedger, validateProduct } from "./catalog.js";
@@ -466,6 +467,8 @@ function liftToast() {
   }
   node.style.bottom = lift ? `${Math.round(lift)}px` : "";
 }
+
+window.addEventListener("scroll", () => { if (document.getElementById("toast")?.textContent) liftToast(); }, { passive: true });
 
 function toast(text) {
   ui.toast = text;
@@ -2829,7 +2832,6 @@ function fcControls(ctx) {
     </div></details>`;
 }
 
-function hoursText(h) { return h < 48 ? `${h} hours` : `${Math.round(h / 24)} days`; }
 
 function forecastOut(ctx, compact) {
   if (ctx.error) return `<p class="warn">${esc(ctx.error)}</p>`;
