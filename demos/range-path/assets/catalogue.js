@@ -18566,6 +18566,750 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "money-basics-canada",
+      "title": "Money Basics in Canada",
+      "shortTitle": "Money basics",
+      "navLabel": "Money basics",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a college diploma, degree, licence, or financial, legal or credit counselling advice. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "Not financial, legal or credit counselling advice; not a credit counselling certificate.",
+      "plan": {
+        "id": "money-basics-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 18.4,
+        "hoursLabel": "About 18.4 hours in total: 14 lessons of about 67 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 3.7 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Where your money goes",
+            "sections": [
+              {
+                "id": "why-track",
+                "title": "Why track your money",
+                "optional": false
+              },
+              {
+                "id": "how-to-track",
+                "title": "Ways to track a week",
+                "optional": false
+              },
+              {
+                "id": "needs-wants",
+                "title": "Needs and wants",
+                "optional": false
+              },
+              {
+                "id": "goals",
+                "title": "Set a money goal",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort Kofi's Saturday",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan a goal by the week",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Chequing and savings accounts",
+            "sections": [
+              {
+                "id": "two-kinds",
+                "title": "Two kinds of bank account",
+                "optional": false
+              },
+              {
+                "id": "fees",
+                "title": "What an account can cost",
+                "optional": false
+              },
+              {
+                "id": "low-cost",
+                "title": "Low-cost and no-cost accounts",
+                "optional": false
+              },
+              {
+                "id": "choose",
+                "title": "Choose an account that fits you",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Lena counts her transactions",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. The minimum balance trap",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Open an account and know your rights",
+            "sections": [
+              {
+                "id": "id",
+                "title": "The ID you need",
+                "optional": false
+              },
+              {
+                "id": "papers",
+                "title": "Papers the bank must give you",
+                "optional": false
+              },
+              {
+                "id": "holds",
+                "title": "Cheque holds",
+                "optional": false
+              },
+              {
+                "id": "refused",
+                "title": "If the bank says no",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Kofi's two pieces of ID",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan for a hold",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Read a bank statement and match it",
+            "sections": [
+              {
+                "id": "parts",
+                "title": "The parts of a statement",
+                "optional": false
+              },
+              {
+                "id": "fees-errors",
+                "title": "Look for fees and errors",
+                "optional": false
+              },
+              {
+                "id": "match",
+                "title": "Match the statement to your record",
+                "optional": false
+              },
+              {
+                "id": "keep",
+                "title": "Get and keep your statements",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a closing balance",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Find the gap",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Make a monthly budget",
+            "sections": [
+              {
+                "id": "what-budget",
+                "title": "What a budget is",
+                "optional": false
+              },
+              {
+                "id": "income",
+                "title": "Start with take-home pay",
+                "optional": false
+              },
+              {
+                "id": "costs",
+                "title": "Three kinds of costs",
+                "optional": false
+              },
+              {
+                "id": "add-up",
+                "title": "Add it up and check",
+                "optional": false
+              },
+              {
+                "id": "stick",
+                "title": "Make it easy to stick to",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turn yearly costs into monthly",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A first budget check",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Fix a budget that does not balance",
+            "sections": [
+              {
+                "id": "convert",
+                "title": "Turn amounts into monthly amounts",
+                "optional": false
+              },
+              {
+                "id": "short",
+                "title": "When the budget comes up short",
+                "optional": false
+              },
+              {
+                "id": "options",
+                "title": "Ways to close the gap",
+                "optional": false
+              },
+              {
+                "id": "priorities",
+                "title": "When you cannot cover everything",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Every-two-weeks pay",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Close a small gap",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Save on purpose",
+            "sections": [
+              {
+                "id": "emergency",
+                "title": "An emergency fund",
+                "optional": false
+              },
+              {
+                "id": "not-emergency",
+                "title": "What is not an emergency",
+                "optional": false
+              },
+              {
+                "id": "automate",
+                "title": "Make saving automatic",
+                "optional": false
+              },
+              {
+                "id": "interest",
+                "title": "How interest grows",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Weeks to a CA$500 cushion",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Simple or compound?",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Pay bills on time and avoid fees",
+            "sections": [
+              {
+                "id": "ways-to-pay",
+                "title": "Ways bills get paid",
+                "optional": false
+              },
+              {
+                "id": "bounce",
+                "title": "What happens when a payment bounces",
+                "optional": false
+              },
+              {
+                "id": "calendar",
+                "title": "Build a bill calendar",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Habits that save fees",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Move a PAD date",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Count the cost of a bounce",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Debit cards and credit cards",
+            "sections": [
+              {
+                "id": "debit-credit",
+                "title": "Debit and credit are not the same",
+                "optional": false
+              },
+              {
+                "id": "statement",
+                "title": "Read a credit card statement",
+                "optional": false
+              },
+              {
+                "id": "interest",
+                "title": "How interest is charged",
+                "optional": false
+              },
+              {
+                "id": "cash-advance",
+                "title": "Cash advances and other costly uses",
+                "optional": false
+              },
+              {
+                "id": "use-well",
+                "title": "Use a credit card well",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. How much room is left?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Grace period dates",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Credit reports and credit scores",
+            "sections": [
+              {
+                "id": "what-report",
+                "title": "What a credit report is",
+                "optional": false
+              },
+              {
+                "id": "score",
+                "title": "What a credit score is",
+                "optional": false
+              },
+              {
+                "id": "get-report",
+                "title": "Get your free report",
+                "optional": false
+              },
+              {
+                "id": "read-fix",
+                "title": "Read your report and fix errors",
+                "optional": false
+              },
+              {
+                "id": "build",
+                "title": "Build a good report over time",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spot a wrong address",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A late payment that was on time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Borrowing and the true cost",
+            "sections": [
+              {
+                "id": "total-cost",
+                "title": "Look at the total cost",
+                "optional": false
+              },
+              {
+                "id": "rate-vs-cost",
+                "title": "Rate, fees and time",
+                "optional": false
+              },
+              {
+                "id": "payday",
+                "title": "Payday loans",
+                "optional": false
+              },
+              {
+                "id": "rent-to-own",
+                "title": "Rent-to-own and buy now, pay later",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. The cost of a car loan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Saving instead of rent-to-own",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "When debt gets hard",
+            "sections": [
+              {
+                "id": "signs",
+                "title": "Signs that debt is a problem",
+                "optional": false
+              },
+              {
+                "id": "list",
+                "title": "Make a debt list",
+                "optional": false
+              },
+              {
+                "id": "order",
+                "title": "Choose an order to pay",
+                "optional": false
+              },
+              {
+                "id": "talk",
+                "title": "Talk to lenders early",
+                "optional": false
+              },
+              {
+                "id": "help",
+                "title": "Where to get help",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Kofi's debt total",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A call before the due date",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Protect your money from scams and pressure",
+            "sections": [
+              {
+                "id": "common",
+                "title": "Common money scams",
+                "optional": false
+              },
+              {
+                "id": "signs",
+                "title": "Warning signs",
+                "optional": false
+              },
+              {
+                "id": "if-scammed",
+                "title": "If you think you were scammed",
+                "optional": false
+              },
+              {
+                "id": "pressure",
+                "title": "Pressure sales and your right to cancel",
+                "optional": false
+              },
+              {
+                "id": "protect",
+                "title": "Everyday habits that protect you",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a \"locked card\" text",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Cancel a door-to-door deal",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Your money plan",
+            "sections": [
+              {
+                "id": "one-page",
+                "title": "A plan on one page",
+                "optional": false
+              },
+              {
+                "id": "order",
+                "title": "What comes first",
+                "optional": false
+              },
+              {
+                "id": "checkups",
+                "title": "A yearly check-up calendar",
+                "optional": false
+              },
+              {
+                "id": "changes",
+                "title": "When life changes",
+                "optional": false
+              },
+              {
+                "id": "goals",
+                "title": "Set goals for the next year",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Lena's one-page plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A plan after a move",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",
