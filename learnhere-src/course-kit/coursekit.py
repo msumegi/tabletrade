@@ -217,6 +217,7 @@ TOPIC_KEY = {
     "alberta-renting-tenant-rights": "benchmark",
     "alberta-health-care-basics": "benchmark",
     "adult-literacy-canada": "benchmark",
+    "caec-prep-support": "benchmark",
 }
 # Bookkeeping and Everyday Math drop the per-lesson comparison field entirely.
 NO_LESSON_TOPIC = {"bookkeeping-fundamentals-canada", "everyday-math-numeracy"}

@@ -16858,6 +16858,855 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "caec-prep-support",
+      "title": "CAEC Preparation Support",
+      "shortTitle": "CAEC prep support",
+      "navLabel": "CAEC prep support",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "This certificate is not the CAEC credential and is not connected to the CAEC program or its test provider. It is not a high school equivalency diploma, a college diploma or a licence. Passing this course does not mean you will pass the CAEC.",
+      "certificatePrintNote": "This certificate is not the CAEC credential and is not connected to the CAEC program or its test provider. Passing this course does not mean you will pass the CAEC.",
+      "plan": {
+        "id": "caec-prep-support",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 18.8,
+        "hoursLabel": "About 18.8 hours in total: 14 lessons of about 69 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 3.8 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "What the CAEC is and how this course helps",
+            "sections": [
+              {
+                "id": "note",
+                "title": "A plain note before you start",
+                "optional": false
+              },
+              {
+                "id": "what",
+                "title": "What the CAEC is",
+                "optional": false
+              },
+              {
+                "id": "diploma",
+                "title": "What you earn in Alberta",
+                "optional": false
+              },
+              {
+                "id": "accepts",
+                "title": "Who accepts it",
+                "optional": false
+              },
+              {
+                "id": "partner",
+                "title": "How a tutor, a testing centre and this course fit together",
+                "optional": false
+              },
+              {
+                "id": "howto",
+                "title": "How to work through a lesson",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Nadia asks the right question",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Sorting a claim",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "The five tests",
+            "sections": [
+              {
+                "id": "overview",
+                "title": "The five tests at a glance",
+                "optional": false
+              },
+              {
+                "id": "reading",
+                "title": "The Reading test",
+                "optional": false
+              },
+              {
+                "id": "writing",
+                "title": "The Writing test",
+                "optional": false
+              },
+              {
+                "id": "math",
+                "title": "The Math test",
+                "optional": false
+              },
+              {
+                "id": "sci-ss",
+                "title": "The Science and Social Studies tests",
+                "optional": false
+              },
+              {
+                "id": "plan",
+                "title": "Use the format to plan your time",
+                "optional": false
+              },
+              {
+                "id": "week",
+                "title": "A sample week with the five tests",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Minutes for one question",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Total testing time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Registering, ID, fees and rules",
+            "sections": [
+              {
+                "id": "register",
+                "title": "How you register",
+                "optional": false
+              },
+              {
+                "id": "id",
+                "title": "Who can write, and what ID to bring",
+                "optional": false
+              },
+              {
+                "id": "fees",
+                "title": "Fees: ask before you book",
+                "optional": false
+              },
+              {
+                "id": "retakes",
+                "title": "Retakes and other rules",
+                "optional": false
+              },
+              {
+                "id": "support",
+                "title": "Support on test day",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Counting attempts",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Sorting ID",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Scores and your starting point",
+            "sections": [
+              {
+                "id": "bands",
+                "title": "How CAEC scores are reported",
+                "optional": false
+              },
+              {
+                "id": "percent",
+                "title": "Turn a result into a percent",
+                "optional": false
+              },
+              {
+                "id": "need",
+                "title": "How many do you need right?",
+                "optional": false
+              },
+              {
+                "id": "start",
+                "title": "Find your starting point",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "sheet",
+                "title": "Read a sample result",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Percent and band",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Questions needed",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Make a study plan",
+            "sections": [
+              {
+                "id": "goal",
+                "title": "Start with a goal and a date",
+                "optional": false
+              },
+              {
+                "id": "time",
+                "title": "Find the time you really have",
+                "optional": false
+              },
+              {
+                "id": "order",
+                "title": "Decide what to study first",
+                "optional": false
+              },
+              {
+                "id": "session",
+                "title": "Shape a study session",
+                "optional": false
+              },
+              {
+                "id": "track",
+                "title": "Check the plan every week",
+                "optional": false
+              },
+              {
+                "id": "life",
+                "title": "When life gets in the way",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Counting hours in a week",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Weeks to a goal",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Test-taking skills",
+            "sections": [
+              {
+                "id": "pace",
+                "title": "Pace yourself with numbers",
+                "optional": false
+              },
+              {
+                "id": "passes",
+                "title": "Use two passes",
+                "optional": false
+              },
+              {
+                "id": "read",
+                "title": "Read the question with care",
+                "optional": false
+              },
+              {
+                "id": "rule-out",
+                "title": "Rule out wrong choices",
+                "optional": false
+              },
+              {
+                "id": "check",
+                "title": "Check your work",
+                "optional": false
+              },
+              {
+                "id": "practice",
+                "title": "Try the skills on a small scale",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checkpoints",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Minutes with a review",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Reading passages",
+            "sections": [
+              {
+                "id": "preview",
+                "title": "Look before you read",
+                "optional": false
+              },
+              {
+                "id": "main",
+                "title": "Find the main idea",
+                "optional": false
+              },
+              {
+                "id": "details",
+                "title": "Find supporting details",
+                "optional": false
+              },
+              {
+                "id": "context",
+                "title": "Work out a word from its context",
+                "optional": false
+              },
+              {
+                "id": "infer",
+                "title": "Read between the lines",
+                "optional": false
+              },
+              {
+                "id": "routine",
+                "title": "Build a reading routine",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Topic and main idea",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A word from context",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Reading question types",
+            "sections": [
+              {
+                "id": "names",
+                "title": "Name the question type",
+                "optional": false
+              },
+              {
+                "id": "content",
+                "title": "Content questions",
+                "optional": false
+              },
+              {
+                "id": "structure",
+                "title": "Structure and purpose",
+                "optional": false
+              },
+              {
+                "id": "grammar",
+                "title": "Grammar and sentence questions",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "name-it",
+                "title": "Practise by naming the type",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Name the type",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Subject and verb",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Writing a short persuasive response",
+            "sections": [
+              {
+                "id": "task",
+                "title": "What the Writing test asks",
+                "optional": false
+              },
+              {
+                "id": "plan",
+                "title": "Plan before you write",
+                "optional": false
+              },
+              {
+                "id": "build",
+                "title": "Build the response",
+                "optional": false
+              },
+              {
+                "id": "voice",
+                "title": "Voice and tone",
+                "optional": false
+              },
+              {
+                "id": "edit",
+                "title": "Check for common errors",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Build a writing habit",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A position sentence",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Splitting the time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Math reasoning without a calculator",
+            "sections": [
+              {
+                "id": "part1",
+                "title": "What Math Part I checks",
+                "optional": false
+              },
+              {
+                "id": "estimate",
+                "title": "Estimate first",
+                "optional": false
+              },
+              {
+                "id": "fractions",
+                "title": "Fractions, decimals and percents",
+                "optional": false
+              },
+              {
+                "id": "order",
+                "title": "The order of operations",
+                "optional": false
+              },
+              {
+                "id": "equations",
+                "title": "Solve a simple equation",
+                "optional": false
+              },
+              {
+                "id": "daily",
+                "title": "Practise number sense each day",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Order of operations",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A two-step equation",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Math reasoning with a calculator",
+            "sections": [
+              {
+                "id": "part2",
+                "title": "What Math Part II checks",
+                "optional": false
+              },
+              {
+                "id": "steps",
+                "title": "A steady way to solve a word problem",
+                "optional": false
+              },
+              {
+                "id": "calc",
+                "title": "Use the calculator well",
+                "optional": false
+              },
+              {
+                "id": "units",
+                "title": "Units and the formula sheet",
+                "optional": false
+              },
+              {
+                "id": "data",
+                "title": "Data and chance",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "calc-habits",
+                "title": "Keep a calm calculator routine",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Distance, rate and time",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Mean and median",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Science and social studies reading strategies",
+            "sections": [
+              {
+                "id": "sci",
+                "title": "How the Science test thinks",
+                "optional": false
+              },
+              {
+                "id": "vars",
+                "title": "Variables and a fair test",
+                "optional": false
+              },
+              {
+                "id": "data",
+                "title": "Read data and judge evidence",
+                "optional": false
+              },
+              {
+                "id": "ss",
+                "title": "How Social Studies items work",
+                "optional": false
+              },
+              {
+                "id": "build",
+                "title": "Build your own base",
+                "optional": false
+              },
+              {
+                "id": "weekly",
+                "title": "Make science and social studies a habit",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Name the variables",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use a timeline",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Managing test anxiety and test day",
+            "sections": [
+              {
+                "id": "nerves",
+                "title": "Nerves are normal",
+                "optional": false
+              },
+              {
+                "id": "list",
+                "title": "Sort your worries",
+                "optional": false
+              },
+              {
+                "id": "prepare",
+                "title": "Prepare your body and mind",
+                "optional": false
+              },
+              {
+                "id": "day",
+                "title": "Plan test day",
+                "optional": false
+              },
+              {
+                "id": "during",
+                "title": "During the test",
+                "optional": false
+              },
+              {
+                "id": "after",
+                "title": "After the test",
+                "optional": false
+              },
+              {
+                "id": "tools",
+                "title": "Tools you can use this week",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. When to leave",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Control or no control",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Working with a tutor and your next steps",
+            "sections": [
+              {
+                "id": "roles",
+                "title": "What a tutor can and cannot do",
+                "optional": false
+              },
+              {
+                "id": "log",
+                "title": "Keep an error log",
+                "optional": false
+              },
+              {
+                "id": "meeting",
+                "title": "Make each meeting count",
+                "optional": false
+              },
+              {
+                "id": "practice",
+                "title": "Practise the way the test works",
+                "optional": false
+              },
+              {
+                "id": "next",
+                "title": "Plan your next steps",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review",
+                "optional": false
+              },
+              {
+                "id": "after",
+                "title": "After the course",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Add up tutor time",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Find the top mistake type",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",
