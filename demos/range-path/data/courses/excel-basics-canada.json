@@ -2000,11 +2000,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A plus sign (+)"
+       "text": "A plus sign at the start (+)"
       },
       {
        "id": "B",
-       "text": "An equals sign (=)"
+       "text": "An equals sign"
       },
       {
        "id": "C",
@@ -2012,7 +2012,7 @@
       },
       {
        "id": "D",
-       "text": "A dollar sign ($)"
+       "text": "A dollar sign before it ($)"
       }
      ],
      "answerHash": "032e63984351514e9dda7c56",
@@ -2052,7 +2052,7 @@
       },
       {
        "id": "B",
-       "text": "Excel cannot multiply typed numbers"
+       "text": "Excel cannot multiply plain numbers typed into a cell"
       },
       {
        "id": "C",
@@ -2060,7 +2060,7 @@
       },
       {
        "id": "D",
-       "text": "It updates by itself when B2 or B3 changes"
+       "text": "It updates when B2 or B3 changes"
       }
      ],
      "answerHash": "a8c378b39c4be7b231b6f978",
@@ -2120,15 +2120,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Make the column wider"
+       "text": "Make the column wider so the formula appears"
       },
       {
        "id": "B",
-       "text": "Look at the sheet tab"
+       "text": "Look at the sheet tab at the bottom left"
       },
       {
        "id": "C",
-       "text": "Click the cell and read the formula bar"
+       "text": "Check the formula bar"
       },
       {
        "id": "D",
@@ -3061,15 +3061,15 @@
       },
       {
        "id": "B",
-       "text": "Deletes the formula"
+       "text": "Deletes the formula from every cell in the column"
       },
       {
        "id": "C",
-       "text": "Opens the formula bar"
+       "text": "Opens the formula bar so you can edit the whole row"
       },
       {
        "id": "D",
-       "text": "Copies the formula down as far as the list beside it goes"
+       "text": "Fills the formula down the list"
       }
      ],
      "answerHash": "1de5599d60ee740d4b7fe244",
@@ -3109,11 +3109,11 @@
       },
       {
        "id": "B",
-       "text": "Lock the reference so it does not move when copied"
+       "text": "Lock the cell reference when copied"
       },
       {
        "id": "C",
-       "text": "Show the cell as money"
+       "text": "Format the cell as Canadian dollars automatically"
       },
       {
        "id": "D",
@@ -3153,7 +3153,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Excel needs it there to multiply"
+       "text": "Excel refuses to multiply a number typed inside a formula"
       },
       {
        "id": "B",
@@ -3165,7 +3165,7 @@
       },
       {
        "id": "D",
-       "text": "If the rate changes, you change one cell and every row updates"
+       "text": "One edit updates every row if the rate changes"
       }
      ],
      "answerHash": "416da1ee5f5db2684841b40f",
@@ -3177,11 +3177,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "F1 moved to F2, which is empty"
+       "text": "F1 shifted to empty F2"
       },
       {
        "id": "B",
-       "text": "The GST rate is wrong"
+       "text": "The GST rate in cell F1 was typed with a percent sign"
       },
       {
        "id": "C",
@@ -3541,7 +3541,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "General"
+       "text": "General number"
       },
       {
        "id": "B",
@@ -3549,7 +3549,7 @@
       },
       {
        "id": "C",
-       "text": "Currency"
+       "text": "Currency format"
       },
       {
        "id": "D",
@@ -3569,11 +3569,11 @@
       },
       {
        "id": "B",
-       "text": "The real value, rounded"
+       "text": "The stored number, permanently rounded"
       },
       {
        "id": "C",
-       "text": "Only how many decimals show, not the value"
+       "text": "How many decimals show"
       },
       {
        "id": "D",
@@ -3593,7 +3593,7 @@
       },
       {
        "id": "B",
-       "text": "Moves the text to the next cell"
+       "text": "Moves overflowing text into the empty cell beside it"
       },
       {
        "id": "C",
@@ -3601,7 +3601,7 @@
       },
       {
        "id": "D",
-       "text": "Lets long text use more than one line in the cell"
+       "text": "Wraps text onto extra lines"
       }
      ],
      "answerHash": "66c707bc3af63fec29c29a3e",
@@ -3641,7 +3641,7 @@
       },
       {
        "id": "B",
-       "text": "Some people cannot see some colours, and colour may not print"
+       "text": "Some people miss colour, and it may not print"
       },
       {
        "id": "C",
@@ -3649,7 +3649,7 @@
       },
       {
        "id": "D",
-       "text": "Excel removes colours when you save"
+       "text": "Excel strips out every fill colour whenever you save the file"
       }
      ],
      "answerHash": "0a39435ce170d92e6f611449",
@@ -4699,7 +4699,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Press F2 in cell A1"
+       "text": "Click cell A1 and press F2 to rename the whole sheet"
       },
       {
        "id": "B",
@@ -4707,7 +4707,7 @@
       },
       {
        "id": "C",
-       "text": "Double-click its tab and type a new name"
+       "text": "Double-click the tab and type"
       },
       {
        "id": "D",
@@ -4731,11 +4731,11 @@
       },
       {
        "id": "C",
-       "text": "Cell Oct6 on sheet B"
+       "text": "Cell Oct6 located on the sheet called B"
       },
       {
        "id": "D",
-       "text": "Cell B6 on the sheet called Oct"
+       "text": "Cell B6 on sheet Oct"
       }
      ],
      "answerHash": "ca0d040be356924982169bb4",
@@ -4775,11 +4775,11 @@
       },
       {
        "id": "B",
-       "text": "Right-click the tab, choose Move or Copy, and tick Create a copy"
+       "text": "Right-click tab, Move or Copy, Create a copy"
       },
       {
        "id": "C",
-       "text": "Press Ctrl+C on the tab"
+       "text": "Click the sheet tab and press Ctrl+C then Ctrl+V on the sheet"
       },
       {
        "id": "D",
@@ -4803,11 +4803,11 @@
       },
       {
        "id": "C",
-       "text": "Right-click a tab and choose Ungroup Sheets"
+       "text": "Right-click a tab and Ungroup"
       },
       {
        "id": "D",
-       "text": "Nothing, it turns off by itself"
+       "text": "Nothing at all, because grouping turns off as soon as you press Enter"
       }
      ],
      "answerHash": "e56fdb82d7739de36371e1df",
@@ -4827,11 +4827,11 @@
       },
       {
        "id": "C",
-       "text": "The cell was formatted as Currency"
+       "text": "The linked cell was formatted as Currency or Accounting"
       },
       {
        "id": "D",
-       "text": "The other file was renamed or moved"
+       "text": "The source file moved"
       }
      ],
      "answerHash": "273bee794816f51565340b3d",
@@ -6798,11 +6798,11 @@
       },
       {
        "id": "B",
-       "text": "Freeze the panes"
+       "text": "Freeze the top row and first column panes"
       },
       {
        "id": "C",
-       "text": "Look at the preview in File > Print"
+       "text": "Check File > Print preview"
       },
       {
        "id": "D",
@@ -6822,7 +6822,7 @@
       },
       {
        "id": "B",
-       "text": "Portrait Orientation"
+       "text": "Portrait Orientation with default margins"
       },
       {
        "id": "C",
@@ -6830,7 +6830,7 @@
       },
       {
        "id": "D",
-       "text": "Fit All Columns on One Page"
+       "text": "Fit All Columns on 1 Page"
       }
      ],
      "answerHash": "4ce32e2672f07a7ce8289208",
@@ -6842,11 +6842,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Page Layout > Print Titles > Rows to repeat at top"
+       "text": "Page Layout > Print Titles"
       },
       {
        "id": "B",
-       "text": "View > Freeze Panes"
+       "text": "View > Freeze Panes > Freeze Top Row for printing"
       },
       {
        "id": "C",
@@ -6870,11 +6870,11 @@
       },
       {
        "id": "B",
-       "text": "It looks the same everywhere and is hard to change"
+       "text": "Layout stays fixed and hard to edit"
       },
       {
        "id": "C",
-       "text": "It keeps all the formulas working"
+       "text": "It keeps every Excel formula live so board members can test numbers"
       },
       {
        "id": "D",
@@ -6890,7 +6890,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes, hidden sheets are removed"
+       "text": "Yes, Excel strips hidden sheets out when you attach the file"
       },
       {
        "id": "B",
@@ -6898,7 +6898,7 @@
       },
       {
        "id": "C",
-       "text": "No, hidden sheets go with the file and can be unhidden"
+       "text": "No, anyone can unhide them"
       },
       {
        "id": "D",
@@ -6922,11 +6922,11 @@
       },
       {
        "id": "C",
-       "text": "Insert > Header & Footer"
+       "text": "Insert > Header & Footer > Show Hidden Elements"
       },
       {
        "id": "D",
-       "text": "File > Info > Check for Issues > Inspect Document"
+       "text": "File > Info > Inspect Document"
       }
      ],
      "answerHash": "6768fdb8232dd3ed01f2f024",
@@ -7524,7 +7524,7 @@
       },
       {
        "id": "B",
-       "text": "Put a minus sign before the amount borrowed"
+       "text": "Put a minus before the loan"
       },
       {
        "id": "C",
@@ -7532,7 +7532,7 @@
       },
       {
        "id": "D",
-       "text": "Format the cell as a percentage"
+       "text": "Format the result cell as a percentage instead of Currency"
       }
      ],
      "answerHash": "532fd8da4bb7b880a72d9c12",
@@ -7548,11 +7548,11 @@
       },
       {
        "id": "B",
-       "text": "Amount borrowed times the yearly rate"
+       "text": "Amount borrowed multiplied by the yearly interest rate"
       },
       {
        "id": "C",
-       "text": "Payment times number of payments, minus the amount borrowed"
+       "text": "Total paid minus the loan amount"
       },
       {
        "id": "D",
@@ -7576,11 +7576,11 @@
       },
       {
        "id": "C",
-       "text": "Counts the cells in A2:A7 that match E2"
+       "text": "Counts how many cells in A2:A7 match E2 and shows the total in B2:B7"
       },
       {
        "id": "D",
-       "text": "Finds E2 in A2:A7 and gives back the matching value from B2:B7"
+       "text": "Looks up E2 in A2:A7 and returns B2:B7"
       }
      ],
      "answerHash": "4b0eda7cf29150b9d1985c36",
@@ -7592,7 +7592,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "So it only takes an exact match"
+       "text": "To require an exact match"
       },
       {
        "id": "B",
@@ -7600,7 +7600,7 @@
       },
       {
        "id": "C",
-       "text": "So it shows the answer in red"
+       "text": "So Excel highlights any missing lookup value in red"
       },
       {
        "id": "D",
