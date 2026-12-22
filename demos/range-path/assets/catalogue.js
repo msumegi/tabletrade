@@ -15445,6 +15445,720 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "adult-literacy-canada",
+      "title": "Adult Literacy: Reading and Writing for Daily Life",
+      "shortTitle": "Adult literacy",
+      "navLabel": "Literacy",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a high-school diploma, a CAEC credential, a literacy assessment or a college credential. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This certificate is not a high-school diploma, a CAEC credential, or a literacy assessment.",
+      "plan": {
+        "id": "adult-literacy-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 17.4,
+        "hoursLabel": "About 17.4 hours in total: 14 lessons of about 63 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Read with a purpose",
+            "sections": [
+              {
+                "id": "purpose",
+                "title": "Why you are reading",
+                "optional": false
+              },
+              {
+                "id": "three-ways",
+                "title": "Skim, scan and read closely",
+                "optional": false
+              },
+              {
+                "id": "before",
+                "title": "Look before you read",
+                "optional": false
+              },
+              {
+                "id": "stay",
+                "title": "Stay with a hard text",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find a date in a long newsletter",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read a permission form closely",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Find the main idea",
+            "sections": [
+              {
+                "id": "what",
+                "title": "What a main idea is",
+                "optional": false
+              },
+              {
+                "id": "where",
+                "title": "Where main ideas hide",
+                "optional": false
+              },
+              {
+                "id": "notices",
+                "title": "The main idea of a notice",
+                "optional": false
+              },
+              {
+                "id": "support",
+                "title": "Details that support the main idea",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A library notice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A paragraph with no clear first line",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Find the details you need",
+            "sections": [
+              {
+                "id": "five",
+                "title": "The five questions",
+                "optional": false
+              },
+              {
+                "id": "scan",
+                "title": "Scan for a detail",
+                "optional": false
+              },
+              {
+                "id": "lists",
+                "title": "Details in lists and tables",
+                "optional": false
+              },
+              {
+                "id": "miss",
+                "title": "Details you must not miss",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A community flyer",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read a class table",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Work out words you do not know",
+            "sections": [
+              {
+                "id": "clues",
+                "title": "Clues in the sentence",
+                "optional": false
+              },
+              {
+                "id": "parts",
+                "title": "Word parts",
+                "optional": false
+              },
+              {
+                "id": "dictionary",
+                "title": "Use a dictionary",
+                "optional": false
+              },
+              {
+                "id": "keep",
+                "title": "Keep a word list",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Work out \"temporarily\"",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Cut a word into parts",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Read labels and instructions",
+            "sections": [
+              {
+                "id": "food",
+                "title": "Food labels",
+                "optional": false
+              },
+              {
+                "id": "home",
+                "title": "Labels on products at home",
+                "optional": false
+              },
+              {
+                "id": "medicine",
+                "title": "Medicine labels",
+                "optional": false
+              },
+              {
+                "id": "steps",
+                "title": "Follow steps in order",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Compare two cereals",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read the directions on a sample label",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Read notices, letters and signs",
+            "sections": [
+              {
+                "id": "sender",
+                "title": "Who sent it, and why",
+                "optional": false
+              },
+              {
+                "id": "action",
+                "title": "Find the action and the deadline",
+                "optional": false
+              },
+              {
+                "id": "signs",
+                "title": "Signs in public places",
+                "optional": false
+              },
+              {
+                "id": "official",
+                "title": "Official letters",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A building notice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A school letter",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Read a bill",
+            "sections": [
+              {
+                "id": "parts",
+                "title": "The parts of a bill",
+                "optional": false
+              },
+              {
+                "id": "three",
+                "title": "Find the three key facts",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Bill words",
+                "optional": false
+              },
+              {
+                "id": "questions",
+                "title": "When a bill looks wrong",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a power bill",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Spot a late fee",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Read schedules and calendars",
+            "sections": [
+              {
+                "id": "calendar",
+                "title": "Read a calendar",
+                "optional": false
+              },
+              {
+                "id": "schedules",
+                "title": "Bus and event schedules",
+                "optional": false
+              },
+              {
+                "id": "appointments",
+                "title": "Appointment cards and reminders",
+                "optional": false
+              },
+              {
+                "id": "dates",
+                "title": "Write dates and times clearly",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 5 to 7",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the next bus",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Check an appointment card",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Fill in a form",
+            "sections": [
+              {
+                "id": "parts",
+                "title": "The parts of a form",
+                "optional": false
+              },
+              {
+                "id": "careful",
+                "title": "Fill it in with care",
+                "optional": false
+              },
+              {
+                "id": "private",
+                "title": "What to share and what to protect",
+                "optional": false
+              },
+              {
+                "id": "online",
+                "title": "Online forms",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A library card form",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A line that does not apply",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Write clear sentences",
+            "sections": [
+              {
+                "id": "sentence",
+                "title": "What a sentence needs",
+                "optional": false
+              },
+              {
+                "id": "fragments",
+                "title": "Fragments",
+                "optional": false
+              },
+              {
+                "id": "runons",
+                "title": "Run-on sentences",
+                "optional": false
+              },
+              {
+                "id": "order",
+                "title": "Put your ideas in order",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a fragment",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix a run-on",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Write a short note or message",
+            "sections": [
+              {
+                "id": "plan",
+                "title": "Plan before you write",
+                "optional": false
+              },
+              {
+                "id": "parts",
+                "title": "The parts of a short note",
+                "optional": false
+              },
+              {
+                "id": "tone",
+                "title": "Choose a polite tone",
+                "optional": false
+              },
+              {
+                "id": "texts",
+                "title": "Texts and notes",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Spaced review: lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A note to a school",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A note to a neighbour",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Write a short email",
+            "sections": [
+              {
+                "id": "subject",
+                "title": "Write a clear subject line",
+                "optional": false
+              },
+              {
+                "id": "body",
+                "title": "The body of the email",
+                "optional": false
+              },
+              {
+                "id": "who",
+                "title": "A landlord, a school or an employer",
+                "optional": false
+              },
+              {
+                "id": "send",
+                "title": "Before you send",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A repair request",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. An absence email to a school",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Spelling, punctuation and checking your work",
+            "sections": [
+              {
+                "id": "marks",
+                "title": "Capitals and punctuation marks",
+                "optional": false
+              },
+              {
+                "id": "apostrophes",
+                "title": "Apostrophes",
+                "optional": false
+              },
+              {
+                "id": "soundalike",
+                "title": "Words that sound the same",
+                "optional": false
+              },
+              {
+                "id": "check",
+                "title": "Check your work",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a short note",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A spell checker misses it",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Put it all together",
+            "sections": [
+              {
+                "id": "mail",
+                "title": "Sort a pile of mail",
+                "optional": false
+              },
+              {
+                "id": "reply",
+                "title": "Read, plan and reply",
+                "optional": false
+              },
+              {
+                "id": "learn",
+                "title": "Keep learning",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Daily reading and writing habits",
+                "optional": false
+              },
+              {
+                "id": "review",
+                "title": "Whole-course review: lessons 1 to 13",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort five pieces of mail",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Reply to a school letter",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",
