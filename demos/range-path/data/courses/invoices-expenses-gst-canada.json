@@ -486,7 +486,7 @@
       },
       {
        "id": "D",
-       "text": "The original amount may differ, and you cannot prove the guess."
+       "text": "The original amount is unknown, and you cannot prove the guess."
       }
      ],
      "answerHash": "a992912b58dacd4761dcf2eb",
@@ -902,7 +902,7 @@
       },
       {
        "id": "D",
-       "text": "It may show a state tax or a foreign number, which are not GST/HST records."
+       "text": "It shows a state tax or a foreign number, which are not GST/HST records."
       }
      ],
      "answerHash": "5894965c1191ac5ea23ae102",
@@ -1280,7 +1280,7 @@
       },
       {
        "id": "B",
-       "text": "At a total of CA$30 or more."
+       "text": "At a total of CA$30 or more, as before."
       },
       {
        "id": "C",
@@ -1332,7 +1332,7 @@
       },
       {
        "id": "C",
-       "text": "On 1 April 2025."
+       "text": "On 1 April 2025, when the Nova Scotia HST rate changed."
       },
       {
        "id": "D",
@@ -1623,7 +1623,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "A receipt that proves a cash payment"
+         "text": "A receipt that proves a cash payment was made"
         },
         {
          "id": "B",
@@ -1631,7 +1631,7 @@
         },
         {
          "id": "C",
-         "text": "A purchase invoice from a supplier"
+         "text": "A purchase invoice sent to you by a supplier"
         },
         {
          "id": "D",
@@ -1706,7 +1706,7 @@
         },
         {
          "id": "C",
-         "text": "At a total of CA$30 or more"
+         "text": "At a total of CA$30 or more, as in the old bands"
         },
         {
          "id": "D",
@@ -1748,7 +1748,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "They replace the GST rate"
+         "text": "They replace the GST rate for a small business"
         },
         {
          "id": "B",
@@ -2283,19 +2283,19 @@
      "choices": [
       {
        "id": "A",
-       "text": "15 percent."
+       "text": "15 percent HST, the earlier rate."
       },
       {
        "id": "B",
-       "text": "13 percent."
+       "text": "13 percent HST, the Ontario rate."
       },
       {
        "id": "C",
-       "text": "5 percent."
+       "text": "5 percent GST with no provincial part."
       },
       {
        "id": "D",
-       "text": "14 percent."
+       "text": "14 percent HST."
       }
      ],
      "answerHash": "e4266ad5706778a41159878c",
@@ -2307,7 +2307,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The GST or HST rate follows the place of supply, which may differ from your shop’s province."
+       "text": "The GST or HST rate follows the place of supply, not always your shop’s province."
       },
       {
        "id": "B",
@@ -2729,7 +2729,7 @@
       },
       {
        "id": "C",
-       "text": "The last 30 days of bank deposits."
+       "text": "The last 30 days of bank deposits, ignoring sales."
       },
       {
        "id": "D",
@@ -3558,19 +3558,19 @@
        "choices": [
         {
          "id": "A",
-         "text": "5 percent"
+         "text": "5 percent GST, with no provincial part"
         },
         {
          "id": "B",
-         "text": "15 percent"
+         "text": "15 percent HST, the rate before that date"
         },
         {
          "id": "C",
-         "text": "14 percent"
+         "text": "14 percent HST"
         },
         {
          "id": "D",
-         "text": "13 percent"
+         "text": "13 percent HST, the Ontario rate"
         }
        ],
        "answerHash": "5f2db717c895396e54da6cd9",
@@ -3710,7 +3710,7 @@
       },
       {
        "id": "B",
-       "text": "A credit a registrant may claim for GST/HST on eligible business purchases."
+       "text": "A credit a registrant claims for GST/HST on eligible business purchases."
       },
       {
        "id": "C",
@@ -5217,7 +5217,7 @@
       },
       {
        "id": "B",
-       "text": "The invoice date generally decides when the tax you charged belongs in a period."
+       "text": "The invoice date decides when the tax you charged belongs in a period."
       },
       {
        "id": "C",
@@ -5757,7 +5757,7 @@
       },
       {
        "id": "C",
-       "text": "No. That shortcut can cut the period short."
+       "text": "No. That shortcut cuts the period short."
       },
       {
        "id": "D",
@@ -6117,7 +6117,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It may show a state tax or a foreign number, which are not GST/HST records."
+       "text": "It shows a state tax or a foreign number, which are not GST/HST records."
       },
       {
        "id": "B",
@@ -6482,7 +6482,7 @@
         },
         {
          "id": "C",
-         "text": "Under CA$30, CA$30 to CA$149.99, and CA$150 or more"
+         "text": "Under CA$30, CA$30 to CA$149.99, and CA$150 or more, the old bands"
         },
         {
          "id": "D",
@@ -6574,7 +6574,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "Template, in any language"
+         "text": "Template, in any language you like"
         },
         {
          "id": "B",
@@ -6696,7 +6696,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the teaching model, the invoice date generally decides the period, even if the customer has not paid yet."
+       "text": "In the teaching model, the invoice date decides the period, even if the customer has not paid yet."
       },
       {
        "id": "B",

@@ -73,10 +73,32 @@
     return href;
   }
 
+  // QA sy-1: on a slow or busy connection the browser can cancel or fail the account check. Ask again
+  // a few times before giving up. A real answer (signed in, or 401 signed out) is used at once; only
+  // a request that never answers, or a server error, is retried. If every try fails, authCheckFailed
+  // is set so the lesson page can say so instead of silently not saving.
+  var authCheckFailed = false;
+  var AUTH_RETRY_WAITS = [0, 400, 1200, 2500];
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  async function fetchMe() {
+    for (var i = 0; i < AUTH_RETRY_WAITS.length; i++) {
+      if (AUTH_RETRY_WAITS[i]) await wait(AUTH_RETRY_WAITS[i]);
+      try {
+        var res = await api("GET", "/api/auth/me");
+        if (res.status < 500) return res;
+      } catch (e) {
+        // cancelled or offline: try again
+      }
+    }
+    return null;
+  }
+
   async function initNav() {
-    var res = await api("GET", "/api/auth/me").catch(function () {
-      return { ok: false, data: null };
-    });
+    var res = await fetchMe();
+    if (!res) {
+      authCheckFailed = true;
+      return null;
+    }
     if (!res.ok || !res.data || !res.data.user) return null;
     var user = res.data.user;
     document.querySelectorAll('a[data-nav-account]').forEach(function (a) {
@@ -431,8 +453,9 @@
         var choices = q.choices
           .map(function (c) {
             return (
-              '<label><input type="radio" name="q_' + esc(q.id) + '" value="' + esc(c.id) + '"> ' +
-              esc(c.id) + ". " + esc(c.text) + "</label>"
+              // QA polish: the same option row as the lesson quizzes, so the radio sits beside its answer.
+              '<label class="option"><input type="radio" name="q_' + esc(q.id) + '" value="' + esc(c.id) + '"><span>' +
+              esc(c.id) + ". " + esc(c.text) + "</span></label>"
             );
           })
           .join("");
@@ -734,8 +757,28 @@
   }
 
   // RB1: Sync lesson section reads to server POST /api/me/progress and hydrate completion state on load
+  // QA sy-1: the account check failed every time, so nothing on this lesson can be saved to the
+  // account. Say so in plain words, with a reload button, instead of showing nothing.
+  function showSyncUnreachable() {
+    if (!document.querySelector("[data-read-section]")) return;
+    var mainEl = document.getElementById("main") || document.body;
+    var bar = document.createElement("div");
+    bar.className = "p1-panel";
+    bar.setAttribute("data-lesson-sync-unreachable", "");
+    bar.setAttribute("role", "alert");
+    bar.innerHTML =
+      "<p><strong>Account progress:</strong> <span data-sync-text>We couldn't reach the server. Reload the page to save your progress.</span></p>" +
+      '<p class="actions"><button type="button" class="btn" data-sync-reload>Reload the page</button></p>';
+    mainEl.appendChild(bar);
+    bar.querySelector("[data-sync-reload]").addEventListener("click", function () { location.reload(); });
+  }
+
   async function initLessonProgressSync(user) {
     var m = location.pathname.match(/\/courses\/([a-z0-9-]+)\/lesson-(\d+)(?:\/|$)/i);
+    if (m && !user && authCheckFailed) {
+      showSyncUnreachable();
+      return;
+    }
     if (!m || !user) return;
     var courseSlug = m[1].toLowerCase();
     var lessonNumber = Number(m[2]);
@@ -764,22 +807,21 @@
     var posting = false;
     var clickedIds = {};
 
+    // QA lp-1: a section counts only when its status is exactly "Read". "Not read yet" contains the
+    // word "read", so a word test marked a lesson complete just by opening it.
+    function sectionRead(sid) {
+      if (clickedIds[sid]) return true;
+      var st = document.querySelector('[data-section-status="' + courseSlug + ":" + lessonNumber + ":" + sid + '"]');
+      return Boolean(st && (st.textContent || "").trim() === "Read");
+    }
     function allSectionsRead() {
-      return sectionIds.every(function (sid) {
-        if (clickedIds[sid]) return true;
-        var st = document.querySelector('[data-section-status="' + courseSlug + ":" + lessonNumber + ":" + sid + '"]');
-        return Boolean(st && /\bRead\b/i.test(st.textContent || ""));
-      });
+      return sectionIds.every(sectionRead);
     }
 
     async function syncToServerIfReady() {
       if (serverComplete || posting) return;
       if (!allSectionsRead()) {
-        var remaining = sectionIds.filter(function (sid) {
-          if (clickedIds[sid]) return false;
-          var st = document.querySelector('[data-section-status="' + courseSlug + ":" + lessonNumber + ":" + sid + '"]');
-          return !(st && /\bRead\b/i.test(st.textContent || ""));
-        }).length;
+        var remaining = sectionIds.filter(function (sid) { return !sectionRead(sid); }).length;
         if (syncTextEl) {
           syncTextEl.textContent =
             remaining + " section" + (remaining === 1 ? "" : "s") + " left — mark each section as read above to save Lesson " + lessonNumber + " as complete.";

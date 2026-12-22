@@ -169,7 +169,7 @@
    "title": "Get ready to apply",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 10,
+    "reading": 10.0,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -2513,7 +2513,7 @@
    "title": "Build a project workplan and timeline",
    "minutes": 59,
    "minutesBreakdown": {
-    "reading": 8,
+    "reading": 8.0,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -2939,7 +2939,7 @@
    "title": "Build a realistic CA$ budget",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 10,
+    "reading": 10.0,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -3388,7 +3388,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1324,
+    "teachingWords": 1322,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -6036,7 +6036,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Move the claim into a footnote so it is harder to check"
+       "text": "Move the unsupported claim into a small footnote at the bottom of the page"
       },
       {
        "id": "B",
@@ -6044,7 +6044,7 @@
       },
       {
        "id": "C",
-       "text": "Replace it with a fact you can show, even if the number is smaller"
+       "text": "Replace it with a fact you can back up"
       },
       {
        "id": "D",
@@ -6140,11 +6140,11 @@
       },
       {
        "id": "C",
-       "text": "Reviewers notice stock language, and the facts will not match your records"
+       "text": "Stock wording stands out and will not match your records"
       },
       {
        "id": "D",
-       "text": "Stock language is preferred because it sounds official"
+       "text": "Stock language from another town is preferred because it sounds more formal"
       }
      ],
      "answerHash": "1852e851b0ec25f6083827e4",
@@ -6156,7 +6156,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Delete a single word and leave the rest of the stretch in place"
+       "text": "Delete one awkward word and leave the rest of the overstated claim in place"
       },
       {
        "id": "B",
@@ -6168,7 +6168,7 @@
       },
       {
        "id": "D",
-       "text": "Replace the false line with the true fact, and add a conflict sentence if one is needed"
+       "text": "Replace the false line with true facts and note any conflict"
       }
      ],
      "answerHash": "c0e7230eb45eb9e6fab72d56",
