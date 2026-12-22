@@ -483,11 +483,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your computer is too new for it"
+       "text": "Your computer is too new"
       },
       {
        "id": "B",
-       "text": "The admin turned it off"
+       "text": "Your workspace admin turned that feature off"
       },
       {
        "id": "C",
@@ -495,7 +495,7 @@
       },
       {
        "id": "D",
-       "text": "You typed your password wrong"
+       "text": "Wrong password"
       }
      ],
      "answerHash": "95eaa0d7842c942046567740",
@@ -507,7 +507,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It was written by Google's staff"
+       "text": "Written by Google"
       },
       {
        "id": "B",
@@ -515,7 +515,7 @@
       },
       {
        "id": "C",
-       "text": "It is not Google training"
+       "text": "It is an independent course, not Google training"
       },
       {
        "id": "D",
@@ -531,7 +531,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A paid office program from a store"
+       "text": "Paid desktop software"
       },
       {
        "id": "B",
@@ -539,11 +539,11 @@
       },
       {
        "id": "C",
-       "text": "A phone plan with extra data"
+       "text": "An extra data plan"
       },
       {
        "id": "D",
-       "text": "A browser and the internet"
+       "text": "A web browser and an internet connection"
       }
      ],
      "answerHash": "0a82824297ba35fa1d80b264",
@@ -4619,15 +4619,15 @@
       },
       {
        "id": "B",
-       "text": "Yes, it replaces the text"
+       "text": "Yes, it replaces text"
       },
       {
        "id": "C",
-       "text": "Yes, it deletes the line"
+       "text": "Yes, it deletes lines"
       },
       {
        "id": "D",
-       "text": "No, it is a note"
+       "text": "No, it only adds a margin note"
       }
      ],
      "answerHash": "4de67619b5b62bf95fa827a7",
@@ -4643,7 +4643,7 @@
       },
       {
        "id": "B",
-       "text": "Write the comment in capital letters"
+       "text": "Use capital letters"
       },
       {
        "id": "C",
@@ -4651,7 +4651,7 @@
       },
       {
        "id": "D",
-       "text": "Make the comment bold and red"
+       "text": "Make it bold and red"
       }
      ],
      "answerHash": "8f7bf64293a0b4873d187d4c",
@@ -4687,7 +4687,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "They are gone at once"
+       "text": "Deleted immediately"
       },
       {
        "id": "B",
@@ -4695,7 +4695,7 @@
       },
       {
        "id": "C",
-       "text": "They are crossed out"
+       "text": "They appear crossed out as a tracked suggestion"
       },
       {
        "id": "D",
@@ -4715,7 +4715,7 @@
       },
       {
        "id": "B",
-       "text": "The Spelling and grammar box"
+       "text": "Spelling and grammar"
       },
       {
        "id": "C",
@@ -4723,7 +4723,7 @@
       },
       {
        "id": "D",
-       "text": "Last edit, at the top right"
+       "text": "The Last edit link at the top of the document"
       }
      ],
      "answerHash": "c4592d4ba97e82a576de1a9e",
@@ -4735,11 +4735,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Name a version"
+       "text": "Name a version in history"
       },
       {
        "id": "B",
-       "text": "Remove all the editors"
+       "text": "Remove editors"
       },
       {
        "id": "C",

@@ -420,7 +420,7 @@
       },
       {
        "id": "D",
-       "text": "The invoice, receipt or bank record that proves an event"
+       "text": "The invoice, receipt or bank record that proves a business event"
       }
      ],
      "answerHash": "c753a3119b6601248cfc7c02",
@@ -456,7 +456,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A supplier brochure about a spring sale"
+       "text": "A supplier brochure about a big spring sale"
       },
       {
        "id": "B",
@@ -468,7 +468,7 @@
       },
       {
        "id": "D",
-       "text": "A plan to raise your rates next year"
+       "text": "A plan to raise your hourly rates early next year"
       }
      ],
      "answerHash": "d04a245a70c77fc590c1a525",
@@ -859,7 +859,7 @@
       },
       {
        "id": "D",
-       "text": "Assets = Liabilities + Equity"
+       "text": "Assets = Liabilities + Owner's equity"
       }
      ],
      "answerHash": "bda5ade4a992401f707d993b",
@@ -875,7 +875,7 @@
       },
       {
        "id": "B",
-       "text": "A revenue account"
+       "text": "A revenue account of the shop"
       },
       {
        "id": "C",
@@ -1310,7 +1310,7 @@
       },
       {
        "id": "C",
-       "text": "A bank statement covering one month of cash items"
+       "text": "A bank statement of one month of cash items"
       },
       {
        "id": "D",
@@ -1402,15 +1402,15 @@
       },
       {
        "id": "B",
-       "text": "4000 Service revenue, a fee account"
+       "text": "4000 Service revenue, an income account"
       },
       {
        "id": "C",
-       "text": "2200 GST/HST payable, a liability"
+       "text": "2200 GST/HST payable, a liability account"
       },
       {
        "id": "D",
-       "text": "1100 Accounts receivable, an asset"
+       "text": "1100 Accounts receivable, an asset account"
       }
      ],
      "answerHash": "5a438afa6757a91960826e12",
@@ -1988,7 +1988,7 @@
       },
       {
        "id": "D",
-       "text": "Debit Rent expense and credit Bank"
+       "text": "Debit Rent expense and credit Bank for the payment"
       }
      ],
      "answerHash": "0e085372e36d8ab2543ae247",
@@ -2386,11 +2386,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Replacing the ledger, so running balances are no longer kept"
+       "text": "Replacing the ledger, so running balances are no longer kept anywhere"
       },
       {
        "id": "B",
-       "text": "Drafting the year-end statements before any events are recorded"
+       "text": "Drafting the year-end statements before any events are recorded in the books"
       },
       {
        "id": "C",
@@ -2398,7 +2398,7 @@
       },
       {
        "id": "D",
-       "text": "Listing customer names and phone numbers, with no amounts"
+       "text": "Listing customer names and phone numbers, with no amounts or dates"
       }
      ],
      "answerHash": "c559367ba287dbafd3a7ae93",
@@ -2434,7 +2434,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Accounts receivable CA$420.00"
+       "text": "Accounts receivable CA$420.00, the total billed"
       },
       {
        "id": "B",
@@ -3317,7 +3317,7 @@
       },
       {
        "id": "D",
-       "text": "A list of bank statement lines, used in place of the ledger's account balances for that same period"
+       "text": "A list of bank statement lines, used in place of the ledger balances"
       }
      ],
      "answerHash": "86e96ffcdc2e7ce6b3d450de",
@@ -3353,7 +3353,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$100, which is half the misplaced amount"
+       "text": "CA$100, which is just half the misplaced amount"
       },
       {
        "id": "B",
@@ -3365,7 +3365,7 @@
       },
       {
        "id": "D",
-       "text": "CA$200, which is the misplaced amount once"
+       "text": "CA$200, which is just the misplaced amount once"
       }
      ],
      "answerHash": "014389dcc5a65163aadb5f32",
@@ -3776,7 +3776,7 @@
         },
         {
          "id": "D",
-         "text": "On the right side"
+         "text": "The right side"
         }
        ],
        "answerHash": "e939f25ebaa912aebd5f494d",
@@ -3839,7 +3839,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "Delete the opening balances so the two columns can be forced to match"
+         "text": "Delete the opening balances"
         },
         {
          "id": "B",
@@ -3972,7 +3972,7 @@
       },
       {
        "id": "C",
-       "text": "CA$30,000, with a single-quarter test and a four-quarter test"
+       "text": "CA$30,000 of taxable supplies, with a single-quarter test and a four-quarter test"
       },
       {
        "id": "D",
@@ -4016,7 +4016,7 @@
       },
       {
        "id": "B",
-       "text": "CA$250,000 of cash on hand at year-end"
+       "text": "CA$250,000 of cash on hand at the end of the year"
       },
       {
        "id": "C",
@@ -4910,11 +4910,11 @@
       },
       {
        "id": "B",
-       "text": "GST collected on sales, listed as service revenue for the period"
+       "text": "GST collected on sales, listed as service income for the period"
       },
       {
        "id": "C",
-       "text": "Assets, liabilities and equity on one reporting date of the shop"
+       "text": "Assets, liabilities and equity on one reporting date of the shop, as a snapshot"
       },
       {
        "id": "D",
@@ -4938,7 +4938,7 @@
       },
       {
        "id": "C",
-       "text": "On the balance sheet, as a current liability owed to suppliers"
+       "text": "On the balance sheet, as a current liability owed on the owner's account"
       },
       {
        "id": "D",
@@ -4954,7 +4954,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Total assets at the end of the period"
+       "text": "Total assets at the end of the same period"
       },
       {
        "id": "B",
@@ -4966,7 +4966,7 @@
       },
       {
        "id": "D",
-       "text": "Accumulated depreciation at period-end"
+       "text": "Accumulated depreciation at the end of the period"
       }
      ],
      "answerHash": "015d1f0f119e0d1d6d9f16e7",
@@ -4986,7 +4986,7 @@
       },
       {
        "id": "C",
-       "text": "It should not appear as revenue; it is a liability, not a fee"
+       "text": "It should not appear as revenue; it is a liability owed to the CRA, not a fee"
       },
       {
        "id": "D",
@@ -5362,7 +5362,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "CA$30,000 of total assets on the balance sheet, with no look at taxable supplies"
+         "text": "CA$30,000 of total assets on the balance sheet"
         },
         {
          "id": "B",
@@ -6068,7 +6068,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Subtract it from the book cash balance, then journal the fee"
+       "text": "Subtract it from book cash, then journal the fee"
       },
       {
        "id": "B",
@@ -6506,7 +6506,7 @@
       },
       {
        "id": "D",
-       "text": "Service revenue for the fee, and leave GST out of the entry until the customer pays"
+       "text": "Service revenue for the fee, and leave GST out of the entry on the taxable sale until the customer pays"
       }
      ],
      "answerHash": "816aab450a595cf2e2fba622",
@@ -6570,7 +6570,7 @@
       },
       {
        "id": "B",
-       "text": "Total unpaid invoices, which should also match the accounts receivable ledger"
+       "text": "Total unpaid invoices, which should also match the accounts receivable ledger balance"
       },
       {
        "id": "C",
@@ -6590,7 +6590,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "From 1 January 2026 to the invoice date, ignoring the stated aging date"
+       "text": "From 1 January 2026 to the invoice date, ignoring the stated aging date of 30 November 2026"
       },
       {
        "id": "B",
@@ -6837,7 +6837,7 @@
         },
         {
          "id": "D",
-         "text": "Bank, equipment and accounts payable"
+         "text": "Bank and accounts payable"
         }
        ],
        "answerHash": "467f544f99615cd35c53d186",
@@ -6991,7 +6991,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "CA$30,000 of total assets on the balance sheet, with no look at taxable supplies"
+         "text": "CA$30,000 of total assets on the balance sheet"
         },
         {
          "id": "B",
@@ -7066,7 +7066,7 @@
        "choices": [
         {
          "id": "A",
-         "text": "Accumulated depreciation and GST payable"
+         "text": "Equipment and GST payable"
         },
         {
          "id": "B",
@@ -7170,11 +7170,11 @@
       },
       {
        "id": "C",
-       "text": "Close Bank to capital"
+       "text": "Close the Bank account to owner's capital"
       },
       {
        "id": "D",
-       "text": "Close equipment to withdrawals"
+       "text": "Close equipment to owner's withdrawals"
       }
      ],
      "answerHash": "e1d23acdaf5b5ea93a270ea9",
@@ -7653,7 +7653,7 @@
       },
       {
        "id": "D",
-       "text": "CA$30.00, matching the worker's EI with no extra employer amount"
+       "text": "CA$30.00, matching the worker's EI in the usual case, with no extra employer amount"
       }
      ],
      "answerHash": "80f7dd224458433088293962",
@@ -7717,7 +7717,7 @@
       },
       {
        "id": "B",
-       "text": "Net pay, sent to the CRA instead of to the worker"
+       "text": "Net pay, sent to the CRA instead of being paid to the worker"
       },
       {
        "id": "C",
@@ -7737,7 +7737,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Once a year, in place of a T4, whether or not insurable earnings have stopped"
+       "text": "Once a year, issued in place of a T4, whether or not insurable employment has stopped"
       },
       {
        "id": "B",

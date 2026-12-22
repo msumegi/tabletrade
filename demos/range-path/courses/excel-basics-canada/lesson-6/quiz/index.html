@@ -52,9 +52,9 @@
       <fieldset>
         <legend>What does double-clicking the fill handle do?</legend>
         <label class="option"><input type="radio" name="q1" value="A"> <span>Locks the cell</span></label>
-<label class="option"><input type="radio" name="q1" value="B"> <span>Deletes the formula</span></label>
-<label class="option"><input type="radio" name="q1" value="C"> <span>Opens the formula bar</span></label>
-<label class="option"><input type="radio" name="q1" value="D"> <span>Copies the formula down as far as the list beside it goes</span></label>
+<label class="option"><input type="radio" name="q1" value="B"> <span>Deletes the formula from every cell in the column</span></label>
+<label class="option"><input type="radio" name="q1" value="C"> <span>Opens the formula bar so you can edit the whole row</span></label>
+<label class="option"><input type="radio" name="q1" value="D"> <span>Fills the formula down the list</span></label>
       </fieldset>
       <p class="explain" hidden></p>
     </li>
@@ -72,8 +72,8 @@
       <fieldset>
         <legend>What do the dollar signs in $F$1 do?</legend>
         <label class="option"><input type="radio" name="q3" value="A"> <span>Add GST to the cell</span></label>
-<label class="option"><input type="radio" name="q3" value="B"> <span>Lock the reference so it does not move when copied</span></label>
-<label class="option"><input type="radio" name="q3" value="C"> <span>Show the cell as money</span></label>
+<label class="option"><input type="radio" name="q3" value="B"> <span>Lock the cell reference when copied</span></label>
+<label class="option"><input type="radio" name="q3" value="C"> <span>Format the cell as Canadian dollars automatically</span></label>
 <label class="option"><input type="radio" name="q3" value="D"> <span>Hide the cell</span></label>
       </fieldset>
       <p class="explain" hidden></p>
@@ -91,18 +91,18 @@
 <li class="q" data-qid="l6-q5" data-hash="416da1ee5f5db2684841b40f" data-sealed="c7c0869dc5cf03779245f2191cc3c670c861cf2eb12d599ec94febabb3194d6371adcabf431412ba0cdce8e774ec1afbfcf52436815b49d160ad120e14206d9e32fa1b9400c06a5b373a67de57c63c">
       <fieldset>
         <legend>Why put the GST rate in its own cell?</legend>
-        <label class="option"><input type="radio" name="q5" value="A"> <span>Excel needs it there to multiply</span></label>
+        <label class="option"><input type="radio" name="q5" value="A"> <span>Excel refuses to multiply a number typed inside a formula</span></label>
 <label class="option"><input type="radio" name="q5" value="B"> <span>It hides the rate from others</span></label>
 <label class="option"><input type="radio" name="q5" value="C"> <span>It makes the file smaller</span></label>
-<label class="option"><input type="radio" name="q5" value="D"> <span>If the rate changes, you change one cell and every row updates</span></label>
+<label class="option"><input type="radio" name="q5" value="D"> <span>One edit updates every row if the rate changes</span></label>
       </fieldset>
       <p class="explain" hidden></p>
     </li>
 <li class="q" data-qid="l6-q6" data-hash="7fa73a4741c653ee267c4fd0" data-sealed="5717d593a0ab16c402361632dc98889d0704220a4abba8b0865932e570e4bece029a5270331d851ea7572ea8188bd8dbe166723b0d3016691d">
       <fieldset>
         <legend>You fill =B2*F1 down and the GST shows 0 in row 3. Why?</legend>
-        <label class="option"><input type="radio" name="q6" value="A"> <span>F1 moved to F2, which is empty</span></label>
-<label class="option"><input type="radio" name="q6" value="B"> <span>The GST rate is wrong</span></label>
+        <label class="option"><input type="radio" name="q6" value="A"> <span>F1 shifted to empty F2</span></label>
+<label class="option"><input type="radio" name="q6" value="B"> <span>The GST rate in cell F1 was typed with a percent sign</span></label>
 <label class="option"><input type="radio" name="q6" value="C"> <span>The formula is text</span></label>
 <label class="option"><input type="radio" name="q6" value="D"> <span>Row 3 is hidden</span></label>
       </fieldset>
