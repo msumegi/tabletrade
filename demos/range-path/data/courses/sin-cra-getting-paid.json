@@ -2553,7 +2553,7 @@
    "title": "TD1 and TD1AB tax credit forms",
    "minutes": 68,
    "minutesBreakdown": {
-    "reading": 8.2,
+    "reading": 8.4,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -2564,7 +2564,7 @@
     "practiceMore": 20
    },
    "stats": {
-    "teachingWords": 1223,
+    "teachingWords": 1263,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -2580,7 +2580,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>When you start a job in Canada, you usually fill two tax credit forms. The federal form is called TD1. Its long name is Personal Tax Credits Return. The second form is for your province or territory. In Alberta that form is TD1AB.</p><p>These forms are not a tax return. They do not file your taxes. They tell your employer how much tax to take from each pay. At the end of the year you still file a return with the CRA.</p><p>For pay received on 1 January 2026 or later, the federal basic amount is CA$16,452. Every resident of Canada can enter that amount, with a special rule if very high income applies. The 2026 form explains that high-income option. Most workers in this course will use the full basic amount.</p><p>The 2026 Alberta basic amount is CA$22,769. Alberta also has its own age, pension, disability and caregiver amounts. Those Alberta figures are not the same as the federal ones. Do not copy a federal line onto the Alberta form without reading it.</p><p>If you do not fill the forms, your employer will still take tax from your pay. The federal form says the employer will include only the basic amount, based on the pay they give you. Filling the forms yourself is the way to claim other amounts that apply, such as tuition.</p>"
+       "html": "<p>When you start a job in Canada, you usually fill two tax credit forms. The federal form is called TD1. Its long name is Personal Tax Credits Return. The second form is for your province or territory. In Alberta that form is TD1AB.</p><p>These forms are not a tax return. They do not file your taxes. They tell your employer how much tax to take from each pay. At the end of the year you still file a return with the CRA.</p><p>For pay received in 2026, the federal basic personal amount is CA$16,452. For pay received in 2027, it is CA$16,879. Use the form for the year of the pay. Every resident of Canada can enter the basic personal amount for that year, with a special rule if very high income applies. The 2026 form explains that high-income option. Most workers in this course will use the full basic amount.</p><p>The 2026 Alberta basic amount is CA$22,769. Alberta also has its own age, pension, disability and caregiver amounts. Those Alberta figures are not the same as the federal ones. Do not copy a federal line onto the Alberta form without reading it.</p><p>If you do not fill the forms, your employer will still take tax from your pay. The federal form says the employer will include only the basic amount, based on the pay they give you. Filling the forms yourself is the way to claim other amounts that apply, such as tuition.</p>"
       },
       {
        "type": "figure",
@@ -2684,7 +2684,7 @@
         "She enters CA$16,452 on the basic personal amount line.",
         "She leaves the other credit lines blank, adds the total, signs the form and gives it to payroll with a TD1AB."
        ],
-       "result": "Her federal total claim is CA$16,452. The Alberta form uses the Alberta basic amount of CA$22,769 in the same simple case."
+       "result": "Her federal total claim is CA$16,452. The Alberta form uses the Alberta basic amount of CA$22,769 in the same simple case. These are 2026 amounts. For 2027 pay, she would use the 2027 federal TD1, where the basic personal amount is CA$16,879."
       }
      ],
      "minutes": 6
@@ -2719,7 +2719,7 @@
        "type": "check",
        "title": "Show a sample answer",
        "prompt": "Answer in your own words first, then compare.",
-       "body": "<ol><li>The provincial form uses Alberta's own tax credit amounts. In 2026 the Alberta basic personal amount is CA$22,769. The federal amount is CA$16,452.</li><li>Enter 0 for the total claim. You do not claim the same credits twice.</li></ol>"
+       "body": "<ol><li>The provincial form uses Alberta's own tax credit amounts. In 2026 the Alberta basic personal amount is CA$22,769. The federal amount is CA$16,452. For 2027 pay, the federal basic personal amount is CA$16,879. Use the form for the year of the pay.</li><li>Enter 0 for the total claim. You do not claim the same credits twice.</li></ol>"
       },
       {
        "type": "cheatSheet",
@@ -2727,7 +2727,8 @@
        "title": "TD1 and TD1AB tax credit forms",
        "items": [
         "Fill a federal TD1 and a provincial TD1 (TD1AB in Alberta) when you start a job or when your credits change.",
-        "2026 federal basic personal amount: CA$16,452. 2026 Alberta basic personal amount: CA$22,769.",
+        "2026 federal basic personal amount: CA$16,452. 2027 federal basic personal amount: CA$16,879. 2026 Alberta basic personal amount: CA$22,769.",
+        "Use the form for the year of the pay.",
         "These forms guide withholding. They are not a tax return.",
         "If you have two jobs at once and already claimed the credits, enter 0 on the second job's total.",
         "Use the CRA forms for the year you are paid, from canada.ca."
@@ -3000,7 +3001,7 @@
    "title": "Read a pay stub, from gross to net",
    "minutes": 67,
    "minutesBreakdown": {
-    "reading": 7.7,
+    "reading": 7.8,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -3011,7 +3012,7 @@
     "practiceMore": 20
    },
    "stats": {
-    "teachingWords": 1158,
+    "teachingWords": 1163,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -3053,7 +3054,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>The basic check is simple. Add every deduction. Subtract that total from gross pay. The result should equal net pay.</p><p>Income tax on the stub is tax withheld for the period. It is not your final tax bill for the year. Your tax return, and the Notice of Assessment that follows, settle the year. A stub that withholds some tax can still lead to a refund or a balance owing later.</p><p>CPP, CPP2 and EI are deductions set by law with yearly maximums. Lesson 8 shows how to work out sample amounts with 2026 rates. In this lesson, treat those lines as numbers you can add, even if you have not yet learned the formula.</p><p>If hours or the rate look wrong, the gross pay will be wrong. The net pay will follow. Compare the stub with your timesheet before you spend the deposit in your head. Lesson 9 practises that kind of error.</p><p>Keep each stub, or a year-to-date printout, in a safe place. You will need those totals if a T4 looks short.</p>"
+       "html": "<p>The basic check is simple. Add every deduction. Subtract that total from gross pay. The result should equal net pay.</p><p>Income tax on the stub is tax withheld for the period. It is not your final tax bill for the year. Your tax return, and the Notice of Assessment that follows, settle the year. A stub that withholds some tax can still lead to a refund or a balance owing later.</p><p>CPP, CPP2 and EI are deductions set by law with yearly maximums. Lesson 8 shows how to work out sample amounts with 2026 rates, and lists the 2027 rates. In this lesson, treat those lines as numbers you can add, even if you have not yet learned the formula.</p><p>If hours or the rate look wrong, the gross pay will be wrong. The net pay will follow. Compare the stub with your timesheet before you spend the deposit in your head. Lesson 9 practises that kind of error.</p><p>Keep each stub, or a year-to-date printout, in a safe place. You will need those totals if a T4 looks short.</p>"
       },
       {
        "type": "figure",
@@ -3437,7 +3438,7 @@
    "title": "CPP, CPP2 and EI deductions",
    "minutes": 68,
    "minutesBreakdown": {
-    "reading": 8.4,
+    "reading": 9.0,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -3448,7 +3449,7 @@
     "practiceMore": 20
    },
    "stats": {
-    "teachingWords": 1255,
+    "teachingWords": 1346,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -3464,7 +3465,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>The Canada Pension Plan, or CPP, is a public pension. Employees and employers each pay a share. If you are working for yourself, you pay both shares when you file your return. This lesson focuses on an employee stub.</p><p>For 2026, the CPP rate you pay is 5.95%. CPP is not taken on a basic exemption of CA$3,500 a year. That yearly exemption is split across pay periods. On a biweekly stub, the exemption used in this course is CA$134.61. Subtract that exemption from this period's pensionable pay, then multiply by 5.95%. Round to the nearest cent. Payroll tables can differ by a few cents. For a live cheque, use the CRA Payroll Deductions Online Calculator.</p><p>There is a yearly ceiling called the Year's Maximum Pensionable Earnings, or YMPE. For 2026 it is CA$74,600. The maximum CPP you pay in 2026 is CA$4,230.45. After you reach that maximum with an employer, later stubs can show CA$0.00 for regular CPP.</p><p>A second extra contribution, called CPP2, began in 2024. It applies to pay above the YMPE, up to a second ceiling called the Year's Extra Maximum Pensionable Earnings, or YAMPE. For 2026 the YAMPE is CA$85,000. The CPP2 rate you pay is 4%. The maximum CPP2 you pay in 2026 is CA$416. If your year-to-date pay stays under CA$74,600, CPP2 is CA$0.00.</p>"
+       "html": "<p>The Canada Pension Plan, or CPP, is a public pension. Employees and employers each pay a share. If you are working for yourself, you pay both shares when you file your return. This lesson focuses on an employee stub.</p><p>For 2026, the CPP rate you pay is 5.95%. CPP is not taken on a basic exemption of CA$3,500 a year. That yearly exemption is split across pay periods. On a biweekly stub, the exemption used in this course is CA$134.61. Subtract that exemption from this period's pensionable pay, then multiply by 5.95%. Round to the nearest cent. Payroll tables can differ by a few cents. For a live cheque, use the CRA Payroll Deductions Online Calculator.</p><p>There is a yearly ceiling called the Year's Maximum Pensionable Earnings, or YMPE. For 2026 it is CA$74,600. The maximum CPP you pay in 2026 is CA$4,230.45. After you reach that maximum with an employer, later stubs can show CA$0.00 for regular CPP.</p><p>A second extra contribution, called CPP2, began in 2024. It applies to pay above the YMPE, up to a second ceiling called the Year's Extra Maximum Pensionable Earnings, or YAMPE. For 2026 the YAMPE is CA$85,000. The CPP2 rate you pay is 4%. The maximum CPP2 you pay in 2026 is CA$416. If your year-to-date pay stays under CA$74,600, CPP2 is CA$0.00.</p><p>For 2027, the CPP rate you pay is 5.75%. The basic exemption stays CA$3,500 a year. The 2027 YMPE is CA$76,700. The maximum CPP you pay in 2027 is CA$4,209.00. The 2027 YAMPE is CA$87,400. The CPP2 rate stays 4%. The maximum CPP2 you pay in 2027 is CA$428.</p>"
       },
       {
        "type": "figure",
@@ -3490,7 +3491,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Employment Insurance, or EI, can pay benefits if you later qualify, for example after a layoff. Employees pay a premium on insurable earnings. Employers pay more than the employee share.</p><p>For 2026, outside Quebec, the employee EI rate is 1.63%. Multiply this period's insurable pay by 0.0163 and round to the nearest cent. The maximum insurable earnings for 2026 are CA$68,900. The maximum employee premium is CA$1,123.07. The employer pays 1.4 times the employee amount.</p><p>Quebec uses a different employee rate, because Quebec runs some benefits itself. This course uses the rate for Canada outside Quebec.</p><p>Once you have paid the maximum EI with that employer, later stubs can show CA$0.00 EI even while you are still being paid. That is not a mistake if the year-to-date premium has already reached CA$1,123.07.</p><p>Income tax is separate from CPP and EI. Tax uses the TD1 amounts from lesson 6 and the tax tables. This course does not ask you to rebuild the full tax tables. Treat tax on a sample stub as a given amount unless a task says otherwise.</p><p>The employer also pays CPP and EI. Those employer shares do not come out of your net pay as a second copy of the same line. You see the employee share on the stub. The employer remits both shares to the CRA. For EI, the employer share is 1.4 times the employee amount. For CPP and CPP2, the employer matches the employee rate on the same earnings.</p><p>Self-employed people are different. They pay both the employee and the CPP your workplace pays shares, up to the working for yourself maximum, when they file their return. In 2026 that working for yourself CPP maximum is CA$8,460.90. The working for yourself CPP2 maximum is CA$832. They also follow different EI rules. This course does not turn you into a working for yourself filer. If that is your situation, use the CRA pages or get help from a qualified preparer.</p><p>Pay-period exemptions matter when you compare two stubs with different schedules. A weekly stub uses a smaller exemption than a biweekly stub, because the CA$3,500 yearly amount is split across more pays. If you change from weekly to biweekly mid-year, the exemption per stub changes too. The yearly maximums do not change.</p><p>If you have two employers in the same year, each employer deducts CPP and EI as if they did not know about the other job, up to the maximums with that employer. You may have too much deducted in total. The extra CPP and EI you pay can often be recovered when you file your return. Do not ask one employer to stop deductions only because you have another job, unless the CRA or a tax professional says that step is right for you.</p><p>A simple way to remember the three deductions is to give each one a job. CPP builds a pension. CPP2 is an extra pension contribution for higher pay. EI is insurance for a break in pay, if you later qualify. Income tax is separate, and it settles on your return. When a stub looks busy, read those names first, then add the amounts. You do not need to fear the lines once you know what they are for.</p>"
+       "html": "<p>Employment Insurance, or EI, can pay benefits if you later qualify, for example after a layoff. Employees pay a premium on insurable earnings. Employers pay more than the employee share.</p><p>For 2026, outside Quebec, the employee EI rate is 1.63%. Multiply this period's insurable pay by 0.0163 and round to the nearest cent. The maximum insurable earnings for 2026 are CA$68,900. The maximum employee premium is CA$1,123.07. The employer pays 1.4 times the employee amount.</p><p>For 2027, outside Quebec, the employee EI rate is 1.64%. The maximum insurable earnings for 2027 are CA$70,800. The maximum employee premium is CA$1,161.12.</p><p>Quebec uses a different employee rate, because Quebec runs some benefits itself. This course uses the rate for Canada outside Quebec.</p><p>Once you have paid the maximum EI with that employer, later stubs can show CA$0.00 EI even while you are still being paid. That is not a mistake if the year-to-date premium has already reached CA$1,123.07.</p><p>Income tax is separate from CPP and EI. Tax uses the TD1 amounts from lesson 6 and the tax tables. This course does not ask you to rebuild the full tax tables. Treat tax on a sample stub as a given amount unless a task says otherwise.</p><p>The employer also pays CPP and EI. Those employer shares do not come out of your net pay as a second copy of the same line. You see the employee share on the stub. The employer remits both shares to the CRA. For EI, the employer share is 1.4 times the employee amount. For CPP and CPP2, the employer matches the employee rate on the same earnings.</p><p>Self-employed people are different. They pay both the employee and the CPP your workplace pays shares, up to the working for yourself maximum, when they file their return. In 2026 that working for yourself CPP maximum is CA$8,460.90. The working for yourself CPP2 maximum is CA$832. They also follow different EI rules. This course does not turn you into a working for yourself filer. If that is your situation, use the CRA pages or get help from a qualified preparer.</p><p>Pay-period exemptions matter when you compare two stubs with different schedules. A weekly stub uses a smaller exemption than a biweekly stub, because the CA$3,500 yearly amount is split across more pays. If you change from weekly to biweekly mid-year, the exemption per stub changes too. The yearly maximums do not change.</p><p>If you have two employers in the same year, each employer deducts CPP and EI as if they did not know about the other job, up to the maximums with that employer. You may have too much deducted in total. The extra CPP and EI you pay can often be recovered when you file your return. Do not ask one employer to stop deductions only because you have another job, unless the CRA or a tax professional says that step is right for you.</p><p>A simple way to remember the three deductions is to give each one a job. CPP builds a pension. CPP2 is an extra pension contribution for higher pay. EI is insurance for a break in pay, if you later qualify. Income tax is separate, and it settles on your return. When a stub looks busy, read those names first, then add the amounts. You do not need to fear the lines once you know what they are for.</p>"
       },
       {
        "type": "figure",
@@ -3541,7 +3542,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<ul><li>A new job needs a SIN, a way to get paid, and TD1 forms, given only to payroll.</li><li>In 2026 the federal basic personal amount is CA$16,452 and the Alberta basic amount is CA$22,769. Do not claim the same credits at two jobs.</li><li>Gross pay is before deductions. Net pay is what you take home. Add the deduction lines to check the stub.</li></ul>"
+       "html": "<ul><li>A new job needs a SIN, a way to get paid, and TD1 forms, given only to payroll.</li><li>In 2026 the federal basic personal amount is CA$16,452 and the Alberta basic amount is CA$22,769. In 2027 the federal basic personal amount is CA$16,879. Use the form for the year of the pay. Do not claim the same credits at two jobs.</li><li>Gross pay is before deductions. Net pay is what you take home. Add the deduction lines to check the stub.</li></ul>"
       }
      ],
      "minutes": 2
@@ -3616,6 +3617,9 @@
         "2026 YMPE: CA$74,600. Maximum CPP you pay: CA$4,230.45.",
         "2026 CPP2: 4% between CA$74,600 and CA$85,000. Maximum CPP2 you pay: CA$416.",
         "2026 employee EI rate, outside Quebec: 1.63%. Maximum employee premium: CA$1,123.07.",
+        "2027 CPP rate you pay: 5.75%. 2027 YMPE: CA$76,700. Maximum CPP you pay: CA$4,209.00.",
+        "2027 CPP2: 4% between CA$76,700 and CA$87,400. Maximum CPP2 you pay: CA$428.",
+        "2027 employee EI rate, outside Quebec: 1.64%. Maximum insurable earnings: CA$70,800. Maximum employee premium: CA$1,161.12.",
         "For a live amount, use the CRA Payroll Deductions Online Calculator. This course rounds to the nearest cent."
        ]
       }
