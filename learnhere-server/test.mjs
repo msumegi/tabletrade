@@ -110,7 +110,7 @@ try {
   assert.strictEqual(health.status, 200);
   assert.strictEqual(health.json.ok, true); assert.strictEqual(health.json.priceCents, 18900);
   assert.ok(!("privateExamsDir" in health.json), "Minor 10: /api/health must not expose private paths");
-  assert.strictEqual(health.json.examBanksLoaded, 23, "Health must report 23 loaded flagship exam banks (Wave 1 + Wave 2 + Wave 3 + Wave 4 + Customer Service + Excel Level 2 + AI + Learner's Licence + Google Workspace + Health-Care Words + Alberta Renting + Alberta Health Care Basics)");
+  assert.strictEqual(health.json.examBanksLoaded, 24, "Health must report 24 loaded flagship exam banks (Wave 1 + Wave 2 + Wave 3 + Wave 4 + Customer Service + Excel Level 2 + AI + Learner's Licence + Google Workspace + Health-Care Words + Alberta Renting + Alberta Health Care Basics + Adult Literacy)");
 
   // NM3: Trailing-slash and dot-segment variants on blocked paths must all return 404
   for (const blocked of [
@@ -200,6 +200,7 @@ try {
     "health-care-words-canada",
     "alberta-renting-tenant-rights",
     "alberta-health-care-basics",
+    "adult-literacy-canada",
   ]) {
     const entry = examBanks.get(slug);
     assert.ok(entry && entry.bank.length >= 30, `M1: Flagship ${slug} must have a matching >=30 Q private exam bank`);
@@ -207,7 +208,7 @@ try {
     assert.strictEqual(entry.lessonCount, course.lessonCount, `M1: ${slug} exam bank lessonCount must match published course`);
   }
   assert.ok(!examBanks.has("scam-safe-online-canada"), "M1: Free guide must NOT have a paid exam bank");
-  // Wave 3 + Wave 4 + Customer Service + Excel Level 2: every one of the 23 flagship courses ships server-graded with no public exam bank or answer key.
+  // Wave 3 + Wave 4 + Customer Service + Excel Level 2: every one of the 24 flagship courses ships server-graded with no public exam bank or answer key.
   const coursesDir = path.join(path.dirname(new URL(import.meta.url).pathname), "..", "demos", "range-path", "data", "courses");
   let serverGradedCount = 0;
   for (const file of fs.readdirSync(coursesDir).filter((f) => f.endsWith(".json"))) {
@@ -218,7 +219,7 @@ try {
     assert.ok(!("bank" in pub.finalExam) && !("questions" in pub.finalExam), `Wave 3: ${pub.slug} public JSON must not carry an exam bank`);
     assert.ok(examBanks.get(pub.slug).bank.length >= 30, `Wave 3: ${pub.slug} private bank loaded`);
   }
-  assert.strictEqual(serverGradedCount, 23, "Health-Care Words + Alberta Renting: all 23 flagship courses are server-graded with a private bank");
+  assert.strictEqual(serverGradedCount, 24, "Health-Care Words + Alberta Renting: all 24 flagship courses are server-graded with a private bank");
 
   // 6. Auth signup, weak password rejection, malformed JSON -> 400 (Minor 7)
   const badJson = await api("POST", "/api/auth/signup", "{broken json", { "Content-Type": "application/json" });
