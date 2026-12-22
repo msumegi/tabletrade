@@ -6342,15 +6342,15 @@
       },
       {
        "id": "B",
-       "text": "11/12/2026 only, with no month name"
+       "text": "11/12/2026 written in digits with no month name"
       },
       {
        "id": "C",
-       "text": "30 November 2026, with the month in words"
+       "text": "30 November 2026"
       },
       {
        "id": "D",
-       "text": "A page number instead of a date"
+       "text": "A page number at the top instead of a full date"
       }
      ],
      "answerHash": "0474f13ed3c3543243599860",
@@ -6362,7 +6362,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The name of the job you are applying for"
+       "text": "The title and reference code of the job you want"
       },
       {
        "id": "B",
@@ -6374,7 +6374,7 @@
       },
       {
        "id": "D",
-       "text": "A photo, and your Social Insurance Number"
+       "text": "A photo and your SIN"
       }
      ],
      "answerHash": "3097e099019f97d0e2503eaa",
@@ -6386,15 +6386,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Name the job, show a few matching skills, and stay to one page"
+       "text": "Name the job, match key skills, and fit one page"
       },
       {
        "id": "B",
-       "text": "Add a full-page photo as the first page"
+       "text": "Add a full-page headshot and personal hobbies on page one"
       },
       {
        "id": "C",
-       "text": "Keep the letter general by not naming the job"
+       "text": "Keep the letter general so you never name the employer or role"
       },
       {
        "id": "D",
@@ -6434,7 +6434,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Heading 3 only for the name and every part title, with no Heading 1"
+       "text": "Heading 3 for your name and every section title, with no Heading 1 at all"
       },
       {
        "id": "B",
@@ -6442,7 +6442,7 @@
       },
       {
        "id": "C",
-       "text": "Heading 1 for the name, and Heading 2 for Summary, Experience and Education"
+       "text": "Heading 1 for your name and Heading 2 for each main section"
       },
       {
        "id": "D",
@@ -6466,11 +6466,11 @@
       },
       {
        "id": "C",
-       "text": "A private company that sells only résumé templates and cover-letter files"
+       "text": "A private business that sells résumé templates and cover-letter downloads"
       },
       {
        "id": "D",
-       "text": "A Government of Canada site with official guidance on résumés and applications"
+       "text": "A Government of Canada site with résumé and job-search guides"
       }
      ],
      "answerHash": "2d7644b01b60eed0d6944ec6",
@@ -6587,7 +6587,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1303,
+    "teachingWords": 1311,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -6955,7 +6955,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You want to replace the title style with WordArt on the public copy"
+       "text": "You want to replace the Heading 1 title style with WordArt on the final copy"
       },
       {
        "id": "B",
@@ -6967,7 +6967,7 @@
       },
       {
        "id": "D",
-       "text": "A document still needs review, and you will remove the mark on the public copy"
+       "text": "A file still needs review before you remove the mark"
       }
      ],
      "answerHash": "3e800b5068b68906823dac50",
@@ -7003,11 +7003,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "WordArt and a thick border first, then think about headings later"
+       "text": "WordArt titles and a thick page border first, then add headings later"
       },
       {
        "id": "B",
-       "text": "Heading styles, alt text, and a dates table first, then optional decoration"
+       "text": "Headings, alt text, and dates first, then light styling"
       },
       {
        "id": "C",
@@ -7031,11 +7031,11 @@
       },
       {
        "id": "B",
-       "text": "A Table Design style that only changes the look of an existing table in the file"
+       "text": "A Table Design preset that changes only the shading and borders of an existing table"
       },
       {
        "id": "C",
-       "text": "A Mailings tab tool that can turn one letter and a list of names into many letters or labels"
+       "text": "A Mailings tool that merges one letter with a list of names"
       },
       {
        "id": "D",
@@ -7059,11 +7059,11 @@
       },
       {
        "id": "C",
-       "text": "A Microsoft Office Specialist certificate that this course also awards"
+       "text": "An official Microsoft Office Specialist credential issued automatically on finish"
       },
       {
        "id": "D",
-       "text": "A LearnHere certificate of completion, which comes with council enrolment (launching soon), not MOS training"
+       "text": "A LearnHere completion certificate via council enrolment, not MOS"
       }
      ],
      "answerHash": "223e499af416ea5c4257e719",
@@ -7075,11 +7075,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A thin line, previewed before you print, so it does not clip or crowd the text"
+       "text": "A thin line previewed before printing so text is not clipped"
       },
       {
        "id": "B",
-       "text": "Stored only in the file name in File Explorer, not on the printed page"
+       "text": "Saved inside the File Explorer name rather than shown on the printed page"
       },
       {
        "id": "C",
