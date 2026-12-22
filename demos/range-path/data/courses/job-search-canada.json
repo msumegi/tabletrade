@@ -696,27 +696,27 @@
       {
        "type": "check",
        "id": "l2-check-required",
-       "prompt": "What is the difference between a required item and an asset on a posting?",
+       "prompt": "A posting lists an asset that you do not have. You meet every item on the required list. What should you do?",
        "choices": [
         {
          "id": "A",
-         "text": "Both words mean the same thing and can be ignored."
+         "text": "Add the asset to your résumé, even if it is not true."
         },
         {
          "id": "B",
-         "text": "An asset is a hard rule, and a required item is optional."
+         "text": "You can still apply, because an asset is a bonus."
         },
         {
          "id": "C",
-         "text": "A required item is a bar you should meet. An asset is a bonus."
+         "text": "Do not apply, because every asset is required."
         },
         {
          "id": "D",
-         "text": "A required item is meant for internal staff, not for new applicants"
+         "text": "Ask the employer to remove the required list."
         }
        ],
-       "answerHash": "3f52f456b0249905c37732d2",
-       "sealed": "3688e70343c5f2d376d2436eee609a7b37b0d6696e49691e2424e38d1fdb6206cb98c935d772a4100d2d3b8974fe2c846dcd5ccfa34ff849a64e68280e004c18af5c1ca3d972569e1b10fb0976d72fa72d293e6d62"
+       "answerHash": "ea06ca719e5eeb5af5558485",
+       "sealed": "723d412e6877ee02f9c58d560c8fb07d09c5cdf67109992b7500e1fecf1cc12efbca43886a9bbc02ef98c4e04ef78f81ecb615d8d71ce5bf04c477eb70e26e55ed768843cdec392fee6f494b3b8dba6f50da9e30fc4b6f"
       }
      ],
      "minutes": 2

@@ -19320,6 +19320,1999 @@ window.LEARNHERE = {
       "shortGuide": true,
       "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, or immigration, legal, tax, or financial advice.",
       "plan": null
+    },
+    {
+      "id": "keyboarding-typing-practice",
+      "title": "Keyboarding and Typing Practice",
+      "shortTitle": "Keyboarding",
+      "navLabel": "Keyboarding",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a typing-speed certificate, a college diploma, a trade ticket or a Microsoft certification. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This certificate is not a typing-speed certificate or a Microsoft certification.",
+      "plan": {
+        "id": "keyboarding-typing-practice",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.6,
+        "hoursLabel": "About 16.6 hours in total: 14 lessons of about 61 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Meet the keyboard",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Why typing helps",
+                "optional": false
+              },
+              {
+                "id": "groups",
+                "title": "The main groups of keys",
+                "optional": false
+              },
+              {
+                "id": "devices",
+                "title": "Computer, phone and tablet keyboards",
+                "optional": false
+              },
+              {
+                "id": "cursor",
+                "title": "Find the cursor",
+                "optional": false
+              },
+              {
+                "id": "groups-more",
+                "title": "More about the main groups of keys",
+                "optional": false
+              },
+              {
+                "id": "devices-more",
+                "title": "More about computer and phone keyboards",
+                "optional": false
+              },
+              {
+                "id": "why-more",
+                "title": "More about why typing is useful",
+                "optional": false
+              },
+              {
+                "id": "cursor-more",
+                "title": "More about the cursor and the text box",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the keys on a laptop",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A phone keyboard",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Sit well and find the home row",
+            "sections": [
+              {
+                "id": "sit",
+                "title": "Sit in a relaxed way",
+                "optional": false
+              },
+              {
+                "id": "home",
+                "title": "The home row",
+                "optional": false
+              },
+              {
+                "id": "bumps",
+                "title": "The small bumps on F and J",
+                "optional": false
+              },
+              {
+                "id": "practice",
+                "title": "Short practice is best",
+                "optional": false
+              },
+              {
+                "id": "home-more",
+                "title": "More about the home row and the home position",
+                "optional": false
+              },
+              {
+                "id": "bumps-more",
+                "title": "More about the small bumps on F and J",
+                "optional": false
+              },
+              {
+                "id": "sit-more",
+                "title": "More about sit in a relaxed way",
+                "optional": false
+              },
+              {
+                "id": "practice-more",
+                "title": "More about short practice most days",
+                "optional": false
+              },
+              {
+                "id": "daily",
+                "title": "A simple way to start each practice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find home by feel",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A short practice time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Type the home row",
+            "sections": [
+              {
+                "id": "fingers",
+                "title": "Which finger rests where",
+                "optional": false
+              },
+              {
+                "id": "type",
+                "title": "Type home row letters",
+                "optional": false
+              },
+              {
+                "id": "back",
+                "title": "Come back home",
+                "optional": false
+              },
+              {
+                "id": "slow",
+                "title": "Go slowly at first",
+                "optional": false
+              },
+              {
+                "id": "fingers-more",
+                "title": "More about which finger rests on which key",
+                "optional": false
+              },
+              {
+                "id": "type-more",
+                "title": "More about type home row letters",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Type short home row words",
+                "optional": false
+              },
+              {
+                "id": "back-more",
+                "title": "More about come back home",
+                "optional": false
+              },
+              {
+                "id": "repeat",
+                "title": "Practise the home row again",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Type a home row word",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Find home again",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Reach the top row",
+            "sections": [
+              {
+                "id": "top",
+                "title": "The top letter row",
+                "optional": false
+              },
+              {
+                "id": "reach",
+                "title": "Which finger reaches which key",
+                "optional": false
+              },
+              {
+                "id": "back",
+                "title": "Reach up and come back home",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Practise top row words",
+                "optional": false
+              },
+              {
+                "id": "review1",
+                "title": "Spaced review 1 (Lessons 1 to 3)",
+                "optional": false
+              },
+              {
+                "id": "top-more",
+                "title": "More about the top letter row",
+                "optional": false
+              },
+              {
+                "id": "reach-more",
+                "title": "More about which finger reaches which key",
+                "optional": false
+              },
+              {
+                "id": "move",
+                "title": "Move one finger up, then come back",
+                "optional": false
+              },
+              {
+                "id": "words-more",
+                "title": "More about type words with top row letters",
+                "optional": false
+              },
+              {
+                "id": "drill",
+                "title": "A short top row practice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Type the word \"type\"",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Type \"we\"",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Reach the bottom row",
+            "sections": [
+              {
+                "id": "bottom",
+                "title": "The bottom letter row",
+                "optional": false
+              },
+              {
+                "id": "reach",
+                "title": "Which finger reaches which key",
+                "optional": false
+              },
+              {
+                "id": "back",
+                "title": "Reach down and come back home",
+                "optional": false
+              },
+              {
+                "id": "mix",
+                "title": "Mix all three rows",
+                "optional": false
+              },
+              {
+                "id": "bottom-more",
+                "title": "More about the bottom letter row",
+                "optional": false
+              },
+              {
+                "id": "reach-more",
+                "title": "More about which finger reaches which key",
+                "optional": false
+              },
+              {
+                "id": "move",
+                "title": "Move one finger down, then come back",
+                "optional": false
+              },
+              {
+                "id": "mix-more",
+                "title": "More about mix all three letter rows",
+                "optional": false
+              },
+              {
+                "id": "drill",
+                "title": "A short bottom row practice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Type \"name\"",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Type \"back\"",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Capital letters",
+            "sections": [
+              {
+                "id": "shift",
+                "title": "Shift makes one capital letter",
+                "optional": false
+              },
+              {
+                "id": "caps",
+                "title": "Caps Lock for many capital letters",
+                "optional": false
+              },
+              {
+                "id": "when",
+                "title": "When to use capital letters",
+                "optional": false
+              },
+              {
+                "id": "shift-more",
+                "title": "More about the Shift key",
+                "optional": false
+              },
+              {
+                "id": "caps-more",
+                "title": "More about caps Lock",
+                "optional": false
+              },
+              {
+                "id": "when-more",
+                "title": "More about when to use capital letters",
+                "optional": false
+              },
+              {
+                "id": "practice",
+                "title": "Practise capital letters",
+                "optional": false
+              },
+              {
+                "id": "drill",
+                "title": "A short capitals practice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Type a name",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Caps Lock left on",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Numbers and symbols",
+            "sections": [
+              {
+                "id": "numbers",
+                "title": "The number row",
+                "optional": false
+              },
+              {
+                "id": "symbols",
+                "title": "Symbols on the keys",
+                "optional": false
+              },
+              {
+                "id": "use",
+                "title": "Numbers and symbols in real life",
+                "optional": false
+              },
+              {
+                "id": "numbers-more",
+                "title": "More about the number row",
+                "optional": false
+              },
+              {
+                "id": "symbols-more",
+                "title": "More about symbols",
+                "optional": false
+              },
+              {
+                "id": "use-more",
+                "title": "More about check numbers and symbols",
+                "optional": false
+              },
+              {
+                "id": "drill",
+                "title": "A short numbers practice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Type an email address",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Type a price",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Space, Enter and fixing keys",
+            "sections": [
+              {
+                "id": "space",
+                "title": "Space and Enter",
+                "optional": false
+              },
+              {
+                "id": "fix",
+                "title": "Backspace and Delete",
+                "optional": false
+              },
+              {
+                "id": "tab",
+                "title": "Tab moves to the next box",
+                "optional": false
+              },
+              {
+                "id": "review2",
+                "title": "Spaced review 2 (Lessons 5 to 7)",
+                "optional": false
+              },
+              {
+                "id": "space-more",
+                "title": "More about Space and Enter",
+                "optional": false
+              },
+              {
+                "id": "fix-more",
+                "title": "More about fixing keys",
+                "optional": false
+              },
+              {
+                "id": "tab-more",
+                "title": "More about Tab",
+                "optional": false
+              },
+              {
+                "id": "keys",
+                "title": "Use these keys together",
+                "optional": false
+              },
+              {
+                "id": "drill",
+                "title": "A short practice with these keys",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a spelling mistake",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Move through a form",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Phone and tablet keyboards",
+            "sections": [
+              {
+                "id": "open",
+                "title": "Open the on-screen keyboard",
+                "optional": false
+              },
+              {
+                "id": "caps",
+                "title": "Capital letters, numbers and symbols",
+                "optional": false
+              },
+              {
+                "id": "suggest",
+                "title": "Word suggestions",
+                "optional": false
+              },
+              {
+                "id": "open-more",
+                "title": "More about phone keyboards",
+                "optional": false
+              },
+              {
+                "id": "caps-more",
+                "title": "More about phone keys",
+                "optional": false
+              },
+              {
+                "id": "suggest-more",
+                "title": "More about suggestions",
+                "optional": false
+              },
+              {
+                "id": "read",
+                "title": "Read before you send",
+                "optional": false
+              },
+              {
+                "id": "drill",
+                "title": "A short phone practice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Type a capital on a phone",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Check a suggestion",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Copy, paste and undo",
+            "sections": [
+              {
+                "id": "select",
+                "title": "Select text first",
+                "optional": false
+              },
+              {
+                "id": "copy",
+                "title": "Copy, cut and paste",
+                "optional": false
+              },
+              {
+                "id": "undo",
+                "title": "Undo and redo",
+                "optional": false
+              },
+              {
+                "id": "select-more",
+                "title": "More about selecting text",
+                "optional": false
+              },
+              {
+                "id": "copy-more",
+                "title": "More about copy, cut and paste",
+                "optional": false
+              },
+              {
+                "id": "undo-more",
+                "title": "More about undo and redo",
+                "optional": false
+              },
+              {
+                "id": "use",
+                "title": "Practise copy and paste",
+                "optional": false
+              },
+              {
+                "id": "keys",
+                "title": "Remember the shortcuts",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Copy an address",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Undo a mistake",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Accuracy first",
+            "sections": [
+              {
+                "id": "accuracy",
+                "title": "Accuracy before speed",
+                "optional": false
+              },
+              {
+                "id": "check",
+                "title": "Check your typing",
+                "optional": false
+              },
+              {
+                "id": "fix",
+                "title": "Fix mistakes with care",
+                "optional": false
+              },
+              {
+                "id": "review3",
+                "title": "Spaced review 3 (Lessons 8 to 10)",
+                "optional": false
+              },
+              {
+                "id": "accuracy-more",
+                "title": "More about accuracy",
+                "optional": false
+              },
+              {
+                "id": "check-more",
+                "title": "More about checking",
+                "optional": false
+              },
+              {
+                "id": "fix-more",
+                "title": "More about fixing",
+                "optional": false
+              },
+              {
+                "id": "habit",
+                "title": "Build a checking habit",
+                "optional": false
+              },
+              {
+                "id": "slow",
+                "title": "Slow down on purpose",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a phone number",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Slow down",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Typing help built into your device",
+            "sections": [
+              {
+                "id": "osk",
+                "title": "The On-Screen Keyboard in Windows",
+                "optional": false
+              },
+              {
+                "id": "layout",
+                "title": "Two layouts",
+                "optional": false
+              },
+              {
+                "id": "other",
+                "title": "Other typing help",
+                "optional": false
+              },
+              {
+                "id": "osk-more",
+                "title": "More about the On-Screen Keyboard",
+                "optional": false
+              },
+              {
+                "id": "layout-more",
+                "title": "More about the two layouts",
+                "optional": false
+              },
+              {
+                "id": "other-more",
+                "title": "More about other typing help",
+                "optional": false
+              },
+              {
+                "id": "choose",
+                "title": "Choose the help that fits you",
+                "optional": false
+              },
+              {
+                "id": "try",
+                "title": "Try the typing help on your device",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Type with the mouse",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Check dictation",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Type real-life texts",
+            "sections": [
+              {
+                "id": "form",
+                "title": "Type in a form",
+                "optional": false
+              },
+              {
+                "id": "email",
+                "title": "Type an email or a text message",
+                "optional": false
+              },
+              {
+                "id": "address",
+                "title": "Type an address",
+                "optional": false
+              },
+              {
+                "id": "private",
+                "title": "Keep passwords private",
+                "optional": false
+              },
+              {
+                "id": "form-more",
+                "title": "More about forms",
+                "optional": false
+              },
+              {
+                "id": "email-more",
+                "title": "More about emails and texts",
+                "optional": false
+              },
+              {
+                "id": "address-more",
+                "title": "More about addresses",
+                "optional": false
+              },
+              {
+                "id": "private-more",
+                "title": "More about privacy",
+                "optional": false
+              },
+              {
+                "id": "sample",
+                "title": "A sample form and message",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fill in a form",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Write a short text",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Your practice plan",
+            "sections": [
+              {
+                "id": "plan",
+                "title": "Make a short daily plan",
+                "optional": false
+              },
+              {
+                "id": "track",
+                "title": "Track your progress",
+                "optional": false
+              },
+              {
+                "id": "keep",
+                "title": "Keep learning",
+                "optional": false
+              },
+              {
+                "id": "review4",
+                "title": "Spaced review 4 (Lessons 11 to 13)",
+                "optional": false
+              },
+              {
+                "id": "plan-more",
+                "title": "More about a daily plan",
+                "optional": false
+              },
+              {
+                "id": "track-more",
+                "title": "More about tracking progress",
+                "optional": false
+              },
+              {
+                "id": "keep-more",
+                "title": "More about keeping learning",
+                "optional": false
+              },
+              {
+                "id": "next",
+                "title": "Your next step",
+                "optional": false
+              },
+              {
+                "id": "week",
+                "title": "A sample week of practice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A weekly plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Notice progress",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "everyday-english-daily-life-canada",
+      "title": "Everyday English for Daily Life",
+      "shortTitle": "Everyday English",
+      "navLabel": "Everyday English",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a language test, a language benchmark assessment, a college diploma or an immigration document. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This certificate is not a language test or a language benchmark assessment.",
+      "plan": {
+        "id": "everyday-english-daily-life-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.5,
+        "hoursLabel": "About 16.5 hours in total: 14 lessons of about 61 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Hello and introductions",
+            "sections": [
+              {
+                "id": "hello",
+                "title": "Say hello",
+                "optional": false
+              },
+              {
+                "id": "name",
+                "title": "Say your name",
+                "optional": false
+              },
+              {
+                "id": "how",
+                "title": "Ask how someone is",
+                "optional": false
+              },
+              {
+                "id": "bye",
+                "title": "Say goodbye",
+                "optional": false
+              },
+              {
+                "id": "practice",
+                "title": "Practise out loud",
+                "optional": false
+              },
+              {
+                "id": "more",
+                "title": "More about greetings",
+                "optional": false
+              },
+              {
+                "id": "names",
+                "title": "More about names",
+                "optional": false
+              },
+              {
+                "id": "answers",
+                "title": "More about \"How are you?\"",
+                "optional": false
+              },
+              {
+                "id": "goodbyes",
+                "title": "More about goodbyes",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise a short talk",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Meet a neighbour",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Say goodbye at the library",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Please say that again",
+            "sections": [
+              {
+                "id": "again",
+                "title": "Ask someone to say it again",
+                "optional": false
+              },
+              {
+                "id": "slow",
+                "title": "Ask someone to speak slowly",
+                "optional": false
+              },
+              {
+                "id": "spell",
+                "title": "Ask how to spell a word",
+                "optional": false
+              },
+              {
+                "id": "mean",
+                "title": "Ask what a word means",
+                "optional": false
+              },
+              {
+                "id": "check",
+                "title": "Check that you understood",
+                "optional": false
+              },
+              {
+                "id": "why",
+                "title": "Why it is good to ask again",
+                "optional": false
+              },
+              {
+                "id": "phrases",
+                "title": "More phrases to ask again",
+                "optional": false
+              },
+              {
+                "id": "slow2",
+                "title": "More about speaking slowly",
+                "optional": false
+              },
+              {
+                "id": "write",
+                "title": "Ask for writing",
+                "optional": false
+              },
+              {
+                "id": "spell2",
+                "title": "Spelling letters",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise asking again",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. At the front desk",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Spell a street name",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Numbers, prices and phone numbers",
+            "sections": [
+              {
+                "id": "numbers",
+                "title": "Numbers 0 to 20",
+                "optional": false
+              },
+              {
+                "id": "tens",
+                "title": "Tens and bigger numbers",
+                "optional": false
+              },
+              {
+                "id": "prices",
+                "title": "Prices",
+                "optional": false
+              },
+              {
+                "id": "phone",
+                "title": "Phone numbers",
+                "optional": false
+              },
+              {
+                "id": "listen",
+                "title": "Listen for numbers",
+                "optional": false
+              },
+              {
+                "id": "teens",
+                "title": "Teens and tens",
+                "optional": false
+              },
+              {
+                "id": "prices2",
+                "title": "More about prices",
+                "optional": false
+              },
+              {
+                "id": "phone2",
+                "title": "More about phone numbers",
+                "optional": false
+              },
+              {
+                "id": "addresses",
+                "title": "Numbers in addresses",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise numbers",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Ask a price",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Check a phone number",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Days, times and dates",
+            "sections": [
+              {
+                "id": "days",
+                "title": "Days of the week",
+                "optional": false
+              },
+              {
+                "id": "time",
+                "title": "Tell the time",
+                "optional": false
+              },
+              {
+                "id": "dates",
+                "title": "Months and dates",
+                "optional": false
+              },
+              {
+                "id": "ask",
+                "title": "Ask about times and dates",
+                "optional": false
+              },
+              {
+                "id": "review1",
+                "title": "Spaced review 1 (Lessons 1 to 3)",
+                "optional": false
+              },
+              {
+                "id": "days2",
+                "title": "More about days",
+                "optional": false
+              },
+              {
+                "id": "time2",
+                "title": "More about the time",
+                "optional": false
+              },
+              {
+                "id": "dates2",
+                "title": "More about dates",
+                "optional": false
+              },
+              {
+                "id": "plans",
+                "title": "Talk about plans",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise days, times and dates",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Ask when a store opens",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Write an appointment",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "At the store",
+            "sections": [
+              {
+                "id": "find",
+                "title": "Ask where something is",
+                "optional": false
+              },
+              {
+                "id": "ask",
+                "title": "Ask for something",
+                "optional": false
+              },
+              {
+                "id": "pay",
+                "title": "Pay at the cash",
+                "optional": false
+              },
+              {
+                "id": "return",
+                "title": "Ask about a return",
+                "optional": false
+              },
+              {
+                "id": "polite",
+                "title": "Be polite in a store",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Useful store words",
+                "optional": false
+              },
+              {
+                "id": "amounts",
+                "title": "Ask for amounts",
+                "optional": false
+              },
+              {
+                "id": "find2",
+                "title": "More about finding things",
+                "optional": false
+              },
+              {
+                "id": "problems",
+                "title": "When something is wrong",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise store talks",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the rice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pay at the cash",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Asking for and giving directions",
+            "sections": [
+              {
+                "id": "ask",
+                "title": "Ask for directions",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Direction words",
+                "optional": false
+              },
+              {
+                "id": "blocks",
+                "title": "Blocks and distances",
+                "optional": false
+              },
+              {
+                "id": "give",
+                "title": "Give directions",
+                "optional": false
+              },
+              {
+                "id": "check",
+                "title": "Check the directions",
+                "optional": false
+              },
+              {
+                "id": "landmarks",
+                "title": "Use landmarks",
+                "optional": false
+              },
+              {
+                "id": "ask2",
+                "title": "More ways to ask",
+                "optional": false
+              },
+              {
+                "id": "listen",
+                "title": "Listen for key words",
+                "optional": false
+              },
+              {
+                "id": "maps",
+                "title": "Use a map",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise directions",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the library",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Give directions",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "On the phone",
+            "sections": [
+              {
+                "id": "answer",
+                "title": "Answer the phone",
+                "optional": false
+              },
+              {
+                "id": "ask",
+                "title": "Ask to speak to someone",
+                "optional": false
+              },
+              {
+                "id": "message",
+                "title": "Leave a message",
+                "optional": false
+              },
+              {
+                "id": "hard",
+                "title": "When the call is hard",
+                "optional": false
+              },
+              {
+                "id": "end",
+                "title": "End the call",
+                "optional": false
+              },
+              {
+                "id": "prepare",
+                "title": "Get ready for a call",
+                "optional": false
+              },
+              {
+                "id": "machines",
+                "title": "Phone menus",
+                "optional": false
+              },
+              {
+                "id": "spell",
+                "title": "Spell on the phone",
+                "optional": false
+              },
+              {
+                "id": "numbers",
+                "title": "Phone numbers on the phone",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise a phone call",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Call about an appointment",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Leave a voicemail",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Appointments and the clinic desk",
+            "sections": [
+              {
+                "id": "make",
+                "title": "Make an appointment",
+                "optional": false
+              },
+              {
+                "id": "change",
+                "title": "Change or cancel an appointment",
+                "optional": false
+              },
+              {
+                "id": "arrive",
+                "title": "Arrive and check in",
+                "optional": false
+              },
+              {
+                "id": "understand",
+                "title": "Ask questions at the desk",
+                "optional": false
+              },
+              {
+                "id": "review2",
+                "title": "Spaced review 2 (Lessons 5 to 7)",
+                "optional": false
+              },
+              {
+                "id": "book",
+                "title": "More about booking",
+                "optional": false
+              },
+              {
+                "id": "remind",
+                "title": "Reminders",
+                "optional": false
+              },
+              {
+                "id": "late",
+                "title": "If you are late",
+                "optional": false
+              },
+              {
+                "id": "forms",
+                "title": "Forms at the desk",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise appointment talks",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Book an appointment",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Change an appointment",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "School and family messages",
+            "sections": [
+              {
+                "id": "notes",
+                "title": "Read a note from school",
+                "optional": false
+              },
+              {
+                "id": "absent",
+                "title": "Tell the school a child is absent",
+                "optional": false
+              },
+              {
+                "id": "meet",
+                "title": "Talk with a teacher",
+                "optional": false
+              },
+              {
+                "id": "reply",
+                "title": "Write a short reply",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Useful school words",
+                "optional": false
+              },
+              {
+                "id": "read",
+                "title": "More about reading school notes",
+                "optional": false
+              },
+              {
+                "id": "sign",
+                "title": "Sign a form",
+                "optional": false
+              },
+              {
+                "id": "events",
+                "title": "School events",
+                "optional": false
+              },
+              {
+                "id": "talk",
+                "title": "Talk with other parents",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise school talks",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Call the school",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Reply to a note",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Getting around by bus and transit",
+            "sections": [
+              {
+                "id": "bus",
+                "title": "Ask about the bus",
+                "optional": false
+              },
+              {
+                "id": "schedule",
+                "title": "Read a bus schedule",
+                "optional": false
+              },
+              {
+                "id": "fare",
+                "title": "Pay the fare",
+                "optional": false
+              },
+              {
+                "id": "stop",
+                "title": "Ask for your stop",
+                "optional": false
+              },
+              {
+                "id": "safe",
+                "title": "Travel safely",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "More transit words",
+                "optional": false
+              },
+              {
+                "id": "ticket",
+                "title": "Tickets and passes",
+                "optional": false
+              },
+              {
+                "id": "time",
+                "title": "Plan your trip",
+                "optional": false
+              },
+              {
+                "id": "ask2",
+                "title": "Ask for help on the bus",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise bus talks",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Ask which bus",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read a schedule",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Home, neighbours and repairs",
+            "sections": [
+              {
+                "id": "neighbours",
+                "title": "Talk with neighbours",
+                "optional": false
+              },
+              {
+                "id": "rooms",
+                "title": "Words for your home",
+                "optional": false
+              },
+              {
+                "id": "repairs",
+                "title": "Report a repair",
+                "optional": false
+              },
+              {
+                "id": "follow",
+                "title": "Follow up",
+                "optional": false
+              },
+              {
+                "id": "review3",
+                "title": "Spaced review 3 (Lessons 8 to 10)",
+                "optional": false
+              },
+              {
+                "id": "words2",
+                "title": "More home words",
+                "optional": false
+              },
+              {
+                "id": "report",
+                "title": "More about reporting a repair",
+                "optional": false
+              },
+              {
+                "id": "urgent",
+                "title": "Urgent problems",
+                "optional": false
+              },
+              {
+                "id": "neighbours2",
+                "title": "More about neighbours",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise home talks",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Report a dripping tap",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Small talk with a neighbour",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Community places and services",
+            "sections": [
+              {
+                "id": "library",
+                "title": "At the library",
+                "optional": false
+              },
+              {
+                "id": "bank",
+                "title": "At the bank",
+                "optional": false
+              },
+              {
+                "id": "post",
+                "title": "At the post office",
+                "optional": false
+              },
+              {
+                "id": "help",
+                "title": "Find help to learn English",
+                "optional": false
+              },
+              {
+                "id": "ask",
+                "title": "Ask for information",
+                "optional": false
+              },
+              {
+                "id": "library2",
+                "title": "More about the library",
+                "optional": false
+              },
+              {
+                "id": "bank2",
+                "title": "More about the bank",
+                "optional": false
+              },
+              {
+                "id": "post2",
+                "title": "More about the post office",
+                "optional": false
+              },
+              {
+                "id": "services",
+                "title": "Other community places",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise community talks",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Get a library card",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Send a parcel",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Asking for help in an emergency",
+            "sections": [
+              {
+                "id": "911",
+                "title": "When to call 911",
+                "optional": false
+              },
+              {
+                "id": "say",
+                "title": "What to say on a 911 call",
+                "optional": false
+              },
+              {
+                "id": "text",
+                "title": "Do not text 911",
+                "optional": false
+              },
+              {
+                "id": "help",
+                "title": "Ask for help from people nearby",
+                "optional": false
+              },
+              {
+                "id": "practise",
+                "title": "Practise the words",
+                "optional": false
+              },
+              {
+                "id": "calm",
+                "title": "Stay calm",
+                "optional": false
+              },
+              {
+                "id": "where",
+                "title": "Say where you are",
+                "optional": false
+              },
+              {
+                "id": "questions",
+                "title": "Questions the operator may ask",
+                "optional": false
+              },
+              {
+                "id": "stay",
+                "title": "Stay on the line",
+                "optional": false
+              },
+              {
+                "id": "practise-words",
+                "title": "Practise emergency words",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Call about a fire",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ask a neighbour for help",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Keep learning English",
+            "sections": [
+              {
+                "id": "plan",
+                "title": "Make a short daily plan",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Daily habits for English",
+                "optional": false
+              },
+              {
+                "id": "notebook",
+                "title": "Keep a word notebook",
+                "optional": false
+              },
+              {
+                "id": "classes",
+                "title": "Find English classes and practice",
+                "optional": false
+              },
+              {
+                "id": "review4",
+                "title": "Spaced review 4 (Lessons 11 to 13)",
+                "optional": false
+              },
+              {
+                "id": "goals",
+                "title": "Set small goals",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Learn from mistakes",
+                "optional": false
+              },
+              {
+                "id": "speak",
+                "title": "Practise speaking",
+                "optional": false
+              },
+              {
+                "id": "listen2",
+                "title": "Practise listening",
+                "optional": false
+              },
+              {
+                "id": "next",
+                "title": "Your next step",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. A weekly plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use English in daily life",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };
