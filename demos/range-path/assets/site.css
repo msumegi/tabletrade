@@ -1302,6 +1302,11 @@ kbd { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.9em; p
 .plan-check input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .plan-week { border-top: 2px solid var(--line); margin-top: var(--space-5); padding-top: var(--space-3); }
 .plan-week h2 .meta, .plan-week h3 .meta { font-weight: 400; font-size: var(--text-caption); color: var(--muted); }
+/* Money Basics review minor 1: at phone widths the lesson time drops under its heading
+   instead of overlapping the underlined title. */
+@media (max-width: 400px) {
+  .plan-week h3 .meta { display: block; }
+}
 .plan-table .plan-date { min-width: 7rem; }
 @media print {
   .plan-week { break-inside: avoid; }

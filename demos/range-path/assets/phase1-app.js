@@ -328,7 +328,9 @@
             "%)</p>" +
             certHtml +
             '<p><a class="btn" href="../courses/' + esc(slug) + '/">Open course</a> ' +
-            '<a class="btn btn-secondary" href="../courses/' + esc(slug) + '/final/">Take final exam</a></p>' +
+            '<a class="btn btn-secondary" href="../courses/' + esc(slug) + '/final/">' +
+            (c.certificate ? "View result and certificate" : "Take final exam") +
+            '</a></p>' +
             "</article>"
           );
         })
@@ -406,14 +408,63 @@
     }
   }
 
+  // Exam request timeout: a request that hangs is treated as a network failure.
+  var EXAM_LOAD_TIMEOUT_MS = 15000;
+  var EXAM_SUBMIT_TIMEOUT_MS = 30000;
+  function apiTimed(method, path, body, timeoutMs) {
+    if (typeof AbortController !== "function") return api(method, path, body);
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, timeoutMs);
+    var opts = { method: method, credentials: "same-origin", headers: {}, signal: ctrl.signal };
+    if (body !== undefined) {
+      opts.headers["Content-Type"] = "application/json";
+      opts.body = JSON.stringify(body);
+    }
+    return fetch(path, opts)
+      .then(function (res) {
+        return res.json().catch(function () { return null; }).then(function (data) {
+          return { ok: res.ok, status: res.status, data: data };
+        });
+      })
+      .finally(function () { clearTimeout(timer); });
+  }
+
+  function showExamUnavailable(mount, why, slug) {
+    mount.innerHTML =
+      '<div class="p1-panel" data-exam-unavailable><h2>Final exam unavailable</h2><p>' + esc(why) +
+      '</p><p>Try again in a moment. If it keeps happening, contact <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>.</p>' +
+      '<p><button type="button" class="btn" data-exam-retry>Try again</button> ' +
+      '<a class="btn btn-secondary" href="../">Return to course outline</a></p></div>';
+    var retry = mount.querySelector("[data-exam-retry]");
+    if (retry) {
+      retry.addEventListener("click", function () {
+        retry.disabled = true;
+        retry.textContent = "Loading…";
+        mount.innerHTML = "<p>Loading server-graded final exam…</p>";
+        initServerExam();
+      });
+    }
+  }
+
   async function initServerExam() {
     var mount = document.querySelector("[data-phase1-exam]");
     if (!mount) return;
     var slug = mount.getAttribute("data-phase1-exam");
-    var res = await api("GET", "/api/courses/" + encodeURIComponent(slug) + "/exam").catch(function () {
+    var res = await apiTimed("GET", "/api/courses/" + encodeURIComponent(slug) + "/exam", undefined, EXAM_LOAD_TIMEOUT_MS).catch(function () {
       return { ok: false, status: 0, data: null };
     });
-    if (res.status === 0) return; // Static-only open without server
+    // Status 0: the request failed at the network level (offline, dropped connection, blocked) or
+    // timed out. This code only runs when the LearnHere server is serving the site
+    // (window.LH_BACKEND === "server"; the static public site makes no /api calls at all and hides
+    // this panel), so say what happened instead of leaving "Loading…" on screen.
+    if (res.status === 0) {
+      showExamUnavailable(
+        mount,
+        "We could not reach the LearnHere server to load your final exam. Check your internet connection.",
+        slug
+      );
+      return;
+    }
     if (res.status === 401) {
       mount.innerHTML =
         '<div class="p1-panel"><h2>Server-graded final exam</h2><p>Sign in to take the official server-graded exam and earn a verifiable completion certificate.</p><a class="btn" href="../../../account/?next=' +
@@ -434,7 +485,11 @@
         mount.innerHTML =
           '<div class="p1-panel"><h2>Maximum exam attempts reached</h2><p>' +
           esc(res.data.error || "You have used all available attempts for this exam.") +
-          '</p><p>Need help? Contact <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>.</p></div>';
+          '</p>' +
+          (/help@learnhere\.ca/.test(String(res.data.error || ""))
+            ? ""
+            : '<p>Need help? Contact <a href="mailto:help@learnhere.ca">help@learnhere.ca</a>.</p>') +
+          '</div>';
         return;
       }
       mount.innerHTML =
@@ -446,7 +501,30 @@
       bindEnrolButtons();
       return;
     }
-    if (!res.ok || !res.data || !res.data.questions || !res.data.questions.length) return;
+    // Already passed: the server returns alreadyPassed with the certificate and no questions.
+    // Show the result and certificate links instead of leaving "Loading…" on screen.
+    if (res.ok && res.data && res.data.alreadyPassed) {
+      var cert = res.data.certificate || {};
+      var certId = cert.certId ? String(cert.certId) : "";
+      var scoreText = typeof cert.scorePercent === "number" ? " Your score: " + esc(cert.scorePercent) + "%." : "";
+      mount.innerHTML =
+        '<div class="p1-panel" data-exam-passed><h2>You passed this final exam</h2>' +
+        "<p>You have already passed the server-graded final exam for this course." + scoreText +
+        " Your completion certificate is ready.</p>" +
+        (certId
+          ? '<p>Certificate ID: <code class="p1-cert-id">' + esc(certId) + "</code></p>" +
+            '<p><a class="btn" href="../../../certificate/?id=' + encodeURIComponent(certId) + '">Open printable certificate</a> ' +
+            '<a class="btn btn-secondary" href="../../../verify/?id=' + encodeURIComponent(certId) + '">Verify certificate</a></p>'
+          : "") +
+        '<p><a href="../../../my-courses/">Go to My Courses</a></p></div>';
+      return;
+    }
+    if (!res.ok || !res.data || !res.data.questions || !res.data.questions.length) {
+      // Never leave the page on "Loading…": say what happened and what to do next.
+      var why = res.data && res.data.error ? res.data.error : "The final exam could not be loaded right now.";
+      showExamUnavailable(mount, why, slug);
+      return;
+    }
 
     var qHtml = res.data.questions
       .map(function (q, idx) {
