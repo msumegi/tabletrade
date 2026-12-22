@@ -17707,6 +17707,865 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "alberta-workplace-rights",
+      "title": "Your Rights at Work in Alberta",
+      "shortTitle": "Alberta workplace rights",
+      "navLabel": "Workplace rights",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "This course gives general information about Alberta workplace rules, not legal advice. For your own case, contact Alberta Employment Standards, Alberta OHS, or a legal clinic. It is not a college diploma, degree, licence or legal credential. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This course gives general information about Alberta workplace rules, not legal advice. It is not a legal credential and is not connected to the Government of Alberta or WCB Alberta.",
+      "plan": {
+        "id": "alberta-workplace-rights",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.8,
+        "hoursLabel": "About 16.8 hours in total: 14 lessons of about 62 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "What Alberta's Employment Standards Code covers",
+            "sections": [
+              {
+                "id": "about",
+                "title": "What this course is, and what it is not",
+                "optional": false
+              },
+              {
+                "id": "code",
+                "title": "The Employment Standards Code",
+                "optional": false
+              },
+              {
+                "id": "floor",
+                "title": "Why the floor matters in real life",
+                "optional": false
+              },
+              {
+                "id": "exceptions",
+                "title": "When special rules apply",
+                "optional": false
+              },
+              {
+                "id": "scope",
+                "title": "Alberta jobs versus federal jobs",
+                "optional": false
+              },
+              {
+                "id": "status",
+                "title": "Employee or independent contractor?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Shop versus bank",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Called a contractor",
+                "optional": false
+              },
+              {
+                "id": "myths",
+                "title": "Quick check: common myths",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Minimum wage and how pay works",
+            "sections": [
+              {
+                "id": "minwage",
+                "title": "Alberta's minimum wage",
+                "optional": false
+              },
+              {
+                "id": "tips",
+                "title": "Tips and expenses are not wages",
+                "optional": false
+              },
+              {
+                "id": "student",
+                "title": "How the student wage works in a school week",
+                "optional": false
+              },
+              {
+                "id": "lodging",
+                "title": "Meals and lodging rules",
+                "optional": false
+              },
+              {
+                "id": "periods",
+                "title": "Pay periods and the 10-day rule",
+                "optional": false
+              },
+              {
+                "id": "cash",
+                "title": "Getting paid on time in Canadian dollars",
+                "optional": false
+              },
+              {
+                "id": "callin",
+                "title": "Minimum 3-hour shift pay",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking a 30-hour week",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Checking the 10-day pay rule",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Walk through a sample pay stub",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Reading a pay stub and checking deductions",
+            "sections": [
+              {
+                "id": "stub",
+                "title": "Your statement of earnings",
+                "optional": false
+              },
+              {
+                "id": "allowed",
+                "title": "Deductions the law allows",
+                "optional": false
+              },
+              {
+                "id": "overpay",
+                "title": "What if payroll makes a math mistake?",
+                "optional": false
+              },
+              {
+                "id": "uniform",
+                "title": "Why uniform fees are not allowed",
+                "optional": false
+              },
+              {
+                "id": "forbidden",
+                "title": "Deductions the law forbids",
+                "optional": false
+              },
+              {
+                "id": "keep",
+                "title": "Why you should save every pay stub",
+                "optional": false
+              },
+              {
+                "id": "checkstub",
+                "title": "How to check your stub in two minutes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spotting a forbidden deduction",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Checking net pay",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Walk through two deduction checks",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Hours of work, breaks and days of rest",
+            "sections": [
+              {
+                "id": "daily",
+                "title": "Maximum hours in a day",
+                "optional": false
+              },
+              {
+                "id": "breaks",
+                "title": "Rest breaks during a shift",
+                "optional": false
+              },
+              {
+                "id": "notice",
+                "title": "Knowing your shift times ahead of time",
+                "optional": false
+              },
+              {
+                "id": "duty",
+                "title": "Free from work on an unpaid break",
+                "optional": false
+              },
+              {
+                "id": "restdays",
+                "title": "Days of rest each week",
+                "optional": false
+              },
+              {
+                "id": "track",
+                "title": "Tracking your own shift times",
+                "optional": false
+              },
+              {
+                "id": "review1",
+                "title": "Spaced review 1 (Lessons 1 to 3)",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Counting breaks on a long shift",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Checking a 2-week schedule",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "How to count breaks on real shifts",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Overtime pay and overtime agreements",
+            "sections": [
+              {
+                "id": "rule844",
+                "title": "The 8/44 overtime rule",
+                "optional": false
+              },
+              {
+                "id": "rate",
+                "title": "How overtime is paid",
+                "optional": false
+              },
+              {
+                "id": "compare",
+                "title": "How to check 8/44 step by step",
+                "optional": false
+              },
+              {
+                "id": "banking",
+                "title": "Banked overtime agreements",
+                "optional": false
+              },
+              {
+                "id": "checkbank",
+                "title": "Checking banked hours on your pay stub",
+                "optional": false
+              },
+              {
+                "id": "averaging",
+                "title": "Averaging arrangements",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Working out 6 hours of overtime",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Unused banked overtime",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Step-by-step 8/44 math check",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Alberta's 9 general holidays and holiday pay",
+            "sections": [
+              {
+                "id": "nine",
+                "title": "Alberta's 9 statutory holidays",
+                "optional": false
+              },
+              {
+                "id": "elig",
+                "title": "Who qualifies for general holiday pay",
+                "optional": false
+              },
+              {
+                "id": "regular",
+                "title": "What is a \"regular day of work\"?",
+                "optional": false
+              },
+              {
+                "id": "optional",
+                "title": "Optional holidays in Alberta",
+                "optional": false
+              },
+              {
+                "id": "pay",
+                "title": "Average daily wage",
+                "optional": false
+              },
+              {
+                "id": "parttime",
+                "title": "Part-time and casual staff count too",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking eligibility",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Working out average daily wage",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Step-by-step holiday pay check",
+                "optional": false
+              },
+              {
+                "id": "tips",
+                "title": "Quick tips before every holiday",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Vacation time and vacation pay",
+            "sections": [
+              {
+                "id": "tiers",
+                "title": "Minimum vacation time and pay",
+                "optional": false
+              },
+              {
+                "id": "calc",
+                "title": "How vacation pay is worked out",
+                "optional": false
+              },
+              {
+                "id": "stubvac",
+                "title": "Checking vacation pay on your pay stub",
+                "optional": false
+              },
+              {
+                "id": "consecutive",
+                "title": "What \"5 consecutive years\" means",
+                "optional": false
+              },
+              {
+                "id": "timing",
+                "title": "Scheduling vacation and leaving a job",
+                "optional": false
+              },
+              {
+                "id": "blocks",
+                "title": "Taking vacation in one block or short trips",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking 4% versus 6%",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Quitting after 8 months",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Two sample vacation pay examples",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Job-protected leaves in Alberta",
+            "sections": [
+              {
+                "id": "basics",
+                "title": "What job-protected leaves are",
+                "optional": false
+              },
+              {
+                "id": "types",
+                "title": "Common leaves under Alberta's Code",
+                "optional": false
+              },
+              {
+                "id": "notice",
+                "title": "Giving notice before a leave starts",
+                "optional": false
+              },
+              {
+                "id": "back",
+                "title": "Coming back to work after leave",
+                "optional": false
+              },
+              {
+                "id": "ei",
+                "title": "Job protection versus federal EI",
+                "optional": false
+              },
+              {
+                "id": "review2",
+                "title": "Spaced review 2 (Lessons 4 to 7)",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking 90-day eligibility",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Planning maternity leave",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Real leave steps you can follow",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Rules for young workers under 18",
+            "sections": [
+              {
+                "id": "ages",
+                "title": "Age groups under Alberta law",
+                "optional": false
+              },
+              {
+                "id": "hours",
+                "title": "School hours and night-shift limits",
+                "optional": false
+              },
+              {
+                "id": "safe",
+                "title": "Extra safety rules for young workers",
+                "optional": false
+              },
+              {
+                "id": "rights",
+                "title": "Same basic pay rules apply",
+                "optional": false
+              },
+              {
+                "id": "wage",
+                "title": "Student minimum wage limits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking a 14-year-old's shift",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Working out student pay over 28 hours",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Checking a teen's shift plan",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Ending a job: giving notice and getting notice",
+            "sections": [
+              {
+                "id": "emp",
+                "title": "When you resign (employee notice)",
+                "optional": false
+              },
+              {
+                "id": "boss",
+                "title": "When your employer ends your job",
+                "optional": false
+              },
+              {
+                "id": "cause",
+                "title": "What \"just cause\" and exceptions mean",
+                "optional": false
+              },
+              {
+                "id": "release",
+                "title": "Be careful before signing a paper",
+                "optional": false
+              },
+              {
+                "id": "final",
+                "title": "Rules during notice and final pay deadlines",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Quitting after 14 months",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Employer notice after 11 years",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Checking your notice and final cheque",
+                "optional": false
+              },
+              {
+                "id": "tips",
+                "title": "Quick tips if your job ends",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Temporary layoffs and Record of Employment",
+            "sections": [
+              {
+                "id": "layoff",
+                "title": "What a temporary layoff is",
+                "optional": false
+              },
+              {
+                "id": "limit",
+                "title": "The 90-in-120-day limit and recall",
+                "optional": false
+              },
+              {
+                "id": "recall",
+                "title": "How a recall back to work happens",
+                "optional": false
+              },
+              {
+                "id": "benefits",
+                "title": "Benefits and vacation during a layoff",
+                "optional": false
+              },
+              {
+                "id": "roe",
+                "title": "Record of Employment (ROE) and EI",
+                "optional": false
+              },
+              {
+                "id": "review3",
+                "title": "Spaced review 3 (Lessons 8 to 10)",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Counting layoff days",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Checking a layoff notice",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Tracking a layoff on your calendar",
+                "optional": false
+              },
+              {
+                "id": "tips",
+                "title": "Quick tips during a layoff",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Your three basic safety rights at work (Alberta OHS)",
+            "sections": [
+              {
+                "id": "three",
+                "title": "Your three basic OHS rights",
+                "optional": false
+              },
+              {
+                "id": "refuse",
+                "title": "How to refuse dangerous work properly",
+                "optional": false
+              },
+              {
+                "id": "duties",
+                "title": "Your basic safety duties too",
+                "optional": false
+              },
+              {
+                "id": "committee",
+                "title": "Health and safety committees",
+                "optional": false
+              },
+              {
+                "id": "wcb",
+                "title": "If you get hurt at work (WCB Alberta)",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Matching actions to the three rights",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Refusing unsafe work",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "How to use your three safety rights",
+                "optional": false
+              },
+              {
+                "id": "tips",
+                "title": "Daily safety habits that protect you",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Speaking up and making a complaint",
+            "sections": [
+              {
+                "id": "first",
+                "title": "Start with calm facts and talk first",
+                "optional": false
+              },
+              {
+                "id": "log",
+                "title": "Keep a personal work log",
+                "optional": false
+              },
+              {
+                "id": "talk",
+                "title": "How to have a calm pay talk",
+                "optional": false
+              },
+              {
+                "id": "officer",
+                "title": "What happens after you file",
+                "optional": false
+              },
+              {
+                "id": "file",
+                "title": "Filing an Employment Standards complaint",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking the 6-month window",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Choosing complaint versus anonymous tip",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Building your own proof folder",
+                "optional": false
+              },
+              {
+                "id": "tips",
+                "title": "Common mistakes to avoid when filing",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Your workplace rights plan and where to get help",
+            "sections": [
+              {
+                "id": "offices",
+                "title": "Calling the right Alberta office",
+                "optional": false
+              },
+              {
+                "id": "hr",
+                "title": "Human rights versus employment standards",
+                "optional": false
+              },
+              {
+                "id": "legal",
+                "title": "When to talk to a legal clinic",
+                "optional": false
+              },
+              {
+                "id": "plan",
+                "title": "Your one-page workplace rights plan",
+                "optional": false
+              },
+              {
+                "id": "review4",
+                "title": "Spaced review 4 (Lessons 11 to 13)",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Matching three work issues",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Checking a course note",
+                "optional": false
+              },
+              {
+                "id": "example",
+                "title": "Picking the right office every time",
+                "optional": false
+              },
+              {
+                "id": "tips",
+                "title": "Your first-week job checklist",
+                "optional": false
+              },
+              {
+                "id": "stay",
+                "title": "Keeping your facts up to date",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",
