@@ -58,16 +58,16 @@
    "Make a short daily plan to keep learning English."
   ],
   "youNeed": [
-   "A spreadsheet program that can open .xlsx files, such as Excel for Microsoft 365, LibreOffice Calc, or Google Sheets. In the practice files you read short samples and choose short answers.",
+   "A spreadsheet program that can open .xlsx files, such as Excel for Microsoft 365, LibreOffice Calc, or Google Sheets. In the practice files you write phrases, messages, form entries and short talks. You can also write on paper.",
    "A pencil and paper, or a notebook for new words.",
    "A friend, family member or classmate to practise speaking with, if you can. You can also practise out loud alone.",
    "Plan on about 2 hours a week for 8 weeks, or faster if you like. The exact total is on the course page, as a calculated estimate. That includes a harder Practice more task in every lesson, 4 spaced reviews and 2 longer projects. You can stop after any section. Your place is saved on this device.",
    "This course is practice. It does not replace a class with a teacher."
   ],
   "hoursLabel": "About 16.5 hours in total: 14 lessons of about 61 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
-  "estimatedMinutes": 990,
+  "estimatedMinutes": 989,
   "minutesSplit": {
-   "lessons": 855,
+   "lessons": 854,
    "practiceMore": 210,
    "projects": 90,
    "exam": 45
@@ -182,7 +182,7 @@
    "title": "Hello and introductions",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 7.0,
+    "reading": 6.7,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -193,7 +193,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1045,
+    "teachingWords": 999,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -361,7 +361,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short talk to practise:</p><p>A: Hello. My name is Lena. B: Hi, Lena. I'm Ben. Nice to meet you. A: Nice to meet you too. How are you? B: I'm fine, thanks. And you? A: I'm good, thank you.</p><p>Read it out loud. Then change the names and practise again. Practise with a friend if you can. Take turns being A and B.</p><p>Say the words slowly and clearly. It is fine to make mistakes. Keep practising.</p><p>Learning to greet people is a good first step. You will use these words every day. At the store, at school, at work, and in your neighbourhood, a friendly hello opens the door to a talk. If you feel shy, start with one word: \"Hi.\" Then add more words as you feel ready. Listen to how other people greet each other. Notice the words they use and the way they say them. Then try the same words yourself. Each time you greet someone, you practise. Over time, greetings will feel easy and natural.</p>"
+       "html": "<p>Here is a short talk to practise:</p><p>A: Hello. My name is Lena. B: Hi, Lena. I'm Ben. Nice to meet you. A: Nice to meet you too. How are you? B: I'm fine, thanks. And you? A: I'm good, thank you.</p><p>Read it out loud. Then change the names and practise again. Practise with a friend if you can. Take turns being A and B.</p><p>Say the words slowly and clearly. It is fine to make mistakes. Keep practising.</p>"
       }
      ],
      "minutes": 2
@@ -409,13 +409,13 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<ol><li>What can you say when you meet someone in the morning?</li><li>How can you ask another person's name?</li></ol>"
+       "html": "<ol><li>What can you say when you meet someone in the morning?</li><li>What can you say after someone tells you their name?</li></ol>"
       },
       {
        "type": "check",
        "title": "Show a sample answer",
        "prompt": "Answer in your own words first, then compare.",
-       "body": "<ol><li>Good morning.</li><li>What is your name?</li></ol>"
+       "body": "<ol><li>Good morning.</li><li>Nice to meet you.</li></ol>"
       },
       {
        "type": "cheatSheet",
@@ -590,7 +590,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-01-practice.xlsx",
      "name": "lesson-01-practice.xlsx",
      "downloadName": "lesson-01-practice.xlsx",
-     "bytes": 6423,
+     "bytes": 6513,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-01-practice.xlsx",
      "solved": false
@@ -599,7 +599,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-01-answers.xlsx",
      "name": "lesson-01-answers.xlsx",
      "downloadName": "lesson-01-answers.xlsx",
-     "bytes": 6471,
+     "bytes": 6577,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-01-answers.xlsx",
      "solved": true
@@ -607,46 +607,39 @@
    ],
    "assignment": {
     "id": "l1-tryit",
-    "title": "Try it: Hello or goodbye?",
+    "title": "Try it: Write greetings",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Phrases sheet. Each row has a phrase.</li><li>In column B, type Hello or Goodbye.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l1-tryit-1",
-      "label": "Hello phrases",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "769316df16ba17b4a4492de9"
+      "hash": "78440e4ed18159291acb5169"
      },
      {
       "id": "l1-tryit-2",
-      "label": "Goodbye phrases",
-      "numeric": true,
+      "label": "Model for row 4",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "3da87bdcd2f0c40d661eda8e"
+      "hash": "35211020c32dfd9c8502f83c"
      }
     ]
    },
    "practiceMore": {
     "id": "l1-more",
-    "title": "Practice more: Match the answer",
+    "title": "Practice more: Write a short first talk",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Answers sheet. Each row has a question or greeting.</li><li>In column B, type a good answer from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l1-more-1",
-      "label": "I'm fine, thanks.",
-      "numeric": true,
+      "label": "Model for line 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "e432861b8c99a0d82ecddf4a"
-     },
-     {
-      "id": "l1-more-2",
-      "label": "My name is Lena.",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "2c50d080c2bfa471667d29bc"
+      "hash": "23288d2e632b37fbcff9d7f7"
      }
     ],
     "minutes": 15,
@@ -655,7 +648,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-01-more-practice.xlsx",
       "name": "lesson-01-more-practice.xlsx",
       "downloadName": "lesson-01-more-practice.xlsx",
-      "bytes": 6462,
+      "bytes": 6519,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-01-more-practice.xlsx",
       "solved": false
@@ -664,7 +657,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-01-more-answers.xlsx",
       "name": "lesson-01-more-answers.xlsx",
       "downloadName": "lesson-01-more-answers.xlsx",
-      "bytes": 6526,
+      "bytes": 6562,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-01-more-answers.xlsx",
       "solved": true
@@ -675,9 +668,9 @@
   {
    "number": 2,
    "title": "Please say that again",
-   "minutes": 61,
+   "minutes": 62,
    "minutesBreakdown": {
-    "reading": 6.8,
+    "reading": 7.1,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -688,7 +681,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1023,
+    "teachingWords": 1065,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -760,7 +753,7 @@
         },
         {
          "id": "C",
-         "text": "What is your name?"
+         "text": "Can you tell me your name, please?"
         },
         {
          "id": "D",
@@ -1097,7 +1090,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-02-practice.xlsx",
      "name": "lesson-02-practice.xlsx",
      "downloadName": "lesson-02-practice.xlsx",
-     "bytes": 6520,
+     "bytes": 6462,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-02-practice.xlsx",
      "solved": false
@@ -1106,7 +1099,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-02-answers.xlsx",
      "name": "lesson-02-answers.xlsx",
      "downloadName": "lesson-02-answers.xlsx",
-     "bytes": 6585,
+     "bytes": 6525,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-02-answers.xlsx",
      "solved": true
@@ -1114,46 +1107,39 @@
    ],
    "assignment": {
     "id": "l2-tryit",
-    "title": "Try it: Which phrase?",
+    "title": "Try it: Write phrases to ask again",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Phrases sheet. Each row describes a problem.</li><li>In column B, type Repeat, Slow, Spell or Mean.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l2-tryit-1",
-      "label": "Repeat",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "72e37771a31580d5e0281833"
+      "hash": "1f87558d034dcd2072b039ba"
      },
      {
       "id": "l2-tryit-2",
-      "label": "Slow",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "1e3109dcb2127a66dee74466"
+      "hash": "66c46b6b26d7cff497143076"
      }
     ]
    },
    "practiceMore": {
     "id": "l2-more",
-    "title": "Practice more: Polite or not?",
+    "title": "Practice more: Write a talk: ask again and check",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Polite sheet. Each row has a sentence.</li><li>In column B, type Polite or Not polite.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l2-more-1",
-      "label": "Polite",
-      "numeric": true,
+      "label": "Model for line 4",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "8432c403c54042ca146065e4"
-     },
-     {
-      "id": "l2-more-2",
-      "label": "Not polite",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "f5cf01e6d959c95be2731be7"
+      "hash": "f8084a219a65b13ef0970266"
      }
     ],
     "minutes": 15,
@@ -1162,7 +1148,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-02-more-practice.xlsx",
       "name": "lesson-02-more-practice.xlsx",
       "downloadName": "lesson-02-more-practice.xlsx",
-      "bytes": 6426,
+      "bytes": 6490,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-02-more-practice.xlsx",
       "solved": false
@@ -1171,7 +1157,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-02-more-answers.xlsx",
       "name": "lesson-02-more-answers.xlsx",
       "downloadName": "lesson-02-more-answers.xlsx",
-      "bytes": 6475,
+      "bytes": 6516,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-02-more-answers.xlsx",
       "solved": true
@@ -1182,9 +1168,9 @@
   {
    "number": 3,
    "title": "Numbers, prices and phone numbers",
-   "minutes": 61,
+   "minutes": 62,
    "minutesBreakdown": {
-    "reading": 6.7,
+    "reading": 7.0,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -1195,7 +1181,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1011,
+    "teachingWords": 1052,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -1593,7 +1579,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-03-practice.xlsx",
      "name": "lesson-03-practice.xlsx",
      "downloadName": "lesson-03-practice.xlsx",
-     "bytes": 6414,
+     "bytes": 6515,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-03-practice.xlsx",
      "solved": false
@@ -1602,7 +1588,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-03-answers.xlsx",
      "name": "lesson-03-answers.xlsx",
      "downloadName": "lesson-03-answers.xlsx",
-     "bytes": 6474,
+     "bytes": 6568,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-03-answers.xlsx",
      "solved": true
@@ -1610,46 +1596,39 @@
    ],
    "assignment": {
     "id": "l3-tryit",
-    "title": "Try it: Write the number",
+    "title": "Try it: Write numbers, prices and phone numbers",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Numbers sheet. Each row has a number in words.</li><li>In column B, type the number in digits.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each question.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l3-tryit-1",
-      "label": "Thirteen (13)",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "9233e21364efb22ac807c508"
+      "hash": "968a10a98977ee473db5c34f"
      },
      {
       "id": "l3-tryit-2",
-      "label": "Thirty (30)",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "77b40cd762b24ca38729868f"
+      "hash": "ceb0d6a5d600cd8e8b0121b3"
      }
     ]
    },
    "practiceMore": {
     "id": "l3-more",
-    "title": "Practice more: Prices in words",
+    "title": "Practice more: Write a short talk at the cash",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Prices sheet. Each row has a price.</li><li>In column B, type the price in words, from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l3-more-1",
-      "label": "Five fifty",
-      "numeric": true,
+      "label": "Model for line 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "ef7b252fd9bab41b91d47192"
-     },
-     {
-      "id": "l3-more-2",
-      "label": "Five dollars",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "c1d359f2cb9ac0f918d452d1"
+      "hash": "f403666f04bfaade4da06571"
      }
     ],
     "minutes": 15,
@@ -1658,7 +1637,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-03-more-practice.xlsx",
       "name": "lesson-03-more-practice.xlsx",
       "downloadName": "lesson-03-more-practice.xlsx",
-      "bytes": 6410,
+      "bytes": 6458,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-03-more-practice.xlsx",
       "solved": false
@@ -1667,7 +1646,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-03-more-answers.xlsx",
       "name": "lesson-03-more-answers.xlsx",
       "downloadName": "lesson-03-more-answers.xlsx",
-      "bytes": 6476,
+      "bytes": 6481,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-03-more-answers.xlsx",
       "solved": true
@@ -1680,7 +1659,7 @@
    "title": "Days, times and dates",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.8,
+    "reading": 6.6,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -1691,7 +1670,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1022,
+    "teachingWords": 991,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -1859,7 +1838,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Practise out loud:</p><ul><li>Say the days of the week.</li><li>Say the months.</li><li>Say times: 7:00, 7:15, 7:30, 7:45.</li><li>Say dates: January 1, July 15.</li></ul><p>Write your plans for this week. Write the day and time for each plan. Read them out loud.</p><p>Days, times and dates are part of many talks. You need them for appointments, classes, work, buses and plans with friends. So it helps to know these words well. Put a calendar on your wall or in your phone. Each day, say the day and the date out loud in English. Say the time when you look at a clock. This daily habit helps you remember. Write your plans with the day and time. Read them out loud. Small practice each day adds up.</p><p>Here is a short talk to practise. A: What time does the class start? B: It starts at 6:30 p.m. A: On Wednesday? B: Yes, on Wednesday. A: Thank you. Read it out loud. Change the time and the day. Practise with a friend if you can. Take turns asking and answering. This helps you use days and times in real talks.</p><p>Remember that days and months start with a capital letter when you write them. For example: Monday, March. Check your writing for capital letters. This small habit makes your writing clear.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps.</p>"
+       "html": "<p>Practise out loud:</p><ul><li>Say the days of the week.</li><li>Say the months.</li><li>Say times: 7:00, 7:15, 7:30, 7:45.</li><li>Say dates: January 1, July 15.</li></ul><p>Write your plans for this week. Write the day and time for each plan. Read them out loud.</p><p>Days, times and dates are part of many talks. You need them for appointments, classes, work, buses and plans with friends. So it helps to know these words well. Put a calendar on your wall or in your phone. Each day, say the day and the date out loud in English. Say the time when you look at a clock. This daily habit helps you remember. Write your plans with the day and time. Read them out loud. Small practice each day adds up.</p><p>Here is a short talk to practise. A: What time does the class start? B: It starts at 6:30 p.m. A: On Wednesday? B: Yes, on Wednesday. A: Thank you. Read it out loud. Change the time and the day. Practise with a friend if you can. Take turns asking and answering. This helps you use days and times in real talks.</p><p>Remember that days and months start with a capital letter when you write them. For example: Monday, March. Check your writing for capital letters. This small habit makes your writing clear.</p>"
       }
      ],
      "minutes": 2
@@ -2088,7 +2067,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-04-practice.xlsx",
      "name": "lesson-04-practice.xlsx",
      "downloadName": "lesson-04-practice.xlsx",
-     "bytes": 6438,
+     "bytes": 6468,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-04-practice.xlsx",
      "solved": false
@@ -2097,7 +2076,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-04-answers.xlsx",
      "name": "lesson-04-answers.xlsx",
      "downloadName": "lesson-04-answers.xlsx",
-     "bytes": 6494,
+     "bytes": 6528,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-04-answers.xlsx",
      "solved": true
@@ -2105,46 +2084,39 @@
    ],
    "assignment": {
     "id": "l4-tryit",
-    "title": "Try it: Day, time or date?",
+    "title": "Try it: Write days, times and dates",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Words sheet. Each row has a word or phrase.</li><li>In column B, type Day, Time or Date.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each question.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l4-tryit-1",
-      "label": "Day",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "03eec16bc72b5a8bc192ad50"
+      "hash": "ababada9909d928c81bbbc74"
      },
      {
       "id": "l4-tryit-2",
-      "label": "Time",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "68981f77ee9f1d87310c64e5"
+      "hash": "8c0e74c902e3469af064d236"
      }
     ]
    },
    "practiceMore": {
     "id": "l4-more",
-    "title": "Practice more: Say the time",
+    "title": "Practice more: Write a short talk about a time",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Times sheet. Each row has a time in numbers.</li><li>In column B, type the time in words, from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l4-more-1",
-      "label": "Three thirty",
-      "numeric": true,
+      "label": "Model for line 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "11faf384dc1483ae25020b4b"
-     },
-     {
-      "id": "l4-more-2",
-      "label": "Three fifteen",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "1b27bbab714800fd46e3d677"
+      "hash": "ece1d805347a123cd2fe0491"
      }
     ],
     "minutes": 15,
@@ -2153,7 +2125,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-04-more-practice.xlsx",
       "name": "lesson-04-more-practice.xlsx",
       "downloadName": "lesson-04-more-practice.xlsx",
-      "bytes": 6406,
+      "bytes": 6473,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-04-more-practice.xlsx",
       "solved": false
@@ -2162,7 +2134,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-04-more-answers.xlsx",
       "name": "lesson-04-more-answers.xlsx",
       "downloadName": "lesson-04-more-answers.xlsx",
-      "bytes": 6472,
+      "bytes": 6504,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-04-more-answers.xlsx",
       "solved": true
@@ -2175,7 +2147,7 @@
    "title": "At the store",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.8,
+    "reading": 6.6,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -2186,7 +2158,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1024,
+    "teachingWords": 994,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -2254,7 +2226,7 @@
         },
         {
          "id": "B",
-         "text": "Give me that."
+         "text": "Give me that coffee right now."
         },
         {
          "id": "C",
@@ -2354,7 +2326,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short talk to practise:</p><p>A: Excuse me, where can I find rice? B: It's in aisle 4. A: Thank you. How much is this? B: It's five fifty. A: Thank you.</p><p>Read it out loud. Change the items and prices. Practise with a friend if you can.</p><p>Shopping is a good place to practise English. You can use the same phrases in many stores. Start with a small step. For example, say \"Thank you\" to the clerk. Then try \"How much is this?\" Then try asking where something is. Each step helps you feel more confident. If you are nervous, remember that short, polite phrases are enough. You do not need long sentences. Staff are used to helping people. Ask, listen, and say thank you.</p><p>You can also practise reading store signs. Signs may say \"Sale\", \"Open\", \"Closed\", \"Exit\" or \"Cash\". Read the signs when you go to a store. Say the words out loud later. If you see a new word, write it in your notebook and find its meaning. Reading signs is good practice, and it helps you shop.</p><p>If you pay with cash, count your change before you leave. If something seems wrong, ask politely: \"Excuse me, is this the right change?\" Stay calm and friendly. Most problems are easy to fix.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps.</p>"
+       "html": "<p>Here is a short talk to practise:</p><p>A: Excuse me, where can I find rice? B: It's in aisle 4. A: Thank you. How much is this? B: It's five fifty. A: Thank you.</p><p>Read it out loud. Change the items and prices. Practise with a friend if you can.</p><p>Shopping is a good place to practise English. You can use the same phrases in many stores. Start with a small step. For example, say \"Thank you\" to the clerk. Then try \"How much is this?\" Then try asking where something is. Each step helps you feel more confident. If you are nervous, remember that short, polite phrases are enough. You do not need long sentences. Staff are used to helping people. Ask, listen, and say thank you.</p><p>You can also practise reading store signs. Signs may say \"Sale\", \"Open\", \"Closed\", \"Exit\" or \"Cash\". Read the signs when you go to a store. Say the words out loud later. If you see a new word, write it in your notebook and find its meaning. Reading signs is good practice, and it helps you shop.</p><p>If you pay with cash, count your change before you leave. If something seems wrong, ask politely: \"Excuse me, is this the right change?\" Stay calm and friendly. Most problems are easy to fix.</p>"
       }
      ],
      "minutes": 2
@@ -2584,7 +2556,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-05-practice.xlsx",
      "name": "lesson-05-practice.xlsx",
      "downloadName": "lesson-05-practice.xlsx",
-     "bytes": 6542,
+     "bytes": 6454,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-05-practice.xlsx",
      "solved": false
@@ -2593,7 +2565,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-05-answers.xlsx",
      "name": "lesson-05-answers.xlsx",
      "downloadName": "lesson-05-answers.xlsx",
-     "bytes": 6610,
+     "bytes": 6521,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-05-answers.xlsx",
      "solved": true
@@ -2601,46 +2573,39 @@
    ],
    "assignment": {
     "id": "l5-tryit",
-    "title": "Try it: Match the store phrase",
+    "title": "Try it: Write store phrases",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Phrases sheet. Each row describes a need.</li><li>In column B, type Find, Ask, Pay or Return.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l5-tryit-1",
-      "label": "Find",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "2e811e783fcfe2ffec26e844"
+      "hash": "e78060fabf68d2a072e32188"
      },
      {
       "id": "l5-tryit-2",
-      "label": "Ask",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "07738ebe587a7d812f0650ec"
+      "hash": "16bb3c02e5dbb5618b634ea5"
      }
     ]
    },
    "practiceMore": {
     "id": "l5-more",
-    "title": "Practice more: Clerk or customer?",
+    "title": "Practice more: Write a short talk in a store",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Speakers sheet. Each row has a sentence.</li><li>In column B, type Clerk or Customer.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l5-more-1",
-      "label": "Clerk",
-      "numeric": true,
+      "label": "Model for line 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "e7443f1d4bacce4da525b81c"
-     },
-     {
-      "id": "l5-more-2",
-      "label": "Customer",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "65b7a73771c820afd39be68c"
+      "hash": "34025d7de9f328b0da3e7503"
      }
     ],
     "minutes": 15,
@@ -2649,7 +2614,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-05-more-practice.xlsx",
       "name": "lesson-05-more-practice.xlsx",
       "downloadName": "lesson-05-more-practice.xlsx",
-      "bytes": 6453,
+      "bytes": 6501,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-05-more-practice.xlsx",
       "solved": false
@@ -2658,7 +2623,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-05-more-answers.xlsx",
       "name": "lesson-05-more-answers.xlsx",
       "downloadName": "lesson-05-more-answers.xlsx",
-      "bytes": 6503,
+      "bytes": 6531,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-05-more-answers.xlsx",
       "solved": true
@@ -2671,7 +2636,7 @@
    "title": "Asking for and giving directions",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.7,
+    "reading": 6.1,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -2682,7 +2647,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1001,
+    "teachingWords": 922,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -2850,7 +2815,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short talk to practise:</p><p>A: Excuse me, where is the post office? B: Go straight for one block, then turn right. It's next to the bank. A: One block, then right? B: Yes. A: Thank you.</p><p>Read it out loud. Change the places and directions. Practise giving directions to a friend.</p><p>Directions can be hard, because they come fast and have many parts. So it helps to listen for key words and check. If you get lost, stay calm. Look for a landmark. Ask someone again. You can also use a map on your phone. It is normal to ask more than once. Practise giving directions at home. Describe the way from your door to the kitchen, or from your home to a nearby store. Use words like straight, left, right and next to. This helps you learn the words before you need them.</p><p>Here are some more direction phrases: \"It's on the corner.\" \"It's at the end of the street.\" \"It's the second street on the left.\" \"It's the first building on the right.\" These phrases use numbers and places. Listen for them when people give directions. Practise saying them out loud. You can use them to give directions too.</p><p>When you give directions, speak slowly. Use short sentences. For example: \"Go straight. Then turn left. It's on your right.\" Check that the person understands. You can ask: \"Is that clear?\"</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. Try to notice signs on streets, such as street names and arrows. Read them and say them out loud later. You can also listen to English around you and notice the words from this lesson.</p><p>Keep practising, and these phrases will feel easier each time you use them.</p>"
+       "html": "<p>Here is a short talk to practise:</p><p>A: Excuse me, where is the post office? B: Go straight for one block, then turn right. It's next to the bank. A: One block, then right? B: Yes. A: Thank you.</p><p>Read it out loud. Change the places and directions. Practise giving directions to a friend.</p><p>Directions can be hard, because they come fast and have many parts. So it helps to listen for key words and check. If you get lost, stay calm. Look for a landmark. Ask someone again. You can also use a map on your phone. It is normal to ask more than once. Practise giving directions at home. Describe the way from your door to the kitchen, or from your home to a nearby store. Use words like straight, left, right and next to. This helps you learn the words before you need them.</p><p>Here are some more direction phrases: \"It's on the corner.\" \"It's at the end of the street.\" \"It's the second street on the left.\" \"It's the first building on the right.\" These phrases use numbers and places. Listen for them when people give directions. Practise saying them out loud. You can use them to give directions too.</p><p>When you give directions, speak slowly. Use short sentences. For example: \"Go straight. Then turn left. It's on your right.\" Check that the person understands. You can ask: \"Is that clear?\"</p>"
       }
      ],
      "minutes": 2
@@ -3079,7 +3044,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-06-practice.xlsx",
      "name": "lesson-06-practice.xlsx",
      "downloadName": "lesson-06-practice.xlsx",
-     "bytes": 6457,
+     "bytes": 6456,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-06-practice.xlsx",
      "solved": false
@@ -3088,7 +3053,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-06-answers.xlsx",
      "name": "lesson-06-answers.xlsx",
      "downloadName": "lesson-06-answers.xlsx",
-     "bytes": 6523,
+     "bytes": 6504,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-06-answers.xlsx",
      "solved": true
@@ -3096,46 +3061,39 @@
    ],
    "assignment": {
     "id": "l6-tryit",
-    "title": "Try it: Direction words",
+    "title": "Try it: Write directions",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Directions sheet. Each row describes a direction.</li><li>In column B, type the direction word from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l6-tryit-1",
-      "label": "Straight",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "4062c24f455b2956f7e0be3d"
+      "hash": "2706262c1bc2da78ce43f846"
      },
      {
       "id": "l6-tryit-2",
-      "label": "Across",
-      "numeric": true,
+      "label": "Model for row 2",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "9727209ec14d8ab02a8705c8"
+      "hash": "24da945bdab3f62a980cf835"
      }
     ]
    },
    "practiceMore": {
     "id": "l6-more",
-    "title": "Practice more: Follow the directions",
+    "title": "Practice more: Write a short talk: asking for directions",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Route sheet. Read the directions.</li><li>In column B, answer each question.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l6-more-1",
-      "label": "Left",
-      "numeric": true,
+      "label": "Model for line 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "9a3a59620af2072b4e920a67"
-     },
-     {
-      "id": "l6-more-2",
-      "label": "Two",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "8fb0b750720c8a6da07ff1fb"
+      "hash": "b0ccefcf807a9efa69463b3d"
      }
     ],
     "minutes": 15,
@@ -3144,7 +3102,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-06-more-practice.xlsx",
       "name": "lesson-06-more-practice.xlsx",
       "downloadName": "lesson-06-more-practice.xlsx",
-      "bytes": 6513,
+      "bytes": 6495,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-06-more-practice.xlsx",
       "solved": false
@@ -3153,7 +3111,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-06-more-answers.xlsx",
       "name": "lesson-06-more-answers.xlsx",
       "downloadName": "lesson-06-more-answers.xlsx",
-      "bytes": 6573,
+      "bytes": 6535,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-06-more-answers.xlsx",
       "solved": true
@@ -3166,7 +3124,7 @@
    "title": "On the phone",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.8,
+    "reading": 6.1,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -3177,7 +3135,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1017,
+    "teachingWords": 918,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -3235,7 +3193,7 @@
         },
         {
          "id": "C",
-         "text": "Please call later."
+         "text": "Please call again later today."
         },
         {
          "id": "D",
@@ -3345,10 +3303,10 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short call to practise:</p><p>A: Hello, this is Omar. I'm calling about my appointment. B: One moment, please. A: Thank you. B: Your appointment is on Tuesday at 2 p.m. A: Tuesday at 2? B: Yes. A: Thank you. Goodbye.</p><p>Read it out loud. Practise with a friend. Sit back to back, so you cannot see each other. This is more like a real phone call.</p><p>Phone calls are a useful skill. You may call to book an appointment, ask about a class, or talk to a school. Each call is a chance to practise. Start with short calls. For example, call a place to ask its hours. Listen to the answer. Write it down. If the call is hard, it is fine to ask a friend to help. You can also practise with a friend first. Over time, calls will feel easier. Remember to speak slowly and clearly, and to ask again if you need to.</p><p>Some calls are from people you do not know. Be careful. Do not give private information, such as your bank card number or PIN, to a caller you do not know. If a caller asks for private information, you can say: \"I'm sorry, I can't give that.\" Then hang up. If you are not sure, ask someone you trust. This is a good habit for phone safety.</p><p>If you leave a message, keep it short. Say your name, why you called, and your phone number. Then say thank you. A short message is easy for the other person to understand.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. If you feel nervous before a call, take a breath. Remember that you can ask the person to speak slowly or to repeat. You can also write notes before the call. You can also listen to English around you and notice the words from this lesson. Each call you make helps you feel more comfortable.</p><p>Keep practising, and these phrases will feel easier each time you use them.</p>"
+       "html": "<p>Here is a short call to practise:</p><p>A: Hello, this is Omar. I'm calling about my appointment. B: One moment, please. A: Thank you. B: Your appointment is on Tuesday at 2 p.m. A: Tuesday at 2? B: Yes. A: Thank you. Goodbye.</p><p>Read it out loud. Practise with a friend. Sit back to back, so you cannot see each other. This is more like a real phone call.</p><p>Phone calls are a useful skill. You may call to book an appointment, ask about a class, or talk to a school. Each call is a chance to practise. Start with short calls. For example, call a place to ask its hours. Listen to the answer. Write it down. If the call is hard, it is fine to ask a friend to help. You can also practise with a friend first. Over time, calls will feel easier. Remember to speak slowly and clearly, and to ask again if you need to.</p><p>Some calls are from people you do not know. Be careful. Do not give private information, such as your bank card number or PIN, to a caller you do not know. If a caller asks for private information, you can say: \"I'm sorry, I can't give that.\" Then hang up. If you are not sure, ask someone you trust. This is a good habit for phone safety.</p><p>If you leave a message, keep it short. Say your name, why you called, and your phone number. Then say thank you. A short message is easy for the other person to understand.</p>"
       }
      ],
-     "minutes": 3
+     "minutes": 2
     },
     {
      "id": "worked-example-1",
@@ -3576,7 +3534,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-07-practice.xlsx",
      "name": "lesson-07-practice.xlsx",
      "downloadName": "lesson-07-practice.xlsx",
-     "bytes": 6511,
+     "bytes": 6455,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-07-practice.xlsx",
      "solved": false
@@ -3585,7 +3543,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-07-answers.xlsx",
      "name": "lesson-07-answers.xlsx",
      "downloadName": "lesson-07-answers.xlsx",
-     "bytes": 6582,
+     "bytes": 6527,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-07-answers.xlsx",
      "solved": true
@@ -3593,46 +3551,39 @@
    ],
    "assignment": {
     "id": "l7-tryit",
-    "title": "Try it: Phone phrases",
+    "title": "Try it: Write phone phrases",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Phrases sheet. Each row describes a phone situation.</li><li>In column B, type a phrase from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l7-tryit-1",
-      "label": "Please hold.",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "2b51f6b3f0d94a12ef57c037"
+      "hash": "42f7094faed7f860b42f8bc1"
      },
      {
       "id": "l7-tryit-2",
-      "label": "Leave a message",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "3a9c7d5f3be952b1766b6685"
+      "hash": "e8dd6fef92e1dbd37d2c736f"
      }
     ]
    },
    "practiceMore": {
     "id": "l7-more",
-    "title": "Practice more: Put the call in order",
+    "title": "Practice more: Write a short phone call",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Order sheet. Each row has a part of a call.</li><li>In column B, type the order number: 1, 2, 3 or 4.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l7-more-1",
-      "label": "First",
-      "numeric": true,
+      "label": "Model for line 4",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "1aa79ee58791ebd185ab56c7"
-     },
-     {
-      "id": "l7-more-2",
-      "label": "Last",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "b28e2c3aadd0d8c20638c6ce"
+      "hash": "d1f36acb1976c3e6743f6c46"
      }
     ],
     "minutes": 15,
@@ -3641,7 +3592,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-07-more-practice.xlsx",
       "name": "lesson-07-more-practice.xlsx",
       "downloadName": "lesson-07-more-practice.xlsx",
-      "bytes": 6488,
+      "bytes": 6513,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-07-more-practice.xlsx",
       "solved": false
@@ -3650,7 +3601,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-07-more-answers.xlsx",
       "name": "lesson-07-more-answers.xlsx",
       "downloadName": "lesson-07-more-answers.xlsx",
-      "bytes": 6543,
+      "bytes": 6578,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-07-more-answers.xlsx",
       "solved": true
@@ -3663,7 +3614,7 @@
    "title": "Appointments and the clinic desk",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.9,
+    "reading": 6.5,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -3674,7 +3625,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1036,
+    "teachingWords": 979,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -3746,7 +3697,7 @@
         },
         {
          "id": "C",
-         "text": "Nice to meet you."
+         "text": "Nice to meet you. How are you?"
         },
         {
          "id": "D",
@@ -3842,7 +3793,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short talk to practise:</p><p>A: Hello, I'd like to make an appointment, please. B: What day is good for you? A: Thursday morning, please. B: Thursday at 10 a.m.? A: Yes, thank you. B: What is your name? A: My name is Rosa.</p><p>Read it out loud. Change the days and times. Practise with a friend.</p><p>Appointments are part of daily life. You may book them for health, for a haircut, for a class, or for an office. The words are often the same. So learning these phrases helps in many places. Keep a calendar of your appointments. Write the day, time, place and phone number. Check your calendar often. If you need to change an appointment, call early. This is polite, and it helps the place give the time to someone else. Being on time is also polite. Plan to arrive a few minutes early.</p><p>Sometimes you may need an appointment for a family member, such as a child. You can say: \"I'd like to make an appointment for my daughter, please.\" Say the person's name. Give the day and time you want. The words are the same as for your own appointment. Practise saying this out loud.</p><p>If you miss an appointment, call the place. Say: \"I'm sorry, I missed my appointment. Can I make a new one?\" Most places will help you. It is better to call than to do nothing.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. Bring any papers you need to the appointment, such as your appointment card or a list of questions. Write your questions before you go. You can also listen to English around you and notice the words from this lesson.</p>"
+       "html": "<p>Here is a short talk to practise:</p><p>A: Hello, I'd like to make an appointment, please. B: What day is good for you? A: Thursday morning, please. B: Thursday at 10 a.m.? A: Yes, thank you. B: What is your name? A: My name is Rosa.</p><p>Read it out loud. Change the days and times. Practise with a friend.</p><p>Appointments are part of daily life. You may book them for health, for a haircut, for a class, or for an office. The words are often the same. So learning these phrases helps in many places. Keep a calendar of your appointments. Write the day, time, place and phone number. Check your calendar often. If you need to change an appointment, call early. This is polite, and it helps the place give the time to someone else. Being on time is also polite. Plan to arrive a few minutes early.</p><p>Sometimes you may need an appointment for a family member, such as a child. You can say: \"I'd like to make an appointment for my daughter, please.\" Say the person's name. Give the day and time you want. The words are the same as for your own appointment. Practise saying this out loud.</p><p>If you miss an appointment, call the place. Say: \"I'm sorry, I missed my appointment. Can I make a new one?\" Most places will help you. It is better to call than to do nothing.</p>"
       }
      ],
      "minutes": 2
@@ -4074,7 +4025,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-08-practice.xlsx",
      "name": "lesson-08-practice.xlsx",
      "downloadName": "lesson-08-practice.xlsx",
-     "bytes": 6527,
+     "bytes": 7173,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-08-practice.xlsx",
      "solved": false
@@ -4083,7 +4034,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-08-answers.xlsx",
      "name": "lesson-08-answers.xlsx",
      "downloadName": "lesson-08-answers.xlsx",
-     "bytes": 6591,
+     "bytes": 7251,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-08-answers.xlsx",
      "solved": true
@@ -4091,46 +4042,39 @@
    ],
    "assignment": {
     "id": "l8-tryit",
-    "title": "Try it: Appointment phrases",
+    "title": "Try it: Write appointment phrases and a form",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Phrases sheet. Each row describes a need.</li><li>In column B, type Make, Change, Cancel or Check in.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the Form sheet and fill in the form for Omar Silva.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l8-tryit-1",
-      "label": "Make",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "6bfa7e160b559caf827889af"
+      "hash": "9d7ad9395c45e0f13b93fe09"
      },
      {
       "id": "l8-tryit-2",
-      "label": "Change",
-      "numeric": true,
+      "label": "Model form answer: Last name",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "74d520f96bfb511dbecf053c"
+      "hash": "e83f48056d570d435f1ab313"
      }
     ]
    },
    "practiceMore": {
     "id": "l8-more",
-    "title": "Practice more: Read appointment cards",
+    "title": "Practice more: Write a short talk at the clinic desk",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Cards sheet. Read each appointment card.</li><li>In column B, answer each question.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l8-more-1",
-      "label": "Monday",
-      "numeric": true,
+      "label": "Model for line 4",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "027c9928d5c8864d1b8edd0f"
-     },
-     {
-      "id": "l8-more-2",
-      "label": "3 p.m.",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "bf4a5956547cdcc26831782e"
+      "hash": "b00a053cb1c7c4a0a4a4be09"
      }
     ],
     "minutes": 15,
@@ -4139,7 +4083,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-08-more-practice.xlsx",
       "name": "lesson-08-more-practice.xlsx",
       "downloadName": "lesson-08-more-practice.xlsx",
-      "bytes": 6424,
+      "bytes": 6543,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-08-more-practice.xlsx",
       "solved": false
@@ -4148,7 +4092,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-08-more-answers.xlsx",
       "name": "lesson-08-more-answers.xlsx",
       "downloadName": "lesson-08-more-answers.xlsx",
-      "bytes": 6482,
+      "bytes": 6579,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-08-more-answers.xlsx",
       "solved": true
@@ -4161,7 +4105,7 @@
    "title": "School and family messages",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.8,
+    "reading": 6.3,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -4172,7 +4116,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1019,
+    "teachingWords": 951,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -4340,7 +4284,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short call to practise:</p><p>A: Hello, this is Rosa. I'm calling about my daughter. B: Yes, how can I help you? A: She is sick today. She can't come to school. B: Thank you for calling. I hope she feels better. A: Thank you. Goodbye.</p><p>Read it out loud. Change the words for a son. Practise with a friend.</p><p>School messages help parents know what is happening. Reading them carefully helps your child too. If you get many notes, keep them in one place, such as a folder. Check the folder often. Mark important dates on a calendar. If a note is hard to read, ask for help. You can ask the school, a teacher, another parent, or someone you trust. Many schools are happy to help families understand. Do not feel shy to ask. Asking shows that you care about your child's learning.</p><p>Schools may also send messages by email or by an app. Read these messages the same way as paper notes. Look for the date, the event, what you need to do, and who to contact. If you cannot open a message, ask the school for help. Keep your contact information up to date with the school, so messages reach you.</p><p>You can also write a short note to the teacher. For example: \"Hello. My son will be late tomorrow. He has an appointment. Thank you. Omar.\" Keep it short and clear. Sign your name.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. If your child brings home a note, read it the same day. This gives you time to do what the note asks. You can also listen to English around you and notice the words from this lesson.</p>"
+       "html": "<p>Here is a short call to practise:</p><p>A: Hello, this is Rosa. I'm calling about my daughter. B: Yes, how can I help you? A: She is sick today. She can't come to school. B: Thank you for calling. I hope she feels better. A: Thank you. Goodbye.</p><p>Read it out loud. Change the words for a son. Practise with a friend.</p><p>School messages help parents know what is happening. Reading them carefully helps your child too. If you get many notes, keep them in one place, such as a folder. Check the folder often. Mark important dates on a calendar. If a note is hard to read, ask for help. You can ask the school, a teacher, another parent, or someone you trust. Many schools are happy to help families understand. Do not feel shy to ask. Asking shows that you care about your child's learning.</p><p>Schools may also send messages by email or by an app. Read these messages the same way as paper notes. Look for the date, the event, what you need to do, and who to contact. If you cannot open a message, ask the school for help. Keep your contact information up to date with the school, so messages reach you.</p><p>You can also write a short note to the teacher. For example: \"Hello. My son will be late tomorrow. He has an appointment. Thank you. Omar.\" Keep it short and clear. Sign your name.</p>"
       }
      ],
      "minutes": 2
@@ -4568,7 +4512,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-09-practice.xlsx",
      "name": "lesson-09-practice.xlsx",
      "downloadName": "lesson-09-practice.xlsx",
-     "bytes": 6470,
+     "bytes": 6578,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-09-practice.xlsx",
      "solved": false
@@ -4577,7 +4521,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-09-answers.xlsx",
      "name": "lesson-09-answers.xlsx",
      "downloadName": "lesson-09-answers.xlsx",
-     "bytes": 6534,
+     "bytes": 6650,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-09-answers.xlsx",
      "solved": true
@@ -4585,46 +4529,39 @@
    ],
    "assignment": {
     "id": "l9-tryit",
-    "title": "Try it: School words",
+    "title": "Try it: Write school messages",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Words sheet. Each row has a meaning.</li><li>In column B, type the school word from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Message sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l9-tryit-1",
-      "label": "Absent",
-      "numeric": true,
+      "label": "Model for row 2",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "b124755ae83efa9035f5b098"
+      "hash": "9bf51e4af6c08c6ae4da3e9b"
      },
      {
       "id": "l9-tryit-2",
-      "label": "Late",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "3c65e95a6b574792c064622b"
+      "hash": "6e4c5fef65d56077223f33db"
      }
     ]
    },
    "practiceMore": {
     "id": "l9-more",
-    "title": "Practice more: Read a school note",
+    "title": "Practice more: Write a talk with a teacher",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Note sheet. Read the sample note.</li><li>In column B, answer each question.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l9-more-1",
-      "label": "Friday",
-      "numeric": true,
+      "label": "Model for line 4",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "5b7bcc1255c4942c8fda0bbc"
-     },
-     {
-      "id": "l9-more-2",
-      "label": "Boots",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "45a210a3f762e46c3603b11b"
+      "hash": "7b92e9efa99ebd899a39c9b0"
      }
     ],
     "minutes": 15,
@@ -4633,7 +4570,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-09-more-practice.xlsx",
       "name": "lesson-09-more-practice.xlsx",
       "downloadName": "lesson-09-more-practice.xlsx",
-      "bytes": 6488,
+      "bytes": 6529,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-09-more-practice.xlsx",
       "solved": false
@@ -4642,7 +4579,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-09-more-answers.xlsx",
       "name": "lesson-09-more-answers.xlsx",
       "downloadName": "lesson-09-more-answers.xlsx",
-      "bytes": 6549,
+      "bytes": 6554,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-09-more-answers.xlsx",
       "solved": true
@@ -4655,7 +4592,7 @@
    "title": "Getting around by bus and transit",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.7,
+    "reading": 6.2,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -4666,7 +4603,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1003,
+    "teachingWords": 933,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -4834,7 +4771,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short talk to practise:</p><p>A: Excuse me, does this bus go downtown? B: Yes, it does. A: How much is the fare? B: It's three dollars. A: Thank you.</p><p>Read it out loud. Change the places. Practise with a friend.</p><p>Using the bus can help you get to work, school, stores and appointments. Learning the words helps you travel with more confidence. Before a new trip, plan it. Check the bus number, the stop and the time. Ask someone if you are not sure. On the bus, listen for stop names. If you miss your stop, stay calm. Get off at the next stop and ask for help. Practise the phrases at home, so they are ready when you need them. Each trip is a chance to practise English.</p><p>If you travel with children or bags, plan extra time. Have your fare ready before you get on. Sit or stand in a safe place. Hold on when the bus moves. Keep your bags with you. When your stop is near, get ready to get off. Press the button or pull the cord before your stop. These habits help you travel safely and calmly.</p><p>Some buses have signs that show the route number and name on the front. Look at the sign before you get on. If you are not sure, ask the driver: \"Is this bus 5?\" This helps you take the right bus.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. If you use a phone map, check the bus times there too, if it shows them. Then check the time again before you leave. You can also listen to English around you and notice the words from this lesson.</p>"
+       "html": "<p>Here is a short talk to practise:</p><p>A: Excuse me, does this bus go downtown? B: Yes, it does. A: How much is the fare? B: It's three dollars. A: Thank you.</p><p>Read it out loud. Change the places. Practise with a friend.</p><p>Using the bus can help you get to work, school, stores and appointments. Learning the words helps you travel with more confidence. Before a new trip, plan it. Check the bus number, the stop and the time. Ask someone if you are not sure. On the bus, listen for stop names. If you miss your stop, stay calm. Get off at the next stop and ask for help. Practise the phrases at home, so they are ready when you need them. Each trip is a chance to practise English.</p><p>If you travel with children or bags, plan extra time. Have your fare ready before you get on. Sit or stand in a safe place. Hold on when the bus moves. Keep your bags with you. When your stop is near, get ready to get off. Press the button or pull the cord before your stop. These habits help you travel safely and calmly.</p><p>Some buses have signs that show the route number and name on the front. Look at the sign before you get on. If you are not sure, ask the driver: \"Is this bus 5?\" This helps you take the right bus.</p>"
       }
      ],
      "minutes": 2
@@ -5063,7 +5000,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-10-practice.xlsx",
      "name": "lesson-10-practice.xlsx",
      "downloadName": "lesson-10-practice.xlsx",
-     "bytes": 6471,
+     "bytes": 6456,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-10-practice.xlsx",
      "solved": false
@@ -5072,7 +5009,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-10-answers.xlsx",
      "name": "lesson-10-answers.xlsx",
      "downloadName": "lesson-10-answers.xlsx",
-     "bytes": 6536,
+     "bytes": 6508,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-10-answers.xlsx",
      "solved": true
@@ -5080,46 +5017,39 @@
    ],
    "assignment": {
     "id": "l10-tryit",
-    "title": "Try it: Transit words",
+    "title": "Try it: Write bus phrases",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Words sheet. Each row has a meaning.</li><li>In column B, type the transit word from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l10-tryit-1",
-      "label": "Fare",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "ba772937fdee7090a1d74d6b"
+      "hash": "635b3d0d361ed87d7315aef6"
      },
      {
       "id": "l10-tryit-2",
-      "label": "Weekdays",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "94bc26f01462ca91223f3ebe"
+      "hash": "01b6c95c18a0b84cc452bc3e"
      }
     ]
    },
    "practiceMore": {
     "id": "l10-more",
-    "title": "Practice more: Read a bus schedule",
+    "title": "Practice more: Write a short talk on the bus",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Schedule sheet. Read the sample schedule.</li><li>In column B, answer each question.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l10-more-1",
-      "label": "10:15 a.m.",
-      "numeric": true,
+      "label": "Model for line 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "1498bc0f772e4e615ac3bf4a"
-     },
-     {
-      "id": "l10-more-2",
-      "label": "Saturday",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "ed8e9eea102ef0c3a6a2031f"
+      "hash": "ae03c1280329cad9f1014d0c"
      }
     ],
     "minutes": 15,
@@ -5128,7 +5058,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-10-more-practice.xlsx",
       "name": "lesson-10-more-practice.xlsx",
       "downloadName": "lesson-10-more-practice.xlsx",
-      "bytes": 6524,
+      "bytes": 6509,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-10-more-practice.xlsx",
       "solved": false
@@ -5137,7 +5067,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-10-more-answers.xlsx",
       "name": "lesson-10-more-answers.xlsx",
       "downloadName": "lesson-10-more-answers.xlsx",
-      "bytes": 6584,
+      "bytes": 6544,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-10-more-answers.xlsx",
       "solved": true
@@ -5148,9 +5078,9 @@
   {
    "number": 11,
    "title": "Home, neighbours and repairs",
-   "minutes": 62,
+   "minutes": 61,
    "minutesBreakdown": {
-    "reading": 7.0,
+    "reading": 6.8,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -5161,7 +5091,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1051,
+    "teachingWords": 1021,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -5329,7 +5259,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short call to practise:</p><p>A: Hello, this is Omar in unit 4. B: Hello, how can I help you? A: The kitchen tap is dripping. Can someone come to fix it, please? B: Someone can come on Wednesday. A: Wednesday. Thank you. Goodbye.</p><p>Read it out loud. Change the problem. Practise with a friend.</p><p>Your home is an important place. Knowing home words helps you talk about problems and get help. It also helps you talk with neighbours. Small, friendly talks with neighbours can make a neighbourhood feel like home. If you have a repair problem, stay calm and polite. Give clear details. Write down what you said and when. Keep copies of messages if you send them. If the problem is not fixed, follow up politely. If you need more help, ask someone you trust.</p><p>Here are more repair phrases: \"The toilet is not working.\" \"There is a leak under the sink.\" \"The lock on the door is broken.\" \"The lights in the hallway are out.\" Use these phrases to report problems clearly. Say the room and the problem. Then ask: \"Can someone come to fix it, please?\"</p><p>If you send a message about a repair, keep a copy. Write the date. If you call, write the date and the name of the person you spoke to. This helps you remember what happened if you need to follow up.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps.</p>"
+       "html": "<p>Here is a short call to practise:</p><p>A: Hello, this is Omar in unit 4. B: Hello, how can I help you? A: The kitchen tap is dripping. Can someone come to fix it, please? B: Someone can come on Wednesday. A: Wednesday. Thank you. Goodbye.</p><p>Read it out loud. Change the problem. Practise with a friend.</p><p>Your home is an important place. Knowing home words helps you talk about problems and get help. It also helps you talk with neighbours. Small, friendly talks with neighbours can make a neighbourhood feel like home. If you have a repair problem, stay calm and polite. Give clear details. Write down what you said and when. Keep copies of messages if you send them. If the problem is not fixed, follow up politely. If you need more help, ask someone you trust.</p><p>Here are more repair phrases: \"The toilet is not working.\" \"There is a leak under the sink.\" \"The lock on the door is broken.\" \"The lights in the hallway are out.\" Use these phrases to report problems clearly. Say the room and the problem. Then ask: \"Can someone come to fix it, please?\"</p><p>If you send a message about a repair, keep a copy. Write the date. If you call, write the date and the name of the person you spoke to. This helps you remember what happened if you need to follow up.</p>"
       }
      ],
      "minutes": 2
@@ -5377,13 +5307,13 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<ol><li>What is small talk?</li><li>What should you say when you report a repair?</li></ol>"
+       "html": "<ol><li>What is small talk?</li><li>What can you say to ask again about a repair?</li></ol>"
       },
       {
        "type": "check",
        "title": "Show a sample answer",
        "prompt": "Answer in your own words first, then compare.",
-       "body": "<ol><li>A short, friendly talk.</li><li>What is broken and where it is.</li></ol>"
+       "body": "<ol><li>A short, friendly talk.</li><li>I'm calling again about the kitchen tap.</li></ol>"
       },
       {
        "type": "cheatSheet",
@@ -5559,7 +5489,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-11-practice.xlsx",
      "name": "lesson-11-practice.xlsx",
      "downloadName": "lesson-11-practice.xlsx",
-     "bytes": 6471,
+     "bytes": 6489,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-11-practice.xlsx",
      "solved": false
@@ -5568,7 +5498,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-11-answers.xlsx",
      "name": "lesson-11-answers.xlsx",
      "downloadName": "lesson-11-answers.xlsx",
-     "bytes": 6536,
+     "bytes": 6580,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-11-answers.xlsx",
      "solved": true
@@ -5576,46 +5506,39 @@
    ],
    "assignment": {
     "id": "l11-tryit",
-    "title": "Try it: Home words",
+    "title": "Try it: Write to neighbours and report a repair",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Words sheet. Each row has a meaning.</li><li>In column B, type the home word from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l11-tryit-1",
-      "label": "Tap",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "a86651c7866a414fe67ab20b"
+      "hash": "344f84a052520156aa650d77"
      },
      {
       "id": "l11-tryit-2",
-      "label": "Neighbour",
-      "numeric": true,
+      "label": "Model for row 4",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "4bf4b95707a03b7a6f976913"
+      "hash": "a9083d6a1a457750448da86c"
      }
     ]
    },
    "practiceMore": {
     "id": "l11-more",
-    "title": "Practice more: Report a repair",
+    "title": "Practice more: Write a short call about a repair",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Repairs sheet. Each row describes a problem.</li><li>In column B, type a clear sentence to report it, from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l11-more-1",
-      "label": "Tap",
-      "numeric": true,
+      "label": "Model for line 2",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "a5209a77775891610a33f472"
-     },
-     {
-      "id": "l11-more-2",
-      "label": "Heater",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "85200d346db1c61e7ad79707"
+      "hash": "2759cf0495efd7bb32254977"
      }
     ],
     "minutes": 15,
@@ -5624,7 +5547,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-11-more-practice.xlsx",
       "name": "lesson-11-more-practice.xlsx",
       "downloadName": "lesson-11-more-practice.xlsx",
-      "bytes": 6499,
+      "bytes": 6528,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-11-more-practice.xlsx",
       "solved": false
@@ -5633,7 +5556,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-11-more-answers.xlsx",
       "name": "lesson-11-more-answers.xlsx",
       "downloadName": "lesson-11-more-answers.xlsx",
-      "bytes": 6563,
+      "bytes": 6594,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-11-more-answers.xlsx",
       "solved": true
@@ -5646,7 +5569,7 @@
    "title": "Community places and services",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 6.7,
+    "reading": 6.2,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -5657,7 +5580,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1008,
+    "teachingWords": 934,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -5825,7 +5748,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Here is a short talk to practise:</p><p>A: Hello, do you have English classes? B: Yes, we do. They are on Tuesday evenings. A: What time? B: At 6:30 p.m. A: Thank you.</p><p>Read it out loud. Change the place and time. Practise with a friend.</p><p>Community places can help you learn and settle in. Libraries, adult learning programs and community centres often have free or low-cost help. Visit them and ask questions. You can ask about classes, programs, computers and books. Staff can help you find what you need. If you are new to a community, the library is a good place to start. Ask: \"What is here for adults who want to learn English?\" You may find classes, conversation groups or tutors.</p><p>When you visit a community place, it can help to bring a list of questions. Write your questions before you go. Then ask them one at a time. Write down the answers. This helps you remember. If the answer is fast, ask the person to repeat or write it down. You learned these phrases in Lesson 2.</p><p>Remember to keep your private information safe. Do not share your PIN, passwords or bank card numbers. If someone asks for them, stop and check. Ask someone you trust if you are not sure.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. When you leave, say thank you to the staff. A polite thank you is always welcome. You can also listen to English around you and notice the words from this lesson.</p><p>Keep practising, and these phrases will feel easier each time you use them.</p>"
+       "html": "<p>Here is a short talk to practise:</p><p>A: Hello, do you have English classes? B: Yes, we do. They are on Tuesday evenings. A: What time? B: At 6:30 p.m. A: Thank you.</p><p>Read it out loud. Change the place and time. Practise with a friend.</p><p>Community places can help you learn and settle in. Libraries, adult learning programs and community centres often have free or low-cost help. Visit them and ask questions. You can ask about classes, programs, computers and books. Staff can help you find what you need. If you are new to a community, the library is a good place to start. Ask: \"What is here for adults who want to learn English?\" You may find classes, conversation groups or tutors.</p><p>When you visit a community place, it can help to bring a list of questions. Write your questions before you go. Then ask them one at a time. Write down the answers. This helps you remember. If the answer is fast, ask the person to repeat or write it down. You learned these phrases in Lesson 2.</p><p>Remember to keep your private information safe. Do not share your PIN, passwords or bank card numbers. If someone asks for them, stop and check. Ask someone you trust if you are not sure.</p>"
       }
      ],
      "minutes": 2
@@ -6056,7 +5979,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-12-practice.xlsx",
      "name": "lesson-12-practice.xlsx",
      "downloadName": "lesson-12-practice.xlsx",
-     "bytes": 6525,
+     "bytes": 6484,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-12-practice.xlsx",
      "solved": false
@@ -6065,7 +5988,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-12-answers.xlsx",
      "name": "lesson-12-answers.xlsx",
      "downloadName": "lesson-12-answers.xlsx",
-     "bytes": 6585,
+     "bytes": 6543,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-12-answers.xlsx",
      "solved": true
@@ -6073,46 +5996,39 @@
    ],
    "assignment": {
     "id": "l12-tryit",
-    "title": "Try it: Where do you say it?",
+    "title": "Try it: Write phrases for community places",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Places sheet. Each row has a phrase.</li><li>In column B, type Library, Bank or Post office.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l12-tryit-1",
-      "label": "Library",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "426afab36c04abfdfcb5d807"
+      "hash": "ab870c801070a3917641b707"
      },
      {
       "id": "l12-tryit-2",
-      "label": "Bank",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "3e388aed00b4ed1632522f54"
+      "hash": "1cd501f377ef2c124d0de32e"
      }
     ]
    },
    "practiceMore": {
     "id": "l12-more",
-    "title": "Practice more: Community words",
+    "title": "Practice more: Write a short talk about English classes",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Words sheet. Each row has a meaning.</li><li>In column B, type the word from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l12-more-1",
-      "label": "PIN",
-      "numeric": true,
+      "label": "Model for line 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "16ae0b1687edd3f963694f1d"
-     },
-     {
-      "id": "l12-more-2",
-      "label": "Parcel",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "3b503f7a33625a0fa088d0d4"
+      "hash": "c50f8b3c189dc7bb8eec1a29"
      }
     ],
     "minutes": 15,
@@ -6121,7 +6037,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-12-more-practice.xlsx",
       "name": "lesson-12-more-practice.xlsx",
       "downloadName": "lesson-12-more-practice.xlsx",
-      "bytes": 6482,
+      "bytes": 6519,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-12-more-practice.xlsx",
       "solved": false
@@ -6130,7 +6046,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-12-more-answers.xlsx",
       "name": "lesson-12-more-answers.xlsx",
       "downloadName": "lesson-12-more-answers.xlsx",
-      "bytes": 6548,
+      "bytes": 6550,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-12-more-answers.xlsx",
       "solved": true
@@ -6141,9 +6057,9 @@
   {
    "number": 13,
    "title": "Asking for help in an emergency",
-   "minutes": 61,
+   "minutes": 60,
    "minutesBreakdown": {
-    "reading": 6.7,
+    "reading": 5.9,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -6154,7 +6070,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1003,
+    "teachingWords": 883,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -6322,7 +6238,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Practise these words out loud:</p><ul><li>Help!</li><li>I need help.</li><li>Please call 911.</li><li>There is a fire.</li><li>My address is ...</li></ul><p>Do not call 911 to practise. Practise with a friend or by yourself.</p><p>Write your address on a card. Keep it near your phone.</p><p>Emergencies are rare, but it helps to be ready. Knowing the words can help you get help fast. Talk with your family about what to do in an emergency. Practise saying your address. Keep important phone numbers near your phone. Teach children how to call for help, if you have children. Remember that 911 is for emergencies only. For other needs, such as a question about a service, use other numbers. Being ready helps you stay calm if an emergency happens.</p><p>If you have children, teach them their address and how to ask for help. Practise with them in a calm way. Tell them that 911 is only for emergencies. Tell them to stay on the line and answer questions. Practise together, but do not call 911 to practise. Being ready as a family helps everyone.</p><p>After an emergency, you may feel upset. That is normal. Talk to someone you trust. Take care of yourself. This lesson is about words for emergencies. It does not give medical advice.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. Keep your phone charged when you can. A charged phone can help you call for help if you need it. You can also listen to English around you and notice the words from this lesson.</p>"
+       "html": "<p>Practise these words out loud:</p><ul><li>Help!</li><li>I need help.</li><li>Please call 911.</li><li>There is a fire.</li><li>My address is ...</li></ul><p>Do not call 911 to practise. Practise with a friend or by yourself.</p><p>Write your address on a card. Keep it near your phone.</p><p>Emergencies are rare, but it helps to be ready. Knowing the words can help you get help fast. Talk with your family about what to do in an emergency. Practise saying your address. Keep important phone numbers near your phone. Teach children how to call for help, if you have children. Remember that 911 is for emergencies only. For other needs, such as a question about a service, use other numbers. Being ready helps you stay calm if an emergency happens.</p><p>After an emergency, you may feel upset. That is normal. Talk to someone you trust. Take care of yourself. This lesson is about words for emergencies. It does not give medical advice.</p>"
       }
      ],
      "minutes": 2
@@ -6551,7 +6467,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-13-practice.xlsx",
      "name": "lesson-13-practice.xlsx",
      "downloadName": "lesson-13-practice.xlsx",
-     "bytes": 6486,
+     "bytes": 6472,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-13-practice.xlsx",
      "solved": false
@@ -6560,7 +6476,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-13-answers.xlsx",
      "name": "lesson-13-answers.xlsx",
      "downloadName": "lesson-13-answers.xlsx",
-     "bytes": 6550,
+     "bytes": 6535,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-13-answers.xlsx",
      "solved": true
@@ -6568,46 +6484,39 @@
    ],
    "assignment": {
     "id": "l13-tryit",
-    "title": "Try it: Emergency phrases",
+    "title": "Try it: Write emergency phrases",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Phrases sheet. Each row describes a situation.</li><li>In column B, type a phrase from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l13-tryit-1",
-      "label": "I need help.",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "74fd3ce8a7aa373d92c3c08c"
+      "hash": "6ada479727fcc4fc8f40daaa"
      },
      {
       "id": "l13-tryit-2",
-      "label": "My address is ...",
-      "numeric": true,
+      "label": "Model for row 4",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "539e4b0a4495a9ee2c6118e6"
+      "hash": "36bfb7fa5ad8115f98986958"
      }
     ]
    },
    "practiceMore": {
     "id": "l13-more",
-    "title": "Practice more: Call 911 or not?",
+    "title": "Practice more: Write a short call for help",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Situations sheet. Each row describes a situation.</li><li>In column B, type Call 911 or Do not call 911, based on the lesson.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Talk sheet. Some lines are given.</li><li>Write the missing lines in column B. You can write on paper if you cannot open the file.</li><li>Read the whole talk aloud. You can take turns with a friend.</li><li>Open the answer file after you try. It shows a model answer. Compare your lines with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model line from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l13-more-1",
-      "label": "Call 911",
-      "numeric": true,
+      "label": "Model for line 2",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "2bfa4c7c55b1e6ff93881395"
-     },
-     {
-      "id": "l13-more-2",
-      "label": "Do not call 911",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "ca2e96ab71285de1fe6433ba"
+      "hash": "33a81b239e732dd4149a0d1a"
      }
     ],
     "minutes": 15,
@@ -6616,7 +6525,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-13-more-practice.xlsx",
       "name": "lesson-13-more-practice.xlsx",
       "downloadName": "lesson-13-more-practice.xlsx",
-      "bytes": 6503,
+      "bytes": 6531,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-13-more-practice.xlsx",
       "solved": false
@@ -6625,7 +6534,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-13-more-answers.xlsx",
       "name": "lesson-13-more-answers.xlsx",
       "downloadName": "lesson-13-more-answers.xlsx",
-      "bytes": 6552,
+      "bytes": 6563,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-13-more-answers.xlsx",
       "solved": true
@@ -6636,9 +6545,9 @@
   {
    "number": 14,
    "title": "Keep learning English",
-   "minutes": 61,
+   "minutes": 60,
    "minutesBreakdown": {
-    "reading": 6.7,
+    "reading": 5.6,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -6649,7 +6558,7 @@
     "practiceMore": 15
    },
    "stats": {
-    "teachingWords": 1010,
+    "teachingWords": 843,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -6817,7 +6726,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Choose one small next step. For example, practise greetings for 10 minutes tomorrow.</p><p>Or write five new words in your notebook.</p><p>Keep going, one small step at a time. You have learned many useful phrases in this course. Use them in daily life.</p><p>Learning English takes time. Be patient with yourself. Every word and phrase you learn is progress. Notice what you can do now that you could not do before. Maybe you can greet a neighbour. Maybe you can ask a price. Maybe you can make a phone call. These are real wins. Celebrate them. Then keep going. Use English every day, in small ways. Ask for help when you need it. You are not alone. Many adults learn English, and many places can help.</p><p>Here is a sample week of practice. Monday: greetings. Tuesday: numbers and prices. Wednesday: phone phrases. Thursday: directions. Friday: appointments. Saturday: talk with a friend in English. Sunday: review your notebook. This is only an example. Change it to fit your life. Short practice most days works well. Keep going, one small step at a time.</p><p>Find ways to enjoy English. Watch a show, listen to music, or read a simple book. Enjoying English helps you keep learning. Choose things that you like. Learning can be fun.</p><p>Practise a little every day. Read the phrases in this lesson again. Say them out loud. Write the new words in your notebook. Use the phrases when you can in daily life. If a phrase is hard, practise it more. Ask a friend or family member to practise with you. Take turns speaking and listening. Small steps add up over time. Be patient with yourself. You are learning, and every practice helps. Look back at earlier lessons when you need to. Review helps you remember phrases. Choose one lesson to review each week. You can also listen to English around you and notice the words from this lesson. Write down one thing you want to practise next, and start with that. Keep your notes in one place, so you can see your progress.</p><p>Keep practising, and these phrases will feel easier each time you use them.</p><p>You can do it, one small step at a time.</p>"
+       "html": "<p>Choose one small next step. For example, practise greetings for 10 minutes tomorrow.</p><p>Or write five new words in your notebook.</p><p>Keep going, one small step at a time. You have learned many useful phrases in this course. Use them in daily life.</p><p>Notice what you can do now that you could not do before. Maybe you can greet a neighbour, ask a price, or make a phone call. These are real wins.</p><p>Here is a sample week of practice. Monday: greetings. Tuesday: numbers and prices. Wednesday: phone phrases. Thursday: directions. Friday: appointments. Saturday: talk with a friend in English. Sunday: review your notebook. This is only an example. Change it to fit your life. Short practice most days works well. Keep going, one small step at a time.</p><p>Find ways to enjoy English. Watch a show, listen to music, or read a simple book. Enjoying English helps you keep learning. Choose things that you like. Learning can be fun.</p>"
       }
      ],
      "minutes": 2
@@ -7046,7 +6955,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-14-practice.xlsx",
      "name": "lesson-14-practice.xlsx",
      "downloadName": "lesson-14-practice.xlsx",
-     "bytes": 6479,
+     "bytes": 6552,
      "kind": "Excel workbook (.xlsx)",
      "label": "Practice file: lesson-14-practice.xlsx",
      "solved": false
@@ -7055,7 +6964,7 @@
      "href": "../../../practice/everyday-english-daily-life-canada/lesson-14-answers.xlsx",
      "name": "lesson-14-answers.xlsx",
      "downloadName": "lesson-14-answers.xlsx",
-     "bytes": 6531,
+     "bytes": 6630,
      "kind": "Excel workbook (.xlsx) · answer file",
      "label": "Answer file: lesson-14-answers.xlsx",
      "solved": true
@@ -7063,46 +6972,39 @@
    ],
    "assignment": {
     "id": "l14-tryit",
-    "title": "Try it: Good habit or not?",
+    "title": "Try it: Write your English plan",
     "kind": "tryIt",
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Habits sheet. Each row describes a habit.</li><li>In column B, type Helps or Does not help.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each question.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l14-tryit-1",
-      "label": "Helps",
-      "numeric": true,
+      "label": "Model for row 2",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "d2ff6fb5d93aa491474ee4df"
+      "hash": "f435f2da30d02dd2768d44d9"
      },
      {
       "id": "l14-tryit-2",
-      "label": "Does not help",
-      "numeric": true,
+      "label": "Model for row 5",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "9892ccba3729b915dc1db031"
+      "hash": "69b65cdb023eba4548b78e20"
      }
     ]
    },
    "practiceMore": {
     "id": "l14-more",
-    "title": "Practice more: Review phrases",
+    "title": "Practice more: Write phrases from the course",
     "kind": "tryIt",
     "extra": true,
-    "instructions": "<p>Open the practice file.</p><ol><li>Open the Phrases sheet. Each row describes a situation from the course.</li><li>In column B, type a good phrase from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Write sheet. Read each situation.</li><li>Write what you can say in column B. You can write on paper if you cannot open the file.</li><li>Say each phrase aloud.</li><li>Open the answer file after you try. It shows a model answer. Compare your writing with the model. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "l14-more-1",
-      "label": "How much is this?",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "234660840bc7babcb74b7635"
-     },
-     {
-      "id": "l14-more-2",
-      "label": "I need help.",
-      "numeric": true,
-      "tolerance": 0,
-      "hash": "c3a90fe91cf9efcfd4794d93"
+      "hash": "9e9a24d2387667673b463a7b"
      }
     ],
     "minutes": 15,
@@ -7111,7 +7013,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-14-more-practice.xlsx",
       "name": "lesson-14-more-practice.xlsx",
       "downloadName": "lesson-14-more-practice.xlsx",
-      "bytes": 6510,
+      "bytes": 6504,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: lesson-14-more-practice.xlsx",
       "solved": false
@@ -7120,7 +7022,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/lesson-14-more-answers.xlsx",
       "name": "lesson-14-more-answers.xlsx",
       "downloadName": "lesson-14-more-answers.xlsx",
-      "bytes": 6577,
+      "bytes": 6599,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: lesson-14-more-answers.xlsx",
       "solved": true
@@ -7139,21 +7041,21 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>Lena has a day in town. She meets a neighbour, shops, books an appointment and takes the bus. Your job is to choose a good phrase for each situation. Use the phrases from lessons 1, 5, 8 and 10. This is a sample only.</p><ol><li>Open the Day sheet. Each row describes a situation.</li><li>In column B, type a good phrase from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes. You need the open file; the answers are not in these steps.</p>",
+    "instructions": "<p>Lena has a day in town. She meets a neighbour, shops, books an appointment and takes the bus. Your job is to write a good phrase for each situation. Use the phrases from lessons 1, 5, 8 and 10. This is a sample only.</p><ol><li>Open the Day sheet. Each row describes a situation.</li><li>Write what Lena can say in column B. You can write on paper if you cannot open the file.</li><li>Open the Talk sheet. Write the missing lines of Lena's talk at the clinic.</li><li>Say the phrases and the talk aloud.</li><li>Open the answer file after you try. It shows model answers. Compare your writing with the models. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "p1-day-1",
-      "label": "How much is this?",
-      "numeric": true,
+      "label": "Model for row 3",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "79e5f26f9f7bdc5f5f59efd1"
+      "hash": "ea73a77b3b9982fd92978fe3"
      },
      {
       "id": "p1-day-2",
-      "label": "Good morning.",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "66f9943b529299f7e5094111"
+      "hash": "1bb6ceb303c3f58f822cd7fe"
      }
     ],
     "minutes": 45,
@@ -7162,7 +7064,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/project-1-day-practice.xlsx",
       "name": "project-1-day-practice.xlsx",
       "downloadName": "project-1-day-practice.xlsx",
-      "bytes": 6583,
+      "bytes": 7328,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: project-1-day-practice.xlsx",
       "solved": false
@@ -7171,7 +7073,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/project-1-day-answers.xlsx",
       "name": "project-1-day-answers.xlsx",
       "downloadName": "project-1-day-answers.xlsx",
-      "bytes": 6657,
+      "bytes": 7462,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: project-1-day-answers.xlsx",
       "solved": true
@@ -7184,21 +7086,21 @@
     "kind": "tryIt",
     "extra": true,
     "project": true,
-    "instructions": "<p>Omar makes phone calls for daily life. He calls about an appointment, the school and a repair. Your job is to choose a good phrase for each situation. Use the phrases from lessons 7, 8, 9, 11 and 13. This is a sample only.</p><ol><li>Open the Calls sheet. Each row describes a situation.</li><li>In column B, type a good phrase from the list.</li><li>Read the totals.</li></ol><p>Type the answers you see after you make the changes.</p>",
+    "instructions": "<p>Omar makes phone calls for daily life. He calls about an appointment, the school and a repair. Your job is to write a good phrase for each situation. Use the phrases from lessons 7, 8, 9, 11 and 13. This is a sample only.</p><ol><li>Open the Calls sheet. Each row describes a situation.</li><li>Write what Omar can say in column B. You can write on paper if you cannot open the file.</li><li>Open the Message sheet. Write the phone message that Omar leaves.</li><li>Say the phrases and the message aloud.</li><li>Open the answer file after you try. It shows model answers. Compare your writing with the models. Other polite answers can be good too.</li></ol><p>The boxes below are optional. If you want, type one model phrase from the answer file to check it. Your own writing is checked by you, against the model.</p>",
     "answers": [
      {
       "id": "p2-calls-1",
-      "label": "Hello, this is Omar.",
-      "numeric": true,
+      "label": "Model for row 1",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "a444dd5838c8e24581fd5310"
+      "hash": "f54e4acc55c6ab8e4f23ff8d"
      },
      {
       "id": "p2-calls-2",
-      "label": "The kitchen tap is dripping.",
-      "numeric": true,
+      "label": "Model for row 5",
+      "numeric": false,
       "tolerance": 0,
-      "hash": "63320c9264f18afe086c939e"
+      "hash": "c9c395d35f6a63d1e6c134c1"
      }
     ],
     "minutes": 45,
@@ -7207,7 +7109,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/project-2-calls-practice.xlsx",
       "name": "project-2-calls-practice.xlsx",
       "downloadName": "project-2-calls-practice.xlsx",
-      "bytes": 6605,
+      "bytes": 7336,
       "kind": "Excel workbook (.xlsx)",
       "label": "Practice file: project-2-calls-practice.xlsx",
       "solved": false
@@ -7216,7 +7118,7 @@
       "href": "../../../practice/everyday-english-daily-life-canada/project-2-calls-answers.xlsx",
       "name": "project-2-calls-answers.xlsx",
       "downloadName": "project-2-calls-answers.xlsx",
-      "bytes": 6680,
+      "bytes": 7477,
       "kind": "Excel workbook (.xlsx) · answer file",
       "label": "Answer file: project-2-calls-answers.xlsx",
       "solved": true

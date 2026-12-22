@@ -19337,8 +19337,8 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": 16.6,
-        "hoursLabel": "About 16.6 hours in total: 14 lessons of about 61 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "statedHours": 16,
+        "hoursLabel": "About 16 hours in total: 14 lessons of about 59 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
@@ -19362,26 +19362,6 @@ window.LEARNHERE = {
               {
                 "id": "cursor",
                 "title": "Find the cursor",
-                "optional": false
-              },
-              {
-                "id": "groups-more",
-                "title": "More about the main groups of keys",
-                "optional": false
-              },
-              {
-                "id": "devices-more",
-                "title": "More about computer and phone keyboards",
-                "optional": false
-              },
-              {
-                "id": "why-more",
-                "title": "More about why typing is useful",
-                "optional": false
-              },
-              {
-                "id": "cursor-more",
-                "title": "More about the cursor and the text box",
                 "optional": false
               },
               {
@@ -19425,26 +19405,6 @@ window.LEARNHERE = {
               {
                 "id": "practice",
                 "title": "Short practice is best",
-                "optional": false
-              },
-              {
-                "id": "home-more",
-                "title": "More about the home row and the home position",
-                "optional": false
-              },
-              {
-                "id": "bumps-more",
-                "title": "More about the small bumps on F and J",
-                "optional": false
-              },
-              {
-                "id": "sit-more",
-                "title": "More about sit in a relaxed way",
-                "optional": false
-              },
-              {
-                "id": "practice-more",
-                "title": "More about short practice most days",
                 "optional": false
               },
               {
@@ -19496,23 +19456,8 @@ window.LEARNHERE = {
                 "optional": false
               },
               {
-                "id": "fingers-more",
-                "title": "More about which finger rests on which key",
-                "optional": false
-              },
-              {
-                "id": "type-more",
-                "title": "More about type home row letters",
-                "optional": false
-              },
-              {
                 "id": "words",
                 "title": "Type short home row words",
-                "optional": false
-              },
-              {
-                "id": "back-more",
-                "title": "More about come back home",
                 "optional": false
               },
               {
@@ -19569,23 +19514,8 @@ window.LEARNHERE = {
                 "optional": false
               },
               {
-                "id": "top-more",
-                "title": "More about the top letter row",
-                "optional": false
-              },
-              {
-                "id": "reach-more",
-                "title": "More about which finger reaches which key",
-                "optional": false
-              },
-              {
                 "id": "move",
                 "title": "Move one finger up, then come back",
-                "optional": false
-              },
-              {
-                "id": "words-more",
-                "title": "More about type words with top row letters",
                 "optional": false
               },
               {
@@ -19637,23 +19567,8 @@ window.LEARNHERE = {
                 "optional": false
               },
               {
-                "id": "bottom-more",
-                "title": "More about the bottom letter row",
-                "optional": false
-              },
-              {
-                "id": "reach-more",
-                "title": "More about which finger reaches which key",
-                "optional": false
-              },
-              {
                 "id": "move",
                 "title": "Move one finger down, then come back",
-                "optional": false
-              },
-              {
-                "id": "mix-more",
-                "title": "More about mix all three letter rows",
                 "optional": false
               },
               {
@@ -19697,21 +19612,6 @@ window.LEARNHERE = {
               {
                 "id": "when",
                 "title": "When to use capital letters",
-                "optional": false
-              },
-              {
-                "id": "shift-more",
-                "title": "More about the Shift key",
-                "optional": false
-              },
-              {
-                "id": "caps-more",
-                "title": "More about caps Lock",
-                "optional": false
-              },
-              {
-                "id": "when-more",
-                "title": "More about when to use capital letters",
                 "optional": false
               },
               {
@@ -19763,21 +19663,6 @@ window.LEARNHERE = {
                 "optional": false
               },
               {
-                "id": "numbers-more",
-                "title": "More about the number row",
-                "optional": false
-              },
-              {
-                "id": "symbols-more",
-                "title": "More about symbols",
-                "optional": false
-              },
-              {
-                "id": "use-more",
-                "title": "More about check numbers and symbols",
-                "optional": false
-              },
-              {
                 "id": "drill",
                 "title": "A short numbers practice",
                 "optional": false
@@ -19823,21 +19708,6 @@ window.LEARNHERE = {
               {
                 "id": "review2",
                 "title": "Spaced review 2 (Lessons 5 to 7)",
-                "optional": false
-              },
-              {
-                "id": "space-more",
-                "title": "More about Space and Enter",
-                "optional": false
-              },
-              {
-                "id": "fix-more",
-                "title": "More about fixing keys",
-                "optional": false
-              },
-              {
-                "id": "tab-more",
-                "title": "More about Tab",
                 "optional": false
               },
               {
@@ -19889,21 +19759,6 @@ window.LEARNHERE = {
                 "optional": false
               },
               {
-                "id": "open-more",
-                "title": "More about phone keyboards",
-                "optional": false
-              },
-              {
-                "id": "caps-more",
-                "title": "More about phone keys",
-                "optional": false
-              },
-              {
-                "id": "suggest-more",
-                "title": "More about suggestions",
-                "optional": false
-              },
-              {
                 "id": "read",
                 "title": "Read before you send",
                 "optional": false
@@ -19949,21 +19804,6 @@ window.LEARNHERE = {
               {
                 "id": "undo",
                 "title": "Undo and redo",
-                "optional": false
-              },
-              {
-                "id": "select-more",
-                "title": "More about selecting text",
-                "optional": false
-              },
-              {
-                "id": "copy-more",
-                "title": "More about copy, cut and paste",
-                "optional": false
-              },
-              {
-                "id": "undo-more",
-                "title": "More about undo and redo",
                 "optional": false
               },
               {
@@ -20020,21 +19860,6 @@ window.LEARNHERE = {
                 "optional": false
               },
               {
-                "id": "accuracy-more",
-                "title": "More about accuracy",
-                "optional": false
-              },
-              {
-                "id": "check-more",
-                "title": "More about checking",
-                "optional": false
-              },
-              {
-                "id": "fix-more",
-                "title": "More about fixing",
-                "optional": false
-              },
-              {
                 "id": "habit",
                 "title": "Build a checking habit",
                 "optional": false
@@ -20080,21 +19905,6 @@ window.LEARNHERE = {
               {
                 "id": "other",
                 "title": "Other typing help",
-                "optional": false
-              },
-              {
-                "id": "osk-more",
-                "title": "More about the On-Screen Keyboard",
-                "optional": false
-              },
-              {
-                "id": "layout-more",
-                "title": "More about the two layouts",
-                "optional": false
-              },
-              {
-                "id": "other-more",
-                "title": "More about other typing help",
                 "optional": false
               },
               {
@@ -20151,26 +19961,6 @@ window.LEARNHERE = {
                 "optional": false
               },
               {
-                "id": "form-more",
-                "title": "More about forms",
-                "optional": false
-              },
-              {
-                "id": "email-more",
-                "title": "More about emails and texts",
-                "optional": false
-              },
-              {
-                "id": "address-more",
-                "title": "More about addresses",
-                "optional": false
-              },
-              {
-                "id": "private-more",
-                "title": "More about privacy",
-                "optional": false
-              },
-              {
                 "id": "sample",
                 "title": "A sample form and message",
                 "optional": false
@@ -20216,21 +20006,6 @@ window.LEARNHERE = {
               {
                 "id": "review4",
                 "title": "Spaced review 4 (Lessons 11 to 13)",
-                "optional": false
-              },
-              {
-                "id": "plan-more",
-                "title": "More about a daily plan",
-                "optional": false
-              },
-              {
-                "id": "track-more",
-                "title": "More about tracking progress",
-                "optional": false
-              },
-              {
-                "id": "keep-more",
-                "title": "More about keeping learning",
                 "optional": false
               },
               {
