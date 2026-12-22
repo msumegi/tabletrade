@@ -5136,7 +5136,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>A table organizes numbers in rows and columns. A hours table might list a day in the first column and the hours in the second. To use it, first read the headings. Then find the row you need, and use only the numbers that belong to the question.</p><p>To find a weekly total, add every daily amount. A sample week at North Line Arena lists 8, 8, 7, 8, and 6 hours, Monday to Friday. The total is 8 + 8 + 7 + 8 + 6, which is 37 hours. Add twice, or add in a different order, if you want a check: 8 + 8 is 16, plus 8 is 24, plus 7 is 31, plus 6 is 37.</p><p>An average for that week is the total divided by the number of days you included. 37 divided by 5 is 7.4 hours a day. The average does not have to be a whole number. It is a typical value, not a day that must appear in the table. No day in this list is exactly 7.4 hours, and that is fine.</p><p>Count the days with care. If Saturday is empty, do not divide by 6 unless the question includes Saturday as a zero. If a later file includes a short sixth day, divide by 6. The divisor is the number of values you added, unless the question says otherwise.</p><p>A table can also hide a slip. If one cell is blank, decide whether it is a zero or a missing value. In this course's files, a listed number of 0 is a real zero. A blank that the instructions tell you to fill is a value you must work out, not a zero.</p><p>Write the unit beside the result. 37 hours is not the same as 37 dollars, and a later bar graph in this lesson uses money. Labels prevent that mix-up.</p><p>You can also read a single cell, not only a total. If a question asks for Wednesday's hours, go to the Wednesday row and copy that one number. Do not average it with its neighbours unless you are asked for an average. Finding the useful numbers, from lesson 1, still applies: ignore the cells that do not belong to the question.</p><p>If two columns sit side by side, such as planned hours and actual hours, keep them apart unless you are asked for a difference. A difference is a subtract, row by row. A total is an add down one column. Say the heading out loud before you start the arithmetic, so you do not add the wrong column.</p>"
+       "html": "<p>A table organizes numbers in rows and columns. An hours table might list a day in the first column and the hours in the second. To use it, first read the headings. Then find the row you need, and use only the numbers that belong to the question.</p><p>To find a weekly total, add every daily amount. A sample week at North Line Arena lists 8, 8, 7, 8, and 6 hours, Monday to Friday. The total is 8 + 8 + 7 + 8 + 6, which is 37 hours. Add twice, or add in a different order, if you want a check: 8 + 8 is 16, plus 8 is 24, plus 7 is 31, plus 6 is 37.</p><p>An average for that week is the total divided by the number of days you included. 37 divided by 5 is 7.4 hours a day. The average does not have to be a whole number. It is a typical value, not a day that must appear in the table. No day in this list is exactly 7.4 hours, and that is fine.</p><p>Count the days with care. If Saturday is empty, do not divide by 6 unless the question includes Saturday as a zero. If a later file includes a short sixth day, divide by 6. The divisor is the number of values you added, unless the question says otherwise.</p><p>A table can also hide a slip. If one cell is blank, decide whether it is a zero or a missing value. In this course's files, a listed number of 0 is a real zero. A blank that the instructions tell you to fill is a value you must work out, not a zero.</p><p>Write the unit beside the result. 37 hours is not the same as 37 dollars, and a later bar graph in this lesson uses money. Labels prevent that mix-up.</p><p>You can also read a single cell, not only a total. If a question asks for Wednesday's hours, go to the Wednesday row and copy that one number. Do not average it with its neighbours unless you are asked for an average. Finding the useful numbers, from lesson 1, still applies: ignore the cells that do not belong to the question.</p><p>If two columns sit side by side, such as planned hours and actual hours, keep them apart unless you are asked for a difference. A difference is a subtract, row by row. A total is an add down one column. Say the heading out loud before you start the arithmetic, so you do not add the wrong column.</p>"
       }
      ],
      "minutes": 3
@@ -5153,7 +5153,7 @@
        "type": "figure",
        "id": "l12-table",
        "src": "media/everyday-math-numeracy/l12-table.svg",
-       "alt": "A hours table for Monday to Friday showing 8, 8, 7, 8 and 6 hours, a total of 37 hours and an average of 7.4 hours a day.",
+       "alt": "An hours table for Monday to Friday showing 8, 8, 7, 8 and 6 hours, a total of 37 hours and an average of 7.4 hours a day.",
        "caption": "Add the column to get a total. Divide by the number of days to get an average.",
        "steps": [
         "1. The five daily hour counts.",
@@ -5180,7 +5180,7 @@
       {
        "type": "check",
        "id": "l12-check-1",
-       "prompt": "A hours table lists 8, 8, 7, 8, and 6 hours over five days. What is the total, and what is the average?",
+       "prompt": "An hours table lists 8, 8, 7, 8, and 6 hours over five days. What is the total, and what is the average?",
        "choices": [
         {
          "id": "A",
@@ -5294,7 +5294,7 @@
    "quiz": [
     {
      "id": "l12-q1",
-     "prompt": "A hours table lists 8, 8, 7, 8, and 6 hours over five days. What is the total?",
+     "prompt": "An hours table lists 8, 8, 7, 8, and 6 hours over five days. What is the total?",
      "choices": [
       {
        "id": "A",
