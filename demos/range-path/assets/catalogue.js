@@ -15445,6 +15445,705 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "alberta-health-care-basics",
+      "title": "Alberta Health Care Basics",
+      "shortTitle": "Alberta health care basics",
+      "navLabel": "Health care basics",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "This is not medical advice or health training. It is not a health card, a registration, proof of coverage or a government credential, and it is not connected to Alberta Health or Alberta Health Services. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This course explains how to find and use health services in Alberta. It is not medical advice and is not connected to Alberta Health or Alberta Health Services. It is not a health card or proof of coverage.",
+      "plan": {
+        "id": "alberta-health-care-basics",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.8,
+        "hoursLabel": "About 16.8 hours in total: 14 lessons of about 62 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3.5 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Health care in Alberta and where to start",
+            "sections": [
+              {
+                "id": "about",
+                "title": "What this course is, and what it is not",
+                "optional": false
+              },
+              {
+                "id": "agencies",
+                "title": "Who runs what",
+                "optional": false
+              },
+              {
+                "id": "start",
+                "title": "Three first questions",
+                "optional": false
+              },
+              {
+                "id": "words",
+                "title": "Words you will hear",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pick the first step",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Why a name can change",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "AHCIP: who can be covered",
+            "sections": [
+              {
+                "id": "what",
+                "title": "What AHCIP is",
+                "optional": false
+              },
+              {
+                "id": "rules",
+                "title": "The official eligibility list",
+                "optional": false
+              },
+              {
+                "id": "family",
+                "title": "Dependants on one account",
+                "optional": false
+              },
+              {
+                "id": "keep",
+                "title": "Keep your coverage",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read the official list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A family account",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Registering for AHCIP at a registry agent",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Why you register",
+                "optional": false
+              },
+              {
+                "id": "papers",
+                "title": "The three kinds of papers",
+                "optional": false
+              },
+              {
+                "id": "steps",
+                "title": "The steps",
+                "optional": false
+              },
+              {
+                "id": "after",
+                "title": "After you apply",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort the papers",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Plan the trip",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Your Alberta health card",
+            "sections": [
+              {
+                "id": "kinds",
+                "title": "Three kinds of card",
+                "optional": false
+              },
+              {
+                "id": "use",
+                "title": "Using your card",
+                "optional": false
+              },
+              {
+                "id": "expiry",
+                "title": "Expiry dates and renewing",
+                "optional": false
+              },
+              {
+                "id": "change",
+                "title": "Lost cards and changes",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Choose a card",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Before the card expires",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Moving to Alberta, moving away and travel",
+            "sections": [
+              {
+                "id": "within",
+                "title": "Moving from another province",
+                "optional": false
+              },
+              {
+                "id": "waiting",
+                "title": "During the waiting period",
+                "optional": false
+              },
+              {
+                "id": "outside",
+                "title": "Moving from outside Canada",
+                "optional": false
+              },
+              {
+                "id": "school",
+                "title": "Students, workers and updates",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Count to the start date",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A student",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "What AHCIP covers, and what it does not",
+            "sections": [
+              {
+                "id": "covered",
+                "title": "Covered services",
+                "optional": false
+              },
+              {
+                "id": "partly",
+                "title": "Partly covered",
+                "optional": false
+              },
+              {
+                "id": "not",
+                "title": "Services not covered",
+                "optional": false
+              },
+              {
+                "id": "ask",
+                "title": "How to ask before you pay",
+                "optional": false
+              },
+              {
+                "id": "help",
+                "title": "Other help with costs",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read the list",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ask about limits",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Health Link 811 and when to call 911",
+            "sections": [
+              {
+                "id": "numbers",
+                "title": "Two numbers to know",
+                "optional": false
+              },
+              {
+                "id": "what",
+                "title": "What Health Link 811 can help with",
+                "optional": false
+              },
+              {
+                "id": "ways",
+                "title": "Phone, chat and callback",
+                "optional": false
+              },
+              {
+                "id": "virtual",
+                "title": "Virtual MD",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pick the number",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Language help",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Emergency, urgent care and walk-in clinics",
+            "sections": [
+              {
+                "id": "three",
+                "title": "Three kinds of places",
+                "optional": false
+              },
+              {
+                "id": "choose",
+                "title": "If you are not sure",
+                "optional": false
+              },
+              {
+                "id": "find",
+                "title": "Finding a place near you",
+                "optional": false
+              },
+              {
+                "id": "cost",
+                "title": "Costs and your card",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find an urgent care centre",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. A walk-in clinic call",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Finding a family doctor or nurse practitioner",
+            "sections": [
+              {
+                "id": "why",
+                "title": "Why a regular provider helps",
+                "optional": false
+              },
+              {
+                "id": "tool",
+                "title": "Alberta Find a Provider",
+                "optional": false
+              },
+              {
+                "id": "other",
+                "title": "Other ways to start",
+                "optional": false
+              },
+              {
+                "id": "clinic",
+                "title": "Registering with a clinic",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Start online",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ask for help",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Your pharmacist and your pharmacy",
+            "sections": [
+              {
+                "id": "role",
+                "title": "What a pharmacy does",
+                "optional": false
+              },
+              {
+                "id": "services",
+                "title": "Services you may get",
+                "optional": false
+              },
+              {
+                "id": "price",
+                "title": "What a prescription costs",
+                "optional": false
+              },
+              {
+                "id": "habits",
+                "title": "Good habits at the pharmacy",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Ask about a renewal",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read the cost",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Your online health tools: Alberta.ca Account and MyHealth Alberta",
+            "sections": [
+              {
+                "id": "accounts",
+                "title": "Two accounts, in order",
+                "optional": false
+              },
+              {
+                "id": "inside",
+                "title": "What is inside MyHealth Alberta Account",
+                "optional": false
+              },
+              {
+                "id": "card",
+                "title": "The mobile health card",
+                "optional": false
+              },
+              {
+                "id": "safe",
+                "title": "Staying safe online",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Set up in order",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Get help",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Booking, preparing and language help",
+            "sections": [
+              {
+                "id": "book",
+                "title": "Booking a visit",
+                "optional": false
+              },
+              {
+                "id": "prepare",
+                "title": "Getting ready",
+                "optional": false
+              },
+              {
+                "id": "during",
+                "title": "During and after the visit",
+                "optional": false
+              },
+              {
+                "id": "language",
+                "title": "Language help",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Plan a visit",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ask for an interpreter",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Privacy of your health information",
+            "sections": [
+              {
+                "id": "law",
+                "title": "The Health Information Act",
+                "optional": false
+              },
+              {
+                "id": "rights",
+                "title": "Your rights",
+                "optional": false
+              },
+              {
+                "id": "ask",
+                "title": "Asking about your own records",
+                "optional": false
+              },
+              {
+                "id": "protect",
+                "title": "Protect your own details",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Ask for a copy",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Say who may see it",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Help with bills and coverage, and a plan for your household",
+            "sections": [
+              {
+                "id": "ask",
+                "title": "Who to ask about coverage",
+                "optional": false
+              },
+              {
+                "id": "benefits",
+                "title": "Help with costs",
+                "optional": false
+              },
+              {
+                "id": "bills",
+                "title": "Ambulance bills",
+                "optional": false
+              },
+              {
+                "id": "plan",
+                "title": "A plan for your household",
+                "optional": false
+              },
+              {
+                "id": "mistakes",
+                "title": "Common mistakes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find the right door",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Make the one-page plan",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "winter-safety-rural-alberta",
       "title": "Winter Safety & Driving in Rural Alberta",
       "shortTitle": "Winter safety",
