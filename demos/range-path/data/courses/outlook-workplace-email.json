@@ -4317,7 +4317,7 @@
    "title": "Schedule a meeting and a Teams invite",
    "minutes": 60,
    "minutesBreakdown": {
-    "reading": 9,
+    "reading": 9.0,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -4823,7 +4823,7 @@
    "title": "Contacts and contact lists",
    "minutes": 61,
    "minutesBreakdown": {
-    "reading": 9.2,
+    "reading": 9.1,
     "workedExamples": 10,
     "tryIt": 15,
     "selfCheck": 5,
@@ -4834,7 +4834,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1379,
+    "teachingWords": 1370,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -4850,7 +4850,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p><strong>People</strong>, also called Contacts, is the Outlook place for names, emails, phone numbers and roles. Click People on the left rail, or use <kbd>Ctrl</kbd>+<kbd>3</kbd> on Windows or <kbd>Command</kbd>+<kbd>3</kbd> on a Mac in many Outlook setups (the exact number can change if the rail is customized). A contact card should hold the facts you will need when you write: a display name, an email, and a role or organization if that helps you tell two people with similar names apart.</p><p>To add a contact, click <strong>New contact</strong> and type the fields. You can also add a person from a message: open a message, click the person's name, and use the command that adds them to Contacts. This is the faster path when a hall volunteer has just written to you for the first time. Check the spelling of the email before you save. A saved typo will fail later, when you are in a hurry.</p><p>Do not store a Social Insurance Number, a date of birth, or a health note on a contact card in an ordinary mailbox. Those details do not belong there. A role such as Library volunteer or Arena attendant is enough context for a mailing list.</p><p>Open a saved card when a phone number or a title changes. Edit the field, then save. A card that still shows last year's title will mislead the next clerk who uses the list. If Outlook offers a suggested contact from a message you have only received once, review it before you accept it. A typo in a suggested email is still a typo after you save. Search People by a last name or an email before you add a second card for the same person.</p>"
+       "html": "<p><strong>People</strong>, also called Contacts, is the Outlook place for names, emails, phone numbers and roles. Click People on the left rail, or use <kbd>Ctrl</kbd>+<kbd>4</kbd> on Windows or <kbd>Command</kbd>+<kbd>3</kbd> on a Mac (on Windows, <kbd>Ctrl</kbd>+<kbd>3</kbd> opens Copilot). A contact card should hold the facts you will need when you write: a display name, an email, and a role or organization if that helps you tell two people with similar names apart.</p><p>To add a contact, click <strong>New contact</strong> and type the fields. You can also add a person from a message: open a message, click the person's name, and use the command that adds them to Contacts. This is the faster path when a hall volunteer has just written to you for the first time. Check the spelling of the email before you save. A saved typo will fail later, when you are in a hurry.</p><p>Do not store a Social Insurance Number, a date of birth, or a health note on a contact card in an ordinary mailbox. Those details do not belong there. A role such as Library volunteer or Arena attendant is enough context for a mailing list.</p><p>Open a saved card when a phone number or a title changes. Edit the field, then save. A card that still shows last year's title will mislead the next clerk who uses the list. If Outlook offers a suggested contact from a message you have only received once, review it before you accept it. A typo in a suggested email is still a typo after you save. Search People by a last name or an email before you add a second card for the same person.</p>"
       },
       {
        "type": "figure",
@@ -5006,7 +5006,7 @@
        "id": "l10-cheat",
        "title": "Contacts and contact lists",
        "items": [
-        "People (Contacts) stores names, emails and roles. Ctrl+3 or Command+3 often opens it.",
+        "People (Contacts) stores names, emails and roles. Ctrl+4 on Windows or Command+3 on a Mac often opens it.",
         "Add a contact from a message, then check the email spelling before you save.",
         "A contact list (distribution list) is a named group you can put in To.",
         "Name the list after the group, and remove people who have left.",
@@ -6759,7 +6759,7 @@
     "practiceMore": 12
    },
    "stats": {
-    "teachingWords": 1404,
+    "teachingWords": 1409,
     "examples": 2,
     "figures": 2,
     "simulations": 0,
@@ -6775,7 +6775,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>Keyboard shortcuts do not replace the ribbon, but they make the same actions faster once you have learned the names in earlier lessons. On Windows, <kbd>Ctrl</kbd>+<kbd>N</kbd> starts a new message, <kbd>Ctrl</kbd>+<kbd>R</kbd> replies to the sender, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> replies to all, and <kbd>Ctrl</kbd>+<kbd>F</kbd> forwards the message (this is Forward, not Find; Outlook uses Forward here). <kbd>Ctrl</kbd>+<kbd>Enter</kbd> sends the message when you are ready. <kbd>Ctrl</kbd>+<kbd>1</kbd> opens Mail, and <kbd>Ctrl</kbd>+<kbd>2</kbd> opens Calendar.</p><p>On a Mac, the pattern is close, with Command in place of Ctrl for many of the same actions: <kbd>Command</kbd>+<kbd>N</kbd> for a new message, <kbd>Command</kbd>+<kbd>R</kbd> for Reply, and <kbd>Shift</kbd>+<kbd>Command</kbd>+<kbd>R</kbd> for Reply All. Forward on a Mac is often <kbd>Command</kbd>+<kbd>J</kbd>, not Command+F, which can be Find. Send is often <kbd>Command</kbd>+<kbd>Return</kbd>. <kbd>Command</kbd>+<kbd>1</kbd> and <kbd>Command</kbd>+<kbd>2</kbd> still move between Mail and Calendar in many Outlook setups. If a shortcut does nothing, check whether you are in new Outlook, classic Outlook, or Outlook on the web; a few keys differ, and a web browser may use Command+F for Find on the page.</p><p>Learn a small set well rather than a long list you will not use. New, Reply, Reply All, Forward, Send, Mail and Calendar will cover a large part of a clerk's day. Add <kbd>Ctrl</kbd>+<kbd>3</kbd> or <kbd>Command</kbd>+<kbd>3</kbd> for People when you build lists, as you did in lesson 10.</p><p>A few other keys are worth learning once the core set is solid. Esc often closes a window or a pane. Delete sends a message to Deleted Items, so do not use it when you meant to archive. Ctrl+S on Windows, or Command+S on a Mac, can save a draft if you are not ready to send. In Outlook on the web, the browser may steal a key such as Command+F or Ctrl+F for Find on the page. If a shortcut does something you did not expect, look at the official list for your Outlook, or use the ribbon for that step until you know which window has focus.</p>"
+       "html": "<p>Keyboard shortcuts do not replace the ribbon, but they make the same actions faster once you have learned the names in earlier lessons. On Windows, <kbd>Ctrl</kbd>+<kbd>N</kbd> starts a new message, <kbd>Ctrl</kbd>+<kbd>R</kbd> replies to the sender, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> replies to all, and <kbd>Ctrl</kbd>+<kbd>F</kbd> forwards the message (this is Forward, not Find; Outlook uses Forward here). <kbd>Ctrl</kbd>+<kbd>Enter</kbd> sends the message when you are ready. <kbd>Ctrl</kbd>+<kbd>1</kbd> opens Mail, and <kbd>Ctrl</kbd>+<kbd>2</kbd> opens Calendar.</p><p>On a Mac, the pattern is close, with Command in place of Ctrl for many of the same actions: <kbd>Command</kbd>+<kbd>N</kbd> for a new message, <kbd>Command</kbd>+<kbd>R</kbd> for Reply, and <kbd>Shift</kbd>+<kbd>Command</kbd>+<kbd>R</kbd> for Reply All. Forward on a Mac is often <kbd>Command</kbd>+<kbd>J</kbd>, not Command+F, which can be Find. Send is often <kbd>Command</kbd>+<kbd>Return</kbd>. <kbd>Command</kbd>+<kbd>1</kbd> and <kbd>Command</kbd>+<kbd>2</kbd> still move between Mail and Calendar in many Outlook setups. If a shortcut does nothing, check whether you are in new Outlook, classic Outlook, or Outlook on the web; a few keys differ, and a web browser may use Command+F for Find on the page.</p><p>Learn a small set well rather than a long list you will not use. New, Reply, Reply All, Forward, Send, Mail and Calendar will cover a large part of a clerk's day. Add <kbd>Ctrl</kbd>+<kbd>4</kbd> on Windows or <kbd>Command</kbd>+<kbd>3</kbd> on a Mac for People when you build lists, as you did in lesson 10.</p><p>A few other keys are worth learning once the core set is solid. Esc often closes a window or a pane. Delete sends a message to Deleted Items, so do not use it when you meant to archive. Ctrl+S on Windows, or Command+S on a Mac, can save a draft if you are not ready to send. In Outlook on the web, the browser may steal a key such as Command+F or Ctrl+F for Find on the page. If a shortcut does something you did not expect, look at the official list for your Outlook, or use the ribbon for that step until you know which window has focus.</p>"
       },
       {
        "type": "figure",
