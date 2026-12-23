@@ -2256,6 +2256,10 @@
     },
     {
      "label": "CRA, TD1 forms for 2026",
+     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-2026-later.html"
+    },
+    {
+     "label": "CRA, TD1 forms for 2027",
      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later.html"
     }
    ],
@@ -2580,7 +2584,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<p>When you start a job in Canada, you usually fill two tax credit forms. The federal form is called TD1. Its long name is Personal Tax Credits Return. The second form is for your province or territory. In Alberta that form is TD1AB.</p><p>These forms are not a tax return. They do not file your taxes. They tell your employer how much tax to take from each pay. At the end of the year you still file a return with the CRA.</p><p>For pay received in 2026, the federal basic personal amount is CA$16,452. For pay received in 2027, it is CA$16,879. Use the form for the year of the pay. Every resident of Canada can enter the basic personal amount for that year, with a special rule if very high income applies. The 2026 form explains that high-income option. Most workers in this course will use the full basic amount.</p><p>The 2026 Alberta basic amount is CA$22,769. Alberta also has its own age, pension, disability and caregiver amounts. Those Alberta figures are not the same as the federal ones. Do not copy a federal line onto the Alberta form without reading it.</p><p>If you do not fill the forms, your employer will still take tax from your pay. The federal form says the employer will include only the basic amount, based on the pay they give you. Filling the forms yourself is the way to claim other amounts that apply, such as tuition.</p>"
+       "html": "<p>When you start a job in Canada, you usually fill two tax credit forms. The federal form is called TD1. Its long name is Personal Tax Credits Return. The second form is for your province or territory. In Alberta that form is TD1AB.</p><p>These forms are not a tax return. They do not file your taxes. They tell your employer how much tax to take from each pay. At the end of the year you still file a return with the CRA.</p><p>For pay received in 2026, the federal basic personal amount is CA$16,452. For pay received in 2027, it is CA$16,879. Use the form for the year of the pay. Every resident of Canada can enter the basic personal amount for that year, with a special rule if very high income applies. The 2026 form explains that high-income option. Most workers in this course will use the full basic amount.</p><p>The 2026 Alberta basic amount is CA$22,769. For 2027 pay, the Alberta basic personal amount is CA$23,225. Alberta also has its own age, pension, disability and caregiver amounts. Those Alberta figures are not the same as the federal ones. Do not copy a federal line onto the Alberta form without reading it.</p><p>If you do not fill the forms, your employer will still take tax from your pay. The federal form says the employer will include only the basic amount, based on the pay they give you. Filling the forms yourself is the way to claim other amounts that apply, such as tuition.</p>"
       },
       {
        "type": "figure",
@@ -2684,7 +2688,7 @@
         "She enters CA$16,452 on the basic personal amount line.",
         "She leaves the other credit lines blank, adds the total, signs the form and gives it to payroll with a TD1AB."
        ],
-       "result": "Her federal total claim is CA$16,452. The Alberta form uses the Alberta basic amount of CA$22,769 in the same simple case. These are 2026 amounts. For 2027 pay, she would use the 2027 federal TD1, where the basic personal amount is CA$16,879."
+       "result": "Her federal total claim is CA$16,452. The Alberta form uses the Alberta basic amount of CA$22,769 in the same simple case. These are 2026 amounts. For 2027 pay, she would use the 2027 federal TD1, where the basic personal amount is CA$16,879, and the 2027 Alberta TD1AB, where the basic personal amount is CA$23,225."
       }
      ],
      "minutes": 6
@@ -2719,7 +2723,7 @@
        "type": "check",
        "title": "Show a sample answer",
        "prompt": "Answer in your own words first, then compare.",
-       "body": "<ol><li>The provincial form uses Alberta's own tax credit amounts. In 2026 the Alberta basic personal amount is CA$22,769. The federal amount is CA$16,452. For 2027 pay, the federal basic personal amount is CA$16,879. Use the form for the year of the pay.</li><li>Enter 0 for the total claim. You do not claim the same credits twice.</li></ol>"
+       "body": "<ol><li>The provincial form uses Alberta's own tax credit amounts. In 2026 the Alberta basic personal amount is CA$22,769. The federal amount is CA$16,452. For 2027 pay, the federal basic personal amount is CA$16,879 and the Alberta basic personal amount is CA$23,225. Use the form for the year of the pay.</li><li>Enter 0 for the total claim. You do not claim the same credits twice.</li></ol>"
       },
       {
        "type": "cheatSheet",
@@ -2727,7 +2731,7 @@
        "title": "TD1 and TD1AB tax credit forms",
        "items": [
         "Fill a federal TD1 and a provincial TD1 (TD1AB in Alberta) when you start a job or when your credits change.",
-        "2026 federal basic personal amount: CA$16,452. 2027 federal basic personal amount: CA$16,879. 2026 Alberta basic personal amount: CA$22,769.",
+        "2026 federal basic personal amount: CA$16,452. 2027 federal basic personal amount: CA$16,879. 2026 Alberta basic personal amount: CA$22,769. 2027 Alberta basic personal amount: CA$23,225.",
         "Use the form for the year of the pay.",
         "These forms guide withholding. They are not a tax return.",
         "If you have two jobs at once and already claimed the credits, enter 0 on the second job's total.",
@@ -2741,14 +2745,26 @@
    "sources": [
     {
      "label": "CRA, TD1 2026",
-     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html"
+     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-2026-later/td1.html"
     },
     {
      "label": "CRA, TD1AB 2026",
+     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-2026-later/td1ab.html"
+    },
+    {
+     "label": "CRA, TD1 2027",
+     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html"
+    },
+    {
+     "label": "CRA, TD1AB 2027",
      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1ab.html"
     },
     {
      "label": "CRA, TD1 forms for 2026",
+     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-2026-later.html"
+    },
+    {
+     "label": "CRA, TD1 forms for 2027",
      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later.html"
     },
     {
@@ -3542,7 +3558,7 @@
      "blocks": [
       {
        "type": "prose",
-       "html": "<ul><li>A new job needs a SIN, a way to get paid, and TD1 forms, given only to payroll.</li><li>In 2026 the federal basic personal amount is CA$16,452 and the Alberta basic amount is CA$22,769. In 2027 the federal basic personal amount is CA$16,879. Use the form for the year of the pay. Do not claim the same credits at two jobs.</li><li>Gross pay is before deductions. Net pay is what you take home. Add the deduction lines to check the stub.</li></ul>"
+       "html": "<ul><li>A new job needs a SIN, a way to get paid, and TD1 forms, given only to payroll.</li><li>In 2026 the federal basic personal amount is CA$16,452 and the Alberta basic amount is CA$22,769. In 2027 the federal basic personal amount is CA$16,879 and the Alberta basic amount is CA$23,225. Use the form for the year of the pay. Do not claim the same credits at two jobs.</li><li>Gross pay is before deductions. Net pay is what you take home. Add the deduction lines to check the stub.</li></ul>"
       }
      ],
      "minutes": 2
@@ -6834,10 +6850,18 @@
   "sources": [
    {
     "label": "CRA, TD1 2026",
-    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html"
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-2026-later/td1.html"
    },
    {
     "label": "CRA, TD1AB 2026",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-2026-later/td1ab.html"
+   },
+   {
+    "label": "CRA, TD1 2027",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1.html"
+   },
+   {
+    "label": "CRA, TD1AB 2027",
     "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/td1-personal-tax-credits-returns/td1-forms-pay-received-on-january-1-later/td1ab.html"
    },
    {
