@@ -60,18 +60,56 @@ function shuffleBinary(question, seed) {
   question.choices = rng(seed)() < 0.5 ? choices.slice() : choices.slice().reverse();
 }
 
+// Polish 2026-12-23: each question's option order comes from its own seeded shuffle
+// (seedKey + question id/prompt), so correct letters no longer walk A-D in a repeating
+// rotation. A deterministic top-up then keeps the letters roughly balanced: every letter
+// is correct at least once in the group when the group has 4+ questions, and the
+// most-used and least-used letters differ by at most 2. The correct option itself never
+// changes; only positions move, and choices are re-lettered A, B, C...
 function spread(questions, seedKey) {
-  const counts = [0, 0, 0, 0];
+  const placed = [];
   questions.forEach((question, index) => {
     const width = Math.min(4, (question.choices || []).length);
     if (width < 2 || !/^[A-F]$/.test(question.answer || "")) return;
-    const seed = hash(seedKey + ":" + index + ":" + (question.prompt || ""));
-    const order = shuffle([...Array(width).keys()], seed);
-    const min = Math.min(...order.map((slot) => counts[slot]));
-    const best = order.find((slot) => counts[slot] === min);
-    counts[best] += 1;
-    place(question, best, seed);
+    const seed = hash(seedKey + ":" + (question.id || index) + ":" + (question.prompt || ""));
+    const target = Math.floor(rng(seed)() * width);
+    place(question, target, seed);
+    placed.push({ question, width, key: String(question.id || index) });
   });
+  const four = placed.filter((p) => p.width === 4);
+  if (four.length < 4) return;
+  const letterOf = (p) => LETTERS.indexOf(p.question.answer);
+  const counts = () => {
+    const c = [0, 0, 0, 0];
+    four.forEach((p) => { c[letterOf(p)] += 1; });
+    return c;
+  };
+  const move = (p, to) => {
+    const choices = p.question.choices;
+    const from = letterOf(p);
+    const swap = choices[from];
+    choices[from] = choices[to];
+    choices[to] = swap;
+    p.question.choices = choices.map((choice, i) => Object.assign({}, choice, { id: LETTERS[i] }));
+    p.question.answer = LETTERS[to];
+  };
+  const rank = (p, tag) => hash(seedKey + ":" + p.key + ":" + tag);
+  for (let letter = 0; letter < 4; letter += 1) {
+    const c = counts();
+    if (c[letter] > 0) continue;
+    const from = c.indexOf(Math.max(...c));
+    const pick = four.filter((p) => letterOf(p) === from).sort((a, b) => rank(a, "fill") - rank(b, "fill"))[0];
+    if (pick) move(pick, letter);
+  }
+  for (let guard = 0; guard < 200; guard += 1) {
+    const c = counts();
+    const hi = c.indexOf(Math.max(...c));
+    const lo = c.indexOf(Math.min(...c));
+    if (c[hi] - c[lo] <= 2) break;
+    const pick = four.filter((p) => letterOf(p) === hi && c[hi] >= 2).sort((a, b) => rank(a, "balance") - rank(b, "balance"))[0];
+    if (!pick) break;
+    move(pick, lo);
+  }
 }
 
 for (const slug of SLUGS) {

@@ -362,23 +362,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Forward the text to everyone in your contacts."
-      },
-      {
-       "id": "B",
        "text": "Tap the link so the account stays open."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Pause, and do not tap the link yet."
+      },
+      {
+       "id": "C",
+       "text": "Forward the text to everyone in your contacts."
       },
       {
        "id": "D",
        "text": "Reply with your password to keep the account."
       }
      ],
-     "answerHash": "d407448bbd34633f522e6c64",
-     "sealed": "8b832420eb624986a8367997bd830d025c262303c967495808c80ce34da74451b37464a6be41afacb0b206a4eafa20defc24e002d9212a6158c5eca72b7cbae9228ca3e984d383f0a2d088b6f8ac7b"
+     "answerHash": "0a4dbb89062db12f10ce6bbf",
+     "sealed": "f2f68ced6a3086a23043679b46fdf4fca1c300231af20ffaa82e12559ef7e542b4d0fdb61a5afe4ae4c34848c0bd2c950c1e38a5c4978093925d39656e8b203e1500a96f6a9ec3574d1e8d5caf65a9"
     },
     {
      "id": "l1-q2",
@@ -390,11 +390,11 @@
       },
       {
        "id": "B",
-       "text": "A short deadline is a sign the sender is based in Canada."
+       "text": "Links expire, so a real office must rush you."
       },
       {
        "id": "C",
-       "text": "Links expire, so a real office must rush you."
+       "text": "A short deadline is a sign the sender is based in Canada."
       },
       {
        "id": "D",
@@ -414,15 +414,15 @@
       },
       {
        "id": "B",
-       "text": "Post the message online and wait for strangers to tell you what to do."
+       "text": "Click first so you can see the page, then decide later if the layout looks normal to you."
       },
       {
        "id": "C",
-       "text": "Send a small payment first, then call a friend to talk about the rest."
+       "text": "Post the message online and wait for strangers to tell you what to do."
       },
       {
        "id": "D",
-       "text": "Click first so you can see the page, then decide later if the layout looks normal to you."
+       "text": "Send a small payment first, then call a friend to talk about the rest."
       }
      ],
      "answerHash": "3759e31ff06000ab65772b81",
@@ -434,23 +434,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A trusted person is not allowed to help with a real bill."
+       "text": "Official offices ask you to keep tax news secret from family."
       },
       {
        "id": "B",
-       "text": "Secrecy is a common way to stop you from checking."
-      },
-      {
-       "id": "C",
        "text": "Canadian banks require you to hide alerts you receive."
       },
       {
+       "id": "C",
+       "text": "Secrecy is a common way to stop you from checking."
+      },
+      {
        "id": "D",
-       "text": "Official offices ask you to keep tax news secret from family."
+       "text": "A trusted person is not allowed to help with a real bill."
       }
      ],
-     "answerHash": "55b5ced779a74f889d4ff134",
-     "sealed": "79bdae82d6fc6e414c0c5272f3d25a00c3bf1ab330d279ff601b2fb26fe99d742b830c5ba76fd4f62472b8ebdc20bf2172cb714bdae6e1c8e1563523dd29b557c66bee1479a56e0313ab91f939fc8ff26d6afa3e69d10eccb0dca8d8ffa9bb265a6fbd008f3c04d3"
+     "answerHash": "8ae8656f5e800e57daeace35",
+     "sealed": "b5c016088a1360cbfd3eb112ccba7209600c905a18feaeae890a7f4fffee38424e9b481158bfe3d4533df71c7f8591cd8ecebb77ccb8646a97db632fcde6e79b9e330e398c5aec439968bb403a265b981c2cb107a99b6ffb4ab698ea449e61a9e78fc69b474f6979"
     },
     {
      "id": "l1-q5",
@@ -458,23 +458,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the text, because that number arrived with the bank's name."
+       "text": "In a pop-up that appears after you tap the link."
       },
       {
        "id": "B",
-       "text": "On a random search result that uses the bank logo."
+       "text": "In the text, because that number arrived with the bank's name."
       },
       {
        "id": "C",
-       "text": "On a card or statement you already have."
+       "text": "On a random search result that uses the bank logo."
       },
       {
        "id": "D",
-       "text": "In a pop-up that appears after you tap the link."
+       "text": "On a card or statement you already have."
       }
      ],
-     "answerHash": "e965ddde0a4a4e1a1a8db35f",
-     "sealed": "08fae05ad402dfc3ee168ab5366db6c412719c0cf6c5bb97b2ae6ed003229344389d8b723602c240e1ce7e4c515dff403b03f286af365cc6a2d58c07c9ba7e3db670bb9c4ea5685fdd421b9fdd761e7525"
+     "answerHash": "9b31961c7066e70fa31c9562",
+     "sealed": "c52c27b477644311e28acf84bb2f6cab45e1e2d8087a09f0bdce9f35f18f534525443be84060a5f62bf85035ab98a5e7ce9eda273164a32f846cdc618eac8ed8b2467239d0c8d9a1f89fe5c48e6f13aaea"
     },
     {
      "id": "l1-q6",
@@ -482,7 +482,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The habit of checking a sender domain before you trust a familiar name."
+       "text": "Advice from your bank, the police or the Canadian Anti-Fraud Centre when money is at risk."
       },
       {
        "id": "B",
@@ -490,15 +490,15 @@
       },
       {
        "id": "C",
-       "text": "The value of reporting a trick even when no money was taken from you."
+       "text": "The habit of checking a sender domain before you trust a familiar name."
       },
       {
        "id": "D",
-       "text": "Advice from your bank, the police or the Canadian Anti-Fraud Centre when money is at risk."
+       "text": "The value of reporting a trick even when no money was taken from you."
       }
      ],
-     "answerHash": "6a17ee7ee2e1fcc6328b85a0",
-     "sealed": "a7af593993d92cf2b839d1c77b4e29ec34111a15f22c59da52b05c6e0faec5d99b6639210869631a55695116274015e9f67fb4468776a18e366fc24fb10996c024e9d273766ca2e65177e216dfdc2c46d18f2156adf62c6db47af24f052ed110bc95c7f2cb6b124d56e2e34275b07fbba939e55f3666"
+     "answerHash": "7c1e1e1a621f4f19eb3b7cbd",
+     "sealed": "2c0cf6af685c06e7d74cf229d2ee340c03821aace2c08fa61db2d249e10f98c9cd6d13b7528f2b81996244b6d1b8e0ed820507c1baa3f9a129e9246ab6326f4a631536b8b3aebc646dbacfc690e8d9e66171070c1f59f9870d4d046e80df0e892d80524a5d4ba571d69aa111aa523891dd7f4e4c442a"
     }
    ],
    "files": [
@@ -804,7 +804,7 @@
       },
       {
        "id": "B",
-       "text": "The size of the logo beside the sender name."
+       "text": "The real address after the @ sign."
       },
       {
        "id": "C",
@@ -812,11 +812,11 @@
       },
       {
        "id": "D",
-       "text": "The real address after the @ sign."
+       "text": "The size of the logo beside the sender name."
       }
      ],
-     "answerHash": "a25d3b3aa072956cdc592014",
-     "sealed": "5ed9c13a21b4b8cba4d3bd5bde057ac447bae862d77b474ec5fa49c0f6220a5fca87c7211d4a1267cd9207cbb31ffd1622fc01ba6a2d72d1beb264acc6d254dd4de9e4e1fbb2347bd28a88"
+     "answerHash": "7760ce3b5a259eeeda36c57b",
+     "sealed": "b073687b3ae3da738c35826c9efd31b90eff7ff20b0f0d22eac41c3fe64ada71549ae0acec57bfa6e04864b2358a7354039354f2bf02e89b54f9857e99b171ec9f344aa08361883e5476d5"
     },
     {
      "id": "l2-q2",
@@ -824,23 +824,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The domain is not canada.ca or gc.ca, so you should not trust it."
+       "text": "Any address that includes the letters CRA is an official one."
       },
       {
        "id": "B",
-       "text": "A long address is safer than a short address, so the lookalike can be trusted."
-      },
-      {
-       "id": "C",
        "text": "The friendly name Canada Revenue Agency is enough to trust the source."
       },
       {
+       "id": "C",
+       "text": "The domain is not canada.ca or gc.ca, so you should not trust it."
+      },
+      {
        "id": "D",
-       "text": "Any address that includes the letters CRA is an official one."
+       "text": "A long address is safer than a short address, so the lookalike can be trusted."
       }
      ],
-     "answerHash": "12ad251989753affea54b426",
-     "sealed": "483c02365b55e9453351d951d8357623f360142fe73f700f393ccc2f3bcf38be0c9507d8c972e3f3f69f21da6f5de2e75603c4378fd21e730b543114d47b9418f671"
+     "answerHash": "3bcb608090f18055c2f8936a",
+     "sealed": "6647e4a517d00c158a6e273ca95b2de9c759dc1c65cf42769fd66190b42b7ab8da8279a89b5a5c89be0cb6ad7c7095e860fdfa415d22cbee67b50e50ccbaa3e4dc3d"
     },
     {
      "id": "l2-q3",
@@ -848,11 +848,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Search and open the first paid result you see."
+       "text": "Ask the sender to text you a second link."
       },
       {
        "id": "B",
-       "text": "Type canada.ca yourself in a new tab."
+       "text": "Search and open the first paid result you see."
       },
       {
        "id": "C",
@@ -860,11 +860,11 @@
       },
       {
        "id": "D",
-       "text": "Ask the sender to text you a second link."
+       "text": "Type canada.ca yourself in a new tab."
       }
      ],
-     "answerHash": "ec7c671be6f6a9ad60c76671",
-     "sealed": "bbfb6208a6fc9a5f7148ea2017fa619ab5f4b623b7ff7418a7198aadc52e09cdd740cbc96d98a8fe79ddb61f04ac8ab13e45c7a84cb58094511b7b53fae49faa827f7491d2c1b54309a08e8a"
+     "answerHash": "3faae7c6acc2f3d6be7f0ad0",
+     "sealed": "6365f2d9698d3018a8d5e4c25d513cabe984829f8f74ce8e9aeb8b28b38e1e44f5fce83a6031f6a4a82ce4b94334de9ac2bd7d6354229d34278bdbbc51a9f2790d961e0cf686e62850a3c74e"
     },
     {
      "id": "l2-q4",
@@ -872,23 +872,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Short links are banned for banks and government offices."
-      },
-      {
-       "id": "B",
-       "text": "Official offices use short links as their usual sign-in path."
-      },
-      {
-       "id": "C",
        "text": "It can hide the real site until after you tap it."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A short link belongs to a canada.ca page once the name looks familiar."
+      },
+      {
+       "id": "C",
+       "text": "Official offices use short links as their usual sign-in path."
+      },
+      {
+       "id": "D",
+       "text": "Short links are banned for banks and government offices."
       }
      ],
-     "answerHash": "a31ddf1e77ff1e61e3ee00fd",
-     "sealed": "5d7afbf614403f5abbb18d46e2382e714f4307e9531c8871f5a4c3f8c9e05ad9379ed0f02908145a340673711ae018ad17f964ac88a5479309aa49c016545079bed78a6a73d86653c19e667d0e2602dfa22a6783080f1f6734"
+     "answerHash": "3809d85e1b1ff2970fbdf3fa",
+     "sealed": "e40499d4001ff259a9b67dda4a72f812c37b1df78cede614fb4157d2778433c12a256e931ed3393b355468d61db1e66317f64e25c9de8c460dc02508e206a04d7236ca5c28cb19d83c4e56c4efe4762f7a3742ce677419a832"
     },
     {
      "id": "l2-q5",
@@ -896,23 +896,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tap once, then leave if the colours on the page look wrong."
-      },
-      {
-       "id": "B",
-       "text": "Copy the link into a group chat and ask strangers to try it."
-      },
-      {
-       "id": "C",
        "text": "Download the file first so you can inspect it on your device before you decide."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Do not tap the link, and go to the official site yourself if you need to check."
+      },
+      {
+       "id": "C",
+       "text": "Tap once, then leave if the colours on the page look wrong."
+      },
+      {
+       "id": "D",
+       "text": "Copy the link into a group chat and ask strangers to try it."
       }
      ],
-     "answerHash": "069aab5369968c0af74ea81e",
-     "sealed": "f314746cc31fed1766324612b9c19b13ffe74db07e08dad9027743be3e54248124e69f24e374837a3e9ab2bb7727e0dc17ce2451f692866d0eaff6a8ffe0f4445c7d87cea601ecc6ed1c9877cc"
+     "answerHash": "40849ff6461da6c74b0e76f1",
+     "sealed": "765355794ab9d2daa3596f59818e73fd8ec44e9d6f5a022b37ddb2cf0854689865e85d63b6f339ef82126df00820888601a6477577f239db40b8bd68174d3b2c112f4d8a3585775d42ff441d47"
     },
     {
      "id": "l2-q6",
@@ -924,15 +924,15 @@
       },
       {
        "id": "B",
-       "text": "canada-desk.com or a close copy."
+       "text": "cra-refund-now.net or similar."
       },
       {
        "id": "C",
-       "text": "service-canada-help.example."
+       "text": "canada-desk.com or a close copy."
       },
       {
        "id": "D",
-       "text": "cra-refund-now.net or similar."
+       "text": "service-canada-help.example."
       }
      ],
      "answerHash": "67477fe80eab5adef6a53f45",
@@ -1242,7 +1242,7 @@
       },
       {
        "id": "B",
-       "text": "If the amount is large, the notice must be real."
+       "text": "A Deposit now button is the official way to receive money in your account."
       },
       {
        "id": "C",
@@ -1250,7 +1250,7 @@
       },
       {
        "id": "D",
-       "text": "A Deposit now button is the official way to receive money in your account."
+       "text": "If the amount is large, the notice must be real."
       }
      ],
      "answerHash": "fe5ff50b9d8eeac8b356f0ae",
@@ -1262,23 +1262,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Reply to the notice and ask the sender to prove who they are in writing."
-      },
-      {
-       "id": "B",
-       "text": "Forward it to phishing@interac.ca, and tell your bank if you are unsure."
-      },
-      {
-       "id": "C",
        "text": "Post the notice and your account number in a public forum."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Call the phone number that came with the deposit button."
+      },
+      {
+       "id": "C",
+       "text": "Forward it to phishing@interac.ca, and tell your bank if you are unsure."
+      },
+      {
+       "id": "D",
+       "text": "Reply to the notice and ask the sender to prove who they are in writing."
       }
      ],
-     "answerHash": "466356cad276290fe27139c0",
-     "sealed": "76517cc83132a5f3a7194ae2341c5719aea27ed021e934dd8ccd46e1f1d0f6112bf95118d4899d5548aff501254ad8fe329c8532d5d7c72b5336ad92b20dc5cad9876e9c0d03de0a5e6eb92b1b32c2abb0dae2df67729315d322dd1a2dd4b294a9b89b"
+     "answerHash": "8df89bee2a3658dc43064ee4",
+     "sealed": "4e360f34e992afca0e6a544eb5e29338c25dfe42babdb46b72d974086ae513313da80b67f0cec05ae4eb6abb6ef9a4f5af7ada1fbcbd1ad8f98e553abb915fb45508d8bd9ef0d1b8ef42d1269d5d488ee882cc2dec01c20481f77b8300dcc8102659d2"
     },
     {
      "id": "l3-q3",
@@ -1286,7 +1286,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A request to send money on means the first payment was real."
+       "text": "The first deposit may be fake or stolen, and sending money on can leave you with the loss."
       },
       {
        "id": "B",
@@ -1294,15 +1294,15 @@
       },
       {
        "id": "C",
-       "text": "The first deposit may be fake or stolen, and sending money on can leave you with the loss."
+       "text": "A request to send money on means the first payment was real."
       },
       {
        "id": "D",
        "text": "You should send gift cards instead, because a store can reverse those cards more easily later."
       }
      ],
-     "answerHash": "c0e8cfa24578eb7d10281980",
-     "sealed": "84dd1406a741c94d263209339e1b472525c4aac068207287345e51b61eb3f5fa964a637d262f5497ea4e57d641170356f4ed4c467d5b0ee4e895493af90b0bfbadfb69af6b8ff8050cdb06ab67c7480fdf32378b17a13dea36efc9284c1da634f1d93f1322617c97bc3a4e662f9d2084b1"
+     "answerHash": "7ff8cd0150b7c5009f44d7ff",
+     "sealed": "d6c9fd6e7927aadc4ad2d02fc95d5047fcbe4305afe0696365e2e9f90fe5555ceeeee6237aaac294bed63fabf5f22cf3f8e305c8256ff15893fe5b4fe2e02bd8a7a364891b7fe28b038539f6c1a20253552d2f8a044d6248e881486b9b085d32b4cce41bafc4faa5f7ff42d7ffc58a5da0"
     },
     {
      "id": "l3-q4",
@@ -1310,11 +1310,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "It lets Interac ask for your password in an email safely."
+       "text": "It proves payment notices in your inbox are official."
       },
       {
        "id": "B",
-       "text": "It proves payment notices in your inbox are official."
+       "text": "It can reduce the need to click a deposit link in a message."
       },
       {
        "id": "C",
@@ -1322,11 +1322,11 @@
       },
       {
        "id": "D",
-       "text": "It can reduce the need to click a deposit link in a message."
+       "text": "It lets Interac ask for your password in an email safely."
       }
      ],
-     "answerHash": "d4e23ddcd10625a836d7f4c7",
-     "sealed": "c463a09eee3dbc5d82379e6aff10204436fdde4f8dd085af79bc2e1ebd62bd6879329a3e47220e176a485a93521b628b764220fc5a0ea9abe29a985dbef95f0208ca148cf8deed35f70f5b1f0cd00257ce95d16a5390d5325472d2705fedc8d7511592bfd596c8fa6ae5f9937b8a"
+     "answerHash": "5d32380676a813a2e98d9389",
+     "sealed": "e25ef559143f7226a2176a4161846120b849b1d905eeaac90622f5d6552e74d0b3602219babe7a1652a13f150d1217d0e717116d1f9bd95ce15e72cb3b213ecdf6f19f923b14adb9d7ba4df08614f7f5e739547d55b2d0920c37f92b2947286752ec92a37e88fd464afacc9ef83c"
     },
     {
      "id": "l3-q5",
@@ -1334,23 +1334,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Through the payment system, not inside the email or text itself."
+       "text": "Through a short link that arrives in the same message."
       },
       {
        "id": "B",
-       "text": "Through gift-card codes that you must send back to Interac."
-      },
-      {
-       "id": "C",
        "text": "Inside the email file, which is why you must open the attachment."
       },
       {
+       "id": "C",
+       "text": "Through gift-card codes that you must send back to Interac."
+      },
+      {
        "id": "D",
-       "text": "Through a short link that arrives in the same message."
+       "text": "Through the payment system, not inside the email or text itself."
       }
      ],
-     "answerHash": "16299c8b27a5e76a3fd6e5b0",
-     "sealed": "314f7bca1eb78bef3d0094939b7e38b903075218b2be29a830c541229050d9a12769dc4383b5261e46800f4f07b97b63d2ffbce3640812b461aea8568df01b7883bfec3c610104410d"
+     "answerHash": "aa88b9accfd85a1c0a128cb6",
+     "sealed": "49fe4a45c848c7153ec77552f7c6602a0237a2e0b78bb94a647e3c1aff37e8a67c0c7f5c3b57e84420de43bb45cc710af0776768fb482d29dfc3da256721627453698118b62b9f7880"
     },
     {
      "id": "l3-q6",
@@ -1358,11 +1358,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Send a thank-you payment to the name in the notice."
+       "text": "Do not click the deposit button, and confirm another way."
       },
       {
        "id": "B",
-       "text": "Do not click the deposit button, and confirm another way."
+       "text": "Send a thank-you payment to the name in the notice."
       },
       {
        "id": "C",
@@ -1373,8 +1373,8 @@
        "text": "Click the button so you do not lose the funds at midnight."
       }
      ],
-     "answerHash": "013cec288fb5ecb8c4fcca4d",
-     "sealed": "a82902c006f484ffef0e2f913594a2d429ce82e9c7e0719a6fe5d5c4b69b62ae457e2391c3fcb1531febb40ececa8d71bc42d951aa3b1809cfcc9192d86805eef0d7b0dc37478996f76e8e6a323bb8ac43fcd66208f8074b"
+     "answerHash": "2c78e65e4cf748c8f9cf7c7a",
+     "sealed": "5eb3465abc7a7b85faeb5e342c81f6c2d2d1140ab4d0bb867a3bc1ca9f5fd3ddf219b4ef181b73b45efe3463d633bea695180c5cfab0919a4e1107635adf3e524a7271afa9bddf2ef5486dd7afda4f291375ec69ed87a6d2"
     }
    ],
    "files": [
@@ -1687,23 +1687,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "By asking you to sign in on canada.ca using a path you start yourself at home."
-      },
-      {
-       "id": "B",
-       "text": "By demanding gift cards, crypto or a rushed payment through a surprise text."
-      },
-      {
-       "id": "C",
        "text": "By sending mail that you can check through an official account."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "By providing information on canada.ca about amounts and filing."
+      },
+      {
+       "id": "C",
+       "text": "By demanding gift cards, crypto or a rushed payment through a surprise text."
+      },
+      {
+       "id": "D",
+       "text": "By asking you to sign in on canada.ca using a path you start yourself at home."
       }
      ],
-     "answerHash": "6810b8310a39f30c75f8557c",
-     "sealed": "51489a3f713ff887cdd3bc18f07d52fa4f105fb195ebccb246975143d72a2a4eb9ab17c4af86c7b1e82911652ee5822809656884ee298fc6e196313c1a29520c6324bf0eefd966fb4f66dc5a274641ee99cc3c9f8b26561e9d0c31cbcec288d3051b6a1dbb5ea74b8d"
+     "answerHash": "d1e77657091dc3199987863f",
+     "sealed": "cb6ce9396a2c83a36a7b5a742aabc40b264c07b08a35367bea9d47fcc1badeadceee0028fe3f567e84128331729f324a20538eb06b54d44e0bbc123e675242e691982ec331429e17629020951cbdb35fd2dcb6b4c1e69dd25e229cffa0a7306a3d79dffaa0f160f1ff"
     },
     {
      "id": "l4-q2",
@@ -1715,7 +1715,7 @@
       },
       {
        "id": "B",
-       "text": "Send a photo of the card codes to the number that was printed in the text."
+       "text": "Call the phone number that arrived in the same text."
       },
       {
        "id": "C",
@@ -1723,7 +1723,7 @@
       },
       {
        "id": "D",
-       "text": "Call the phone number that arrived in the same text."
+       "text": "Send a photo of the card codes to the number that was printed in the text."
       }
      ],
      "answerHash": "0f2125909464bea76b4faa7a",
@@ -1735,11 +1735,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Type the Social Insurance Number so your benefits are not stopped later tonight."
+       "text": "Forward the link to a friend and ask them to try it first."
       },
       {
        "id": "B",
-       "text": "Forward the link to a friend and ask them to try it first."
+       "text": "Type the Social Insurance Number so your benefits are not stopped later tonight."
       },
       {
        "id": "C",
@@ -1759,23 +1759,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Use 1-800-O-Canada (1-800-622-6232), not a number that arrived in a surprise text."
-      },
-      {
-       "id": "B",
-       "text": "Use a number that appears in a text that mentions Service Canada."
-      },
-      {
-       "id": "C",
        "text": "Use a number from a paid search result that shows a familiar government office logo."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Use 1-800-O-Canada (1-800-622-6232), not a number that arrived in a surprise text."
+      },
+      {
+       "id": "C",
        "text": "Use a callback number inside a voicemail that rushed you."
+      },
+      {
+       "id": "D",
+       "text": "Use a number that appears in a text that mentions Service Canada."
       }
      ],
-     "answerHash": "d47b505cc777a928d079eaa0",
-     "sealed": "cf7051669b94dec5eb37611cb0da4750bf289380a02fea82e53a4bb27793ce13b2363e18bb4b05d919bc18b4e6541d1809fc428baac8d0b7f6c716eee3f20cd9e4f197ddf6a8cbdf071efa76ebcdf3418d47db40dd5253e4b0b94784dda2ce4fa685c5b44482aa5fd9902159026cef4e4730b76959"
+     "answerHash": "cf7a50d284210303ddc917e1",
+     "sealed": "4604907d3621809770090de1049f81e8c581d24a39493a3a10b4f1c4a0420b37ebefbb130e9891d4daaefcd4b7935e52a5e4c32907e5fbf4bd8d84efc6acd04a08ef33508664f71e5eeb440d52d36599ae7901f918371e65d6834c4c568ffbf01d898b63a54b71d658a52e50cd4c8057d55f3eb7af"
     },
     {
      "id": "l4-q5",
@@ -1783,23 +1783,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Police require you to buy gift cards when a warrant is possible."
-      },
-      {
-       "id": "B",
        "text": "A real office does not collect tax or benefits this way, and the threat is meant to rush you."
       },
       {
+       "id": "B",
+       "text": "A real CRA letter starts with a warrant deadline of one hour."
+      },
+      {
        "id": "C",
-       "text": "A warrant threat means the sender has already opened a court file in your name earlier this week."
+       "text": "Police require you to buy gift cards when a warrant is possible."
       },
       {
        "id": "D",
-       "text": "A real CRA letter starts with a warrant deadline of one hour."
+       "text": "A warrant threat means the sender has already opened a court file in your name earlier this week."
       }
      ],
-     "answerHash": "cec56c3ddb9d80594c0ecf6f",
-     "sealed": "c9e0adf5fdc2a437913a9ee29f8b63f82833a5524fe7c522c3035bfdd4975a5fa90cd7ab59eb16c86889de83c8565d7dba6b2cf3cc6e40aded0472c0b66789e1128d999ae7154825bcf0b7bfea9b2ee2229f6da5f2163a47f2fa554efb228154edd0a6532d521c3d80c036"
+     "answerHash": "49ba0095078155378c2612fc",
+     "sealed": "88183aead40f3ba90028f7c382122624780ad196aa8a1ca1819738245e103c47d1354011de596c05f784197d9dd3b7c1d28496af7169dae399f1ca51cbd2c9a745928ab342a0b436511d061d895a206fdb3361f84ba32fbd513d3e94177a77c2c57807b38c9779f71c5d55"
     },
     {
      "id": "l4-q6",
@@ -1807,11 +1807,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Sign in through the button in the surprise email or text."
+       "text": "Buy a small gift card first, then check the site later."
       },
       {
        "id": "B",
-       "text": "Reply with a copy of your last tax return so they can verify the file."
+       "text": "Sign in through the button in the surprise email or text."
       },
       {
        "id": "C",
@@ -1819,7 +1819,7 @@
       },
       {
        "id": "D",
-       "text": "Buy a small gift card first, then check the site later."
+       "text": "Reply with a copy of your last tax return so they can verify the file."
       }
      ],
      "answerHash": "bb66a3edd0b08c3127ce3a6f",
@@ -2125,23 +2125,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Forward the link to a neighbour and ask them to pay it for you."
+       "text": "Send a photo of your card to the number so the held parcel can be released later today."
       },
       {
        "id": "B",
-       "text": "Pay the small fee, because a low amount means the text is safe."
-      },
-      {
-       "id": "C",
        "text": "Do not use the link. Track the item on the official site if you are expecting a parcel."
       },
       {
+       "id": "C",
+       "text": "Pay the small fee, because a low amount means the text is safe."
+      },
+      {
        "id": "D",
-       "text": "Send a photo of your card to the number so the held parcel can be released later today."
+       "text": "Forward the link to a neighbour and ask them to pay it for you."
       }
      ],
-     "answerHash": "c6d57a5977563cdee6e0a136",
-     "sealed": "e291ae8b9f3f9ae36f7d00632d171552f710d2e284e37aa8ff6563a2933ffd14ccb75abfba91e87080ac5633b527d65101b12605be1e09e03ba1a67ec480cc7f0243137747c0b4148f336459b7519f1c11f55bc5e1a06c43914603310affe7ba22c30bf7f754"
+     "answerHash": "b56a5771877b7691b069f6a8",
+     "sealed": "3aa7a5fcb5eecbc53fe94499e930205f16d46713ff30e98486503af3e2a7432492a758c795c3853052e73320e44809cbf3c12febf7113465249f26464d9e5aa89202631eeb02894b0cc06dbf39556eebdd5944dd8ccabcfd5c455051dc8b754a56c39a7ee98b"
     },
     {
      "id": "l5-q2",
@@ -2149,15 +2149,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "The first paid search result that shows a delivery van."
+       "text": "A page that opens after you tap a duty-fee button in a text."
       },
       {
        "id": "B",
-       "text": "Any short link that uses the words Canada Post in the text."
+       "text": "The first paid search result that shows a delivery van."
       },
       {
        "id": "C",
-       "text": "A page that opens after you tap a duty-fee button in a text."
+       "text": "Any short link that uses the words Canada Post in the text."
       },
       {
        "id": "D",
@@ -2173,23 +2173,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Track only on purolator.com, and ignore the short link in the text."
-      },
-      {
-       "id": "B",
-       "text": "Install an app from the text so you can see the customs form."
-      },
-      {
-       "id": "C",
        "text": "Pay the fee in the text so the customs hold is cleared later today."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Call the number in the text and read out a card number."
+      },
+      {
+       "id": "C",
+       "text": "Track only on purolator.com, and ignore the short link in the text."
+      },
+      {
+       "id": "D",
+       "text": "Install an app from the text so you can see the customs form."
       }
      ],
-     "answerHash": "2a47c3489e4f38ad770ec55b",
-     "sealed": "acbcbb19abafc59ce0353cb1d1156e26c44a8a37a8d6c755b62f2e29103b04b4d6f29661f1ed3e77e4f1c99eeb41d955c7a51816f4005a9e910ee46f7fc1f16ad2feb28cf4b43fc4ff32d45a143ad2768626df9dd855302e9456b809654fe9abf712974ce68f919026"
+     "answerHash": "d071de42c91834b62af64416",
+     "sealed": "31fa900290e16034d99b806b87869915c648b58eeedaac19941f6f0f0cb926584dfd3f096439df746d9adec98f4008c12cf555333a7bf69242373514196d2040046ed733ae1e125560560a2120b4c89cb4a6b8748ed71736dd4f49c3297faa84903f30ca96cdec8646"
     },
     {
      "id": "l5-q4",
@@ -2201,19 +2201,19 @@
       },
       {
        "id": "B",
-       "text": "A small fee can be a way to collect your card details."
-      },
-      {
-       "id": "C",
        "text": "Amounts under CA$5 are refunded, so the risk is zero."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A low amount proves the sender already has your official file."
+      },
+      {
+       "id": "D",
+       "text": "A small fee can be a way to collect your card details."
       }
      ],
-     "answerHash": "2865ac60742ab2d9927c5f25",
-     "sealed": "ad35fe97af2d63a64e352038d01c26ce4cc200dab6f06bad700a3b52f88fc0edb656a40b9569e3ca06a5860a50acf44c96f112f6221504a2a7cdab2a448ffe65eaca1ee50e2ee2ecea"
+     "answerHash": "ed78d8d5fb1dfaf969219a58",
+     "sealed": "9404ea1afb7b99e726b83e851302a052218b56a7a4fa0db5fb766919ae6c05bfa1039de7f4ad859e2b6923d86b9dba25da5677ef16dee278d348ad0bcd0b278481b060c4ceba506e61"
     },
     {
      "id": "l5-q5",
@@ -2221,7 +2221,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Pay at once, because unexpected parcels are common and usually real."
+       "text": "Treat it with care, and do not pay through the text."
       },
       {
        "id": "B",
@@ -2229,15 +2229,15 @@
       },
       {
        "id": "C",
-       "text": "Treat it with care, and do not pay through the text."
+       "text": "Give a card number now and dispute the charge if a box does not arrive."
       },
       {
        "id": "D",
-       "text": "Give a card number now and dispute the charge if a box does not arrive."
+       "text": "Pay at once, because unexpected parcels are common and usually real."
       }
      ],
-     "answerHash": "82eee24ef81ce88073e65922",
-     "sealed": "a3a7df34b47a72c92c00d9abd75c320a76ff8709b220075ed25197557bf2a349157090f75f826bdede8559bfec6521e9b21b7446b698663095a473d1f507e145f0695db2455d0e595a55c1823e812bb5e8106ad12685bfa4"
+     "answerHash": "99876ae3a0660b56a9f06237",
+     "sealed": "aad408cec5d86a3e72efe7c41d53385762b90087ac75bb22f82ea35562430dfe0bf5211946d88d34e2c42b9e4528f58d46614ab527fdeb86a03e55b40c3d7a028df8f9add5ad9f7ea5c42c85849b5144ca22cf42641bec27"
     },
     {
      "id": "l5-q6",
@@ -2249,7 +2249,7 @@
       },
       {
        "id": "B",
-       "text": "Type your shop password into the email page to confirm it is really you signing in."
+       "text": "Open the shop account you already use, rather than a new link in the email."
       },
       {
        "id": "C",
@@ -2257,11 +2257,11 @@
       },
       {
        "id": "D",
-       "text": "Open the shop account you already use, rather than a new link in the email."
+       "text": "Type your shop password into the email page to confirm it is really you signing in."
       }
      ],
-     "answerHash": "b23b8861e2db6cb49f8ede3a",
-     "sealed": "275d81c6d27fedcc969eda7376b40566d309a59f78d575a398234c9f407583a93e2310199eb4d616458827cb884df001130c825b7e804cf8a2b93ccb19cc6071a811e4caee23436acf801c8f25b983358245b288f12e727f47035071e2a79c0dcb77072c123c65cc3f8ecb6c61ebc6b294ee"
+     "answerHash": "a31813ec51b301c6b4642964",
+     "sealed": "d9cd089967127a4d9df98bf14c039e50ca0beab21db32f3337154011c454a812cd487e102f0a51d28e95bbd5f18f07d339ec98361a81dd78f46831fb1b621f6ac0b2408025b82e59abbcaa57e9d85cc82d9899a16cbb3f7fe1ce63dbcfe67c977667155d7fb1296b431edc0f0c373a0eeeb5"
     }
    ],
    "files": [
@@ -2571,15 +2571,15 @@
       },
       {
        "id": "C",
-       "text": "Buy gift cards while the caller stays on the phone with you."
+       "text": "Hang up, and call a number you already have for that family member or a local office."
       },
       {
        "id": "D",
-       "text": "Hang up, and call a number you already have for that family member or a local office."
+       "text": "Buy gift cards while the caller stays on the phone with you."
       }
      ],
-     "answerHash": "3f04c6e38c40a99e15a1431a",
-     "sealed": "4af63de812fddf36d9cd3f1d51467b9dbe0545ff1532c1dc04962cd9e9be2144cf36cd7d492b1d51bbaad6c5ab1eed0e1397023af6e7e6cdb7547abd1173927382a4904061c98c8d3111f0cb40d2763211e5ebb6395e7fd68c24b4f2063345264d333290a22475d446ca9206b2cce8452e90a3"
+     "answerHash": "db776942f4a4e9c00717eadb",
+     "sealed": "238fd0084ee4db1466a263643d58720b94a6e6fdc81bc19775072f52703db6c98ba0f2f86a970ad23b2d7584459553b4c3f536a65edecb3a0cbb6f9f354f7c1f61f334998dbc974ff3d2fc7c98410341cf6463b87fb00fa4cb226b6d814ceb106f533f098095ab03171d4c1c214ea0837b964b"
     },
     {
      "id": "l6-q2",
@@ -2587,23 +2587,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "They want to stop you from checking with someone who would know it is a trick."
-      },
-      {
-       "id": "B",
        "text": "A secrecy request means the case is already being handled by police."
       },
       {
+       "id": "B",
+       "text": "Banks will reverse a payment if the call was kept secret."
+      },
+      {
        "id": "C",
-       "text": "A real family emergency is not discussed with another relative."
+       "text": "They want to stop you from checking with someone who would know it is a trick."
       },
       {
        "id": "D",
-       "text": "Banks will reverse a payment if the call was kept secret."
+       "text": "A real family emergency is not discussed with another relative."
       }
      ],
-     "answerHash": "78390be21deb1846c6d629c9",
-     "sealed": "15c5383d91053d7f1d17891d7c065afb0caf4c0ddf352726a324ab3d8053dae65b37ea166df1a4e1a251dff89c88a5ab10dace7bec5cd0b683e8d209717104496395e64bcc6a43d85064250bdc"
+     "answerHash": "f45bcb2d7f1e6a671778fef1",
+     "sealed": "0d01e3c80d46821323f48813c166392bc53ecf47ec5527d751cd37cd040908f81e4699d107d62ea9e8385604d5d36482d6634a5e69b71ff9a1092401e5bfc4dde33347ee7d9361dd48c793c4af"
     },
     {
      "id": "l6-q3",
@@ -2611,23 +2611,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Send the gift cards, because a police-looking name means the call is real."
-      },
-      {
-       "id": "B",
-       "text": "Hang up, and look up the local office yourself if you need to check."
-      },
-      {
-       "id": "C",
        "text": "Stay on the line until they give you a file number you can write down."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Read a card number to the caller so the file can be opened faster."
+      },
+      {
+       "id": "C",
+       "text": "Send the gift cards, because a police-looking name means the call is real."
+      },
+      {
+       "id": "D",
+       "text": "Hang up, and look up the local office yourself if you need to check."
       }
      ],
-     "answerHash": "79396f5ab8bf42986143576d",
-     "sealed": "03f8210ec47f5497f1e29340c49a3e2293dedb2135efef8f04478b0aae13925b132f10bef7bac03d0de08b70803eb7f2b677c4d5bda80de1a8450aee765d5b94e144cf81f0da66a88cbf80087d79db425bb14b"
+     "answerHash": "ae15e3ce0cd468aa8aebb7dd",
+     "sealed": "12bfc577c0693b35b1c5dcd4bca1f9799f8789b44c1957af51c485db6c6d8ad2aa263f3ebe96e96b06182a59c3a94265287d5d802baa7edde316af38fc7e825e02a1e250f861243a31444736abcff18fb75e6b"
     },
     {
      "id": "l6-q4",
@@ -2635,23 +2635,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A request that you wait and talk after you have checked another way."
+       "text": "A reminder to look up the local office on its official page."
       },
       {
        "id": "B",
-       "text": "A suggestion that you call a relative back on a number already saved in your phone."
-      },
-      {
-       "id": "C",
        "text": "A demand for cash, gift cards or an immediate transfer while you stay on the line."
       },
       {
+       "id": "C",
+       "text": "A suggestion that you call a relative back on a number already saved in your phone."
+      },
+      {
        "id": "D",
-       "text": "A reminder to look up the local office on its official page."
+       "text": "A request that you wait and talk after you have checked another way."
       }
      ],
-     "answerHash": "c28b6570cc5013e7b6409960",
-     "sealed": "9fac7201e04ef38140121b9ca342aabebbc5dff94092071b6f413fb24ee521d01e3e40c50c611ae1facea78f73ebdbcd46c738c2eeae61b2883468f2c21d0daa20e58e862b62aa48"
+     "answerHash": "96272773a5da0d729466fe0b",
+     "sealed": "95a0469f730af1944f15b110ac8d7c08c70f91a670f1d155f8cadc1ac37ab7b315ee02986be53855a85ec0efa5c186dfc89f5e202ae2368a6571f484f91873f8da22b17d6c7c963b"
     },
     {
      "id": "l6-q5",
@@ -2659,23 +2659,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Call back the number that appeared on the caller display, and ask for more detail at once later today."
-      },
-      {
-       "id": "B",
-       "text": "Post the story in a public group and wait for strangers to advise you."
-      },
-      {
-       "id": "C",
        "text": "Send a small e-Transfer first, then call the family after it arrives."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Call the family member or a local office using a number already in your phone or a directory you trust."
+      },
+      {
+       "id": "C",
+       "text": "Post the story in a public group and wait for strangers to advise you."
+      },
+      {
+       "id": "D",
+       "text": "Call back the number that appeared on the caller display, and ask for more detail at once later today."
       }
      ],
-     "answerHash": "bb9acbc38cca86a8074fac5b",
-     "sealed": "28b62cc83f32acc916089eed1258d0ff89ad6bab0cec3750e4ee77eaaac5dd382582b9c454a96587d1b20ce69af71ecb4eab71b3b2af88d588c5d36c9a3d94930846eac07d4690cd12485fdd3e627d93db048640e4123c8136c218878a"
+     "answerHash": "7dae368f5c053b08429b2ebf",
+     "sealed": "8701ae40d9dc89dbd654e821e840c9ac29ad8c34ebafb21d3d5e7fe4e499c28e919dca21aa18218933a7fc9141e50adc8e67ae85634bd6bbad6c6eb7290014ad9c71ddd02f66488a90fe56fadb4ad330d7c090a9a6c7e65a737ad4b373"
     },
     {
      "id": "l6-q6",
@@ -3001,23 +3001,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Do not send money, and talk to a trusted person if you feel unsure."
+       "text": "Give them access to your banking app so they can finish the transfer."
       },
       {
        "id": "B",
-       "text": "Send a small test amount so you can see if they are sincere."
-      },
-      {
-       "id": "C",
        "text": "Send the full amount, because a long series of kind messages is proof."
       },
       {
+       "id": "C",
+       "text": "Do not send money, and talk to a trusted person if you feel unsure."
+      },
+      {
        "id": "D",
-       "text": "Give them access to your banking app so they can finish the transfer."
+       "text": "Send a small test amount so you can see if they are sincere."
       }
      ],
-     "answerHash": "693903f1cc39d00453f8a4b9",
-     "sealed": "723ea1ac75039132414abbac59fa6427732d9dcc6c22aac5f54a8d0f3307bb75700c592db0a3950343e3f4c9fbd3eb9ae5c820e89f7878341f620b435c416dece6299b04d8b65dd69caff9b6db79a0f28a3b3eddd190b5eaa6c473"
+     "answerHash": "15a9d1eef6e9dc36dc51ecf2",
+     "sealed": "6ed2d8e34c3a98d6d418c8c2ced47f4210ae7dfbbad4683fe762fe299f4e75e38807449fddf7e6b60238c31462d269b5eb9b271f698b1dc9364309a5f768b86737f8068edbaa83bd11c5f3e8350d5a8d8b372382e7bfe2d8098c26"
     },
     {
      "id": "l7-q2",
@@ -3029,19 +3029,19 @@
       },
       {
        "id": "B",
-       "text": "Daily praise, a move off the first site, then a request for money."
+       "text": "A short meeting in public, then a pause with no money asked."
       },
       {
        "id": "C",
-       "text": "A short meeting in public, then a pause with no money asked."
+       "text": "Daily praise, a move off the first site, then a request for money."
       },
       {
        "id": "D",
        "text": "A live video call with a known local person, then a shared bill split in person."
       }
      ],
-     "answerHash": "239a1de4d1c106d05a0dfa89",
-     "sealed": "5ed6e73d01f7fb4d2f4fce3e8a423653f911b613f024b04c232c07b869a38e28e2d408817ab717f28088590d38c36fb99bae5586ac514ce48f35da4e3dee1baa6c86275e8b59a566a47852978537c64b1676a3caaefbc9b89daef43a6b254508100ec8"
+     "answerHash": "5d074281ce7ef4fbe27333a9",
+     "sealed": "88785f53f2b24b05257a15a26e24a8c34dda1ed5c461b9b5e7414cc546173a787a905735afb18a30f31a8ec360013ee640c43defc877e3316410f79a1de101585eb07b40778a66022f2000e3170cd042ad47d9591582a376b8bb0f3659857798dcbdb1"
     },
     {
      "id": "l7-q3",
@@ -3049,23 +3049,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Borrow extra funds so you can take the full advertised return."
-      },
-      {
-       "id": "B",
        "text": "Share your wallet password so they can invest more quickly for you."
       },
       {
+       "id": "B",
+       "text": "Borrow extra funds so you can take the full advertised return."
+      },
+      {
        "id": "C",
-       "text": "Do not send the crypto, and talk to a trusted person before you act."
+       "text": "Send a small amount of crypto, because a guarantee removes the risk."
       },
       {
        "id": "D",
-       "text": "Send a small amount of crypto, because a guarantee removes the risk."
+       "text": "Do not send the crypto, and talk to a trusted person before you act."
       }
      ],
-     "answerHash": "8c15a2afcd23a13adc522438",
-     "sealed": "79fdb73132c125353537eb4cf7bf477e9bdc738c30030bffc7a3bef41025cc36082cbdf226ed64224e883028f27dcb266df5b7ac1ee65e617e1a6c7f17c5bfc22cfc75a85e835b7acd38926c7ea6dd7e91ec27"
+     "answerHash": "eededcc76bd7a9c35e9ac91a",
+     "sealed": "2feef963dc41104e6d1600cf59426047aef148f38d7cec5548b0bf4cbaec85b194fcbcea5506532db6043ec1fe7e146bf32034ed2b612c5531b7414fd30c6eb76dc4aba05ec2bd34a6733eb23101523fc8eef7"
     },
     {
      "id": "l7-q4",
@@ -3073,11 +3073,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Video calls prove a payment must be sent the same day."
+       "text": "Live video is not used by people who live in another province."
       },
       {
        "id": "B",
-       "text": "Live video is not used by people who live in another province."
+       "text": "It can hide that the person is not who the profile claims to be."
       },
       {
        "id": "C",
@@ -3085,11 +3085,11 @@
       },
       {
        "id": "D",
-       "text": "It can hide that the person is not who the profile claims to be."
+       "text": "Video calls prove a payment must be sent the same day."
       }
      ],
-     "answerHash": "32f6bb80cefc0f508b11450a",
-     "sealed": "5db02b9cacec835f7964426b81f4ee7a2c1e7f3259865c6c4e79bbd1498359047847b23dedf041fd506bd47300396980c9fa5764153e57b72abd7c2dce7966bc9b562e06d2a62f47caa85f85cea0a512"
+     "answerHash": "ca9cc4f1404fed3c67cf87d5",
+     "sealed": "a6f4e83c0fbe46e7c0f9cbc4f97f5b54a493bbf5f51e52e59031da97866eae2d956e08d54cdd8a4401ba0bb5da0cce1dd5dad334673a0da02ee885555ad0e79f7fc9d0a88e952c8fefd797fad7914ae5"
     },
     {
      "id": "l7-q5",
@@ -3105,11 +3105,11 @@
       },
       {
        "id": "C",
-       "text": "You should sign a silence agreement before you ask a family member."
+       "text": "Private offers are safer than public ones, so you should send funds today."
       },
       {
        "id": "D",
-       "text": "Private offers are safer than public ones, so you should send funds today."
+       "text": "You should sign a silence agreement before you ask a family member."
       }
      ],
      "answerHash": "f2dd9f48ad8ff0d7755d8cda",
@@ -3121,7 +3121,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Let them use your account so the transfer looks local."
+       "text": "Send half now and the rest after a second week of messages."
       },
       {
        "id": "B",
@@ -3133,7 +3133,7 @@
       },
       {
        "id": "D",
-       "text": "Send half now and the rest after a second week of messages."
+       "text": "Let them use your account so the transfer looks local."
       }
      ],
      "answerHash": "9160bbf48ce5918dc4820f07",
@@ -3439,7 +3439,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Forward the code to the email address in the same text."
+       "text": "Read the code so the bank can freeze the charge in time."
       },
       {
        "id": "B",
@@ -3447,11 +3447,11 @@
       },
       {
        "id": "C",
-       "text": "Call the number in the text and follow the script you hear on the line."
+       "text": "Forward the code to the email address in the same text."
       },
       {
        "id": "D",
-       "text": "Read the code so the bank can freeze the charge in time."
+       "text": "Call the number in the text and follow the script you hear on the line."
       }
      ],
      "answerHash": "9861d7a5662601f9cf30ea3a",
@@ -3467,7 +3467,7 @@
       },
       {
        "id": "B",
-       "text": "Banks do not use codes, so a code you see is already expired."
+       "text": "Codes work if you also mail a copy of your card to the sender."
       },
       {
        "id": "C",
@@ -3475,7 +3475,7 @@
       },
       {
        "id": "D",
-       "text": "Codes work if you also mail a copy of your card to the sender."
+       "text": "Banks do not use codes, so a code you see is already expired."
       }
      ],
      "answerHash": "8de7fdd58a0ac6665c92dbe2",
@@ -3487,23 +3487,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the text, because a fraud desk includes its direct line."
-      },
-      {
-       "id": "B",
        "text": "In a search ad that uses the credit union logo at the top."
       },
       {
+       "id": "B",
+       "text": "On the card, a statement or the official app you open yourself."
+      },
+      {
        "id": "C",
-       "text": "On a sticker a stranger placed on a bank machine earlier in the day."
+       "text": "In the text, because a fraud desk includes its direct line."
       },
       {
        "id": "D",
-       "text": "On the card, a statement or the official app you open yourself."
+       "text": "On a sticker a stranger placed on a bank machine earlier in the day."
       }
      ],
-     "answerHash": "84249b9a60f9ff44cc0f569c",
-     "sealed": "0f80650bf07f9fafe71457f3dba10fdc337c8e2c2fdeac9a3fe847555ac3eca7d634a0bb9337c858e7245d01ddca3fbadbcf124a80c0aab1dd051d3cefa84f2faf2d418db22a2c49a1659e73d8620d693ff0242f48b7"
+     "answerHash": "503bd0022aed9a7a0d8df257",
+     "sealed": "0cb7467a1aa5a390e2ff89b63a015fe444684c3ea12e4e2ccf6a2d73d1111759d4ef183ab63eaa6cb0eee338690ff412e9560677d2ca674db3546b1cf1f7fbfef3f61ab3e64bc9f083538910e4e7def97f9b053ca079"
     },
     {
      "id": "l8-q4",
@@ -3511,23 +3511,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It can be a real notice, but you still stay inside the official app."
+       "text": "You should leave the app and call the number in a text that arrived at the same time."
       },
       {
        "id": "B",
-       "text": "You should ignore official apps, because email is the path that can be trusted."
+       "text": "It can be a real notice, but you still stay inside the official app."
       },
       {
        "id": "C",
-       "text": "You should type a password into the text so the app notice can close."
+       "text": "You should ignore official apps, because email is the path that can be trusted."
       },
       {
        "id": "D",
-       "text": "You should leave the app and call the number in a text that arrived at the same time."
+       "text": "You should type a password into the text so the app notice can close."
       }
      ],
-     "answerHash": "1ab66ad2cb48242e7b7f9c7a",
-     "sealed": "6e48d229c2a638be3568ee873e2f237db5a5e5cb9279ae8251386f13ff207a2f0a006a4624f093209949f1f0b476c421f8745d066009fc02db00efafa6226d87ed311d86177559997d7eeca1fbf453ede0fbb8db7a879c20708f675d4809cc43defe2cabebdfbc4ae950f7c9559f8a84949d5046969b461341aef53599314fffad5f55eed45471392a"
+     "answerHash": "60adbfd6fb8167b5a5208158",
+     "sealed": "7b1a789a54f7704399096fb7888fe4d5a4cbb35fae7dd7c0bc42afe8f92ef2bba4620fce0d92c57616a51ad2642651570874ec9fa2a554ba48ca987852b44cce1cfa1ecf60bf1f596d9c5b49b8363ea6b1cfcd96d21ca3928bfb6cf6e0632d857d732f8e01dafa93eb6d1c06f11fd150d746de5f5b2b0ca4b0d65b2879974bc941735926dbcb9cdf44"
     },
     {
      "id": "l8-q5",
@@ -3539,19 +3539,19 @@
       },
       {
        "id": "B",
-       "text": "Do not use the link, and call the number on the card instead."
-      },
-      {
-       "id": "C",
        "text": "Type a slightly changed password to test whether the page is real."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Send a photo of the card front and back to speed up the freeze."
+      },
+      {
+       "id": "D",
+       "text": "Do not use the link, and call the number on the card instead."
       }
      ],
-     "answerHash": "abc0928c803d77725fd15b30",
-     "sealed": "129bf9261fb6d93060d22ef93163ec8395e1f50244cb0b78e8a7112b90cd237a13204b579c0a41959d35f83e1f16f10c92865291ec30a335b30748ebbfbc7404bff1d15430ae2b947c0ff09205c7134d6b5577b37fc0f42eeb11"
+     "answerHash": "b3bc8f640ca28f6ad5fac3be",
+     "sealed": "149aacfd9a37ba83e2d8bcfcdc7b1e3bbd0311c2ffa75a1505d5c77f636a19afd4aeb28ebc8fdd2b5f1e3fcb48a74ca18f819badfaf8e92be44b239389b63a0c6d2efd2b7431d0fd6ddf244fc7356f3fb475a08316b8400ee002"
     },
     {
      "id": "l8-q6",
@@ -3559,7 +3559,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Reply STOP and then enter your card number so alerts can be confirmed."
+       "text": "Do not call the number in the text; use a number or app you already have."
       },
       {
        "id": "B",
@@ -3567,15 +3567,15 @@
       },
       {
        "id": "C",
-       "text": "Do not call the number in the text; use a number or app you already have."
+       "text": "Call the number in the text first, then the number on the card if no one answers."
       },
       {
        "id": "D",
-       "text": "Call the number in the text first, then the number on the card if no one answers."
+       "text": "Reply STOP and then enter your card number so alerts can be confirmed."
       }
      ],
-     "answerHash": "a3037111d4918b72f7f970ca",
-     "sealed": "ba6c601f4472d9defcdc8cddc34fac207452d0dbec169eba67828a8bfde578f94c5c656660f1370a9b62653e7129b2f513aec98e0637759cd65c679f205d239443a903dc1bcb241f216054dfe94d8fedd2903a47b5fceced313b35eef8"
+     "answerHash": "263f9aee859f185f55e0d28a",
+     "sealed": "aa9e5c29b5a80a0470fd273ca908e49c57112926617b04503fe5986eea675746b77da8015917126aa8da5caece1dfcde08d9e03015c19a81f51b7b94624f1fce3dcbf7affa4914b116e57836d6d14a26756b3f5de776cf1bbe89ac8e6c"
     }
    ],
    "files": [
@@ -3881,7 +3881,7 @@
       },
       {
        "id": "B",
-       "text": "The same four-digit PIN used for a bank card and for email."
+       "text": "A short word you reuse on several sites so you will not forget it."
       },
       {
        "id": "C",
@@ -3889,7 +3889,7 @@
       },
       {
        "id": "D",
-       "text": "A short word you reuse on several sites so you will not forget it."
+       "text": "The same four-digit PIN used for a bank card and for email."
       }
      ],
      "answerHash": "fff69e3d5e144207683bf9dc",
@@ -3901,23 +3901,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Canadian sites require people to use the same short password."
-      },
-      {
-       "id": "B",
        "text": "Reusing a password automatically turns on a second sign-in step for you."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A short reused password is stronger than a long unique phrase."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "If one site is breached, the same password can be tried on the others."
+      },
+      {
+       "id": "D",
+       "text": "Canadian sites require people to use the same short password."
       }
      ],
-     "answerHash": "bb3678b3091c6298cb3cd7e8",
-     "sealed": "4c0ecdf269e04c115d2f523fd5979cbea3f569f1e94066efee62ce4c830e1b75c1e4c6907e44a7f47f3e8c18f43fc2f93c1e8ba5d73b9208402d2b08e4c981b2851873b192"
+     "answerHash": "1a9c45b0bac98d4ed08e4133",
+     "sealed": "daa7bd4cd697e42e734f38fd778ad14b85fd3ad2801724272a82a70cd8b900670cd45ece7815625ea5b435dd3b6d71d0da9fb2926fba15cab6848ca882a40e8e447cdd602f"
     },
     {
      "id": "l9-q3",
@@ -3925,7 +3925,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The email account, because it can be used to reset other sign-ins."
+       "text": "The streaming account first, because it is the most public."
       },
       {
        "id": "B",
@@ -3933,15 +3933,15 @@
       },
       {
        "id": "C",
-       "text": "The club portal first, leaving email on the old short password."
+       "text": "The email account, because it can be used to reset other sign-ins."
       },
       {
        "id": "D",
-       "text": "The streaming account first, because it is the most public."
+       "text": "The club portal first, leaving email on the old short password."
       }
      ],
-     "answerHash": "a0bda3250fd3da2c8d66610c",
-     "sealed": "db23614dfa461db3faa889f8fd5aadc5cbe2e96d21f4d848345243b58db5daed68201f7a9dd61e9b3811a53f72bb5e13793bf4d17acd4ad2deb23c37a8c4bbe775cfc1964fccc2a7c2d1cafd"
+     "answerHash": "dd3bd8c393933b1e627bb1e9",
+     "sealed": "893c01817bf9ff43c276c5699fec06274510a6ad3328134c4e5c2c93b98ec2adc2af483f6901bcbbe390fe72b25c69fb32526e58d3ca9afdb5421ad2418729a110c5fdc3a12b8c414a4083ce"
     },
     {
      "id": "l9-q4",
@@ -3949,7 +3949,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Turn off a second sign-in step on important accounts."
+       "text": "Publish your phrases on a public page as a backup copy."
       },
       {
        "id": "B",
@@ -3957,11 +3957,11 @@
       },
       {
        "id": "C",
-       "text": "Share one household password with anyone who asks for it by email this week."
+       "text": "Turn off a second sign-in step on important accounts."
       },
       {
        "id": "D",
-       "text": "Publish your phrases on a public page as a backup copy."
+       "text": "Share one household password with anyone who asks for it by email this week."
       }
      ],
      "answerHash": "183c100dbfaa4d966bdbccd1",
@@ -3973,23 +3973,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Use one short password everywhere so it is easy to type on a phone."
+       "text": "Write the same phrase on a sticker that stays on a shared screen."
       },
       {
        "id": "B",
-       "text": "Change a phrase each hour, even when that leads you to reuse a simple short word again."
+       "text": "Use one short password everywhere so it is easy to type on a phone."
       },
       {
        "id": "C",
-       "text": "Use a unique, hard-to-guess phrase, and do not reuse it across important accounts."
+       "text": "Change a phrase each hour, even when that leads you to reuse a simple short word again."
       },
       {
        "id": "D",
-       "text": "Write the same phrase on a sticker that stays on a shared screen."
+       "text": "Use a unique, hard-to-guess phrase, and do not reuse it across important accounts."
       }
      ],
-     "answerHash": "35cdc893375d45f9dc91b98b",
-     "sealed": "2254fd6745d07372e5b42e954e789d49276930e999217712c01ec647e6485595830051855b99f8699d7fd3b3436b1a1013debc4c9495fa31fa81cc43a75f636ea856c3c68f1ba237d0a5009c47aabee177684f6f3df9225cfaa54b36e8929575b901d0739c6f277b"
+     "answerHash": "101cbeefbbe5f9d3491d1ea2",
+     "sealed": "d12abc98ee7208b7756921463e89cb1b0d53a631571b808884e31a2b8400a504915faef172fd73545aa24e47cab1a4d013b2125037ee1c59e4a63cdd7a8de10a20c299373a29f6ef21b4f588cfb3fc27c2862d219519a86a751ad01e73e67c155e0a670e2a5ce81e"
     },
     {
      "id": "l9-q6",
@@ -3997,7 +3997,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A count of accounts that still share a short password."
+       "text": "A live password or passphrase that you actually use."
       },
       {
        "id": "B",
@@ -4005,15 +4005,15 @@
       },
       {
        "id": "C",
-       "text": "A sample heading that describes a sign-in plan."
+       "text": "A count of accounts that still share a short password."
       },
       {
        "id": "D",
-       "text": "A live password or passphrase that you actually use."
+       "text": "A sample heading that describes a sign-in plan."
       }
      ],
-     "answerHash": "14e48be9f81f92ebaf213d33",
-     "sealed": "cb01080df18348d996f6e2dd74baaccf7a6109fa026449634bd1e3a1b7da288856d250233817f8b5e928c9cb15e23fa4bdde8c34608e453fbe2eb50240dcbfb9bcc0a7e7f6b19e194f070a571bf439ab4a66b511f80cf3937c70c60ae5b2c70b9c2382893242aab1ca"
+     "answerHash": "8393efde4777bfb2e2925d2b",
+     "sealed": "fa05f716ed495bfaf97687f5030893e3fab8436e5ef3f60733822c8dc1a042056697d30ad233617b993751fa77887caa2470b006bc724aa589847fad808005898209288170b6f6a317303b71a31967c65de95e7f5b6218e9180747cc63ee20b9d09fd64a2557b37395"
     }
    ],
    "files": [
@@ -4319,7 +4319,7 @@
       },
       {
        "id": "B",
-       "text": "A second password that you reuse on the websites you visit this year."
+       "text": "An extra check after your password, such as a sign-in app or a code."
       },
       {
        "id": "C",
@@ -4327,11 +4327,11 @@
       },
       {
        "id": "D",
-       "text": "An extra check after your password, such as a sign-in app or a code."
+       "text": "A second password that you reuse on the websites you visit this year."
       }
      ],
-     "answerHash": "6d6500b738daaf89a2ba9ad6",
-     "sealed": "df9604149f2d3d2bea8bb15239bae12f9fd04bec4a0347c9b76e5ba1f9c0788ab2a6e11d67f1631eaaf672782091154a9f62149906b81aac53110b2cbd9d986c71fa29aef392c9f1831e429fbea99dfde8"
+     "answerHash": "b72ee30685498c3f104b097c",
+     "sealed": "c9a33491b5c519033fd123aadd9181542fbba9c780b046bc11db46f79f096f443f96e86f9ce6c465ebed94e855ab0f6053ac6306b6313946a6638eea100dbfbbfbbfa42cd1cc39ad04d7aed15eb29dc5a5"
     },
     {
      "id": "l10-q2",
@@ -4343,15 +4343,15 @@
       },
       {
        "id": "B",
-       "text": "A text-message code, rather than a sign-in app on the phone."
+       "text": "No second step, because a long passphrase is already enough."
       },
       {
        "id": "C",
-       "text": "A voice call to a number that arrived in a surprise email."
+       "text": "A text-message code, rather than a sign-in app on the phone."
       },
       {
        "id": "D",
-       "text": "No second step, because a long passphrase is already enough."
+       "text": "A voice call to a number that arrived in a surprise email."
       }
      ],
      "answerHash": "cde5813e81438ab58b9c9164",
@@ -4363,23 +4363,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Text codes do not arrive in Canada, so they cannot be used."
-      },
-      {
-       "id": "B",
-       "text": "A text code can be redirected if a phone account is taken over."
-      },
-      {
-       "id": "C",
        "text": "A sign-in app is meant for workplace accounts, not for a personal email login."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Text codes do not arrive in Canada, so they cannot be used."
+      },
+      {
+       "id": "C",
        "text": "A sign-in app works on public computers at a library, not at home."
+      },
+      {
+       "id": "D",
+       "text": "A text code can be redirected if a phone account is taken over."
       }
      ],
-     "answerHash": "5190c873c60278be05e2322a",
-     "sealed": "bd2f5dfe1bc62b9eed9e0b99491d6711303d441bc8e7e87809fd2fdf803a20c3c340199a8bb93fe8a0adfbf14e35f253bea226b70b03e28f22c403aa45ae63308008f55ec989fe1715b4de6b2c46697053c535f0f998180d4da17faadacb6b29bd45f0665f868ed49bb5c7c565cfb9c31f09d3"
+     "answerHash": "6d0ffe6d756c45f90abfa769",
+     "sealed": "f108268535f9b5276aaf1a59cf7ce8d1db0cedd28b02f575e4e00c2609a21334c91c7ac0faa8d03e0f6160e360e2913e756041ec8c079d01b65204e2b49cd5cfa99229e2e0d664d2e00cc9c34cfbd66f550cb763638b437ad8e0218ff760b4040670b77b8404b013ad9c2f4134c8dffbd2cb93"
     },
     {
      "id": "l10-q4",
@@ -4387,23 +4387,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Choose yes, then email the password to yourself as a record."
+       "text": "Choose yes, in case a delayed sign-in from last week is finishing."
       },
       {
        "id": "B",
-       "text": "Ignore the prompt and type the password into a link you received in the same hour."
-      },
-      {
-       "id": "C",
        "text": "Choose no, then change the password on a trusted device."
       },
       {
+       "id": "C",
+       "text": "Ignore the prompt and type the password into a link you received in the same hour."
+      },
+      {
        "id": "D",
-       "text": "Choose yes, in case a delayed sign-in from last week is finishing."
+       "text": "Choose yes, then email the password to yourself as a record."
       }
      ],
-     "answerHash": "27a586ee16ae3ee431586ab6",
-     "sealed": "b909885342aaeb0c68780303d47cc6d9bc46aa10782da732c0ca7b74596bb405ff94eef72e43037fd81ec29625a349808a52d6ce3ad4085376a3ce7175ce81416a010428c6bbd5587d8220774b5cf75617b6a76e50302165004d44e04ce9d9d739035e0dba6e00bc72e908"
+     "answerHash": "4e8f476c0a5605acaf7a5381",
+     "sealed": "3174db2ef2d76cf4a9038859871cc2a999845298a44bced43885ebed64af1c4c880c8bf07ad6a9b2323636467db4e129555fff0590189c87f3b2a2d1f9ba23015efdead01440a62d11125e36ca5c6316510b0f41a532da4e5fea5cb33fb18d8a205be339a33cca657016ee"
     },
     {
      "id": "l10-q5",
@@ -4411,23 +4411,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A rarely used hobby forum, leaving email without a second step."
-      },
-      {
-       "id": "B",
        "text": "A temporary throwaway page that you do not plan to use again."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A public display account that you share with a whole club."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Email, because it is often used to reset other sign-ins."
+      },
+      {
+       "id": "D",
+       "text": "A rarely used hobby forum, leaving email without a second step."
       }
      ],
-     "answerHash": "90af14a124a1e584c40ff126",
-     "sealed": "ffde00104fbd47ad6e0957f2be0e8606d69b2a1427377ae98860d8c795046ca2557c0e18f38d65b04190b8ccb83561c9c28a62e7f6fecf801807b6a7d202485c4975b8c9e52169f551ad58c8643676cc78b4a50b5535918fd1"
+     "answerHash": "d0e7d692c7914ca3361ed202",
+     "sealed": "feb5edc1f71e807e0416a6c1be17bb60e7edb1ed2f7a742ee3f724970f682efb0a1c109ab13aaf372f5c1144a92c684d6607adb155136cdf2773b71b640efc8a45f46d70e7d3da13daa6130c9e4c0526dd5de6f68de9d1166a"
     },
     {
      "id": "l10-q6",
@@ -4435,23 +4435,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Use more than the password alone on important accounts when you can."
-      },
-      {
-       "id": "B",
-       "text": "Share a second-step device with anyone who helps at a front desk."
-      },
-      {
-       "id": "C",
        "text": "Replace your password with a text code and reuse that code everywhere."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Turn off extra checks so sign-in takes less time on public Wi-Fi."
+      },
+      {
+       "id": "C",
+       "text": "Use more than the password alone on important accounts when you can."
+      },
+      {
+       "id": "D",
+       "text": "Share a second-step device with anyone who helps at a front desk."
       }
      ],
-     "answerHash": "05362c53c63d6a49c204f972",
-     "sealed": "9664d67c517d819bea0c0d17565a630eadf7540ee983481ce011af5be7b42a7cb0782d575f8c05024fbcafe857bf01b0fac29f5ce80871dfe267bf77872ff334a473a7dca097a2c5c50519cd34021e37d71ebd55a6248a44f109644cda1aba18f558f0bca24c61cf0aeb2f422d86"
+     "answerHash": "aedf8a8967ab122eb0fb6e4f",
+     "sealed": "72047a3441d57b4d933fe464fef31be63d15e127244576ad86f0c70561f4e2c3be98aa752b2739f002db070f129b9cd5aea5491900930210157509430c4d978e4c2d84d6ebb8d9b6f3b56a63874d68b99aa85b241f8237ed3e246b69310e0f382c986a13d80efbecdd608561cb77"
     }
    ],
    "files": [
@@ -4753,23 +4753,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Do not open the file. Call a number from a past bill if you need to check."
-      },
-      {
-       "id": "B",
-       "text": "Call the new number in the email and pay over the phone later the same day."
-      },
-      {
-       "id": "C",
        "text": "Open the PDF at once so you can see whether the late fee is real."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Do not open the file. Call a number from a past bill if you need to check."
+      },
+      {
+       "id": "C",
        "text": "Enable the macros in the file so the invoice will display correctly."
+      },
+      {
+       "id": "D",
+       "text": "Call the new number in the email and pay over the phone later the same day."
       }
      ],
-     "answerHash": "74171e94f05a307ea0b920a2",
-     "sealed": "ab0ef8ba54d0ea6617d97adc775fc8fd487ce85ff5c3e4967d1cf0d42aae4b5e01037d3a5bfd2b614a8ff8d7735201029e5c18561a25c0e389c8159a9a802df9cdc07cb1b29d59cc616ed6d355bbf627d3432ff25228e5"
+     "answerHash": "d8dd1a3df0639ccda831cd40",
+     "sealed": "ef7a9ad57c69cbc19ccd563d31dfedbd04860016a99721a5d19b169c969192b48f80aad97449b49b5e4660aec5a05b8b2bcf2959afe51199def3331f76420c97f94a0d4fe5da262e785025417a71149d486c2069ec3e24"
     },
     {
      "id": "l11-q2",
@@ -4777,23 +4777,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A form you asked an accountant to send, on the thread you started."
+       "text": "A monthly statement you requested, sent on a known email thread."
       },
       {
        "id": "B",
-       "text": "A name that hides a second extension, such as a file ending in .html.exe or .scr."
+       "text": "A form you asked an accountant to send, on the thread you started."
       },
       {
        "id": "C",
-       "text": "A photo a coworker promised, arriving from the address you already use at work today."
+       "text": "A name that hides a second extension, such as a file ending in .html.exe or .scr."
       },
       {
        "id": "D",
-       "text": "A monthly statement you requested, sent on a known email thread."
+       "text": "A photo a coworker promised, arriving from the address you already use at work today."
       }
      ],
-     "answerHash": "135c723a2d9f504421c46bba",
-     "sealed": "873c124a4e5a3e997ddcbd5885fbdae97d44efc53f2c713d51e1df963d5d12b098302db0b9193b3e4967d88dad41fb4db10edcfde6da4e724f1365d6b9897fc19d84e1913e062a01f60d1fdc5bfc22c2d152ec9c15fd84d6"
+     "answerHash": "40fec3a09ea29adca9398dad",
+     "sealed": "d7b11149696679498e2445cf2d2e25619cbc718a934560fbc4b5a6639a2eec9364ca9b30cbad2be86d65d86e073c63914cfdefeb2bb680d693b3efd4df0c956d7ae3c1b9916f302f550caf4ace871c050fa5346bfaa05b45"
     },
     {
      "id": "l11-q3",
@@ -4801,23 +4801,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "You should open any file that uses the word invoice, even from a brand-new address."
-      },
-      {
-       "id": "B",
        "text": "You should disable security warnings so the form will load faster."
       },
       {
+       "id": "B",
+       "text": "You should forward the file to a public group before you open it."
+      },
+      {
        "id": "C",
-       "text": "You can treat it as a check, and still confirm another way if anything looks new."
+       "text": "You should open any file that uses the word invoice, even from a brand-new address."
       },
       {
        "id": "D",
-       "text": "You should forward the file to a public group before you open it."
+       "text": "You can treat it as a check, and still confirm another way if anything looks new."
       }
      ],
-     "answerHash": "1e3633620fcae75abf1d4189",
-     "sealed": "d340747fd5c689a5d6eb1e01eaf3ab835a7f2b0d2fc90e68f8e3498a881d12e0d8aed3a5ec2fca14f1a870cc62379b4537af381cd694f51dbfed7697820b83addb6e49bd3ed968c2e64b06de5e7d7a2cc96f340c832d877e42dd39a2d7559decf00f8234c35e10e6dc455cb33c"
+     "answerHash": "393db59d9bcfebd8a79cff8b",
+     "sealed": "7b4430154e7362dec9d1ec5ae6fb4fa64951e2411ac1d2d8a51dad463606cff09a1713b78f47da520e5a48dc9f7aa1a5cb37a3f2f3d87a8a0c36ae91ce3ca58597775e212c91baa2e9b84497daab0a89eebeb54454e0ccac8d867bd757bc422dbd96d4fa1607593adefde3d375"
     },
     {
      "id": "l11-q4",
@@ -4825,23 +4825,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Official firms in Canada do not send PDFs, so a PDF should be treated as a fake file today."
+       "text": "A file can still carry a harmful link or a trick, and a surprise invoice is a common lure."
       },
       {
        "id": "B",
-       "text": "A PDF is safe whenever the file size is under one megabyte."
+       "text": "Official firms in Canada do not send PDFs, so a PDF should be treated as a fake file today."
       },
       {
        "id": "C",
-       "text": "A PDF is safe if the icon looks like a document page."
+       "text": "A PDF is safe whenever the file size is under one megabyte."
       },
       {
        "id": "D",
-       "text": "A file can still carry a harmful link or a trick, and a surprise invoice is a common lure."
+       "text": "A PDF is safe if the icon looks like a document page."
       }
      ],
-     "answerHash": "d4fa2f77deb541cc94405e69",
-     "sealed": "87f7c34bcb5674d02dace7b70b3938063779b7c215d5afdb556b1912965343c7626abe3370186d63363787d45fb97ff411da466207d1859363297003e482acb6691999c6a36a2e28ddafd9e8f98cad736933174b85cc27"
+     "answerHash": "464cb502319a54d1e08eccc8",
+     "sealed": "a24f636348a8ecaf1a29117f826381a3e92199b43e40d3731f93d93a45acdb856a4ad4bd701a6888c3aee7d6a31617b85cc8111b32269ca75c734e57c9a73693138315365e4382fc903d46e3e24425a3e511b8a614e6df"
     },
     {
      "id": "l11-q5",
@@ -4849,23 +4849,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Call a number from a past bill or open the account you already use."
-      },
-      {
-       "id": "B",
-       "text": "Open the attached file and pay inside the PDF form."
-      },
-      {
-       "id": "C",
        "text": "Search for the invoice number in a paid advertisement."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Call the new number in the surprise email and follow the script they read."
+      },
+      {
+       "id": "C",
+       "text": "Open the attached file and pay inside the PDF form."
+      },
+      {
+       "id": "D",
+       "text": "Call a number from a past bill or open the account you already use."
       }
      ],
-     "answerHash": "b8ed17665bc00d78cb14f4ec",
-     "sealed": "8e9cec5f3022d2683cbc998a0acf8a65d60be5bb9cde6dffecbc7b2c831e4607ef5a483451728ef7cfa6988206b601d6e2baa92ad73ecb738804610cdd11ff7a353c384c9005ec281aebc09c6eee2a47e776eac0651465342a5b152a0e378a"
+     "answerHash": "b174f98315ee78d5d8361d4b",
+     "sealed": "11bbc848fbc07448b68b48a8cac9ec262a55d24637da683f4697cdc5321f49c0f700cfce3599d680418cd7d87c72d9474aeeb027d53d3108b88bb9a9986eef77b1254773fa167d387c154faae9e87ed45381029731be12378ad01f29af25ac"
     },
     {
      "id": "l11-q6",
@@ -4873,11 +4873,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Enable macros so the official label can print on your home printer."
+       "text": "Disable your device protections first so the shipping label will open faster."
       },
       {
        "id": "B",
-       "text": "Do not enable them, and do not open the file if you were not expecting it."
+       "text": "Enable macros so the official label can print on your home printer."
       },
       {
        "id": "C",
@@ -4885,11 +4885,11 @@
       },
       {
        "id": "D",
-       "text": "Disable your device protections first so the shipping label will open faster."
+       "text": "Do not enable them, and do not open the file if you were not expecting it."
       }
      ],
-     "answerHash": "e3cb0e30adec8cdad8c21cca",
-     "sealed": "3c2c25b59cbbb7fa8ab4a86e1da75b5db720b2c4f067b2f4369216ebf6bf554ba4bc5b7aa76be493b8b94416bb49f6360b315cd23664db0e073042d3157b42eb997e46ab4f46b1b5a138"
+     "answerHash": "c5da0ddf1cd44baeedd70894",
+     "sealed": "847654aae5e2ead83acc7039a337793a784f7f37a0defae157b97f27c87f2f8679cf06fc919d1840c90fe882d74dc31c4a930b4a53285b333ac97293c06932422c18b9a16bce48ce2b3c"
     }
    ],
    "files": [
@@ -5195,19 +5195,19 @@
       },
       {
        "id": "B",
-       "text": "Other people on the network, or a fake network, may be able to watch or interfere."
-      },
-      {
-       "id": "C",
        "text": "A cafe network is issued to people who have already passed a bank security check today."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Open Wi-Fi encrypts banking pages more strongly than a home network."
+      },
+      {
+       "id": "D",
+       "text": "Other people on the network, or a fake network, may be able to watch or interfere."
       }
      ],
-     "answerHash": "830957eb253b43cc3157c978",
-     "sealed": "d0b09f01c043067d4fc66770b843dd40bebae9d859de09157e77d54fef60a8ec95f1890c8efaf88b70e094240acbabea05d78b741ff55b909b804341f5e006ce6af69abb1055cea9bd1b60ed422f4039f4b598c40be9893df1d38cb0b15631e8ff70e21d5f563ae4aaf5ac35b3cf69a44122cee937c1"
+     "answerHash": "6d32f195dd2aa7f778cafb91",
+     "sealed": "e228bbafcb02a29dc449d3072d99b42dc6da41e4389e431c9a40cb42ac5d55794f7690c3c820d57670bdc21c8d533a2e74f18098f5149d46134a8fdaa7e0339f7074adda034c845d6b9e31eb000b75883a70e062a3b788284a4749ecf83a2c3fe683248b629fe35039064c9a7a098b078ee94721ade9"
     },
     {
      "id": "l12-q2",
@@ -5239,7 +5239,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Install an update from a pop-up on a hotel network instead."
+       "text": "Turn on automatic updates if you can, and do not ignore notices for weeks."
       },
       {
        "id": "B",
@@ -5247,15 +5247,15 @@
       },
       {
        "id": "C",
-       "text": "Wait until the device starts to fail, then install the stored updates at once."
+       "text": "Install an update from a pop-up on a hotel network instead."
       },
       {
        "id": "D",
-       "text": "Turn on automatic updates if you can, and do not ignore notices for weeks."
+       "text": "Wait until the device starts to fail, then install the stored updates at once."
       }
      ],
-     "answerHash": "ed6791c7a69caa6c1bd24c01",
-     "sealed": "4b9e3f0631d36a2584ff47406d5557cfa91d2b6b90d551da257054ad02ba48589ba0bda0fe85acc8cc13b630a1400e2c7a6558152f1ede4eab3c9e14523480da22fe84d8bbf717145eddc62931b6515350e6e81c6da6"
+     "answerHash": "a8a9ee4a51adcabfe1d0b053",
+     "sealed": "3505bb59a2a02a3aec37ce97981f8bbfe3ce9822dbbb7f0e79db0be70dc366259cc56076102028521f179bbc25b8eb5ecba3c8d551c878bb08132b063bad677171d20bfea1dd993974313efa78d655eeb7f8d59d8190"
     },
     {
      "id": "l12-q4",
@@ -5263,7 +5263,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Do not save it, and remove it if it was already stored on that computer."
+       "text": "Save it, then post the computer’s desk number in a chat so you can find it later."
       },
       {
        "id": "B",
@@ -5271,15 +5271,15 @@
       },
       {
        "id": "C",
-       "text": "Save it, then post the computer’s desk number in a chat so you can find it later."
+       "text": "Save it under a short PIN of 1234 so other users will not guess it."
       },
       {
        "id": "D",
-       "text": "Save it under a short PIN of 1234 so other users will not guess it."
+       "text": "Do not save it, and remove it if it was already stored on that computer."
       }
      ],
-     "answerHash": "f8f5a5a204bc7bd2b06c647e",
-     "sealed": "8fbecad338724951c2b5ab5e5cfb1d3d08cb1cbbf82cbb98f5bced18eaa17847f8091da5ee30e024f1f57360576eadc5e45a1dc4b1ee2b42bbacb05ceab68dce35dc8aff0794101837e1be84918e60bf2fd858cf0d40"
+     "answerHash": "9de75566459f929b9569d0fc",
+     "sealed": "623a5e77215e7c16cf38c34405f9e5f96f47330cdd298dc8e8e757399d12989d94fb6e43dba08a4def15e074bde4a8a8744fdce1497dae17a6b662c516fefb52b92bad8662168196b5c1c662ad28d182171f18e570bd"
     },
     {
      "id": "l12-q5",
@@ -5311,23 +5311,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Public Wi-Fi is a good place to install updates as soon as a pop-up appears."
-      },
-      {
-       "id": "B",
        "text": "Updates are needed on home devices, and public networks are already checked."
       },
       {
+       "id": "B",
+       "text": "A saved password on a shared computer can replace both updates and a trusted network."
+      },
+      {
        "id": "C",
-       "text": "Keep the device updated, and do not do important sign-ins on an open public network."
+       "text": "Public Wi-Fi is a good place to install updates as soon as a pop-up appears."
       },
       {
        "id": "D",
-       "text": "A saved password on a shared computer can replace both updates and a trusted network."
+       "text": "Keep the device updated, and do not do important sign-ins on an open public network."
       }
      ],
-     "answerHash": "0098a49b2bb2b0cf3f7eda2f",
-     "sealed": "b0a2779cc13ac21f76da5ba6f806ab6d774ada47480f17471abed4737cd2762269bc0b6d35f1c177bb7cd1d684b7dcf1b57f3f6836bb52eacf420e1dcc149b51a13b1d55e0e4a60df0318d587e4eed8c160f99514d03c04a7abaa82d94d8f8abfe875ceac4249dc765921060ab"
+     "answerHash": "1506537c1022540cb3aade27",
+     "sealed": "4e74009dc9eb3929d1d94fdd61606c45813ffad7704ff2d786f89abbafc3dedb51f488b1ef99513b183813bfe1711fa38a0dc48a9c95c01b4620222fef57f0763ad8417094a8e19bc10c1e6dda5a3ff8504e3ab65e135575e4a84391ffb3493fc9222993344abc3868f5d40eca"
     }
    ],
    "files": [
@@ -5633,11 +5633,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Send a test payment so you can see if the page still responds."
+       "text": "Type the same password on other sites so they stay in sync."
       },
       {
        "id": "B",
-       "text": "Type the same password on other sites so they stay in sync."
+       "text": "Send a test payment so you can see if the page still responds."
       },
       {
        "id": "C",
@@ -5661,7 +5661,7 @@
       },
       {
        "id": "B",
-       "text": "Send a second transfer with a note asking the payee to return the first one."
+       "text": "Call your bank or credit union at once, and mention Interac if you used it."
       },
       {
        "id": "C",
@@ -5669,11 +5669,11 @@
       },
       {
        "id": "D",
-       "text": "Call your bank or credit union at once, and mention Interac if you used it."
+       "text": "Send a second transfer with a note asking the payee to return the first one."
       }
      ],
-     "answerHash": "8c1b9b0e1cc8472f723fe129",
-     "sealed": "cfb2ccea61d6553f2f11b6b5a4217fc4624f94f2c7ed777d6b3e44b9398386778127bdec36f8f26e06e76ccbb9ca513847af4873a1d6db54e5810dc58405059658533e6aa48a17f9ede034511a2fd105d8f3452baf821b9d3bb7c48c403f"
+     "answerHash": "e326ad86e2f6f839c8f0ad09",
+     "sealed": "127597a696b9789494b3be6962e927a6165af72a8bbf528ae7ef75a404ac7e287d59a7814d5c791a1ae8d277dfb8694445bc96d39f7b13e97f8bd02caf9604be010df8241671eaf9285ebbde9d604d4841c08357927701db825a79372d88"
     },
     {
      "id": "l13-q3",
@@ -5681,7 +5681,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Canadian Anti-Fraud Centre, and local police when money or personal details are at risk."
+       "text": "A social media page that uses a maple leaf in its profile art."
       },
       {
        "id": "B",
@@ -5689,15 +5689,15 @@
       },
       {
        "id": "C",
-       "text": "An international chat group that promises to recover funds for a fee."
+       "text": "The Canadian Anti-Fraud Centre, and local police when money or personal details are at risk."
       },
       {
        "id": "D",
-       "text": "A social media page that uses a maple leaf in its profile art."
+       "text": "An international chat group that promises to recover funds for a fee."
       }
      ],
-     "answerHash": "f39d12220a0a5e48276a66e6",
-     "sealed": "c71ca0e98ed79daca092854b8037bf44ac003b881c6c09fc43d85f2538fd9a7107dc4a2dfec7b5ac27f08c01d704ad82f413c693f70aaee6c89b3c69d169398e94ba64ebc887305b5ede213bb4cf90bd23e283ceddbe1045dfc193dcc32f37f2e0e9efbc6ce47fa5136dea7693"
+     "answerHash": "76cfce6f6b33d10825b1c0f2",
+     "sealed": "b9f6e3b49aa83b102472164fb3b2488eecb4b644d550b20215c82246f53ed1bd493be97424920f4d6f3453cbcff9b8409c887651ac624d996b9743a49abdaa67bf069fbd4d62716d70ce5420a345b6d0418221aaeea66f3e867d7be7263ab21178115ece0d4f94b6ecc6cf0646"
     },
     {
      "id": "l13-q4",
@@ -5705,23 +5705,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "1-800-622-6232, which is the Service Canada line."
-      },
-      {
-       "id": "B",
-       "text": "1-888-495-8501."
-      },
-      {
-       "id": "C",
        "text": "Any callback number that arrived in the fake notice."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "7726, which is the number for reporting spam texts."
+      },
+      {
+       "id": "C",
+       "text": "1-800-622-6232, which is the Service Canada line."
+      },
+      {
+       "id": "D",
+       "text": "1-888-495-8501."
       }
      ],
-     "answerHash": "8e64f155e8320c0cc75c8e81",
-     "sealed": "04e51486330e745b5f9632d978a1f87287fd9e7549c3833864405165686431c22da023eb70630b7d04a777dfef989ab0d518c3fc3e826b081bfbc07245504d57cd5e2bcedea2c9e9ea1111eeb171592dd1d5e0b1340f0682fe53d1"
+     "answerHash": "96b66ec7b16a20897cfa73c6",
+     "sealed": "110a3a2dd873fb1a610761c1ea480ab2ad65d20ece649361bd1061c6bf65b9ad259f56f88cf4b518429b7a162e47c5b1bddfb1d9fea213c60a3ef284c9785d69bdb9ea0cac504fe5db97f066da07b70dc56013e8e18a914067e488"
     },
     {
      "id": "l13-q5",
@@ -5729,23 +5729,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The same surprise page, so the sender can confirm the change."
-      },
-      {
-       "id": "B",
        "text": "A friend's unlocked phone, so the password change happens more quickly for you today."
       },
       {
+       "id": "B",
+       "text": "A cafe kiosk, because public devices are watched by staff."
+      },
+      {
        "id": "C",
-       "text": "A device and network you trust, not the same surprise page or an open public network."
+       "text": "The same surprise page, so the sender can confirm the change."
       },
       {
        "id": "D",
-       "text": "A cafe kiosk, because public devices are watched by staff."
+       "text": "A device and network you trust, not the same surprise page or an open public network."
       }
      ],
-     "answerHash": "9bcab1981d9891c28116f8a9",
-     "sealed": "c4c34d2f636a1936aaa82a8c8c92d322c6bad9c74f43476b380c3df9af70e8d0022e5274d6571ba29ba4bd8771742c0362df926e92d45abad612a1ddf401b3309a267afd216ff5519a4745f56e9c3eb663af02e0e16c"
+     "answerHash": "f654c255fdc3a7f0c034e919",
+     "sealed": "6c93d4af81ff0fcbd025f13d326ac47b8d4f9e8d2ce32c63c497b06d835a9a1e6391e5b7abf5f2c6c7d51aab243a5314b9045cf2c273210f537c96ec0933e44eb2be7800e2c0d8fa1910ede8dbbcc9c9ab43dbab8c6b"
     },
     {
      "id": "l13-q6",
@@ -5753,23 +5753,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "They can call the number in the fake notice and bargain for a refund."
+       "text": "They can help you stay calm and take the next official steps."
       },
       {
        "id": "B",
-       "text": "They can post your account details so more people can watch the case."
+       "text": "They can call the number in the fake notice and bargain for a refund."
       },
       {
        "id": "C",
-       "text": "They can lend you a password to use on the surprise page."
+       "text": "They can post your account details so more people can watch the case."
       },
       {
        "id": "D",
-       "text": "They can help you stay calm and take the next official steps."
+       "text": "They can lend you a password to use on the surprise page."
       }
      ],
-     "answerHash": "ebad30992cd4f2ec7ec516ce",
-     "sealed": "90c4000521fbd27b401465736512d11700696d8e733dcc8c52f06020774cf696245edd043da6168d1ae55281b51339218fa4dd0aabdaffc9dd51bce50962a1d4f3e6181250ce2ea91ba7e53b6915e3a23b931a2a58fd7d91"
+     "answerHash": "714dbb202811a3b4a34e22b1",
+     "sealed": "e7cd63ff4948e8b3bd5b99b31313bf9c454a713ca8f658cd58bd261b02f3e8e9ec75cff4311b210095fc2260ef13c31015e6e6153d8f3cc0d3a182cbe07a72e549276323fcfdea1bd62a62ac25471188995f667c9cab882f"
     }
    ],
    "files": [
@@ -6086,23 +6086,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A list of live passwords posted on the fridge for everyone to share."
+       "text": "Pause habits, unique passphrases, a second sign-in step, official sites and numbers, and who to call."
       },
       {
        "id": "B",
-       "text": "A reminder to use gift cards when a text uses a government name."
+       "text": "A list of live passwords posted on the fridge for everyone to share."
       },
       {
        "id": "C",
-       "text": "A rule that one person may report a trick, and others in the home should stay silent after a payment."
+       "text": "A reminder to use gift cards when a text uses a government name."
       },
       {
        "id": "D",
-       "text": "Pause habits, unique passphrases, a second sign-in step, official sites and numbers, and who to call."
+       "text": "A rule that one person may report a trick, and others in the home should stay silent after a payment."
       }
      ],
-     "answerHash": "46aeb8fbbae6bb485e859452",
-     "sealed": "902eb067668b681f589a6e506d9ff3c83ced91b42c5fd9b13c2500e9ac1aea854a8ef49bf2b61d0345ccb3d0cb2c514a30d5efde0eecafb6ebc4641972e0926450a0ea97def3cd828c1431197baa03e2132755f2308974cd586a72bf22dd735e8a758455bca576de2a"
+     "answerHash": "89ad0c2d496c2b8a3c9d7841",
+     "sealed": "cd142dfee0708bef9acf875525110a5fcc2fb58dba2b7040f20cbde3d02f93b06a4235f8439f172b2738f69bbb04890be91a3d6405754c8965f336f2989369ced4d7a824b762bcdb072cc1cf25ce55ed2b131b0811b84cd89bb26175c164f1e0f600ac45042729bc33"
     },
     {
      "id": "l14-q2",
@@ -6134,23 +6134,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A fraud text that arrived the same morning, so that number is still current."
-      },
-      {
-       "id": "B",
-       "text": "A card, a statement or the official app, not a number in a surprise text."
-      },
-      {
-       "id": "C",
        "text": "A search advertisement at the top of a results page."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A voicemail that asked someone to call back at once."
+      },
+      {
+       "id": "C",
+       "text": "A card, a statement or the official app, not a number in a surprise text."
+      },
+      {
+       "id": "D",
+       "text": "A fraud text that arrived the same morning, so that number is still current."
       }
      ],
-     "answerHash": "f77fd3b11fc1dc5329c40bc6",
-     "sealed": "1dcabb4a8478afa53549c6e7fa353e473dd95107647f347049f7127b54939cf34d54595c5ba26e530f2e3c1aabf43d685feace2330cc5730e08df4250e2d6a4e94c0e3dfd5e227c1a1bb"
+     "answerHash": "ae4e7e482a013cb8845c411a",
+     "sealed": "705a882045305dcbf51bc8cf8b395c56e317314a2547150b98a89b108abe5956abfbcd8af182a1023566c30f80892b4b3a916d0670e2565938eee17663ed2b60569678f999bf9e8ab07c"
     },
     {
      "id": "l14-q4",
@@ -6158,23 +6158,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Each hour, including a full password change each time."
-      },
-      {
-       "id": "B",
-       "text": "Once, on the day you finish the final exam, and then leave it."
-      },
-      {
-       "id": "C",
        "text": "About once a month, with honest yes or needs-work notes."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Leave it unreviewed, because a written plan does not need a later check."
+      },
+      {
+       "id": "C",
+       "text": "Once, on the day you finish the final exam, and then leave it."
+      },
+      {
+       "id": "D",
+       "text": "Each hour, including a full password change each time."
       }
      ],
-     "answerHash": "6f3da96454075dda0f28929c",
-     "sealed": "16c27d87417f79584d185473c14ce21db4715a8cd77cd71f3c55f2dd04835f696c7705ee3cc7bbec75fd6cb7dd05690c9f4110aaba870b7fa2112f6492360f3630a2aa6732bf101aba4d85cb84e75012a300c95afc31ca38674cf3e3c476040e"
+     "answerHash": "1b4abe7c6001c33383a4660c",
+     "sealed": "336a387a37f9837fb7fa45fc62a1b78497b8b8ce2f56988e286eee4d6c541574c2e0a95a961f9a89aca152f7be70bc1c87a94cdb81b6a83d3aa80838c69a69f2d740091939fb2b12557ec881514a060c92580ddc371e16ba5c71f527af55faa6"
     },
     {
      "id": "l14-q5",
@@ -6186,7 +6186,7 @@
       },
       {
        "id": "B",
-       "text": "A guest who happens to be visiting that day."
+       "text": "More than one person in the household, if that is possible, using official numbers already on the list."
       },
       {
        "id": "C",
@@ -6194,11 +6194,11 @@
       },
       {
        "id": "D",
-       "text": "More than one person in the household, if that is possible, using official numbers already on the list."
+       "text": "A guest who happens to be visiting that day."
       }
      ],
-     "answerHash": "49fcb982864472fe8ebf7d2c",
-     "sealed": "9266162ad812240134c04412e4c06f3257a21cb5a1bf4c2ec63362e6eddea10316783babce24c2a167df8300824891c348850db36ecff928d946ab0836f788fbfa2244dcebe1f89f6aab7fd7a485ecca9b90afa2ceac64098f2224250fd4"
+     "answerHash": "4573e88320b9934946f80b3f",
+     "sealed": "bba5203d37cc2b3e8cffcfa383696a5bf3d07962720dd013bfb14235f77c785239e30a171c20bd0314a005b966ce520bc2f919f1e2b4d923320a4acda2957b88bb937f390a6bfd7283d3edf1e88eb970b2b2a4bb5b35741c70687a2ee2d8"
     },
     {
      "id": "l14-q6",
@@ -6206,23 +6206,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A live password, passphrase or full card number."
-      },
-      {
-       "id": "B",
        "text": "The CAFC number and the bank number from a card."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Official website names such as canada.ca."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A reminder to pause before a surprise click."
+      },
+      {
+       "id": "D",
+       "text": "A live password, passphrase or full card number."
       }
      ],
-     "answerHash": "b1a6ccee2c0e7f05f37caaf2",
-     "sealed": "3e4247fdebbcaf50e47cacf2daac737be57170a30aba72b48d03fe88713d4b939daead81b1ee8c2d5cc91bda74c32a84eea7d6fa00397184e15e1bf52b3286b2be3742f0a2828636cf9c171ccf6a6d0076dfd7104866278e424f41f957f602b1e8f2dee8725573b47485cd"
+     "answerHash": "5b10bc7f0c29e4e2b9f84a1d",
+     "sealed": "df149a1f7fb1dfc16b2a48442c7a1d5b4a591bcfa646802e616aec683cbe1b48ea6c28146345920314420cd5ac27304607740c311bda5e7ec5465b63c85972f2bfdb153fab057c802070ede1f649f80630034b19b53ab39dc828f96e04f8ea3dabb7bf5f9d865051ac2371"
     }
    ],
    "files": [

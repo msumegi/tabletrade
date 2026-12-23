@@ -410,23 +410,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Workers whose job title says customer service"
-      },
-      {
-       "id": "B",
-       "text": "Managers who deal with customer complaints"
-      },
-      {
-       "id": "C",
        "text": "Anyone who helps a member of the public"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Staff who work on the till in a store"
+      },
+      {
+       "id": "C",
+       "text": "Workers whose job title says customer service"
+      },
+      {
+       "id": "D",
+       "text": "Managers who deal with customer complaints"
       }
      ],
-     "answerHash": "eae4e224d038651194022949",
-     "sealed": "b892bb486c949ca0fb28f45d6c08579fcd86005c8393c1ad76e8ea3143a8de7973cc579c924baa0b606ff94cc302ae9997375dd60b9be0b15759660ce227baf9f0d6f0dc434966bc051f74bac74cbf1ef96e374ff0184ce021d6d3b5dab04f5ad262e6a29ea04a96c834a59240df5c9d982b300b43c9b45d48592065c425d2a55a"
+     "answerHash": "81503f577799a9ecda248e71",
+     "sealed": "310c4119df2d46998d1dc58c26e072f0c0766dfb2ff408bf68ec6ac241cec1a3cf45882ee0d5be402bbc4ad120ee6da9577a860abd1f3cea55341752858b73a0ca5e043f0e016e0697f01581893ce6544d85f270e315f1184179feb41557f062ce5d0a548c3556ab217f510a825dfaadbb5c0c643449f23e606540c53857e0866a"
     },
     {
      "id": "l1-q2",
@@ -434,7 +434,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Time"
+       "text": "An item"
       },
       {
        "id": "B",
@@ -442,15 +442,15 @@
       },
       {
        "id": "C",
-       "text": "An item"
+       "text": "Information"
       },
       {
        "id": "D",
-       "text": "Information"
+       "text": "Time"
       }
      ],
-     "answerHash": "2468e5556580e0d259cff95f",
-     "sealed": "073c5646b11a3325752d550438f7329c27798db6acb0a8df72771ad2215152e453f07a4108b4949ab73aa22cb049b1ea680349162958415d987f951a9b79f4b30a5561"
+     "answerHash": "ccc8b952c90790e26eac7c4c",
+     "sealed": "1539e3d152b90ecc782697eefaa982b754b20f092710a6a8ac272eed902b42ca706d37db11f9128ef371656e6202ecf63eace2418209d8e3aead416c71af24fbc0f604"
     },
     {
      "id": "l1-q3",
@@ -458,23 +458,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The start and the end"
+       "text": "The time spent waiting in line"
       },
       {
        "id": "B",
-       "text": "The middle"
+       "text": "The start and the end"
       },
       {
        "id": "C",
-       "text": "The moment they pay for their items"
+       "text": "The middle"
       },
       {
        "id": "D",
-       "text": "The time spent waiting in line"
+       "text": "The moment they pay for their items"
       }
      ],
-     "answerHash": "1d8d5d0328d25c0199a8c21d",
-     "sealed": "4263cf308e2f1fdc98d5253f71373315ee5298c24b23de04f340fb346f5aac4dd37d8296a1fcfa2b2fc3cc8c1dee6ad24cfd71c126402beb5efe52dd205d7bb34b44c3de8a45824bee37a866da740530e6f3900ce99e0082a4ca77fa1771ac7447dea23db8a773c25ff227e49b8686869155de5d"
+     "answerHash": "eab9c4f77be605b67d2fff35",
+     "sealed": "3d02b336913cdf55bdb4a54c20e3e5d715585940a51b2cc291a1aad1f37c8802db6724b9a1ce9758094a0ad9fd379b8d541f80f5ea1efdef97e926662a7a4362f20e0a1bfce78565b1dfece8d47583db3a80a86ccf348509ef6ee2360dfc124be58e626c6fadd51cb6dd630be9ef80c8b95bd372"
     },
     {
      "id": "l1-q4",
@@ -482,7 +482,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your years at the store"
+       "text": "The name of the person who runs your shift"
       },
       {
        "id": "B",
@@ -490,11 +490,11 @@
       },
       {
        "id": "C",
-       "text": "The name of the person who runs your shift"
+       "text": "The rules customers must follow in the store"
       },
       {
        "id": "D",
-       "text": "The rules customers must follow in the store"
+       "text": "Your years at the store"
       }
      ],
      "answerHash": "f0476ab2d29a27230bcf5c2d",
@@ -506,23 +506,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "I wasn't working when you were told that"
-      },
-      {
-       "id": "B",
-       "text": "That was my coworker, not me"
-      },
-      {
-       "id": "C",
        "text": "Let me sort that out for you"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "I wasn't working when you were told that"
+      },
+      {
+       "id": "C",
        "text": "You should talk to the person who said it"
+      },
+      {
+       "id": "D",
+       "text": "That was my coworker, not me"
       }
      ],
-     "answerHash": "b67e6b04e9bb207df0bba68f",
-     "sealed": "a5bdc8c9b4346ff01297abab168dba96c00c80972fd9c757be2d5e1f051e3bed5a86bbdb2ef01209bb3c59b23c214228f1d66289d4f3e215c7093e57a1ff5b9d7df89cf34f98456610ba08126915337478cc19db5462a3277d29ec1b823358ee90d9b0a9882625384536e8"
+     "answerHash": "47a5cd00fb7a86373a79af3c",
+     "sealed": "1e3d6939bee15d8857ca876915b4634c6f9ac7d05fa02ecab1bcd5c434bbbbe6484cd1805954d76310447d14c79af232107bad940016b0492cfce654b8b41fd77a06ab51731b45664cc2d0645fbd169f4e4f42a9b1eb19a3619c896883c80cdc6fc3ae561860ae38938bc6"
     },
     {
      "id": "l1-q6",
@@ -530,15 +530,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "One who talks a lot to fill time"
-      },
-      {
-       "id": "B",
        "text": "One who follows each rule but makes people wait"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "One who gives free items to make people happy"
+      },
+      {
+       "id": "C",
+       "text": "One who talks a lot to fill time"
       },
       {
        "id": "D",
@@ -912,11 +912,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Can I help you?"
+       "text": "What can I help you with?"
       },
       {
        "id": "B",
-       "text": "Do you need anything?"
+       "text": "Can I help you?"
       },
       {
        "id": "C",
@@ -924,11 +924,11 @@
       },
       {
        "id": "D",
-       "text": "What can I help you with?"
+       "text": "Do you need anything?"
       }
      ],
-     "answerHash": "82991a44516eecbf3b9d09d7",
-     "sealed": "5bc16351250689523ffd668255c68bd6d6d4e8e6d55252a8add84506e95db82b82c5926804ef5d361866099b7b3abd6b835effa6188148a0b77356a181f85f59afee05c5e4bc4bd95cbfc5c008c179f3900f941538c8c9fa9dd8955cbb30981000f2bc6a1187d104"
+     "answerHash": "6dbf49235b9a456b5fd3fa46",
+     "sealed": "e036a301a9d9d8749500f20229046152b2a51da724191035daad8369b78296b8090c8e93d0f6e7d11d088ea807b38bbd6b1696d8b65ee86610c9c89ac4df185ddf245d999e66e4cacf732a9027089e3bcb23f6500901248e669af0ca30cecc9caf790db187ed97fb"
     },
     {
      "id": "l2-q2",
@@ -936,7 +936,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Business name, your name, an offer to help"
+       "text": "Your name, the date and the store hours"
       },
       {
        "id": "B",
@@ -944,15 +944,15 @@
       },
       {
        "id": "C",
-       "text": "Your name, the date and the store hours"
+       "text": "Business name, your name, an offer to help"
       },
       {
        "id": "D",
        "text": "Business name, the address and the hours"
       }
      ],
-     "answerHash": "178ce8ccd26d3e89192908cd",
-     "sealed": "6ba7b8775cbd5eebff0930f55735ebe1d115f966dd1735cc5ec4de268747fe81edd56566848b1451b193c347c2876e93dc39ab05701c287b472da8d3d5ca138ca6651e9bd4e0411bbe8b7e1c93a642706b5049009fa454e23d6a714b579787be0275feb982847d395787488bf35c4b7954216b426bb72e12861691a06708c3df"
+     "answerHash": "158ea12054307407cf58c00a",
+     "sealed": "52679cbb6c8603843f5c32d7a8020817ecdbd0802fbf21b5d0c46a715b916889ff8fa21567593aeb728a5eda1763c824beca872a85b8f9312ddf920707aed8e13fdd700c02796433ecb50ea29c8ad1a43e2fca89217110ab40e06bf5ccd6190989715afb00378e3fe906b877bd54bad154ba9a6ce44aa7a01910e2445a550f7d"
     },
     {
      "id": "l2-q3",
@@ -960,23 +960,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask the people at the back to come back later on"
-      },
-      {
-       "id": "B",
-       "text": "Tell the line you'll be right with them and call for backup"
-      },
-      {
-       "id": "C",
        "text": "Serve whoever looks like they are in the most hurry"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Work faster and do not greet the people waiting so the line moves"
+      },
+      {
+       "id": "C",
+       "text": "Ask the people at the back to come back later on"
+      },
+      {
+       "id": "D",
+       "text": "Tell the line you'll be right with them and call for backup"
       }
      ],
-     "answerHash": "b56c01561c2377bda3009789",
-     "sealed": "f446582319aca2a60385626189784f9ec3d0d65e1ea61a49a5d98836688bec6b206357dd7f395346004b7ffd11e068530dff09af078e3a6fa03aea2fa653a92d3cbb037b9d14b2b85c8fd7ce21aa5dfaa4cd0d4f5db1ba01a4aae30698b3834273c3f982cc7831ce"
+     "answerHash": "f1022b2de57f60007d8cd667",
+     "sealed": "be3bd4588ba35bca144570ce35dadf8859852d6973d418963c039b391e32012149fb61901ec5f6eb130bc98f62b80522331f9215dbe360c4efb520d192a193c16140c731ada74675a08ec1b12f45ce40875313de6de29c4070c5b2a0986118ad385cb20c9d05198f"
     },
     {
      "id": "l2-q4",
@@ -984,7 +984,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask them to call the store to talk about it"
+       "text": "Answer their question without asking again"
       },
       {
        "id": "B",
@@ -992,15 +992,15 @@
       },
       {
        "id": "C",
-       "text": "Answer their question without asking again"
+       "text": "Ask for the order number to confirm it is them"
       },
       {
        "id": "D",
-       "text": "Ask for the order number to confirm it is them"
+       "text": "Ask them to call the store to talk about it"
       }
      ],
-     "answerHash": "097caf8020998f4aa717e1e4",
-     "sealed": "80a7a379b81310a6bcf059772ee985779173db0e2d66e8f97da5341295804cd82ff6eb32c12bf8d53a399e67f4988214e18230e685468441b7a75f348aa554c4dad09c398609d40affeb3467acd9bd53cd09d4128ae1aed7e6e044a21944c48e28f46929f8ac9f"
+     "answerHash": "09350a704b366215fb0ccf03",
+     "sealed": "cbf31998464b998846a51b4a2da079ec14bfabb9e40a72926811132cc7b192c9def74ecfa3b4b0f551196512b4915559831edc65b188cb535e822a7b8f0fa3069f78fc52c615bcd720186790e1db616c3bf79cb041e5b6792b676f3a43c5d3a86d7d445863932a"
     },
     {
      "id": "l2-q5",
@@ -1008,23 +1008,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask them to fill in an online survey right away"
+       "text": "Check, say what is next, then thank them"
       },
       {
        "id": "B",
-       "text": "Tell them about this week's sale items"
+       "text": "Ask them to fill in an online survey right away"
       },
       {
        "id": "C",
-       "text": "Hand over the bag and turn to the next person"
+       "text": "Tell them about this week's sale items"
       },
       {
        "id": "D",
-       "text": "Check, say what is next, then thank them"
+       "text": "Hand over the bag and turn to the next person"
       }
      ],
-     "answerHash": "0b806abd189e3dd9586f409d",
-     "sealed": "e54afb95fea02931b51f99d890fa6aaf4bbb56b5f17cd720a3f1e845d5d8cd2c3325485fd5d7b2e52ded5aa7d98ed6a2a02035b764c472c4c76b8784aa089eb6952002f1a68d8da7b1f179f6a81474f8d7a3b10c5843237d"
+     "answerHash": "db59649a23267397aa11f8cd",
+     "sealed": "253e0882e1db8d266eeda627a00af335b7165553df4fa3867dfcc6d596c2dbdc471c9427e5ff412461783ff0adbb7696dd44704ffd1e4b0d786800e43d64c0fa1e2cef530e29854a980c9cdc7e27e87f5ff749ec75e22a11"
     },
     {
      "id": "l2-q6",
@@ -1032,11 +1032,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "When they look around or compare two items"
+       "text": "When they have been in the store for over an hour"
       },
       {
        "id": "B",
-       "text": "Right after they walk through the door"
+       "text": "When they look around or compare two items"
       },
       {
        "id": "C",
@@ -1044,11 +1044,11 @@
       },
       {
        "id": "D",
-       "text": "When they have been in the store for over an hour"
+       "text": "Right after they walk through the door"
       }
      ],
-     "answerHash": "f168f66c0e29a62cf43ef690",
-     "sealed": "130a9b8f44dfe922d621bc1a83a9ecd29231f91bc42308dc038925f9dd2ea90d27ed611a483fdcac93ec36171092cff88f40a326ca066d65b6660bd5d69e85ca374c167251a83939009223ac09a4fd0e2d6ac54c5cd7d31fbb33010ca10aef9b40faeb8a4d616199d3466b0891fb"
+     "answerHash": "6a758b42a397c07808994e00",
+     "sealed": "90b1d91ff8a14be56cb7ff9b8cd8f644f13ed665196673a496c224d08057742f74898017da2b04faca04b296678eb082ffdfe97f29ba485be8dba58bff2475bba3c3809cee8d5b18d5fab3cc66ddeeae277030c6cf1aef9627a32d291de3ecb14400df2c571b3719f0d87f1bdba3"
     }
    ],
    "files": [
@@ -1410,23 +1410,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Giving full attention and showing it"
+       "text": "Repeating each word the person says"
       },
       {
        "id": "B",
-       "text": "Taking notes while you answer the phone"
-      },
-      {
-       "id": "C",
        "text": "Nodding while you plan what to say next"
       },
       {
+       "id": "C",
+       "text": "Giving full attention and showing it"
+      },
+      {
        "id": "D",
-       "text": "Repeating each word the person says"
+       "text": "Taking notes while you answer the phone"
       }
      ],
-     "answerHash": "e164ee293a401513c82ab594",
-     "sealed": "0bb08d72e5583e465362951df373d20b3fdbd90b1be241a4dc54e375fb4fff3f84d24efb5e70d290b75d42440e1ccdf7a070a2e2130709d8567600408e0c2c74aa252a219fa5089023f360a4d90f9ee8a1639b6f9f5d75c48e5ec985e695d5c0f68618f731db9ebe53c664dae6b13c8f919b"
+     "answerHash": "efec1e1aeb2551d36eee1bcb",
+     "sealed": "00352d31ce2779a21abdbf0e6aacfb8c39b1490c18868d8c1cc8edeab981a898517a40b465440022f2f08a110eff4110c5bc3371a6442546992accd50b746e36cb58ce43d9d683d16187b74a30f194db6f3681eba9f0892e179c378c61d8c34e40b7a3de4f8e2198b1d41c7a9efbe6e58e07"
     },
     {
      "id": "l3-q2",
@@ -1434,23 +1434,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Is it for a kitchen tap?"
+       "text": "Is it the white one?"
       },
       {
        "id": "B",
-       "text": "What are you hoping to do with it?"
+       "text": "Is it for a kitchen tap?"
       },
       {
        "id": "C",
-       "text": "Do you have the receipt?"
+       "text": "What are you hoping to do with it?"
       },
       {
        "id": "D",
-       "text": "Is it the white one?"
+       "text": "Do you have the receipt?"
       }
      ],
-     "answerHash": "52818eb92f973c4e0c2e305e",
-     "sealed": "58e32b8405bc9bdbe914f6917ec885149515a1f3b0fa03084656190645fad385f221abb0dd20f71118e52c4e762d707fc99bb2dcb3cd1b0a0b55ffdb422c59488d60407100c045c6dee302138f03fddce543d3b1fb0a72d67a9709a4b35e0e0675ba"
+     "answerHash": "b373c03a8cd51744b02d9551",
+     "sealed": "d3f0552563ee491a9fc8359cb5e141d08a8250bbdb4ca26917cf930ba00959416c57d51ed825540b2e9474aa4980f0c816f5248db634c4dec9be417aa9a0e46f1ad7adfff0d20fd0b01c7477fdb1dc44a76cc20157b07b0b738a88f99e049af4b5cc"
     },
     {
      "id": "l3-q3",
@@ -1458,7 +1458,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "To slow the line so it is easier to manage"
+       "text": "To make the visit feel more formal"
       },
       {
        "id": "B",
@@ -1466,15 +1466,15 @@
       },
       {
        "id": "C",
-       "text": "To catch mistakes and show you listened"
+       "text": "To slow the line so it is easier to manage"
       },
       {
        "id": "D",
-       "text": "To make the visit feel more formal"
+       "text": "To catch mistakes and show you listened"
       }
      ],
-     "answerHash": "fb0f70847a9709137531debc",
-     "sealed": "a86be030b55b46e9e0771c8475865e4397bb942fd52585fb7a320f58a8913d94f226905018a94f0181b5c6662e20501473eeb40082826a161a03dde07021aaccf5fc6668e532f66036f4d08b9b338b935c39f7609f1d767df8ae3aad8abef7387f266bec9a2569821da0ee36fb05da0055b5eb36e3e9f04f88"
+     "answerHash": "724edc7fa935c8b174211712",
+     "sealed": "1e209ee824fcda32e0f1e9a226a2dd9b430db2a51952ccac40682ae230663fe997252ba3de2bac555392720ec0a460eb4db1508d69f16c842d3c26debdc6fa5ce9d42d1ef4273a6c22424f33b388e655b84400e1965064d5da642e671b5a1db87c69569cd60bf6178df1dd6e58c8a5f508e8dccef2b50b1a84"
     },
     {
      "id": "l3-q4",
@@ -1482,23 +1482,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "All ten digits as fast as you can say them"
-      },
-      {
-       "id": "B",
-       "text": "Ask them to write it down"
-      },
-      {
-       "id": "C",
        "text": "The last four digits so the line cannot hear"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "All ten digits as fast as you can say them"
+      },
+      {
+       "id": "C",
        "text": "In small groups, such as 403, 555, 0172"
+      },
+      {
+       "id": "D",
+       "text": "Ask them to write it down"
       }
      ],
-     "answerHash": "9ec72ac9a363dd53d7d91465",
-     "sealed": "30eb9a5da48cc518a06ccb9e8ac8775271bdad402d6f0d2fc8e95a28c1863ba47a7175c63a30f8bf1f5e74a59f696f15e572212579de09b717c5435388ebed25e9a48d3ba07245a0a4f383e3f338b53446b57284c51b"
+     "answerHash": "b880b000ef58b5cb0df09b23",
+     "sealed": "b04136e9199993657c3520d47eb36f4ef40da7666867801a595edee42b7b2d6f8266e8d294331ce1b84846197bb778a9c5c4d4134e5485be31f01fda323fae987177d3d4ad4cc0fb0644359f3325de24f656249a109e"
     },
     {
      "id": "l3-q5",
@@ -1514,11 +1514,11 @@
       },
       {
        "id": "C",
-       "text": "Why didn't you keep the receipt?"
+       "text": "How could you lose the receipt?"
       },
       {
        "id": "D",
-       "text": "How could you lose the receipt?"
+       "text": "Why didn't you keep the receipt?"
       }
      ],
      "answerHash": "77286d94ca07bc92cdf0806e",
@@ -1530,7 +1530,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask a coworker to take over the customer"
+       "text": "Speak louder so that they can follow you"
       },
       {
        "id": "B",
@@ -1538,11 +1538,11 @@
       },
       {
        "id": "C",
-       "text": "Finish their sentences to help them along"
+       "text": "Ask a coworker to take over the customer"
       },
       {
        "id": "D",
-       "text": "Speak louder so that they can follow you"
+       "text": "Finish their sentences to help them along"
       }
      ],
      "answerHash": "d65d6280ffe49c94ea788f08",
@@ -1912,23 +1912,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tell them to check the back wall"
-      },
-      {
-       "id": "B",
-       "text": "Walk them there: \"Let me show you.\""
-      },
-      {
-       "id": "C",
        "text": "Hand them a store map to use"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Say \"Aisle 4\" and point the way"
+      },
+      {
+       "id": "C",
+       "text": "Tell them to check the back wall"
+      },
+      {
+       "id": "D",
+       "text": "Walk them there: \"Let me show you.\""
       }
      ],
-     "answerHash": "cda9e5c6f4e71ea8a2233cfe",
-     "sealed": "0bb23f4d3f096a180f433d864d3aa9c709cdbb2777bc59891fe5abc744f94ed98ceebfeabf88a7f7bc3fa158b4da5b345909a3cec6edb2b8bb3d3c4cd03fae2fa5d7450d1f"
+     "answerHash": "cb596a8046a4ba31c521cb53",
+     "sealed": "d4f5527433e148607d2f009b2bbb1e293b9b689bf9062cea15f7803fcb898786b2b3bc68b757fb02b3a3bf4ab778db050b15954ee6fef0189b19b29963d697754239b6439f"
     },
     {
      "id": "l4-q2",
@@ -1936,11 +1936,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "How much do you want to spend?"
+       "text": "Big tube or small?"
       },
       {
        "id": "B",
-       "text": "Big tube or small?"
+       "text": "How much do you want to spend?"
       },
       {
        "id": "C",
@@ -1964,11 +1964,11 @@
       },
       {
        "id": "B",
-       "text": "I think so, and you can bring it back if it does not work."
+       "text": "It should be fine outside, most paints are."
       },
       {
        "id": "C",
-       "text": "It should be fine outside, most paints are."
+       "text": "I think so, and you can bring it back if it does not work."
       },
       {
        "id": "D",
@@ -1984,23 +1984,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Two or three, with what makes each one different"
+       "text": "As many as the store has in stock"
       },
       {
        "id": "B",
-       "text": "None; let them look on their own"
+       "text": "Two or three, with what makes each one different"
       },
       {
        "id": "C",
-       "text": "As many as the store has in stock"
+       "text": "None; let them look on their own"
       },
       {
        "id": "D",
        "text": "One, the most popular item that week"
       }
      ],
-     "answerHash": "48b0603f2e18afdf27c20c0a",
-     "sealed": "4c6c958ee3461d0ec50e499712bb3faf059ce9a9a5aad5956a0b7d8d088aa61422176cdd2873e156100c57792c98ace711a74957ce456e0a922f7089b46d1797089444659f34ac5bf144bb61150a442f5936936e507738197d804b2c221a151cc1088d617d85d8"
+     "answerHash": "ee2b9d5ece3a403fbe34fcbf",
+     "sealed": "74f54e1c775e15f5f71bff272682c11de7b25527613113f56cce93dbe2e9eeed87265373a86995b695c07134259117c0985c43dd74f7d8f82195f722843e5db55f235a78bb4fbae64f46519bbbb742bd864e5c5a986fad39d25f22b2514d4dd79e949ceba93ca3"
     },
     {
      "id": "l4-q5",
@@ -2008,23 +2008,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Suggest they try another store in town"
-      },
-      {
-       "id": "B",
        "text": "Check, then offer something close, an order or a call"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Tell them it will be in tomorrow for sure"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Say \"We're out\" and help the next customer"
+      },
+      {
+       "id": "D",
+       "text": "Suggest they try another store in town"
       }
      ],
-     "answerHash": "ce81d760bbf7fbc8a4dca30f",
-     "sealed": "301d9f62bd5d5aa4e5baa326ca91179b75a6942e1ecd1ccd08b03a919264a73621d5f519a96cac30e07261cfde18cefc3f698dbd063b648dbe98dcf740bd73f0d44b8dec649d6812c2128f45a3c8"
+     "answerHash": "dac7aa34d9e7ebe59d837ab2",
+     "sealed": "173194367d3c1fd053d4b96aa585e63e5bb1360b59c98e0516f5f324b6a873f347d2ad30d4554fb0fd154c19a09b4dc41cae417a286ebac315c11593b42816098501fe67275172f58ab7635abb70"
     },
     {
      "id": "l4-q6",
@@ -2032,23 +2032,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A second toy they did not ask about"
+       "text": "A bigger size that costs more money"
       },
       {
        "id": "B",
-       "text": "A store credit card with a sign-up gift"
-      },
-      {
-       "id": "C",
        "text": "Batteries for a toy that needs them"
       },
       {
+       "id": "C",
+       "text": "A store credit card with a sign-up gift"
+      },
+      {
        "id": "D",
-       "text": "A bigger size that costs more money"
+       "text": "A second toy they did not ask about"
       }
      ],
-     "answerHash": "1c6fb6488df197c6927056dd",
-     "sealed": "2169f335286317df15f50ff5c839ba078caf0cd6f83cb2028e982b154ec77ad8594c99a829a58ae5ed5586e3f76154adbee0b3da93e0aa932f4f5fff7ba85ba5b4535f76c80cc50e3b6e490b50f663a3b3c474ea08f348018d3ed1ddf3"
+     "answerHash": "12c8324f102e7a454f0abd83",
+     "sealed": "0ba3e309f49d74b10049f3b9a9db9e4241a432a93fb18c8947fa0fede2cd3f80519a29ec776e996878d18a65f4c77bc82e154b8bd538af888dcb8f84ae2d94b29ff1dafbc0cf32a67404d793230230b4da46bdc6ae75b7c919d9b740bd"
     }
    ],
    "files": [
@@ -2411,11 +2411,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tell them to call back later on"
+       "text": "Ask them to hold while you serve others"
       },
       {
        "id": "B",
-       "text": "Press hold at once so they do not wait"
+       "text": "Tell them to call back later on"
       },
       {
        "id": "C",
@@ -2423,7 +2423,7 @@
       },
       {
        "id": "D",
-       "text": "Ask them to hold while you serve others"
+       "text": "Press hold at once so they do not wait"
       }
      ],
      "answerHash": "880539a838aec2fb4febb272",
@@ -2435,7 +2435,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You send the call over with no word to anyone"
+       "text": "You tell the next person who is calling and why"
       },
       {
        "id": "B",
@@ -2447,11 +2447,11 @@
       },
       {
        "id": "D",
-       "text": "You tell the next person who is calling and why"
+       "text": "You send the call over with no word to anyone"
       }
      ],
-     "answerHash": "eb996c65bb49c29ea446fdaa",
-     "sealed": "b66b0ebe53f0664045b7b858bc04f53bd0639fc126228b199668afbbe282a12a4ba94aeaa011d15594cd152546887e24cbd1753c14f14850fb0c4a9d2590855f1eacf6eb60"
+     "answerHash": "6997462f5ef4aecca4d65fa6",
+     "sealed": "1cc3c8983d8b996fcdc590c175a6b97a4886a621f6daf2b72bf0636093778d7631f99cb9fbcc75bb1fa684f8fbb45c395dfdd121c4541cc17d1b0f6dca9a648d23659bbd1a"
     },
     {
      "id": "l5-q3",
@@ -2459,23 +2459,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Transfers often drop, so they can call back"
-      },
-      {
-       "id": "B",
-       "text": "It lets them go to the front of the line next time"
-      },
-      {
-       "id": "C",
        "text": "It is the law to give a number on each call"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "It saves you from doing the transfer"
+      },
+      {
+       "id": "C",
+       "text": "It lets them go to the front of the line next time"
+      },
+      {
+       "id": "D",
+       "text": "Transfers often drop, so they can call back"
       }
      ],
-     "answerHash": "a5767ca2596c4f18661c14a5",
-     "sealed": "66b7d85445b0db289c5ed30776e25eac1ceea31618019394d96fa6cf25699412d0928817db07a66078d6337dfa638902de7a95e7451604ec0df1678a7d78d21b62d0144bc63cb1b3fe3fec1223a4f3609d285a4f6b776880c603"
+     "answerHash": "ec5000dd4d221fa80ba04d7c",
+     "sealed": "aa3be9fc0a0e2da8b2cadebff106c76cbd72c9d389c62da2d84b5c4acee00772feb50d2502048dea8b009416fddd1f2873a4512d74b35bb08228cdfdcd7844babaed8c36cb581c2ab6e58cfbdaefd3e5098d1d433a50ab039e03"
     },
     {
      "id": "l5-q4",
@@ -2483,7 +2483,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Name and number, so the person can call back"
+       "text": "Name and topic, since the number is on file"
       },
       {
        "id": "B",
@@ -2491,11 +2491,11 @@
       },
       {
        "id": "C",
-       "text": "Topic and best time, with no number needed"
+       "text": "Name and number, so the person can call back"
       },
       {
        "id": "D",
-       "text": "Name and topic, since the number is on file"
+       "text": "Topic and best time, with no number needed"
       }
      ],
      "answerHash": "459f4038ea6410a87c49cc6f",
@@ -2507,23 +2507,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask a coworker to call when the answer comes"
-      },
-      {
-       "id": "B",
        "text": "Send a chat message saying it will be late"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Call by 3, say you need more time, and give a new time"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Wait to call until you have the full answer"
+      },
+      {
+       "id": "D",
+       "text": "Ask a coworker to call when the answer comes"
       }
      ],
-     "answerHash": "4ecdac582f12f767c1143b4e",
-     "sealed": "9e27cf97677b4c36a3137f6719029dd92c88a8831dc976e144bc2ff822823fa1079a2de8aee2b2c0e66df151ea31df028d3e5f66707adefcc99d2a684e20513edd301c9a3b84cfaa5f5ff20ea0dffe9b85bb77f4828ece"
+     "answerHash": "71ed24b97b2c4998e450c2a3",
+     "sealed": "8908d46d340486a474e998bcce676c562025e0fa2a4bfedf4bd8aea3222c0a7eb37f22f25b9f39f6ba6ba2406418169b4033dd7907291823ab07ccf43e9969e46fd323d5696ef27f0b701458d2fab6514507366b34579d"
     },
     {
      "id": "l5-q6",
@@ -2531,23 +2531,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The oldest email in the box"
-      },
-      {
-       "id": "B",
-       "text": "The caller on the phone"
-      },
-      {
-       "id": "C",
        "text": "The newest chat message"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The person in front of you"
+      },
+      {
+       "id": "C",
+       "text": "The caller on the phone"
+      },
+      {
+       "id": "D",
+       "text": "The oldest email in the box"
       }
      ],
-     "answerHash": "e5750d209341318662fdad31",
-     "sealed": "4d56afea9a42e3d077c2e8bf4c9776ae0f65dfd3e20664488d00332738346dba34987a88c6c1211d6d6959bbd784345fe61869b032107a9ea9b3bd7c9294b53d4213d7d346c562e752521a4f1bdf96b7244eaded172f1ba28b8826d0609679a7c6b3b5fe02dc57ff0c"
+     "answerHash": "76aa3c1b71eb02f2b0caffc4",
+     "sealed": "cd9d3fea048644b75ae80b3d1ae279f1631112f188ca21acc94fb7d37250bd3ff1a014ec099f3c4ccfe4fdf55c86147589bcf7375fd32d6bcff1004e87d10e496b268e86930ca37c129cbd2888b2c88e889f7d8dd9e59daae98c98a3dd8d9b601d206dc56d8aea1263"
     }
    ],
    "files": [
@@ -2899,23 +2899,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Thank, explain, listen, fix, then log it"
-      },
-      {
-       "id": "B",
        "text": "Apologize, fix, listen, thank, then follow up"
       },
       {
+       "id": "B",
+       "text": "Thank, explain, listen, fix, then log it"
+      },
+      {
        "id": "C",
-       "text": "Listen, explain the policy, say no, then thank them for coming in"
+       "text": "Listen, thank, own it, fix or offer options, follow up"
       },
       {
        "id": "D",
-       "text": "Listen, thank, own it, fix or offer options, follow up"
+       "text": "Listen, explain the policy, say no, then thank them for coming in"
       }
      ],
-     "answerHash": "f1dd9e976d092cef5be202d7",
-     "sealed": "554b07da612e2e2653a7be949c2127426c3336c857e14531da0922e7299b0c638b7723bfd5b244cffb89d4cd323b8436eacbbd477f1131ab8eebe3e12dbde9e458e5894e6cb94be0a858d9e1c0b176c597"
+     "answerHash": "7cf718d5bd403848bc408a65",
+     "sealed": "d5e21008322b0584d4ffcf6749146c72cfe6d304e8b57ba7122b5b7073318bfaae0236a236b996ba66c003eee48860102632105e476abcdd4efa6a07c20a3353e88c3bb139135f073faf597a57a43964a1"
     },
     {
      "id": "l6-q2",
@@ -2947,23 +2947,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The deli makes those early in the morning, so they can sit a while."
-      },
-      {
-       "id": "B",
-       "text": "I'm sorry about that. I can get you a fresh one or a refund."
-      },
-      {
-       "id": "C",
        "text": "That's the deli's job. You'll need to talk to them."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Lots of people buy them and no one else complained."
+      },
+      {
+       "id": "C",
+       "text": "I'm sorry about that. I can get you a fresh one or a refund."
+      },
+      {
+       "id": "D",
+       "text": "The deli makes those early in the morning, so they can sit a while."
       }
      ],
-     "answerHash": "8aab8b028dbdca60b5db9ffa",
-     "sealed": "058a71f3eb4fc5e3e37e042bc6ea5797197ec5fb84713da93fd8fa296d2e760ba1005f9782144f8682783241b0405dfa018a7538c1f6ed9fce4631e765be6349c092781d36598998567cb11f45e3e036d44c9c0c68bd4255e4e0a5f4a84ccecc28d07d7895964e63d7994961d468"
+     "answerHash": "6f64c28aeccd62b6042414b8",
+     "sealed": "2e9c52c3c282147ba03140147692ee447d33277ddc3b446758d9d3db6d31565ab3825dd7cbb9f6e1246eb02e70b60fde9a054b9d5a595bedf3b60661691ad51877840b680a104f7046846dd336d606c884b7bd667d4d06f707364d18d923435b643bdb801b71a07986ecd820db00"
     },
     {
      "id": "l6-q4",
@@ -2971,11 +2971,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Swapping a faulty item for the same one"
+       "text": "Fixing a price that rang up a bit high"
       },
       {
        "id": "B",
-       "text": "Remaking a wrong food order"
+       "text": "Swapping a faulty item for the same one"
       },
       {
        "id": "C",
@@ -2983,7 +2983,7 @@
       },
       {
        "id": "D",
-       "text": "Fixing a price that rang up a bit high"
+       "text": "Remaking a wrong food order"
       }
      ],
      "answerHash": "848ebc3af1d609a46ee3c5e5",
@@ -2995,7 +2995,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Customer was rude and loud about the bread"
+       "text": "Typical Friday, people complaining again"
       },
       {
        "id": "B",
@@ -3003,7 +3003,7 @@
       },
       {
        "id": "C",
-       "text": "Typical Friday, people complaining again"
+       "text": "Customer was rude and loud about the bread"
       },
       {
        "id": "D",
@@ -3019,23 +3019,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tell your lead, since it may be a store problem"
+       "text": "Keep fixing each one at the till as it comes"
       },
       {
        "id": "B",
-       "text": "Write it in the log once and stop there"
+       "text": "Tell your lead, since it may be a store problem"
       },
       {
        "id": "C",
-       "text": "Keep fixing each one at the till as it comes"
+       "text": "Write it in the log once and stop there"
       },
       {
        "id": "D",
        "text": "Ask customers to stop buying that item"
       }
      ],
-     "answerHash": "673ebf66f7a1d0c3439d7a0e",
-     "sealed": "ce8895210988effb82b02e2fd5fec05d0042c41690bef8d756c78a87b8fe2c66b8deb3160dc5eea2902b904d0723538befbb0f276af6352d3284896c4ef49dbda6419875daf10ec8411298dd1e4a0ee00570ab8e60a6141d9af957bd8c60aa4dbe178be616b1651fcd3aea40b8f2e526f4a199e74e6400"
+     "answerHash": "781e78263b7e15f79c38f24e",
+     "sealed": "62a17db386a032c264bebe6e9465fe5fd26c878fd67b141fc842eaae1a5f1658e7a07e095be870744fc7966c7177bdf4b7ba58b09082d4dc4838dd3b3cd5e79a728ae1f0be3a64cf922b0917cc4db37c18d74cd47abe4eaa0d740ed045c399371aaaec9a6f16053d4ac63d139e3282ef1148d8a914ca23"
     }
    ],
    "files": [
@@ -3386,23 +3386,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Something went wrong or they feel ignored"
-      },
-      {
-       "id": "B",
        "text": "They do not like the worker on shift"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "They want free items from the store"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "They want to start a fight with the staff"
+      },
+      {
+       "id": "D",
+       "text": "Something went wrong or they feel ignored"
       }
      ],
-     "answerHash": "bef934a39be02b9fa707df6e",
-     "sealed": "6467f40a7729f2087430904cf60d035996e1ae982c9cbb84cfeb9360b7ea5c58e3e806e29b01abae7c4bb6880c752e5da20e207e94d568633f91ebc6a31525e7a6199395b592b3e05e03baa8609732e5ef0c7ed5e1d79394db388a7e6e46"
+     "answerHash": "1f7a614e4e575479826d4dfc",
+     "sealed": "97aabaad49d18ff02073ac75f1f927235659b2a1a560b1c2361498bba41a5fa206d92ea50c8f223a4d8fa612b2b697194967fd932420664574480c5b76e11d2153fd763b8c4e94f94072714f3e739715fd60f562f8a47d1a2f43e758e3cc"
     },
     {
      "id": "l7-q2",
@@ -3410,23 +3410,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Faster, so the visit ends sooner"
-      },
-      {
-       "id": "B",
        "text": "A little lower and slower than theirs"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The same as theirs, to match them"
+      },
+      {
+       "id": "C",
+       "text": "Faster, so the visit ends sooner"
       },
       {
        "id": "D",
        "text": "Louder, so they can hear you over them"
       }
      ],
-     "answerHash": "96d72222e560831d2f0a4d55",
-     "sealed": "3239c4f3e1edc083a96cb5835ab32e8c478f32b02a3b458a364971e403dd11f617929b5940b5fc9a4d043fa94aa58f3e19ec8279f5704dcf6e78b0176642c00232b3f278"
+     "answerHash": "6037bd8ef0470e02aa754a7e",
+     "sealed": "0e2055ebfcff3be7a315db907973286c45424b0b502a9a8eb3b2d37fbe50959f513826df6863dcf9b8dde616be68de36327df0146b577246b9a365ca12b085b370296612"
     },
     {
      "id": "l7-q3",
@@ -3434,7 +3434,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Keep serving them as if nothing is wrong"
+       "text": "Swear back once so they know it is not okay"
       },
       {
        "id": "B",
@@ -3446,7 +3446,7 @@
       },
       {
        "id": "D",
-       "text": "Swear back once so they know it is not okay"
+       "text": "Keep serving them as if nothing is wrong"
       }
      ],
      "answerHash": "78241af1e7a16e914a3e8921",
@@ -3458,23 +3458,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "When a customer pays cash"
+       "text": "When a customer asks for a manager"
       },
       {
        "id": "B",
-       "text": "When a customer asks where the bread is"
-      },
-      {
-       "id": "C",
        "text": "When a customer wants a receipt emailed"
       },
       {
+       "id": "C",
+       "text": "When a customer asks where the bread is"
+      },
+      {
        "id": "D",
-       "text": "When a customer asks for a manager"
+       "text": "When a customer pays cash"
       }
      ],
-     "answerHash": "357ec0ef9d057d4756dc9868",
-     "sealed": "787e5f3d94688cdbc633758a0aad433a6bae86f9b9db109dd408ee03f3938eff4a835e9d7df22414afe47bc333e304356d35c6d83eec0634e46448c9a1121f826b38b936a0befb2f67a59738014774788a5aa18b7c5f3b96fadfc890bef3410300a7447b6c46c706cabee37342581c24f8f8dad7af949fa350896528425946dd914ffae601ad0d94"
+     "answerHash": "d3808105dd257ab8a5d4947b",
+     "sealed": "b1f4e2357153ec1a510bc31aa12a30f7ae3bd9126e50c53a4bc01e88643a8183c1bd92d92ac5bf56419dbd6cad702e0d8b9426feb8d5266a2de9aea401c7539faa0af63712e1a0e5f597d85937fd7a5a0c4014d668265c66af36e176c6fee0d5cfb1910defb8b4f399af336968c51862ba065a183817b474c35f3137383d4e805067d4a53f050aeb"
     },
     {
      "id": "l7-q5",
@@ -3482,23 +3482,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Move away, keep something between you and get help"
+       "text": "Stand in front of the door to stop them leaving"
       },
       {
        "id": "B",
-       "text": "Finish the sale so they leave more quickly"
+       "text": "Move away, keep something between you and get help"
       },
       {
        "id": "C",
-       "text": "Stand in front of the door to stop them leaving"
+       "text": "Finish the sale so they leave more quickly"
       },
       {
        "id": "D",
        "text": "Argue back so they know you are not afraid"
       }
      ],
-     "answerHash": "9a9665ed0cb701908fb9f763",
-     "sealed": "4740287d8b98e132a0387cfc6742bf9f1a47542a7e1fe91642dee301cc7a25f586c3a6b73e9065f2e93b5a2c1d5c75c6ac8eb184b184a8ebf92c8141c432a6d6903b6212058203993ce2b4cc2b0850275ed1c7a3017acbd5e31fe9fd05f5efebf33c0dc2ea5ece574a8a61ff559c31e2470e0f0c6c27"
+     "answerHash": "fd4291c1f22da708e9bf13f6",
+     "sealed": "eb04c699840f2ce6bcfb9fedf630f09a6751ee2bc1f817a809f108d99c610ce3b12cd5fc2be7ed9844ca4a95da004ca411a63fd2c73eb511299a412d319f19a20227a16bedc77cd6085b794debf78f2f1db9c26c5f7983e41f01826ba4ba840adf9c2ae7ce888064c9e51de8a80a7cf8ea3d4631e5d2"
     },
     {
      "id": "l7-q6",
@@ -3510,19 +3510,19 @@
       },
       {
        "id": "B",
-       "text": "The facts: date, time, what was said and done"
-      },
-      {
-       "id": "C",
        "text": "A post for the team's social media page"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "How rude the customer was, in your words"
+      },
+      {
+       "id": "D",
+       "text": "The facts: date, time, what was said and done"
       }
      ],
-     "answerHash": "f49dd91d820719482cd2e285",
-     "sealed": "d141903b86d424b9604a202a5f02e7807bd4e4934d6d54e8e2b7ddb977f4ad4407a8350b49a151c98fa42df9d123a2e10acf0c77c71341142c0b8621dfef2d5ba9603a219db484a26e7331fd2e670ecefdebae"
+     "answerHash": "a0b27642893762e8db3df55f",
+     "sealed": "fb88cb9a6c46d88b9fd10ad99a1e1654a93efdaf6b7ff733772fe40a347c5e1f6d01736ae8af1faa4a5db6d2628730a81f27c7782062810629b90e14ebec1be29da085c5715aa2c023e3ab5490b4b6d5877aff"
     }
    ],
    "files": [
@@ -3874,7 +3874,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The proof of purchase part, about receipts"
+       "text": "The condition rule, about the state of the item"
       },
       {
        "id": "B",
@@ -3882,11 +3882,11 @@
       },
       {
        "id": "C",
-       "text": "The final sale list, which names items that cannot come back"
+       "text": "The proof of purchase part, about receipts"
       },
       {
        "id": "D",
-       "text": "The condition rule, about the state of the item"
+       "text": "The final sale list, which names items that cannot come back"
       }
      ],
      "answerHash": "268604fd532daa2b1dff172f",
@@ -3902,19 +3902,19 @@
       },
       {
        "id": "B",
-       "text": "A final sale, since appliances cannot come back"
+       "text": "A change of mind, since the customer no longer wants it at all"
       },
       {
        "id": "C",
-       "text": "A faulty item, since it does not work as it should"
+       "text": "A final sale, since appliances cannot come back"
       },
       {
        "id": "D",
-       "text": "A change of mind, since the customer no longer wants it at all"
+       "text": "A faulty item, since it does not work as it should"
       }
      ],
-     "answerHash": "cdc000829d4e9ad60cf8a5d7",
-     "sealed": "7fbbfac51ca947a288d6ed5e2f9477bdc42d3504bddceb87168af70ccf13573e588679043180e295330c27f18e1cf2091493713172021b8467540cde967ac5d3b750f5eb39d75e4875adfffb20968a3e989a18de7c66207d5cbdba94ab1bf6c7bbba84689185cb3f7e22a54110d47bb579208922a7014c6986978c702235503b42e046"
+     "answerHash": "3ff23561ed28b50635869166",
+     "sealed": "9a4316bb91829728e86b4fe48de440bdb8e9013555aa8a800b5421e25ee6c7d6ab4d9c3c74e47035acf3bc7c327f064e1b688e3a6b8637a03197f238d83b45dfb2441bacb61398c9000f6def509fed55f0f6d293ac88509e7a9a14970a6a3fb54fc862c667a63565dfbf49f8cd910155ee6fe937b8286b0bc2f7a6a6e486266adfb9e7"
     },
     {
      "id": "l8-q3",
@@ -3922,23 +3922,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Check whether the box has been opened or is still sealed"
+       "text": "Ask, \"What's happening with it?\""
       },
       {
        "id": "B",
-       "text": "Look at the price on the receipt and decide from the amount"
-      },
-      {
-       "id": "C",
        "text": "Ask a coworker which kind of return they think it is"
       },
       {
+       "id": "C",
+       "text": "Check whether the box has been opened or is still sealed"
+      },
+      {
        "id": "D",
-       "text": "Ask, \"What's happening with it?\""
+       "text": "Look at the price on the receipt and decide from the amount"
       }
      ],
-     "answerHash": "1daf190b437bde9148af3235",
-     "sealed": "b023fdca2ccae2d9f4c768e4a55e9282c4d981cf16c7f0d8515b2a28c92e2d0eb99531918652ef0d32e8caf397bdf627bb99414c5bf0c30e7d5c9e3a724be80f78ec760a"
+     "answerHash": "4ed1c4afa4e35f62147a946e",
+     "sealed": "5c8eff84f5eb5ebed5f15945b3c7713f19b8660977d9e15e4be8b8d2165f8e90e0e5474e885f658435ab682e4a2fab82b66709b1e85431bfd4a13ef7e2bb07430657ec19"
     },
     {
      "id": "l8-q4",
@@ -3946,23 +3946,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A store credit, if the policy says so"
+       "text": "Nothing, since all returns need a receipt"
       },
       {
        "id": "B",
-       "text": "A refund to any card they would like"
-      },
-      {
-       "id": "C",
        "text": "Cash back for the full shelf price today"
       },
       {
+       "id": "C",
+       "text": "A refund to any card they would like"
+      },
+      {
        "id": "D",
-       "text": "Nothing, since all returns need a receipt"
+       "text": "A store credit, if the policy says so"
       }
      ],
-     "answerHash": "0d9ad018c944994cd7fb7fdb",
-     "sealed": "9b32bc5992b92edc0a69ec075978f62cc982894fb5721d337d41d3ce6e5a22629187bbc2bff70e0407d861ae91f39604deb03c03ae47ee120e670148c396b1f170f677b78ff073ef8fe8370a436dadd56ebe8a598e671868b7550318"
+     "answerHash": "4b2a96d1c5386a1f3be75da0",
+     "sealed": "6fc72c92ae452bfacffa0a86e131b500435bfcd459de92a835ec03f569ea96db521dcb12b19c9b72b66ad9a216c59daeb461c163c997092de03a10d6e73e805c04734d81be72da291b91cdae10a47d77f4a9dcc2d9a7dedf26fcf83c"
     },
     {
      "id": "l8-q5",
@@ -3970,7 +3970,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It means a lead must take over"
+       "text": "It tells them the policy will change soon"
       },
       {
        "id": "B",
@@ -3978,11 +3978,11 @@
       },
       {
        "id": "C",
-       "text": "It is not allowed to mention policy"
+       "text": "It means a lead must take over"
       },
       {
        "id": "D",
-       "text": "It tells them the policy will change soon"
+       "text": "It is not allowed to mention policy"
       }
      ],
      "answerHash": "fd53698eb9f88215dbb3afe6",
@@ -3994,11 +3994,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The store covers the difference for them"
+       "text": "The exchange must become a refund instead"
       },
       {
        "id": "B",
-       "text": "The exchange must become a refund instead"
+       "text": "They get a store credit for the higher amount"
       },
       {
        "id": "C",
@@ -4006,7 +4006,7 @@
       },
       {
        "id": "D",
-       "text": "They get a store credit for the higher amount"
+       "text": "The store covers the difference for them"
       }
      ],
      "answerHash": "d9652153d6e43b9270153402",
@@ -4382,11 +4382,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "In your hand, so it cannot be taken back"
+       "text": "In the drawer, so it is safe right away"
       },
       {
        "id": "B",
-       "text": "In the drawer, so it is safe right away"
+       "text": "In your hand, so it cannot be taken back"
       },
       {
        "id": "C",
@@ -4406,11 +4406,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "$3.35"
+       "text": "$2.45"
       },
       {
        "id": "B",
-       "text": "$2.45"
+       "text": "$3.35"
       },
       {
        "id": "C",
@@ -4430,23 +4430,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Turn the reader toward them and look away"
-      },
-      {
-       "id": "B",
        "text": "Hold the reader still and watch to make sure it works"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Tell them to swipe instead so that no PIN is needed"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Ask them to say the PIN so you can type it"
+      },
+      {
+       "id": "D",
+       "text": "Turn the reader toward them and look away"
       }
      ],
-     "answerHash": "40ee86ccaba961e1c72a0fa7",
-     "sealed": "36ad2733ced98d0262a9e1a028b1bf7d604353432456248a81ed72a611c85fa79f83f7e4234525c88d62edca8cc8f5545eaaf2950c84781d11f2178f6d"
+     "answerHash": "3c8be08102e5126063956e6c",
+     "sealed": "dd426f025c66d8d19d9294a0557b46d5cd10be13b921dd52824a20a5f844b901def12806eb9f3def557c62d9ede3b43dd1fea5f884a1ed4bab5bfb5611"
     },
     {
      "id": "l9-q4",
@@ -4462,11 +4462,11 @@
       },
       {
        "id": "C",
-       "text": "Loudly, so they can hear you over the line"
+       "text": "To the next customer, so they know there will be a wait"
       },
       {
        "id": "D",
-       "text": "To the next customer, so they know there will be a wait"
+       "text": "Loudly, so they can hear you over the line"
       }
      ],
      "answerHash": "625d0b91b256e181f87e0440",
@@ -4478,11 +4478,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Charge them and tell the lead at shift end"
+       "text": "Leave it and give them a bit off something else"
       },
       {
        "id": "B",
-       "text": "Finish the sale, then give cash back from the drawer"
+       "text": "Charge them and tell the lead at shift end"
       },
       {
        "id": "C",
@@ -4490,7 +4490,7 @@
       },
       {
        "id": "D",
-       "text": "Leave it and give them a bit off something else"
+       "text": "Finish the sale, then give cash back from the drawer"
       }
      ],
      "answerHash": "9136445ee6777e58177530d5",
@@ -4502,23 +4502,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Take it from the next shift's float"
+       "text": "Report it honestly to your lead"
       },
       {
        "id": "B",
-       "text": "Add money from your pocket to match"
-      },
-      {
-       "id": "C",
        "text": "Leave it off the form, as it is small"
       },
       {
+       "id": "C",
+       "text": "Add money from your pocket to match"
+      },
+      {
        "id": "D",
-       "text": "Report it honestly to your lead"
+       "text": "Take it from the next shift's float"
       }
      ],
-     "answerHash": "0b709895375c0c9e31a533e3",
-     "sealed": "6a6a72e3e5eec869a9911b66638ef3de842bc6ecdb0c2d97bb52a7723eecc4532d5fc9314525128db9cb32141d4e0546cfad564fa18820cb89e214c8c4efeec6b77843598c9700976fdcd1153f5ab08fa1b40de4fe4c06dc8aa1390dfa"
+     "answerHash": "2188c4404510a22ef1c0b9ac",
+     "sealed": "2dfdd6ed6edc8b0316c1c73f749b416f821709d85c9b901b237eca14a6bb614d39f1edd6c11dd53b5330eee36f0367f508b59d7e8c4866ae812d964dacf0114d515f0d0ddb21d8cdf6898d8a3a7300cd12a1df469a52561a01c1f17dda"
     }
    ],
    "files": [
@@ -4881,23 +4881,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The name of the store's lead"
+       "text": "A customer's phone number"
       },
       {
        "id": "B",
-       "text": "The price of a loaf of bread"
-      },
-      {
-       "id": "C",
        "text": "The store's opening hours"
       },
       {
+       "id": "C",
+       "text": "The price of a loaf of bread"
+      },
+      {
        "id": "D",
-       "text": "A customer's phone number"
+       "text": "The name of the store's lead"
       }
      ],
-     "answerHash": "0f91458fe3e32fb378e8d299",
-     "sealed": "d82df575b859cbd0dba7dfbecbaf750f9a2c7bfb2ecb1cab53dc0b13172ede53cdf3b6ff92700d1cdcd73fc4faa7f734d6144fef7d1b7421b885caa5a4d4a14ab3e6a2c614efebc95e9f627881c59a256b9b9f257ccef946586ed2ed335cd65c61ccda325243af74d7cac24d0dc69bf2e219"
+     "answerHash": "3c7ce4f3e1d506d78b41b087",
+     "sealed": "84f5da2462de2d5755dd3e0e585d2de134bb6ef1721c9f466d5b5db911510e02fe59c7a59fad2bc243625a2ec3f10cb3f88c062dbb528657a21aeeb6b854b475e1c5c581402fddabb6e9c3270fd7ff27b6e8c4256e5823f5378dcd3eae83dd08580b54af043cf13f95c0ff910e8a64b63dca"
     },
     {
      "id": "l10-q2",
@@ -4913,11 +4913,11 @@
       },
       {
        "id": "C",
-       "text": "Do not check it, so no one in line hears it"
+       "text": "Read it out loud so they can say if it is right"
       },
       {
        "id": "D",
-       "text": "Read it out loud so they can say if it is right"
+       "text": "Do not check it, so no one in line hears it"
       }
      ],
      "answerHash": "1989b336a9588f3b43fb39c7",
@@ -4953,23 +4953,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The support worker"
-      },
-      {
-       "id": "B",
        "text": "Both, but mainly the support worker"
       },
       {
+       "id": "B",
+       "text": "The support worker"
+      },
+      {
        "id": "C",
-       "text": "The customer, directly"
+       "text": "Whoever speaks first"
       },
       {
        "id": "D",
-       "text": "Whoever speaks first"
+       "text": "The customer, directly"
       }
      ],
-     "answerHash": "98db24f3d2bf1bf9a9de9212",
-     "sealed": "701efb9a8beff18e869e7e96d1f65ab92a2f01d681910fbcc725b5c0ab5f7571d7b308aaa782ffb67dbc4ef0376585418e2b9d"
+     "answerHash": "5af95a6722d35f199fa2d659",
+     "sealed": "e44336915546d31a9484809a24e4731970c0b262aad5745995218cc7e902b69c940662fb57d80ff7f79a1a9267afb862d36b06"
     },
     {
      "id": "l10-q5",
@@ -4977,11 +4977,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask a coworker to help them instead"
+       "text": "Take the item and carry it for them"
       },
       {
        "id": "B",
-       "text": "Take the item and carry it for them"
+       "text": "Ask a coworker to help them instead"
       },
       {
        "id": "C",
@@ -5001,23 +5001,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Speak to the handler, not the dog"
-      },
-      {
-       "id": "B",
-       "text": "Pet the dog so it feels welcome"
-      },
-      {
-       "id": "C",
        "text": "Offer the dog a treat or water"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Ask what the dog is trained to do"
+      },
+      {
+       "id": "C",
+       "text": "Speak to the handler, not the dog"
+      },
+      {
+       "id": "D",
+       "text": "Pet the dog so it feels welcome"
       }
      ],
-     "answerHash": "09e1f60436e3f8ff69929e07",
-     "sealed": "10e5cd0decc00220cf0ef1bfa39f2346afc9c91690d8b4f1ac83d2f4d7da464baa711e5c4465c8b99e211643050f038c2a0e3c2b975c13b192030f8db569af79ee32725283c9b6c7222aced31be01ab5d074da6a50771a0a343f38bfdb229e"
+     "answerHash": "f68975e6d69d517fefca8b08",
+     "sealed": "8be87f04dabe2feeaa8c1e36781260ae5edfc20b3a7102fbdf9ec750703b20db51d46d27c56f3ce1d89792807e16bb222478a13a0bebd445c01f34df644f37de8bf61ee380353e6093309926a98b3b0c18168b002bf48dff504709878176f9"
     }
    ],
    "files": [
@@ -5375,23 +5375,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your role, the lead, who is on and special tasks"
-      },
-      {
-       "id": "B",
-       "text": "Which coworkers you like working with the most"
-      },
-      {
-       "id": "C",
        "text": "How many customers came in the day before"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The price of each item in your section"
+      },
+      {
+       "id": "C",
+       "text": "Your role, the lead, who is on and special tasks"
+      },
+      {
+       "id": "D",
+       "text": "Which coworkers you like working with the most"
       }
      ],
-     "answerHash": "eacc8f9911559848cc8b8982",
-     "sealed": "341e62ad78bd511abe2efe5f6a384087cf9a9fd0c7be50ec17d234b5539a62a8e7c7564def28dd84e5858912d5c4b866aa01ba61fc6f728afe40c94d38fa630e75edd5910c179544b4bda4d44ac124639a7dbd6497bced"
+     "answerHash": "0745dea15ff7ef705b4cd7ed",
+     "sealed": "5b40c051cd7791a2049fb43381b2182a919d5a4834d717a9448bb4d174e34d0b2be41047d79ab0b2ca8077c61d9eee6e42e39bf5c20f1ccd1966efcaf8d4eb4d64a67835d8237718731ca05ff288b105864f2fcc00151c"
     },
     {
      "id": "l11-q2",
@@ -5399,23 +5399,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A note left in the staff room"
-      },
-      {
-       "id": "B",
-       "text": "Who, what for and how urgent"
-      },
-      {
-       "id": "C",
        "text": "A polite tone and a smile"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A message on the team chat"
+      },
+      {
+       "id": "C",
+       "text": "A note left in the staff room"
+      },
+      {
+       "id": "D",
+       "text": "Who, what for and how urgent"
       }
      ],
-     "answerHash": "e504457b40cea8c3401597e9",
-     "sealed": "06e70a279236143ba739d62fdb6b59905bb0f815a2c88748333363540893a71e5023baf5abc31d1aec780f6a3fb5e55adef73218657b2c58c60480adff8cce30e9eccad88ab5d98aa9afbcccabeea2f3862b52f3ea1c25aeca610553828ac496e04fb1a4e0e2930184c9104dd8"
+     "answerHash": "da3d2b7c5dd6ccc1b46c3efe",
+     "sealed": "f4916f1a7eb5ba3779de78a4bc074236327835c0ca7b76d090b7ec2d00bcbdcad937b3075797c60e23389f5d60beb7632fdfe7d9cc91cc598dc6b5769cd4c6a5603c14a9a1a21de22572a10c087b3ebba35cf467b873351ae8b5a59c341e4f3ea9e1398ff4c71ea3f09f0ca44d"
     },
     {
      "id": "l11-q3",
@@ -5423,23 +5423,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Sorry, I'm busy right now."
+       "text": "Ask someone else."
       },
       {
        "id": "B",
-       "text": "Nothing, and keep serving."
-      },
-      {
-       "id": "C",
        "text": "I'm with a customer. I can help in two minutes."
       },
       {
+       "id": "C",
+       "text": "Nothing, and keep serving."
+      },
+      {
        "id": "D",
-       "text": "Ask someone else."
+       "text": "Sorry, I'm busy right now."
       }
      ],
-     "answerHash": "f0647ba0722c9d09c458cc56",
-     "sealed": "4530fb909e6d8f8a86f4c4153dd1a696c4613e850272ef86953a4691f81de988f28a5e77313621cb705379199b9ef6832b479f544a1bf536b3db36256b86832e013a747d05"
+     "answerHash": "b65a700432770784a954af88",
+     "sealed": "382ae393a653cd8299501b5fbc96b10c49c675ca8994d37b5913c85258771e1b0bcfb1cf2f98cf29242c9c799d4fa652e053a219a9d55524c53359488b9dd0212e781fc73c"
     },
     {
      "id": "l11-q4",
@@ -5455,15 +5455,15 @@
       },
       {
        "id": "C",
-       "text": "Tell the customer you will be back later"
+       "text": "Hand over anything that is open"
       },
       {
        "id": "D",
-       "text": "Hand over anything that is open"
+       "text": "Tell the customer you will be back later"
       }
      ],
-     "answerHash": "b142ba88e4096d7aa909a2eb",
-     "sealed": "ce8140d22be55a746d4a76d1035d82490e4e7ceb5610d4c60442c410138984eb8290bb16de4c05284596d50d5b4666ead4fa22911cd6bdbfdfa4139f7b6da1891f"
+     "answerHash": "8c4b1e0af63da9b284bf90a1",
+     "sealed": "f51cf1539d3845a484167f3ecc9c533d1d29d2acee7907ea69559083f7319e88316b6653378d743cd428f99592937b97bbd6ea228098bd593177636703e4a7a998"
     },
     {
      "id": "l11-q5",
@@ -5475,15 +5475,15 @@
       },
       {
        "id": "B",
-       "text": "Wait for your lead to give you a task"
-      },
-      {
-       "id": "C",
        "text": "Check your phone until it gets busy"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Chat with a coworker"
+      },
+      {
+       "id": "D",
+       "text": "Wait for your lead to give you a task"
       }
      ],
      "answerHash": "72afef85f86a02115ead32a7",
@@ -5495,7 +5495,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You're wrong, it's the lower price."
+       "text": "Fine, I'll leave it to you."
       },
       {
        "id": "B",
@@ -5503,11 +5503,11 @@
       },
       {
        "id": "C",
-       "text": "Ask the customer who is right."
+       "text": "You're wrong, it's the lower price."
       },
       {
        "id": "D",
-       "text": "Fine, I'll leave it to you."
+       "text": "Ask the customer who is right."
       }
      ],
      "answerHash": "e459c34b1a8bac81fc1c562e",
@@ -5881,11 +5881,11 @@
       },
       {
        "id": "C",
-       "text": "Counting the till at the end of each shift"
+       "text": "Writing a complaint in the store's complaint log"
       },
       {
        "id": "D",
-       "text": "Writing a complaint in the store's complaint log"
+       "text": "Counting the till at the end of each shift"
       }
      ],
      "answerHash": "ffeb1463f6c4f61d4f7a6081",
@@ -5897,7 +5897,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A price that is fixed and needs no action"
+       "text": "A call-back promised for 4 p.m."
       },
       {
        "id": "B",
@@ -5905,15 +5905,15 @@
       },
       {
        "id": "C",
-       "text": "A call-back promised for 4 p.m."
+       "text": "A price that is fixed and needs no action"
       },
       {
        "id": "D",
        "text": "Your opinion of a customer from the morning"
       }
      ],
-     "answerHash": "a670f0603d41b79307027bbc",
-     "sealed": "d12003e6e46b26dcfcdea31c191fade1a8f3a5996b69bc06f4dcecffb38b2ebdf458a9460a25e4c63cc65010938d48fb5ffe015a9d358047bf652961072a017cf623d393100c21ce2cde99a838848042876bc5af502dd97bca27db97657a6e485881"
+     "answerHash": "f22ff7af9868c8d7bd4fd164",
+     "sealed": "1060d8d91505a033b6ae6f6146dd761d9fac6d1b4c7529c1e0c66bd8e8415e5ee16f63a6e0834cf8e617d3ce546a26dff1e97e383e7ee9f1601893dae573c900c5a0547b70d49c6b831d454242b9d0e5140d12a00edcab6e2cecb6bd20ab753106e8"
     },
     {
      "id": "l12-q3",
@@ -5925,11 +5925,11 @@
       },
       {
        "id": "B",
-       "text": "Price changes"
+       "text": "Stock and equipment"
       },
       {
        "id": "C",
-       "text": "Stock and equipment"
+       "text": "Price changes"
       },
       {
        "id": "D",
@@ -5945,23 +5945,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Call Mrs. Bauer, 780-555-0182, by 4 p.m. Owner: Ravi."
-      },
-      {
-       "id": "B",
        "text": "Phone call, lady, about an order of some kind."
       },
       {
+       "id": "B",
+       "text": "Someone needs to call a lady back today."
+      },
+      {
        "id": "C",
-       "text": "Call back soon about the turkey thing."
+       "text": "Call Mrs. Bauer, 780-555-0182, by 4 p.m. Owner: Ravi."
       },
       {
        "id": "D",
-       "text": "Someone needs to call a lady back today."
+       "text": "Call back soon about the turkey thing."
       }
      ],
-     "answerHash": "193bdca7202a87740c0714f7",
-     "sealed": "71b5c0f83efe58afa3090d8250ee3b5f6b1ad061ddc09b188168b469e18c8512d63aaa0e540f4d94253e8d11ad2c96bed7da470ef46cd2"
+     "answerHash": "abb46d5606643982bbba5d75",
+     "sealed": "68e343aa300153f754c6c1ee86102c4a6db286587569b6887666497050c0327683772a78cfa41fa589a29e9dbb298bf7dca255615d6dfe"
     },
     {
      "id": "l12-q5",
@@ -5969,23 +5969,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It means you do not need to write a log"
+       "text": "It is faster than reading the log"
       },
       {
        "id": "B",
-       "text": "Talking catches things a note misses"
-      },
-      {
-       "id": "C",
        "text": "Leads do not read the handover log"
       },
       {
+       "id": "C",
+       "text": "Talking catches things a note misses"
+      },
+      {
        "id": "D",
-       "text": "It is faster than reading the log"
+       "text": "It means you do not need to write a log"
       }
      ],
-     "answerHash": "1814b43951e89296f2f56a60",
-     "sealed": "ecda73eb3c59315ad42343ec84a8a066df10b1c71ebf9b4d169aa4dc95ba38d20a0bf31b120651d778973cd63ae3e8c2c2a9ee8a274fd9cdbddff4e9614fa56a9e97057f6768"
+     "answerHash": "2af59f98c75a04c8306ff98e",
+     "sealed": "7280c13215380f97d1f9b9c0a918b867c5e94c4a22a0ede1858d327784b265637b74a45a487ad23c0166e92e4b773002f003470c1cfa65154bccc87b79e86a90a8576695791b"
     },
     {
      "id": "l12-q6",
@@ -5993,23 +5993,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Wait for the lead to check"
+       "text": "Pass them to the next shift"
       },
       {
        "id": "B",
-       "text": "Trust the log"
-      },
-      {
-       "id": "C",
        "text": "Check them yourself"
       },
       {
+       "id": "C",
+       "text": "Trust the log"
+      },
+      {
        "id": "D",
-       "text": "Pass them to the next shift"
+       "text": "Wait for the lead to check"
       }
      ],
-     "answerHash": "869da330112ad71143da3a58",
-     "sealed": "2e9481cdfaa3e3f0d8b566bc00b2ffaccdbebef68c44d06f3ca8649cdc7cc3e14461db79b2bfe946457bd09573062838ecf6bb75b4c738dd7fc8ad6f16499879ebecaf499e76b4f45295b42fa3302c2f48d045416c3c2ec1b6f4da23"
+     "answerHash": "5743ed8557be878f45d8ae52",
+     "sealed": "1844ab3eaa4a325a55f707880de65d3197ec3e3160baaec2dce510ba8ca697e50b131e16c7e6aceb452d46983e1fa316d3cc7c6cd5492829656ad459fa119bf0d1777c93947788df7852ac344b52036a88200074aa23ce6beda2c0ed"
     }
    ],
    "files": [
@@ -6357,23 +6357,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "At the team meeting"
+       "text": "After it happens ten times"
       },
       {
        "id": "B",
-       "text": "In the middle of a busy rush"
+       "text": "At the team meeting"
       },
       {
        "id": "C",
-       "text": "Soon, in a calm moment"
+       "text": "In the middle of a busy rush"
       },
       {
        "id": "D",
-       "text": "After it happens ten times"
+       "text": "Soon, in a calm moment"
       }
      ],
-     "answerHash": "029c38945ecf52338b08a373",
-     "sealed": "3e655a58124e6a7b3173ace72b48eec2c0684f18e720c844ff1989315f7d799711a12c3324fc1a957ca31537efbc0b9153aacbea6d43cf997df634338447e1e7c4dc6fee38b56521201d02096fef9f"
+     "answerHash": "f99b8097b333bc0123bda9fa",
+     "sealed": "87c8cfef1741d5c576f90b438c9cc35a1688dd999e6c1d4334351350a1bea2dd70ab75ba273a9fb8d5c3f6a130409d6b1e48f32038a01ea5681a883b6cb2cc3907b2b8273412029c4fbd8d7cb15e86"
     },
     {
      "id": "l13-q2",
@@ -6385,7 +6385,7 @@
       },
       {
        "id": "B",
-       "text": "A regular customer you trust"
+       "text": "The coworker, in private"
       },
       {
        "id": "C",
@@ -6393,11 +6393,11 @@
       },
       {
        "id": "D",
-       "text": "The coworker, in private"
+       "text": "A regular customer you trust"
       }
      ],
-     "answerHash": "5fb4dd564a246c668dfeb4aa",
-     "sealed": "d4f668a9c192b15a809197c5380a35c58fe9aaf38c301398ae9795ddcea219d496f928dba37e10f52d4f063d0c533ce9dbfcace192f7d9615527e70e1621e31dd156e8540af3467d58a6e2f485b4e51100ecdca36f67f738d6"
+     "answerHash": "f73add88f438b11e005bc5e8",
+     "sealed": "12eea6b9a01cac7d59a31e2734fbc1c1c91fd7428b52ee7b00bb3b7ffb91f4065e205a348cf632b788e5c8d38466d4999b187cd53883b326fcf9f273b354270f84747252c0cc443a03d9cb37265bb2908d9b6f190bbaaf10d3"
     },
     {
      "id": "l13-q3",
@@ -6405,23 +6405,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The bottle returns were full twice this week when I started."
-      },
-      {
-       "id": "B",
        "text": "You don't help with the bottle returns."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Everyone says you don't do your share."
+      },
+      {
+       "id": "C",
+       "text": "The bottle returns were full twice this week when I started."
       },
       {
        "id": "D",
        "text": "I'm not mad, but you need to do better."
       }
      ],
-     "answerHash": "36de743264b2a73d474a53ce",
-     "sealed": "b06ed3b34c2fc9f7a81c36e8d640069a8f57c02e98daa3f73fb73ce5378ea97ff080c249237ead985a4186c0f774c0954364915802e152315eafd1a98dc063d1d56eff8e9aef4dea56355946e0"
+     "answerHash": "ec25957baba8bf88f1821bbb",
+     "sealed": "f0510627f355f3e7c0c4e5e9504aa0db38abc31854dd4cd2ffd99630d5285bc13b6272599ca2d6e25be04b3455a968016215f8313a24b2e51b852cf5801be1fe34cc1550d1cbfa4dfb5786a319"
     },
     {
      "id": "l13-q4",
@@ -6429,23 +6429,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A story, a joke and a request to change"
-      },
-      {
-       "id": "B",
        "text": "What happened, the effect, what you would like"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Your feelings, their faults, and a warning"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Who is to blame, why, and what they owe you"
+      },
+      {
+       "id": "D",
+       "text": "A story, a joke and a request to change"
       }
      ],
-     "answerHash": "f692d36c10bd29fde2cb59db",
-     "sealed": "a85928d99aff597482260da2f80debe2cb9e5041f24a784295fccf5a8c04acbcd8f4718f789fa44447ed150a0c643e57b7aeb55e8f9199f74e5c03e51a2ad2dc05b01f0aa8be3587229a9534ec4e1e237b7f22342c"
+     "answerHash": "72c9afed9746778422c12b80",
+     "sealed": "9fcf7cdbec8970339c6994d216a2ed3e698b742e237448beebd271fc666bb2ceb287b054e6c28b361c5960897bb88f78bf3e312ac7b181de3e5406b13051d7c484585f4fd6c1e0e8411c65a6514b30334b6454b445"
     },
     {
      "id": "l13-q5",
@@ -6453,23 +6453,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "With one person saying sorry"
-      },
-      {
-       "id": "B",
        "text": "With a note to the lead about it"
       },
       {
+       "id": "B",
+       "text": "With one person saying sorry"
+      },
+      {
        "id": "C",
-       "text": "With a next step you both agree to"
+       "text": "With a promise not to talk about it again"
       },
       {
        "id": "D",
-       "text": "With a promise not to talk about it again"
+       "text": "With a next step you both agree to"
       }
      ],
-     "answerHash": "19fa793e8e2e3acf263e24fb",
-     "sealed": "6e43f7de53b0573ad4b9097abd027383bd06ff525f631a48eff37d53a0c8df243c1e99dbac3cb0d8a410e4b78d256aee654124"
+     "answerHash": "0f35cc8ac5ceb0ec72b089ad",
+     "sealed": "4ce3f91485e3fd8641d796001c514bf754c9a23d807a921b92a96314a148ccd820993bb7957a141e3f892b6b89d6019d33896d"
     },
     {
      "id": "l13-q6",
@@ -6477,11 +6477,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Make a joke back to show it is fine"
+       "text": "Ignore it until it stops on its own"
       },
       {
        "id": "B",
-       "text": "Ignore it until it stops on its own"
+       "text": "Report it the way your workplace's plan says"
       },
       {
        "id": "C",
@@ -6489,11 +6489,11 @@
       },
       {
        "id": "D",
-       "text": "Report it the way your workplace's plan says"
+       "text": "Make a joke back to show it is fine"
       }
      ],
-     "answerHash": "fb99d003713c96ac20694eab",
-     "sealed": "545ce23f5ba867ac09b216a26bf62337b94da35671ecc295eca0c35497ea1639aebab0d3e7e40a3fd98ecd4a22db0a633174ad9bb8cfe961867912c9ce75a60a878392f3f582b815c446a52cb4147ba0348b6f699932301163"
+     "answerHash": "b174e4fd33ea8d3a89e3613c",
+     "sealed": "2a4cf24b8ad2224c89d209286cfae5241c5fab2cd615fdcfce9153848af3522cc881c851bf9645b97a9ae478d4a00c46e9f823ae5fb9792a1864f6fe803eea18ba871a24002c3e013dd893ebdf14a0f028618400bd52c458ce"
     }
    ],
    "files": [
@@ -6869,11 +6869,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Not making a single slip"
+       "text": "Doing all the tasks without help"
       },
       {
        "id": "B",
-       "text": "Doing all the tasks without help"
+       "text": "A few strong habits that hold up"
       },
       {
        "id": "C",
@@ -6881,11 +6881,11 @@
       },
       {
        "id": "D",
-       "text": "A few strong habits that hold up"
+       "text": "Not making a single slip"
       }
      ],
-     "answerHash": "c4c9f0afe51817d39847043d",
-     "sealed": "97dbe6065feb313f02e409d375ff9cf681051bd2fcbffdfc2b9a8134608e257095e0ee1214d8630d80578463da12a0a10ec48289931266022140041ea5287edcce72f31f44b85677add3e92f92ae1755df14eadb66b8b99e2eb1d43b5310c6f8e1f3384d632d"
+     "answerHash": "f2309dcceb3ed186b4397053",
+     "sealed": "7e75db2aafe980af38ba835f65f01aebfaf90e5e76aa6d89b8086f3fbfb862d03eb96e946a126af405f0cc205370b73f0c85823d051f1ccc40a737c59f80e55e8700cddd8a18eaabfe266000bfbfecd761f3905b919273f69aa5c4d01ceee5ba7f492be05698"
     },
     {
      "id": "l14-q2",
@@ -6893,23 +6893,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Read the handover log"
-      },
-      {
-       "id": "B",
-       "text": "Take your first break"
-      },
-      {
-       "id": "C",
        "text": "Check the sale flyer"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Open the till for the line"
+      },
+      {
+       "id": "C",
+       "text": "Read the handover log"
+      },
+      {
+       "id": "D",
+       "text": "Take your first break"
       }
      ],
-     "answerHash": "6c22c85c6da39d80714290c3",
-     "sealed": "9773de23f0f50fb7c89b4d4098c634cde11eb0dc38ab5ae6a9f7c36dd68407cd5756313a8049517ad17182f0d550bbe4fb9a5999e6c33081430a0598fe3936a4208bd300cff9e3161cda1275f05e92ff31"
+     "answerHash": "0ed3df9d4edb8a26a3cbbbc3",
+     "sealed": "3567c7e8832c95a1c67cfcddbbd02a5ab67f290316e5f1146b62f3ab9eb6482d9abf396944aca4a07ae793685b3db6cca09f49eb10f96eca774203c3ab9cc07ea4cae9163b7ecf7394160be4afb5d33346"
     },
     {
      "id": "l14-q3",
@@ -6917,23 +6917,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Let it go, since it is already late"
-      },
-      {
-       "id": "B",
        "text": "Call now, between customers"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Leave it for the next shift"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Wait until the line is gone"
+      },
+      {
+       "id": "D",
+       "text": "Let it go, since it is already late"
       }
      ],
-     "answerHash": "9b91ab6a11851785680799d8",
-     "sealed": "30ec89c1315f58300687da3dcfd3f49a3323f3b907abdca9c2f10e50473b7bda2d73885ce3f74c0992e9ecc9225f22ef48d6c47559e818135e7942"
+     "answerHash": "85247582cb8431105afe8a81",
+     "sealed": "5609dda826ea9904dc48492ef44bdfddf22eb32cdf7bb634cd7065f1940d5e732850eddc56eeb0330753954c9cefeed885db3040ce127af1877f41"
     },
     {
      "id": "l14-q4",
@@ -6949,15 +6949,15 @@
       },
       {
        "id": "C",
-       "text": "Write a short fact line in the log"
+       "text": "Tell the next customer what happened"
       },
       {
        "id": "D",
-       "text": "Tell the next customer what happened"
+       "text": "Write a short fact line in the log"
       }
      ],
-     "answerHash": "8e183daa22bbbff72891a15a",
-     "sealed": "5d7901a574e1b91e54322639df8b4c3de71a8560b99c17d119235797f711286f53d6dcde84fb6d3208848b2e825d1bc410e0a081cdbf40cb9a77b488fca810a616f67ddca725441b861f3cdaa24d29b4591e635f"
+     "answerHash": "12122e328967435b0445f126",
+     "sealed": "c6a1f481c74dcfaacf3bd5c0022d8147bf30d4edd0446dedf6cf879df11e2281c774c6d4179ee9f7ad1000ad20b24200cd6b35c83ad5c9329484b97a751ce27e3eae9a6742d4d06856ef5b94f9c97dcb2b5392a3"
     },
     {
      "id": "l14-q5",
@@ -6965,23 +6965,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Score yourself once and stop there"
+       "text": "Pick one or two habits to work on"
       },
       {
        "id": "B",
-       "text": "Use it to grade your coworkers"
-      },
-      {
-       "id": "C",
        "text": "Ask customers to fill it in for you"
       },
       {
+       "id": "C",
+       "text": "Score yourself once and stop there"
+      },
+      {
        "id": "D",
-       "text": "Pick one or two habits to work on"
+       "text": "Use it to grade your coworkers"
       }
      ],
-     "answerHash": "76b6b766dbb31ff7004e2658",
-     "sealed": "ea3ec42871ba72d28cbf222a9300d183a76754ea20d4cc7b4a148a8ff89bf565023f06a4fe90ee65cd990b219e1090658d4900ddf020e63a680059a8"
+     "answerHash": "6023301379d75f15623baf51",
+     "sealed": "12116828316f07aae9202730b2eb194ac3cf690fc3ecf24c11af363b45dd80e5e4086b3d5e44cab91e1489418f6827e05e1e6883bd3419eb0f7c3c81"
     },
     {
      "id": "l14-q6",
@@ -6989,7 +6989,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Name the skill with an example from work"
+       "text": "Write the names of the stores you shopped at"
       },
       {
        "id": "B",
@@ -6997,15 +6997,15 @@
       },
       {
        "id": "C",
-       "text": "Write the names of the stores you shopped at"
+       "text": "Name the skill with an example from work"
       },
       {
        "id": "D",
        "text": "List \"people person\" at the top of the page"
       }
      ],
-     "answerHash": "61bd883436245ab998bbd81d",
-     "sealed": "393fee5f128230a923296bcb3e382daf713cf6c79274b7c378005aa82d502589e2034791fc94cf490af017ca55a622f5d9d0566167976c44e723ad73c4a96a0d6cea35712cba10be6c92ab2ee34e49f5ea4d6dd4892c25ec9a80ada1c8cb76204f9b6249449d4c374cc284e071e2a50c4656a65dbd"
+     "answerHash": "7eb4e36a10a14a2e9e021377",
+     "sealed": "a3f91e11fedb2b3efdb64bd8715fabddf7ea9bea87bff5250195e025a5cfb48a69c91bb31f1db7fb675e0874294ff2458c37f9c97d221eeb32d7c274477c951021f0c76881c86ecf09480490820eab7302229a8bb1f94877dd5eb4f819a6b6bd8f40fce89261c4627d290dedfe7fd2ea36f9e0e13c"
     }
    ],
    "files": [

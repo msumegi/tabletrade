@@ -370,23 +370,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Eight digits, often written as two groups of four."
-      },
-      {
-       "id": "B",
        "text": "Six digits, often written as two groups of three."
       },
       {
+       "id": "B",
+       "text": "Eight digits, often written as two groups of four."
+      },
+      {
        "id": "C",
-       "text": "Nine digits, often written in three groups of three."
+       "text": "Twelve digits, often written as three groups of four."
       },
       {
        "id": "D",
-       "text": "Twelve digits, often written as three groups of four."
+       "text": "Nine digits, often written in three groups of three."
       }
      ],
-     "answerHash": "58a1bcc39b531923f348b32b",
-     "sealed": "00f5299d69a0630b087614fc4e7278285e57f30334c3f81942b72362abfdb9821e2c5231715c9af31b6bec201f01f1ecfe777ab59180b1ab3f8e66e9a806323e8629559958a62edbce4489cac1aa3d"
+     "answerHash": "0b0ed48a1308f00f85f52fc0",
+     "sealed": "e58f81e1655969250337f1de831cccfa183cc66b4e9341f6b85db94ee3c7f786bc8cf4cd49a4ca1b610dd46648687fe104d287217a042d90601dc26e7cff71188e62cd9d77e856e3e44faadd5fe365"
     },
     {
      "id": "l1-q2",
@@ -394,7 +394,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A bank issues a SIN with a new account."
+       "text": "A private payroll company issues a SIN."
       },
       {
        "id": "B",
@@ -402,15 +402,15 @@
       },
       {
        "id": "C",
-       "text": "A private payroll company issues a SIN."
+       "text": "Service Canada issues a SIN."
       },
       {
        "id": "D",
-       "text": "Service Canada issues a SIN."
+       "text": "A bank issues a SIN with a new account."
       }
      ],
-     "answerHash": "5279cfb51f7cefbc13c597e6",
-     "sealed": "6422d0a51041f6a842a347e7d263267b789a5cea2656a000fdbacd2aa2f388cfeb28e2b827ad545d2e6017319fb60e0fbd9ae525d8c0829cd632d9f343a89d6f925160e7bb2eb0fae11bbbfef7"
+     "answerHash": "e984b128ee1c5789be71c024",
+     "sealed": "67978baa85fba4a8a977d37d288d9409e1b17c7a215afb25ffcc1a02b31f83cadb845e400ed08cddf4ef0acccf191fe3a208e652d14a8d1658a22b6326bc897f0ef0f774e1891debd2483bb201"
     },
     {
      "id": "l1-q3",
@@ -418,23 +418,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Work, taxes and some government benefits."
-      },
-      {
-       "id": "B",
-       "text": "A locker code at a workplace."
-      },
-      {
-       "id": "C",
        "text": "Everyday ID at a store or a concert."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Work, taxes and some government benefits."
+      },
+      {
+       "id": "C",
        "text": "A passport number for travel outside Canada."
+      },
+      {
+       "id": "D",
+       "text": "A locker code at a workplace."
       }
      ],
-     "answerHash": "7a62e56969df942c18f5b737",
-     "sealed": "b633d9f96bb649f868e3a9434659eef895ca4d5f9eed09e103efc5e7528f22b47aa1b2dddf0d8e77bbc3264e4ec89b8dbe3972184cd96acb73ff4b15016eb0382537a3fef26a2652ad4faa26c627114d9824272b2cb0"
+     "answerHash": "3a87345ba9f5bc45e626e4a5",
+     "sealed": "5fb8423f1c7ae1a6b8722ba7d532870037a3a0c4ddaad81782710e97cdf2ac9c7a338f8bfa5556f29aa9a719c443884ae285ff598702f627da258fe3060b087da9f4bf0ad60e60370c230c6c9eaced046c77a1686036"
     },
     {
      "id": "l1-q4",
@@ -442,23 +442,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "No, because a driver's licence now replaces a SIN."
+       "text": "Yes, if a bank asks you to show a plastic card."
       },
       {
        "id": "B",
-       "text": "No. A SIN letter or a digital copy is the usual proof."
+       "text": "No, because a driver's licence now replaces a SIN."
       },
       {
        "id": "C",
-       "text": "Yes. New applicants still receive a plastic card in the mail."
+       "text": "No. A SIN letter or a digital copy is the usual proof."
       },
       {
        "id": "D",
-       "text": "Yes, if a bank asks you to show a plastic card."
+       "text": "Yes. New applicants still receive a plastic card in the mail."
       }
      ],
-     "answerHash": "3da4fce01e0a0019fc63936c",
-     "sealed": "c6febb2edaa7376590b81c40a27d2956246987dd3641e34f677a504087d5ece55cdfa1555b6528e4794d0846ad33f8a53a49502bbcbf25418ae9aeea80997121e2e1a13f0c6285db29f425067989fd9a207c9545221b0e1782d8e8b7f2ba33b9264a8ef51b12"
+     "answerHash": "ad3f5d5d059568f7396cfc76",
+     "sealed": "0e3fe56a00a35fc777220490cb85b56add8cfe94f70905bfc8c5f86717d3b98606613bb3becb5200dd61546ca43c65a3563659a8131c3808644fd04145fb8b6d0f723176ec59715ab929dbb21d1692a9cab554a549944ad35acae65f1a6b94d4f68ba88a83c5"
     },
     {
      "id": "l1-q5",
@@ -466,7 +466,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Service Canada will cancel a SIN that appears on a résumé."
+       "text": "A SIN is not everyday ID, and a résumé can be copied widely."
       },
       {
        "id": "B",
@@ -474,15 +474,15 @@
       },
       {
        "id": "C",
-       "text": "A SIN is not everyday ID, and a résumé can be copied widely."
+       "text": "Service Canada will cancel a SIN that appears on a résumé."
       },
       {
        "id": "D",
        "text": "Employers are banned from ever seeing a SIN after hiring."
       }
      ],
-     "answerHash": "6cc1b44d1b39c004c42db3c5",
-     "sealed": "a8173a5dac350ec909831845f8702470d02928a14db70af8bd980a0fe0735cb9cc722d015fb1802edbfe85291ece1c1d237553740d66e2810a630b676a8165c95e773b4a03"
+     "answerHash": "092c03e162ccb21d6105e419",
+     "sealed": "0330597fa601f9e95988730b1d3346f9b9743d3df3540827729bbeded83c141e15bb7661871a1353de35dbb576137be610a8a3e5c8c7c9dd52050baf3af634faf07df5880f"
     },
     {
      "id": "l1-q6",
@@ -494,7 +494,7 @@
       },
       {
        "id": "B",
-       "text": "Post your name in a public forum and wait for a reply with the number."
+       "text": "Look in a safe place, such as a tax slip or My Service Canada Account."
       },
       {
        "id": "C",
@@ -502,11 +502,11 @@
       },
       {
        "id": "D",
-       "text": "Look in a safe place, such as a tax slip or My Service Canada Account."
+       "text": "Post your name in a public forum and wait for a reply with the number."
       }
      ],
-     "answerHash": "6e027454beb76064cad83d3e",
-     "sealed": "dc2d7631df6babbd834a66b240cea6784c4ebc36a4a1e79ef1d397803e215a52e00fff2bac27e8b1665a3d17293abf39b5c7a3e3953704955b767f7062f9ca75750deded9000053d339066f1427762c7b8d669b1172129c75f01d794d71bebeded8aaf2bc6fc"
+     "answerHash": "5ce25c97377f0afc415ca1f5",
+     "sealed": "c6b72e82ec6028fe16d717428c881a5d1d6da42cb8bedfdabed625db44f43a30efd589cf8efa125948e43f4476230df0a722db5d182a6a48a92db519441946a83fe3d9c45c2c6fd1c8c92aab42903a03d2e3ff08535379aae2069ab70a034cc9b817b290bbf1"
     }
    ],
    "files": [
@@ -826,23 +826,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes. A first SIN has a set government fee."
+       "text": "No. Service Canada paths do not charge a fee."
       },
       {
        "id": "B",
-       "text": "Yes, if you apply in person at an office."
-      },
-      {
-       "id": "C",
        "text": "Yes, if you already have a temporary SIN that starts with 9."
       },
       {
+       "id": "C",
+       "text": "Yes, if you apply in person at an office."
+      },
+      {
        "id": "D",
-       "text": "No. Service Canada paths do not charge a fee."
+       "text": "Yes. A first SIN has a set government fee."
       }
      ],
-     "answerHash": "de3ec0a4c5e71f75973e2792",
-     "sealed": "5bf9994b807f492fa73d5ced02e5cb4df15fc95cb725ac49839b768ce35bb801d2d5b9eedf6de81b5ba0d9cfcaf206d444738a98994d42374b92dfd0992e25a3"
+     "answerHash": "184c344559ae169092b23c44",
+     "sealed": "5dbf37186a33b0e764dd9ca3944c47c04fd2328bf71de8c9d562226bf4bc4bc61ca3b6a7c3b6df0e272dcf5125072ea4b51616eada32c0c04574bb53b3792121"
     },
     {
      "id": "l2-q2",
@@ -850,7 +850,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Online, by mail, or in person through Service Canada."
+       "text": "Through a private website that charges a rush fee."
       },
       {
        "id": "B",
@@ -858,15 +858,15 @@
       },
       {
        "id": "C",
-       "text": "Through a private website that charges a rush fee."
+       "text": "Online, by mail, or in person through Service Canada."
       },
       {
        "id": "D",
        "text": "By calling a phone number that arrived in an unexpected text."
       }
      ],
-     "answerHash": "5dfb235a5b2173ccc0429d8d",
-     "sealed": "53a69abf5130804ca66b642a54541d7d8c6621fa030b4afe8e914004e750f980ac91b5e336dd2f51863b86ae1fd38fd5dc6ac204066c12c2132b3ac84d9cda0756eb52f2a35721b854"
+     "answerHash": "e87f5f26aeffff8fbe407c6a",
+     "sealed": "0bb5521cf23eaad68c0762700b45826f58305338d69fa2760fb1d4491c46070506c8e2c7e7eabe1ea2032b188eb4f1b48e440d3287040f1c4ef44fd9a7902705ae3928a9f4b76890c0"
     },
     {
      "id": "l2-q3",
@@ -874,11 +874,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A second set of six digits issued by a bank and printed on a debit card."
+       "text": "A plastic card that stays valid after the permit ends."
       },
       {
        "id": "B",
-       "text": "An expiry date that should match the permit that allows work."
+       "text": "A second set of six digits issued by a bank and printed on a debit card."
       },
       {
        "id": "C",
@@ -886,11 +886,11 @@
       },
       {
        "id": "D",
-       "text": "A plastic card that stays valid after the permit ends."
+       "text": "An expiry date that should match the permit that allows work."
       }
      ],
-     "answerHash": "8f87c2f41b2d72e2c9abb7dc",
-     "sealed": "1ae55791a603be0684345b51d35d76b470d1a19c7826e34f686f4baffc6aa03fd23a285ef669e80da39ee1b655ab3e33a951b66aea38b7da6815038211105a07daca51f185736f1557c467225b9a4a60cd89d48abb757fb97bdc80888cfca9"
+     "answerHash": "115725a27ecef1f2f1aa69a0",
+     "sealed": "19b2f59b1accd00d23009d5e6684fbec50c0dda277cdc078b71fe89a5fb498cc0e33c316cef91365202e9bb80d0af6f950bc73d9ed11d2fb22d193018d901f1ae7140627279342fec59252d11d69296260fdbad49624ca74b82808609165e4"
     },
     {
      "id": "l2-q4",
@@ -898,23 +898,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Pay a private site to invent a second SIN and mail you a new letter."
+       "text": "Request a SIN letter, or view it in My Service Canada Account."
       },
       {
        "id": "B",
-       "text": "Use a friend's SIN until the copy arrives, then switch back."
+       "text": "Pay a private site to invent a second SIN and mail you a new letter."
       },
       {
        "id": "C",
-       "text": "Request a SIN letter, or view it in My Service Canada Account."
+       "text": "Use a friend's SIN until the copy arrives, then switch back."
       },
       {
        "id": "D",
        "text": "Apply again as if you were requesting a first SIN."
       }
      ],
-     "answerHash": "f925af2318c14ca5c0e91396",
-     "sealed": "b7aacc0ab4778376d727b99c7da6a21ded09bfe8f341fdf1957ef953677c0e4f5b3ff2835ed0f7b0ceed83da9bd149196cf3c8da76791099d24730b0b39cf1716978d928cebbef79a81c11287c30644b845300a7ee8a52ab0f998d8ab14ddcd5b30e1b0341ca3eb86b973cb023c36900c9bae1294baf62f447"
+     "answerHash": "056953be1883e5d4b1d715fc",
+     "sealed": "b2d663c1756e45b241b2f85562246682db1452571b3aef2778f130e9ceb02ea78ffd4e9b931e5a2e522d661d625ce6019a2a0c91e715261d05d38b2b771831496fdb8a93e836b94322c340bc2ee854cb19beddd2564b5f8f016282fca9301aacf517ef0a448b223a77c6ff8ad236fec4d09d1427d2a97257f8"
     },
     {
      "id": "l2-q5",
@@ -922,15 +922,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "A store loyalty card and a handwritten note that states your address."
-      },
-      {
-       "id": "B",
        "text": "A photo of a SIN you found online, plus a store loyalty card."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A résumé and a void cheque from a bank, with no government ID."
+      },
+      {
+       "id": "C",
+       "text": "A store loyalty card and a handwritten note that states your address."
       },
       {
        "id": "D",
@@ -946,23 +946,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The change must appear on the permit."
+       "text": "A landlord must initial the old permit."
       },
       {
        "id": "B",
-       "text": "A friend must email Service Canada for you."
+       "text": "The change must appear on the permit."
       },
       {
        "id": "C",
-       "text": "A store clerk must stamp the old permit."
+       "text": "A friend must email Service Canada for you."
       },
       {
        "id": "D",
-       "text": "A landlord must initial the old permit."
+       "text": "A store clerk must stamp the old permit."
       }
      ],
-     "answerHash": "75664dbd004ac6d2004ade29",
-     "sealed": "3ba2418f18cb27daa42a902f487ec6f87d661c2510fa6f278673a594cf932aff5c08c2959c73460c75f14eb10fd714a5c5ba134eebe51a94be6702126598cf81430b6c16395d43be5bb6ee9685ac61a0cfe1aa"
+     "answerHash": "610147a4f75035a6cd3424c0",
+     "sealed": "a4269082c50eac543dd855ad40e2033c28436e200e2c3106aadd1704aa42d3562b24fe5d95e6c6ba00fd0ce7b156690b15b11beb2d7f6fae8f2f3adf54c1990477f265d0f7f6ea4d412503c46645123e8fddad"
     }
    ],
    "files": [
@@ -1280,15 +1280,15 @@
       },
       {
        "id": "B",
-       "text": "On a public résumé posted to a job board, so recruiters can start payroll early."
+       "text": "On a store return form, so a refund can be paid in cash."
       },
       {
        "id": "C",
-       "text": "On a job application, even before an interview."
+       "text": "On a public résumé posted to a job board, so recruiters can start payroll early."
       },
       {
        "id": "D",
-       "text": "On a store return form, so a refund can be paid in cash."
+       "text": "On a job application, even before an interview."
       }
      ],
      "answerHash": "69b566259c258eaa60b37821",
@@ -1300,11 +1300,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A new employer setting up payroll after you are hired."
+       "text": "A bank reporting interest income that must go on a tax return."
       },
       {
        "id": "B",
-       "text": "A landlord asking for a SIN on a rental application."
+       "text": "A new employer setting up payroll after you are hired."
       },
       {
        "id": "C",
@@ -1312,11 +1312,11 @@
       },
       {
        "id": "D",
-       "text": "A bank reporting interest income that must go on a tax return."
+       "text": "A landlord asking for a SIN on a rental application."
       }
      ],
-     "answerHash": "e80ee77efeb80fe3c6ab2e89",
-     "sealed": "5452c8c5278ce3b8816a35dd54d6dfb3f0f0b3cec2c826eadbda429a4eb5812d86eb686c7a80bfa93b14cf68730aab5a7b02e77f22618cd87830afdd6ca6d720873eb0f79f5483c0325a5bfa49c25a80dbf914c004e19b023bf6e968b73d460659ad0e9a7b1adcbbee9e9cfad1920e8458fdaead9cd503eaea1ada60df29929f"
+     "answerHash": "dea3139c129c5117f1dbf649",
+     "sealed": "8bbefe163808e9be4b4d389e6dc7b0945b17a6abd0bb72aae527f1d2eb6a0ee098d6e2bdb5f0a4303b9ca980d746ba7df1c26c42d8672f73936b6e917a5251c7cbc785a585befd19f7ce202f4726dea1239771f377b6347fb9d2d347ec0f7e777311fe6c2b42eeb8e92236d11a8a1ac13a733fd5e17467f5e6b5551eea5297a8"
     },
     {
      "id": "l3-q3",
@@ -1324,11 +1324,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "On a sticky note on a shared fridge at work, where co-workers can see it."
+       "text": "In a wallet you carry from day to day, next to a debit card."
       },
       {
        "id": "B",
-       "text": "In a wallet you carry from day to day, next to a debit card."
+       "text": "On a sticky note on a shared fridge at work, where co-workers can see it."
       },
       {
        "id": "C",
@@ -1352,11 +1352,11 @@
       },
       {
        "id": "B",
-       "text": "Email the photo to as many friends as you can."
+       "text": "Post the photo in a workplace chat so it is \"backed up."
       },
       {
        "id": "C",
-       "text": "Post the photo in a workplace chat so it is \"backed up."
+       "text": "Email the photo to as many friends as you can."
       },
       {
        "id": "D",
@@ -1372,7 +1372,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Follow the fraud and identity-theft steps on canada.ca on canada.ca."
+       "text": "Apply for a second SIN at once, with no other steps."
       },
       {
        "id": "B",
@@ -1384,11 +1384,11 @@
       },
       {
        "id": "D",
-       "text": "Apply for a second SIN at once, with no other steps."
+       "text": "Follow the fraud and identity-theft steps on canada.ca on canada.ca."
       }
      ],
-     "answerHash": "c7d602c4a383e024e3f2d135",
-     "sealed": "7c3a8fbe85bdae314f33ff11694e1708a2e1b435b6d980a681110dd1c0cfa0a62a1287083aa01f52605e4975d0dbd37e43a15160bee4128f1dfa552dd6f23c02486be630fac36d9ae6f98e09e5b0d932b29da2cde5b8c60bbdabcc57d8073ca541c177"
+     "answerHash": "00015c1b394753cf8b042c8f",
+     "sealed": "88bb703a3f757f86005df3b83317b3d3d30a183e20fc4857db9418f90a24c01ececcbcaa813d23ece931464999b8bc1327884caf28478ef49306301b19bab7eacc68aa73e6c89043c1f3795cd7757edb213ca5dfe9e735fb4db637f8382d181aba212d"
     },
     {
      "id": "l3-q6",
@@ -1791,11 +1791,11 @@
       },
       {
        "id": "C",
-       "text": "A reminder, after you signed in, that a T4 is ready to view."
+       "text": "A form you downloaded yourself from a canada.ca page."
       },
       {
        "id": "D",
-       "text": "A form you downloaded yourself from a canada.ca page."
+       "text": "A reminder, after you signed in, that a T4 is ready to view."
       }
      ],
      "answerHash": "b82b42620da5759b2f85284f",
@@ -1807,23 +1807,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Send a notice of assessment after it processes a return."
-      },
-      {
-       "id": "B",
-       "text": "Publish canada.ca contact paths on canada.ca, which is something the CRA or Service Canada do."
-      },
-      {
-       "id": "C",
        "text": "Threaten arrest by text and demand gift-card payment in a few hours."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Send a notice of assessment after it processes a return."
+      },
+      {
+       "id": "C",
        "text": "Ask you, after you sign in, to check a slip in My Account."
+      },
+      {
+       "id": "D",
+       "text": "Publish canada.ca contact paths on canada.ca, which is something the CRA or Service Canada do."
       }
      ],
-     "answerHash": "f2c67a598c9c7aedd1b7b5a3",
-     "sealed": "e94997374fbf8d8c2e7110d41272ba54f64075ab5f5467bf50afcb8d6aba3d0e0b6e1cb79e35a0c66e1dbbf62f37d0c48f63f82ed93402f7d380deef4db1c1623c493f62cd"
+     "answerHash": "b933c0bb83c282e3331c7b42",
+     "sealed": "090f47f6bd1e80f3a49e83a47d0372252e1aa9df8aefefa698faf1eaf9160430b2b84b7f9497bbcfeab2d2ec7a73292933abc63d732aa0097fde1d454f9f9d441acbb38c4f"
     },
     {
      "id": "l4-q3",
@@ -1831,7 +1831,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Read your SIN out loud so the caller can clear your file."
+       "text": "Stop, do not pay, and check through pages on canada.ca."
       },
       {
        "id": "B",
@@ -1843,11 +1843,11 @@
       },
       {
        "id": "D",
-       "text": "Stop, do not pay, and check through pages on canada.ca."
+       "text": "Read your SIN out loud so the caller can clear your file."
       }
      ],
-     "answerHash": "636bc145ce5b14fe9be4772a",
-     "sealed": "1f668ffc526b154e59e5c2cfb09ce617bfbec57797d331fe945c9af11b5fee083cabfb31803aa67cd2ca6d04654ca063f58bab5d4ec578375ca2c2fc914f14d0459190812059dbed84109c06855626f2c53da3fe"
+     "answerHash": "8b622145d7159ad003134bd8",
+     "sealed": "72a13ce2a52359a0a6cbc8f78ae744d29ddee12e0b4f82b1dc242c1e66917236d40a883316f3dee686326b3a32453e3b400cba636913b295e92dbd12fc0d9870d3c469c2d354bad74d2c2fae052ac5cc4f794a40"
     },
     {
      "id": "l4-q4",
@@ -1855,23 +1855,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "End the call, then check the number through CRA tools or listed numbers."
+       "text": "Search social media comments and call the first number you see."
       },
       {
        "id": "B",
-       "text": "Trust the number on the call display and call it back at once."
+       "text": "End the call, then check the number through CRA tools or listed numbers."
       },
       {
        "id": "C",
-       "text": "Search social media comments and call the first number you see."
+       "text": "Trust the number on the call display and call it back at once."
       },
       {
        "id": "D",
        "text": "Ask the caller to stay on the line while you read a SIN from your letter."
       }
      ],
-     "answerHash": "89b54f795d55e5164a8deaf8",
-     "sealed": "5b6d02dfabbd1c9e6c7e32bc5c7f904c37b21b476e768f054a6621bd9cbf3363208dafd1bdc1108106840957920b260a94b413f68da37892d19d0934a280c4f4b0993076c5eec2bc6fc611e49123"
+     "answerHash": "c5d8fd4466691164c845eea2",
+     "sealed": "b24b0d4cf092e2b0d6898c635b753931665c169b86c43a9f1f9a4e0696944d63973681106ffda119675b6fa4510ce7cda5e4760eb39ff2c1fa3fa7cafb01cfe360560eb906884d1551b94ef4c7b7"
     },
     {
      "id": "l4-q5",
@@ -1879,23 +1879,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "An email that asks you to hide a payment from your family."
+       "text": "A text with a short link that tells you to \"verify a refund now."
       },
       {
        "id": "B",
-       "text": "A page you opened yourself from canada.ca."
-      },
-      {
-       "id": "C",
        "text": "A pop-up that asks you to pay a fee to speak with a call-centre agent."
       },
       {
+       "id": "C",
+       "text": "An email that asks you to hide a payment from your family."
+      },
+      {
        "id": "D",
-       "text": "A text with a short link that tells you to \"verify a refund now."
+       "text": "A page you opened yourself from canada.ca."
       }
      ],
-     "answerHash": "c6c97e8b3ff8adb681fea863",
-     "sealed": "ab9a177fa7784f2b7d624a6be921dc4769ab1764d12c5099dd9e34d8e932e8cd47dad734dc00a8de30ac64e9014857bcaf86bee5264aaaf8f14c61fa9165b7a2aa7e755f46f15a3c9395daf582834346cfde85a401be23e76174c3c0cf004539bad8f12d6da1bceb2da3fc07546995de27349de63d46483af68fd7894b20"
+     "answerHash": "987909fc704a4aa53da6417f",
+     "sealed": "4a16667fa5d6a9cea18995af52f36326ad18c24924c91b03ba9659fa75d752148904011bbd4675c946125b9060f386373df6312e77f3dac8a6cf034d8794ee3ca71a190ccb670273e40c10c472b8964852898e36f00df5f8fd12f52c8f64bd0827b0240871787f107335806d80d27d1f9c9897be2a49451951d3da268b84"
     },
     {
      "id": "l4-q6",
@@ -1903,11 +1903,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Use gift cards because they are the CRA payment method."
+       "text": "Pay first, then check later if the payment clears."
       },
       {
        "id": "B",
-       "text": "Pay first, then check later if the payment clears."
+       "text": "Use gift cards because they are the CRA payment method."
       },
       {
        "id": "C",
@@ -2278,15 +2278,15 @@
       },
       {
        "id": "C",
-       "text": "After you are hired, so payroll can report pay and deductions."
+       "text": "Before you apply, so a job poster can list your SIN."
       },
       {
        "id": "D",
-       "text": "Before you apply, so a job poster can list your SIN."
+       "text": "After you are hired, so payroll can report pay and deductions."
       }
      ],
-     "answerHash": "24eb3720454a789997b87e63",
-     "sealed": "4cc7a08f0f9b9b57d3b596aedfcb3c6ac0ee618d64052e29fba364c4119ca078f01592c8a8a338326e6f533a0d4cb26998196a2cc8a2cc9b32bffdd37af6b07044181c447e8b922c397937d58646d4"
+     "answerHash": "cfcf394d1d00d4f074292c0c",
+     "sealed": "e48d5d3bf6000be34b70512fdecd2067affefa9feafe00811f1b576da7c5e0eb48fcd41de39a942142a5797583c63c097d9f53b97048f920320442a72f5a7ee3b102d9954cc3d3c067eed56264e91c"
     },
     {
      "id": "l5-q2",
@@ -2298,19 +2298,19 @@
       },
       {
        "id": "B",
-       "text": "A photo of a friend's SIN, in case yours is late."
+       "text": "A completed TD1 and TD1AB, plus banking details for your pay."
       },
       {
        "id": "C",
-       "text": "A copy of the passwords you use for personal email."
+       "text": "A photo of a friend's SIN, in case yours is late."
       },
       {
        "id": "D",
-       "text": "A completed TD1 and TD1AB, plus banking details for your pay."
+       "text": "A copy of the passwords you use for personal email."
       }
      ],
-     "answerHash": "89c67a383e98032133b64e27",
-     "sealed": "939fdabacf25a4f1bea7594fe8e95373bf1c398fefc858dae46178ec4434dfaa869644271ce1b8726be91e9b0f9aa40ba96a6d19d83f86603cbabdad37a3eb1e92dbfd712e1f058d1ef3f05e29f57a86e92912f183eaf9aa5151eb8d84f21a63"
+     "answerHash": "c3c117599697d697b66a27d4",
+     "sealed": "98ba05783f014ab7624ac5323675500ed3135e3640a59f354991c130a76af1163a041f3048bc843be32947d6d4eb31722d7994fe92789d46388e3fbf9620864252e1e0c25cae0b257b9fa5d2fbfaaff2f382fbfb55bc55c2a0dcd7418462d67d"
     },
     {
      "id": "l5-q3",
@@ -2318,11 +2318,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A SIN on a form that is only for a staff social club."
+       "text": "Direct-deposit numbers, if you want pay in your account."
       },
       {
        "id": "B",
-       "text": "Direct-deposit numbers, if you want pay in your account."
+       "text": "A SIN on a form that is only for a staff social club."
       },
       {
        "id": "C",
@@ -2333,8 +2333,8 @@
        "text": "A TD1 form so the employer can deduct the right tax."
       }
      ],
-     "answerHash": "d031676d2fde641afe7860b3",
-     "sealed": "65e563d0ff60d5b89fa38040d1a1d1737bf292dc9ea1b0917e7a5b8bbe533bdbf3dd5ef17f1b2b7e1f0d3400ef5c70fc1d57a3df9bb5f40155c7f71e0875651e54fda836a89e0ab11a4f2ea0ad205a383acf4c3c464ac043b83832919162f21ff8442fe18130"
+     "answerHash": "ec22546d9b6e3c73f6a23859",
+     "sealed": "424c382517dfb32c8389327a24c1f21714dc1f94f59bf9c352594ecd4a83b7c829d4a81f5ee65af02511ef455f42dbfe64ae3a4b30fe40d473996f795f7a42957070e3c75a18b1146677647704151dd34666326e3d28b1f7c250005f2aae53e3de4f9e74310c"
     },
     {
      "id": "l5-q4",
@@ -2342,23 +2342,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A text that says \"paid,\" with no amounts."
-      },
-      {
-       "id": "B",
        "text": "A statement of earnings that shows hours, pay and deductions."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A verbal estimate that is not written down."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A photocopy of a co-worker's stub, with their SIN still visible."
+      },
+      {
+       "id": "D",
+       "text": "A text that says \"paid,\" with no amounts."
       }
      ],
-     "answerHash": "1fb0a47cce3bf9babbeb6346",
-     "sealed": "b7e3922e8f6262e1a315ec5a88bc56774b2797550d6cd8a86f052e2d42981e453c238e93bfa0e7cc96c42062a58be35a6c1a552a4bba5b020a3be88b3b45af435194bed52d86c68c553d91ed2d4bd7692f"
+     "answerHash": "318c37146e801d8f243b6d98",
+     "sealed": "c82fccfc39f5e0617738b99fcd1fd8be0f7685d70b13b857bd1bfa8122c44dd3caf5aa6a8f215f8486bc7ae300846246620ac132ed3bf5d8083ca8c43d17602f683659ff6a5a11c99a18644fe11346e4cb"
     },
     {
      "id": "l5-q5",
@@ -2366,11 +2366,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "On the same day a T4 is issued, and not before."
+       "text": "Once a year, on the last day of February, when T4 slips are also due."
       },
       {
        "id": "B",
-       "text": "Within six months, at the employer's convenience."
+       "text": "On the same day a T4 is issued, and not before."
       },
       {
        "id": "C",
@@ -2378,7 +2378,7 @@
       },
       {
        "id": "D",
-       "text": "Once a year, on the last day of February, when T4 slips are also due."
+       "text": "Within six months, at the employer's convenience."
       }
      ],
      "answerHash": "c119cb2d1e67ab5f947c5936",
@@ -2390,23 +2390,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A copy of the pay statement replaces the need to file a tax return."
-      },
-      {
-       "id": "B",
        "text": "A copy lets you share a SIN more widely with co-workers."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The law bans employers from keeping any payroll records."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "So you check later stubs and slips against the facts you provided."
+      },
+      {
+       "id": "D",
+       "text": "A copy of the pay statement replaces the need to file a tax return."
       }
      ],
-     "answerHash": "3ba9273f683abcec400e831a",
-     "sealed": "011abe6f5bb3ade5ba4fd0117385011c2e67dacc4c12c5b5f33d6444e686a3b781d31517aa7a44a24f4e8154f443033a6c7309e15b1a3982"
+     "answerHash": "296d9917caa3d1eb933f1ac9",
+     "sealed": "f0ae97c8bb91f0561bacdc917e9f35c5d75181f9072b729dd68d479a76e6b39b0de10e1a3009e29642405ff7d0742e5504fed1ac9dd213c7"
     }
    ],
    "files": [
@@ -2779,23 +2779,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The federal Notice of Assessment and a Quebec TP form."
-      },
-      {
-       "id": "B",
        "text": "The federal T4 and the Alberta ROE."
       },
       {
+       "id": "B",
+       "text": "The federal TD1 and the Alberta TD1AB."
+      },
+      {
        "id": "C",
-       "text": "The federal T4E and a municipal property-tax bill."
+       "text": "The federal Notice of Assessment and a Quebec TP form."
       },
       {
        "id": "D",
-       "text": "The federal TD1 and the Alberta TD1AB."
+       "text": "The federal T4E and a municipal property-tax bill."
       }
      ],
-     "answerHash": "d193edeb77a46ed4c2350668",
-     "sealed": "50b39266e3c84f592b981e812500762ab5be1610943c404f7bb0acb6b8d2f8fd404b67cf46af3100b89d1dbb8be279bf751a88815ee8322c9f798d"
+     "answerHash": "0747bd0fdb98e5caee76e455",
+     "sealed": "245449715ccae59e87b60a2d1257e5bf82a0f943ab9042bad38f1781f10edb563aa490e9a0880894013af906115e2cfc75ae2f38ddf62dd9b62bb8"
     },
     {
      "id": "l6-q2",
@@ -2803,23 +2803,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$16,452."
-      },
-      {
-       "id": "B",
-       "text": "CA$22,769."
-      },
-      {
-       "id": "C",
        "text": "CA$74,600."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "CA$3,500."
+      },
+      {
+       "id": "C",
+       "text": "CA$16,452."
+      },
+      {
+       "id": "D",
+       "text": "CA$22,769."
       }
      ],
-     "answerHash": "c7079978cbe7fb29ae553168",
-     "sealed": "32b228c0ccb7513df233246b3f3a6a7c7530b624a468897f595e72d853b6f15a512714bf8ba4bd979d6cb98f3de6b288067a2d7c52bc7ca71b619cc06b5baa712f37a101274f9fbaef86a4fe228bc1feafe6a9d27bbb031ae5d92d9ead6a3fee9494db657e"
+     "answerHash": "31b76fcfbf47acbf55184ffa",
+     "sealed": "b78ca7f5a619d8dad7c5b804547faed799abf289e63e5072b7d1a2528909923d0288b87c24708083f9f1688edb2205f933b75429002f9cfe6317de906aa6f75f0a145efedcef211b7606e07894d24fc54e3cffc59dcf172a84d6bffa9aca6c7a329cdc34af"
     },
     {
      "id": "l6-q3",
@@ -2827,23 +2827,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$9,208."
-      },
-      {
-       "id": "B",
-       "text": "CA$22,769."
-      },
-      {
-       "id": "C",
        "text": "CA$6,345."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "CA$9,208."
+      },
+      {
+       "id": "C",
        "text": "CA$16,452."
+      },
+      {
+       "id": "D",
+       "text": "CA$22,769."
       }
      ],
-     "answerHash": "07164e3a7e41c3d75071cbeb",
-     "sealed": "b77c65f3f5be6e7e338f775c17f59c96a737475347536f8dcb3f667a44b572300532d72ca4eb4f128763b423391e72b063b8"
+     "answerHash": "76f1543420d141a422ccca9e",
+     "sealed": "f224c65da25477a9208753e97817c027bd0f90162450ae43ef83c8194e60bc93927f5f7c82463a41056a84fbc8bab088a1c3"
     },
     {
      "id": "l6-q4",
@@ -2851,23 +2851,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The first employer's business number, in the claim line."
+       "text": "The same full basic personal amount a second time."
       },
       {
        "id": "B",
-       "text": "Double the basic personal amount, to increase the refund."
-      },
-      {
-       "id": "C",
        "text": "A total claim of 0, so tax is not under-deducted."
       },
       {
+       "id": "C",
+       "text": "The first employer's business number, in the claim line."
+      },
+      {
        "id": "D",
-       "text": "The same full basic personal amount a second time."
+       "text": "Double the basic personal amount, to increase the refund."
       }
      ],
-     "answerHash": "19e02278d0fa89c6e1092a51",
-     "sealed": "e4f61a0ae4ccdea798d592017000142bc33a6e75c11b3b8c66012bb5463581be500ac937fc817aca8ca726044521ca9dba5495c63b62e5a91f775218b91dfd6420d902c6bf884e603ca38abdcb1980bee9b96c0e9a324789832975748dc7547152c8c2f10e14d7173c"
+     "answerHash": "6206cc387d888b91a3d39cf5",
+     "sealed": "39447e3286dc89d265d63017ae986e120a83cd01832d8fe70b48806c9c4f72a7014e97f96e18009c44883edfd956add45d8403eca0eab13d4f0646aaedc201981052726f5866c1b609755e70871dcd011cb1a408b441c04b9d33025538465b5cccb535d3bef4345b29"
     },
     {
      "id": "l6-q5",
@@ -2875,7 +2875,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A co-worker's tuition, to raise both claim totals."
+       "text": "Only the credit amounts that actually apply to you."
       },
       {
        "id": "B",
@@ -2887,11 +2887,11 @@
       },
       {
        "id": "D",
-       "text": "Only the credit amounts that actually apply to you."
+       "text": "A co-worker's tuition, to raise both claim totals."
       }
      ],
-     "answerHash": "870672d8aed58623d9b9db7a",
-     "sealed": "363b266bc1cf8308ea6ea9a4021f0590ec65bb127532b9c3a783c0411a0ccb15c641293026b917be25938dc8b877e9a5538e7f324fc24ce54a9e298e3620ab4e108815ca"
+     "answerHash": "f08829bab5963bc19a1667a2",
+     "sealed": "333e827a8a29c297b5c7bacfdd87065de93d02018c5afe9f837b290c4eadeb0ad38cf25efc3d4f47088ce1b6f56b77e6489b0fe1f7d09abb7ccc7302ea5ae71be4b66800"
     },
     {
      "id": "l6-q6",
@@ -2899,23 +2899,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The employer, to work out how much income tax to deduct."
-      },
-      {
-       "id": "B",
        "text": "Service Canada, to issue a first SIN before payroll can pay you."
       },
       {
+       "id": "B",
+       "text": "The employer, to work out how much income tax to deduct."
+      },
+      {
        "id": "C",
-       "text": "A store, to process a membership card."
+       "text": "A landlord, to decide whether to rent you a room."
       },
       {
        "id": "D",
-       "text": "A landlord, to decide whether to rent you a room."
+       "text": "A store, to process a membership card."
       }
      ],
-     "answerHash": "b5c546309444920d4399c0d1",
-     "sealed": "8bd6f58fcdac6e0af05ccb05668f5c76993e2fb584a2661e34d6ff75885a56b81c0b0de02b5bff7f101443882f4be2c3e73754d1ab1169347648"
+     "answerHash": "47e27caf0c8e3f21dd23104a",
+     "sealed": "7feb4722e4d05a89e99fd4aed827bf1383aa09fb84712f8e5e9cf708a4af7144c091832db82a70962551676f462051d4c27124f53e91d1f016b1"
     }
    ],
    "files": [
@@ -3223,23 +3223,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Pay before deductions come off."
-      },
-      {
-       "id": "B",
-       "text": "The employer CPP share, on its own."
-      },
-      {
-       "id": "C",
        "text": "Pay after the deductions come off."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The income tax line, on its own, with no other deductions."
+      },
+      {
+       "id": "C",
+       "text": "Pay before deductions come off."
+      },
+      {
+       "id": "D",
+       "text": "The employer CPP share, on its own."
       }
      ],
-     "answerHash": "de217a54aeaafaa36d9cabf1",
-     "sealed": "002c62e93af2b670523c990e499e59a70ea5bbbc6d4775a7f1642707fc7ba1ae719eb6067aab51a08726ca7b241e887564f0255941f7e85e5289dd50ee28c40352db9ca8958ee55dc734207962c1c96e4d4ad417"
+     "answerHash": "fe285ab88b4f366b9c925cda",
+     "sealed": "43644af724059b33a172a3bdedacd88e7e7a74464ca9157d85536e812f6d99358f8e6044e0d43cff1f57707919404d9e2b53b5ad14fe0bce3a7d5c0970d578685402fb2ef88d51f79ef5cbbcfbfca4a723982610"
     },
     {
      "id": "l7-q2",
@@ -3247,23 +3247,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Add all deductions to gross pay."
-      },
-      {
-       "id": "B",
-       "text": "Subtract all deductions from gross pay."
-      },
-      {
-       "id": "C",
        "text": "Multiply gross pay by the EI rate, and ignore the other deductions."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Add all deductions to gross pay."
+      },
+      {
+       "id": "C",
        "text": "Divide gross pay by the number of hours."
+      },
+      {
+       "id": "D",
+       "text": "Subtract all deductions from gross pay."
       }
      ],
-     "answerHash": "740fc08ec515c33c02b68343",
-     "sealed": "688a54a3a3b7e85366354814287190e187ebd20cd0f1af9ed067807375fc62d9d91306521b2d862b9964f06b6cac06bf2fa8d15132de"
+     "answerHash": "ca8a39b00063d92a05b876a3",
+     "sealed": "3cad23ce60952ff05dfee80398830a99ce69c32ca9a152b657ec57e87321837e866657b82550fd1253584327527c1fda3ae51fa49de1"
     },
     {
      "id": "l7-q3",
@@ -3275,19 +3275,19 @@
       },
       {
        "id": "B",
-       "text": "A fee to Service Canada for issuing a first SIN."
+       "text": "A landlord's rent, taken by payroll in most workplaces."
       },
       {
        "id": "C",
-       "text": "CPP, EI and income tax, and sometimes other items such as union dues."
+       "text": "A fee to Service Canada for issuing a first SIN."
       },
       {
        "id": "D",
-       "text": "A landlord's rent, taken by payroll in most workplaces."
+       "text": "CPP, EI and income tax, and sometimes other items such as union dues."
       }
      ],
-     "answerHash": "feb9185567804a9549ef8c0c",
-     "sealed": "118d2f67f1aa4e7279dd11a5c8af038e52904d778d549612d59f019df13c0941df55ced697b8a460d17c53c6eabcf024a18539d337b5edc5f4d927628c5fb32c5b83eab57c7122887801ee6ce3fc87147d71e3e2ed8e95"
+     "answerHash": "6d407ba1b2842158462b92b0",
+     "sealed": "96fdf174c6d64e0593434565e5844e6a1005116d59c873aa5ec327c84515aaa73640d7b9a0627368309622d66e28a9238ce950f6991dc16cdb3c1338949cefe89c095348d3f36658d739394da16f1c72aef8f721ac1d40"
     },
     {
      "id": "l7-q4",
@@ -3295,15 +3295,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "They show the employer's name, not money, and can be discarded after payday."
+       "text": "They replace the need for a T4 at the end of the year."
       },
       {
        "id": "B",
-       "text": "They are unofficial notes and must be ignored."
+       "text": "They show the employer's name, not money, and can be discarded after payday."
       },
       {
        "id": "C",
-       "text": "They replace the need for a T4 at the end of the year."
+       "text": "They are unofficial notes and must be ignored."
       },
       {
        "id": "D",
@@ -3319,11 +3319,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask payroll what the line is for, and whether it should be there."
+       "text": "Add the same amount to a co-worker's stub as a supposed fix."
       },
       {
        "id": "B",
-       "text": "Add the same amount to a co-worker's stub as a supposed fix."
+       "text": "Ask payroll what the line is for, and whether it should be there."
       },
       {
        "id": "C",
@@ -3334,8 +3334,8 @@
        "text": "Ignore it, because mystery lines are required by law and should not be questioned."
       }
      ],
-     "answerHash": "d14ff92c17876e9a19d75102",
-     "sealed": "eb102a08f46419703a3f3722320ff77deb4a3e558013785b8f0ecdde857359459a905d11d69938972aee98d276395a52c64cc694a599fc3d14f8f195469a1d938b1ceff3d7"
+     "answerHash": "fe592e2d1fc51bff837d2901",
+     "sealed": "9107955bc37dcd97fa7598f0a6dfa05bd05cf4dae9b4467f446afe6b28fc2a75fd15ab1af5b3dcafc7ec0e866e04616199f7bcfb6a35a12ce3139745cf2aae0b620ffeed01"
     },
     {
      "id": "l7-q6",
@@ -3343,11 +3343,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A difference of a few cents means the stub is a scam."
+       "text": "Rounding rules can differ slightly, so use CRA tools for live pay."
       },
       {
        "id": "B",
-       "text": "Rounding rules can differ slightly, so use CRA tools for live pay."
+       "text": "A difference of a few cents means the stub is a scam."
       },
       {
        "id": "C",
@@ -3358,8 +3358,8 @@
        "text": "Hand calculations are illegal in Canada."
       }
      ],
-     "answerHash": "760138e6bc6c389d59f9c269",
-     "sealed": "eb80fa7f56de891bfebcefcd0f84cd512961e43def98a6ad9afd073b1a89e981c64a3d4b72887d9bc2d3b61e68128c2ae2109be4ba3173935b0ab4f2475874a9f19536edbbfd86d5d879245521bd93dc8056200eaf1e072bd8c6"
+     "answerHash": "b5c135a9a09063cbe663db2e",
+     "sealed": "0ac2f2e9e1f849dc79e3bd3b947890862c8c4ba8ed5fbb182e1b861c64c896ccdf12b6feceb587219ece94eb9988cee44a65f27ec4123d42146dd1458d5af9d1d1892b388eca007887ac36817f730f53eea60ef8e73f89628789"
     }
    ],
    "files": [
@@ -3672,23 +3672,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "1.63 percent of contributory earnings."
+       "text": "4 percent of all gross pay from the first dollar."
       },
       {
        "id": "B",
-       "text": "5.95 percent of contributory earnings."
-      },
-      {
-       "id": "C",
        "text": "1.4 times the employee EI premium."
       },
       {
+       "id": "C",
+       "text": "1.63 percent of contributory earnings."
+      },
+      {
        "id": "D",
-       "text": "4 percent of all gross pay from the first dollar."
+       "text": "5.95 percent of contributory earnings."
       }
      ],
-     "answerHash": "231405140736aae3c840e918",
-     "sealed": "e13ecd6a7c3c978e99333686602252ba3e95a34011ee280b48b38ba3eaf146d554655139c55b3d80c1ab921386d0bb68790c0ab3c70bbab5e2dc5babf74bf5e322a536ee7cf043daab3dc19fa570f27833a3db0b9b2a6b702575cab424c46becfae72634f79eb6"
+     "answerHash": "e1650753bc777cd06a4fa298",
+     "sealed": "8c1ece4e6eff9cbc159c8e64afeaebec34506b6e0d2ac88f93f59aa205115f4d648c06b2d3269b830b6abdbf4452ee289b929a873aadac0d414ca1b1c3702643b3267f1474b37720122cef97a3ae07406802de7eceeb49f9db910211e0b1e05b7c9cc47fdad3c2"
     },
     {
      "id": "l8-q2",
@@ -3696,23 +3696,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$85,000."
+       "text": "CA$74,600."
       },
       {
        "id": "B",
-       "text": "CA$68,900."
+       "text": "CA$85,000."
       },
       {
        "id": "C",
-       "text": "CA$74,600."
+       "text": "CA$68,900."
       },
       {
        "id": "D",
        "text": "CA$16,452."
       }
      ],
-     "answerHash": "ca5fc2554bd1c45b5183f94d",
-     "sealed": "0f41eecd24190d0e4755e9d8089ab67e7ed1e8c36feacdf3c5b2453ff0b6f70967ee03e94b09a56b2f89ef91c04b2b3e2fd054e362ac37171f7a3d63e3f428b6d48ec6e284d64eca1927174582742f96f8ce2aeeacc8af1d51a2aabf0f08ef6ce7f52dc9a2ea"
+     "answerHash": "012883556945a361ce123658",
+     "sealed": "cc560b1bdc3e8b7648f73c31579913afbd64583c67a21e7d38c18fe5de3bdaf9169fe9e779d4b95f83338c921cb936632f3bae74d04754b128b682e121f381b53d7706841d38508f7916ef5f4cfb0dfb1d6eb94ef5eb8b4ce3ed86aeaa9fe80d4fda861b0c6f"
     },
     {
      "id": "l8-q3",
@@ -3720,23 +3720,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "On each dollar of gross pay, starting from the first dollar."
+       "text": "On pensionable earnings above CA$74,600, up to CA$85,000."
       },
       {
        "id": "B",
-       "text": "If the worker lives in Quebec, under the rule this course uses."
+       "text": "On each dollar of gross pay, starting from the first dollar."
       },
       {
        "id": "C",
-       "text": "On earnings below the CA$3,500 basic exemption."
+       "text": "If the worker lives in Quebec, under the rule this course uses."
       },
       {
        "id": "D",
-       "text": "On pensionable earnings above CA$74,600, up to CA$85,000."
+       "text": "On earnings below the CA$3,500 basic exemption."
       }
      ],
-     "answerHash": "775b5adddaf9817e983e2caa",
-     "sealed": "b3112bf2e19718060695e2aae96abab9512f67b0aab8de0a72406d911f3293f7c510e5a86b4360f10dc35d68"
+     "answerHash": "c761279cf0782cbc9c1a8c42",
+     "sealed": "682e750596f9345e21a65b50ffa218db2053696a2853b241054e120a9b1bf98c213a5aacf1beb5d54d625619"
     },
     {
      "id": "l8-q4",
@@ -3744,7 +3744,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "1.63 percent of insurable earnings, up to the yearly maximum."
+       "text": "1.4 percent of insurable earnings, paid by the employee and not the employer."
       },
       {
        "id": "B",
@@ -3752,15 +3752,15 @@
       },
       {
        "id": "C",
-       "text": "1.4 percent of insurable earnings, paid by the employee and not the employer."
+       "text": "1.63 percent of insurable earnings, up to the yearly maximum."
       },
       {
        "id": "D",
        "text": "5.95 percent of insurable earnings, with no maximum."
       }
      ],
-     "answerHash": "4a40c750cbc2d468c3613805",
-     "sealed": "6caa4a064019de65525410053b1df107f3e55f8f0acfba1a1d9c9a21a479c2ff0e17518491c4187b82fe8eb64767d9b53cda3b6c1a045489b097870ff9e98f5dc9b383ac56bc70b5bea1c097d375d5944d5cf17018dcecee28eb83b92cdefd29afd475049d8160a0"
+     "answerHash": "a9d8903a2ace523bcdfbb645",
+     "sealed": "d9bb44e090529c727fbe8de001ff20a6b30d2aad66052e50f91f85d16233d730a61b146dd477348ca0053dcc240324262ac6b86265b0668ccda5b83e3a91f68008147fd0f6395464dd7e61ead4ccccde645653ba78d91d35c7d4a200a0c873bc10490a90cea38c72"
     },
     {
      "id": "l8-q5",
@@ -3768,23 +3768,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$416.00."
-      },
-      {
-       "id": "B",
        "text": "CA$1,123.07."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "CA$4,230.45."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "CA$3,500.00."
+      },
+      {
+       "id": "D",
+       "text": "CA$416.00."
       }
      ],
-     "answerHash": "08549c0e6897ffcc79f51568",
-     "sealed": "3d9dfc40ec29b3f191b393292372ceb1af9c920419525b6934df7fe93779a110cc20db3703f6a16badf6d216ccbb020a33f9c1785941541f4f14b3ec5c3c3067df1005ca935a729fe69ff3a735f8d16de0bd189e3ded1998aa9abd6bb9593c86765047ea9440b86e8ff4e7d82943668cb09c5314c99ee6d51c228ae1b5bd66c9301292958731380d82cf29"
+     "answerHash": "92b4d3e6e0ac78b968e490c6",
+     "sealed": "99a43d2647a0e5efc578fb4761ee3408db4df1108630f75d6f3ec138eff5bcfed25969be4138a2576d3b812d96f08df77a9a74a3385d08fc869f9e392f67cc54a427dffd86a8217e20c9a27409f40cd276707cdf576fe99ece6029f29c90efc759a7d4312206f49efe649cd6ed0e1897df72f12606b1383abe9b1a1a23213da0ed144a19fa4eab5613b91d"
     },
     {
      "id": "l8-q6",
@@ -3796,19 +3796,19 @@
       },
       {
        "id": "B",
-       "text": "The exemption is added to gross pay to raise net pay."
+       "text": "CPP is not taken on the first part of pensionable pay in the period."
       },
       {
        "id": "C",
-       "text": "CPP is not taken on the first part of pensionable pay in the period."
+       "text": "The exemption is added to gross pay to raise net pay."
       },
       {
        "id": "D",
        "text": "The exemption is used for CPP2 and is not used for base CPP."
       }
      ],
-     "answerHash": "918e3b8214e321e7cbdf284b",
-     "sealed": "7201a7beb504ad1f5718a468cd2f8af174184c2a60e31736650116e2664e2106ff9e0e1e574ded6db3c8d46a3073e20824377c65a7f53c04e90fca0a668ee95320a590ecbaae072ef7d001d29e690e36d1fd39"
+     "answerHash": "c476b70773f1859918c6cff6",
+     "sealed": "3099c31622dd526f5fb3b207198d43414713dfeb18ab9799b34cb30d03b19b7dce459412f08d5e0a64ec268acaa4f8970933083382f9903fe5ce62647f28f44a7ed39546bf482e2d155b1c7033ee6b920c815e"
     }
    ],
    "files": [
@@ -4123,11 +4123,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A SIN, a passport number and a locker code, written on a void cheque."
+       "text": "A T4 box 14 amount, a TD1 total and an ROE hour total."
       },
       {
        "id": "B",
-       "text": "A T4 box 14 amount, a TD1 total and an ROE hour total."
+       "text": "A SIN, a passport number and a locker code, written on a void cheque."
       },
       {
        "id": "C",
@@ -4151,11 +4151,11 @@
       },
       {
        "id": "B",
-       "text": "Three digits."
+       "text": "Nine digits, like a SIN."
       },
       {
        "id": "C",
-       "text": "Nine digits, like a SIN."
+       "text": "Three digits."
       },
       {
        "id": "D",
@@ -4175,15 +4175,15 @@
       },
       {
        "id": "B",
-       "text": "In a surprise text that asks for a SIN and gift cards."
-      },
-      {
-       "id": "C",
        "text": "By writing the numbers on a public job-board post."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "On a random website that charges a rush fee to 'activate' a deposit."
+      },
+      {
+       "id": "D",
+       "text": "In a surprise text that asks for a SIN and gift cards."
       }
      ],
      "answerHash": "81866491f1444d826ec59c4e",
@@ -4195,23 +4195,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Post both documents, with a SIN visible, in a workplace chat."
-      },
-      {
-       "id": "B",
        "text": "Work out the missing hours and the missing gross pay, then ask payroll to correct it."
       },
       {
+       "id": "B",
+       "text": "Post both documents, with a SIN visible, in a workplace chat."
+      },
+      {
        "id": "C",
-       "text": "Change the timesheet down to 74 hours so the two records match."
+       "text": "Ignore the difference, because stubs are not wrong and hours cannot be missing."
       },
       {
        "id": "D",
-       "text": "Ignore the difference, because stubs are not wrong and hours cannot be missing."
+       "text": "Change the timesheet down to 74 hours so the two records match."
       }
      ],
-     "answerHash": "bd71f07f696ef7130e84f7a0",
-     "sealed": "a421bdd546d0929adb32f15f1f6909653241fae4dd733bd4f92740587161651884a2f8d1b647b896acee9778adab7842068698c7d91ec9d549b5597a78038a9c64cf459c4e127b55cbcf3413e35b6bd30cbf5b30cc03cd2caa86e845"
+     "answerHash": "5a8c24f24acc815087d975aa",
+     "sealed": "ca8c59b096bedcd837e8cca3eeb1b25a5bc434f45a348b89f03874c615afdf1e56fa6eda409d3bad946fe08d3da1ff340db2784e24798a33fed9afd2620a2bc123ca77293b1786ab0b753d2759470ecc9594c2d6dec063c5dc918310"
     },
     {
      "id": "l9-q5",
@@ -4219,23 +4219,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A worker must have two SINs, one for each bank account used for pay or a refund."
-      },
-      {
-       "id": "B",
        "text": "Alberta law requires two cheques for a pay period, one for each bank account."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Work pay can go to one account, and a CRA refund or benefit can go to the same or another account."
+      },
+      {
+       "id": "C",
+       "text": "A worker must have two SINs, one for each bank account used for pay or a refund."
       },
       {
        "id": "D",
        "text": "A T4 can be issued if pay is split across two banks, and not otherwise."
       }
      ],
-     "answerHash": "33bdb37f8fa3208fef999753",
-     "sealed": "5fea3292baf6b7e6e0c19c2ef31f3bc78dca875e1b1fd792fc3d005375bd43b527561ea345ee66c678aea20cbc11730bd3af5fb8d578b3e3ccbfe93aee58f54d36ea5701c940313e3341a6489e478b40e5d359847fd0"
+     "answerHash": "492e03fc71c9cf488f35cbfc",
+     "sealed": "694ada95a6ac56e61396500f3cb71df587eb83417c6083681e438d568dff16dbe414f78091556a48c7c503b7d47302a9f79787ecbcf08993828c50564532edd458951e1d7dc10400f8768ebaf6968cbc558d122dc62e"
     },
     {
      "id": "l9-q6",
@@ -4243,23 +4243,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Use it as photo ID at a Service Canada office."
-      },
-      {
-       "id": "B",
        "text": "Hand the printout to a bank as a void cheque."
       },
       {
+       "id": "B",
+       "text": "Use it as photo ID at a Service Canada office."
+      },
+      {
        "id": "C",
-       "text": "Staple it to a T4 in place of box 14 at tax time."
+       "text": "Remember that PDOC is a check, not a real pay statement."
       },
       {
        "id": "D",
-       "text": "Remember that PDOC is a check, not a real pay statement."
+       "text": "Staple it to a T4 in place of box 14 at tax time."
       }
      ],
-     "answerHash": "b1f956598b33cf85006cff00",
-     "sealed": "7b618a86ec3bdb39164bf713576344b3d03c54f3f0a43400e04e67d63f36143d02f1beaddcba4c7f626b66c3a4374695284a2500e7d7e13120684164da5ddfe7"
+     "answerHash": "7d6173ee5bcd5df3920741ed",
+     "sealed": "8b14a0c51253cb13bc4024fcdc3602e927579c1024c4e94ba8f23c976542e8dea53a80839b50d90ce7f257501a8716baa45cedd9add2cc95991370ea59371e03"
     }
    ],
    "files": [
@@ -4574,23 +4574,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A letter that lists a SIN expiry date and no pay figures."
+       "text": "A year-end slip that shows pay from work and deductions for the tax year."
       },
       {
        "id": "B",
-       "text": "A form you fill on the first day to set tax credits."
+       "text": "A letter that lists a SIN expiry date and no pay figures."
       },
       {
        "id": "C",
-       "text": "A weekly pay stub that replaces later slips, including the T4 for that year."
+       "text": "A form you fill on the first day to set tax credits."
       },
       {
        "id": "D",
-       "text": "A year-end slip that shows pay from work and deductions for the tax year."
+       "text": "A weekly pay stub that replaces later slips, including the T4 for that year."
       }
      ],
-     "answerHash": "520faf62e53c60fa8a216883",
-     "sealed": "8b1d329e30dd020c7df2dac321a55a54eb86ddf5da07e6dd8fb74976b1aab558f411ac7baf214d026b9f45c8b2db5f070c39ebcb94dc8b907f41af74a032f7a9d3002ac3cca7ddf0"
+     "answerHash": "6c9ed09d7888a4e9d0750fae",
+     "sealed": "ff3efe78ed0e3b4b828f4e30e95705de78ade612fbe28d6b8ac304ce9e8dc262d4ada6b59550969d6855ee94e07390007511b5d75d7a735c54a75357f8443eb30a1f7d5464102d0c"
     },
     {
      "id": "l10-q2",
@@ -4598,23 +4598,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The last day of February."
+       "text": "The last day of June."
       },
       {
        "id": "B",
-       "text": "30 days after each payday."
-      },
-      {
-       "id": "C",
        "text": "When a worker asks in writing, and not before."
       },
       {
+       "id": "C",
+       "text": "30 days after each payday."
+      },
+      {
        "id": "D",
-       "text": "The last day of June."
+       "text": "The last day of February."
       }
      ],
-     "answerHash": "263b64900845e4d4cba626b2",
-     "sealed": "959d2c48ed51086c01458c86c8f81fc141f3091870b2b4b8740954303a8ddbdce973e2d02f4bc7369c5fcb19d7aeaf83587810e77f5b40eb7962e14d002709a115d8dc"
+     "answerHash": "cf8910e58ba40f0b7801e54f",
+     "sealed": "636d853a8dc975b1c18db044b13d934cceaa52cc23cc47df1e656b10d17b4a767a2b119586081dc8db34deee1dc44b09d4fb8f4dd2b47b7626ed772c15825691809a9a"
     },
     {
      "id": "l10-q3",
@@ -4622,23 +4622,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Box 22."
-      },
-      {
-       "id": "B",
        "text": "Box 14."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Box 16."
+      },
+      {
+       "id": "C",
+       "text": "Box 22."
       },
       {
        "id": "D",
        "text": "Box 18."
       }
      ],
-     "answerHash": "5194e20710d82552cf78de10",
-     "sealed": "8309c9cedc41569dcb54b69f1818a2515a5db5391aa5c13574e0ba65d07fbc9aa9215c10058120219c1f375866a2acacd74d0901cc9d49b3f826fca91bc747654125451438e68dadc9888e3b092b92b065a0c357aa77644dd173600171a6b9104ec032cb2eadc4963ca3"
+     "answerHash": "c8eac5797045b2a3671b069f",
+     "sealed": "eb49d7ae8f231ad26c5b5909da642513162a406f7605b1ee762506736694bf34566e0bf38ddc90850cf4ad360337d7c72561c83747f3389d3db3cb257b729df3cbefba69d2937a148c05a2a04683713a74aa9d374eb12c84bbe45d93f60ae2044417e1d49a89aac4fe61"
     },
     {
      "id": "l10-q4",
@@ -4646,11 +4646,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Box 22, and none of the other money boxes."
+       "text": "Box 18, and none of the other money boxes."
       },
       {
        "id": "B",
-       "text": "Box 18, and none of the other money boxes."
+       "text": "Box 22, and none of the other money boxes."
       },
       {
        "id": "C",
@@ -4674,7 +4674,7 @@
       },
       {
        "id": "B",
-       "text": "Use the federal basic personal amount in place of earnings."
+       "text": "Add the gross pay from your stubs for the year and compare."
       },
       {
        "id": "C",
@@ -4682,11 +4682,11 @@
       },
       {
        "id": "D",
-       "text": "Add the gross pay from your stubs for the year and compare."
+       "text": "Use the federal basic personal amount in place of earnings."
       }
      ],
-     "answerHash": "c806c7a5d0e754d683ce0ea4",
-     "sealed": "1018886eab98f4de356c079c2fcf21c5e5fd3d0d1f62c510eb18819d253c66a01a189cf343bd4279debe1f4dd185e2eb2b94e8a6895e87745171e865330f29a4f6a71f5ea04c3146d9bf010ac6"
+     "answerHash": "0016efdf20ec3b1307440b10",
+     "sealed": "f8a4fde31d2da415f324b610abae649076b8f96fe52f2e6f53d519861a4ab3ed662016b90e00874e30273dfcb084e2325f89b5e097a76745fed47b34546bc85465a87e38c8d2d6ffc38fc5bdad"
     },
     {
      "id": "l10-q6",
@@ -4698,15 +4698,15 @@
       },
       {
        "id": "B",
-       "text": "Invent box amounts so you can file without any slip."
-      },
-      {
-       "id": "C",
        "text": "Use a co-worker's T4 and change the name by hand."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Wait three years before you take any action, in case a later stub or slip arrives in the mail."
+      },
+      {
+       "id": "D",
+       "text": "Invent box amounts so you can file without any slip."
       }
      ],
      "answerHash": "bb63f3eb47f9529249b9f8e7",
@@ -5029,7 +5029,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "When there is a break in pay, such as a layoff, a quit or a period of leave."
+       "text": "On the last day of February, together with the T4, and not at other times."
       },
       {
        "id": "B",
@@ -5037,15 +5037,15 @@
       },
       {
        "id": "C",
-       "text": "On the last day of February, together with the T4, and not at other times."
+       "text": "On each payday, in place of a pay stub, even if work is still ongoing."
       },
       {
        "id": "D",
-       "text": "On each payday, in place of a pay stub, even if work is still ongoing."
+       "text": "When there is a break in pay, such as a layoff, a quit or a period of leave."
       }
      ],
-     "answerHash": "cb3e2175d7844ad02ea34db9",
-     "sealed": "409856d4191515218da96a729b1e136052714c29b51c0938864bcdd4f38cd4a1665af340df8492e52454f90bd00740c668f3ed5344cb6e7900a0ba1283590161833084773a0f3cdf27310eb1e5398cf42feca5e84ffef7b48d"
+     "answerHash": "58315caaa1cacaf8e92b78f2",
+     "sealed": "e88f6d6ed6775d35cbe67e509b106e203a2b67c8720eaa2d74c8c0fd361365e1c581193d59cdfd7280dc80f7d303c2a1a19e5eaa482a9db240a03952578d65833222774191a0609618e4e1b93e8d68592f00ed90d8dcbd4f86"
     },
     {
      "id": "l11-q2",
@@ -5053,7 +5053,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A landlord uses it in place of a credit check."
+       "text": "A store uses it to open a membership."
       },
       {
        "id": "B",
@@ -5065,7 +5065,7 @@
       },
       {
        "id": "D",
-       "text": "A store uses it to open a membership."
+       "text": "A landlord uses it in place of a credit check."
       }
      ],
      "answerHash": "259c20a7a8182e92573710e4",
@@ -5077,7 +5077,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A T4 is for EI, and an ROE is for income tax withheld on the same job."
+       "text": "An ROE supports an EI claim and can be issued during the year; a T4 is a year-end tax slip."
       },
       {
        "id": "B",
@@ -5085,15 +5085,15 @@
       },
       {
        "id": "C",
-       "text": "An ROE supports an EI claim and can be issued during the year; a T4 is a year-end tax slip."
+       "text": "A T4 is for EI, and an ROE is for income tax withheld on the same job."
       },
       {
        "id": "D",
        "text": "An ROE replaces a T4, so no T4 is needed after a layoff."
       }
      ],
-     "answerHash": "d13adf16d93c0c77c8fa038e",
-     "sealed": "6d48cf3c285b8833bf3dcb4152407b99ee0ce36d466b07f5ea900dd97ba9adc9258c21c5932362fc817c37b3a12dd3c55ae6adc6fc48db83c8"
+     "answerHash": "d594f94cc3196e0b37f2ccce",
+     "sealed": "c0d115e132a8ca79fc0f3d8efb7706887af5ef0d55f85a340fe6cc21a2ac46f744fc324faea6782d5d004ac1008052b5f8f91dcfb735ffc9d0"
     },
     {
      "id": "l11-q4",
@@ -5101,23 +5101,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In a store kiosk that prints EI decisions."
-      },
-      {
-       "id": "B",
-       "text": "In a surprise text with a short link."
-      },
-      {
-       "id": "C",
        "text": "On a private site that charges a fee to \"unlock\" an ROE."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "In My Service Canada Account."
+      },
+      {
+       "id": "C",
+       "text": "In a store kiosk that prints EI decisions."
+      },
+      {
+       "id": "D",
+       "text": "In a surprise text with a short link."
       }
      ],
-     "answerHash": "76db2b04e8614b9bba228b70",
-     "sealed": "90f9f3b1318e858bf55800835155a5c6683a023530ddceda4069e69a6a88d71f3de7269e61980d2f9165a04fd13861c1ef5c36ca2a07e3fb0a48e4"
+     "answerHash": "3036c381cefeab8b977bd264",
+     "sealed": "d512e44978b1c31b1fdb40c53c324f93e111adb50f4fab431348adf67c29c42f1f7bd2476e3f9247b651b11ea120db4dc0313dc1de0f40a9e931f8"
     },
     {
      "id": "l11-q5",
@@ -5125,23 +5125,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A wrong hour total can affect an EI claim."
-      },
-      {
-       "id": "B",
-       "text": "Service Canada will correct hours without any check from you."
-      },
-      {
-       "id": "C",
        "text": "Hours on an ROE are decorative and are not used."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A wrong hour total can affect an EI claim."
+      },
+      {
+       "id": "C",
        "text": "Timesheets must be destroyed as soon as an ROE is issued."
+      },
+      {
+       "id": "D",
+       "text": "Service Canada will correct hours without any check from you."
       }
      ],
-     "answerHash": "75ab6930727251b5d2e12a58",
-     "sealed": "60c2644e792ae610dde092254a819fb698018e965bcbf969b8c7874a58ecf5c45ed841e4c4b98107b8271f85833af033e068dfe58f631168c88bd99236d40a53caff6b068484549bbd91af4fbecd51d484055ffe3463b765531a8389"
+     "answerHash": "37554f6e2178586019f29100",
+     "sealed": "8f614b833dce2013ebb7c006978085a2be17a12fbd76f2bb6c6deeeb760fb5509cc9647960f9f7c2d5e05e1ffc0db950a6fe8d32ae8cac045b6c6ce74ee2cc5c8fc4436cf48b53eef2236899b4359f28ebc55ae9fe074471694a44de"
     },
     {
      "id": "l11-q6",
@@ -5149,23 +5149,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "File a tax return using the reason code as box 14."
+       "text": "Change the code by hand and send the copy to a friend."
       },
       {
        "id": "B",
-       "text": "Ask the employer to explain or correct it, and use help on canada.ca if needed."
+       "text": "File a tax return using the reason code as box 14."
       },
       {
        "id": "C",
-       "text": "Ignore the code, because it is not used when a claim is reviewed."
+       "text": "Ask the employer to explain or correct it, and use help on canada.ca if needed."
       },
       {
        "id": "D",
-       "text": "Change the code by hand and send the copy to a friend."
+       "text": "Ignore the code, because it is not used when a claim is reviewed."
       }
      ],
-     "answerHash": "742c78191c6ddd84896615a9",
-     "sealed": "1ae88f514f1ad1b1310be939f9e2f970121de9ad908f16878b23a545042afb685ab2bdf320e523ae7014a1fde163515b8b92c447d4c598e852c3c44e0f487d2e7db9016ebedd225e9c89d9741655bd16d57f9a9a8085ffe53dc34a68"
+     "answerHash": "42ce4046cc9bd7523cfb790e",
+     "sealed": "5b10ce93cf1b97edcdf99c4f44554586e63fd3222c3b91b9845bfbd7e80fbc4bc9f984db7ede51d1063d8c28339278be99a68c890e1835a5983e31cac53936fb6a2e1899c80a4496562c2a4feed95dbdf2532baf9be56001c07dd0b0"
     }
    ],
    "files": [
@@ -5488,19 +5488,19 @@
       },
       {
        "id": "B",
-       "text": "View slips, a notice of assessment, RRSP room and direct-deposit settings."
-      },
-      {
-       "id": "C",
        "text": "Change another person's return without authorization."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Approve an EI claim on behalf of Service Canada."
+      },
+      {
+       "id": "D",
+       "text": "View slips, a notice of assessment, RRSP room and direct-deposit settings."
       }
      ],
-     "answerHash": "b3db2765305fbbb7c6bbe81a",
-     "sealed": "cacc8d367788aff45cee948a2f95a1bb0e8c227a50f559b0a11fc05f809c9690ef1dcf4f0fec631d6254823d8b2c95499aaca1f0cd3021cfc8fe4f044200b05623f9bae26529e90d4ca02becc89bbf941cc1e5ccadd256baf7c13020a5120bb81f88a4244e7347dfaf1f1ad3efdf62dc3443a7550e03cce3fc7d8e220ddce29bf87a780b"
+     "answerHash": "63704b3d1c39ba17ca104707",
+     "sealed": "5893252f08f11496b1efeeb4b650cfce5a4a4576a73d67fb9fe460773c0048d5425641ab01aa33d0e9a519347b80964779950013c060505ee4d71b2cfba40904de87928aa98578e59544516773ba2aba6bb5045ed8cbbac0b2b6d51511642d48e65d3cafb3a077a7ee5a35dae44eea1900aba70f8a9c703e434756eba560d0b35d27fc0c"
     },
     {
      "id": "l12-q2",
@@ -5512,19 +5512,19 @@
       },
       {
        "id": "B",
-       "text": "Use the first short link in a surprise email."
+       "text": "Search a social-media ad and tap \"CRA refund."
       },
       {
        "id": "C",
-       "text": "Open it yourself from canada.ca."
+       "text": "Use the first short link in a surprise email."
       },
       {
        "id": "D",
-       "text": "Search a social-media ad and tap \"CRA refund."
+       "text": "Open it yourself from canada.ca."
       }
      ],
-     "answerHash": "0ee45385c195b87220220fa5",
-     "sealed": "bf34d60695ae3f1c124af3482918998d1640a2326f2442c2eca99050500081c152dcc58109fa4674e1668357389cc2eacc0bc64cd3748c90d0bd8d55c360b73bcab5a5ac302a98d8a59b2b4f630c"
+     "answerHash": "5d0dbb35d5a37d5cb4cb26c2",
+     "sealed": "4637a4f7d378658fde761562241d9dd4ece95a66d53c5d5f2e14fadf2e57dfe65980786063ddd2c208b0450522bf2f13c05181b9f8daf70a0881c028338c63a1fd9eefabe9e5ad422e68c3ff20a3"
     },
     {
      "id": "l12-q3",
@@ -5532,23 +5532,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Issuing T4s to your employer's whole staff from your own login."
-      },
-      {
-       "id": "B",
        "text": "Filing a T1 return and viewing a T4, and nothing else."
       },
       {
+       "id": "B",
+       "text": "Issuing T4s to your employer's whole staff from your own login."
+      },
+      {
        "id": "C",
-       "text": "Paying a landlord and opening a store account."
+       "text": "Service Canada services such as a SIN confirmation, an ROE or EI."
       },
       {
        "id": "D",
-       "text": "Service Canada services such as a SIN confirmation, an ROE or EI."
+       "text": "Paying a landlord and opening a store account."
       }
      ],
-     "answerHash": "6918e286408890b2d1a8268b",
-     "sealed": "645b5587d79a46eab586ae553bbc18f1bf4f4fd6f16dc323c1f65dc767a5715cfb6a69f37662ce5bd5e495b1202bc0d254631eb975f3df6769d9f9e147436b2d8e67304c76886602997f7b802ff9"
+     "answerHash": "6b980aa3c4f5b9c6c21278b2",
+     "sealed": "1605e1849c8aee4ee0b49825a9f4dd0018615a9fd848a012fc4c60a3da2219b6913f2fd8cf5f3f213b23feeff873a3564f41db47ce9696c5fe84ee1cd1ee0f6b6aceba8e2b03c4928d05b98cf86c"
     },
     {
      "id": "l12-q4",
@@ -5560,11 +5560,11 @@
       },
       {
        "id": "B",
-       "text": "Write your password on a sticky note for the helper to keep."
+       "text": "Give your password and a one-time code so the work is faster."
       },
       {
        "id": "C",
-       "text": "Give your password and a one-time code so the work is faster."
+       "text": "Write your password on a sticky note for the helper to keep."
       },
       {
        "id": "D",
@@ -5580,7 +5580,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You must pay a gift-card fee before any page will open."
+       "text": "My Account cannot show a notice of assessment at any time."
       },
       {
        "id": "B",
@@ -5588,11 +5588,11 @@
       },
       {
        "id": "C",
-       "text": "My Account cannot show a notice of assessment at any time."
+       "text": "My Account is for businesses and is not for individuals."
       },
       {
        "id": "D",
-       "text": "My Account is for businesses and is not for individuals."
+       "text": "You must pay a gift-card fee before any page will open."
       }
      ],
      "answerHash": "00556e7d924ddeeed2142a8b",
@@ -5604,11 +5604,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Let you view a T4 after full access is in place."
+       "text": "Let you view a notice of assessment."
       },
       {
        "id": "B",
-       "text": "Let you update direct deposit for CRA payments."
+       "text": "Let you view a T4 after full access is in place."
       },
       {
        "id": "C",
@@ -5616,7 +5616,7 @@
       },
       {
        "id": "D",
-       "text": "Let you view a notice of assessment."
+       "text": "Let you update direct deposit for CRA payments."
       }
      ],
      "answerHash": "cee4001d2e5e6d95c94db8eb",
@@ -6009,23 +6009,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Employers who issue more than 500 T4s."
+       "text": "People with a modest income and a simple tax situation."
       },
       {
        "id": "B",
-       "text": "Licensed tax-court lawyers, which is not who free clinics serve."
+       "text": "Employers who issue more than 500 T4s."
       },
       {
        "id": "C",
-       "text": "A large corporation that files a T2 return."
+       "text": "Licensed tax-court lawyers, which is not who free clinics serve."
       },
       {
        "id": "D",
-       "text": "People with a modest income and a simple tax situation."
+       "text": "A large corporation that files a T2 return."
       }
      ],
-     "answerHash": "3377ace8c7ec8bde5bfa36c0",
-     "sealed": "74a4f83d7a13b4dee563f437f8223992265c5d3cc47749d4b86793bde813b9e6811c7f2fd4cfd6d324803afa1caba4b987563fcdfea1b0bf5308b9ce51b34b20f6c174ac29287b7a"
+     "answerHash": "bb723db0e7b18bd14a6ebd36",
+     "sealed": "6ee6fb116ae637a174e9ea5c9c1a6f0e8fadccc2cbea4c9333e023ebac9cd22dc98f4ebfa977d132d2405a560942daa551a7b98ad90be2385ce2c315af88694c584b9e6e6bda33a7"
     },
     {
      "id": "l13-q3",
@@ -6033,23 +6033,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The CRA's summary of your return after it is processed, including a refund, an amount owing or a nil balance."
-      },
-      {
-       "id": "B",
-       "text": "A weekly pay stub that lists hours and deductions for one pay period."
-      },
-      {
-       "id": "C",
        "text": "A first-day form that sets your TD1 claim totals, which is not a Notice of Assessment."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A Service Canada letter that confirms a SIN and is not a tax slip."
+      },
+      {
+       "id": "C",
+       "text": "The CRA's summary of your return after it is processed, including a refund, an amount owing or a nil balance."
+      },
+      {
+       "id": "D",
+       "text": "A weekly pay stub that lists hours and deductions for one pay period."
       }
      ],
-     "answerHash": "31be87e9def43fcf82a396bf",
-     "sealed": "591329bb6f1a243fa6cd242cac23b4430a1ec38dde0d7558504badf4d532b0d7475672df17a7c6181a42554d0648bb8ba2a0"
+     "answerHash": "535f09989c984d2b9f43fb14",
+     "sealed": "ad38fec7c8caec6a91cd4ce0cdc176585eb3ecfb2f29015dce4dd71abd81f92f1603599007d35bc31c5c9f581ac04141bc79"
     },
     {
      "id": "l13-q4",
@@ -6057,23 +6057,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In a workplace group chat after you post a SIN."
-      },
-      {
-       "id": "B",
-       "text": "In CRA My Account, and by mail if that is your delivery preference."
-      },
-      {
-       "id": "C",
        "text": "On a private website that charges a rush fee to show a copy of the notice."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "In My Service Canada Account, in the ROE list."
+      },
+      {
+       "id": "C",
+       "text": "In a workplace group chat after you post a SIN."
+      },
+      {
+       "id": "D",
+       "text": "In CRA My Account, and by mail if that is your delivery preference."
       }
      ],
-     "answerHash": "f74b9431b7aa1fd6ef419009",
-     "sealed": "04dfa380a474eb0a3035c9f31faf462691a53edd0fc3ec856327e0733bcc6b78bda90a9f7c166e9001b79af676c02606dbec93e0755f64154a033f8d752bb8b03d08ee155e22debe8cd25809e3d58b119b05a9fad1eb8eb3cb9dbd903f8f0ae171ed35c8454f98dfe001310b130e8f2c9a182ee9269cb2801d0d4d"
+     "answerHash": "89ea21b3789c6e8985b394b0",
+     "sealed": "72d6568504bdcf504705ace7e49655bf2d66596d2c92debfca55e38fb81b1e2b22c717a87b208edcdf5ac3d1c39718db1ce0ce9de8ed7466112ffd5132f275b45b3c0237ddcc3375c93d0392f4d62f5aa86282061367961ebca7ca85ed6a5c72d5163f6cfadca549388661237997ef7727ed8fb449c1db95c12b65"
     },
     {
      "id": "l13-q5",
@@ -6081,23 +6081,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Send a second full return by email to a public inbox, which is not a canada.ca path."
+       "text": "Change the notice by hand and treat the photocopy as final."
       },
       {
        "id": "B",
-       "text": "Ignore the deadlines, because a notice cannot be changed once it arrives."
-      },
-      {
-       "id": "C",
        "text": "Use canada.ca paths to request a change, or file an objection in time if you dispute the result."
       },
       {
+       "id": "C",
+       "text": "Ignore the deadlines, because a notice cannot be changed once it arrives."
+      },
+      {
        "id": "D",
-       "text": "Change the notice by hand and treat the photocopy as final."
+       "text": "Send a second full return by email to a public inbox, which is not a canada.ca path."
       }
      ],
-     "answerHash": "7f8c3e0798d961b81c84dbd3",
-     "sealed": "884c5431767efb42b9416d26ad7cb4e94b56a16ffab8f5cfea415f53924700b4727677d56803f521f2e9772d167bdb1a0541f07ba2ed0928db8fe0faf7bb7c6198d0129c992cbc10cc7a177fcac7dc4542568f7c8acc358d4506189f"
+     "answerHash": "7292c4f2657b40a68d55d2d2",
+     "sealed": "02d0ebc9d75fe6523428df79b245a7e72864152ced3429fe0eee2d4c3867aa924bb92ee1a5c097326830898854936297f2186a87e087b2d227ebeb2728bef04350ce5a385b0d5c29664109dca6469e4cb1a243891ae5bc670294a3e1"
     },
     {
      "id": "l13-q6",
@@ -6105,23 +6105,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A nil balance means you must file twice in the same year."
-      },
-      {
-       "id": "B",
-       "text": "A filed return is useful when a large refund is due, and not in other years."
-      },
-      {
-       "id": "C",
        "text": "The CRA rejects a return that shows a nil balance."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A nil balance means you must file twice in the same year."
+      },
+      {
+       "id": "C",
        "text": "Benefits and credits can depend on a filed return."
+      },
+      {
+       "id": "D",
+       "text": "A filed return is useful when a large refund is due, and not in other years."
       }
      ],
-     "answerHash": "c965c64215cffc19d58ee6fc",
-     "sealed": "6ed0b9735c5ab8869959bd9cc976e512187dde242885764a7c2f1e220228aa3e0552f52972b31958e8e02bb4a7e8a8000111bf7b4bd83ea2cd2ab356c4bdf5403eee297b55025838843de2098892584e90d77464c1bc0c85986a83"
+     "answerHash": "ba6e32a822a390e5c1534c1c",
+     "sealed": "959562cb3cd29b3ce1a3d59136c7378275c950e3dc3d27fcfb398b0d810847111d543dcb10fa65f964bcf748c980e49cbbf55d11a0efbed862b8e30eb90ce32f200a1e58e8a736cb8ed68bd0ceafbb88395957a0532bc633153c51"
     }
    ],
    "files": [
@@ -6455,23 +6455,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "After you have already shredded the year's stubs."
-      },
-      {
-       "id": "B",
-       "text": "In August of the year you earned the pay, before any slip is due."
-      },
-      {
-       "id": "C",
        "text": "If a surprise text tells you a slip is ready and asks you to click a short link."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "In February, after the last-day-of-February deadline, and before you file."
+      },
+      {
+       "id": "C",
+       "text": "In August of the year you earned the pay, before any slip is due."
+      },
+      {
+       "id": "D",
+       "text": "After you have already shredded the year's stubs."
       }
      ],
-     "answerHash": "07bd7e8085a4f2cab55dba29",
-     "sealed": "147b5239e65bf7343f247af3e3d97c9cf7040a770a29b7cec3ebf8108596cfc4e8972de9f0e924cfc7287fbb47a79d54564f401a172c42882d447dcc26d9760032cc5730c6"
+     "answerHash": "e7a2dd47fdd6cd8c4d67a864",
+     "sealed": "2ecd544ad045b8347aeb99bc7f5378e6d3dfb07eec180c2b1d1a5fd1c92cb96a974957789cf700d46968a2b5408ab7aef76c73b51ced2c632ada2cb2a2939f54c65de92053"
     },
     {
      "id": "l14-q2",
@@ -6479,23 +6479,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Pay stubs, T4s, an ROE if one was issued, a copy of the return and the notice."
+       "text": "A screenshot of a scam text, stored as if it were a T4."
       },
       {
        "id": "B",
-       "text": "A co-worker's SIN, in case you need a backup number on a form."
-      },
-      {
-       "id": "C",
        "text": "A store receipt for a coffee on the first payday."
       },
       {
+       "id": "C",
+       "text": "Pay stubs, T4s, an ROE if one was issued, a copy of the return and the notice."
+      },
+      {
        "id": "D",
-       "text": "A screenshot of a scam text, stored as if it were a T4."
+       "text": "A co-worker's SIN, in case you need a backup number on a form."
       }
      ],
-     "answerHash": "1367a5ec97d0b2a930b15ebd",
-     "sealed": "361f7647b496e7e120499483671d64c63b4c5af5f256548982f975889699235652e9fa93d0ec0ec8f08575f540c282e9939eb3f7dfd0ab92e5c9c4260c12a176e1767ab06fe7"
+     "answerHash": "a59114987bf50be2ba134d91",
+     "sealed": "e3024c934a30793d48a9562f05e554eaccba05c9ab45565521e2bc976ce3e8209c4e96b06365e361b493c9365b6e2d20cb97eb3018766aa7ed41c25a4372bd4158c23835efc4"
     },
     {
      "id": "l14-q3",
@@ -6503,23 +6503,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A Record of Employment issued after a layoff."
-      },
-      {
-       "id": "B",
        "text": "A surprise text that promises a prize if you type a SIN."
       },
       {
+       "id": "B",
+       "text": "A Record of Employment issued after a layoff."
+      },
+      {
        "id": "C",
-       "text": "A Notice of Assessment from the CRA."
+       "text": "A T4 that shows box 14 and box 22, which is a real tax slip you should keep."
       },
       {
        "id": "D",
-       "text": "A T4 that shows box 14 and box 22, which is a real tax slip you should keep."
+       "text": "A Notice of Assessment from the CRA."
       }
      ],
-     "answerHash": "297ea1ca4b49b22423499bd6",
-     "sealed": "113e768cf12a3ae6c6959777a7230c42efd3d73639f12d440bf01d4a25bf66e8c01e56d772bde49b3072ccc2171f6ba43839f117be7abcfd0db372bc7fc99fbc28c947f4536ff847"
+     "answerHash": "3589d704dc7e74f7b1e8c95e",
+     "sealed": "0b6d14082dddf77bd55354c6a5c3cd25ba1b83d04273c7a28955ff99ed5e8215e467ab4e2fe85278a40f812c03c55b3045fe8c77b32c87507704a56ea434b6095b1cbf13802f6346"
     },
     {
      "id": "l14-q4",
@@ -6527,23 +6527,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A reminder to keep using the expired SIN until someone complains."
+       "text": "A reminder to borrow a co-worker's permanent SIN after your number expires."
       },
       {
        "id": "B",
-       "text": "A reminder to buy a new SIN from an online advertisement."
+       "text": "A reminder to keep using the expired SIN until someone complains."
       },
       {
        "id": "C",
-       "text": "A reminder to check the permit and update the SIN through canada.ca paths."
+       "text": "A reminder to buy a new SIN from an online advertisement."
       },
       {
        "id": "D",
-       "text": "A reminder to borrow a co-worker's permanent SIN after your number expires."
+       "text": "A reminder to check the permit and update the SIN through canada.ca paths."
       }
      ],
-     "answerHash": "f40c3ec355e7f31d86c93121",
-     "sealed": "602c32837c965040ebbe1be03c773081123ed73b465cfa63799492e45f80bbf1d31a5dd93ae618b13509908c4e84ec64191f474152a4592102a9960932ea5eb074be6b5f0acb2e1d9a5bf3337b58"
+     "answerHash": "93bc473a61cc03d7a2dd1a40",
+     "sealed": "270c211038179df4b8c48bbd526075f5f702eae0d43bfaf115d390ab990c0f162b5d96e503e96328f1697783d3851b061ea7e8fe16ad9e978da63357c0e19ab619ba1ad4eaa1d791e2bb7638f5a5"
     },
     {
      "id": "l14-q5",
@@ -6551,23 +6551,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A workplace chat where people trade SINs and passwords for faster help."
-      },
-      {
-       "id": "B",
        "text": "A social-media stranger who asks for your password."
       },
       {
+       "id": "B",
+       "text": "Canada.ca pages, CRA and Service Canada contact paths, and eligible community clinics."
+      },
+      {
        "id": "C",
-       "text": "A pop-up that demands gift cards before any advice."
+       "text": "A workplace chat where people trade SINs and passwords for faster help."
       },
       {
        "id": "D",
-       "text": "Canada.ca pages, CRA and Service Canada contact paths, and eligible community clinics."
+       "text": "A pop-up that demands gift cards before any advice."
       }
      ],
-     "answerHash": "a4f80420b4913ef785793472",
-     "sealed": "88539f152a34c67db34a38715384764e53836f7fc416663a2a583adafd90af60f62cf4fa9f3455a2e6156fcdde71d43199bf5d650720f0d2a5bb63c801bd225b50b89aa9d050bad5cde98ae34bf5a07c3d95f8e6e4d2d6e3619dc65e2b05c4352dcab506512c79"
+     "answerHash": "e2cb0715af19e53add0b2106",
+     "sealed": "ecd5584ca7c1a08283e63cb4695762fe0d4e4735deaf8724a20b4d9dda28bf1ab2f7703046e145f85bf2046e690b419f64fb1759bf94904243ec7f270d4b1b9961ff3a043d3244f246872376058cb0330fda22934971b8210d5b8176e0c8107bc208a6a6c32b91"
     },
     {
      "id": "l14-q6",
@@ -6583,11 +6583,11 @@
       },
       {
        "id": "C",
-       "text": "General information about SINs, pay stubs, T4s and government accounts."
+       "text": "Links to canada.ca pages for live rules, which this course does provide."
       },
       {
        "id": "D",
-       "text": "Links to canada.ca pages for live rules, which this course does provide."
+       "text": "General information about SINs, pay stubs, T4s and government accounts."
       }
      ],
      "answerHash": "0ca0c010870af7f5cf14a25f",

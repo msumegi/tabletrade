@@ -377,23 +377,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Editing photos, like a dedicated picture editor"
+       "text": "Sending and filing workplace email messages"
       },
       {
        "id": "B",
-       "text": "Adding up long columns of numbers, like a workbook"
-      },
-      {
-       "id": "C",
        "text": "Writing pages such as letters, notices and résumés"
       },
       {
+       "id": "C",
+       "text": "Editing photos, like a dedicated picture editor"
+      },
+      {
        "id": "D",
-       "text": "Sending and filing workplace email messages"
+       "text": "Adding up long columns of numbers, like a workbook"
       }
      ],
-     "answerHash": "d6f18224a1fad421ead9cd0a",
-     "sealed": "c746569bb8bc9aa8afd795904c8038d4578779f0d8694ea03e76348a098150237f20c9f75638d06bf2b90341d9963a66f63a5484d295e723432ac93db303d54053e92c75446de379"
+     "answerHash": "1d247bf276727842f826ba4a",
+     "sealed": "74c32c39965af33733fac0e581ad367da57958eb8b0d67284a663bde12880a6849f568e802afa3395ef2bf282c6c1c71b24d05a81dc9e0e22fd5a5721c3ae7793239193b325e7689"
     },
     {
      "id": "l1-q2",
@@ -401,7 +401,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Help"
+       "text": "Home"
       },
       {
        "id": "B",
@@ -409,15 +409,15 @@
       },
       {
        "id": "C",
-       "text": "Mailings"
+       "text": "Help"
       },
       {
        "id": "D",
-       "text": "Home"
+       "text": "Mailings"
       }
      ],
-     "answerHash": "42a47bf6b3c7267f077511ae",
-     "sealed": "947bc9d9f0e1ba61ac10a605600cff2998b4af2d0ae7b344d74c9e74b93bea4dd0f6f80c39e96fa1d9d33df9d8064130f86f1cc152028adec26371"
+     "answerHash": "a99313a997c4419cb080595c",
+     "sealed": "49b51fac5015cd2e7c0801400f4d94673b25de8cdc8c5f69c890895cf0dbeff32d855883de2be621ddd27a0c80f0b2b5a35e08b98145c36208c55f"
     },
     {
      "id": "l1-q3",
@@ -425,23 +425,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The status bar"
-      },
-      {
-       "id": "B",
-       "text": "File > Account only"
-      },
-      {
-       "id": "C",
        "text": "The watermark gallery on the Design tab"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "The status bar"
+      },
+      {
+       "id": "C",
        "text": "The ruler only"
+      },
+      {
+       "id": "D",
+       "text": "File > Account only"
       }
      ],
-     "answerHash": "f392a030d8f4a0781dd0b5ed",
-     "sealed": "f7da27d1ca415ab02cd46d6996ec88cb9553265146f57c3cb71b4c82982165c84fd9bcf9fbd3ee8a7b3808ca3800037c5da56c43f6e0646e"
+     "answerHash": "08a5a7cef95802a8faf61842",
+     "sealed": "b55a0c8f3fa92671be7a06a338a0482b81c860ebff4dfe10fef0cbe33d79f226048a402b7e4bfcf698968ff6c03d321ae20b8ab5324c1a45"
     },
     {
      "id": "l1-q4",
@@ -449,23 +449,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Draft only"
-      },
-      {
-       "id": "B",
-       "text": "Print Layout"
-      },
-      {
-       "id": "C",
        "text": "File > Account"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Read Mode only"
+      },
+      {
+       "id": "C",
+       "text": "Draft only"
+      },
+      {
+       "id": "D",
+       "text": "Print Layout"
       }
      ],
-     "answerHash": "1c458315609ced89792ff0b1",
-     "sealed": "172df244bd35323bcc667ad3163244b7eed7c626782d15fd0fcd6f1d0afb4e8ef107eac01852276f372df2dd961ca6f6c876d9220dd83516205fcc6242c93527caaefc4431c1557bdb"
+     "answerHash": "64b71581de0ab50b9e1a4604",
+     "sealed": "837fc208bca8f5614909daae32ae1a6906c5354233af1b0787f28b9e4bcd9c7b895bfe3015dc77c87f74b4408f4ea82e90dbc216948e196f64563f01c9754a5b66c92e992609811de3"
     },
     {
      "id": "l1-q5",
@@ -473,11 +473,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ctrl+S"
+       "text": "Ctrl+P"
       },
       {
        "id": "B",
-       "text": "Ctrl+Enter"
+       "text": "Ctrl+S"
       },
       {
        "id": "C",
@@ -485,7 +485,7 @@
       },
       {
        "id": "D",
-       "text": "Ctrl+P"
+       "text": "Ctrl+Enter"
       }
      ],
      "answerHash": "ec341de3b5d14ffabedbaa17",
@@ -497,11 +497,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Leave the document open and stay signed in for the next person"
+       "text": "Sign out of your Microsoft account and take your files with you"
       },
       {
        "id": "B",
-       "text": "Leave the file unsaved on a shared computer"
+       "text": "Leave the document open and stay signed in for the next person"
       },
       {
        "id": "C",
@@ -509,11 +509,11 @@
       },
       {
        "id": "D",
-       "text": "Sign out of your Microsoft account and take your files with you"
+       "text": "Leave the file unsaved on a shared computer"
       }
      ],
-     "answerHash": "e9f7dfa3363348f51710c4df",
-     "sealed": "34874f7dce728eaff27054636897991f988e744c90ac8dd6824c1e6ef6b7c307bca565b0be6bf5227e4cb5b7e225c271615a43481f741b9eea95f003f04d57e61f"
+     "answerHash": "8786fc831e59b69a2acb4c52",
+     "sealed": "2ee0895f860214f7f1e524aed927b44efb4c9da846b4aa0a47e3d6d7c3b15a28563c0599f62db7bd047cd3d0118481459818c24f46828daba44f7f912f0539d9e9"
     }
    ],
    "files": [
@@ -831,23 +831,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In File > Info automatically, with no need to click Save"
-      },
-      {
-       "id": "B",
        "text": "In a OneDrive copy that Word always creates for you"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Only in the printed copy you already made"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Only in the window, and it can be lost if Word closes"
+      },
+      {
+       "id": "D",
+       "text": "In File > Info automatically, with no need to click Save"
       }
      ],
-     "answerHash": "ae5b653590a7de8fd2367a7d",
-     "sealed": "9c68a8fe8ce0106a54259c9f31acc6f97472d981ea6a78bbc4d3dc974873393e97fd1e2a64a4f0cb0525c89dfadab56f56f230ff604e4755b9ffe4deb0aa856df4"
+     "answerHash": "6df5c0633af9a20b3a5f490e",
+     "sealed": "4652352268e9943b301e5d941bfaa1cf511ce8ac00676c741b9bda1c35aa40980176bebe24d47c3cc17237960c553ee8bd594e0c6c27ef59b6365237178b707358"
     },
     {
      "id": "l2-q2",
@@ -855,7 +855,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "When you want a new name, a new folder, or a copy"
+       "text": "Only when you are about to print the same file"
       },
       {
        "id": "B",
@@ -863,15 +863,15 @@
       },
       {
        "id": "C",
-       "text": "Only when you are about to print the same file"
+       "text": "Every time AutoSave already shows the word Saved"
       },
       {
        "id": "D",
-       "text": "Every time AutoSave already shows the word Saved"
+       "text": "When you want a new name, a new folder, or a copy"
       }
      ],
-     "answerHash": "7b8d6945f99ce8270a275921",
-     "sealed": "4c9290c7834e5139c261e643f8a2334358c609c71fa33b43451fa22af478c68d9a6baa1407e371fae9b89cabf5056f693fe3a32c138d64f80c4acde9851d0a84e35ea4b0c6033130ea8c"
+     "answerHash": "81e610a8944926b42e472b03",
+     "sealed": "1bf41b398b970297402e443052192101c30de46ed87a9718f0364d8e73776e04bf552e6c23c68f8e755589308a0aa302ff76362d0f2446f540906d20fe0a2e105aff429ff069d1fdf2d3"
     },
     {
      "id": "l2-q3",
@@ -879,23 +879,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A page-border gallery entry on the Design tab"
+       "text": "A saved AutoRecover copy of yesterday's file"
       },
       {
        "id": "B",
-       "text": "A ready-made starting file, often ending in .dotx"
-      },
-      {
-       "id": "C",
        "text": "A table style saved under Table Design only"
       },
       {
+       "id": "C",
+       "text": "A page-border gallery entry on the Design tab"
+      },
+      {
        "id": "D",
-       "text": "A saved AutoRecover copy of yesterday's file"
+       "text": "A ready-made starting file, often ending in .dotx"
       }
      ],
-     "answerHash": "f2509ab246c4e9beaac2ab38",
-     "sealed": "3516014ffd7386242c236d7d32585ed0410ef9f63c9a35e70a2ea0f2e899b6f2885c3b17297de9864a3c25df2eebd5d5a45bae2067eea60262031d91678adecec4698c9ed37d8b4dc86296a53915c9b7bdbafcec8c10f1fef767aaaa"
+     "answerHash": "2b03005ee06591de5b7bfd8c",
+     "sealed": "847257376e1da6cf34a3fc12e8c8be7c67ef30282a0b306733f447c0169f7335a7c9f08009b6ee5fc4799837d75589b8661fea46cbfe918022cec9aad4379e6eb3db75bf16f97531e383fb62baf2a08d8dfe8d86dce58641f7fc3575"
     },
     {
      "id": "l2-q4",
@@ -907,19 +907,19 @@
       },
       {
        "id": "B",
-       "text": "The status bar"
-      },
-      {
-       "id": "C",
        "text": "File > Info"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Insert > Shapes"
+      },
+      {
+       "id": "D",
+       "text": "The status bar"
       }
      ],
-     "answerHash": "bdb2bb4dfafb239e8d13264e",
-     "sealed": "0ed0e9bca20c069a66a9b3f9ff097f813298dc10ea357ab6b65090e5db4bf877a810d060e1a2dd468a2772cb9046164fe5f4b16d3a91603c8591c45ccd91df5baa75f6"
+     "answerHash": "9832eb17d9d0e6e98e1863ab",
+     "sealed": "f4c9fcdf958bb29b5e54dcfa3f3a01bff471c4d59adb9359882a41bb3d1a82d1faa7c78ddc41be0b41fd2daf19a96ae3396eaba51b0d95eebe8a433e591e90caa962a2"
     },
     {
      "id": "l2-q5",
@@ -927,7 +927,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A custom watermark already in the file, on the Design tab"
+       "text": "A printed paper copy saved beside the file, in the same folder"
       },
       {
        "id": "B",
@@ -935,7 +935,7 @@
       },
       {
        "id": "C",
-       "text": "A printed paper copy saved beside the file, in the same folder"
+       "text": "A custom watermark already in the file, on the Design tab"
       },
       {
        "id": "D",
@@ -955,15 +955,15 @@
       },
       {
        "id": "B",
-       "text": "Word stores the password in the document footer automatically"
+       "text": "The password is stored in File > Info as the Title"
       },
       {
        "id": "C",
-       "text": "The file becomes a blank template"
+       "text": "Word stores the password in the document footer automatically"
       },
       {
        "id": "D",
-       "text": "The password is stored in File > Info as the Title"
+       "text": "The file becomes a blank template"
       }
      ],
      "answerHash": "a4d19ce457cf30eb5a032f91",
@@ -1288,7 +1288,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ctrl+Z"
+       "text": "Ctrl+S"
       },
       {
        "id": "B",
@@ -1300,11 +1300,11 @@
       },
       {
        "id": "D",
-       "text": "Ctrl+S"
+       "text": "Ctrl+Z"
       }
      ],
-     "answerHash": "82fdf873340bc744e1769b33",
-     "sealed": "b629df86aaff8ab1a462d91e2ff93677784db0dd7cf53670b9206f953f0e006a910a5dac55de76985d368a20a82b05bec05dbda12915e434582495835a02c5dac3272e176065e1ee4203152353375a6f5205a955169171181d2a49c2f7c360e8570e2a93c5a8b7dd"
+     "answerHash": "094cb8e88f9bfc8b11dbfcb2",
+     "sealed": "e7505842f0de71b6a644b693ff1dd7ddddb0a76daeeed921eabb81d6e1b30aba0f0b99e792ff4696f0cee75b39231b883e985eef2950c9feafeeea01d8f195c9ac2a9996990150ae29f1453aad3da0d9038aa1b1ca58c543fcae0b76db090d687cf31ed25c65821e"
     },
     {
      "id": "l3-q2",
@@ -1316,19 +1316,19 @@
       },
       {
        "id": "B",
-       "text": "Cut removes the picked text and puts it on the Clipboard; Copy leaves it and puts a copy there"
-      },
-      {
-       "id": "C",
        "text": "They do the same thing in every file: both remove the text from the page and then paste it"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Cut also pastes the text in the same step, so you never need to use Ctrl+V after a Cut"
+      },
+      {
+       "id": "D",
+       "text": "Cut removes the picked text and puts it on the Clipboard; Copy leaves it and puts a copy there"
       }
      ],
-     "answerHash": "9743930365160372d56ea660",
-     "sealed": "4086a755165e18c78cb0fde3cb3691a9cc1a6bb32017bee5dca76f22d24f0ea26ec4a046"
+     "answerHash": "278da9a94d5d900bce6bc072",
+     "sealed": "b9710b0d4df2ec0dcc5758f0ed6a310601463d0df4e28c2cb902dd8c1df6f28691bcc0d9"
     },
     {
      "id": "l3-q3",
@@ -1336,11 +1336,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Paste as a picture only"
+       "text": "Keep Source Formatting, to keep the web fonts and colours"
       },
       {
        "id": "B",
-       "text": "Keep Source Formatting, to keep the web fonts and colours"
+       "text": "Paste as a link to the original file"
       },
       {
        "id": "C",
@@ -1348,7 +1348,7 @@
       },
       {
        "id": "D",
-       "text": "Paste as a link to the original file"
+       "text": "Paste as a picture only"
       }
      ],
      "answerHash": "0d376da8feb068f4bbf97ad2",
@@ -1360,23 +1360,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ctrl+S"
-      },
-      {
-       "id": "B",
        "text": "Ctrl+P"
       },
       {
+       "id": "B",
+       "text": "Ctrl+F"
+      },
+      {
        "id": "C",
-       "text": "Ctrl+N"
+       "text": "Ctrl+S"
       },
       {
        "id": "D",
-       "text": "Ctrl+F"
+       "text": "Ctrl+N"
       }
      ],
-     "answerHash": "d0f9ecfb761c256835c316a6",
-     "sealed": "38ab73135763b94bfef5d35e9424420a1090cef0bed2e19ff0b1c13dde1d6a01f9ef0433f4fae5b8eb4296ce70fd57446b"
+     "answerHash": "57494b38a63d945ae902d902",
+     "sealed": "ec6d3d25be906f237e1effca855f8ee2f59e87a50ebd2a73e16c4c3a15a16b0888d4cfb893e2442bb01af23c8e6999d530"
     },
     {
      "id": "l3-q5",
@@ -1384,7 +1384,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Find Next, then Replace if the match is right"
+       "text": "Replace All, without reading"
       },
       {
        "id": "B",
@@ -1392,15 +1392,15 @@
       },
       {
        "id": "C",
-       "text": "Replace All, without reading"
+       "text": "Find Next, then Replace if the match is right"
       },
       {
        "id": "D",
        "text": "File > New"
       }
      ],
-     "answerHash": "276e3b363f347dcd41cecce1",
-     "sealed": "ac40aab71c275d98c72e52d90b492431bebcc893017ebf9cdf1939131b6a134702258c3ff0679599b809728593446b4821b17aab1884e089f458bea428d89fc70bcb0af31704c0438047794affd49c39f31bc403a1ac4a60c94a1504"
+     "answerHash": "1b4c99df06cb5e7f77ad8470",
+     "sealed": "ebd4276f18ec5d38a3e409058ec500a93ba5737dc428e28b277bf6589219debe898db598bbf3ec8158dbde53356c4223a67d09c8df1599d1eea53e53fc2f6c2522e8bda59e97e57b65876dc61076dd53f5d9e57e1ea3669f9a9978ed"
     },
     {
      "id": "l3-q6",
@@ -1408,11 +1408,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "It works only in headers and footers, and it never changes a word in the body of the page"
+       "text": "A short word can sit inside a longer word, so you may change something you did not mean to change"
       },
       {
        "id": "B",
-       "text": "A short word can sit inside a longer word, so you may change something you did not mean to change"
+       "text": "It works only in headers and footers, and it never changes a word in the body of the page"
       },
       {
        "id": "C",
@@ -1423,8 +1423,8 @@
        "text": "It turns off Editor underlines for the rest of the Word session, including later files you open"
       }
      ],
-     "answerHash": "0810e1e90f673da907719211",
-     "sealed": "a4b973ff117416e8198b7812af513e8e328e031fea524cc647cd4d2063b7f20bb8a8ca2ec86614bde89bd34807ccbc016cfc692dd0d0cf363f2f764477ea88c2e926476841fb9fe1e1c5e792f2d222b32c3e8dd00fde1dd296a867d70b"
+     "answerHash": "cf9126c25961b670ab5cfe1a",
+     "sealed": "f37397862d22078e86fd21646fa034382ca0c42b0f031461d1728826d7783224a55d4f5ae21d7c31b8751aef1a3166d80b830f3032af57c527a47c61fbe9af31286f3103421a2a6eef4788e58fc577d15638c5d6696aba7acaf697ef14"
     }
    ],
    "files": [
@@ -1899,23 +1899,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The status bar word count in a different file"
-      },
-      {
-       "id": "B",
        "text": "The title bar, so you are in the right file"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The Mailings tab of the window you are about to use"
+      },
+      {
+       "id": "C",
+       "text": "The status bar word count in a different file"
       },
       {
        "id": "D",
        "text": "The Design tab of another open document window"
       }
      ],
-     "answerHash": "5244e525c3b78a0d01dece56",
-     "sealed": "480c4ad7012b97b0e8989c45c3b16113ca1f2ca66e7f0fe0399bfec85d34b522842070c23f9007a57effa9ab066c13a25554ad8f11b8ffa045c3974d5a8c8f9555c850d62502b03a"
+     "answerHash": "9ae46abb9f04fec2f5f8a5b4",
+     "sealed": "b2760970381c1e51ed6c99aafc0b12d92f68e271fe029847ade358f96f4b670cdc541da23b63ef7d22e110aac776909dd9d28177848767519953f5396bfacc161b48155f5c3051b0"
     },
     {
      "id": "l4-q2",
@@ -1923,7 +1923,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It merges the two open files into one document, with no way to use Undo"
+       "text": "It closes one of the two files for good as soon as you click the command"
       },
       {
        "id": "B",
@@ -1931,15 +1931,15 @@
       },
       {
        "id": "C",
-       "text": "It puts two documents next to each other so you can read them together"
+       "text": "It merges the two open files into one document, with no way to use Undo"
       },
       {
        "id": "D",
-       "text": "It closes one of the two files for good as soon as you click the command"
+       "text": "It puts two documents next to each other so you can read them together"
       }
      ],
-     "answerHash": "93319f6c05a3ea6a6539864c",
-     "sealed": "9621667896ae5ab05c1f3a6f451ad36ac4ca20dae944181f81fc51dba0b4a51528d779c778e4351a2db1badd10a00ac7058b7d6e3de006a7c0c7b3"
+     "answerHash": "26dc9f2ce09a2058ae6a5f2a",
+     "sealed": "ec3fff54e62b027c29de71220e0547e4266a633ea9c30bec56c44319a27985582919c9bbae197ee823dd61efefa5081d2779252f9c47e6fa8093bc"
     },
     {
      "id": "l4-q3",
@@ -1947,23 +1947,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It switches both windows to Draft view"
-      },
-      {
-       "id": "B",
-       "text": "It saves both files as PDFs"
-      },
-      {
-       "id": "C",
        "text": "It hides both headers"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "It switches both windows to Draft view"
+      },
+      {
+       "id": "C",
        "text": "Scrolling one window scrolls the other"
+      },
+      {
+       "id": "D",
+       "text": "It saves both files as PDFs"
       }
      ],
-     "answerHash": "92b97783520645d02d93ce95",
-     "sealed": "8f84525727c7d6421d1586888b1150c539d36f7a6ea798a1664a11e3800475aaea6577a4afe6b53ee771249ccc6251cc96327051c67df71aaaef49ea2d17af36b787a89b3de86a3cef9d1d2cefbac5f49c3307c8b813fdf2bcde1abb76dc"
+     "answerHash": "4ede9f4b5f39b339ba20b34d",
+     "sealed": "34ab52e0a40cc650abb217868702e2fd8ac57e3dc3edc85c947cc94a7b832f1701a6efa172771a9a34eed39cf10756cf866c2692bb563a2e7e5bd0d61759a8fb00eac9b7c5f93535881959770492d0b8b94d82825a6f390822d28e9a9b34"
     },
     {
      "id": "l4-q4",
@@ -1971,23 +1971,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A regular paste that inserts a static copy"
-      },
-      {
-       "id": "B",
-       "text": "Paste Special as a Microsoft Excel Worksheet Object, if you only need the numbers as text"
-      },
-      {
-       "id": "C",
        "text": "A link to an Excel file only on your USB stick"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A regular paste that inserts a static copy"
+      },
+      {
+       "id": "C",
        "text": "Paste as a picture, so the fees cannot be selected as text"
+      },
+      {
+       "id": "D",
+       "text": "Paste Special as a Microsoft Excel Worksheet Object, if you only need the numbers as text"
       }
      ],
-     "answerHash": "24bcdfd884586ad88d94d09c",
-     "sealed": "475404984575dba8ed32c7e115acf9cd1671f0e511421a5a9bace2c48b2b0aacb91c5c99f65df3c4315d000a72491a88704a53b71626db791ea6c3428fce8c393b3b9a6d1e827d1a4cdbb157069bdc5fc0ceffb217d9f19c1a3aa8f832da0ced5e060a9320d90599897f78e20385c02d7371012c3ff2"
+     "answerHash": "3fd7a69ebef475fea09e0b00",
+     "sealed": "d338046000b2a0bdcb8db6bfb8a57786d53213d06eebbb0b47f0e655c49e223379a8b6881640577651300c27df67fa2e7e8c3f90a8cf2ddd819b31edb8f670d51e01a0fd50949eb9cc5a94542e446109b04a70e36227eefa3c3a9cb8ac4df4a308f4a216d35cac108eefd618d3460cc7f914621761cc"
     },
     {
      "id": "l4-q5",
@@ -1999,19 +1999,19 @@
       },
       {
        "id": "B",
-       "text": "The other file is moved, renamed, or not sent with the Word file"
+       "text": "You set the proofing language to English (Canada) in the Word file"
       },
       {
        "id": "C",
-       "text": "You set the proofing language to English (Canada) in the Word file"
+       "text": "The other file is moved, renamed, or not sent with the Word file"
       },
       {
        "id": "D",
        "text": "You apply Heading 1 to the title of the Word file that holds the link"
       }
      ],
-     "answerHash": "a95ef3b2cdab713de67d799d",
-     "sealed": "ad75240b48d9907bef3cca23764581a4bddfec068f97b61a65beb83ee5aae56b70c6b2fb92ae2e8344c552da9022768c795fd0e4ea10192495c8d5a0a42d548df5a5c83cd4bf340a91dd0166c202700d74671391e396e7d915"
+     "answerHash": "376c5f0d26a5093b2a8c315a",
+     "sealed": "b842c149bee2bd5103557f65ecb464b259266036283b6b0991d3858a54be4c1e54de0e136b12054797c847548ac9e0d71413381a220c26329819dfe18ce46025a257e76d96bdb54907fddaffedb6025379f7a80a0fe10b753d"
     },
     {
      "id": "l4-q6",
@@ -2023,19 +2023,19 @@
       },
       {
        "id": "B",
-       "text": "Print both, then type from memory"
+       "text": "Open them in two browser tabs or windows"
       },
       {
        "id": "C",
-       "text": "Open them in two browser tabs or windows"
+       "text": "Print both, then type from memory"
       },
       {
        "id": "D",
        "text": "Use a special View Side by Side button that always appears"
       }
      ],
-     "answerHash": "cd01d051ee928b2aadb6e94b",
-     "sealed": "8b0f76ad7cb58d0132952836c650046d5f23e807a93cf2d7728b7da444a866a5aa4097f74c91abab52190a0a89927e5391c3c6b826ccd3208ac534306f3536841867f178"
+     "answerHash": "4d1403c6c8b5f700606cb3dd",
+     "sealed": "b19bca430e6711396db2929f6c5a658c7143bf357437abee76e98969541148d300f8685c926f0ebbc64835ae997bc4536a3ed69b35ecda50a82f50cd8a48d806d31d0874"
     }
    ],
    "files": [
@@ -2369,7 +2369,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ctrl+S"
+       "text": "Ctrl+B"
       },
       {
        "id": "B",
@@ -2377,15 +2377,15 @@
       },
       {
        "id": "C",
-       "text": "Ctrl+B"
+       "text": "Ctrl+S"
       },
       {
        "id": "D",
        "text": "Ctrl+Enter"
       }
      ],
-     "answerHash": "405feb4d95b10bf65b1aa96f",
-     "sealed": "c659547b07440bb12609900016b3351d90e61759a35fba56e589012208fafd1d13ba706bcd5e93909f9e002e0da0ad76eb15ef15b27d"
+     "answerHash": "1643b89fd89bfd471d7a8ba6",
+     "sealed": "bd38718f29affac600f9aa4820f8264df90ce844c39b888cb8b955e973219179cc0010a1b6a9c63554573a77b079b68b64d70c0dc13a"
     },
     {
      "id": "l5-q2",
@@ -2393,23 +2393,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A table of contents"
-      },
-      {
-       "id": "B",
-       "text": "A watermark list"
-      },
-      {
-       "id": "C",
        "text": "A bulleted list only, because order never matters"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A numbered list, because the order matters"
+      },
+      {
+       "id": "C",
+       "text": "A watermark list"
+      },
+      {
+       "id": "D",
+       "text": "A table of contents"
       }
      ],
-     "answerHash": "b02201479553b40dd8703c03",
-     "sealed": "66bcf3eb50db98096615dc4d39d8bd8b3682a2f82a7ec8f9aea8b44fff9a8bb016273054e87482735fa0b254791d6438e12e35ee7f39b2351a4bf22ff4b22d9662"
+     "answerHash": "8a00aa50f68c546589f6c711",
+     "sealed": "833f2f1939823543d58945bff15c5d1fe740f46ac77ae080b6d26ecb1c28f762a62a62e714453f532ca591b063e7a4075968d21b5ce98847823798acea05b460e5"
     },
     {
      "id": "l5-q3",
@@ -2417,23 +2417,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It copies the look of one piece of text and applies it to another"
-      },
-      {
-       "id": "B",
-       "text": "It removes every style from the whole document"
-      },
-      {
-       "id": "C",
        "text": "It inserts a picture into the header from the Insert tab"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "It prints the page in colour and leaves the screen unchanged"
+      },
+      {
+       "id": "C",
+       "text": "It copies the look of one piece of text and applies it to another"
+      },
+      {
+       "id": "D",
+       "text": "It removes every style from the whole document"
       }
      ],
-     "answerHash": "56a1922dac2d239061359fb3",
-     "sealed": "107569e6c0824933d949f06d39f89fe2fa6c81af0c4ab73d8b2d5c48cbc2533d26e6dacf05c8c21cd24fa2c8262f0fe41e721bae24379fe51d8df1c5031afd0cce8f910a919f53518c445ef04761858fb161477632f3f989692b67b89790c7aa4a57adb212"
+     "answerHash": "2d68c7b2dafea7bd94e0730c",
+     "sealed": "6a9548920e20402809e92f369c6b0e40bb6219ae5204cfdbd12cbeb5c7403e9733952dedb1058a289589797f6ce4512310e5ccd893b2ce9ded129ac669b30df94bff8f64443dcd6de97542a070221335a1f9e652c5445a9029a8cfd7c6d08e0ac9d5875ce8"
     },
     {
      "id": "l5-q4",
@@ -2441,23 +2441,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A style can be applied to a heading only once, and never updated later"
+       "text": "Hand formatting is the only method a screen reader can use"
       },
       {
        "id": "B",
-       "text": "A style has a name, helps a screen reader, and can update every heading later"
-      },
-      {
-       "id": "C",
        "text": "Heading 1 hides the title when you print"
       },
       {
+       "id": "C",
+       "text": "A style has a name, helps a screen reader, and can update every heading later"
+      },
+      {
        "id": "D",
-       "text": "Hand formatting is the only method a screen reader can use"
+       "text": "A style can be applied to a heading only once, and never updated later"
       }
      ],
-     "answerHash": "97657ceb13a3f5be864c821c",
-     "sealed": "9480a8217bff18c9d495dcb41aa0d705954308555ab7822cf53edbe12d4c147f74fbd7fadac9556823ca043c3816384c4d3189ef8704bb348af8de41917014e68d5d8699c65b69d912c2ca05fb2fff361adda43dba5b16f1d793"
+     "answerHash": "70276c77fbe026657802dfb2",
+     "sealed": "4eb1499fba1f97901e5ceca0a0819d2a34c723a3bc398119fb457a76fa6b6146a5d44408feb148f47e18dd1071c3a00f33a3899135adb14708ca82e6a36341e897dac8c53b8fce1a0a7f58c917aa6b4a868b9579956755579a37"
     },
     {
      "id": "l5-q5",
@@ -2465,23 +2465,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Right align every body paragraph as a rule"
-      },
-      {
-       "id": "B",
-       "text": "Justify only, with no other option"
-      },
-      {
-       "id": "C",
        "text": "Align Left"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Right align every body paragraph as a rule"
+      },
+      {
+       "id": "C",
        "text": "Distributed alignment, which spaces letters across the line"
+      },
+      {
+       "id": "D",
+       "text": "Justify only, with no other option"
       }
      ],
-     "answerHash": "616b9d010fcd37c90e4d8eba",
-     "sealed": "f49f2a12f712c7eaf024894a373591c8b01d7e096972101a275671e5fbc39e83429a195514229e449bd851a648d4eee26e58843b51f7fcdf44586ad729d8a30d568279884af1615c698653e531a409"
+     "answerHash": "30e8be2372a1020807eb3cea",
+     "sealed": "d9f47a533babd7e11f9051e30d38c36f3c893a43733ee8326a9d36c4e91df6b6d8f7caa172ee4e1a7bf0c7750aa4c74dfee33a265a61cbc8796cb59d9b4c30474a3ac92ea1c609d5e35293f4a7a118"
     },
     {
      "id": "l5-q6",
@@ -2489,11 +2489,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "colour, marked as an error in the lesson text"
+       "text": "hue, in place of any colour word, in the lesson text"
       },
       {
        "id": "B",
-       "text": "hue, in place of any colour word, in the lesson text"
+       "text": "colour, marked as an error in the lesson text"
       },
       {
        "id": "C",
@@ -2811,11 +2811,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A section break, such as Next Page, that starts a new header or layout"
+       "text": "A font colour you can apply only once, after which it cannot be reused"
       },
       {
        "id": "B",
-       "text": "A font colour you can apply only once, after which it cannot be reused"
+       "text": "A named look, such as Normal or Heading 1, that you apply to a paragraph"
       },
       {
        "id": "C",
@@ -2823,11 +2823,11 @@
       },
       {
        "id": "D",
-       "text": "A named look, such as Normal or Heading 1, that you apply to a paragraph"
+       "text": "A section break, such as Next Page, that starts a new header or layout"
       }
      ],
-     "answerHash": "b759f9781a5078e05b94c126",
-     "sealed": "f35bbedcd5d2ecd7c9cfdf351a8a414f695a8abb0ad3d0e3080cb59f4a8ac0932668e4713c3be9417f51a932266e4f456054d79eb1a34d60175c3e59962356d97f97ee97"
+     "answerHash": "8aa634f1d2921d6762359b76",
+     "sealed": "9ce99f3c80c860c8619470e6515db52e06d0e666cbc40dbd09fb445e8154a66de1a67ba67c5d721d037c24b177b9e21e17b804d5e70aaef136227492f2a08da72de7a268"
     },
     {
      "id": "l6-q2",
@@ -2835,7 +2835,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Navigation Pane, under View"
+       "text": "The paste button"
       },
       {
        "id": "B",
@@ -2847,11 +2847,11 @@
       },
       {
        "id": "D",
-       "text": "The paste button"
+       "text": "The Navigation Pane, under View"
       }
      ],
-     "answerHash": "a2f543a5cef7df200df98280",
-     "sealed": "5e975e75e3e732e8161814e0f53129ff9a049a87ac0a4bc9c5145043cd2d7befbd135ec1d615685113701ac6bece7e1e10618b4e86dc52d8493e0c7b104c99"
+     "answerHash": "0351da985ef53682c891f7dc",
+     "sealed": "e566dc5d36cb34dce7b2a13cb3e217900671edbbef670e1a076793f8b7bb811c75573d636a9124705dba0c0e77bb5ab5bf11c8c756e83eb37677b9d6c9397e"
     },
     {
      "id": "l6-q3",
@@ -2859,23 +2859,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "File > Print preview will not open if the heading levels are out of order"
-      },
-      {
-       "id": "B",
        "text": "A missing Heading 2 makes the Navigation Pane and a screen reader harder to follow"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Heading 2 is not a real style, so Word will ignore it in the Navigation Pane"
+      },
+      {
+       "id": "C",
+       "text": "File > Print preview will not open if the heading levels are out of order"
       },
       {
        "id": "D",
        "text": "Word will delete Heading 1 from the file if Heading 2 is used anywhere"
       }
      ],
-     "answerHash": "6b2cc1108246313b5026c173",
-     "sealed": "874eea30b8b8ea799bbabe8ff27092e0dd65240bd5279338c7eb674dfba4906a3da1b3704023e5cccf073a36e6cf"
+     "answerHash": "fcf310e9e2a69aa31b05fc78",
+     "sealed": "7073a51ca83da3c8fb7a7c9ee5a24eb326370178e7bc3b3369f9fcc55e26403d8afef9c99cafc260ecfa700f93e1"
     },
     {
      "id": "l6-q4",
@@ -2887,19 +2887,19 @@
       },
       {
        "id": "B",
-       "text": "Setting the proofing language to English (Canada) in the paragraph"
-      },
-      {
-       "id": "C",
        "text": "A menu with items on the left and prices lined up on the right"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Changing the document theme on the Design tab for the whole file"
+      },
+      {
+       "id": "D",
+       "text": "Setting the proofing language to English (Canada) in the paragraph"
       }
      ],
-     "answerHash": "2f5ecb8f52c136a249381e2b",
-     "sealed": "1788228ba42c4496a11794ef7e2369155e8a8ad810f1cbe85c6a2670c52eab7182f016b9e63d736464e326498b2729de05eaecf33fc652ed0eb7dd518f0da4a86f0cc026482dfa22ae0f42"
+     "answerHash": "b48fed4f68b86bf049bea3d5",
+     "sealed": "f9d03d51a703387393f666e63d1926b8217b15f69b21b0a9a30cf3040a1bd7361d9f0e9e04ddb63becab3f39c9c8378163829858afaaf82b6b8ff01e17a7df86248487df074aa370775c1e"
     },
     {
      "id": "l6-q5",
@@ -2907,23 +2907,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Turn off the Navigation Pane, then click the style in the gallery"
-      },
-      {
-       "id": "B",
-       "text": "Delete the style from the computer so Word rebuilds it from the selection"
-      },
-      {
-       "id": "C",
        "text": "Change the paper size on the Layout tab, then reapply the style"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Turn off the Navigation Pane, then click the style in the gallery"
+      },
+      {
+       "id": "C",
        "text": "Right-click the style and click Update ... to Match Selection"
+      },
+      {
+       "id": "D",
+       "text": "Delete the style from the computer so Word rebuilds it from the selection"
       }
      ],
-     "answerHash": "0e93ae3b5f17125fe5698357",
-     "sealed": "de9bc2eed074857cb451e100389614cfe1c29fe31727785381162d6a6127049aecd49c33d31b009dcf48fb727287639561d465f67e4b3685b9ff6504118e74f4a0f1c39795ecb0bb"
+     "answerHash": "badebdbcc8c0a6ffa24bcf47",
+     "sealed": "5d759ca9c666c6e412be8f5c9cd54ca732830b8f66fb5e037dafa5608c65b4368632d12cf67b2181a57c4038416858a66b82d88918508e766b13ae16c2e55903827a28835f4299db"
     },
     {
      "id": "l6-q6",
@@ -2931,11 +2931,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tabs stay lined up when the font or margins change"
+       "text": "Prices in a notice should stay ragged at the right edge"
       },
       {
        "id": "B",
-       "text": "Prices in a notice should stay ragged at the right edge"
+       "text": "Tabs stay lined up when the font or margins change"
       },
       {
        "id": "C",
@@ -2946,8 +2946,8 @@
        "text": "Spaces stay lined up when the font or the margins change"
       }
      ],
-     "answerHash": "4a10190faf50858602272a41",
-     "sealed": "0ae40e4e8668f4f1b9ffa4d751003086fa333433095cd7b53d2b67cb3e1515006b74122ddeb35aeaf5a2fa0096e6536f063ec1fb02a331c1717941a6a064eac6e7ca"
+     "answerHash": "f1d73be2e29ae22fe190fd11",
+     "sealed": "7dbe0830876f7b219c418022a1fb1478287cdd40076f7c2855ed77d09ca61c04351a1cb18b170ebfd8b8d736627863de57708e071a0287b1d03294588cf3f39ad760"
     }
    ],
    "files": [
@@ -3294,23 +3294,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Always two columns"
+       "text": "Wide, like a poster"
       },
       {
        "id": "B",
-       "text": "Tall, the usual choice for a letter or a résumé"
-      },
-      {
-       "id": "C",
        "text": "Square, with all four sides equal"
       },
       {
+       "id": "C",
+       "text": "Always two columns"
+      },
+      {
        "id": "D",
-       "text": "Wide, like a poster"
+       "text": "Tall, the usual choice for a letter or a résumé"
       }
      ],
-     "answerHash": "85bd04b481164c0113f0b1bd",
-     "sealed": "f60ca47fb94c77120ab2c2a1e7038aac6db2ed6af921ab5761ebd87bece85fe0d93b717b"
+     "answerHash": "2b4397d1fcfab4088d367f93",
+     "sealed": "ebc4561857516abf0a0adf5167e5115d95a59c28aae79f3d141a7b7d942d9067549b9437"
     },
     {
      "id": "l7-q3",
@@ -3318,23 +3318,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Only in a footnote at the end of the file"
-      },
-      {
-       "id": "B",
        "text": "Only in the file name in File Explorer"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "In the header"
+      },
+      {
+       "id": "C",
+       "text": "Only in a footnote at the end of the file"
       },
       {
        "id": "D",
        "text": "In a comment that you then delete"
       }
      ],
-     "answerHash": "f3e6206b35731a4aecc75137",
-     "sealed": "06de451d024ec0736ae95256c4a4ce41aa206db6fbd37071da81b5c23498b1f264b15698772adb7dd861fcf39dd65cf03704554ffe7da73fb587c8f83fd64e07aeb8cf44ea9de1c874de83"
+     "answerHash": "b0a35dcbb21184b016ae7093",
+     "sealed": "378ffda7304f9b61a21ed0b92b2cd97ccf7e8f49deaeafec245171c25675d30fb36c0db3953254cf5786005badf417621176a3f48bc8705876d53dd2b7cf1dd9790a20276a928651590e94"
     },
     {
      "id": "l7-q4",
@@ -3342,23 +3342,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Only in the file name in File Explorer"
-      },
-      {
-       "id": "B",
        "text": "In the Navigation Pane instead of on the page"
       },
       {
+       "id": "B",
+       "text": "In the footer, added with Insert > Page Number"
+      },
+      {
        "id": "C",
-       "text": "Only as a mark on the horizontal ruler"
+       "text": "Only in the file name in File Explorer"
       },
       {
        "id": "D",
-       "text": "In the footer, added with Insert > Page Number"
+       "text": "Only as a mark on the horizontal ruler"
       }
      ],
-     "answerHash": "964431085e951bf86c33e90f",
-     "sealed": "4251a139d97347286bbbf042c150f6f0c14f51c0e2be1d3348414778c74cfe59a872046de5050c9605146554cb37e831e19f33f6eefdcf7b4d25f24813b325adc63f0f8b5c281a381f4457696a943da3e3"
+     "answerHash": "1eab289db72cf1e8755af0ea",
+     "sealed": "b33d77da14448f2d5cfee8afa40314467b8552b79975f6088219dc6f6d39f2899235a8585a88f637007cef4f6a2d9f38accd41da24b2eb6f79fbaa8e6a556df360d94dc01c95c66bdaa1a1ff7f247ca057"
     },
     {
      "id": "l7-q5",
@@ -3366,7 +3366,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Colours, fonts and effects for the whole document at once"
+       "text": "Only the author name stored under File > Info, not the body fonts"
       },
       {
        "id": "B",
@@ -3374,15 +3374,15 @@
       },
       {
        "id": "C",
-       "text": "Only the author name stored under File > Info, not the body fonts"
+       "text": "Colours, fonts and effects for the whole document at once"
       },
       {
        "id": "D",
        "text": "Only the header and footer, and it never changes the body text"
       }
      ],
-     "answerHash": "a2a8645af0d7c0a95d37a60d",
-     "sealed": "fef7dcb88548449ec1c99ec903bb8c24fdff72ebb4eb38638e61e5eb02595f8e4deb44822cfaab61d17f9e7adde76d715ec907485ded8b15c8b6547173c31c7cf8fe3548a409af0d3345ed347e7b14390c5624f23f0e"
+     "answerHash": "36e6e091b758a240479e561d",
+     "sealed": "37db14339637e57adefa23d2ef7b9bc597719efa6d8bf0c3f61f2b974b01e59a3645f11ff1bf7852dfce3f556bc25fcb9741777c6b2dfdc4590868c0231eed450c460ec24cd79727e79456e3f7b5490d94940f423c32"
     },
     {
      "id": "l7-q6",
@@ -3892,23 +3892,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A language that is set only for the header, not the body"
-      },
-      {
-       "id": "B",
        "text": "English (Canada)"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "English (United Kingdom) only, never English (Canada)"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "English (United States)"
+      },
+      {
+       "id": "D",
+       "text": "A language that is set only for the header, not the body"
       }
      ],
-     "answerHash": "a16578cf66d7b20c46783946",
-     "sealed": "d7c9d2a6a7d55ebd20fc0fb88bda799559b29a0bf49609cdb9cf8b43b98ee757fecc095219275f55155d96f95d09dc206d579d4df5993b2def38f2be4365f39eecea1f7325e78a3b07409fd84361e6454e31a76baabeb0a666"
+     "answerHash": "019ae1bd1b61b1fa481cb778",
+     "sealed": "b8ae93701885accbcd6946e0d50cdc43798f74583c3f7468395fd0157e2c4ebb643b9af305c68e4f5a72a3e28e88f370cff46dc91c032bd650a0ee24074a93bef6b43b269d930d830903fdbea1ccd0f0f065b8cc81de4f3a5b"
     },
     {
      "id": "l8-q2",
@@ -3916,23 +3916,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Only Review comments in the margin, and it never flags spelling"
-      },
-      {
-       "id": "B",
-       "text": "Only the paper size, such as Letter or Legal, on the Layout tab"
-      },
-      {
-       "id": "C",
        "text": "Spelling and grammar, though you should still read each suggestion"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Only the file size in kilobytes, as shown under File > Info"
+      },
+      {
+       "id": "C",
+       "text": "Only the paper size, such as Letter or Legal, on the Layout tab"
+      },
+      {
+       "id": "D",
+       "text": "Only Review comments in the margin, and it never flags spelling"
       }
      ],
-     "answerHash": "666b274a8950a69ff1efe94c",
-     "sealed": "b24fe60e3dc9f65c8e01e3e64db5cd94e6df1d386138398164b08063b12fd907f8a9f0aef89eb8eb292f160aed18a393391c9d6a0dc7201a3624735d5b2811de5d5ede69d345b29fbb"
+     "answerHash": "6507c47143aa45b55860e710",
+     "sealed": "aefdea29642270968087247e9936b8a05797cd67b5b767cbe80cba61f124b879e661c78f820aeb285c0248a8f20b1e3b891a1d31b6825b8f8643b9183cb47998240fed3bee81a27316"
     },
     {
      "id": "l8-q3",
@@ -3964,23 +3964,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "File > Save As or Export, and pick PDF"
+       "text": "Review > New Comment, which also saves a PDF of the file"
       },
       {
        "id": "B",
-       "text": "Insert > Shapes, then save the drawing as the email copy"
+       "text": "File > Save As or Export, and pick PDF"
       },
       {
        "id": "C",
-       "text": "View > Ruler, then send the file from the ruler menu"
+       "text": "Insert > Shapes, then save the drawing as the email copy"
       },
       {
        "id": "D",
-       "text": "Review > New Comment, which also saves a PDF of the file"
+       "text": "View > Ruler, then send the file from the ruler menu"
       }
      ],
-     "answerHash": "703b9a2323d3c63ed4b1e8c8",
-     "sealed": "578eefe8353913a4b91afddfc69b3a3cb149dff2e840b48e1a9ffedeeb10952cd0d65387fc9d7fe093e4cf673dbde62d8c11431e977d6a22de2b"
+     "answerHash": "220ec1ae80e4e73532db573f",
+     "sealed": "7784b7a74c6e63db70e9e9037ec9437c2bd85585accfe5497bd75c88fb725a4893aa6dcc7025474fecdee94bc82fa1d858b94654974fabc41963"
     },
     {
      "id": "l8-q5",
@@ -3988,23 +3988,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The status bar at the bottom of the window, next to the zoom control"
+       "text": "Excel only, because Word does not include an envelope tool on the desktop"
       },
       {
        "id": "B",
-       "text": "The desktop program; Word for the web does not include the same tool"
+       "text": "The status bar at the bottom of the window, next to the zoom control"
       },
       {
        "id": "C",
-       "text": "Every browser version of Word for the web, with the same full tool"
+       "text": "The desktop program; Word for the web does not include the same tool"
       },
       {
        "id": "D",
-       "text": "Excel only, because Word does not include an envelope tool on the desktop"
+       "text": "Every browser version of Word for the web, with the same full tool"
       }
      ],
-     "answerHash": "26e02e29822c319ebf40adfe",
-     "sealed": "e74eb5796dada28db94ef7ddfd7f3e78b74b3ac9c14713aa4445ab5007a6f61f6d36827c1d10fc7a8596817b3bd010784b64866a2dbc908ef4354943dde7de484052"
+     "answerHash": "0fbf1ac0f2ae1fceb46dfb8d",
+     "sealed": "a4fefd3362b8cfc0466d8f6771570fa459ca588211b0733302851ed04af83de4f0832cb564f5813fcc1b4749dfb18665b51a662600dd3d69b476fc34d3815587e65e"
     },
     {
      "id": "l8-q6",
@@ -4012,7 +4012,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The language setting only changes the default paper size"
+       "text": "The language setting has no effect on spelling"
       },
       {
        "id": "B",
@@ -4020,15 +4020,15 @@
       },
       {
        "id": "C",
-       "text": "If the language is US English, Word may flag Canadian spellings"
+       "text": "The language setting only changes the default paper size"
       },
       {
        "id": "D",
-       "text": "The language setting has no effect on spelling"
+       "text": "If the language is US English, Word may flag Canadian spellings"
       }
      ],
-     "answerHash": "3d9922098e343983e60e2fd0",
-     "sealed": "67e5211ec2f9ff03d4d3320684d3a4b0cecebcfefee60a5ed5f124bf63823a78e622ef9c57f82298fd38289fec4971765dbd0c05"
+     "answerHash": "43a498e30eb089305a75684c",
+     "sealed": "31f9bf3c4ea40d34200ee912bb373eacdc5494b05c7eecb0ad71ca874209cf4b6be48fd9915cb139aaabbf8b10800ab5599bdaa7"
     }
    ],
    "files": [
@@ -4357,23 +4357,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It deletes comments automatically as soon as someone types a replacement"
+       "text": "It changes the paper size to Legal whenever a deletion is marked"
       },
       {
        "id": "B",
-       "text": "It saves a PDF copy of the file every minute while you are editing"
-      },
-      {
-       "id": "C",
        "text": "It marks insertions and deletions instead of silently replacing the text"
       },
       {
+       "id": "C",
+       "text": "It deletes comments automatically as soon as someone types a replacement"
+      },
+      {
        "id": "D",
-       "text": "It changes the paper size to Legal whenever a deletion is marked"
+       "text": "It saves a PDF copy of the file every minute while you are editing"
       }
      ],
-     "answerHash": "e79fc52fd557113a4ddff70f",
-     "sealed": "79289566b0c6774bceaa4fb76a2128cc5ab7a31b568254ca910b9d27dbf6944b1824eabc6ca0ede35f331300581ec52dd5decb607d9aaa02f0807f2c886f1e3c7e9bfe559110ca"
+     "answerHash": "4cca2bf049a5ba4149450a86",
+     "sealed": "86c8875bac251f8510dfc3f72a553e7ffbc98ea4a2f12d58e177bc889095c9846735d27bcb1a80459e73d333860686aec5bbc88621c2e5c5ebd00b4741f8545860a4d7a07d89ec"
     },
     {
      "id": "l9-q2",
@@ -4381,23 +4381,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The changes are gone for good"
-      },
-      {
-       "id": "B",
-       "text": "Comments are deleted automatically"
-      },
-      {
-       "id": "C",
        "text": "The file is now a PDF"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The tracked changes are still in the file"
+      },
+      {
+       "id": "C",
+       "text": "The changes are gone for good"
+      },
+      {
+       "id": "D",
+       "text": "Comments are deleted automatically"
       }
      ],
-     "answerHash": "52f2cfc191272173ed6480fb",
-     "sealed": "fa3305acc9a009ede1e6d67eb42c930c703cf5aa007fac577192d9fabb9c12d4dcfa9d67dfdfe0444da0"
+     "answerHash": "80b277e544113e297172bd3e",
+     "sealed": "b59be0fd87d072f7a31a9610f8a158827168ead662590190de660e5b2380d2236c8aba2c68db0a24099f"
     },
     {
      "id": "l9-q3",
@@ -4405,23 +4405,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A note in the margin that does not change the words until someone edits them"
-      },
-      {
-       "id": "B",
-       "text": "A table style on the Table Design tab that changes the look of a table"
-      },
-      {
-       "id": "C",
        "text": "A paper-size choice on the Layout tab, such as Letter or Legal"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The same thing as a Design tab watermark, printed behind the body text"
+      },
+      {
+       "id": "C",
+       "text": "A note in the margin that does not change the words until someone edits them"
+      },
+      {
+       "id": "D",
+       "text": "A table style on the Table Design tab that changes the look of a table"
       }
      ],
-     "answerHash": "c97a693e8daddba164bdd3e1",
-     "sealed": "029f45eacfc008d18fca54a74345ce4568979e7f9a47d926b98ded871b33dd264b1fea32dcf1ae591f8d6dca65eed0a91528490bd2d907b8a983f2ac41208637540d6bfd56e89052df6022305818e3d329ede2a5a5c47e797a1b512ad4677a5c"
+     "answerHash": "f2cff065e4660cf41f9b7eec",
+     "sealed": "f62adab0f088707fa2ae91ff3a67e4c681148fb0575720a6d0d8846f55fef077bab36e9aa4406ec9995ee8326fd38edc9256413e17f574afa319590c3ab30ffc545b4a4eeb02039dd94cc5c567cef850b48238ea69611bcf53ba48358257163d"
     },
     {
      "id": "l9-q4",
@@ -4429,23 +4429,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Turn the contrast off"
-      },
-      {
-       "id": "B",
        "text": "Use File > Info > Check for Issues > Inspect Document"
       },
       {
+       "id": "B",
+       "text": "Put the author's home address in the file name"
+      },
+      {
        "id": "C",
-       "text": "Switch the file to Draft view and leave it there"
+       "text": "Turn the contrast off"
       },
       {
        "id": "D",
-       "text": "Put the author's home address in the file name"
+       "text": "Switch the file to Draft view and leave it there"
       }
      ],
-     "answerHash": "51267adb7298e2b537936089",
-     "sealed": "caa096f3b272d52b270c4eaa31d21fbad0a265cf39ab223b6533b1939943750d8db57c3891d4542b063c0308955070d5fd7b3df4bf97b53ef73a1ea17033ad80a742d58bc8d9416b2619a60d13095552788ea94f09086e"
+     "answerHash": "59eb909ba20cf2d09f07522b",
+     "sealed": "4842fdcf83ed0443b6eadc02bb286d0c4e19d92599f5159262bdb902e6250d473155f5ca2c0f5dd9b3c30a8996a3a162d7d6467902c09dc191502d6185167168a3f2718bb2adbf2183d2561bb2fa9ed32cb5be1f63c48c"
     },
     {
      "id": "l9-q5",
@@ -4477,15 +4477,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "A page number in the footer of a multi-page letter"
+       "text": "A Heading 1 title at the top of the letter or résumé"
       },
       {
        "id": "B",
-       "text": "The word Sincerely in the closing of a formal letter"
+       "text": "A page number in the footer of a multi-page letter"
       },
       {
        "id": "C",
-       "text": "A Heading 1 title at the top of the letter or résumé"
+       "text": "The word Sincerely in the closing of a formal letter"
       },
       {
        "id": "D",
@@ -4816,7 +4816,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The zoom slider"
+       "text": "A corner handle"
       },
       {
        "id": "B",
@@ -4824,15 +4824,15 @@
       },
       {
        "id": "C",
-       "text": "The status bar"
+       "text": "The zoom slider"
       },
       {
        "id": "D",
-       "text": "A corner handle"
+       "text": "The status bar"
       }
      ],
-     "answerHash": "d6ddab17a27e10711e4087a6",
-     "sealed": "3eb5a0cde50bcbd5c51b90e91a34f237721c3abaa3e781e6e9b40fa89936f20a0d55f78889a9fbec"
+     "answerHash": "875d26b3ec47ab575f7cfdaa",
+     "sealed": "e46c8f7048e74ff39d33255674b12a47a802ab6134fba943ee8047738852db1b6519bb92da969978"
     },
     {
      "id": "l10-q2",
@@ -4840,11 +4840,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "In Line with Text"
+       "text": "Behind Text, as a first choice for every photo"
       },
       {
        "id": "B",
-       "text": "A wrap that hides the heading"
+       "text": "In Line with Text"
       },
       {
        "id": "C",
@@ -4852,11 +4852,11 @@
       },
       {
        "id": "D",
-       "text": "Behind Text, as a first choice for every photo"
+       "text": "A wrap that hides the heading"
       }
      ],
-     "answerHash": "69572ff8c25718fd827db1e7",
-     "sealed": "868ace4e85fe26fd45c453b88491e95123e554dcf1b99fa09595717e108034f53f8cc5a8fb08301d2158246dd1b627320cc93aa3c9678bf69b4ccc19bca92af8f3c0b2f106b522c1fc9fdcd711b539943b1cb234"
+     "answerHash": "5177691640345b9ab5fe3dc7",
+     "sealed": "98899d181d65121334c036fcdcad02651f6e6c7510de3b767b651bcc8096ab6878e0d0fd3f63e61ddd1e193a611e2b73b49266266307bdd55338c8f0e83fe21bb248dbc4f5c083485967b7dfd3b65086f3583940"
     },
     {
      "id": "l10-q3",
@@ -4864,23 +4864,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The words Image of a picture, with no other description of what is shown"
+       "text": "Only a camera file name such as IMG_3402.jpg, with no other description"
       },
       {
        "id": "B",
-       "text": "A short, honest description of what a person needs to know"
-      },
-      {
-       "id": "C",
        "text": "Nothing, because a photo that carries meaning does not need alt text"
       },
       {
+       "id": "C",
+       "text": "The words Image of a picture, with no other description of what is shown"
+      },
+      {
        "id": "D",
-       "text": "Only a camera file name such as IMG_3402.jpg, with no other description"
+       "text": "A short, honest description of what a person needs to know"
       }
      ],
-     "answerHash": "31be6080e47c3cc933c8a796",
-     "sealed": "c37238c45e9a852c3785b5a339803bab3379ee5f926e9747e964be88e54ccb4576de7d0ac3a6259c3afbbd210c49e6314d9e8d5cdc0bf569ef3613095a0ce28b2c5ba428fb94ee3dd8"
+     "answerHash": "3d6fccdcccbd20cc918b6561",
+     "sealed": "858b046838927ebd67d0554e3130f4159b9ba2a55f979f50fd4d423cb4e8d6a23758fbd329be784ffe9a557a24f11da80db54b8a42880c3c8368265208c5ceb8a4aede39b2210703bd"
     },
     {
      "id": "l10-q4",
@@ -4888,23 +4888,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Whenever a photo shows a person or an event"
-      },
-      {
-       "id": "B",
-       "text": "On every photo, so you can leave the Alt Text pane empty"
-      },
-      {
-       "id": "C",
        "text": "Only when it adds no information, such as a thin line"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Whenever a photo shows a person or an event"
+      },
+      {
+       "id": "C",
        "text": "Never, even for a purely decorative line"
+      },
+      {
+       "id": "D",
+       "text": "On every photo, so you can leave the Alt Text pane empty"
       }
      ],
-     "answerHash": "7a41efeb4b51c8c623feac2f",
-     "sealed": "5e152163e5b8203539d816ce6ca8c95630d1e19efa525c77d3950af1862c94473e2d0b6e4045c1e50ed281e511acb90cd9ac1d3909ead871ff4ef2b9f7"
+     "answerHash": "2ccbadfc09e02c85d60a91ad",
+     "sealed": "fd1daf098c55192acf59a50d5db8fc8fcac277886e47b1613ecc1aa37e5257ac39dc2827a2c55e3ec3894ee54e33120ec408b60a1cbf63a7ac48fe0d9d"
     },
     {
      "id": "l10-q5",
@@ -4912,7 +4912,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Instead of a heading style on the title of the public notice"
+       "text": "Lightly, or not at all, so the photo stays clear and honest"
       },
       {
        "id": "B",
@@ -4924,11 +4924,11 @@
       },
       {
        "id": "D",
-       "text": "Lightly, or not at all, so the photo stays clear and honest"
+       "text": "Instead of a heading style on the title of the public notice"
       }
      ],
-     "answerHash": "4ef5fa9d746d0b38e63a7bd7",
-     "sealed": "d97f6fbf2fb3ae01e2ba9cb3c88fb47802ef45f899ea2ee170de69772b356721e65d277846857ce9ac81a8376d1702ad5fd5a461"
+     "answerHash": "d8f23078e87526e857418cef",
+     "sealed": "3dc24dca4911a97a4c65cf0a20ade08bb9a2abdd1ffb168e26c0c76685f74212de2b723e5667e6fb9792091674716e016447b322"
     },
     {
      "id": "l10-q6",
@@ -4936,23 +4936,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Make the file slow to email"
-      },
-      {
-       "id": "B",
        "text": "Correct the spelling of the body text automatically"
       },
       {
+       "id": "B",
+       "text": "Replace the header automatically"
+      },
+      {
        "id": "C",
-       "text": "Set the proofing language"
+       "text": "Make the file slow to email"
       },
       {
        "id": "D",
-       "text": "Replace the header automatically"
+       "text": "Set the proofing language"
       }
      ],
-     "answerHash": "3a74ee6c617bf4ad9ffbfd07",
-     "sealed": "034465f1dd6e54db5ba71a19f2c5bbd35b947f2ee83d32375603d427df149c17927d5a4026e0865290a9860c93817880ada3d59b8879de86b642c0fa72965b1c8aa9178cf4324ff0183411839fa4764054cd932e333108b09c119cd0c98f"
+     "answerHash": "1950124a5cb4029cf6823ceb",
+     "sealed": "8ee56f77002e8f9578f01c62b7bd8164b29402fd5a913f9e32daec4fb3e3724f00378820588235cad931ce2230d53ee7907b45290609f7dcc2eb8d27d4c7e2538e16eaa0f78b3db87628b9788dc3658e7def4ca96aed70d33ec7525222ac"
     }
    ],
    "files": [
@@ -5438,11 +5438,11 @@
       },
       {
        "id": "B",
-       "text": "Blank lines never move"
+       "text": "Page breaks remove the header from later pages"
       },
       {
        "id": "C",
-       "text": "Page breaks remove the header from later pages"
+       "text": "Blank lines never move"
       },
       {
        "id": "D",
@@ -5462,19 +5462,19 @@
       },
       {
        "id": "B",
-       "text": "A section break, then turn off Link to Previous in the appendix header"
+       "text": "A different first-line indent on the appendix title"
       },
       {
        "id": "C",
-       "text": "A wider left margin on the last page only"
+       "text": "A section break, then turn off Link to Previous in the appendix header"
       },
       {
        "id": "D",
-       "text": "A different first-line indent on the appendix title"
+       "text": "A wider left margin on the last page only"
       }
      ],
-     "answerHash": "e84392147c287bb11f7ac63f",
-     "sealed": "d32b5e3545cd6c72b8f53e2e83c41831aabcd3db22177cea3da88aa6b62a1ecaaba6bb0f68ca0d591d53bb8e4a11eda75b52426d66f4d91f0fa3d99f69efd664c6ca7f0a0744"
+     "answerHash": "e74b6d44951609f59f91b630",
+     "sealed": "c1188833e924fcd5363475207c91135f71f3d8ea3a78840deee146032f9b7d9db661af377fbb7ed426a6b5eaad92c802047e7d6e3e70a97038828388dfac77d4326826e9bae9"
     },
     {
      "id": "l11-q3",
@@ -5482,7 +5482,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You want a new header starting on the next page (use a Next Page section break for that)"
+       "text": "A title should stay full width, and columns should start under it"
       },
       {
        "id": "B",
@@ -5490,15 +5490,15 @@
       },
       {
        "id": "C",
-       "text": "A title should stay full width, and columns should start under it"
+       "text": "You want to change the author's name only"
       },
       {
        "id": "D",
-       "text": "You want to change the author's name only"
+       "text": "You want a new header starting on the next page (use a Next Page section break for that)"
       }
      ],
-     "answerHash": "b70833077ead7c37ecc9fe43",
-     "sealed": "a2c6c34f6b945d5bc96ea75936eaf255c02b130509308ee8d83badd98832d8c6866da688e9ce14b8aa820d6391b360b51f0bc46a05c8c0ab9ca50147d262c82084c93c8a51ecafa019af26ea0ef14566058f"
+     "answerHash": "5a8865b5209c93673f36043a",
+     "sealed": "06361deaff987853145a42cc253c2340396d17570f5bd04cdfefe97b972cf0d6fb970ba7322e63deafd7b041232d234f9265431ba3673911ed1ddb34753520ab7a5821043fb73b6bc787acb6036c7098388f"
     },
     {
      "id": "l11-q4",
@@ -5530,23 +5530,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The heading stays with the paragraph that follows, instead of sitting alone at the bottom of a page"
+       "text": "It converts the heading into a WordArt object you can drag on the page, like a picture"
       },
       {
        "id": "B",
-       "text": "It inserts a table of contents from the References tab for the whole file in one step"
-      },
-      {
-       "id": "C",
        "text": "It starts a new section, the same way a Next Page section break would, including a new header"
       },
       {
+       "id": "C",
+       "text": "The heading stays with the paragraph that follows, instead of sitting alone at the bottom of a page"
+      },
+      {
        "id": "D",
-       "text": "It converts the heading into a WordArt object you can drag on the page, like a picture"
+       "text": "It inserts a table of contents from the References tab for the whole file in one step"
       }
      ],
-     "answerHash": "a6f510a5d56ab778dec3de8d",
-     "sealed": "895bddf9f4351308ef2c1d900286322160ba86896834b950c4941c71e476e0bc31113c3b2f0fa6b33c950ae8c4e58bd958b95ecb95f50377634e70ffeee56a5218d7394954aca941ef"
+     "answerHash": "1ff4ed10eafccd1d1d991adb",
+     "sealed": "9e375643143d59f200bd27d21559e197e2aca038d2c2466a689646b4fc3ab6d4c968091c9c2d234796b49aef905ab9c840e19f479741afa096d5bd6f58095ec078faad5985518af6fe"
     },
     {
      "id": "l11-q6",
@@ -5554,7 +5554,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Two columns are the only column layout Word will print"
+       "text": "Columns remove alt text from every picture"
       },
       {
        "id": "B",
@@ -5562,11 +5562,11 @@
       },
       {
        "id": "C",
-       "text": "Columns remove alt text from every picture"
+       "text": "Word's Columns menu cannot make a three-column layout"
       },
       {
        "id": "D",
-       "text": "Word's Columns menu cannot make a three-column layout"
+       "text": "Two columns are the only column layout Word will print"
       }
      ],
      "answerHash": "eb84c82a4fc59d0b0fe982ec",
@@ -5893,23 +5893,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Changes the language"
+       "text": "Deletes the last row"
       },
       {
        "id": "B",
-       "text": "Adds a new row"
+       "text": "Changes the language"
       },
       {
        "id": "C",
-       "text": "Deletes the last row"
+       "text": "Adds a new row"
       },
       {
        "id": "D",
        "text": "Converts the table to text"
       }
      ],
-     "answerHash": "7b911ec10189eb6f3014103d",
-     "sealed": "0c1a32d840d186c5ae1804047eb67988bc6a8b86a8d9bbc5edb5ff9cf96ae2ee3a8564456991a529bd0563be77f9b5b3bc477b8ba31e9338316c3e9e0d61b0b143e80c2703c41f25a9ea09a7b35a40f0bdc3bc622eaad40f7f63da0e84123d782b9729fd71722cefa0f0bc8cdeb0f9de2ea6"
+     "answerHash": "7af3e3c6ad53152c584ce087",
+     "sealed": "a034734aead8730cf7e32a7bfa3cd00cfb0dbb9e506d9f211e47952b255ea13e76dcd08d581fb8679d74e63e6ce87cea831e6170751e279f372ecb089f984c7d86d3e53c13da70a57d1ca35629430cc23e634c61445009a149ad23bcbbe0a27e2370820f7801c0b8e8def6340f81768f6a9b"
     },
     {
      "id": "l12-q2",
@@ -5917,7 +5917,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Only make the first row bold, with Header Row left off"
+       "text": "Tick Header Row on the Table Design tab"
       },
       {
        "id": "B",
@@ -5925,15 +5925,15 @@
       },
       {
        "id": "C",
-       "text": "Tick Header Row on the Table Design tab"
+       "text": "Hide the first row"
       },
       {
        "id": "D",
-       "text": "Hide the first row"
+       "text": "Only make the first row bold, with Header Row left off"
       }
      ],
-     "answerHash": "4b3c6519698c1200906bbe46",
-     "sealed": "c04b5dddd961c6957c0862667dee8d736f4f41595290906a61612692b087d8b7093d0235abdfeddb53b2ef1ba831a6c7a4933d57c9a8b63a43e887cb031dc594ffef78f878"
+     "answerHash": "b942298e64c3fe737f498c7f",
+     "sealed": "5252957d179afa9f6ba7a161c0e6d23d184bed61415844252bdfcc4349fb9e4f920559391611d0ffc734343c28f415dd09212a752910d9aa03ba46790af5b033e3849bcacc"
     },
     {
      "id": "l12-q3",
@@ -5941,7 +5941,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You are applying Heading 3 to a title, and you want it on every page"
+       "text": "A table runs onto a second page, so the labels still appear at the top"
       },
       {
        "id": "B",
@@ -5949,15 +5949,15 @@
       },
       {
        "id": "C",
-       "text": "You are adding a watermark on the Design tab so it repeats on each page"
+       "text": "You are applying Heading 3 to a title, and you want it on every page"
       },
       {
        "id": "D",
-       "text": "A table runs onto a second page, so the labels still appear at the top"
+       "text": "You are adding a watermark on the Design tab so it repeats on each page"
       }
      ],
-     "answerHash": "c53599d058fab348d8a5c63b",
-     "sealed": "9e0b0020f40c3dea5ed56c3bf41fc9a55a8342bb356484fb5ec75568ff559441c91bae6beeea0e0f99d6415f3f4b98230213ec322f815bcfab211f86"
+     "answerHash": "7dbe7209349033ac35ff903d",
+     "sealed": "0e2d0a60ec52056a747a7fb8c53762b8c4769127e1e5c0723dfdc3412d60029ea609a09404c7b9755f753a605b809e7dde82f67b2b75cb0cca74ec14"
     },
     {
      "id": "l12-q4",
@@ -5965,23 +5965,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It is easier to read and more accessible"
+       "text": "Merged cells are the only way to show fees"
       },
       {
        "id": "B",
-       "text": "Screen readers can only read merged cells"
-      },
-      {
-       "id": "C",
        "text": "Tables cannot have a header row and a simple grid at the same time"
       },
       {
+       "id": "C",
+       "text": "Screen readers can only read merged cells"
+      },
+      {
        "id": "D",
-       "text": "Merged cells are the only way to show fees"
+       "text": "It is easier to read and more accessible"
       }
      ],
-     "answerHash": "733440420aec49e40a7441ea",
-     "sealed": "9444607fe4c8080fa715641c4b15ec5e02861521f99291c8864f81c2f9007e371ab6cbf1757cc9d0199597d98a9b630be5419b6efe451cffb693322c0028eb5717c1d20684a395ba387d0caef551"
+     "answerHash": "1a15999b39c5ff62cbc81bf4",
+     "sealed": "5ce14cf07f93b8dca92e34d08c54cf3398e1cb673279fc8c24184d536c8181d9957f4023a18a43fcc87a3e4922302af5470ed00d7acb0b33780350249801fe3ce46b9cf7e4b372c5f8c175f8b1c5"
     },
     {
      "id": "l12-q5",
@@ -5989,23 +5989,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A Review comment in the margin of the table, with the live totals"
+       "text": "A Design tab watermark behind the table, updated by hand each time"
       },
       {
        "id": "B",
-       "text": "Excel, with a finished copy pasted into Word when you need it"
-      },
-      {
-       "id": "C",
        "text": "The document header on every page only, typed as plain text"
       },
       {
+       "id": "C",
+       "text": "A Review comment in the margin of the table, with the live totals"
+      },
+      {
        "id": "D",
-       "text": "A Design tab watermark behind the table, updated by hand each time"
+       "text": "Excel, with a finished copy pasted into Word when you need it"
       }
      ],
-     "answerHash": "26fcfa5cbf6ca99ce548590e",
-     "sealed": "b87861474fedaa9f3e52014ebdc42685368e7dcee44dc419b4d8710f7f9d305e2e61b6de4af770c56c441323bb9066963647a0ffee2daadec31c1da73408cb2ae45af6a2"
+     "answerHash": "ef9ffc3ccd90792b90103d8f",
+     "sealed": "8191d7cdfd891e896f7a3b9c002b8a49300c8b104f78d2f02c6f0898ff7910b3b00d25d5f9735a8891032e405d2e8a01a36ab189605d48a703a1cda43ec06b07cfe824cc"
     },
     {
      "id": "l12-q6",
@@ -6013,23 +6013,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Review > Thesaurus, which also builds a table from tabbed text"
-      },
-      {
-       "id": "B",
        "text": "File > Account, which also converts tabbed text into a table"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Insert > Table > Convert Text to Table"
+      },
+      {
+       "id": "C",
+       "text": "Review > Thesaurus, which also builds a table from tabbed text"
       },
       {
        "id": "D",
        "text": "View > Zoom, which also converts a tabbed list into a table"
       }
      ],
-     "answerHash": "cfe3f5aa9c4701cefadc2c66",
-     "sealed": "c8cb06aabba2d3eeec9763d38a6d33d12300ceffcbf9fd419b2ce509cc14583b20f98ea59094d2e1c73f83f7d0b50e31f88ad45909f573a8e27a226f6a140561652c7f660cc4c230ced731f47e0b691dcf77a622776d2e52"
+     "answerHash": "0d350d966b39299c37c3dabc",
+     "sealed": "976e79d7c766a5c3f2ec02995a50c94d4a0f3d7dd056e4f02333e9f8fee6a2cd861cc19791ca52a04079ad03d97bf532e08f5a857168be95cdcc2ff29572a6ee5e922e4d89013f28d6721d730f2394f506024d242ce35ae7"
     }
    ],
    "files": [
@@ -6338,23 +6338,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The word yesterday only"
+       "text": "30 November 2026"
       },
       {
        "id": "B",
-       "text": "11/12/2026 written in digits with no month name"
+       "text": "The word yesterday only"
       },
       {
        "id": "C",
-       "text": "30 November 2026"
+       "text": "11/12/2026 written in digits with no month name"
       },
       {
        "id": "D",
        "text": "A page number at the top instead of a full date"
       }
      ],
-     "answerHash": "0474f13ed3c3543243599860",
-     "sealed": "6e3ae73f1e024a1ed72b6bf91a82e80d7ee46bc9d4c4fac3bd10805d57b56ceecf38f1a3a7ea80cf634a8db4ea8b079a7360bf507d1a5339afe2f14f179bd3991a2fb48380576c005aee5e366ab9ad455dd2c58297"
+     "answerHash": "ecd8587b1852b43034f2d77e",
+     "sealed": "f62529b8c120dea421041e2541256540d40038d4a1067b0ef1ba7645de72bebd4143d1a6fc12614761fa8c20dc56ac92775a5eb2911ee3cde2812849d18854f1815bc67529927b48591c45c574a3669a2571614efb"
     },
     {
      "id": "l13-q2",
@@ -6362,23 +6362,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The title and reference code of the job you want"
-      },
-      {
-       "id": "B",
        "text": "Your name and a way to contact you"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Relevant work or volunteer experience"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A photo and your SIN"
+      },
+      {
+       "id": "D",
+       "text": "The title and reference code of the job you want"
       }
      ],
-     "answerHash": "3097e099019f97d0e2503eaa",
-     "sealed": "ce70527b23f29e6eba42560990e3c30af836662d2c4cae705999a18a2e8755f43bf6ec5aa1f6a540ffdb97e1bf9e73d797b406f024b3cad20a96601e98eee29328eb9ef5b85638ffe70e2a3012d06e39bd1837f3"
+     "answerHash": "2bbf07081ef73f493f0532c3",
+     "sealed": "27bb50b6510f5aad1213bc947b9b72912103f6ec1cf76b2fb0a4b5d9a39f8e92041efab5626a1a5c4005fc9d271c524bbf9957efad7c295acdc20f7c00b5a207cdb72ac306c56b7d4b3945c7832d094bc32d3540"
     },
     {
      "id": "l13-q3",
@@ -6386,23 +6386,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Name the job, match key skills, and fit one page"
-      },
-      {
-       "id": "B",
-       "text": "Add a full-page headshot and personal hobbies on page one"
-      },
-      {
-       "id": "C",
        "text": "Keep the letter general so you never name the employer or role"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Repeat every line of the résumé"
+      },
+      {
+       "id": "C",
+       "text": "Name the job, match key skills, and fit one page"
+      },
+      {
+       "id": "D",
+       "text": "Add a full-page headshot and personal hobbies on page one"
       }
      ],
-     "answerHash": "a6afa7595f46f656a704efd7",
-     "sealed": "d8467d94eccbfac13524608dd628015b083486b7efe1b2618bc6e8e320c65b289eb48c1c0e9872a5a1bab16ea6c759a1c33d7487b432b2786d692102cc4880"
+     "answerHash": "887a6ade5b4144475f3a27bd",
+     "sealed": "eab6533cd2f99e33f66c30d68a63233b0459a6387eec7839063f68581a3ead655db44a8a90fd6aef4e73ade38ae3c1222e47637386183f3e58aebeed0f6eff"
     },
     {
      "id": "l13-q4",
@@ -6410,23 +6410,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Put a full account number in the file name and in the subject line so the office can find it"
-      },
-      {
-       "id": "B",
-       "text": "Include only the details the office has asked for, and avoid a SIN unless a trusted form requires it"
-      },
-      {
-       "id": "C",
        "text": "Include a full account number in the subject line of an ordinary email you send to the office"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Put a full account number in the file name and in the subject line so the office can find it"
+      },
+      {
+       "id": "C",
        "text": "Leave the date, the greeting, and the sender address off the letter to keep the page short"
+      },
+      {
+       "id": "D",
+       "text": "Include only the details the office has asked for, and avoid a SIN unless a trusted form requires it"
       }
      ],
-     "answerHash": "ce053b6fad9665578e4871b3",
-     "sealed": "7b8ebbbecd047e50f71025b48faf5f680910ac6b235a0b8c0c941626e1b21f9bddf7e5e6e6c04c230c6b11cd223cfbc9723b13a588675571904baccd4e5cde98d1d95bbab803"
+     "answerHash": "ec6c7620a34247b91a0846b6",
+     "sealed": "cb8c63e873215c58667c597f4dc0790d7ce99d75100e8b4b19e6d171c35785be769edbd4ba75faa933eccb823f382d28961c39d179a82bac0df1b1b74d318659b00df12ab4ba"
     },
     {
      "id": "l13-q5",
@@ -6438,19 +6438,19 @@
       },
       {
        "id": "B",
-       "text": "No styles at all, with every heading typed in bold by hand only"
+       "text": "Heading 1 for your name and Heading 2 for each main section"
       },
       {
        "id": "C",
-       "text": "Heading 1 for your name and Heading 2 for each main section"
+       "text": "No styles at all, with every heading typed in bold by hand only"
       },
       {
        "id": "D",
        "text": "WordArt applied to every line of the résumé in place of heading styles"
       }
      ],
-     "answerHash": "95dea3423524697fb21c3789",
-     "sealed": "72cca07071efb4a4e0c60a171f0e2940b0abdde574a15483cc6387911cfec4e7faec8e8f066d3e83232930caf064b458a63dea4bcfc136689f7621ab9d7f429b93aa7ac162d2f52d0d554cdd71"
+     "answerHash": "0cf9c4b502787f9d45cdb2c4",
+     "sealed": "1236737ce3a65987817fdbc1c91a1b0612166966e3f83c62bae5cc5d2d0e4f918064731f27489bf1fe356a655adb9b45e358061a24990d33f9547510e46df3d778439b43178fb80976a22bc49f"
     },
     {
      "id": "l13-q6",
@@ -6462,19 +6462,19 @@
       },
       {
        "id": "B",
-       "text": "A Microsoft ribbon tab in Word, next to Mailings, for résumé tools"
-      },
-      {
-       "id": "C",
        "text": "A private business that sells résumé templates and cover-letter downloads"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A Government of Canada site with résumé and job-search guides"
+      },
+      {
+       "id": "D",
+       "text": "A Microsoft ribbon tab in Word, next to Mailings, for résumé tools"
       }
      ],
-     "answerHash": "2d7644b01b60eed0d6944ec6",
-     "sealed": "bedeab39ee04d47a1e0461f4b0d2cab2bab05cf9a2e12210481daf21f71ffd616e47715db48b547b80491e53f281553142f0e56a9e5f9f61852924f675"
+     "answerHash": "4c7d6d8358f289ad4b62529b",
+     "sealed": "c2287a2930295152460b5999704a41c1ece098b0667a3db23d28357e2cf49ef29fa1f8953eafbbcdad0b295cf1b0765feeabb3b6d3b4b1f0079209f97a"
     }
    ],
    "files": [
@@ -6955,7 +6955,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "You want to replace the Heading 1 title style with WordArt on the final copy"
+       "text": "You want to hide heading styles on the public copy of the file"
       },
       {
        "id": "B",
@@ -6963,7 +6963,7 @@
       },
       {
        "id": "C",
-       "text": "You want to hide heading styles on the public copy of the file"
+       "text": "You want to replace the Heading 1 title style with WordArt on the final copy"
       },
       {
        "id": "D",
@@ -6979,23 +6979,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A letter, a résumé, or a set of minutes"
-      },
-      {
-       "id": "B",
        "text": "A short title you immediately convert back to Heading 1 if it looks busy"
       },
       {
+       "id": "B",
+       "text": "A very informal poster, if the words stay readable"
+      },
+      {
        "id": "C",
-       "text": "A one-word fair sign that you have already checked for contrast"
+       "text": "A letter, a résumé, or a set of minutes"
       },
       {
        "id": "D",
-       "text": "A very informal poster, if the words stay readable"
+       "text": "A one-word fair sign that you have already checked for contrast"
       }
      ],
-     "answerHash": "9b05c399ca5d335c2abf300a",
-     "sealed": "4db1c8f9618cfdebb04ac515114cf33acfdfc714608a34e636b5e75d419eb08e87304ae1f28ba11e64b46fdbf22cc2dd11328350"
+     "answerHash": "8fbe850ecf64bc004db60a68",
+     "sealed": "4fd3a10ebcd5811d7487c3b36dc676823d036fd4da54b6fb62006753bf0c9cca0aed1a337026d56e904762ccab156288fde67e77"
     },
     {
      "id": "l14-q3",
@@ -7003,23 +7003,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "WordArt titles and a thick page border first, then add headings later"
+       "text": "No structure, only pictures"
       },
       {
        "id": "B",
-       "text": "Headings, alt text, and dates first, then light styling"
+       "text": "WordArt titles and a thick page border first, then add headings later"
       },
       {
        "id": "C",
-       "text": "A page border and WordArt before any heading styles"
+       "text": "Headings, alt text, and dates first, then light styling"
       },
       {
        "id": "D",
-       "text": "No structure, only pictures"
+       "text": "A page border and WordArt before any heading styles"
       }
      ],
-     "answerHash": "214f8a9d3687439fadadafdb",
-     "sealed": "e705b93a0acd0e4ccd998ce7795c45e039cd201a1ec07f54ebb2b549d157c7d6a03cc96cf135e72af4304099ef4a27484ba16ee540b42e8e35b695bf124c8603f3c0ed0d001c4bb5ad8ecb4b9960f29d1f"
+     "answerHash": "61cb3b8370171790a3be11c1",
+     "sealed": "5d08369cd2046317f0592b0a9d041188d26c531264048c0a4b660a621a3d7b9bc1534600b165600243cf4f38f3b597bffb4d422b092d8ad304a8136dd1294b3110d24b8a24715d3c0744ad557dd2577d2c"
     },
     {
      "id": "l14-q4",
@@ -7027,23 +7027,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The same Review tab tool as Track Changes, used to mark edits in one letter"
+       "text": "A proofing-language setting that only switches Editor between English variants"
       },
       {
        "id": "B",
-       "text": "A Table Design preset that changes only the shading and borders of an existing table"
-      },
-      {
-       "id": "C",
        "text": "A Mailings tool that merges one letter with a list of names"
       },
       {
+       "id": "C",
+       "text": "The same Review tab tool as Track Changes, used to mark edits in one letter"
+      },
+      {
        "id": "D",
-       "text": "A proofing-language setting that only switches Editor between English variants"
+       "text": "A Table Design preset that changes only the shading and borders of an existing table"
       }
      ],
-     "answerHash": "ea1c115dcbed0039f83caac7",
-     "sealed": "948a43d161f3c5ac186fc61b729954dae6f7d415a18585791ba167bd383dcb2eaf4fe4dc74e7ce76c70c35a9118b709ac56a849418ab73de081322acafea7b8ee7e2a7d9cc80c6a363ecabbb1ea039bdef50ac274a63fbcc"
+     "answerHash": "c89aa23bfb17dcf3a528ebf1",
+     "sealed": "94a0980b0d5e92f26ae56649d0fe35d4d71c017441e699dfb5afb2ed4bb8492921378cf0a07089a67ba9fdf7e265f45092a54a714e7630a767148c499c71ac106db64cd0f22c3cfa71d05f84bd111378bedbb49dceb9641a"
     },
     {
      "id": "l14-q5",
@@ -7051,7 +7051,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A college credit that this course records on a provincial transcript"
+       "text": "A LearnHere completion certificate via council enrolment, not MOS"
       },
       {
        "id": "B",
@@ -7059,15 +7059,15 @@
       },
       {
        "id": "C",
-       "text": "An official Microsoft Office Specialist credential issued automatically on finish"
+       "text": "A college credit that this course records on a provincial transcript"
       },
       {
        "id": "D",
-       "text": "A LearnHere completion certificate via council enrolment, not MOS"
+       "text": "An official Microsoft Office Specialist credential issued automatically on finish"
       }
      ],
-     "answerHash": "223e499af416ea5c4257e719",
-     "sealed": "e4fde16d7f0f47c5db11b33065a2af446a7e3550aa7ad724e3cedc23257856df7269df450fadac20a7f754e415834c7141df26d160f17987cb545409a5f80018dfc5ca1a8959743db24bb4c4"
+     "answerHash": "fa96f6c10543465e28840e95",
+     "sealed": "57f1b06d5f95b209383320e1d7b360f99ff455ba62aa3f12bfeed168fbd997a3229eb25c7bddbe715423fa4173030ce360e5a6eb2cabd0252d172480d01c7d1ed125d251f8d1f726c7f24422"
     },
     {
      "id": "l14-q6",
@@ -7075,7 +7075,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A thin line previewed before printing so text is not clipped"
+       "text": "Used instead of a heading style on the title of a letter or notice"
       },
       {
        "id": "B",
@@ -7083,15 +7083,15 @@
       },
       {
        "id": "C",
-       "text": "Used instead of a heading style on the title of a letter or notice"
+       "text": "As thick and ornamental as the menu allows, on every letter"
       },
       {
        "id": "D",
-       "text": "As thick and ornamental as the menu allows, on every letter"
+       "text": "A thin line previewed before printing so text is not clipped"
       }
      ],
-     "answerHash": "8f141c01634a9b16a6bb5631",
-     "sealed": "0404f2654e8ab14b70956016d253558a507861f858c474903abc98e8ca8e4a97d9ea54aca5cd62be90364ce4eb35280dbcadd20b34c612cbafc5c53cf616323dbf31119d1e7ab5"
+     "answerHash": "0c7bd8b3b6909e20d3569039",
+     "sealed": "4f077a9e3ab8f427a392f47bfcec3d39f4f59516181f60b05ffb87d690a12eb783afa5852fb1276896c78ebcd7ad4de13ed7daa96db20f57515e89440e0d9ef24be8df1e68baf6"
     }
    ],
    "files": [

@@ -397,7 +397,7 @@
       },
       {
        "id": "B",
-       "text": "Guess what you usually spend and round the guess up"
+       "text": "Check your bank balance at the end of each month"
       },
       {
        "id": "C",
@@ -405,7 +405,7 @@
       },
       {
        "id": "D",
-       "text": "Check your bank balance at the end of each month"
+       "text": "Guess what you usually spend and round the guess up"
       }
      ],
      "answerHash": "ef6fe56c8b5f7dfef0da3f1c",
@@ -417,11 +417,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Two days"
+       "text": "One payday"
       },
       {
        "id": "B",
-       "text": "One payday"
+       "text": "One week"
       },
       {
        "id": "C",
@@ -429,11 +429,11 @@
       },
       {
        "id": "D",
-       "text": "One week"
+       "text": "Two days"
       }
      ],
-     "answerHash": "5e981c54aad85ed403b9fca9",
-     "sealed": "aca016fb5ed65b27ababad35250f9a33fb420b39854be354259526342f31e8cca819061b92118869f9d16e7f0617b92b8a7b247cf5bf42361b338f3d6c200dc40a631c9161e09962cdf026c224482dd86664d9"
+     "answerHash": "2907aa0debd83a39914819b5",
+     "sealed": "ae96546182b342038ea8c0179bd99bfdcb1046c9834271b78785cfa16f3f10207995ddcb21e8018a53130634c40e733229489e1c7c6637581d7a42cc15f2084a32316a34ddc2a08a1fc438c7210433d4997a6c"
     },
     {
      "id": "l1-q3",
@@ -465,23 +465,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Cash you hand to a cashier at the store"
+       "text": "A coffee you tap your card for"
       },
       {
        "id": "B",
-       "text": "Automatic bills, like a phone plan"
-      },
-      {
-       "id": "C",
        "text": "Groceries you pay for with a card at the till"
       },
       {
+       "id": "C",
+       "text": "Cash you hand to a cashier at the store"
+      },
+      {
        "id": "D",
-       "text": "A coffee you tap your card for"
+       "text": "Automatic bills, like a phone plan"
       }
      ],
-     "answerHash": "778c8da023b017c5d2864aef",
-     "sealed": "7c14c50472ea73704fcbbb67530e84fc51bde2769249eb01a1ffdf87a7a343c763f131135ff61448d1c660dc121f9efc92591e66b37574fc40b09b8a29e09db2116188718bd71118bf2d7f3a1cae19bf9a6498ddea0939c0fc2255ad"
+     "answerHash": "d798765e0c83afbe38db18a5",
+     "sealed": "caf80da522f91ebb218fdbd9550dfec02bb83ac0091c50f5bd5d4e2de7823bff25362e0f3431d7f7206df2f722ef63124574e9a4dfd17aba468ca9392a95cdf77d7bbff05c529f424b700bea337389dc43ac167b56e095e65e57a3ab"
     },
     {
      "id": "l1-q5",
@@ -489,23 +489,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Subtract the wants total from the needs total"
+       "text": "Divide the wants total by the week's total"
       },
       {
        "id": "B",
-       "text": "Divide the needs total by the wants total"
+       "text": "Subtract the wants total from the needs total"
       },
       {
        "id": "C",
-       "text": "Divide the wants total by the week's total"
+       "text": "Divide the needs total by the wants total"
       },
       {
        "id": "D",
        "text": "Multiply the wants total by the days in the week"
       }
      ],
-     "answerHash": "fb153550f62b25d4a301fc1d",
-     "sealed": "eaf2b01e2f7e06fa94071c325684bca5fc782cf1b46f6d203ede527460994c3182a001436247d552bed04024b777d2323bb717b8fdf2e204e11c5f06240fb7e724dbaab018d1d5101a1e1f"
+     "answerHash": "f778cf699e3b209e35674ad0",
+     "sealed": "9fd96035bf85aefb5f7a2a3e4d23b7e6d962de831ae53427010ad2c7595b8976dbe2d0dbdec4467b5eab25a5def842ea82e97d45b64abab91de0f55a191189a5f187c87968f590d8b6f743"
     },
     {
      "id": "l1-q6",
@@ -521,15 +521,15 @@
       },
       {
        "id": "C",
-       "text": "Spend less on fun and eating out this year"
+       "text": "Save CA$300 for a course fee in 12 weeks"
       },
       {
        "id": "D",
-       "text": "Save CA$300 for a course fee in 12 weeks"
+       "text": "Spend less on fun and eating out this year"
       }
      ],
-     "answerHash": "543c0ffb444eb34f2c29f454",
-     "sealed": "c19e72294d2498f3cfd9411215bb3c6307b4b02a1ddc9c9da835a86e3d6eb99f9df5dcc73c28e55c3ac9f2792e7ba9bdfddc22d61318bb1fd833fe441aed5ff5cacd605c3ae7a924b0ad84c749aaf186d650006ca322a9140b422f"
+     "answerHash": "389ba249fb7c5997d4b4bc46",
+     "sealed": "a3058565de206442d4e0df2020321f2578c5b737a2d2e0b964d9fe5df34680a964dbfc1c01069d3107eb99b96a5447107a050f19c1e4c7f997dd65451ae49e224df727e263702dd99c5420ca7d28d7662773379b2a145e29b9cf37"
     }
    ],
    "files": [
@@ -851,23 +851,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Paying off the balance on a credit card"
-      },
-      {
-       "id": "B",
        "text": "Money you keep for a long time and do not touch"
       },
       {
+       "id": "B",
+       "text": "Paying off the balance on a credit card"
+      },
+      {
        "id": "C",
-       "text": "Buying and selling stocks and bonds"
+       "text": "Day-to-day money going in and out"
       },
       {
        "id": "D",
-       "text": "Day-to-day money going in and out"
+       "text": "Buying and selling stocks and bonds"
       }
      ],
-     "answerHash": "bbb76cb5c875980e79751d61",
-     "sealed": "d5cf8a3c50d71f32eaa022eefd12ef24cbe6c656adf5329e42fced4dec4124ee34b7a116beabeab8b031c9cb578352961a9d2a0f8f0ad3b6e300e8e14c69edf821b018072adbce267262a18900e1550d15124f1cdf68fd4d5d"
+     "answerHash": "bd91b3569187e8aa862128f3",
+     "sealed": "6c2a77265a740865bec71b30cd514e65350f8a2780fd92d380789080c6ac681ce37d0b277bf2dbc270366d024841df54f03df29b3dab598acb028a4e32ef824b884069c7afd8e0deb2b1efe8b2f851a79b08119122c79dff61"
     },
     {
      "id": "l2-q2",
@@ -879,11 +879,11 @@
       },
       {
        "id": "B",
-       "text": "A paper statement mailed to your home"
+       "text": "The monthly fee for the account itself"
       },
       {
        "id": "C",
-       "text": "The monthly fee for the account itself"
+       "text": "A paper statement mailed to your home"
       },
       {
        "id": "D",
@@ -899,23 +899,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The number of branches and ATMs near your home and work"
-      },
-      {
-       "id": "B",
-       "text": "The fee plus the extras for the way you use it"
-      },
-      {
-       "id": "C",
        "text": "The interest rate on the account"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "The number of branches and ATMs near your home and work"
+      },
+      {
+       "id": "C",
        "text": "The monthly fee printed on the bank's poster"
+      },
+      {
+       "id": "D",
+       "text": "The fee plus the extras for the way you use it"
       }
      ],
-     "answerHash": "e23e3a78f8bfe6f3b777e583",
-     "sealed": "9f56190a1d29e25a957cbebf3308d91319001b3ad0521e2dae2e2333cd8a929f07933a11375120b84e31f707722913e9a7df2c5e2cb88e0c38bc71a2f92275ea22c98a68ee59c125e4ead483560d3bc4d795f5c5869e3a26fb"
+     "answerHash": "b92ef9fe24304460d927983c",
+     "sealed": "59fc3fc50f7337af57810d8afee90260bc00798ca23c453e227f251b0762b1ed69882fa54a8f1ac732b4c56795a58f3099c9184f8732297a9cfa476da5d84f1ae2343e8311c11b9238c977647e5b6fc2589b4c592466cd8b4a"
     },
     {
      "id": "l2-q4",
@@ -927,19 +927,19 @@
       },
       {
        "id": "B",
-       "text": "The bank closes the account the same day"
+       "text": "The bank pays you less interest, but there is no fee"
       },
       {
        "id": "C",
-       "text": "The monthly fee may come back for that month"
+       "text": "The bank closes the account the same day"
       },
       {
        "id": "D",
-       "text": "The bank pays you less interest, but there is no fee"
+       "text": "The monthly fee may come back for that month"
       }
      ],
-     "answerHash": "7ef4cc53846fa24fb72d3037",
-     "sealed": "7f7986c29c603dac9b11a28b45a4d9f60736414953428b032f4515994375ca680f264f1b7f254afe99bbe46b63ed347a587d3f116771865337d090936acdcc7877ec952634e5b5ca7e31121080537376e619158e3b477286b94f9fb6"
+     "answerHash": "696789d520b3aa1c0cf44327",
+     "sealed": "bd68adadb7e39a3eb218849469416a351ddc807eab2f27ffb364c9e96feec8bf0c1ba4c6a85cf8b508ba34083011d13d7ae5faa3c20517dbca254508f830d8d5ebcbea4401841223802251b68e643e1040e6e02aee90d2eaa8fad2b6"
     },
     {
      "id": "l2-q5",
@@ -947,23 +947,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A text message sent by a stranger"
-      },
-      {
-       "id": "B",
-       "text": "The front page of the bank closest to you"
-      },
-      {
-       "id": "C",
        "text": "A flyer from a store near your home"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The FCAC Account Comparison Tool"
+      },
+      {
+       "id": "C",
+       "text": "A text message sent by a stranger"
+      },
+      {
+       "id": "D",
+       "text": "The front page of the bank closest to you"
       }
      ],
-     "answerHash": "6dbc29d77dc8778adbc72b41",
-     "sealed": "40b2d25b7966d807f66eb7449f9fb276e5d20c9f1bc5e04733d76460f3e98ca701893bc354d47edd55fc463082915a73b3b668fc96295669149bb0fb8668be724a8fa01c0b60e7d9ced271ff46101e86fb98e7989987c3540844a7ca92de255f05d8d3b36d42f069f74bd4c0fa889e85fc9432785a"
+     "answerHash": "1592d2cebaa4b63a6e93abbd",
+     "sealed": "5c2ef0046e9a87446b08fea48c9cd619ed5ba8bfe4a80d569a4c39f3c15c6f6a56382fd8430df455d6ef87a03306b8eab96d32482893c6925ffc1503bef4666579ecae8e8b3ce0b578a6c88faf79510dc56c27ce9a670b547ddd58b88389960e5bc6d70508c8399abf539b224a7eb94b6b7c49311f"
     },
     {
      "id": "l2-q6",
@@ -1303,15 +1303,15 @@
       },
       {
        "id": "B",
-       "text": "Name and SIN, and name and your bank account number"
-      },
-      {
-       "id": "C",
        "text": "Name and phone number, and name and email address"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Name and job title, and name and monthly pay"
+      },
+      {
+       "id": "D",
+       "text": "Name and SIN, and name and your bank account number"
       }
      ],
      "answerHash": "d2965950be345d0df88a7598",
@@ -1327,7 +1327,7 @@
       },
       {
        "id": "B",
-       "text": "One piece of ID plus a person who vouches for you"
+       "text": "Two photocopies of any ID"
       },
       {
        "id": "C",
@@ -1335,11 +1335,11 @@
       },
       {
        "id": "D",
-       "text": "Two photocopies of any ID"
+       "text": "One piece of ID plus a person who vouches for you"
       }
      ],
-     "answerHash": "51c0d77403e8a97672c381d6",
-     "sealed": "cad87af39bbd2abbbd1ccd0d70e71f318213c0f512f2d1675b2092cbba4168101e9b96889719f53a9f682046424a778f6211e7a17e110f08d8499a61f71f431acbdc2cf58c3853c11f08f7fa3bb8afe9491d21f9c81834ff5057875e4cc32a91e6da20ed48fd"
+     "answerHash": "a4564e78e0259e15bad7d744",
+     "sealed": "11519f11e9e970227188e83b4f689aea64b3bb72ba5037e2f8f2217620528d3aa61a75c8c7046fc103917b76bcabc3cd38af8bc96921c09dce517aa47bfba9536fd592b8c09739920321cdb97fb5e83bd90b61a8be3a23a60e6835cfb75a9da7090a2661863c"
     },
     {
      "id": "l3-q3",
@@ -1355,15 +1355,15 @@
       },
       {
        "id": "C",
-       "text": "A photocopy of a passport"
+       "text": "A recent utility bill"
       },
       {
        "id": "D",
-       "text": "A recent utility bill"
+       "text": "A photocopy of a passport"
       }
      ],
-     "answerHash": "a1fb6349cc912c65f3612565",
-     "sealed": "3343b321c904ecd951ba284c8870c153236aca90d0c0f7d7c9fe19f05400d7ad255347e11fe0b0f1c2e840c3b722"
+     "answerHash": "1229d1a882ac4929f23ed286",
+     "sealed": "8e974a5a3cb36f97f6c903904f00b9770a3b219b15f882a8583e098f5b57d149cd05a858324d5a9e2c22fa9031cb"
     },
     {
      "id": "l3-q4",
@@ -1371,11 +1371,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A way to stop a cheque you wrote from being cashed"
+       "text": "A box where the bank stores your cheques"
       },
       {
        "id": "B",
-       "text": "A box where the bank stores your cheques"
+       "text": "A time when the bank keeps part of a cheque from use"
       },
       {
        "id": "C",
@@ -1383,11 +1383,11 @@
       },
       {
        "id": "D",
-       "text": "A time when the bank keeps part of a cheque from use"
+       "text": "A way to stop a cheque you wrote from being cashed"
       }
      ],
-     "answerHash": "653fcdb90f9e4b9eac116e1f",
-     "sealed": "21781a1c825e2cf61d68a744423c392647e30ae389f1392d47e8e8aca86f1d4f3249ac0f333f437e368a56a1cadc37eebdfce2956b35c96fa8c21a76abc996d832a2c2c42c3162890984b4217bf430d0c1c8a03a0a061a91f91f5bc51aed1c0c7029998b8fe19e"
+     "answerHash": "602de973f79e3e2c7d44a1ed",
+     "sealed": "996f3555f64c0440281da641287fb6f055bf8efa66f8e4c7d2e624b8b90e851c90c39da1f2a77187747af222a3a9c8b5a7141f2d41c8cd2f04c67019937ee3bafd2bdb6c15c391bd79215e756ca8512b46b568e902f5d72fe61ebe865e155a96d79f690d1dd748"
     },
     {
      "id": "l3-q5",
@@ -1419,23 +1419,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "By text, with a link to sign in"
+       "text": "By a phone call, with the reason given out loud"
       },
       {
        "id": "B",
-       "text": "In writing, and the notice must say how to complain"
+       "text": "By text, with a link to sign in"
       },
       {
        "id": "C",
-       "text": "In person only, with no paper"
+       "text": "In writing, and the notice must say how to complain"
       },
       {
        "id": "D",
-       "text": "By a phone call, with the reason given out loud"
+       "text": "In person only, with no paper"
       }
      ],
-     "answerHash": "96435447cd5b170553da8028",
-     "sealed": "fdafd60e49a16387146155a9d320868960cfb19dee50c73d0cecb85641b7f37a9fa4092ffe0f473692540f1c890cd94b14cf4ef17933b3ff40f4828af25cc30d9c35cfc2b40eab6d44f25d5d6d"
+     "answerHash": "44fb682d8585526c2efff807",
+     "sealed": "264b6a426ebb4e943851b071ea0f3e81564cff26837671a8667c655a351de522239e20d5511d613ba991f834aa61fe5e72a3a98fdd385419eee4525d29cff419dfdc8b01d366d9d7487a4da8ae"
     }
    ],
    "files": [
@@ -1746,23 +1746,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The total of all deposits in the period"
-      },
-      {
-       "id": "B",
-       "text": "The money in the account on the first day of the period"
-      },
-      {
-       "id": "C",
        "text": "The money in the account on the last day of the statement period"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The total of all the fees charged"
+      },
+      {
+       "id": "C",
+       "text": "The money in the account on the first day of the period"
+      },
+      {
+       "id": "D",
+       "text": "The total of all deposits in the period"
       }
      ],
-     "answerHash": "046b3a975f24bfb743ee88c5",
-     "sealed": "e626ec008d3199147ca03e83bffcfea7d9ea55351811f09ecb5a1940a1bbd33cb9f1bf6c31133985e318d5987ab972907a795836f5200100ba192790909d0ea4feb447692c3b244d3c7491535ac3dfc1adcd4028d872fc21e83e7c79"
+     "answerHash": "7b9d24eb8f692fc0a1c95cd2",
+     "sealed": "15466d95bb7d66b08dd642acece6ecd7f81debde4dc7683440c6a34dfdf93881fe73ec6d56348faff38aa507ae2f70b076b873bc619c4808431dbefd06a958e90470ebce829dd72d75369a5fdc04d9a2ff9212b64727e39bb16fd9cd"
     },
     {
      "id": "l4-q2",
@@ -1770,23 +1770,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Opening balance minus deposits plus withdrawals"
-      },
-      {
-       "id": "B",
-       "text": "Deposits minus withdrawals, with no opening balance"
-      },
-      {
-       "id": "C",
        "text": "Opening balance plus deposits minus withdrawals"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Opening balance minus deposits plus withdrawals"
+      },
+      {
+       "id": "C",
        "text": "Withdrawals minus the opening balance again"
+      },
+      {
+       "id": "D",
+       "text": "Deposits minus withdrawals, with no opening balance"
       }
      ],
-     "answerHash": "d98b053668bead6c011b0236",
-     "sealed": "7fa5908b94deab0b3c8be219ec0710b18fb8d37a9916c17c7f8f9a4ee003d43564c20db65e4190387a5c4fae7c89e8ced4a2de9ce7322852f8386f5c706bea640c954b3c346efb"
+     "answerHash": "422b5b1cb79dbffc917e35ae",
+     "sealed": "568fcf4fbfa446a7098f7d97d93f5fce8f8efab151c278207f897ff1515c298d75dba9e99361364b6e20cfc650c35b5307b54e8092aff0783e5d50ceba986cd298f7a4d7ab9a03"
     },
     {
      "id": "l4-q3",
@@ -1798,19 +1798,19 @@
       },
       {
        "id": "B",
-       "text": "A cheque you deposit at an ATM"
+       "text": "A payment you agreed to let a company take on its own"
       },
       {
        "id": "C",
-       "text": "A cheque you mailed that the company cashes when it wants"
+       "text": "A cheque you deposit at an ATM"
       },
       {
        "id": "D",
-       "text": "A payment you agreed to let a company take on its own"
+       "text": "A cheque you mailed that the company cashes when it wants"
       }
      ],
-     "answerHash": "3fa5f6e6d59a0bc5b6be3214",
-     "sealed": "828e776b93afebf38b7a6ec2b1f92582f973d2379023a90ca9dfe6b0eb26306899e57bc6996da64ccb5ca16e165dac99f92410eb6036643fbf90d2a57df362fd686865228924a7c80eb48812cdd2c6459d744e07b5a546b3"
+     "answerHash": "215a0f4ed1f1b166730c7145",
+     "sealed": "645ab2844545736a9b7c539bdb2edcb30be2ff1f0c7f39b14e4890d66dcaec1e4fb31b372e8e51d6d28dbfef44bdc61c21f6c6e142e45b59a1d151935d407954c46b3bfc9c614c203b9956c9f350f356312e1f734a665d39"
     },
     {
      "id": "l4-q4",
@@ -1818,23 +1818,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Two lines with the same store, date and amount"
+       "text": "A monthly fee at the end of the statement"
       },
       {
        "id": "B",
-       "text": "Two deposits from the same employer in a month"
-      },
-      {
-       "id": "C",
        "text": "One line for rent and one for the phone"
       },
       {
+       "id": "C",
+       "text": "Two deposits from the same employer in a month"
+      },
+      {
        "id": "D",
-       "text": "A monthly fee at the end of the statement"
+       "text": "Two lines with the same store, date and amount"
       }
      ],
-     "answerHash": "3b807170539de913a1aaa762",
-     "sealed": "e86d3daa160c3b6861db9ae3532f5a1b5c8b5c95a792d4cd4cec0525035c7a748b9a8a4d8cd8e09b054b16ef1dcb8ab9b05cd53ebbf22695b42a5184c4e514ede303d3f3fd2cd268a47877d5b14024"
+     "answerHash": "fa52f55db59ce8ce6610e504",
+     "sealed": "898963cfb5455a73241d66e89f802082edd60133349614ccdbee23fd86bbf379b284f66faba7b99967acedc5a9c1b44c3f63efe5bf4cd95482ea56673f1660412888d5a257b70380303ec9885b2d43"
     },
     {
      "id": "l4-q5",
@@ -1846,19 +1846,19 @@
       },
       {
        "id": "B",
-       "text": "Comparing the statement with your own record of the account"
-      },
-      {
-       "id": "C",
        "text": "Asking the bank to explain and waive the fees on the statement"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Moving money to a savings account"
+      },
+      {
+       "id": "D",
+       "text": "Comparing the statement with your own record of the account"
       }
      ],
-     "answerHash": "ecc87854067847b3b125b05a",
-     "sealed": "cd77691e65c3333e97b6dac5a77031a14e3add4170958f4a98a977d9ddb1ff63c6bf9a90ea81e2ed6dda35ea06527c21704aae4fd727e31d18f80e5e10cb6a0c3f0e85a73c74f6e0ba4a0102cfbe82ac96b57827bfbe7077af03d8394c"
+     "answerHash": "9be667accef501c386cea91b",
+     "sealed": "18dba4626fb17ed74faac73b0cf506126dcc1fa592861f05adb2072226561b0920014c0bfb7c98ca772ed1fbce847effa50ead3527781eea3b3507c93e99d560b2a8e5e306466449f8123b2e5397d2f72e668274a8f4f605ec2a47d30b"
     },
     {
      "id": "l4-q6",
@@ -1866,7 +1866,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Until the next statement"
+       "text": "One year"
       },
       {
        "id": "B",
@@ -1874,15 +1874,15 @@
       },
       {
        "id": "C",
-       "text": "One year"
+       "text": "One week"
       },
       {
        "id": "D",
-       "text": "One week"
+       "text": "Until the next statement"
       }
      ],
-     "answerHash": "619391b29993adce1de9e6dc",
-     "sealed": "af18308120e9ff3515a6e7036ac74dd732a970343376ceaef8cf422bd5300639a41e6a8270ee544aa3d0531d8c30a73600bce8c8f0126e64796304af04fb2218d1fb733a586802f3d4fdffb9aaba8e5ea8710e7fa75120066ab2829237"
+     "answerHash": "2d952d886df01f7cc68c42ee",
+     "sealed": "6edacf73aed6d57c771eeb5b0d0dae98d285bde031607d2d3b803ee811667ef8b8346c17c49b102abc850395b256d5d2d55ab50d2ab9e08f5ad6a6f7ed40bf34750bdf840076cb8570e11788d4f7853d49d5254d8533bc8f204e61186c"
     }
    ],
    "files": [
@@ -2204,15 +2204,15 @@
       },
       {
        "id": "C",
-       "text": "A plan for a month of money in and money out"
+       "text": "A statement from your bank"
       },
       {
        "id": "D",
-       "text": "A statement from your bank"
+       "text": "A plan for a month of money in and money out"
       }
      ],
-     "answerHash": "1aa48a4d62dc40b3fd6a9dcc",
-     "sealed": "a15e9f98461cf05786d214fb63c513d95bb37a87d92a08a15a276d3ab77b9946f4c37780b991bd469130f132d26eba6d8392ae2f85102e296dbd1f40b2d2a03fc1fa23"
+     "answerHash": "ddab243ed4b74a63f0716da4",
+     "sealed": "5fb52ab3f62656c953d8d37e7e474bfa754f6166321673d228a6a72701bc2cb4b741a95280142aacfa9c34c822158fcedf2776219a78137074bb7b67100d0e9cedf297"
     },
     {
      "id": "l5-q2",
@@ -2224,19 +2224,19 @@
       },
       {
        "id": "B",
-       "text": "The pay on the job offer letter, before any deductions"
-      },
-      {
-       "id": "C",
        "text": "The best month of pay you had last year"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Take-home pay, the amount that lands in your account"
+      },
+      {
+       "id": "D",
+       "text": "The pay on the job offer letter, before any deductions"
       }
      ],
-     "answerHash": "08c8dd57f5d6230b66d1b2b1",
-     "sealed": "8d0ee7b134780da4ae791864cbb130cddfe33a78c08a8e1b0c3ffc8e75b64e2fb5b1142eae8cb4317bad1d1e28d84cd437db2d07ed0009c911e7d8b53945b7ade2c80d931889eb0792dbb11730"
+     "answerHash": "cafbc0dfb3ef9c130ec45c37",
+     "sealed": "97a8b442b3d5446c7a4bead133b2fd2ee74a1fff1dd76ca17680b7d777f66f08f1864d70b57bde6994d02ef72da36ba3920e121d7b93ce0dfb353a044836d4758227601de5b54b6099b2f1f827"
     },
     {
      "id": "l5-q3",
@@ -2244,11 +2244,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Rent"
+       "text": "Eating out"
       },
       {
        "id": "B",
-       "text": "Eating out"
+       "text": "Rent"
       },
       {
        "id": "C",
@@ -2259,8 +2259,8 @@
        "text": "Groceries"
       }
      ],
-     "answerHash": "6f79ebeb224a0795b8f136d0",
-     "sealed": "41a4c10140f92d5752130fc6ba7b4305a6d3dbfbc6a09cdc1e7b5d4d5c5ee912ec7cb555814a639a1e563b85d7db26950d03ec47207227b2e8e6d4b554eaff2e86fd01"
+     "answerHash": "3b65827f8b00ccfe0208a666",
+     "sealed": "4e7fc87331c779804c44580eb106c403e44f9d40dd0790a714ef120c681ecf90e9905e987b9c68692f735aca5f2e695157991c2825630bead53eeaa63074f0757dd436"
     },
     {
      "id": "l5-q4",
@@ -2268,23 +2268,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Leave it out of the budget"
-      },
-      {
-       "id": "B",
-       "text": "Divide it by 12"
-      },
-      {
-       "id": "C",
        "text": "Multiply it by 12"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Divide it by 52"
+      },
+      {
+       "id": "C",
+       "text": "Divide it by 12"
+      },
+      {
+       "id": "D",
+       "text": "Leave it out of the budget"
       }
      ],
-     "answerHash": "f02434aa532f7a5910a3eedf",
-     "sealed": "c2660d250dab928eb9711590c700e23fb1d74c8e7fdc08679cbd59d9097e4dff59bc61c13df774912c4541b3ee39362e963696b663445564572892"
+     "answerHash": "1d8ff047abeac3f31ea58000",
+     "sealed": "f4e3726e23550dfc23ba4d7157be60f9f80fafef4983384af3c2471df5a4b115bebe5a74237c032122e229dfec67e6b2db61e22c517cfd90626cff"
     },
     {
      "id": "l5-q5",
@@ -2292,7 +2292,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your best month"
+       "text": "The pay you hope for"
       },
       {
        "id": "B",
@@ -2304,7 +2304,7 @@
       },
       {
        "id": "D",
-       "text": "The pay you hope for"
+       "text": "Your best month"
       }
      ],
      "answerHash": "8cbf90fe30fe22014a673d42",
@@ -2316,23 +2316,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your bank made an error in the plan"
+       "text": "The plan spends more than you earn"
       },
       {
        "id": "B",
-       "text": "You have money left that you can save or spend"
-      },
-      {
-       "id": "C",
        "text": "You forgot your take-home pay"
       },
       {
+       "id": "C",
+       "text": "Your bank made an error in the plan"
+      },
+      {
        "id": "D",
-       "text": "The plan spends more than you earn"
+       "text": "You have money left that you can save or spend"
       }
      ],
-     "answerHash": "9175440f8d4886d49ec99589",
-     "sealed": "dabdd8d61d07c99e91311eed64cf5e8ca45d7f3c1cd8d888501cbdabc3d5452d87c33c6ef5a49fec2c21230d65897665470f0162000ae22e33481ebea4866f836241123c"
+     "answerHash": "f2cef70066e90b2c4b5664ff",
+     "sealed": "83aff9a706e2ebc7fe9619c9013e0a9afee8073d18891545f06ebae87bf0da3bf5e92ca84e9463d5da18401c01743fd061d44e13f9c0873d4577d97a115b1ff9ea7a018b"
     }
    ],
    "files": [
@@ -2633,23 +2633,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Times 4"
-      },
-      {
-       "id": "B",
-       "text": "Times 12, divided by 52"
-      },
-      {
-       "id": "C",
        "text": "Times 26, divided by 12"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Times 52, divided by 12"
+      },
+      {
+       "id": "C",
+       "text": "Times 12, divided by 52"
+      },
+      {
+       "id": "D",
+       "text": "Times 4"
       }
      ],
-     "answerHash": "a17fe827a9db77e7449591db",
-     "sealed": "c65ac4c4311e2daf56a1f6d3ff9ba9c767033b43908e34d8fe64c83da81ee316471fdd503da787fabbc09b233364ea53327516ebddbca63b4329c6b9e6a87bd4b84017eae0"
+     "answerHash": "70e9492c975b07eb2c2c6d7d",
+     "sealed": "11ac80b69f2dcf3d0e856d3766127d8d923bcc54529fe55a83d1deae00fb4f73cd038ad2777a7fd70af02fdf68bf15c3966f0f8068cc7fdb02f154e9d0537d33d6256ae0e0"
     },
     {
      "id": "l6-q2",
@@ -2657,11 +2657,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Times 26, divided by 12"
+       "text": "Times 24, divided by 12"
       },
       {
        "id": "B",
-       "text": "Times 2"
+       "text": "Times 26, divided by 12"
       },
       {
        "id": "C",
@@ -2669,11 +2669,11 @@
       },
       {
        "id": "D",
-       "text": "Times 24, divided by 12"
+       "text": "Times 2"
       }
      ],
-     "answerHash": "8d7f353b7b760fd7decb1775",
-     "sealed": "e49d200cf4de989d33c8f938a9ee5a927017a547358942bb5d40d5b69155ee2f83ecf46d2bceb6ff379e1be2e75e2e150503aba2c700b02176a1cc51775178"
+     "answerHash": "4c813a9308b95993954dc1b5",
+     "sealed": "41c9c777c6e3fa3358ac9cdcadd9b48ebd74db52b79c760af66a9c2590238897da783263ff60bb3a669e7cdbb0da87d516d6372cb2b6639aed14653622b107"
     },
     {
      "id": "l6-q3",
@@ -2681,11 +2681,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The amount you are able to save each month"
+       "text": "The amount the plan spends above take-home pay"
       },
       {
        "id": "B",
-       "text": "The amount the plan spends above take-home pay"
+       "text": "The money left over after costs and savings are paid"
       },
       {
        "id": "C",
@@ -2693,11 +2693,11 @@
       },
       {
        "id": "D",
-       "text": "The money left over after costs and savings are paid"
+       "text": "The amount you are able to save each month"
       }
      ],
-     "answerHash": "fc272fc9e6aaa3aab4108a9e",
-     "sealed": "b23db583b7d4f8df060433cb67f7fa84b1a99b87e658fb3c08e44e32aee97e3c1751d3811987ab79be7cd064140e6e82871cb688c7cd1d5e7f6073cb964e701cf6eec50845f52bfa31"
+     "answerHash": "c0dac5b4df4e599650dffd23",
+     "sealed": "9de4a336c92e6c06527684b51c03f018c46080fe05b20f88d626115b7b38f23973f4a2655127ddb9cde4c28bda9b80b1112cbe64e460f3c94ed5de77a099aff340ee5ced6326a1253d"
     },
     {
      "id": "l6-q4",
@@ -2705,23 +2705,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Rent for your home"
-      },
-      {
-       "id": "B",
        "text": "Fixed costs, like rent, insurance and loan payments"
       },
       {
+       "id": "B",
+       "text": "A loan payment"
+      },
+      {
        "id": "C",
-       "text": "Changing costs, like groceries and fun"
+       "text": "Rent for your home"
       },
       {
        "id": "D",
-       "text": "A loan payment"
+       "text": "Changing costs, like groceries and fun"
       }
      ],
-     "answerHash": "d7e804e887a7df053c90e9a2",
-     "sealed": "1c997d9e128716f82f47bcd337dfa52057046488f6df9d122b15d2a2c5ed8974a9c3aee355d970661122029d902bf3d5997a1d171a57d2581aff97b89b46e7bd1e9608"
+     "answerHash": "b0170b53ae4920c0761355e7",
+     "sealed": "3b7058f9237970c908f675568d21e45c778285585747323dd9c8c1059e144107739a5d1763fcacc0ba3e54f4d984b57a5651b7f1a260552d868cd5a35d0bf9c96d1043"
     },
     {
      "id": "l6-q5",
@@ -2733,19 +2733,19 @@
       },
       {
        "id": "B",
-       "text": "Stop tracking or stop saving"
-      },
-      {
-       "id": "C",
        "text": "Pay bills late or borrow more"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Spend less or bring in more"
+      },
+      {
+       "id": "D",
+       "text": "Stop tracking or stop saving"
       }
      ],
-     "answerHash": "dfbdba4b82bc38a48a5e890f",
-     "sealed": "04a1b9ad01b53eb29a98b27b19e362f0faee622f2b194696bb8b478e79af9a39304d472bbe194703866f16c428bedeaa51d63869920b2d9baf5c5e2a"
+     "answerHash": "d8a3152e4a83b1e1a6bc9973",
+     "sealed": "f8285cdb0a269df5b0a4695a45f01b09217d8c158080f3d616cedb5a3f5fb1c03d7b3441b63ff2b1840d813d84c756448b3543067a0054a6e233dbbe"
     },
     {
      "id": "l6-q6",
@@ -2757,11 +2757,11 @@
       },
       {
        "id": "B",
-       "text": "A gym membership you signed up for"
+       "text": "The bill with the highest late fee, even if it is a want"
       },
       {
        "id": "C",
-       "text": "The bill with the highest late fee, even if it is a want"
+       "text": "A gym membership you signed up for"
       },
       {
        "id": "D",
@@ -3084,23 +3084,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Real surprises, like a job loss or an urgent repair"
-      },
-      {
-       "id": "B",
        "text": "Buying a new phone when one comes out"
       },
       {
+       "id": "B",
+       "text": "Real surprises, like a job loss or an urgent repair"
+      },
+      {
        "id": "C",
-       "text": "A yearly insurance renewal that comes at the same time each year"
+       "text": "Holiday gifts each December"
       },
       {
        "id": "D",
-       "text": "Holiday gifts each December"
+       "text": "A yearly insurance renewal that comes at the same time each year"
       }
      ],
-     "answerHash": "b06eb3b990677c764e47aeec",
-     "sealed": "6d41c6fbd6a6907bb88bc68742d14ea9efe84edd3f24923596952333e57adf5735894fbee41cf7c6cc2b736bccd552a80f994ed2d01233dc"
+     "answerHash": "55e36a42d2dfee2f52db3f31",
+     "sealed": "0b20f0b54ee1f5bf418364ddfd4250070db2de17a5287995405f88b5a3a2b50faa99c65ac24f65dfe595413998890e6d9bd810a179c419e2"
     },
     {
      "id": "l7-q2",
@@ -3108,23 +3108,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your yearly take-home pay divided by 3"
+       "text": "One month of rent times 12"
       },
       {
        "id": "B",
-       "text": "Your regular monthly costs times 3, up to times 6"
+       "text": "Your yearly take-home pay divided by 3"
       },
       {
        "id": "C",
-       "text": "One month of rent times 12"
+       "text": "Your regular monthly costs times 3, up to times 6"
       },
       {
        "id": "D",
        "text": "Weekly pay times 2"
       }
      ],
-     "answerHash": "6e55b58ae9539186b7c9c8f1",
-     "sealed": "e2c092e1557d49e1d9203b821141191327f3f8d347a9d4dc8a9763a9070c1e5a1e1f6dafb39e8f23873466fa0064ac38ce052e741d0f3b980b46d30dd6a1f333f2"
+     "answerHash": "d5aac9f6b28d73370b7f8a48",
+     "sealed": "4472f405c6867122b29e421506e1a88e2518cd7c917313a9986114b00543450d4312ab30be691d6f9c5a0fc62d1841d61ea86a018681630692290a912291bc972d"
     },
     {
      "id": "l7-q3",
@@ -3132,11 +3132,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Save what is left at the end of each month"
+       "text": "Keep the savings in your chequing account"
       },
       {
        "id": "B",
-       "text": "Wait for next year's tax refund"
+       "text": "Save what is left at the end of each month"
       },
       {
        "id": "C",
@@ -3144,7 +3144,7 @@
       },
       {
        "id": "D",
-       "text": "Keep the savings in your chequing account"
+       "text": "Wait for next year's tax refund"
       }
      ],
      "answerHash": "48dde33b056d8a30a4cc8068",
@@ -3156,23 +3156,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "So the savings earn a fee each month"
+       "text": "So it is kept apart and less likely to get spent"
       },
       {
        "id": "B",
-       "text": "So it shows on your credit report"
+       "text": "So the savings earn a fee each month"
       },
       {
        "id": "C",
-       "text": "So the bank pays your bills from it"
+       "text": "So it shows on your credit report"
       },
       {
        "id": "D",
-       "text": "So it is kept apart and less likely to get spent"
+       "text": "So the bank pays your bills from it"
       }
      ],
-     "answerHash": "eac9c4e3fb70286de85fc4ac",
-     "sealed": "47cf5b4069bb43000e14264a21cc39f8fcb5dd5498c1b215c663f79a99286490c4803063d7935a62d4694d93a9ea54ebea32ce6c684a6f89fa9ef3786b2a8ed3284badfc48c0b4fd76da76a9c508d943757a83859559eecce9cd64586749eb"
+     "answerHash": "09dabe4a99c69a2e01b3f3f8",
+     "sealed": "c94f75e8cde10865dd271803d32f4ae0b8c59d95c37e5b7a94c9936c4ed275d03834c904438e403bfd69e4585c4c5913f8ac34abe2d76ca24e1eeb991f0b833da52b9e6c724359246b5350f0924b9a03292581175c99be59b9a2a869e63e4b"
     },
     {
      "id": "l7-q5",
@@ -3180,11 +3180,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Interest paid on the money you put in and on past interest"
+       "text": "Interest paid on the money you put in, and not on past interest"
       },
       {
        "id": "B",
-       "text": "Interest paid once, on the day you open the account"
+       "text": "Interest paid on the money you put in and on past interest"
       },
       {
        "id": "C",
@@ -3192,11 +3192,11 @@
       },
       {
        "id": "D",
-       "text": "Interest paid on the money you put in, and not on past interest"
+       "text": "Interest paid once, on the day you open the account"
       }
      ],
-     "answerHash": "084d3c95668cfaaa77666c67",
-     "sealed": "878694e102827fbbe00d86b96378d5f0bef13d280b130b3dd2335bca19ce4120d0b0e6cb4b938c29eca481d9e96ee327"
+     "answerHash": "d8fecace1c7030e54dadf2d8",
+     "sealed": "84cc7dbe016632f4e8230c91ef591a8b94a109044ade932caa9c453b9980fad01ed1def8b2b014e4e85fb859c4643a0e"
     },
     {
      "id": "l7-q6",
@@ -3208,7 +3208,7 @@
       },
       {
        "id": "B",
-       "text": "CA$520"
+       "text": "CA$1,040"
       },
       {
        "id": "C",
@@ -3216,11 +3216,11 @@
       },
       {
        "id": "D",
-       "text": "CA$1,040"
+       "text": "CA$520"
       }
      ],
-     "answerHash": "5be4fc3c04d1fc2952d77154",
-     "sealed": "6f9352e3e8fd6b5971d05ebaffc8cfd7a3059e416709e74f3d"
+     "answerHash": "6bb8e7129f22158519d282bf",
+     "sealed": "4425264b18ea994434445996f1f1b4c57e94abcc555a172a96"
     }
    ],
    "files": [
@@ -3545,23 +3545,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "New savings fund for bills"
-      },
-      {
-       "id": "B",
-       "text": "Non-sufficient funds"
-      },
-      {
-       "id": "C",
        "text": "No service fee this month"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Next month's statement fee"
+      },
+      {
+       "id": "C",
+       "text": "New savings fund for bills"
+      },
+      {
+       "id": "D",
+       "text": "Non-sufficient funds"
       }
      ],
-     "answerHash": "cc99ffda8441f946d86a27a6",
-     "sealed": "a7f9e11417b1c6d048924f4e3bd14812445592a5ab002ad924bf066f6fde2fab741fa3257707ca7109ce1a136259df705169c51ec6eb0c734b15cc6c4a87dbda5ce539d04620204b693d4948fde07847"
+     "answerHash": "10c96872ddee5da18debc640",
+     "sealed": "d5b735a98a390e339af33d66580420090f010bc334265da9aa7cac761e7001bfd2a582748d46b18025eb20378b7582480654e3c36673fd9e93e24bf0ac5688a8262bd6d0ebe876e03b30813983198cc8"
     },
     {
      "id": "l8-q2",
@@ -3569,23 +3569,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The bank pays that bill for you later"
-      },
-      {
-       "id": "B",
-       "text": "The bill is cancelled"
-      },
-      {
-       "id": "C",
        "text": "The bill is still owed, and fees may apply"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "The bank pays that bill for you later"
+      },
+      {
+       "id": "C",
        "text": "The bill is cut in half"
+      },
+      {
+       "id": "D",
+       "text": "The bill is cancelled"
       }
      ],
-     "answerHash": "d04a3759117d7535e4e1d355",
-     "sealed": "be3b186259347839b0d22522cd9a3b9927bf8c8bb15acc9e97dabf9e6dae6b9cdf3f2ed1dcdf7eb5fb45cf1d42b2156dc2eb6cf8e0ff4fb59b9c269f25df45ae98e60f4bce7b0e17"
+     "answerHash": "c1e020309e94e8c05ee04761",
+     "sealed": "be7365764badcba0959b610f44b32f26a6ca74ab71cd61b1714bdd71c718a8f24d0e91c1a7c6a2ed2e6e260ab1e3a030d7fe0e5fbd156f4e626aaa1a22fc9aa8e5aba77cd1685cb5"
     },
     {
      "id": "l8-q3",
@@ -3597,19 +3597,19 @@
       },
       {
        "id": "B",
-       "text": "A savings account that the bank uses to pay your bills"
-      },
-      {
-       "id": "C",
        "text": "An alert about your credit report"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A kind of loan that lets your balance go below zero, with fees and interest"
+      },
+      {
+       "id": "D",
+       "text": "A savings account that the bank uses to pay your bills"
       }
      ],
-     "answerHash": "115e4e88b0ab5de179dab153",
-     "sealed": "d17d659ab68ba69c637d879c98f468adfcdb8995e3eebe6f8935c05b9859d6c1d68b4dfd3fe999ba71de7a334c0aed92fccf4bd85dd709ab26edce97c7509019ccc308fff825418017c468cd66d27d71f9ff18fb8047d671667a9f631c63030bbe"
+     "answerHash": "14f1c85b650543240e0f50de",
+     "sealed": "3a12793ca97b12ff4b97c01b98a8e291521f58d94d1de774c3ef31c982178b2b37c0ed7631ebc33a855ac5da86003f47202763269593357d1d9dd1df18b3e53792de45bd02202e099750ab1fb9f00bae5d6888f87b1f798218753f7d086e48b1b2"
     },
     {
      "id": "l8-q4",
@@ -3617,23 +3617,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "When each bill comes out and when your pay comes in"
+       "text": "Your credit score at the end of each month"
       },
       {
        "id": "B",
-       "text": "The names of all the lenders you owe"
+       "text": "When each bill comes out and when your pay comes in"
       },
       {
        "id": "C",
-       "text": "The interest rate on your savings and on each of your loans"
+       "text": "The names of all the lenders you owe"
       },
       {
        "id": "D",
-       "text": "Your credit score at the end of each month"
+       "text": "The interest rate on your savings and on each of your loans"
       }
      ],
-     "answerHash": "bb7fb7f686e4435aeb08bc19",
-     "sealed": "a70fd300936643161418c0192fe6a6df742168825aeab496feefc9fc0cc79f7b1c771bd1bf647df5d922f1d3e970cbec49e147d650c3d2f7a02cf20c3c1196399c4258167745331c96428656f63400407e27cf381cc249a4b727"
+     "answerHash": "8f6555659ea891721e0da7f9",
+     "sealed": "2e9222be7a4740e0b9205452ad8fc168e047217dcbe78b2b49c8c51cd009a941c906c2c7b664786941487c61a91af26c6defb61a19b628fb863a2bc7444e8ddad42c2a38289457b8695df37d71fe0ccb8d09df82425ba0d795d3"
     },
     {
      "id": "l8-q5",
@@ -3641,23 +3641,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Once the late notice from the company arrives in the mail"
+       "text": "On the morning of the due date"
       },
       {
        "id": "B",
-       "text": "A few business days before the due date"
-      },
-      {
-       "id": "C",
        "text": "On the day right after the due date"
       },
       {
+       "id": "C",
+       "text": "A few business days before the due date"
+      },
+      {
        "id": "D",
-       "text": "On the morning of the due date"
+       "text": "Once the late notice from the company arrives in the mail"
       }
      ],
-     "answerHash": "487c66a34f9724db933c43e8",
-     "sealed": "4a0cf543de9c2ab7c4b83d63e5c732d4ab3ae9844e0659293dde1f35735ef39c721115df359b415868aa37cb69564988e8e01d7ace869b0c2dfc3d21a7c42f78534db568d04896d50b85d7"
+     "answerHash": "a9ebf4c197683ab36acac062",
+     "sealed": "6ecf42dab87cc720a32178479b7d83b2a32c9490f16608f42852b500175352705fb58d0b85021d75a2a80f62f286eb5bea6c7bae97605bfdc5af12d04ef336209a0373a6c00dcec47e3b6b"
     },
     {
      "id": "l8-q6",
@@ -3665,23 +3665,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Wait for the payments to stop by themselves once the gym sees you left"
+       "text": "Close your bank account"
       },
       {
        "id": "B",
-       "text": "Ask the bank to block the gym forever"
-      },
-      {
-       "id": "C",
        "text": "Tell the gym in writing to stop the payments, and check your statement"
       },
       {
+       "id": "C",
+       "text": "Ask the bank to block the gym forever"
+      },
+      {
        "id": "D",
-       "text": "Close your bank account"
+       "text": "Wait for the payments to stop by themselves once the gym sees you left"
       }
      ],
-     "answerHash": "eb56d6897314ba7b6b62c13b",
-     "sealed": "47cb6f9c4d7802e8228219ec2f938b0f9f392a42617ae65886b3433cccaf25219cfb983080ddaf3c557764c611998dbdb5784ca309fa8631050f60d79d76e807c36e911e45742611cbfe228fcb1a"
+     "answerHash": "79abe73139702918f5cb8c95",
+     "sealed": "1b0c1f1c9dcd30fe738873795237796caf510bd37b517f54cfb4c40086ef9dbd259a560c35da3a3547356475f743b5ab90997c5cc237fa9199cee51a685be20629d4d9eb87dd194dc2360c253cde"
     }
    ],
    "files": [
@@ -4000,23 +4000,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Money loaded by your employer"
-      },
-      {
-       "id": "B",
-       "text": "Money from your credit report"
-      },
-      {
-       "id": "C",
        "text": "Your own money in your bank account"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Money you borrow from a card company"
+      },
+      {
+       "id": "C",
+       "text": "Money loaded by your employer"
+      },
+      {
+       "id": "D",
+       "text": "Money from your credit report"
       }
      ],
-     "answerHash": "1048d1739c990f670375bfdd",
-     "sealed": "b82ffcebc33d49d5925ab5638495bd11fb1795be1987874e10041c0322b1a4ee96a4e141f7a7c08ac59b2207b218e28ba4df7d24034351d58b"
+     "answerHash": "dd3109fbe55e92cbde4d0f2a",
+     "sealed": "2d82d15679162264fa04e415b5d06ed0a47e71d51628cc61b0e5777f25bf561242b1011db2fd63801f9394be69fca567f44acd06bdaabf47a7"
     },
     {
      "id": "l9-q2",
@@ -4024,11 +4024,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The least you must pay each month to stay in good standing"
+       "text": "The number of credit cards you can have"
       },
       {
        "id": "B",
-       "text": "The number of credit cards you can have"
+       "text": "The least you must pay each month to stay in good standing"
       },
       {
        "id": "C",
@@ -4048,7 +4048,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The time between the statement date and the due date for new purchases"
+       "text": "The time you have to return an item to a store and get your money back"
       },
       {
        "id": "B",
@@ -4056,15 +4056,15 @@
       },
       {
        "id": "C",
-       "text": "The time it takes to get a new card"
+       "text": "The time between the statement date and the due date for new purchases"
       },
       {
        "id": "D",
-       "text": "The time you have to return an item to a store and get your money back"
+       "text": "The time it takes to get a new card"
       }
      ],
-     "answerHash": "98890634108bde32d99af42d",
-     "sealed": "0e170f5a1b13d33c202ba76dbecec8f08bc36f8388917ff60d884b479d17500958f65a46024d39c4ce83c524fcc3af0693e40d2a4db7e13106e8c785ddb39f167f7272d2a2a9f709add228763e2f5a36e0049251a6b23c119447c31d3958cc82"
+     "answerHash": "1bc8e335849a8e2cd25ce902",
+     "sealed": "d6be0b1eea4ec16bf35d2a56dcf0c4c1fccee0cb05a6ad8d831de42d1e7f499426bd8316989abc28b081b43ea98d39e262522ca9639da38d6ebcc92124e554116de517dca9e99caa1b12a4b7245135dbbbaf4ff7b1c691244bb0db7b433b6000"
     },
     {
      "id": "l9-q4",
@@ -4072,7 +4072,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The minimum payment includes a fee to close the card"
+       "text": "The minimum payment can be paid to the store, not the card"
       },
       {
        "id": "B",
@@ -4080,11 +4080,11 @@
       },
       {
        "id": "C",
-       "text": "The minimum payment can be paid to the store, not the card"
+       "text": "The card company raises your credit limit each time you pay the minimum"
       },
       {
        "id": "D",
-       "text": "The card company raises your credit limit each time you pay the minimum"
+       "text": "The minimum payment includes a fee to close the card"
       }
      ],
      "answerHash": "ba48dedf7adee9adcce9b610",
@@ -4096,23 +4096,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "There is no interest on a cash advance"
+       "text": "A cash advance comes from your savings account, so there is no interest"
       },
       {
        "id": "B",
-       "text": "A cash advance lowers the balance you owe"
+       "text": "There is no interest on a cash advance"
       },
       {
        "id": "C",
-       "text": "Interest starts the day you take the cash"
+       "text": "A cash advance lowers the balance you owe"
       },
       {
        "id": "D",
-       "text": "A cash advance comes from your savings account, so there is no interest"
+       "text": "Interest starts the day you take the cash"
       }
      ],
-     "answerHash": "5cceb6d63b2dc0d04d05f2ed",
-     "sealed": "a6cbbbca710b478c8cbfb1de2778b48625c2552110f19487774508e6baf8c07349041b3509f024626932be09d95a28bc7a50e8e6d4bfe2fa62eb1b4e0ababbae81dab0b8db21d92f92789732f18a15108bd474dd2bb19c"
+     "answerHash": "56d251cab1d29991144276d2",
+     "sealed": "a8a8f1cb5e737dd8c7a6528620e4c240bf61978f6f1f9fb900d44e263dfa2542f93bc6bff84a21b269aed5b98d327db1369e3e5619ae4d2763063af4392822cefb0815db23e953c375f9334a6354b79834952a62e4b1e3"
     },
     {
      "id": "l9-q6",
@@ -4120,7 +4120,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Balance times the yearly rate, with no change for the number of days"
+       "text": "The balance times the minimum payment"
       },
       {
        "id": "B",
@@ -4128,7 +4128,7 @@
       },
       {
        "id": "C",
-       "text": "The balance times the minimum payment"
+       "text": "Balance times the yearly rate, with no change for the number of days"
       },
       {
        "id": "D",
@@ -4466,19 +4466,19 @@
       },
       {
        "id": "B",
-       "text": "A list of your credit purchases last month"
+       "text": "A record of how you have used credit"
       },
       {
        "id": "C",
-       "text": "A copy of your yearly tax return"
+       "text": "A list of your credit purchases last month"
       },
       {
        "id": "D",
-       "text": "A record of how you have used credit"
+       "text": "A copy of your yearly tax return"
       }
      ],
-     "answerHash": "39a10f120aac5b322926b793",
-     "sealed": "ec87b18a5a1b039e36e11de3f67a2bf6b40148afe13e577a7c12583a18758f6d8418886c6bd796e81a10d55ef1abaf1ff29125c88615479666d11cc280461ac1b88e99079cd73ae90d"
+     "answerHash": "e6a7a832d0ab4fb2be4fd470",
+     "sealed": "2db50427d38477b291ec0a49f01daaf51762c73aaadcefd9237d16c6bd4518180e1b1fdf394405f4fb122f8217751be8320f07d3a71a0183262d3de47083fb8cdd0f52ba9163f54907"
     },
     {
      "id": "l10-q2",
@@ -4486,23 +4486,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Equifax Canada and TransUnion Canada, the two bureaus"
+       "text": "The CRA and Service Canada, which are federal offices"
       },
       {
        "id": "B",
-       "text": "The Financial Consumer Agency of Canada and the Bank of Canada"
-      },
-      {
-       "id": "C",
        "text": "Your bank and your phone company"
       },
       {
+       "id": "C",
+       "text": "Equifax Canada and TransUnion Canada, the two bureaus"
+      },
+      {
        "id": "D",
-       "text": "The CRA and Service Canada, which are federal offices"
+       "text": "The Financial Consumer Agency of Canada and the Bank of Canada"
       }
      ],
-     "answerHash": "76cd5eb125a16e02f3393f47",
-     "sealed": "a0a793f60014924151a4bc584011a05efa148955ebba0655eeb30c23eede9b5b405c4bfb5fa5d9d90cefb0aaf6dff0de6dbfc45a9efcd3b824f620abdf8e5fbb9084d0761c3994"
+     "answerHash": "276eb9c3c04b768409ee9d01",
+     "sealed": "d39e361802e086f4fbe23315b8bda7abf7f184d7101f801c35ca1b08c25374d7d95f343dc6cf26283885f14f21df53a3e178bccb9dd1dc6d73458492ac58fb70d9b1554c3a0671"
     },
     {
      "id": "l10-q3",
@@ -4514,19 +4514,19 @@
       },
       {
        "id": "B",
-       "text": "Sums up your credit report as a number that lenders use"
+       "text": "Sets the amount of your take-home pay"
       },
       {
        "id": "C",
-       "text": "Lists all of your monthly bills"
+       "text": "Sums up your credit report as a number that lenders use"
       },
       {
        "id": "D",
-       "text": "Sets the amount of your take-home pay"
+       "text": "Lists all of your monthly bills"
       }
      ],
-     "answerHash": "a3647537733531d79783f317",
-     "sealed": "085c2163a762de9b995758f9017026d5890d1fe2893291d14061f84d823569254a5ae283763d32b75b0f9517a7f64f1061535ecdeb2164cb45dff515a3288e07d442430f10c98ffd1241b3d801a2ceb586eea23d760bf8bcfc3c0831686fcf65aa8dec2a6575dbe6598c2b24"
+     "answerHash": "63b25f7e2af4f46db3a7dc2f",
+     "sealed": "cad6325515424cdaf16773a6ad52702feaf3f64d8280f48248aa628f8dfc4b7a61884ffad7b3e5efc1d3f845c9bc591afa8e2b4925d89c68c7b5c33a098ae80edcc2404b60bc4bd82733b0f48d9c13b83c7d27552d58e9a8821a70883a36be1fd589e7ed72b602e5f950417e"
     },
     {
      "id": "l10-q4",
@@ -4538,19 +4538,19 @@
       },
       {
        "id": "B",
-       "text": "A store checks your ID at the till"
+       "text": "A lender checks your report because you asked for credit"
       },
       {
        "id": "C",
-       "text": "A lender checks your report because you asked for credit"
+       "text": "A store checks your ID at the till"
       },
       {
        "id": "D",
        "text": "Your bank checks your balance"
       }
      ],
-     "answerHash": "461508e3775578ba050dd687",
-     "sealed": "0c81286931c2282b8229bf89191252fc907b6636eaa03b3c30bbda46acadfc73a5127b24141e481f2ce404039780778cf2bbf112d39ddbc9f95fc9c449b78697ac34b6eade896ad8163be38370f5d9dd73ce7eaa2ce4a4b27066fc3fe3"
+     "answerHash": "189cf1c1e8a1c80ec43aed2c",
+     "sealed": "807379912cd8aae37d00e7c0cff3ba95be3dda9763958f0e1b73a66cd98bbbd3ef467a1595825b0784975e86c423cf52df12104c623abd828b774b68ef804b1fbc5fe331f92f114b75bc221d95719317364c4c856a3a4ab0866825846a"
     },
     {
      "id": "l10-q5",
@@ -4558,7 +4558,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A yearly fee"
+       "text": "It is free"
       },
       {
        "id": "B",
@@ -4566,15 +4566,15 @@
       },
       {
        "id": "C",
-       "text": "A fee each time you look"
+       "text": "A yearly fee"
       },
       {
        "id": "D",
-       "text": "It is free"
+       "text": "A fee each time you look"
       }
      ],
-     "answerHash": "9bad5014211645b9ff62f890",
-     "sealed": "741ae8a4cfd364667a905938554eb5f66f990d783209a18e159634fbdf3b6a9a836372d7fcaa3aa9f1c7940da8f8e5b8d26f29aeb73206f50840c2a8522c3ff632da43d60016af75c43e35bf6a2101f0cad3eb52e3bd5e6404dc29d0faf4eba6cac362a13e0d88feaff32db697aba93828478098aaf1"
+     "answerHash": "d7387a35d4a4605df51f93ef",
+     "sealed": "b85a5890189a5bfbc35d5266d4ecbe8282d497305f0a5de6a3352c07fb3f23e5ce2ac5224a0b89d3ec40a11fde2299da30dcedf1900791add91d4c89f7a465d9565986ccd2d4540ef03ace6c193f161885abff5cdd5214ea97006571a07297a6edc3db7b2e414cb580028ac1121029fcbe3ed5b109fb"
     },
     {
      "id": "l10-q6",
@@ -4582,23 +4582,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Find proof, like a statement or receipt"
+       "text": "Open a new credit card at your bank"
       },
       {
        "id": "B",
-       "text": "Pay a company to remove it from the report for you"
-      },
-      {
-       "id": "C",
        "text": "Wait for it to fix itself"
       },
       {
+       "id": "C",
+       "text": "Pay a company to remove it from the report for you"
+      },
+      {
        "id": "D",
-       "text": "Open a new credit card at your bank"
+       "text": "Find proof, like a statement or receipt"
       }
      ],
-     "answerHash": "b1578d48e93cd42cb7b8fc0d",
-     "sealed": "fadd6a7ae8419f1c7ecf38d4f2e142dcbdc3d14ca8c6c1b4eeb0e1b5f0eefa03229e57074a105c13b535ff70f144be5992e0a2ebf51397893b26b472c223a7c69bc046df9df0051bcef61dd87531"
+     "answerHash": "ddbcce0e9c26fe21042acd48",
+     "sealed": "12d3001a31061b07a7d0a8c8f28550ff5fdbf57e7db418ce5a02bdddb4db488ac886d14cce894d2580b383184df96ff733473db79533dde30a4a123ab5a4e8ef249cf3b5e8116fef1fc80601f8ff"
     }
    ],
    "files": [
@@ -4921,23 +4921,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The total amount you pay back, minus the amount you borrowed"
-      },
-      {
-       "id": "B",
-       "text": "The size of the monthly payment"
-      },
-      {
-       "id": "C",
        "text": "The amount you borrowed plus the first monthly payment"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "The total amount you pay back, minus the amount you borrowed"
+      },
+      {
+       "id": "C",
        "text": "The total number of payments"
+      },
+      {
+       "id": "D",
+       "text": "The size of the monthly payment"
       }
      ],
-     "answerHash": "e81407385158b7d711d8abbc",
-     "sealed": "006c59cc2ea92812d07d0c0a23bcbbc7cebe6fa0fa227718918fc70bb57ca28d05484a1be86ff767d64acdac8a34914b3afb15fab3d5f799aa2e1f0f89ade24fbd2caad476e6f7"
+     "answerHash": "e0fb2615679aee4af7d0a0a2",
+     "sealed": "a618a234917611a63510626415fec07e3bce76440cfdd18fc8411f529ab2cedc279c67e4e9a336fbd764c339da1045f8f5d35a10168fa30a67028b35a60aff40373dffd957748c"
     },
     {
      "id": "l11-q2",
@@ -4945,11 +4945,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The monthly payment times 12, no matter how long the loan lasts"
+       "text": "The amount borrowed times 12"
       },
       {
        "id": "B",
-       "text": "The number of payments, times the amount of each payment"
+       "text": "The monthly payment times 12, no matter how long the loan lasts"
       },
       {
        "id": "C",
@@ -4957,11 +4957,11 @@
       },
       {
        "id": "D",
-       "text": "The amount borrowed times 12"
+       "text": "The number of payments, times the amount of each payment"
       }
      ],
-     "answerHash": "9d5b7ad99067570bee4807f9",
-     "sealed": "cc8b2079f5e238104036804f817c93b591904fce2199971e852b83bd31d5232059345fdf494ad6baf0eb6240de7217aa04cd11fb49006f0f79adb7bf0433"
+     "answerHash": "d6340169a433d7786bad66f4",
+     "sealed": "f67a79bbf5fc719353fc26504e15fc987caf81d0f91018c70eec3e512890f246e913fb646359a4c3256ecd7a8693a4d343068273e65da4dd97c80dbec73c"
     },
     {
      "id": "l11-q3",
@@ -4993,11 +4993,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The receipt from the store"
+       "text": "Your latest bank statement"
       },
       {
        "id": "B",
-       "text": "Your latest bank statement"
+       "text": "The disclosure statement from the lender"
       },
       {
        "id": "C",
@@ -5005,11 +5005,11 @@
       },
       {
        "id": "D",
-       "text": "The disclosure statement from the lender"
+       "text": "The receipt from the store"
       }
      ],
-     "answerHash": "e7b56fbb8e6bcdf6ae09a302",
-     "sealed": "81620192c1840c6d3a66342c258791ec310e05597685d82dad98b0b9b7718e3dec858f62dc3dba4157f7a5c843abe7e87ac1211b2a1302f595fc790902c8f13f93dc52"
+     "answerHash": "d43320786f917786648af049",
+     "sealed": "eba9621bffe83d4672a37c93ecf8838cd10becc095fe58dcf4fb5ad70f754d325113306f772265c916da50ee29c16a5154612380cbdcf1859ed2b69139730705adc2ef"
     },
     {
      "id": "l11-q5",
@@ -5021,7 +5021,7 @@
       },
       {
        "id": "B",
-       "text": "A free trial offer for an item"
+       "text": "A savings plan to cover your rent"
       },
       {
        "id": "C",
@@ -5029,7 +5029,7 @@
       },
       {
        "id": "D",
-       "text": "A savings plan to cover your rent"
+       "text": "A free trial offer for an item"
       }
      ],
      "answerHash": "2bee3ad739bf260d24388f72",
@@ -5041,23 +5041,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It is paid back in one cent amounts"
-      },
-      {
-       "id": "B",
-       "text": "Its fee is charged for a few weeks, not for a whole year"
-      },
-      {
-       "id": "C",
        "text": "It has no fee or interest at all"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "It is paid back in one cent amounts"
+      },
+      {
+       "id": "C",
        "text": "It lasts for many years, so the interest adds up slowly"
+      },
+      {
+       "id": "D",
+       "text": "Its fee is charged for a few weeks, not for a whole year"
       }
      ],
-     "answerHash": "ff78835a87ea7664b300325a",
-     "sealed": "df12b8990cf8e05bc4d149f87121a45eb7a01a23bf6af233c6ea9bc3c1d8c9b4d66fdf7351fa7439b3cedae190da5ce6c02079ff96c1c2eefa9dd5ff3d29d92febb3060fdbeeb9c60b5a9924beaaf32b3952396920432c119f638f0829029e1ad02f1b93023a3c4e14d36152368a7b"
+     "answerHash": "d49907f26acf54a4dbc9603b",
+     "sealed": "5cf53ff00f49d52e12bd2223c4a825b847c004eaba9fb9eb7573f4db6a84196b19b5a97bece82528aadbe34adf03d1f654476f9d97f4401f6ddf4a2d0b447b1021a642b3accc6af6baab36ba150cedfbe6c182d3c0e0cb97671c99ff930e463a7f759b3fc2ac1565c6d6d7792cbf02"
     }
    ],
    "files": [
@@ -5391,7 +5391,7 @@
       },
       {
        "id": "B",
-       "text": "Using one card to pay another"
+       "text": "Checking your credit report once a year"
       },
       {
        "id": "C",
@@ -5399,11 +5399,11 @@
       },
       {
        "id": "D",
-       "text": "Checking your credit report once a year"
+       "text": "Using one card to pay another"
       }
      ],
-     "answerHash": "69de718598db5bb71b932c58",
-     "sealed": "e4cead0ebd91553eaf960f05a317e0c912f689bc101a6c2a59f6869caa8cb8b980b31b771e39b53b09a9a5133f"
+     "answerHash": "49f42d4061011e224698de47",
+     "sealed": "ef812d3d62152d39e8bf183f3cee47a7cd666562cec8c77a9373399a240b1170c77e1f71cb4e9d10d8ff45aa66"
     },
     {
      "id": "l12-q2",
@@ -5411,23 +5411,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The rate, limit, PIN and card number"
-      },
-      {
-       "id": "B",
        "text": "The balance, store, date and colour"
       },
       {
+       "id": "B",
+       "text": "The lender's name, phone, address and email"
+      },
+      {
        "id": "C",
-       "text": "The name, balance, interest rate and minimum payment"
+       "text": "The rate, limit, PIN and card number"
       },
       {
        "id": "D",
-       "text": "The lender's name, phone, address and email"
+       "text": "The name, balance, interest rate and minimum payment"
       }
      ],
-     "answerHash": "a5e382794a180fe4fc7637f8",
-     "sealed": "f443ff73590af64cd8af23112f216c2d196498554b8b13103e0f71a80cc8e466e97008becece2f6e6198c6d00873509797439427d51dc3ec"
+     "answerHash": "49e5e2684f1a5fab38c0d5fb",
+     "sealed": "756d6e5cccb0180adccd70baf1233585586b5941462a7c91c05521b36c5443b44164c0baedf1ac36497ab8189b4048c915cc9958abc72300"
     },
     {
      "id": "l12-q3",
@@ -5435,23 +5435,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your total minimums plus rent"
-      },
-      {
-       "id": "B",
        "text": "Take-home pay minus the total of all the debt balances"
       },
       {
+       "id": "B",
+       "text": "Your total minimums plus rent"
+      },
+      {
        "id": "C",
-       "text": "Your total debt divided by 12"
+       "text": "Money for debt minus total minimums"
       },
       {
        "id": "D",
-       "text": "Money for debt minus total minimums"
+       "text": "Your total debt divided by 12"
       }
      ],
-     "answerHash": "433f795b3559a78a1c53e341",
-     "sealed": "e5a611b2a1564b321650500033c61aed5ff74d5456c84213d05971a6e75dc5049cb282f71ce3353e9d579c61409052d4871eb5b8fb3a3a994506e8937b57f4533acb993145"
+     "answerHash": "f83a0d6b309f876ae538fea3",
+     "sealed": "9d339e2c3494de63273cb155d45620460db5d796aa24d5184b36b5328f7ab2e45653497e99843274ba7585ce9360478f3f966cfc76f01bb9725dc2e8fc21eccf91a43b98e7"
     },
     {
      "id": "l12-q4",
@@ -5467,11 +5467,11 @@
       },
       {
        "id": "C",
-       "text": "The oldest debt first"
+       "text": "The debt with the largest balance first"
       },
       {
        "id": "D",
-       "text": "The debt with the largest balance first"
+       "text": "The oldest debt first"
       }
      ],
      "answerHash": "28ed5d0a681448c71a8f7a01",
@@ -5483,7 +5483,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "When the debt goes to collections"
+       "text": "After three missed payments"
       },
       {
        "id": "B",
@@ -5491,7 +5491,7 @@
       },
       {
        "id": "C",
-       "text": "After three missed payments"
+       "text": "When the debt goes to collections"
       },
       {
        "id": "D",
@@ -5845,7 +5845,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The last few digits of your card"
+       "text": "Your address when you move"
       },
       {
        "id": "B",
@@ -5853,15 +5853,15 @@
       },
       {
        "id": "C",
-       "text": "Your PIN or password"
+       "text": "The last few digits of your card"
       },
       {
        "id": "D",
-       "text": "Your address when you move"
+       "text": "Your PIN or password"
       }
      ],
-     "answerHash": "c1b2f2a9cda9aab5d5e0bc5e",
-     "sealed": "d74163918860fa710e4fd6299c5c3cbd922c72fec6cad0459ee390ba23b476d674be678d073a1ee4a57ddfc944ee2617cc4075477e04cd"
+     "answerHash": "cea1146ccdfdb1f29f2394ab",
+     "sealed": "170e123e4d2ebfa35041e985679ce6099c724ca4385b7ba4774277779e8be463ca01777bbc5ff5c6b84bbd0108f5fec353309b82434826"
     },
     {
      "id": "l13-q2",
@@ -5873,19 +5873,19 @@
       },
       {
        "id": "B",
-       "text": "A cheque to your landlord"
+       "text": "Gift cards"
       },
       {
        "id": "C",
-       "text": "A PAD for your phone bill"
+       "text": "A cheque to your landlord"
       },
       {
        "id": "D",
-       "text": "Gift cards"
+       "text": "A PAD for your phone bill"
       }
      ],
-     "answerHash": "18f2e51a9024c781878c37f1",
-     "sealed": "206bf96e0a1da1d8128d57f7e3816ef13784c72af88185aa4265a5d5c786792c76df646df0781e47a8bafb43ab274942e7b51a23b4d5ce08be886fb31610aef1e1d87a61ac95588a57981dafc2f7e4e2"
+     "answerHash": "7a4e21428bf5fd1817093ee5",
+     "sealed": "a58c7dedb7eca4aee85098efdd4ee19be14a7369c4d2e66318ed32055076bb9b84b47f0f981dbb2b0820d5c68a4e05172744e4b35492e28bd3bbd67f96f15fdf0d195a4b441ad780607df503ae309b01"
     },
     {
      "id": "l13-q3",
@@ -5893,23 +5893,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A scam"
-      },
-      {
-       "id": "B",
        "text": "A real prize"
       },
       {
+       "id": "B",
+       "text": "A scam"
+      },
+      {
        "id": "C",
-       "text": "A tax refund"
+       "text": "A bank fee"
       },
       {
        "id": "D",
-       "text": "A bank fee"
+       "text": "A tax refund"
       }
      ],
-     "answerHash": "c9269fa60be80311112474e8",
-     "sealed": "db1c9af03e5639d40ce8809a6622551e337959a2b9a98d41689d1f6d186d44ec6ba0c8d4dae4878b38a35c73fd02"
+     "answerHash": "2905232456e079b5efc524b8",
+     "sealed": "c916f76df0084a3f773c754fa5a2682f70e40cd661bb953b4d0e7f45c24aaa232fac3a6aae88c6fe34d2f4bfdf71"
     },
     {
      "id": "l13-q4",
@@ -5921,19 +5921,19 @@
       },
       {
        "id": "B",
-       "text": "The Canadian Anti-Fraud Centre"
+       "text": "The store where you usually shop"
       },
       {
        "id": "C",
-       "text": "The store where you usually shop"
+       "text": "The Canadian Anti-Fraud Centre"
       },
       {
        "id": "D",
        "text": "The credit card's rewards desk"
       }
      ],
-     "answerHash": "96ee32191701b2cf7031add8",
-     "sealed": "158b4d4b76779666a6d81bcf4cead0ba80b72bcd283eb14a2bbb9945096ef955001ba8a54050da8fc5bc94556572641b2227b141b5d5a8de1211dd83b6956aa3ab671cf5598373d28fa051c660555246c308a07e70aefa4d"
+     "answerHash": "aa33e1725114a9054db87cfc",
+     "sealed": "f894b443e092e8d36026b0aff63d881b0fad578c2d2edf43b7c4ec52efe902418756399731ed194bfc00779090c0cfbd24aa62069510aa93ba11b4e67cdf1b808cf7103e4a5d0e705188f648bbdd1904cf471029b6fb452b"
     },
     {
      "id": "l13-q5",
@@ -5941,23 +5941,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Give your card number to the seller to hold the price"
-      },
-      {
-       "id": "B",
-       "text": "Pay cash to the seller at the door that day"
-      },
-      {
-       "id": "C",
        "text": "Ask for a copy of the contract to read at home and decide later"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Sign at once to get the price, then read the contract later"
+      },
+      {
+       "id": "C",
+       "text": "Give your card number to the seller to hold the price"
+      },
+      {
+       "id": "D",
+       "text": "Pay cash to the seller at the door that day"
       }
      ],
-     "answerHash": "026e409427177bcf3fa8017d",
-     "sealed": "add8dafde59dd9fa4a7645d446a12643fbbddd262a09d0d7d567a747943cd331e587ae61443439e5e8adcf47024fa9023adae2384c790981a481bec0437f4588a18d2e531d57c54895958a8814bb5a75"
+     "answerHash": "20f370174962acb70eb39706",
+     "sealed": "ec62d9262ef1f1a4e5c446bc490552ceafb6488d7518d8c2aac6b129cee63d48e016762d315622177401ec2cef25cc07a2d4dbb9f36d9434ff3302cd68edde504d6217cdb2c040bc149bec6b76dea6b4"
     },
     {
      "id": "l13-q6",
@@ -5965,7 +5965,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "By not paying the first bill that comes in the mail"
+       "text": "By posting about it online"
       },
       {
        "id": "B",
@@ -5973,15 +5973,15 @@
       },
       {
        "id": "C",
-       "text": "By posting about it online"
+       "text": "In writing, in a way you could later prove you sent"
       },
       {
        "id": "D",
-       "text": "In writing, in a way you could later prove you sent"
+       "text": "By not paying the first bill that comes in the mail"
       }
      ],
-     "answerHash": "30c4fbea4e87d9eb4c4bb3e3",
-     "sealed": "52d91d198dba40bf8481357f5090c49da9354d7747179b60bfbc95cf1e1d14b746bf75fc73ec3d4e822e98d982204e41643311f3614081441a254d"
+     "answerHash": "6133767095332f140029960a",
+     "sealed": "8cbd6d59e1db87276cc61acc3e332211c350ab121fbaf30fc734c1cd4571fae0b20b4afc059a0d0f78d75e12c948d4884ee0b0a676af52915eaac5"
     }
    ],
    "files": [
@@ -6308,23 +6308,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Cards, loans, rates, limits and fees"
+       "text": "Money in, spending plan, saving, debt and left over"
       },
       {
        "id": "B",
-       "text": "Rent, food, gas, phone and fun money for the month"
-      },
-      {
-       "id": "C",
        "text": "Name, address, bank, card and PIN"
       },
       {
+       "id": "C",
+       "text": "Cards, loans, rates, limits and fees"
+      },
+      {
        "id": "D",
-       "text": "Money in, spending plan, saving, debt and left over"
+       "text": "Rent, food, gas, phone and fun money for the month"
       }
      ],
-     "answerHash": "e9db5074c7de9627583bc385",
-     "sealed": "4c975c0fb2d24587ece24474f59d20bc9c1f911e5475e26d22f1069069750fb4a3db7ca04c33e659fac25b06dc24403637a4963ff60b91d69d9945161d35723dc3854c71c783825b60c420c86a2108f8fa688fb465"
+     "answerHash": "fc117291f31d60ffec29369f",
+     "sealed": "1c75ebf92d1b23cc291e51f1623eb619743972af90490bf5573a8499b23b89d23fc8c9634a223078ed2794f08de9a8c97ce1fe9ef029f337a5b38b7e5de9723b1d79ac15c4fa0a41b0dd65e7fc4f863c38489a7b15"
     },
     {
      "id": "l14-q2",
@@ -6336,11 +6336,11 @@
       },
       {
        "id": "B",
-       "text": "The same as take-home pay"
+       "text": "The total of all debts"
       },
       {
        "id": "C",
-       "text": "The total of all debts"
+       "text": "The same as take-home pay"
       },
       {
        "id": "D",
@@ -6360,19 +6360,19 @@
       },
       {
        "id": "B",
-       "text": "Match your statement to your own record"
+       "text": "Get your credit report from both bureaus"
       },
       {
        "id": "C",
-       "text": "Change to a different bank"
+       "text": "Match your statement to your own record"
       },
       {
        "id": "D",
-       "text": "Get your credit report from both bureaus"
+       "text": "Change to a different bank"
       }
      ],
-     "answerHash": "33a2366be1fe0d1097289680",
-     "sealed": "8bd094088d1eb7a59a3aebea1cc697845b8dabda2b590d0b4835b670b3560ee32fac98e80bda6ded70b206379d1a271ec8a0ac8d3b7eb6"
+     "answerHash": "09da1027aaddffadcab17ce9",
+     "sealed": "dba59189a70cab7f3071212162d73f1ec5f5bd2343232b1a4a1210e0aa1bfce0d876aa2c74e39f487a798b0ee3039b15e347f3a740f52a"
     },
     {
      "id": "l14-q4",
@@ -6380,23 +6380,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Once in five years"
+       "text": "Once in your life"
       },
       {
        "id": "B",
-       "text": "Once a week"
+       "text": "Once in five years"
       },
       {
        "id": "C",
-       "text": "Once a year"
+       "text": "Once a week"
       },
       {
        "id": "D",
-       "text": "Once in your life"
+       "text": "Once a year"
       }
      ],
-     "answerHash": "fdc50eb515cdcb1a9b21b79a",
-     "sealed": "f577eb6db049afc141941b728c33102304c0bb0f692966a77309d2792ab3442fb63e6c0a42c430d610c77c2f7713e9bf"
+     "answerHash": "681a451d18e5f88b14db7847",
+     "sealed": "92031d32c365238a6040e6c19148c0e676e188e7e15bae91ff4ac1a0f550af2bc7e9740623c2113e63405ea7ef38d9cb"
     },
     {
      "id": "l14-q5",
@@ -6404,7 +6404,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Keep the old budget as it is and see how the first month goes"
+       "text": "Track a week or two of your spending in the new situation"
       },
       {
        "id": "B",
@@ -6412,15 +6412,15 @@
       },
       {
        "id": "C",
-       "text": "Stop saving for a year"
+       "text": "Keep the old budget as it is and see how the first month goes"
       },
       {
        "id": "D",
-       "text": "Track a week or two of your spending in the new situation"
+       "text": "Stop saving for a year"
       }
      ],
-     "answerHash": "1dcdf5e2542da1472ad6c7c2",
-     "sealed": "9459255d7728c15960df1d27f8c35ebb8c509152916376e0f3b3bd7edc8ae707806ce3d4d580ae53c9a2b7b6bf48bc346ad2e42ee4fd4b3bbe4038"
+     "answerHash": "4a518745460d2318e08f7ff2",
+     "sealed": "fdb8bf22bcfff3713952c0b2b0e8177b0d7c77eb573e5980ebbdbbdc43eb43f32595324714de66400d1bf6ab489d0ce392296c66da9bb2da5ed390"
     },
     {
      "id": "l14-q6",
@@ -6428,23 +6428,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Remembering the reason helps you stick with the goal on a hard day"
-      },
-      {
-       "id": "B",
        "text": "Your bank needs to know the reason"
       },
       {
+       "id": "B",
+       "text": "Remembering the reason helps you stick with the goal on a hard day"
+      },
+      {
        "id": "C",
-       "text": "It changes the interest rate"
+       "text": "Lenders ask for your reasons when you apply for a loan"
       },
       {
        "id": "D",
-       "text": "Lenders ask for your reasons when you apply for a loan"
+       "text": "It changes the interest rate"
       }
      ],
-     "answerHash": "c11d1366397fa526eec08e18",
-     "sealed": "1318901b0cc37931876ab724ad69d6389ed1d901a458cc4951da8fdde587fa1431e9bd23"
+     "answerHash": "6882fe223bc0b4f77b1ca3f9",
+     "sealed": "d7e23de897d98985da8242ab47f74a2e17638523d68418f401a5cbe001c7d9ce20e55d7a"
     }
    ],
    "files": [

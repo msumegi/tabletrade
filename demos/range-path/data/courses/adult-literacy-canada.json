@@ -406,15 +406,15 @@
       },
       {
        "id": "C",
-       "text": "The reason you are reading the page"
+       "text": "The number of pages you plan to read"
       },
       {
        "id": "D",
-       "text": "The number of pages you plan to read"
+       "text": "The reason you are reading the page"
       }
      ],
-     "answerHash": "215d2d39ce25061b3faf9bd8",
-     "sealed": "8649e8ce622e9d4c66aba2d990780e0d107e5761eccfaebdae49615ffaccc779b35d4b0a0a6e4185bec116c24db481c3b0cad2c042e3b4bee0edbe92953df8c3f7df5716757a1764"
+     "answerHash": "6ad15f294ceb6c87db4b8a65",
+     "sealed": "0f1cfef76d0215a08d7e174c688d93aaa2c7fef3c6975daa0a7e7fbd013a74267a20ca4fede9fc831deea7f3da4ca9ba2eb8d7e4dad05b70625fab22425f38a0f15257c2211c235c"
     },
     {
      "id": "l1-q2",
@@ -426,19 +426,19 @@
       },
       {
        "id": "B",
-       "text": "Read each word closely"
+       "text": "Scan for the number"
       },
       {
        "id": "C",
-       "text": "Read the last paragraph slowly"
+       "text": "Read each word closely"
       },
       {
        "id": "D",
-       "text": "Scan for the number"
+       "text": "Read the last paragraph slowly"
       }
      ],
-     "answerHash": "5b1520f97bf022cae3ff9e5c",
-     "sealed": "203c53c2fe30f0b4cab38f4b289872d56e0209394c2e7b76cf9b765b30d8a3c4ed98"
+     "answerHash": "2d001c2d6c33274712855c73",
+     "sealed": "d49f06eeca4d1d89751713700c5a42f62435dc6e4c47b66d7aaaa242d6ce5c4e9dc3"
     },
     {
      "id": "l1-q3",
@@ -446,23 +446,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Read fast to get the big idea"
-      },
-      {
-       "id": "B",
        "text": "Look through the text for one fact"
       },
       {
+       "id": "B",
+       "text": "Read slowly, one word at a time"
+      },
+      {
        "id": "C",
-       "text": "Read it out loud to a friend"
+       "text": "Read fast to get the big idea"
       },
       {
        "id": "D",
-       "text": "Read slowly, one word at a time"
+       "text": "Read it out loud to a friend"
       }
      ],
-     "answerHash": "354eba4cf47cf4f4ba1a7405",
-     "sealed": "0da571080da07c7738d103935455f38772e55d677842b7505f05b2312ade09e326c5ae0f0ef03c9dd9cd83e37c3a574f7620"
+     "answerHash": "9a3a731fba7c1831f30a74fe",
+     "sealed": "c137855cc39af2df3482b8f1b701fe0114c37feb9f017d39a825e0e2924a6e0a607f9e2dd0989db6fa4ce1b76cd54e7cd3aa"
     },
     {
      "id": "l1-q4",
@@ -470,7 +470,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "When the page is short and simple"
+       "text": "When you want to find a price quickly"
       },
       {
        "id": "B",
@@ -478,11 +478,11 @@
       },
       {
        "id": "C",
-       "text": "When you want to find a price quickly"
+       "text": "When you cannot find the title of it"
       },
       {
        "id": "D",
-       "text": "When you cannot find the title of it"
+       "text": "When the page is short and simple"
       }
      ],
      "answerHash": "e80256c8028b9d0e18ae2a10",
@@ -494,7 +494,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Fix the spelling on the page"
+       "text": "Count the number of words on the page"
       },
       {
        "id": "B",
@@ -506,7 +506,7 @@
       },
       {
        "id": "D",
-       "text": "Count the number of words on the page"
+       "text": "Fix the spelling on the page"
       }
      ],
      "answerHash": "58e4de912a0b25902e781ea2",
@@ -518,23 +518,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Read faster until it starts to make sense"
+       "text": "Say the idea in your own words, then reread"
       },
       {
        "id": "B",
-       "text": "Move on to a new page and forget it"
-      },
-      {
-       "id": "C",
        "text": "Throw the page away and read a new one"
       },
       {
+       "id": "C",
+       "text": "Read faster until it starts to make sense"
+      },
+      {
        "id": "D",
-       "text": "Say the idea in your own words, then reread"
+       "text": "Move on to a new page and forget it"
       }
      ],
-     "answerHash": "91527a15fcb12c64e4d5db92",
-     "sealed": "edad659d6f3ca93526800b63a5bd2c90b412cd81be62b80d17aef7ff6ba9322b82d22b4629a85a0ee7ce5c5f14a7cf0abb635a9946f7b97e230184eb"
+     "answerHash": "5c0c752687685256da988446",
+     "sealed": "613f6f2f9ee9bc278dd959fd578b95dfe17202fa300d693e16bfbb1fa1e2503d5b133502c0115e94be387cad4d7ffe78b28f852c6662d2b4bef6eb7a"
     }
    ],
    "files": [
@@ -859,11 +859,11 @@
       },
       {
        "id": "B",
-       "text": "The last line at the bottom of a notice"
+       "text": "The most important sentence in it"
       },
       {
        "id": "C",
-       "text": "The most important sentence in it"
+       "text": "The last line at the bottom of a notice"
       },
       {
        "id": "D",
@@ -879,23 +879,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The market opens at 9 a.m. on Saturdays."
+       "text": "Opening times from 9 a.m."
       },
       {
        "id": "B",
-       "text": "The Saturday market and its hours"
-      },
-      {
-       "id": "C",
        "text": "The market on a Saturday morning"
       },
       {
+       "id": "C",
+       "text": "The market opens at 9 a.m. on Saturdays."
+      },
+      {
        "id": "D",
-       "text": "Opening times from 9 a.m."
+       "text": "The Saturday market and its hours"
       }
      ],
-     "answerHash": "04c14007970d05b7afd503f2",
-     "sealed": "23993a43b2181a4be161f2a4d9275fe66ad2797d973f618d6e79af5907ceaae55884c5eea617d37856b1582fc7ade8d4c34b56"
+     "answerHash": "41686cb9c5cff39b16ee74ab",
+     "sealed": "2541c6b1c06b90a7f8d5a0314961ca678b1474a35c4915ab4f683bf5c642d83d693c268d9647c67b2111203a1be8c6aad10960"
     },
     {
      "id": "l2-q3",
@@ -935,15 +935,15 @@
       },
       {
        "id": "C",
-       "text": "It is about recycling"
+       "text": "The writer made a mistake"
       },
       {
        "id": "D",
-       "text": "The writer made a mistake"
+       "text": "It is about recycling"
       }
      ],
-     "answerHash": "e8d7a55c5a30bc4ebe60d4cf",
-     "sealed": "3d8ef59a969ef9d5fa9acd7af5f050323d0027d74e68b2f406dc72d9a100a2318482f996373183c540ee5c7fd865e8892c0e65fd72073d0d81"
+     "answerHash": "458a546443be4459605762fa",
+     "sealed": "dea1dafd2769a7f81ff1055bdfe7fb049626b4b9179a96095968271c023ac88c62edbed17e2be5ddfba054d0ff6088e11bb39c253585d838e3"
     },
     {
      "id": "l2-q5",
@@ -951,7 +951,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The title printed on the page"
+       "text": "A different topic from the text"
       },
       {
        "id": "B",
@@ -959,15 +959,15 @@
       },
       {
        "id": "C",
-       "text": "A different topic from the text"
+       "text": "A fact that backs up the main idea"
       },
       {
        "id": "D",
-       "text": "A fact that backs up the main idea"
+       "text": "The title printed on the page"
       }
      ],
-     "answerHash": "7928f4d73df37b84aaa6974a",
-     "sealed": "9d7e1a4cbe07d5cb0691430f59a14471db5664b09712a178edf5f071c25acfc02587c4bb4566facee6f52c7eee2a4f47fa666a1c2f8cc741"
+     "answerHash": "ce5944762df2346d232bedbb",
+     "sealed": "21c7ef9f63ac00c3da5eb03e3a3c1657772d84ce26b11f9f61ca6cc0b095cd1b9a664989f9fdc8ac220256a878fd9d580ce6294000e336b7"
     },
     {
      "id": "l2-q6",
@@ -983,11 +983,11 @@
       },
       {
        "id": "C",
-       "text": "Choose the first number you see"
+       "text": "Pick the longest sentence"
       },
       {
        "id": "D",
-       "text": "Pick the longest sentence"
+       "text": "Choose the first number you see"
       }
      ],
      "answerHash": "5a42443e16df3ab08bccf5cf",
@@ -1312,7 +1312,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Who, what, when, where and how much"
+       "text": "Why, which, whose, whom and whether"
       },
       {
        "id": "B",
@@ -1320,15 +1320,15 @@
       },
       {
        "id": "C",
-       "text": "Name, age, size, colour and shape of it"
+       "text": "Who, what, when, where and how much"
       },
       {
        "id": "D",
-       "text": "Why, which, whose, whom and whether"
+       "text": "Name, age, size, colour and shape of it"
       }
      ],
-     "answerHash": "0fd311ba0d77bed6d76598c6",
-     "sealed": "2c4315313faace55d69a5bd69a139ec373759a2f9d828c83834b8e518c4ff86cd96ca3f46739cea6202e1303fa5a49d78c379d4fdbab99dcf6"
+     "answerHash": "963ed3750f452a88d8ae31ef",
+     "sealed": "8253e302080db9455d30f0d478a6cb6544c9ec1affe0b996ca2a5f3aa4159628b10209477eb57ab3d0364652707599950af303cf5f29da22ae"
     },
     {
      "id": "l3-q2",
@@ -1336,23 +1336,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The big title at the top"
-      },
-      {
-       "id": "B",
        "text": "A dollar sign or the word free"
       },
       {
+       "id": "B",
+       "text": "A capital letter at the start of a name"
+      },
+      {
        "id": "C",
-       "text": "A string of digits like a phone number"
+       "text": "The big title at the top"
       },
       {
        "id": "D",
-       "text": "A capital letter at the start of a name"
+       "text": "A string of digits like a phone number"
       }
      ],
-     "answerHash": "9f12f79ed233238967a6c3f4",
-     "sealed": "cdb981e1aad78a86450bf93c0d409cd1e77cc10818b8490f51c0bb9a43818dbd388874751e28be91ad3db9f616bcb7b510bef8327d82f5f4522251f2"
+     "answerHash": "1c64bca0e8e749fcb73110fe",
+     "sealed": "45880f4095ae7ae4d75a2583c5add900e6bb11249198f22dfe567d1552720bc148c6f923c26340b21ec0c6a90fbcca095a311643af7db8c654da5466"
     },
     {
      "id": "l3-q3",
@@ -1360,23 +1360,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Trust your memory"
+       "text": "Read the last line"
       },
       {
        "id": "B",
-       "text": "Move on to the next page"
-      },
-      {
-       "id": "C",
        "text": "Read the whole line closely"
       },
       {
+       "id": "C",
+       "text": "Move on to the next page"
+      },
+      {
        "id": "D",
-       "text": "Read the last line"
+       "text": "Trust your memory"
       }
      ],
-     "answerHash": "02546d6c2cf0a01f9d7dc352",
-     "sealed": "d5f6002b1236eb877ac118419c22ce3b5ae6d66280c1560c9de50506d6c03b9a824288f366b305464985294eeb33da5b1aaae12538286e"
+     "answerHash": "0423b054e29f46637c8702c1",
+     "sealed": "5c2141078397894a02ce1dabd86203f2f338b21e7a8110124055f0df6b095fed861cace6bd5cba6cbc4392ab914f2e71f30245e688eb65"
     },
     {
      "id": "l3-q4",
@@ -1384,11 +1384,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A line of boxes that goes across"
+       "text": "A note printed under the table"
       },
       {
        "id": "B",
-       "text": "A note printed under the table"
+       "text": "A line of boxes that goes across"
       },
       {
        "id": "C",
@@ -1408,23 +1408,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Sign up by the end of Monday"
-      },
-      {
-       "id": "B",
-       "text": "Room 2 at the recreation centre"
-      },
-      {
-       "id": "C",
        "text": "CA$12 for each person"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Sign up by the end of Monday"
+      },
+      {
+       "id": "C",
        "text": "Bring a scarf on Thursday night"
+      },
+      {
+       "id": "D",
+       "text": "Room 2 at the recreation centre"
       }
      ],
-     "answerHash": "13189a636be7283fff9ae828",
-     "sealed": "af6ea701029cb15ea6d6f8162899d26d378db8d673ab787e7772da4b72408ff8e4c7f5cdd8509dc2209f6b5b72dbb4f2"
+     "answerHash": "adced1eacf00f353bb9159f0",
+     "sealed": "43cee5e0dee46f5657f04866af6a1b715c678f91845cb594ee11fc030e0ac7702d76c470997438cd9094e30109ae068f"
     },
     {
      "id": "l3-q6",
@@ -1432,23 +1432,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Room 30"
-      },
-      {
-       "id": "B",
-       "text": "Room 2"
-      },
-      {
-       "id": "C",
        "text": "Room 6"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Room 6:30"
+      },
+      {
+       "id": "C",
+       "text": "Room 2"
+      },
+      {
+       "id": "D",
+       "text": "Room 30"
       }
      ],
-     "answerHash": "61fb324a0b13f79e746af6fb",
-     "sealed": "12b1d6ade05d1d675b7af3c8b5bfa6ce1410ff75c8dd251a3a4857ac14a41678f6c5427332722eaf31a42061da6f1e9584df3a"
+     "answerHash": "99406b62ea69a39636d010d0",
+     "sealed": "1390721c05bffe990273485ce645974f684358118392889e542a746cd87afbddbe7adc23431cc1d423c7a885e30d7052ebe0ee"
     }
    ],
    "files": [
@@ -1780,23 +1780,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The page numbers in the book you are reading"
-      },
-      {
-       "id": "B",
        "text": "Words around a new word that help show its meaning"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The title and the date that are printed at the top of a notice"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "The name of the person who wrote the page"
+      },
+      {
+       "id": "D",
+       "text": "The page numbers in the book you are reading"
       }
      ],
-     "answerHash": "250bfa2bea5d6a17c2188af2",
-     "sealed": "4cf3dbe553f1d00edcb6a2c0e202dc066bb65d1703115ba055ed6115232b5490e942e3736a0bed59d5abf60f0f"
+     "answerHash": "14eed30ee8aff15f756c95ff",
+     "sealed": "a876021fcd2c1a13db44aa67bff23489f72931984f46c7ed1ac1b77786148fb349313bbe220318a61bb08eeaec"
     },
     {
      "id": "l4-q2",
@@ -1804,23 +1804,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "For a very long time"
+       "text": "For a short time"
       },
       {
        "id": "B",
-       "text": "By mistake"
+       "text": "For a very long time"
       },
       {
        "id": "C",
-       "text": "For a short time"
+       "text": "By mistake"
       },
       {
        "id": "D",
        "text": "For many years to come"
       }
      ],
-     "answerHash": "7744c4141a043a0cc4681c51",
-     "sealed": "8676d0fbb07dee92a3512f6a22f670fd747617c6230c224e1dcc31c290e431eb42a9c2735ab744766175eeaf853cd0e4e55d1f7c342b8b46b01e1f"
+     "answerHash": "4880b66aa882761bc2a83a7e",
+     "sealed": "188d5bb5d20ae8105c6650bd7d4e74df4fc9b6ab86ed1886ebd170200820393af817ed1ed7f51e16795902832b86adff3350b851d17c84230a7c2c"
     },
     {
      "id": "l4-q3",
@@ -1828,15 +1828,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Again"
+       "text": "Full of"
       },
       {
        "id": "B",
-       "text": "Before"
+       "text": "Again"
       },
       {
        "id": "C",
-       "text": "Full of"
+       "text": "Before"
       },
       {
        "id": "D",
@@ -1852,11 +1852,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Without"
+       "text": "One who does it"
       },
       {
        "id": "B",
-       "text": "Again"
+       "text": "Without"
       },
       {
        "id": "C",
@@ -1864,11 +1864,11 @@
       },
       {
        "id": "D",
-       "text": "One who does it"
+       "text": "Again"
       }
      ],
-     "answerHash": "ace777f48fa6f6a940743b2c",
-     "sealed": "54d0a5165b48657b2ce90003bb9ae597a67705cf653dbe8461e35aa8"
+     "answerHash": "ad86fc32606b8dd572593532",
+     "sealed": "05e0d7c816e1c3dd70afc7e1fb3d039b112b38f6094f20a12093193b"
     },
     {
      "id": "l4-q5",
@@ -1876,23 +1876,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Use the first meaning that you find"
+       "text": "Do not read the words around it"
       },
       {
        "id": "B",
-       "text": "Pick the meaning that fits your sentence"
+       "text": "Use the first meaning that you find"
       },
       {
        "id": "C",
-       "text": "Choose one of the meanings by chance"
+       "text": "Pick the meaning that fits your sentence"
       },
       {
        "id": "D",
-       "text": "Do not read the words around it"
+       "text": "Choose one of the meanings by chance"
       }
      ],
-     "answerHash": "ca64c9ad52e96c5890ea6368",
-     "sealed": "df89b055a4b2032bd5a93a683ebfc824806494a226b7d2ce6c2cea7efed11b1b4e71b9427782086af54d37fba21fc19603b6664256"
+     "answerHash": "56782df04d4857c31499eab0",
+     "sealed": "8d446384f49cfff0d8d2b5933fc66b4e76679d612bd26ef8887a203fa24f1846151f498a4ba866393e1db99af7a47b30d7f6766305"
     },
     {
      "id": "l4-q6",
@@ -1900,23 +1900,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Say each new word out loud one time"
+       "text": "Copy each word one time onto a page"
       },
       {
        "id": "B",
-       "text": "Read the dictionary from the first page to the last"
-      },
-      {
-       "id": "C",
        "text": "Write them on a list with a sentence of your own"
       },
       {
+       "id": "C",
+       "text": "Read the dictionary from the first page to the last"
+      },
+      {
        "id": "D",
-       "text": "Copy each word one time onto a page"
+       "text": "Say each new word out loud one time"
       }
      ],
-     "answerHash": "a25c468bf70eb874f15dcd2d",
-     "sealed": "6a80bf4af7a033395636a9a4cde0c38b2be549cfb07139894bfd65e34509312b8ab2383420fbf3191e88220c928093ac10edb3"
+     "answerHash": "c385358714c4a6af36aaf43c",
+     "sealed": "a44ed8ea50219ace916aacc829a4052f4d03e2acf5b1811b8c9c44216d1b8f5f56c57d01526fb6a5d8bafd703f3d42dfe24ade"
     }
    ],
    "files": [
@@ -2242,23 +2242,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "How much of the food you have to eat"
-      },
-      {
-       "id": "B",
        "text": "The best time of day to eat the food"
       },
       {
+       "id": "B",
+       "text": "How much of the food you have to eat"
+      },
+      {
        "id": "C",
-       "text": "The amount of food the numbers are for"
+       "text": "How many calories the whole store sells"
       },
       {
        "id": "D",
-       "text": "How many calories the whole store sells"
+       "text": "The amount of food the numbers are for"
       }
      ],
-     "answerHash": "2991504f5888b9f349f2aa26",
-     "sealed": "505ee89ce315b4142cf380a72580bcb90af2dea78564f841cd917dca5aab9bd7f8f405d11766c4f4158e9fecf2dce4157bc408358e879e1b734e7f48"
+     "answerHash": "b9d363de3bb32a6fc339fcb2",
+     "sealed": "cf40a43f09e14efc7e83403975e1a447c04a51a1d2546b8765bf2c81ef50bbc8231e93355214eedf290d7cd989835764b0089949e5c3428888081eba"
     },
     {
      "id": "l5-q2",
@@ -2266,11 +2266,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "None of that nutrient"
+       "text": "A little of that nutrient"
       },
       {
        "id": "B",
-       "text": "A lot of that nutrient"
+       "text": "None of that nutrient"
       },
       {
        "id": "C",
@@ -2278,11 +2278,11 @@
       },
       {
        "id": "D",
-       "text": "A little of that nutrient"
+       "text": "A lot of that nutrient"
       }
      ],
-     "answerHash": "d5b2bb086da19e5f3cea8a48",
-     "sealed": "ca47adee0ae45442c9eaa4cf900ead3abb87724aaa9afde0c63854228fcce5d30547b80f817cc28a0bc4ed3e3a"
+     "answerHash": "e99a84998632b1f4fb31f6e1",
+     "sealed": "26f0b79e77f1c179c7d7d7ffcc73f51c80525d303abb0d9b9187596d70946043725ef38d66acc46fbee343ff92"
     },
     {
      "id": "l5-q3",
@@ -2290,7 +2290,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A lot of that nutrient"
+       "text": "Not safe to eat"
       },
       {
        "id": "B",
@@ -2298,15 +2298,15 @@
       },
       {
        "id": "C",
-       "text": "Not safe to eat"
+       "text": "A lot of that nutrient"
       },
       {
        "id": "D",
        "text": "A little of it"
       }
      ],
-     "answerHash": "561689fb8c38bc121bca88a5",
-     "sealed": "cc87496880407702f4fde7e87565d914df6dfc017dec45a62e742f1207dfb9e096537b19a8973e43209086"
+     "answerHash": "885ec363efe1f05671c816ec",
+     "sealed": "94dff1b894264422f72495bf11c6bb30d6c1b9b9f53036424e1431a87af9611b0f8bc65633b1c0f4cb25f9"
     },
     {
      "id": "l5-q4",
@@ -2314,7 +2314,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Purpose and uses"
+       "text": "Other information"
       },
       {
        "id": "B",
@@ -2322,7 +2322,7 @@
       },
       {
        "id": "C",
-       "text": "Other information"
+       "text": "Purpose and uses"
       },
       {
        "id": "D",
@@ -2338,7 +2338,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Million litres"
+       "text": "Millimetre"
       },
       {
        "id": "B",
@@ -2346,15 +2346,15 @@
       },
       {
        "id": "C",
-       "text": "Millilitre"
+       "text": "Million litres"
       },
       {
        "id": "D",
-       "text": "Millimetre"
+       "text": "Millilitre"
       }
      ],
-     "answerHash": "83b1b336179d36eacf42b8f5",
-     "sealed": "29c187a0a5ba011443e93563a3e831ebe7bc456933d4e8c0f2bdcfad0a43521d1d"
+     "answerHash": "3ef1a64ef0090e6c446c6539",
+     "sealed": "4fd76b22b9665efa02707f90f2b4e175c5be29a6aac2738c8238c92d45b2c6f11a"
     },
     {
      "id": "l5-q6",
@@ -2362,23 +2362,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Take the same amount as a friend"
-      },
-      {
-       "id": "B",
-       "text": "Guess from the box colour"
-      },
-      {
-       "id": "C",
        "text": "Ask a friend who used it before"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Take the same amount as a friend"
+      },
+      {
+       "id": "C",
        "text": "Ask a pharmacist or a doctor"
+      },
+      {
+       "id": "D",
+       "text": "Guess from the box colour"
       }
      ],
-     "answerHash": "714f70fea50a1df92b783272",
-     "sealed": "64856a18b7049d1f6f9428fd5712299ecea899348dc4662cdedf197398bbf26926becdcddf241412cecd8bd7f4fa79ed42dfae2f29b4"
+     "answerHash": "a77a6eb8fb501f83e4296ce2",
+     "sealed": "f3dda4b52c2d75637d58a0c25d312685088c93768a8e8ba1e6c59b4771cb03aeb0e7c81e537343bff3852dc02df9f44bd9ba647b9804"
     }
    ],
    "files": [
@@ -2701,7 +2701,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Where it was printed, and when"
+       "text": "How long it is, and how old"
       },
       {
        "id": "B",
@@ -2709,7 +2709,7 @@
       },
       {
        "id": "C",
-       "text": "How long it is, and how old"
+       "text": "Where it was printed, and when"
       },
       {
        "id": "D",
@@ -2729,15 +2729,15 @@
       },
       {
        "id": "B",
-       "text": "Dear resident of the building"
+       "text": "The building is on Main Street"
       },
       {
        "id": "C",
-       "text": "Thank you and best wishes"
+       "text": "Dear resident of the building"
       },
       {
        "id": "D",
-       "text": "The building is on Main Street"
+       "text": "Thank you and best wishes"
       }
      ],
      "answerHash": "85161c97d0b8c1bd2de7b412",
@@ -2749,23 +2749,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The colour, the page and the font"
-      },
-      {
-       "id": "B",
        "text": "What to do, by when, and who to call"
       },
       {
+       "id": "B",
+       "text": "The name of the sender and the date"
+      },
+      {
        "id": "C",
-       "text": "The size, the weight and the cost"
+       "text": "The colour, the page and the font"
       },
       {
        "id": "D",
-       "text": "The name of the sender and the date"
+       "text": "The size, the weight and the cost"
       }
      ],
-     "answerHash": "95a940793d24220977e6462a",
-     "sealed": "fd18d8d28ac7ff998621b27cf121a4da8face4ecf4688cf77649fb91d6b0118726d3475844f4a1"
+     "answerHash": "bf22f1e3634b301e6d78eca2",
+     "sealed": "7d17f52e547332bc3d73f86e79fc8f039f90d670f3154d9a43177a8b061935759de5b090eb73cc"
     },
     {
      "id": "l6-q4",
@@ -2773,23 +2773,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The date it was sent"
-      },
-      {
-       "id": "B",
        "text": "The name of the person who wrote it"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The topic of the letter"
+      },
+      {
+       "id": "C",
+       "text": "The date it was sent"
       },
       {
        "id": "D",
        "text": "The phone number of the sender"
       }
      ],
-     "answerHash": "97086a65bf7ae042143d0d1c",
-     "sealed": "c0e958c1fd6156c7de7c59e4df03d642aec2d8c7045c"
+     "answerHash": "f4c1ff0560f0b63bfbfd3077",
+     "sealed": "473fa1bbd10f0ea0e5f80d98751232775e958a9d6300"
     },
     {
      "id": "l6-q5",
@@ -2801,19 +2801,19 @@
       },
       {
        "id": "B",
-       "text": "Use it anyway to see if it works"
-      },
-      {
-       "id": "C",
        "text": "Hit it a few times to fix it"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Not use the machine and tell a person"
+      },
+      {
+       "id": "D",
+       "text": "Use it anyway to see if it works"
       }
      ],
-     "answerHash": "6bcb637a02152ed4f5651fc7",
-     "sealed": "73f5f27230766c349524ee4a136212cacafb8786de06a17fbea37db91e607932e360128e"
+     "answerHash": "18ddbdf80f849635cae87570",
+     "sealed": "20a4841f6b213dde0914b557cb7f12b07cf1bb21efa470e62ee529514b12b30e19c6c134"
     },
     {
      "id": "l6-q6",
@@ -2825,15 +2825,15 @@
       },
       {
        "id": "B",
-       "text": "Call the number printed in the letter"
+       "text": "Send the papers at once so that you do not miss a date"
       },
       {
        "id": "C",
-       "text": "Post a photo of the letter online"
+       "text": "Call the number printed in the letter"
       },
       {
        "id": "D",
-       "text": "Send the papers at once so that you do not miss a date"
+       "text": "Post a photo of the letter online"
       }
      ],
      "answerHash": "1a98868e20c3c0c75ff6f3cd",
@@ -3160,23 +3160,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The dates the bill covers"
+       "text": "The name of the company on it"
       },
       {
        "id": "B",
-       "text": "The day that you must pay the bill"
+       "text": "The dates the bill covers"
       },
       {
        "id": "C",
-       "text": "The name of the company on it"
+       "text": "The day that you must pay the bill"
       },
       {
        "id": "D",
        "text": "The number of your account"
       }
      ],
-     "answerHash": "19c1da3555861a787f7e3d2b",
-     "sealed": "af9f430fa3804fefde125364919ed761115a99b5f2f952bacbaf6fa313044fc412aa042c612fcba4546d1ceb7914d4099adc3b8612fc0e1a9fdd96fc94c4f6b82cc0b406101d"
+     "answerHash": "4d2969a0992a1eda0468c8cd",
+     "sealed": "6f81ddf9a3ba82df2bdca5d16d6fd168c08fc51fa85ecc2178855fcaa7a6a1511116a0bf30290669d704c175dfc20bbb0de73cd3db30357a2121d292e8fc49d3bea1f0f7abd7"
     },
     {
      "id": "l7-q2",
@@ -3184,23 +3184,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The logo, colour and font"
+       "text": "The sender, the month and the year"
       },
       {
        "id": "B",
-       "text": "How much, by when and how to pay"
+       "text": "The logo, colour and font"
       },
       {
        "id": "C",
-       "text": "The street, city and postal code"
+       "text": "How much, by when and how to pay"
       },
       {
        "id": "D",
-       "text": "The sender, the month and the year"
+       "text": "The street, city and postal code"
       }
      ],
-     "answerHash": "2b76233a6bbdc2f4fe282bcc",
-     "sealed": "b4532bba4a0b7f17e4383c7c7e2324b3ed3d2ed5f5bdb2d2cffc1a35fe10ca36a2e9c0fec901"
+     "answerHash": "f865e902fe3359c423bc58df",
+     "sealed": "619bdc4d854ffeda870f4a2b9225cdfdb647fed38bf2285c580e4ffaf0c606e6a08213cb58fe"
     },
     {
      "id": "l7-q3",
@@ -3208,23 +3208,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "What you will owe next"
+       "text": "The new charges this month"
       },
       {
        "id": "B",
-       "text": "The late fee on the last bill"
-      },
-      {
-       "id": "C",
        "text": "What you owed on the last bill"
       },
       {
+       "id": "C",
+       "text": "What you will owe next"
+      },
+      {
        "id": "D",
-       "text": "The new charges this month"
+       "text": "The late fee on the last bill"
       }
      ],
-     "answerHash": "736a627a28d9437e43aaaa74",
-     "sealed": "181931fd3a484d531a4d5abafb9734e89ccfb22d7af604dec75eb4dc4bbc2d1c8f1222b99307f82cbd2a69fd838e"
+     "answerHash": "6da79ff4910477083bd51b8b",
+     "sealed": "32a0a2eb250b1602a0e099d87e939c35a7c8f33a90ac37c2ad2fd7533070486451fcc6be758e2225889a60f0a3e1"
     },
     {
      "id": "l7-q4",
@@ -3232,7 +3232,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "An overdue amount from before"
+       "text": "A late fee"
       },
       {
        "id": "B",
@@ -3240,15 +3240,15 @@
       },
       {
        "id": "C",
-       "text": "A late fee"
+       "text": "A credit"
       },
       {
        "id": "D",
-       "text": "A credit"
+       "text": "An overdue amount from before"
       }
      ],
-     "answerHash": "b0c37f94b1798e64bb730e1c",
-     "sealed": "17259a3608d4dc6f69a72bdf5539406205eb71c3c1c7ed2ad507c5d035a6ea57f9c1"
+     "answerHash": "d60464e2a1d205b6765cc6e9",
+     "sealed": "d681f9a0b099f78f8cefd6ee7a15e048c1d1c04bcb1e2b4b3ecbf1ce8dfe7abd6871"
     },
     {
      "id": "l7-q5",
@@ -3264,11 +3264,11 @@
       },
       {
        "id": "C",
-       "text": "Pay it and say nothing about it"
+       "text": "Throw the bill away to forget it"
       },
       {
        "id": "D",
-       "text": "Throw the bill away to forget it"
+       "text": "Pay it and say nothing about it"
       }
      ],
      "answerHash": "0ceb7e5eb3238d499afe7e43",
@@ -3280,23 +3280,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "To get a credit"
-      },
-      {
-       "id": "B",
-       "text": "To avoid paying late"
-      },
-      {
-       "id": "C",
        "text": "To change your account number"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "To get a credit"
+      },
+      {
+       "id": "C",
        "text": "To make the bill smaller"
+      },
+      {
+       "id": "D",
+       "text": "To avoid paying late"
       }
      ],
-     "answerHash": "a4dbc151fc84d2ba906ca980",
-     "sealed": "d5d353c64af8ca2255570b13a271a814a6c6f9d09e6a7a368bbd279dab52aee970ee38832f9002864f344a"
+     "answerHash": "8ebeff03904078272ce7c26f",
+     "sealed": "44c7cd67557df31564d6d76c8f6be4b3589479e8ee228becdce2041ace257b772ffb98a72a2a2bf44dfcf9"
     }
    ],
    "files": [
@@ -3633,23 +3633,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Add an hour to each weekday time"
-      },
-      {
-       "id": "B",
-       "text": "Find a schedule that names Saturday"
-      },
-      {
-       "id": "C",
        "text": "Use the Friday times and hope"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Add an hour to each weekday time"
+      },
+      {
+       "id": "C",
        "text": "Pick the last weekday time"
+      },
+      {
+       "id": "D",
+       "text": "Find a schedule that names Saturday"
       }
      ],
-     "answerHash": "0ee244ae1f1700d450e62adc",
-     "sealed": "b3dd4c58d5174a6ea4387791c42b5fa26bac999f6902ecd328b67c9ae799af3687ea0028d3ae85a8d909c6fb"
+     "answerHash": "90a3cf9d2bc7f72c6cc9146d",
+     "sealed": "3bca77835dd09a1e59257260136208d98a24a9a59b5999fb9144dfe3e64b4d4f07c3a3f914f39832b2e3a8c3"
     },
     {
      "id": "l8-q2",
@@ -3657,23 +3657,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The year that the date belongs to"
+       "text": "The place and the room where the event is being held"
       },
       {
        "id": "B",
-       "text": "The time that the event begins at"
-      },
-      {
-       "id": "C",
        "text": "The day of the week and the month in words"
       },
       {
+       "id": "C",
+       "text": "The year that the date belongs to"
+      },
+      {
        "id": "D",
-       "text": "The place and the room where the event is being held"
+       "text": "The time that the event begins at"
       }
      ],
-     "answerHash": "e27ce3d491f727802838ca43",
-     "sealed": "ab1458ff124e980fbaf7db4eb93e0cee7dea95c9ceef9ddd10637ccbc737ea8e47fa83464c308c03fb13b52a4d14205475e6f27aa56b"
+     "answerHash": "d50b3ca8e494ba9e3c8d516a",
+     "sealed": "a8249cff48356c7887b334480a698544477691e0e3ff1aed1b382c2e75a2115b381ed252f8653e833ae4dd7e7d5bb19f937490fb2ed8"
     },
     {
      "id": "l8-q3",
@@ -3681,23 +3681,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "2:40 p.m."
-      },
-      {
-       "id": "B",
-       "text": "2:00 p.m."
-      },
-      {
-       "id": "C",
        "text": "3:30 p.m."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "2:40 p.m."
+      },
+      {
+       "id": "C",
        "text": "2:20 p.m."
+      },
+      {
+       "id": "D",
+       "text": "2:00 p.m."
       }
      ],
-     "answerHash": "594fe3763ccc57b2a42f07ea",
-     "sealed": "1e388c5762e05abe822cda0092d715610ba8415a0552a1c4da9cf985469539b7"
+     "answerHash": "fcdf730a85333ead2ef04b16",
+     "sealed": "dba60f50647b1be6feb9f83bf2c8f3194a00ee2637a0560013943c60cc20a57b"
     },
     {
      "id": "l8-q4",
@@ -3729,23 +3729,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "3:00 a.m."
-      },
-      {
-       "id": "B",
        "text": "3:00 p.m."
       },
       {
+       "id": "B",
+       "text": "5:00 a.m."
+      },
+      {
        "id": "C",
-       "text": "1:50 p.m."
+       "text": "3:00 a.m."
       },
       {
        "id": "D",
-       "text": "5:00 a.m."
+       "text": "1:50 p.m."
       }
      ],
-     "answerHash": "09005cb9b4d2ff9bc8b47432",
-     "sealed": "f087d9a042390e7819a7700eedac80d70fdc61077830cc0c73e4722e0969785120bb87744a8788bb800672d922d2aa2f1828cecad642fa8e036147413d4737ae787325"
+     "answerHash": "9894acbc59579f961e018ae0",
+     "sealed": "100a409127a7d1a4eadad8488bef903f8be1da6c3ff5422366bc5012806b0f0686401a2bd2d4ecc7f776616d0a6f115986a0f6ccef29d1a527f19d51cb5c994841277a"
     },
     {
      "id": "l8-q6",
@@ -3753,23 +3753,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "They can show the price of gas"
-      },
-      {
-       "id": "B",
-       "text": "They repeat the title of the page"
-      },
-      {
-       "id": "C",
        "text": "They can change the times"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "They name the driver of the bus"
+      },
+      {
+       "id": "C",
+       "text": "They can show the price of gas"
+      },
+      {
+       "id": "D",
+       "text": "They repeat the title of the page"
       }
      ],
-     "answerHash": "3e5f64ce1dd266608494fdd7",
-     "sealed": "43098b30cf78bd96be5052056ddd23498d21ab1545c562af023bc0206fa5b7e3a0615689e06cc9773fc0db45995849"
+     "answerHash": "53097ca5d29a0bdad6def874",
+     "sealed": "a2cd14d236c51b33453eb1cda1d369cf73b7d190d930cf15c5a42edb960ad437a9a06ee835359afa5992cf2dea8de4"
     }
    ],
    "files": [
@@ -4084,7 +4084,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your phone number"
+       "text": "Your address in Canada"
       },
       {
        "id": "B",
@@ -4096,7 +4096,7 @@
       },
       {
        "id": "D",
-       "text": "Your address in Canada"
+       "text": "Your phone number"
       }
      ],
      "answerHash": "a55718d0f1b520da82babebc",
@@ -4108,15 +4108,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your first name and a short form"
-      },
-      {
-       "id": "B",
        "text": "A short form to save space"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A nickname, such as Big Al"
+      },
+      {
+       "id": "C",
+       "text": "Your first name and a short form"
       },
       {
        "id": "D",
@@ -4136,15 +4136,15 @@
       },
       {
        "id": "B",
-       "text": "It is a printing mistake"
+       "text": "You can leave that field out"
       },
       {
        "id": "C",
-       "text": "It is a box for office use"
+       "text": "It is a printing mistake"
       },
       {
        "id": "D",
-       "text": "You can leave that field out"
+       "text": "It is a box for office use"
       }
      ],
      "answerHash": "48bdc2a38fe5f96b354ea2d9",
@@ -4156,7 +4156,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Who designed the form?"
+       "text": "What colour is the form?"
       },
       {
        "id": "B",
@@ -4168,7 +4168,7 @@
       },
       {
        "id": "D",
-       "text": "What colour is the form?"
+       "text": "Who designed the form?"
       }
      ],
      "answerHash": "64bd72aea2f5aaea23b88058",
@@ -4184,19 +4184,19 @@
       },
       {
        "id": "B",
-       "text": "Sign first and read it later at home"
-      },
-      {
-       "id": "C",
        "text": "Read each line once more"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Ask a friend to sign it for you"
+      },
+      {
+       "id": "D",
+       "text": "Sign first and read it later at home"
       }
      ],
-     "answerHash": "8ad5350b567a2264cda9182c",
-     "sealed": "1c1a03a678a055d92aab973965552116d0964000b1dd"
+     "answerHash": "0abf9d29a802f51e0392f080",
+     "sealed": "2f2242d8d103e0e609f1ad3e1e2e4cfdf2e91339e6e8"
     },
     {
      "id": "l9-q6",
@@ -4204,23 +4204,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A blank page with nothing on it"
-      },
-      {
-       "id": "B",
        "text": "A new password sent to your phone"
       },
       {
+       "id": "B",
+       "text": "A confirmation page or email"
+      },
+      {
        "id": "C",
-       "text": "A bill from the office"
+       "text": "A blank page with nothing on it"
       },
       {
        "id": "D",
-       "text": "A confirmation page or email"
+       "text": "A bill from the office"
       }
      ],
-     "answerHash": "59c4c2118b8568f96247af73",
-     "sealed": "67eb7169437e41595e14ab0979942ba07fbedf4b0a0d63a809e8d3e987"
+     "answerHash": "724a59c5d026275390489dcf",
+     "sealed": "957522893d68682137e2133adcdae9b96cc1c493a2d7dcc2a9bd75a13d"
     }
    ],
    "files": [
@@ -4542,11 +4542,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A greeting, a point and a closing line"
+       "text": "A title, a date and a place name"
       },
       {
        "id": "B",
-       "text": "A title, a date and a place name"
+       "text": "A greeting, a point and a closing line"
       },
       {
        "id": "C",
@@ -4566,11 +4566,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Because the heat was off."
+       "text": "I called the landlord today."
       },
       {
        "id": "B",
-       "text": "I called the landlord today."
+       "text": "The heat was off in my suite."
       },
       {
        "id": "C",
@@ -4578,11 +4578,11 @@
       },
       {
        "id": "D",
-       "text": "The heat was off in my suite."
+       "text": "Because the heat was off."
       }
      ],
-     "answerHash": "1e0c2cacecfe204693861496",
-     "sealed": "98b882570a53d777740242f7f3b5c50ea6be065e14c808c0a4a875e3ab148d277ed5fccd0154f761b4"
+     "answerHash": "b2813323c5ecac53b44de383",
+     "sealed": "319ed9c374554fe6236e62c5d56043bb0103ed18d6a6bbadbbe59224459c6e2c8df73e2028005e1772"
     },
     {
      "id": "l10-q3",
@@ -4590,7 +4590,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "I will go in tomorrow to talk to them."
+       "text": "I called the office, but they did not answer, so I will go in tomorrow."
       },
       {
        "id": "B",
@@ -4598,11 +4598,11 @@
       },
       {
        "id": "C",
-       "text": "I called the office, but they did not answer, so I will go in tomorrow."
+       "text": "They did not answer when I called."
       },
       {
        "id": "D",
-       "text": "They did not answer when I called."
+       "text": "I will go in tomorrow to talk to them."
       }
      ],
      "answerHash": "a8815176d53c04db653cdc6b",
@@ -4614,23 +4614,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Write all of it in capital letters"
-      },
-      {
-       "id": "B",
-       "text": "Take out all the verbs from it"
-      },
-      {
-       "id": "C",
        "text": "Split it into sentences or join with and, but, so or because"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Write all of it in capital letters"
+      },
+      {
+       "id": "C",
        "text": "Add more words and more ideas until the whole sentence reads well"
+      },
+      {
+       "id": "D",
+       "text": "Take out all the verbs from it"
       }
      ],
-     "answerHash": "407f716123c2df33942f3ab5",
-     "sealed": "9d9dbcc2e727511b3e3d2adda7dfa4adfc818e511803e2c01d0b79808cfa284ea7324260cfb931005bdc"
+     "answerHash": "1b13aa51e33e2345df6a4203",
+     "sealed": "ffa05543badcb674612f43f0eda39e03498701022abd88c948a8eec56f0e0966cedc592f4682e76aaf13"
     },
     {
      "id": "l10-q5",
@@ -4642,19 +4642,19 @@
       },
       {
        "id": "B",
-       "text": "Yes, a comma is a strong enough join"
-      },
-      {
-       "id": "C",
        "text": "Yes, but in an email it is not enough"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "No, you need a period or a joining word"
+      },
+      {
+       "id": "D",
+       "text": "Yes, a comma is a strong enough join"
       }
      ],
-     "answerHash": "f814fbb42ad416891cfc4286",
-     "sealed": "274daae2702dd16c1589d6923046af0c9a3ffbc10d6ab3e856873e3c6ed12458"
+     "answerHash": "0768bde6dbc8e2997108cb49",
+     "sealed": "2e71803989cbc9f6c95623880a9e784afc84a5ad9c299c0e1f8b7df402c9f3d4"
     },
     {
      "id": "l10-q6",
@@ -4662,7 +4662,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The building worker fixed the heater last week."
+       "text": "The heater fixed last week the building worker."
       },
       {
        "id": "B",
@@ -4670,15 +4670,15 @@
       },
       {
        "id": "C",
-       "text": "The heater fixed last week the building worker."
+       "text": "Last week fixed the heater by the worker."
       },
       {
        "id": "D",
-       "text": "Last week fixed the heater by the worker."
+       "text": "The building worker fixed the heater last week."
       }
      ],
-     "answerHash": "cb33c9baba5006aed5e36a05",
-     "sealed": "0c2c2a09e45afb246a672b6fe4c9d1257f432ba21b6519218eaeff4a5d275f5f7ece479e"
+     "answerHash": "52ec2a9eae832f7f168cdb1d",
+     "sealed": "a5351489c9a4ed6e19b44b22f847748f0f014e3e70f79c09a63e7bb847a2db4829eee22d"
     }
    ],
    "files": [
@@ -5022,15 +5022,15 @@
       },
       {
        "id": "B",
-       "text": "Where, when and how much to pay"
+       "text": "Who wrote it, who read it, who lost it and who found it"
       },
       {
        "id": "C",
-       "text": "What font, what size and what colour"
+       "text": "Where, when and how much to pay"
       },
       {
        "id": "D",
-       "text": "Who wrote it, who read it, who lost it and who found it"
+       "text": "What font, what size and what colour"
       }
      ],
      "answerHash": "40050dd052a037ba47700dcb",
@@ -5042,23 +5042,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "After a long story about your week"
+       "text": "Hidden in the middle of a long note"
       },
       {
        "id": "B",
-       "text": "In the first sentence after the greeting"
+       "text": "After a long story about your week"
       },
       {
        "id": "C",
-       "text": "At the very end of the note"
+       "text": "In the first sentence after the greeting"
       },
       {
        "id": "D",
-       "text": "Hidden in the middle of a long note"
+       "text": "At the very end of the note"
       }
      ],
-     "answerHash": "b0b123d6a6238ac20ca9ce50",
-     "sealed": "88427182f0961620024e8fd0abb1d1c683184d8b"
+     "answerHash": "157c46da24ae080ed8d95933",
+     "sealed": "c8002abb1e5d365bc4b8937a6b0c22b91151a605"
     },
     {
      "id": "l11-q3",
@@ -5066,23 +5066,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "You do not listen to anyone here."
-      },
-      {
-       "id": "B",
        "text": "Move your car now, or I will call."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Could you please park in your own spot?"
+      },
+      {
+       "id": "C",
+       "text": "You do not listen to anyone here."
       },
       {
        "id": "D",
        "text": "Why can't you park the way you should?!"
       }
      ],
-     "answerHash": "34ad541f2993f1d7245dc7b1",
-     "sealed": "9472fb938a7e73d9258827333ac87712be8d8bfbffc7f7e723d3f0a9"
+     "answerHash": "798ed31a1b2d8c060efd4448",
+     "sealed": "e5f577b4efbd74ac1d6335ea892365374c6a85d4f9854be766baf862"
     },
     {
      "id": "l11-q4",
@@ -5090,15 +5090,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "It uses up too much paper"
+       "text": "It is against the law in Canada"
       },
       {
        "id": "B",
-       "text": "It takes longer to type"
+       "text": "It uses up too much paper"
       },
       {
        "id": "C",
-       "text": "It is against the law in Canada"
+       "text": "It takes longer to type"
       },
       {
        "id": "D",
@@ -5118,15 +5118,15 @@
       },
       {
        "id": "B",
-       "text": "A joke to make the landlord smile"
+       "text": "A long story about your day"
       },
       {
        "id": "C",
-       "text": "Your password for the door"
+       "text": "A joke to make the landlord smile"
       },
       {
        "id": "D",
-       "text": "A long story about your day"
+       "text": "Your password for the door"
       }
      ],
      "answerHash": "ba80f51d6b96bfa0b614f007",
@@ -5138,23 +5138,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A warning about what you might do"
+       "text": "Nothing at all"
       },
       {
        "id": "B",
-       "text": "Thanks and your name"
+       "text": "A warning about what you might do"
       },
       {
        "id": "C",
-       "text": "A list of all your problems"
+       "text": "Thanks and your name"
       },
       {
        "id": "D",
-       "text": "Nothing at all"
+       "text": "A list of all your problems"
       }
      ],
-     "answerHash": "55ebe63780f78ad0113c4ca3",
-     "sealed": "6ed4c75a94b88eaab6dece4528068c0a8ea9c312f60cfb"
+     "answerHash": "c21f7f4996b611e995671a0e",
+     "sealed": "bc91b2e6b80fa9d261781cc5f89523573aad4ca9c080d8"
     }
    ],
    "files": [
@@ -5481,23 +5481,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Question about something I noticed"
+       "text": "Hi, a quick question for you"
       },
       {
        "id": "B",
-       "text": "Repair request: kitchen tap, Suite 4"
-      },
-      {
-       "id": "C",
        "text": "Help with a problem in Suite 4"
       },
       {
+       "id": "C",
+       "text": "Repair request: kitchen tap, Suite 4"
+      },
+      {
        "id": "D",
-       "text": "Hi, a quick question for you"
+       "text": "Question about something I noticed"
       }
      ],
-     "answerHash": "d3ec9f4790a088256992e6fc",
-     "sealed": "7d8303a889fb8038a8c0481675fde157874b2959657fc09549cb50afb094b04e"
+     "answerHash": "d40ae50f3f55adf6f1b57c4a",
+     "sealed": "4ed566da468a5a0ba3dbf6ec0b3c6d2fd523a0274f33ecb470f0fc0c3bb7e227"
     },
     {
      "id": "l12-q2",
@@ -5505,23 +5505,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A long story about your week"
+       "text": "Your phone number and name"
       },
       {
        "id": "B",
-       "text": "A list of the emails you sent"
-      },
-      {
-       "id": "C",
        "text": "Why you are writing"
       },
       {
+       "id": "C",
+       "text": "A long story about your week"
+      },
+      {
        "id": "D",
-       "text": "Your phone number and name"
+       "text": "A list of the emails you sent"
       }
      ],
-     "answerHash": "d73ae71d0c3456ee5817a05a",
-     "sealed": "0ccbaf45df54e4034921551a39f72f6229bb4051"
+     "answerHash": "0015a48b30874c649654acc8",
+     "sealed": "ff28aff762e2d07c1e6bf6b910af06c9ed993842"
     },
     {
      "id": "l12-q3",
@@ -5529,15 +5529,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "One word"
+       "text": "At least three full pages"
       },
       {
        "id": "B",
-       "text": "As long as you can make it"
+       "text": "One word"
       },
       {
        "id": "C",
-       "text": "At least three full pages"
+       "text": "As long as you can make it"
       },
       {
        "id": "D",
@@ -5553,23 +5553,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Thanks, your full name and a phone number"
-      },
-      {
-       "id": "B",
        "text": "Your SIN, so they know who you are"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Your date of birth and the address of your home"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A short joke to make them smile"
+      },
+      {
+       "id": "D",
+       "text": "Thanks, your full name and a phone number"
       }
      ],
-     "answerHash": "2fd87352318dad55315b224b",
-     "sealed": "afdd56c7c59428eb96887fecc4cede63a8500f5c51125dd717911bc9b103060be1"
+     "answerHash": "6095ef583f62a71c55535b94",
+     "sealed": "63318a1e5e76f1445275bf94c9a5fefe36f8e78aa30ab1baced216a1dc8888913c"
     },
     {
      "id": "l12-q5",
@@ -5577,11 +5577,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your name at the end"
+       "text": "Your Social Insurance Number"
       },
       {
        "id": "B",
-       "text": "Your Social Insurance Number"
+       "text": "Hello Ms. Park at the start"
       },
       {
        "id": "C",
@@ -5589,11 +5589,11 @@
       },
       {
        "id": "D",
-       "text": "Hello Ms. Park at the start"
+       "text": "Your name at the end"
       }
      ],
-     "answerHash": "1726e4d327ab3e4e1ddf179f",
-     "sealed": "a9f9577e0545a5e86b0fd523c2061ad9cbb7c5977340bac7afdc5bb89702b68cf0d7dee8c9385f3e56dd"
+     "answerHash": "4b7bde80bb272ab4f3a2f736",
+     "sealed": "b6ae2db767f298cd6386e771e46ec99833a674eb65e6d53f80d074b336c88f3cc5f1e7f95105105c45e9"
     },
     {
      "id": "l12-q6",
@@ -5601,23 +5601,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "That it has a few exclamation marks"
-      },
-      {
-       "id": "B",
-       "text": "That the subject line is blank"
-      },
-      {
-       "id": "C",
        "text": "That the file is really attached"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "That the email is longer than a page"
+      },
+      {
+       "id": "C",
+       "text": "That it has a few exclamation marks"
+      },
+      {
+       "id": "D",
+       "text": "That the subject line is blank"
       }
      ],
-     "answerHash": "461f50c06ea4bcdc04c841f8",
-     "sealed": "2470131b3cc17cd51956b5028f1fe37af843a436451c8bcbf754fd35b13ea09a07a98b167e0fb530cd"
+     "answerHash": "d570dcfab921ac9a2ffd1ba3",
+     "sealed": "21ce234b56723d69b8852fcab546f15864c269ade9e86fcd8b5679d8eaaab09c331287b61e9ef3fe7a"
     }
    ],
    "files": [
@@ -5944,11 +5944,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Their bringing there forms to the office."
+       "text": "They're bringing there forms to the office."
       },
       {
        "id": "B",
-       "text": "They're bringing there forms to the office."
+       "text": "There bringing they're forms to the office."
       },
       {
        "id": "C",
@@ -5956,7 +5956,7 @@
       },
       {
        "id": "D",
-       "text": "There bringing they're forms to the office."
+       "text": "Their bringing there forms to the office."
       }
      ],
      "answerHash": "d4084eb9869e810bb90e451d",
@@ -6016,23 +6016,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Inside the digits of a phone number"
-      },
-      {
-       "id": "B",
-       "text": "Between items in a list"
-      },
-      {
-       "id": "C",
        "text": "After each word in a sentence"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Before each period at the end"
+      },
+      {
+       "id": "C",
+       "text": "Inside the digits of a phone number"
+      },
+      {
+       "id": "D",
+       "text": "Between items in a list"
       }
      ],
-     "answerHash": "f0c49fc46cc9c73bcb2926db",
-     "sealed": "5103c00c2ce77ceabbfcc371d24e904a00535b6fd714c48a"
+     "answerHash": "7fa98a5bfdf0eec7de4db448",
+     "sealed": "6005e816d04ea88f2a57359e6719e6f6729e728ee632cb36"
     },
     {
      "id": "l13-q5",
@@ -6040,23 +6040,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A word that starts with a capital letter"
+       "text": "A real word used in the wrong place"
       },
       {
        "id": "B",
-       "text": "A word at the very end of a line"
+       "text": "A word that starts with a capital letter"
       },
       {
        "id": "C",
-       "text": "A real word used in the wrong place"
+       "text": "A word at the very end of a line"
       },
       {
        "id": "D",
        "text": "A word that has exactly five letters"
       }
      ],
-     "answerHash": "f9ffae154f1498748e7f1022",
-     "sealed": "1cc5535557222806f5e65540cf8b300c489eb63b0ed30dd3056681e587fa2d56a24d0282"
+     "answerHash": "5c18753bd78f1c7ca846dd64",
+     "sealed": "254eb77953280e936754ba92801fdb986eb7e3623e72077b268697d233fa76f6314fd7e6"
     },
     {
      "id": "l13-q6",
@@ -6064,11 +6064,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Make the type larger on the screen"
+       "text": "Print it out five times over"
       },
       {
        "id": "B",
-       "text": "Print it out five times over"
+       "text": "Read it out loud to yourself"
       },
       {
        "id": "C",
@@ -6076,11 +6076,11 @@
       },
       {
        "id": "D",
-       "text": "Read it out loud to yourself"
+       "text": "Make the type larger on the screen"
       }
      ],
-     "answerHash": "bc4d8fafdab1bbbb2184192a",
-     "sealed": "833c57e5cd949b06d201b3b873d8b5a88db00bce8249e99cafb9df7cac1e"
+     "answerHash": "f7242b964a019ef675967238",
+     "sealed": "8d9fa0ae55c612b90eb2035bd3eca280ad49d38b9aa25203191ac79300b8"
     }
    ],
    "files": [
@@ -6432,23 +6432,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Old, new, big and small"
+       "text": "Do now, do later, keep and toss"
       },
       {
        "id": "B",
-       "text": "Home, school, work and travel"
-      },
-      {
-       "id": "C",
        "text": "Bills, cards, flyers and notes"
       },
       {
+       "id": "C",
+       "text": "Home, school, work and travel"
+      },
+      {
        "id": "D",
-       "text": "Do now, do later, keep and toss"
+       "text": "Old, new, big and small"
       }
      ],
-     "answerHash": "ad5208b66fb907fd804600a3",
-     "sealed": "1042f7ffcd68450a1a53cd36508d8fd78c8b8ce6c82c6379c4dfe5d30ae0454cdf80fed0930a"
+     "answerHash": "109a3b32b571e5c2bf6ad720",
+     "sealed": "7845f5ba31dffcc2c85083195a52adac841e74cbced0efb7402f41428c77283b715d5304ec6d"
     },
     {
      "id": "l14-q2",
@@ -6456,23 +6456,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Write it on a calendar"
+       "text": "Keep it in your head"
       },
       {
        "id": "B",
-       "text": "Cross it out so it is not a worry"
+       "text": "Write it on a calendar"
       },
       {
        "id": "C",
-       "text": "Keep it in your head"
+       "text": "Cross it out so it is not a worry"
       },
       {
        "id": "D",
        "text": "Hide the letter in a drawer"
       }
      ],
-     "answerHash": "22eda5c8437255f3603bba43",
-     "sealed": "f3d43e753a785a233dcdfa4caf5b22c0f7fae4b8ec9e308bfa55df6f487ccd62"
+     "answerHash": "39e9047516a6f1bb47080689",
+     "sealed": "692ece1e6515a3485e62941e6eb2064770db5058548911d93860c2d32c3de6fb"
     },
     {
      "id": "l14-q3",
@@ -6484,19 +6484,19 @@
       },
       {
        "id": "B",
-       "text": "Read it closely and find the point and the ask"
+       "text": "Send a short thank-you to the sender"
       },
       {
        "id": "C",
-       "text": "Write your name and the date at the bottom of a new page"
+       "text": "Read it closely and find the point and the ask"
       },
       {
        "id": "D",
-       "text": "Send a short thank-you to the sender"
+       "text": "Write your name and the date at the bottom of a new page"
       }
      ],
-     "answerHash": "48db60b571745501972227f6",
-     "sealed": "179c635dfaf7ac3fbaaa524052d0bc565f5aa52b6df7ff47c28802c9"
+     "answerHash": "973c287bc9e5f8063d5c8b96",
+     "sealed": "b7804c640802f1800ab90824933141fbd1798c955010b190c4ebcb5b"
     },
     {
      "id": "l14-q4",
@@ -6508,19 +6508,19 @@
       },
       {
        "id": "B",
-       "text": "A weekend job fair at the town mall"
+       "text": "A community adult learning program"
       },
       {
        "id": "C",
-       "text": "A community adult learning program"
+       "text": "A weekend job fair at the town mall"
       },
       {
        "id": "D",
        "text": "A sports league for the neighbourhood"
       }
      ],
-     "answerHash": "c8c0ae450734094d2072d15d",
-     "sealed": "de769c9d7c5c6853419bbb4ee21f33556f70391f5fe0ab442e88040530060a7cfbd5d780868e8bbc39"
+     "answerHash": "56005bf2ddab36f374875bcc",
+     "sealed": "7cab2f072165fe6ff90c5f0434f4a23cb0e22a20c89d8c9d24953c522afadbea306a39ab011712998e"
     },
     {
      "id": "l14-q5",
@@ -6528,15 +6528,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Call Alberta Parks about it"
-      },
-      {
-       "id": "B",
        "text": "Call Alberta Tourism about it"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Ask a clerk at the store"
+      },
+      {
+       "id": "C",
+       "text": "Call Alberta Parks about it"
       },
       {
        "id": "D",
@@ -6552,7 +6552,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Read something each day, even ten minutes"
+       "text": "Read a little on the weekends"
       },
       {
        "id": "B",
@@ -6560,15 +6560,15 @@
       },
       {
        "id": "C",
-       "text": "Read one long book in a year"
+       "text": "Read something each day, even ten minutes"
       },
       {
        "id": "D",
-       "text": "Read a little on the weekends"
+       "text": "Read one long book in a year"
       }
      ],
-     "answerHash": "00b10d0078db81238071f268",
-     "sealed": "db66cf6ea13092c0a71e5f01f7669aa47c6cc0d2b85f3c19d33645bb18"
+     "answerHash": "a814487f6f8a65a1ed6baa87",
+     "sealed": "814f83931feed5f6ce198325184350d8b9f989fc60a535a49089e52205"
     }
    ],
    "files": [

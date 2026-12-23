@@ -361,11 +361,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "It copies the answer from one trusted website that it has picked for your topic."
+       "text": "It looks up the answer in a checked government database before it replies to you."
       },
       {
        "id": "B",
-       "text": "It looks up the answer in a checked government database before it replies to you."
+       "text": "It sends your request to a team of experts who write the reply and check the facts in it."
       },
       {
        "id": "C",
@@ -373,7 +373,7 @@
       },
       {
        "id": "D",
-       "text": "It sends your request to a team of experts who write the reply and check the facts in it."
+       "text": "It copies the answer from one trusted website that it has picked for your topic."
       }
      ],
      "answerHash": "6f1157376351526f6cf1fe92",
@@ -389,7 +389,7 @@
       },
       {
        "id": "B",
-       "text": "Advice on which medicine dose suits a neighbour who is sick."
+       "text": "Ideas for a short poster about a public book sale."
       },
       {
        "id": "C",
@@ -397,11 +397,11 @@
       },
       {
        "id": "D",
-       "text": "Ideas for a short poster about a public book sale."
+       "text": "Advice on which medicine dose suits a neighbour who is sick."
       }
      ],
-     "answerHash": "8d5e4890f5f1a6282a763fad",
-     "sealed": "324fff8b7abc3b12171a97b599baeabcf3610427a2c00593132e6a96c12d6e101582e9656f7843e398aa8460146c1dd9c23fa2686d424cdfa120f0c30127f2ac06bfd8ee8a043d2d2dea8cf3f9b776043b623d8482afbbfe54a66db77ec85d5c328c2149649c"
+     "answerHash": "cfe386c26963cd62e2252e72",
+     "sealed": "360c1f866bf93ede8ddf7a31918f0c2ae18e7c1cded81fc2d4cf17cbe90d85cac03d582f6246d0f263ee587e2c125935c1fba7f57253f40edb3cc4a65b979b95229a7832c4877c35c35326c0dda3d459cba7d506c6baf28a22d9b755ae9e1f6e7bdfbc2b9a87"
     },
     {
      "id": "l1-q3",
@@ -413,7 +413,7 @@
       },
       {
        "id": "B",
-       "text": "Canadian law bans AI text in written messages, so a person must retype it."
+       "text": "The output is ready to use as written, so the person mainly adds their name at the end."
       },
       {
        "id": "C",
@@ -421,7 +421,7 @@
       },
       {
        "id": "D",
-       "text": "The output is ready to use as written, so the person mainly adds their name at the end."
+       "text": "Canadian law bans AI text in written messages, so a person must retype it."
       }
      ],
      "answerHash": "1cd4e8d7b8e7ebe07615d401",
@@ -457,23 +457,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A printer setting that saves ink when you print long documents."
-      },
-      {
-       "id": "B",
        "text": "An antivirus program that scans new files for harmful code."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A chat tool that writes replies to the requests you type into it."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A calculator app that rounds totals to the nearest dollar for you."
+      },
+      {
+       "id": "D",
+       "text": "A printer setting that saves ink when you print long documents."
       }
      ],
-     "answerHash": "c615e7e304ff05b39f567fe6",
-     "sealed": "0cb94a160c25f330bda64043a1e4d19ffe0f2fce55d2470014da26779885c9d9398d4466ff3eae085f63fffe645c98e2329ee550e609acfa615fcd237b4ae29adeb0c238d08e1223cfb7d750c66d8abbd2674e59d1099a2d"
+     "answerHash": "63d2b437af6c9a0855f77154",
+     "sealed": "b76e953cee2a6b0869cfb589776bc8d4688d1073eac6bbcc97c60be2636315b903ec5f4299f0d7564aeaeaa1a4adad84b1f9451ab8cf6c49aa6493333ae3f3cfd6d57df6dfd1b2d18a50e633f999ad4c5801ec1bf9e3adaf"
     },
     {
      "id": "l1-q6",
@@ -481,15 +481,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Listing fun name ideas for a new walking club."
+       "text": "Making a public poster shorter and easier to read."
       },
       {
        "id": "B",
-       "text": "Suggesting a theme for a family games night at the hall."
+       "text": "Listing fun name ideas for a new walking club."
       },
       {
        "id": "C",
-       "text": "Making a public poster shorter and easier to read."
+       "text": "Suggesting a theme for a family games night at the hall."
       },
       {
        "id": "D",
@@ -796,23 +796,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A news story that several trusted outlets reported on the same day."
+       "text": "A report, quote or link that the tool invented and that cannot be found."
       },
       {
        "id": "B",
-       "text": "A real government page that was updated earlier this year with new facts."
+       "text": "A news story that several trusted outlets reported on the same day."
       },
       {
        "id": "C",
-       "text": "A source on a website that you typed into a new tab yourself and then read."
+       "text": "A real government page that was updated earlier this year with new facts."
       },
       {
        "id": "D",
-       "text": "A report, quote or link that the tool invented and that cannot be found."
+       "text": "A source on a website that you typed into a new tab yourself and then read."
       }
      ],
-     "answerHash": "eeff1b894221a3bc87ccb407",
-     "sealed": "1c1ed78793bac141a647b5a98efff1b902f8bdd2a19b3279565d04847b447a648e3fb463269f3f967eaf5b71743bb90d322c56485a800af1a360f8d6dc539192d1e5c67e2fc9ba862a58"
+     "answerHash": "807d5a28bc3f86fe41281d41",
+     "sealed": "2ff3404495e794d63389ea06ffdb044d9c0c17630614657867f0d51b53a9ef5e4e5a1c5c06f60072e191da741f4860901473cd279778608fa7877f029c2ccf7897517915f1017cb3142a"
     },
     {
      "id": "l2-q2",
@@ -820,11 +820,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The answer may be about rules in the United States, not the rules in Canada."
+       "text": "The answer is newer than the official pages, so it has the latest rules."
       },
       {
        "id": "B",
-       "text": "The answer has been checked by a Canadian tax expert before it was shown to you on screen."
+       "text": "The answer may be about rules in the United States, not the rules in Canada."
       },
       {
        "id": "C",
@@ -832,11 +832,11 @@
       },
       {
        "id": "D",
-       "text": "The answer is newer than the official pages, so it has the latest rules."
+       "text": "The answer has been checked by a Canadian tax expert before it was shown to you on screen."
       }
      ],
-     "answerHash": "1274d0a7ca7e1dcca32da7e6",
-     "sealed": "ced33f5514fadb4695ddf213713a2fb8622b9b671a58111b8f152f07d111bfeb8fe47c8b904e5f9eaf5669a7eb717d38cf101072433d879bf24d5f7f756812dd5923b7c429b32795b41f0e85"
+     "answerHash": "1f772b9a6651df0db79d6591",
+     "sealed": "8ea425bce156e64782e50673b52141be03b6477af78d4dfdd81a19ce38278c7158c63ce93c1c2f6fff7d5fe28a4fd85f60bebeacdc5716ad331659faeef2c02d5125f1a0fde3438fd30650a6"
     },
     {
      "id": "l2-q3",
@@ -852,11 +852,11 @@
       },
       {
        "id": "C",
-       "text": "The tool reads the news in the morning but is set to ignore government pages on purpose."
+       "text": "Government pages ask AI tools to use older rules until a new year starts."
       },
       {
        "id": "D",
-       "text": "Government pages ask AI tools to use older rules until a new year starts."
+       "text": "The tool reads the news in the morning but is set to ignore government pages on purpose."
       }
      ],
      "answerHash": "244bbcd615d34affc73dd4c9",
@@ -872,19 +872,19 @@
       },
       {
        "id": "B",
-       "text": "Trust the fact, because a link at the end means the tool checked it first."
+       "text": "Copy the link into your notice so readers can check it for themselves."
       },
       {
        "id": "C",
-       "text": "Open the official site yourself, by typing its address, and look for the same fact."
+       "text": "Trust the fact, because a link at the end means the tool checked it first."
       },
       {
        "id": "D",
-       "text": "Copy the link into your notice so readers can check it for themselves."
+       "text": "Open the official site yourself, by typing its address, and look for the same fact."
       }
      ],
-     "answerHash": "648cde72455b7e8591801d32",
-     "sealed": "b5b276f7581c538ab1d03fd6e585bea66954786cb83d36c9ef41e7486950ada5915ef5255190e16e3e76e44a2b21b19ff8477e170718d7cf85c466545186600b1ba2bad0c4140580c4b3507299ea68264939a35037f1a34163"
+     "answerHash": "2012a34ea80366447768cd06",
+     "sealed": "2018af2dce8d973e5dddddf6a27d5ea95aa3d231edf3fa38cc567ff7660cb7088deda7c6459c2d221ba39ab180b488ed99ddd384e74f4391644b7f5aa47020480a9bcda30000f538b85eaa730bd415c0fd7eed154caa41d8f0"
     },
     {
      "id": "l2-q5",
@@ -892,7 +892,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "25 USD"
+       "text": "US$25.00 plus a fee"
       },
       {
        "id": "B",
@@ -900,15 +900,15 @@
       },
       {
        "id": "C",
-       "text": "US$25.00 plus a fee"
+       "text": "CA$25.00 plus GST"
       },
       {
        "id": "D",
-       "text": "CA$25.00 plus GST"
+       "text": "25 USD"
       }
      ],
-     "answerHash": "13e8dbe6f8d60abfaa5a3e66",
-     "sealed": "34b2656d06864e151803979bc87c9d41b7ee78f278e6851fe65881a6adb47397fdda060845eb15431e161213255199"
+     "answerHash": "1bffbe48849aa9a936eb16fa",
+     "sealed": "ab471c46dbdb5524abdcf3e303e840dcee12a2f59ddb572f4dab0d2ebd7f4b9ce64e6eb926ba8c3aabef8638f5cfe0"
     },
     {
      "id": "l2-q6",
@@ -916,23 +916,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The information may be old and the rule may have changed."
-      },
-      {
-       "id": "B",
        "text": "The answer does not start with a polite greeting or a thank-you line."
       },
       {
+       "id": "B",
+       "text": "The information may be old and the rule may have changed."
+      },
+      {
        "id": "C",
-       "text": "The answer uses American spelling in the rule."
+       "text": "The answer is too short to be useful for a notice."
       },
       {
        "id": "D",
-       "text": "The answer is too short to be useful for a notice."
+       "text": "The answer uses American spelling in the rule."
       }
      ],
-     "answerHash": "7cbd170d383b675e745536ca",
-     "sealed": "7baeb9f9e7ae12ae83e38a5f0fbbc2b8e80f0f59eec90e40dae7bcf1121ab2d7c9d898d903f842d639fed72b7408e4009be01c65a5d1504d8b72b3706ab8edd62f0422891d490cea12accc5f8422603da066801521769e8d74e9"
+     "answerHash": "87a792b817c6421902a3ea8c",
+     "sealed": "57ea0a7cfcd7b98c8110f1e61fe24bda919bc6a853994f4e7c75ebb0619e966540d3863f3d7c170eb25052fc52ca8f08f5effee145ddfb9765afd14353b1de243e91c93578acad357d3f8b3b6e96f09da22b8172e9d35a960624"
     }
    ],
    "files": [
@@ -1236,23 +1236,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A Social Insurance Number or health card number."
+       "text": "A family recipe for banana bread."
       },
       {
        "id": "B",
-       "text": "The opening hours of the local library."
-      },
-      {
-       "id": "C",
        "text": "The date and place of a public bake sale."
       },
       {
+       "id": "C",
+       "text": "A Social Insurance Number or health card number."
+      },
+      {
        "id": "D",
-       "text": "A family recipe for banana bread."
+       "text": "The opening hours of the local library."
       }
      ],
-     "answerHash": "67b1266e99e2c5b587f87c9a",
-     "sealed": "88a505dd800ebfa8fe73cacdddeef824effa8b6823b34883cff5033fdcfd165eee198af0788ab49187605137011436c16d0634f355efd39a10df9dd26a3381c038cbdd0bba4c01"
+     "answerHash": "4909511fe5e9d153dc0abbc3",
+     "sealed": "94f6c426f637998e074c0d0002e6b8d21f404102f8f0f48202bde0e2797b00b435ff41381f20ed26c8c8a4fa5ac446fefcbeb88b6d8b5ab2a28535f9dce90748aa8b4c75388405"
     },
     {
      "id": "l3-q2",
@@ -1260,23 +1260,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It is sent to your bank, which keeps a copy for safety."
-      },
-      {
-       "id": "B",
        "text": "It may be stored, used to train the tool, or shared with others."
       },
       {
+       "id": "B",
+       "text": "It is sent to your bank, which keeps a copy for safety."
+      },
+      {
        "id": "C",
-       "text": "It stays on your own phone or computer and cannot be saved or seen by the company."
+       "text": "It is erased the moment you close the window, so nothing is kept anywhere."
       },
       {
        "id": "D",
-       "text": "It is erased the moment you close the window, so nothing is kept anywhere."
+       "text": "It stays on your own phone or computer and cannot be saved or seen by the company."
       }
      ],
-     "answerHash": "b861b5dc14ea22dde006f625",
-     "sealed": "725abf10160287b34c0f6b4d4db79b8ebb5dfa58fa0139687937f60a68500fcf9a4eab7c038fd130073d3d654b3b36335ce56f0a52618bc88a2ea0697e3893e972384212fbc41228d9f692e081d4815697864527a3aaffb25539d5062d7dd7fd08e16a0c1752021025836fc4"
+     "answerHash": "5d27e1af7d00a74b8e4f5bc4",
+     "sealed": "8daa0dd430ea0b82731fea0f9eb81816e5fb98220f62d2bf66101e789468ee3ea7e08746bf876b6c2b8ae39acf2472b844f8078fa774dd280f1da09541f68aa9ffbf3a321ef32ffe9be4a672d33b8a0c670c4959ff9e3a098e1c75b10afa6beafea4e7a5c41dade1e20a8467"
     },
     {
      "id": "l3-q3",
@@ -1284,11 +1284,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Paste the full letter, because the tool keeps what you type private by law."
+       "text": "Send the letter to the tool from a friend's account instead of yours."
       },
       {
        "id": "B",
-       "text": "Add the person's phone number so the tool can make the tone friendlier."
+       "text": "Paste the full letter, because the tool keeps what you type private by law."
       },
       {
        "id": "C",
@@ -1296,7 +1296,7 @@
       },
       {
        "id": "D",
-       "text": "Send the letter to the tool from a friend's account instead of yours."
+       "text": "Add the person's phone number so the tool can make the tone friendlier."
       }
      ],
      "answerHash": "d9539f137696d53ef61a8094",
@@ -1308,7 +1308,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Photos must be printed and scanned first, or the tool will refuse to read them."
+       "text": "Photos of children slow the tool down so much that it stops answering."
       },
       {
        "id": "B",
@@ -1316,7 +1316,7 @@
       },
       {
        "id": "C",
-       "text": "Photos of children slow the tool down so much that it stops answering."
+       "text": "Photos must be printed and scanned first, or the tool will refuse to read them."
       },
       {
        "id": "D",
@@ -1332,23 +1332,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Write a short poster for our public plant sale on Saturday at 10 a.m.\""
+       "text": "\"Write to Jo Smith at 4 Elm Road about her late rent of CA$900 this month.\""
       },
       {
        "id": "B",
-       "text": "\"Make a list of members with their phone numbers, sorted by age group.\""
+       "text": "\"Write a short poster for our public plant sale on Saturday at 10 a.m.\""
       },
       {
        "id": "C",
-       "text": "\"Write to Jo Smith at 4 Elm Road about her late rent of CA$900 this month.\""
+       "text": "\"Make a list of members with their phone numbers, sorted by age group.\""
       },
       {
        "id": "D",
        "text": "\"Explain this client note, which includes her health card number.\""
       }
      ],
-     "answerHash": "365a4d9e725ba43d29998d6d",
-     "sealed": "a11366e65178885197785ff98157d4959cc9323a53e8b75ea75ae195e8f150204cd73082f856e32b73a230453387b7dd1569e8e1b8ce2c666ac619e2d148fc92aa942df23fd663405c4adec2eda622c42c189051ded9a738c7cd50a8702b4070ad680cb879d0b171"
+     "answerHash": "6a6888ec7f10936fd80e00e3",
+     "sealed": "c18588e7399332dee97e58bcb173c48b8574650b5ec9b130ffd30ab7e822f1eaa26c7dd8a694c7cc4b29e86ed4fec2c304008682710b2e783842a226c464804148d5dc120ed3a60ddd9c9336a8113b4b05c34fedecc2dd2e847899dd8d821a0ab8daefa641760262"
     },
     {
      "id": "l3-q6",
@@ -1360,19 +1360,19 @@
       },
       {
        "id": "B",
-       "text": "Do the task without a public AI tool, or use a tool your workplace approved."
+       "text": "Use a friend's account so your own name is not linked to the request."
       },
       {
        "id": "C",
-       "text": "Use a friend's account so your own name is not linked to the request."
+       "text": "Do the task without a public AI tool, or use a tool your workplace approved."
       },
       {
        "id": "D",
        "text": "Paste the details, then delete the chat as soon as you get the answer."
       }
      ],
-     "answerHash": "231753c3e27488d280f3e9d0",
-     "sealed": "36848cf02617fae8744b7ccaed35a91cf219d7b997987aa5524f0228302eba3ec080ef89113737ecab19954081ab9b958734d14266b611542c4906b7a5197d5c66b1ba3f3bf7e7c87b3b7af2205a58164b2bd59281277d02c2702e16c90dc711d5b8c93d98c55e8f140be9c5"
+     "answerHash": "fceb0ccd105e39617bc0065b",
+     "sealed": "428a854994ec211b53eff84f595c3c6e1c16200cb49234b6d19b99333c007c1339b65494d7a270338fe643565ba703314cdfa5f7cab7289be8cae8cc9026cfa76fa2d9863939a5682e0382e3bdc7665cdf1a1d895374b053212d1912b5ab3475ca15fcff709bfd8d21091916"
     }
    ],
    "files": [
@@ -1678,23 +1678,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tone, length and the name of the tool."
-      },
-      {
-       "id": "B",
        "text": "Task, audience, facts and format, such as length and tone."
       },
       {
+       "id": "B",
+       "text": "Title, colour, font, page size and margins."
+      },
+      {
        "id": "C",
-       "text": "Greeting, task, signature and date."
+       "text": "Tone, length and the name of the tool."
       },
       {
        "id": "D",
-       "text": "Title, colour, font, page size and margins."
+       "text": "Greeting, task, signature and date."
       }
      ],
-     "answerHash": "9133468b238201a4ef4bef24",
-     "sealed": "b4fe9a6aa2ab1a1ae1d2b2242bc665051791a9b21fb91ed7bff97a381637becff87ebfa0adc5f03c5ef8a21f992963f0214746205d28b3c24e77d7814083f39f207307ae0cc3bee195993629e95601344c01"
+     "answerHash": "3107e422157e2f80295f9bb2",
+     "sealed": "b6474e12fd6296b9ddc30e6e6f75478d2b6d1616f2b2730732ef72dd0bb1f916878bfcc9f319a2c9c66cfb1a9dd118d9facfcdf9bed8444b6b0c41f4a5004c58463b852d4fc1baa3949df8d6908afbbb4c80"
     },
     {
      "id": "l4-q2",
@@ -1702,23 +1702,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Write a hall notice like the one we did last time.\""
-      },
-      {
-       "id": "B",
-       "text": "\"Write a notice about the hall and make it sound good.\""
-      },
-      {
-       "id": "C",
        "text": "\"Write a notice that the hall closes at 4 p.m. on Sunday.\""
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "\"Write something about the hall for the members, in a friendly way.\""
+      },
+      {
+       "id": "C",
+       "text": "\"Write a hall notice like the one we did last time.\""
+      },
+      {
+       "id": "D",
+       "text": "\"Write a notice about the hall and make it sound good.\""
       }
      ],
-     "answerHash": "2fd6572411f63dc5bb3653b0",
-     "sealed": "23f1930bb1706eeef19569fe4112c81a74e38b60fad84c52ef11a00e86f31cfd6fbfdf05f1c3c4b52e56821cab5dace15b255b73d84c5f47551b79e6ab94fa1b932799e2ccef"
+     "answerHash": "5e483edb777ec3dd75e5b315",
+     "sealed": "b4deeae10c58afc10e9dfdf2e0c013e4dbfbce53802de437f5721f00207aee8f75c3aeca0fea1592a0e31b54ba80a0750baad28e9f139e7182bb7b76b4433ef059b00823e5ba"
     },
     {
      "id": "l4-q3",
@@ -1726,23 +1726,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The website or board where the text will be posted for people."
-      },
-      {
-       "id": "B",
-       "text": "The number of words you want in the text."
-      },
-      {
-       "id": "C",
        "text": "The tool you use to write the text."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "The website or board where the text will be posted for people."
+      },
+      {
+       "id": "C",
        "text": "The people who will read or hear the text."
+      },
+      {
+       "id": "D",
+       "text": "The number of words you want in the text."
       }
      ],
-     "answerHash": "c4c9a1cebf99aba8d2f5b0e8",
-     "sealed": "dd12f4a45885ee969d4cfee456a055f5fdfdd6ec274ef59076094d1b2d0dd9638c032cd4d7eb738aec9dbf66a669fbd4c8d023df9289749121cb4cdc8edc005b43259e"
+     "answerHash": "89148a8edf046b961a863ec9",
+     "sealed": "ec4aa76b866e9b962623d837857a8ba066898a2e961669d97d39686cd3f7a6806e7821b044e3184f47b017fe02a2b2702bb2ee6ee767993c3a18ccba809690255d2fa6"
     },
     {
      "id": "l4-q4",
@@ -1750,23 +1750,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Make it half as long and keep the date the same.\""
+       "text": "\"Start over and write about a different topic.\""
       },
       {
        "id": "B",
-       "text": "\"Write it again in a more formal style.\""
-      },
-      {
-       "id": "C",
        "text": "\"Add more facts that you think might be true about the event.\""
       },
       {
+       "id": "C",
+       "text": "\"Write it again in a more formal style.\""
+      },
+      {
        "id": "D",
-       "text": "\"Start over and write about a different topic.\""
+       "text": "\"Make it half as long and keep the date the same.\""
       }
      ],
-     "answerHash": "abfd86a1cadbf258020013fe",
-     "sealed": "6a8861a1613e2160d155feb02db34889ebdc7ce5a7291d97e483b7ce8fb9e0598e4883df08083517258a7edb1524b0a3e2d04bb5a42b78d304"
+     "answerHash": "bd7bda8c64e6eccfe903e125",
+     "sealed": "2138aff2b8e84f179ba6d7cee44609815a7b05d0664be5e461ff78108cd1b3fe8c32b52c1f0d6b6f38863f8ba36efff74288855b31174849fd"
     },
     {
      "id": "l4-q5",
@@ -1774,11 +1774,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Write a thank-you note.\""
+       "text": "\"About 50 words, in plain language.\""
       },
       {
        "id": "B",
-       "text": "\"About 50 words, in plain language.\""
+       "text": "\"Write a thank-you note.\""
       },
       {
        "id": "C",
@@ -1789,8 +1789,8 @@
        "text": "\"The meeting is on Tuesday at 7 p.m.\""
       }
      ],
-     "answerHash": "be2b8f127655797212f07170",
-     "sealed": "98a670fe36ff454f2bd9ae903a24b3bb33a1dd98f315796086b531c15b29069eef188c19697bc0ebe173239adab61c61817a4f67fa"
+     "answerHash": "7f347468b80ee7e1f668aed9",
+     "sealed": "70016c69c1d79dc73fb7d3f56033db94eccd36a494fceb77e567e71de8c4e620af2713d24c0e5ae25ab8816a3f04d5b2de99a59941"
     },
     {
      "id": "l4-q6",
@@ -1802,19 +1802,19 @@
       },
       {
        "id": "B",
-       "text": "The tool works faster when your request has more words in it."
+       "text": "The tool may invent details, such as dates or prices, if you do not give them yourself."
       },
       {
        "id": "C",
-       "text": "The tool may invent details, such as dates or prices, if you do not give them yourself."
+       "text": "The tool works faster when your request has more words in it."
       },
       {
        "id": "D",
        "text": "The tool needs facts before it can use plain language."
       }
      ],
-     "answerHash": "f0d9e1dbc70cc85764cbbe19",
-     "sealed": "13b8fe63a0257e1bbaa2701b52aa1054441bd3c047defac812a7f3a812f260d6938649f426bb7a3199b68d038d2153fa15e5fa8b159f4ccb20f90f1b1f9dc588df65e0adcf3e1c2feb0a8c"
+     "answerHash": "ffac59cef69824b2b56224e7",
+     "sealed": "161e0a00332b6b567b5856dc6fe3831efda70a965bdd9e437c32bffa68c035aa468ab2f5225cbc2d9b39cd18ae0f932bb7b0e0ed9539309080f5b96430310af190809f15efdaec0c8c4395"
     }
    ],
    "files": [
@@ -2118,11 +2118,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Who made the tool? Where is it based? How old is it?"
+       "text": "Is it new? Is it free? Is it popular online with many people who share it?"
       },
       {
        "id": "B",
-       "text": "Is it new? Is it free? Is it popular online with many people who share it?"
+       "text": "Is it long? Is it polite? Does it have a greeting?"
       },
       {
        "id": "C",
@@ -2130,7 +2130,7 @@
       },
       {
        "id": "D",
-       "text": "Is it long? Is it polite? Does it have a greeting?"
+       "text": "Who made the tool? Where is it based? How old is it?"
       }
      ],
      "answerHash": "c0d078c46e31b0a0e557ec21",
@@ -2142,15 +2142,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "From the AI answer, since it named the office."
+       "text": "From a social media post that shares the number."
       },
       {
        "id": "B",
-       "text": "From the first ad that appears at the top of your search results for the office."
+       "text": "From the AI answer, since it named the office."
       },
       {
        "id": "C",
-       "text": "From a social media post that shares the number."
+       "text": "From the first ad that appears at the top of your search results for the office."
       },
       {
        "id": "D",
@@ -2166,23 +2166,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The fee on the official page."
-      },
-      {
-       "id": "B",
        "text": "An average of the two fees."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The lower fee, because it saves people money."
+      },
+      {
+       "id": "C",
+       "text": "The fee on the official page."
       },
       {
        "id": "D",
        "text": "The AI fee, because the tool may have newer data than the page."
       }
      ],
-     "answerHash": "e7a017fd46c0880d246f94bc",
-     "sealed": "104ed1fbeceb8af92751edbe310f40c633347636c2be7459fec0a31289befd006fc2cbad3820367de8ef568744bb67da"
+     "answerHash": "5956e411bbb993927114f28b",
+     "sealed": "eebe45f57c74ae4bf2e62f46efce05dbeb1dbb0df0922cec9784a8de3852fc2634bd10894004f210038076cd63b8910a"
     },
     {
      "id": "l5-q4",
@@ -2190,7 +2190,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The date tells you which person wrote the page and where they work."
+       "text": "Pages without dates are not allowed in Canada."
       },
       {
        "id": "B",
@@ -2202,7 +2202,7 @@
       },
       {
        "id": "D",
-       "text": "Pages without dates are not allowed in Canada."
+       "text": "The date tells you which person wrote the page and where they work."
       }
      ],
      "answerHash": "96cb448633341d4668c32380",
@@ -2214,23 +2214,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask the tool again until it gives a source."
+       "text": "Leave it out until you can confirm it."
       },
       {
        "id": "B",
-       "text": "Keep it, because it sounds reasonable."
+       "text": "Ask the tool again until it gives a source."
       },
       {
        "id": "C",
-       "text": "Leave it out until you can confirm it."
+       "text": "Keep it, because it sounds reasonable."
       },
       {
        "id": "D",
        "text": "Add a link to a page on the same topic so the claim looks supported."
       }
      ],
-     "answerHash": "2c7ddafc1527f727a1ea299d",
-     "sealed": "c807e021ec22405f7039e31b268afb7cf014890644bdf0761c370694203adc3487687d7da82a66fb7cf9b4b6"
+     "answerHash": "ff1cdb1fbf0c42a77b0277ec",
+     "sealed": "dabefe2aba09448aef800aa0e1eb68868b37b7bad106192ed2842c572c61d903f20e1e1d146d348019255529"
     },
     {
      "id": "l5-q6",
@@ -2554,19 +2554,19 @@
       },
       {
        "id": "B",
-       "text": "Coworkers' home phone numbers so the email feels more personal to them."
+       "text": "The facts the email needs, with no private details."
       },
       {
        "id": "C",
-       "text": "The full staff list with birthdays."
+       "text": "Coworkers' home phone numbers so the email feels more personal to them."
       },
       {
        "id": "D",
-       "text": "The facts the email needs, with no private details."
+       "text": "The full staff list with birthdays."
       }
      ],
-     "answerHash": "b57947bd34aa38255d4f59ec",
-     "sealed": "b1dd00ad7ae64f01391102ff0864aefa6cf8dd0064e4b24e49d1b4c8043268a59077ac5df81083ce698d0bb4eb6a7fbb730520250d10d932b9313d3e"
+     "answerHash": "ffe087d0b30c081de55407fc",
+     "sealed": "156c6dd8e76b838f38de76f9ecca9c8caaad81402411fac1e8b9fd1fd17e37a9eaade33a31cc18c63e25430a521e733aabaa3d906c1b0cfeb7bc367a"
     },
     {
      "id": "l6-q2",
@@ -2582,11 +2582,11 @@
       },
       {
        "id": "C",
-       "text": "A helpful detail you can leave in."
+       "text": "A spelling mistake to correct before sending it to the whole team."
       },
       {
        "id": "D",
-       "text": "A spelling mistake to correct before sending it to the whole team."
+       "text": "A helpful detail you can leave in."
       }
      ],
      "answerHash": "dce2c8f026a6fea676063bc4",
@@ -2598,23 +2598,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"The center has a new color printer.\""
+       "text": "\"The centre has a new color printer.\""
       },
       {
        "id": "B",
-       "text": "\"The centre has a new colour printer.\""
+       "text": "\"The center has a new color printer.\""
       },
       {
        "id": "C",
-       "text": "\"The center has a new colour printer that staff can use.\""
+       "text": "\"The centre has a new colour printer.\""
       },
       {
        "id": "D",
-       "text": "\"The centre has a new color printer.\""
+       "text": "\"The center has a new colour printer that staff can use.\""
       }
      ],
-     "answerHash": "2ee48f861392870a560d323f",
-     "sealed": "b62505649c829a52b982ae8dd1b90dc3d67db13fe4f47d47d53bb3a3e58d6e65535720fa4d012ecff3cf0860e569d895fdb9ebdaf2261e530a358304cc51de7c4c1c0e9620"
+     "answerHash": "ee46d4b996777605b3596f78",
+     "sealed": "cd4f5e280c3f884b9ba9401d8433deeecd7bf3d41aeb7f4e840c89aa9b08471118ccbc5cc04feeac998708f49214909e9c617445360323fa980a97db8ff5e69be328c96476"
     },
     {
      "id": "l6-q4",
@@ -2622,23 +2622,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The tool hides its best line at the end."
-      },
-      {
-       "id": "B",
        "text": "Reading slowly helps the tool learn your writing style for next time."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The draft can change facts or add things you did not say."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "The tool saves the draft after you scroll to the end."
+      },
+      {
+       "id": "D",
+       "text": "The tool hides its best line at the end."
       }
      ],
-     "answerHash": "794e767a9037304cb631563e",
-     "sealed": "08d2926f4c50ca5b544e460fe95cdd8447b920ff36f2d3f760645bdf0a63342c37b5af8c68b6f14cd41babef205841887792c76c06127151e9d9abd6"
+     "answerHash": "f74c6a2bfec10bfcbea1ae81",
+     "sealed": "256b9bcee3e32c4ecdaf4f856552b6cb316fe969f9e4f620e4eae92491149cd08ba63fd646447e575eb736af2e71efd14aba7ccfd3446d53bd4a9bc9"
     },
     {
      "id": "l6-q5",
@@ -2646,15 +2646,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "The colour of the email background."
-      },
-      {
-       "id": "B",
        "text": "The number of commas in the draft."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The order of the words in the greeting and in the sign-off at the end."
+      },
+      {
+       "id": "C",
+       "text": "The colour of the email background."
       },
       {
        "id": "D",
@@ -2674,7 +2674,7 @@
       },
       {
        "id": "B",
-       "text": "Follow them when your manager is nearby."
+       "text": "Set them aside when the task is small."
       },
       {
        "id": "C",
@@ -2682,7 +2682,7 @@
       },
       {
        "id": "D",
-       "text": "Set them aside when the task is small."
+       "text": "Follow them when your manager is nearby."
       }
      ],
      "answerHash": "cd72fcc35796a7237c6b7361",
@@ -2993,11 +2993,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Missing, added and changed points."
+       "text": "Old, new and repeated points."
       },
       {
        "id": "B",
-       "text": "Old, new and repeated points."
+       "text": "Bold, plain and underlined points in the summary."
       },
       {
        "id": "C",
@@ -3005,11 +3005,11 @@
       },
       {
        "id": "D",
-       "text": "Bold, plain and underlined points in the summary."
+       "text": "Missing, added and changed points."
       }
      ],
-     "answerHash": "8519a721cc034215df89e21c",
-     "sealed": "3da7a7e0748fabcd1fad83022508d8feb90bf621dbf09ba2e1e220ce46f0fbb2b4488f3d11fe6e260b37cc181af2c32a46c219eb33710d281a1485cf756b"
+     "answerHash": "d562b20f93bffc2a3646a8c0",
+     "sealed": "af747d9ef22ea51d29cbd93bb3eddcd13a2ea97229933c6b62460b80e92c9f23e3922ec4ee42f7a9e0e23cc028faf406b12b584cce58d8ec45bbc5c734f6"
     },
     {
      "id": "l7-q2",
@@ -3017,7 +3017,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "An added point that the tool made up."
+       "text": "A spelling error."
       },
       {
        "id": "B",
@@ -3025,11 +3025,11 @@
       },
       {
        "id": "C",
-       "text": "A missing point."
+       "text": "An added point that the tool made up."
       },
       {
        "id": "D",
-       "text": "A spelling error."
+       "text": "A missing point."
       }
      ],
      "answerHash": "cfe7187adca250ba4163cde2",
@@ -3041,7 +3041,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask for the summary without giving the tool the notes, to protect privacy."
+       "text": "Ask for a summary longer than the notes."
       },
       {
        "id": "B",
@@ -3049,15 +3049,15 @@
       },
       {
        "id": "C",
-       "text": "Ask for a set number of points and to add nothing new."
+       "text": "Ask for the summary without giving the tool the notes, to protect privacy."
       },
       {
        "id": "D",
-       "text": "Ask for a summary longer than the notes."
+       "text": "Ask for a set number of points and to add nothing new."
       }
      ],
-     "answerHash": "365723032f76c865cb8ec8d3",
-     "sealed": "f491a29a1e6495a7981d491004a02a0b9a66f6a85f37559e44b0710cc6c50aa637d1c1295f7e815f7ef6376b10b9c9c75d7f3392a2"
+     "answerHash": "64091a444e24aa974a7b3f41",
+     "sealed": "727f7463e54cc7d2333a6f7a533745b715d0ce7dd529a7f0f7095d3ca8036ebf634af25c2b804b1a96d30466cd88d4f5a4d432e7b2"
     },
     {
      "id": "l7-q4",
@@ -3065,23 +3065,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Notes must be printed before they are summarized."
-      },
-      {
-       "id": "B",
        "text": "Meeting notes are too long for the tools."
       },
       {
+       "id": "B",
+       "text": "Notes must be printed before they are summarized."
+      },
+      {
        "id": "C",
-       "text": "Tools cannot read notes that are written as lists or short bullet points."
+       "text": "The notes may include personal details about people."
       },
       {
        "id": "D",
-       "text": "The notes may include personal details about people."
+       "text": "Tools cannot read notes that are written as lists or short bullet points."
       }
      ],
-     "answerHash": "241b1b4b17f5fad68c0f6703",
-     "sealed": "acdd9acef5e5b9ca93b46b8fc412011905c1e3edb1d17645b43329d6ab79ccbbbf385036fe62c5bbf15a5c1462f47d3851f6c23dd9dcac29b0642535a68dc6b5b8a6275b9ceded1b5dd8ac79437bf52ce531"
+     "answerHash": "06c13b90351e11729159b9fb",
+     "sealed": "69bf48ed5207c7e2f9057d4aa6b027568d31db73aa8c9c258a6b92c0307101349725a7adc23025dae7d270808a1c2a372b9909ceaab8340999017118f17ed547b8ef7b7e1c18e6c3590d17c7b11f53546e8e"
     },
     {
      "id": "l7-q5",
@@ -3097,11 +3097,11 @@
       },
       {
        "id": "C",
-       "text": "Count the sentences and check that the number matches the number of topics."
+       "text": "Ask the tool to summarize its summary."
       },
       {
        "id": "D",
-       "text": "Ask the tool to summarize its summary."
+       "text": "Count the sentences and check that the number matches the number of topics."
       }
      ],
      "answerHash": "7d62099c33f485af120561f7",
@@ -3464,7 +3464,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask the tool if peanuts are safe for the child and follow what it says."
+       "text": "Change the recipe, and check the food labels for peanuts before you shop and cook for the family."
       },
       {
        "id": "B",
@@ -3472,15 +3472,15 @@
       },
       {
        "id": "C",
-       "text": "Change the recipe, and check the food labels for peanuts before you shop and cook for the family."
+       "text": "Ask the tool if peanuts are safe for the child and follow what it says."
       },
       {
        "id": "D",
        "text": "Keep the recipe, since the tool chose it."
       }
      ],
-     "answerHash": "7b500da77348896d94fd3313",
-     "sealed": "da441355ac6afa72a718c1a05bf7b29cf72ac5a5cc39af2038104ee9ed68b7fa4d4921c019bbed76971bde0636e23ee2802096d50b17bd3b2e0c19e7973c7572faf164"
+     "answerHash": "e36d720cb3d97349d1c2ebb9",
+     "sealed": "ff40d592ca5b70c33f721a43139e584381b1fcb6831e925ec3902ee6cb8f768f0c877835dc2c064a8e149ce93b77561c3be6b50c6f91a57a1596df8b1a06550f56b6a3"
     },
     {
      "id": "l8-q3",
@@ -3488,15 +3488,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "As a fact, because it appears in the plan."
-      },
-      {
-       "id": "B",
        "text": "As advice from a family doctor."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "As a rule from Health Canada that the tool found on an official page."
+      },
+      {
+       "id": "C",
+       "text": "As a fact, because it appears in the plan."
       },
       {
        "id": "D",
@@ -3536,23 +3536,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It can give a test score that employers accept."
+       "text": "It can replace your teacher and your class once you have used it for a month."
       },
       {
        "id": "B",
-       "text": "It can give simple words, examples and short quizzes."
-      },
-      {
-       "id": "C",
        "text": "It can give you a certificate of fluency."
       },
       {
+       "id": "C",
+       "text": "It can give simple words, examples and short quizzes."
+      },
+      {
        "id": "D",
-       "text": "It can replace your teacher and your class once you have used it for a month."
+       "text": "It can give a test score that employers accept."
       }
      ],
-     "answerHash": "e39bd1bfc495da5c80129227",
-     "sealed": "9342384cd4236292bdd019a242641496b4e2bf9b26857354d76a7d2e2197f23d5c64b720de82f7395964ba81d9ecf07866d1f7b3d5871b015c64708f0abf33f2e06ee0d44ebae89dae276f19"
+     "answerHash": "7c914ecfb05b7a38d3d3ccf5",
+     "sealed": "e4b27e3da7daea7329a1b540451cfc561773eec5e93413ee4bb6b183b2bcab1536d10dc06a7b33ef84037abce8babd8daec055b9b0bb561f38a2ef515e3aea27663647ee489988bb4c95de7e"
     },
     {
      "id": "l8-q6",
@@ -3560,7 +3560,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Keep it, because laws tend to be strict."
+       "text": "Change it to 12 hours so the letter sounds stronger to the landlord."
       },
       {
        "id": "B",
@@ -3572,7 +3572,7 @@
       },
       {
        "id": "D",
-       "text": "Change it to 12 hours so the letter sounds stronger to the landlord."
+       "text": "Keep it, because laws tend to be strict."
       }
      ],
      "answerHash": "bb22ce6943e8aec75bfcefb4",
@@ -3882,23 +3882,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "AI math is checked by a bank first."
-      },
-      {
-       "id": "B",
        "text": "AI tools round cents away from totals."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "AI tools can make arithmetic mistakes."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "AI tools are set to add tax to totals without saying so, which changes the sums."
+      },
+      {
+       "id": "D",
+       "text": "AI math is checked by a bank first."
       }
      ],
-     "answerHash": "317e7ea478c9812b9cf88cba",
-     "sealed": "2c2855da4f15351506a799364af4091a0d0e30cf9b652fb1ed24aa0067d5e9933d602625ed376befd2334357182867eb109c5ee9c014d856fcf3cac27da76cdbc9a57d3819e53df7c3c563d079bca97039cb"
+     "answerHash": "2fe389b99b38d7356355539d",
+     "sealed": "cac74b2ff621a117e4d1e85582834a12ba6006526a0982178500b1e3a325b5d11657919708976e00553732eef6d3d3fe0accf50dc0744f386583a18a18d390163b10eb19791f0fe174df4795c7c49fe79440"
     },
     {
      "id": "l9-q2",
@@ -3906,23 +3906,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Look at whether the total is even."
-      },
-      {
-       "id": "B",
        "text": "Check that the total has two decimal places, since money totals need cents."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Count how many numbers are in the list."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Round the numbers and estimate the total first."
+      },
+      {
+       "id": "D",
+       "text": "Look at whether the total is even."
       }
      ],
-     "answerHash": "4a2396a8a1d89efbc14ff8b8",
-     "sealed": "bc4ae322d5761e82a7b5b74542cc1a16d4426616cd6cef35b44827ab5653fba0f19fa767e6651ea90aaca863d60d2d98c277fc12402e4b6fcdb8"
+     "answerHash": "c94bcd16c37402c4af7a490c",
+     "sealed": "73ef6fbba6cac2ba14cb9512b348664cb09882cabd5630829e0e6335802520cebd7906e8526edff8815d9d1ca12de5a53fd03e786fdc29048da6"
     },
     {
      "id": "l9-q3",
@@ -3930,11 +3930,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "5%"
+       "text": "15%"
       },
       {
        "id": "B",
-       "text": "15%"
+       "text": "5%"
       },
       {
        "id": "C",
@@ -3945,8 +3945,8 @@
        "text": "10%"
       }
      ],
-     "answerHash": "67b0f2516ea68eebd7e6b639",
-     "sealed": "b77fdd399758f3cf2d3f0ccec4756b6f37c670b48fd3d59f8ab65f8b1f645ab3f0f52bb33cb92b53af2260e5a232470419881939adefb8c67adf59fca6"
+     "answerHash": "9d82e2bf18ae0747493f2cc6",
+     "sealed": "e3239169f0c7858aac9ce236a78c9e42aa6528146398b87d863adba46324837c56d4f3f8071af9d472c46c80f5104002bee76c48c53f20fd9165c77333"
     },
     {
      "id": "l9-q4",
@@ -3954,23 +3954,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$85.00"
-      },
-      {
-       "id": "B",
        "text": "CA$84.00"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "CA$80.40"
+      },
+      {
+       "id": "C",
+       "text": "CA$85.00"
       },
       {
        "id": "D",
        "text": "CA$88.00"
       }
      ],
-     "answerHash": "d7d88f89f17d650eb19c6bac",
-     "sealed": "cb58e51cbb81153f3ad36d9dc4ed325b558609ff82dc92e35b377e"
+     "answerHash": "5bdab6243f5ffe939827546e",
+     "sealed": "5ac6fcf55856e695e68812bfffe640e4de9f67e43acb90db65dbcb"
     },
     {
      "id": "l9-q5",
@@ -3978,7 +3978,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "An average of the two totals."
+       "text": "The larger total, so the budget has some room for surprise costs later on."
       },
       {
        "id": "B",
@@ -3986,15 +3986,15 @@
       },
       {
        "id": "C",
-       "text": "Your own total, after you check it again."
+       "text": "An average of the two totals."
       },
       {
        "id": "D",
-       "text": "The larger total, so the budget has some room for surprise costs later on."
+       "text": "Your own total, after you check it again."
       }
      ],
-     "answerHash": "0bb8511966cb939934aa0174",
-     "sealed": "d488e55c823bafa3ddc0bf94400e2fa1d80ece4f8c26fbdcd96f4a2c1e5efae41f20652a4ed81801d3eb33a3088e1d"
+     "answerHash": "fddecd6730c6c15663335f2f",
+     "sealed": "89ac8f61acabf5b3a31b83afe04cdf5a976d2ccb2d9cae0b40be9bfa0b33930a25d701ebb54ac2fc2350f3ff0ec2be"
     },
     {
      "id": "l9-q6",
@@ -4002,7 +4002,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "`=PLUS(B2:B9)`"
+       "text": "`=ADD(B2-B9)`"
       },
       {
        "id": "B",
@@ -4010,15 +4010,15 @@
       },
       {
        "id": "C",
-       "text": "`=ADD(B2-B9)`"
+       "text": "`=SUM(B2:B9)`"
       },
       {
        "id": "D",
-       "text": "`=SUM(B2:B9)`"
+       "text": "`=PLUS(B2:B9)`"
       }
      ],
-     "answerHash": "184f9d42c9235372ddc4568d",
-     "sealed": "e20d874e9d42850d6cd9a4e497bed7be2fc66ee54d55782e00c31e76b9b0aaf8b80284dc8d6d3b1a0b54c4fea381"
+     "answerHash": "aa32ad21a8de4e418311bc43",
+     "sealed": "51c739d6f4fdd647c3104c98881abda53bc0edbd52e1316e95b223d84c4c7f938718b1613f796accbb85f4f57520"
     }
    ],
    "files": [
@@ -4337,11 +4337,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A photo that is blurry because the camera moved."
+       "text": "A picture, video or voice made or changed with AI to look real."
       },
       {
        "id": "B",
-       "text": "A news story posted on a weekend."
+       "text": "A photo that is blurry because the camera moved."
       },
       {
        "id": "C",
@@ -4349,11 +4349,11 @@
       },
       {
        "id": "D",
-       "text": "A picture, video or voice made or changed with AI to look real."
+       "text": "A news story posted on a weekend."
       }
      ],
-     "answerHash": "128a0b3fbf2f09090ec2bb44",
-     "sealed": "3ca3389089a884bcaab183714dc90fa3d40e41868765485eae87cf7d36f316bb70dd37c7dec4c465e1e2d423b6d666b3a2bd27e55c511e8c1388e66e22edd7"
+     "answerHash": "a1b43c6a47df8dca589f4a74",
+     "sealed": "ef2a190c6beb4e931df26e359bf895513c5988407a32db77c8d85d4f7eacf440f87d320d8b4d82595e54ab8529998909365aa6733ac518ad4dd7142e175675"
     },
     {
      "id": "l10-q2",
@@ -4361,23 +4361,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Hands with extra or strange-looking fingers."
+       "text": "A photo with a caption under it."
       },
       {
        "id": "B",
-       "text": "A photo taken outside in daylight."
+       "text": "Hands with extra or strange-looking fingers."
       },
       {
        "id": "C",
-       "text": "A picture that shows a group of people standing together in front of a building."
+       "text": "A photo taken outside in daylight."
       },
       {
        "id": "D",
-       "text": "A photo with a caption under it."
+       "text": "A picture that shows a group of people standing together in front of a building."
       }
      ],
-     "answerHash": "e8c6512d90d8166629a0e6b2",
-     "sealed": "2bd30ebf255080ed3f1866d1133b2054e54843c864e5316b935ee6ad3b52c6cd67218f67deec1c9377135b003f66b1ce071acec3d69139abe9047028607be0f0ba03"
+     "answerHash": "705078a398eb9aefdfa3ad95",
+     "sealed": "1b8147ba1404d93dd0851cf993c6b0c15114e5704923843fbe20f39cb7d617e118a577c887695096a93619b282db5d6b21c85443e11f16918d77e277f8aa0cedb941"
     },
     {
      "id": "l10-q3",
@@ -4389,19 +4389,19 @@
       },
       {
        "id": "B",
-       "text": "Pause and check the source before you act."
-      },
-      {
-       "id": "C",
        "text": "Reply with your bank details."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Invest a small amount to test it."
+      },
+      {
+       "id": "D",
+       "text": "Pause and check the source before you act."
       }
      ],
-     "answerHash": "fd67fb648504756f26e45934",
-     "sealed": "52fdc315f7e14f874bbb8eac70f9fef72535f23aff81797bdefd0b4d5b39c712088c758e1b6139cf1ce650a966bb6cc03f13"
+     "answerHash": "194a4d0fd86e385179c63bf9",
+     "sealed": "a1076a617e73cc0df9983027b89af6f9ae83c539813770f7f7bb979e626b6651f3e82ba9822bb47563987a213f4bc6e43c40"
     },
     {
      "id": "l10-q4",
@@ -4409,11 +4409,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Send the money, since the voice matches."
+       "text": "Call the number that left the message."
       },
       {
        "id": "B",
-       "text": "Call the number that left the message."
+       "text": "Send the money, since the voice matches."
       },
       {
        "id": "C",
@@ -4433,15 +4433,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Detector tools change the content they check, so the copy is no longer the original."
-      },
-      {
-       "id": "B",
        "text": "Detector tools are banned in Canada."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Detector tools work for voices but not pictures."
+      },
+      {
+       "id": "C",
+       "text": "Detector tools change the content they check, so the copy is no longer the original."
       },
       {
        "id": "D",
@@ -4457,23 +4457,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the Email & Online Safety course."
-      },
-      {
-       "id": "B",
-       "text": "In a shared post with many likes."
-      },
-      {
-       "id": "C",
        "text": "In a text from an unknown number that offers free safety tips and a prize."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "In the comments under a viral video."
+      },
+      {
+       "id": "C",
+       "text": "In a shared post with many likes."
+      },
+      {
+       "id": "D",
+       "text": "In the Email & Online Safety course."
       }
      ],
-     "answerHash": "590be605fea76d1c8a63149e",
-     "sealed": "b9ca95eea169f228265cf938e2278c3d33c28c6b08b0b16c67761053a32ebdd4400833649c69e2c322ae15f8ab937945301de48e719caa"
+     "answerHash": "2a23d31e7946cafc45fb9ef8",
+     "sealed": "c9d0d53168fbf1faf7ef97785066b5ca3cda46b4d081942c94546c91e0df55cd5dfb4aa79597907cc249249c1b3446cd8ba29c362b9195"
     }
    ],
    "files": [
@@ -4791,7 +4791,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Learn your workplace's rules on AI use."
+       "text": "Use a personal account so the work does not show up in the company's records."
       },
       {
        "id": "B",
@@ -4799,15 +4799,15 @@
       },
       {
        "id": "C",
-       "text": "Use a personal account so the work does not show up in the company's records."
+       "text": "Pick the AI tool with the most features."
       },
       {
        "id": "D",
-       "text": "Pick the AI tool with the most features."
+       "text": "Learn your workplace's rules on AI use."
       }
      ],
-     "answerHash": "0ade35140ac93cd4d7907ce1",
-     "sealed": "6c5be2cfff1399e8ee644180262c179a51d2c9986b01066173f455bc63b8dbdde5cedac54c9db2655622739dab93d9ac864f15d9be5ba7259630c061a729cbab2b7f"
+     "answerHash": "226a4a605b79ef1fd55075df",
+     "sealed": "d91df44414d58b9c150ded2fc846e43a256619b7e1c3b57299484beaf1eb0b6daf02ba76c03b518263e02eeb384f1efe82420f50da89db4cfa449041b4cbdca7303c"
     },
     {
      "id": "l11-q2",
@@ -4815,7 +4815,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Posting your AI chats online."
+       "text": "Sharing your AI account password with coworkers so they can use it too."
       },
       {
        "id": "B",
@@ -4823,7 +4823,7 @@
       },
       {
        "id": "C",
-       "text": "Sharing your AI account password with coworkers so they can use it too."
+       "text": "Posting your AI chats online."
       },
       {
        "id": "D",
@@ -4839,11 +4839,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Personal apps cost more than work apps and the cost comes out of your pay."
+       "text": "Personal apps do not have spell check."
       },
       {
        "id": "B",
-       "text": "Personal apps do not have spell check."
+       "text": "Personal apps cost more than work apps and the cost comes out of your pay."
       },
       {
        "id": "C",
@@ -4863,7 +4863,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Keep it, because employers rarely check."
+       "text": "Change it to the true number."
       },
       {
        "id": "B",
@@ -4875,11 +4875,11 @@
       },
       {
        "id": "D",
-       "text": "Change it to the true number."
+       "text": "Keep it, because employers rarely check."
       }
      ],
-     "answerHash": "b13a2a7d75cddb1e7f49f4bd",
-     "sealed": "425abfcb1ef7d81c79d39eb72d06a861ad22acb177d3d9ef590a0f7da1843bc469e248a9da947e8105c1e57c"
+     "answerHash": "96785dd226bbd4fd8de8028f",
+     "sealed": "b73f5e9e8e241a9107d2880c64f08a10419304a499f625f637e7adcf2f864cff7ecc5efc2875aa6b2f5eb5c9"
     },
     {
      "id": "l11-q5",
@@ -4887,23 +4887,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask for permission and give credit as needed."
-      },
-      {
-       "id": "B",
-       "text": "Use it if you found it online."
-      },
-      {
-       "id": "C",
        "text": "Change the colours and crop it so it counts as a new picture that you made."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Ask for permission and give credit as needed."
+      },
+      {
+       "id": "C",
        "text": "Use it if it has no name on it."
+      },
+      {
+       "id": "D",
+       "text": "Use it if you found it online."
       }
      ],
-     "answerHash": "53fecff3ec8a00a57cab9b06",
-     "sealed": "8c338411a9fb71cdbdd62988bf17a4ab603b3d9923390075791be237ea7206897bdaab9255019fbe6c5d953d5d194dec087404ea77fc17b17fee15c4"
+     "answerHash": "69a02373ab22832dfb7f31a7",
+     "sealed": "9d3875c1c1c32b6df5943b03d40a293a688c3b82942b2cc71fa335b3c52e0f4d45240a26053c28af52636ff617b3d8647dcae060ce35d9cdb1783865"
     },
     {
      "id": "l11-q6",
@@ -4911,23 +4911,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Copying AI answers into a quiz."
-      },
-      {
-       "id": "B",
-       "text": "Using it as the teacher allows and saying so."
-      },
-      {
-       "id": "C",
        "text": "Asking AI to answer a take-home test and changing a few words so it sounds like you."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Handing in AI writing as your own work."
+      },
+      {
+       "id": "C",
+       "text": "Copying AI answers into a quiz."
+      },
+      {
+       "id": "D",
+       "text": "Using it as the teacher allows and saying so."
       }
      ],
-     "answerHash": "594ad1ab3997cff4c62f8768",
-     "sealed": "9eda40d94f4d96d43f13b30a296f2983ff8f90fce59a73358102d6b40a1a7b0fe2762a61f6221474f255eed7e8425e168b2f830dfc"
+     "answerHash": "96e0c9393b4950247c099071",
+     "sealed": "37f7df810197594cfcb9073f1b141c2a1accdddd8eb7b51b70a7507fb13fdd7067867c18f50ea542b63ffb370cefd79f66a53d0d3f"
     }
    ],
    "files": [
@@ -5241,19 +5241,19 @@
       },
       {
        "id": "B",
-       "text": "They learn from text that contains human bias."
-      },
-      {
-       "id": "C",
        "text": "They are built to prefer one group."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "They read text from one country."
+      },
+      {
+       "id": "D",
+       "text": "They learn from text that contains human bias."
       }
      ],
-     "answerHash": "24aa7ef33cc8fe5b379d17d6",
-     "sealed": "878203f5066d81b6856e24684fd1f43210df7a00bdbb9739b0ea33cc26660e22edeb4818d73b700c2aeb578c9e18e6f0efb26d077ea5c7d7d2b54a1901309978365050e3790bd405e10d47807b20a6d96ebbe7453be68e54a5928876"
+     "answerHash": "a03e39b8be8e52763d769b5a",
+     "sealed": "99e47103f66d76cec9afcd66fb133f19007b6c1060096296d9d82f43964bbe63ff774f63c9e41ac422320fdc4ff19985fd901377c46e02c674c60aeeec29cfa1fb60fc0a096ccea106db7a12fcddb311f4b7f83f396f02be96a23158"
     },
     {
      "id": "l12-q2",
@@ -5261,23 +5261,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Under 30 preferred.\""
+       "text": "\"Lifts boxes up to 20 kg.\""
       },
       {
        "id": "B",
-       "text": "\"Young and energetic.\""
+       "text": "\"Under 30 preferred.\""
       },
       {
        "id": "C",
-       "text": "\"Lifts boxes up to 20 kg.\""
+       "text": "\"Young and energetic.\""
       },
       {
        "id": "D",
        "text": "\"Native English speaker with a local accent.\""
       }
      ],
-     "answerHash": "1c007f771c7624ec4668c2b9",
-     "sealed": "035018da8fe6c16bceb76a94334d6375b3005bc611bcdb6ce8c02e9c4ec4e992fbd4ec3f84189081d9274ea0"
+     "answerHash": "6bc5770fe4dad9a0d541ee33",
+     "sealed": "2d1aaa113c8c02494fab872a9f0d37f3c429b2deba232f567b80061628d62a6e3934e26e43b24900f30ee169"
     },
     {
      "id": "l12-q3",
@@ -5285,11 +5285,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Write it for people who already know our group well and have come before.\""
+       "text": "\"Make it sound like it is for young people.\""
       },
       {
        "id": "B",
-       "text": "\"Make it sound like it is for young people.\""
+       "text": "\"Use wording that welcomes people of all ages and backgrounds.\""
       },
       {
        "id": "C",
@@ -5297,11 +5297,11 @@
       },
       {
        "id": "D",
-       "text": "\"Use wording that welcomes people of all ages and backgrounds.\""
+       "text": "\"Write it for people who already know our group well and have come before.\""
       }
      ],
-     "answerHash": "46b3066355f422983ddbcfe3",
-     "sealed": "31f35612bd05bf7031bbc93e5a9e1f11f8f56eef194afbe21554b1383ede4b10b32793f1efb416b978beb98719084dc0294f"
+     "answerHash": "5e7299bf875bb3e8e3c223ae",
+     "sealed": "75944c6947f0ed35c735f4d9437e89f940cb9cda2715e3f366a8b07b9e5881fd606619d6da2bc97ddd03ba2af8440f0566b2"
     },
     {
      "id": "l12-q4",
@@ -5309,7 +5309,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A member of the community the flyer is meant to serve."
+       "text": "The AI tool that wrote the flyer."
       },
       {
        "id": "B",
@@ -5321,11 +5321,11 @@
       },
       {
        "id": "D",
-       "text": "The AI tool that wrote the flyer."
+       "text": "A member of the community the flyer is meant to serve."
       }
      ],
-     "answerHash": "4c9cef15b274315898235113",
-     "sealed": "a5b1903bdff6dee04419bd1fab09b8b23fb137f64340535883ad75c4c638493c772ddd0757d912aa9898a6766d8494c9a57be593ba6f1e7714"
+     "answerHash": "74d998f0297dad525513c0ae",
+     "sealed": "4221e7fe4e05e3fb8b56ebc6a8d67b22e08c219df469739171561aa8bdac3b55818aba17bf42e1be869e3838ddf61113c0327eb7a09393e6f6"
     },
     {
      "id": "l12-q5",
@@ -5333,23 +5333,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The picture is too colourful."
-      },
-      {
-       "id": "B",
-       "text": "It shuts out older people the program serves."
-      },
-      {
-       "id": "C",
        "text": "The picture is too small to see on a phone screen when people open the flyer."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The picture is in the wrong place."
+      },
+      {
+       "id": "C",
+       "text": "It shuts out older people the program serves."
+      },
+      {
+       "id": "D",
+       "text": "The picture is too colourful."
       }
      ],
-     "answerHash": "0ba80c9fdfe157ba952c3e5c",
-     "sealed": "f7483f659eaa521d4d20db35956f11aa05f8aeee4c12863ce9191c3d7a1304ab7da6ba14c52a84d5469ddec33ba4460f10878c4e"
+     "answerHash": "772b094d3a639d915fe76a6c",
+     "sealed": "d3febe3eece9c12f885776293c05858e679d511a4e7c59b51666b8273c9e243b602da588cc2447e2bce54dcbedc72cb405aacc00"
     },
     {
      "id": "l12-q6",
@@ -5357,11 +5357,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A social media group for local business owners who share ad templates."
+       "text": "A video with many views."
       },
       {
        "id": "B",
-       "text": "A video with many views."
+       "text": "An AI chat tool."
       },
       {
        "id": "C",
@@ -5369,7 +5369,7 @@
       },
       {
        "id": "D",
-       "text": "An AI chat tool."
+       "text": "A social media group for local business owners who share ad templates."
       }
      ],
      "answerHash": "9a39175cc43db854882ddc7e",
@@ -5684,7 +5684,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "In printed books and paper maps."
+       "text": "In search summaries, email replies and phone keyboards."
       },
       {
        "id": "B",
@@ -5692,15 +5692,15 @@
       },
       {
        "id": "C",
-       "text": "In search summaries, email replies and phone keyboards."
+       "text": "In handwritten greeting cards."
       },
       {
        "id": "D",
-       "text": "In handwritten greeting cards."
+       "text": "In printed books and paper maps."
       }
      ],
-     "answerHash": "1863ecd542abf563a7a8646d",
-     "sealed": "f470f6114643b6f24c28691dfed0771ad5a0557109cc6f89ff48e9ad471cbe344e02"
+     "answerHash": "08b5687c444ac51ed3d022ef",
+     "sealed": "ea251b0f3dba7c34a5fdac0b4ad713e8295d35eedc1a4bd1adcc812c7f5dcb1e3b6d"
     },
     {
      "id": "l13-q2",
@@ -5712,19 +5712,19 @@
       },
       {
        "id": "B",
-       "text": "The app was recently updated."
+       "text": "An AI feature wrote or changed something."
       },
       {
        "id": "C",
-       "text": "The content comes from a government source that the app has checked for you."
+       "text": "The app was recently updated."
       },
       {
        "id": "D",
-       "text": "An AI feature wrote or changed something."
+       "text": "The content comes from a government source that the app has checked for you."
       }
      ],
-     "answerHash": "bff54029f8242179514015d7",
-     "sealed": "913b36acedc00546fcd2a8109da2da212db31c6a8eec81e240e30031d280f9bacb2eb346aee8c989"
+     "answerHash": "98803d23a4a00e7760c513b8",
+     "sealed": "10755a6569546f4cc124a42967a1602e20e2439d0b96c87e51e47137ffa8d55c113efb41d4b714d8"
     },
     {
      "id": "l13-q3",
@@ -5732,23 +5732,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Like any AI answer: check the real pages before relying on it."
+       "text": "As an official statement."
       },
       {
        "id": "B",
-       "text": "As the final answer, since it is at the top."
-      },
-      {
-       "id": "C",
        "text": "As a paid ad that you can ignore."
       },
       {
+       "id": "C",
+       "text": "As the final answer, since it is at the top."
+      },
+      {
        "id": "D",
-       "text": "As an official statement."
+       "text": "Like any AI answer: check the real pages before relying on it."
       }
      ],
-     "answerHash": "3398508951515c834284db32",
-     "sealed": "3fea94a12f69dbbbed765e34d09d28a2d973a72546f9aa6cd3ad5aaf9f893ff728be1dbb0fcdf684e45c79d9a889962792"
+     "answerHash": "db50fcb1c65293056fc637af",
+     "sealed": "1fea2dbe118517f03256973de839b4d3c457c6343869c92a04b3c403c6e25e2ced0b3ba1bcabc30486f82940773a2f85e1"
     },
     {
      "id": "l13-q4",
@@ -5760,19 +5760,19 @@
       },
       {
        "id": "B",
-       "text": "Follow workplace rules and tell everyone first."
+       "text": "Share the notes before checking them."
       },
       {
        "id": "C",
-       "text": "Share the notes before checking them."
+       "text": "Follow workplace rules and tell everyone first."
       },
       {
        "id": "D",
        "text": "Turn it on quietly so no one feels shy."
       }
      ],
-     "answerHash": "f34a300d2a4524bae9884a76",
-     "sealed": "6793b8330736442876afe22bd9b91b42246bbcc65f3ff2c8680b5a4a4110763623a78c7533fcc74fe0cb20c730cdb5e2aaa62a67b57aa98a64510c2f6394"
+     "answerHash": "b741b7b458000a87632fba55",
+     "sealed": "5c023ed32db242aae178996d9be1b9f4147e36e62ad605c10453568e39612552aa33c791ca05028e93c6a348a81a3bb4b6ca3a82f49423642268a1a8ea75"
     },
     {
      "id": "l13-q5",
@@ -5780,23 +5780,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Turn off the security features that slow the device down during busy days."
-      },
-      {
-       "id": "B",
-       "text": "Reset the device to factory settings."
-      },
-      {
-       "id": "C",
        "text": "Ask the person who manages devices before changing them."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Change the settings you want."
+      },
+      {
+       "id": "C",
+       "text": "Turn off the security features that slow the device down during busy days."
+      },
+      {
+       "id": "D",
+       "text": "Reset the device to factory settings."
       }
      ],
-     "answerHash": "d0235b9afb61cf9ed710dc86",
-     "sealed": "66a72c264d911cf8c727c6e6a4d6694cec34a0cb7d23ee0db5f418fd9cf8a18c5ae1968fbf5c3655aae41677475458e577d8f0d303ed"
+     "answerHash": "02fdeb5da167790539806cbf",
+     "sealed": "9720a1e6950d9efe81f999e504027e62df1e54ef1e8d0b08c219ff0b0636dc9aab02207e0830a74cb9671b80b70b01045af92cda4c2e"
     },
     {
      "id": "l13-q6",
@@ -5804,23 +5804,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Updates delete your files."
-      },
-      {
-       "id": "B",
        "text": "Updates change your password and send the new one to your email address."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Updates turn off the internet."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Updates can add features or reset choices."
+      },
+      {
+       "id": "D",
+       "text": "Updates delete your files."
       }
      ],
-     "answerHash": "921b4bc866126044f1ad6ffd",
-     "sealed": "699dad2aae25121d2b290685aa2bf15e7a64abd1c3de2c0c004127b49a3a6e"
+     "answerHash": "a97225aa30634406400925df",
+     "sealed": "6c7ee46d407f4737da1e0635296118d4ab326c2bf490d20c3f54733e4f6786"
     }
    ],
    "files": [
@@ -6150,23 +6150,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Which tool is newest, cheapest, fastest and most popular this year."
+       "text": "What I use AI for, what I keep out, how I check, and the rules where I am."
       },
       {
        "id": "B",
-       "text": "How many words, how many pages, which font and which colour."
-      },
-      {
-       "id": "C",
        "text": "What my username, password, email and phone number are."
       },
       {
+       "id": "C",
+       "text": "How many words, how many pages, which font and which colour."
+      },
+      {
        "id": "D",
-       "text": "What I use AI for, what I keep out, how I check, and the rules where I am."
+       "text": "Which tool is newest, cheapest, fastest and most popular this year."
       }
      ],
-     "answerHash": "4f47f5ebbcd173235899e606",
-     "sealed": "2d351c96faf87a3995e7b4ebc2ceb2c4d1cf596b87dad5eb8c0c0779719b49ee77ddf993c4adaaff39ef01f4529253856ef19b4c71e6746010f866d6f041d2"
+     "answerHash": "b7465779de54002601c8b347",
+     "sealed": "05f3e26b622365bf379461d72377dd7a6c04458848ba3866b1b19dac6e14cddd995944d77e48c9480b376a138ab317ff63b30b0312c5f64e38d97b17e2ddd9"
     },
     {
      "id": "l14-q2",
@@ -6174,23 +6174,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Client names and ID numbers."
-      },
-      {
-       "id": "B",
        "text": "Practice with English words."
       },
       {
+       "id": "B",
+       "text": "Plain-language rewrites of public notices for the community board."
+      },
+      {
        "id": "C",
-       "text": "Ideas for a party theme."
+       "text": "Client names and ID numbers."
       },
       {
        "id": "D",
-       "text": "Plain-language rewrites of public notices for the community board."
+       "text": "Ideas for a party theme."
       }
      ],
-     "answerHash": "6da03349ebb6bcc4b168e1d8",
-     "sealed": "ebab6710712625a4e22174dfa99109f39d550ea1717b24d439407093ad36958771912d8b96"
+     "answerHash": "1ab8cce130a219a0f5b16627",
+     "sealed": "fae4ea908ab2306debd02244d1d38a617f6900e236710b1094f983496c86aefc8a14e37971"
     },
     {
      "id": "l14-q3",
@@ -6198,23 +6198,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Three or four words."
-      },
-      {
-       "id": "B",
        "text": "About one page, with short lines."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Long enough to list the settings of the AI apps you have ever tried."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "At least ten pages."
+      },
+      {
+       "id": "D",
+       "text": "Three or four words."
       }
      ],
-     "answerHash": "7dab10101969dfcfbbdcc04e",
-     "sealed": "54c0bae352a0f8f75162fa7af695b3531193625b583984c4238f0a1eb525"
+     "answerHash": "4148ead473f883dc3fd8fd1d",
+     "sealed": "efd69906170794bf48a046ff5205fe74ce562bee589fec8f0e359887da6d"
     },
     {
      "id": "l14-q4",
@@ -6222,23 +6222,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tell them AI is right most of the time."
+       "text": "Show them how to paste in their bank details so the tool can help with bills."
       },
       {
        "id": "B",
-       "text": "Give them your password so they can use your account."
-      },
-      {
-       "id": "C",
        "text": "Start with their goal and try one low-stakes task together."
       },
       {
+       "id": "C",
+       "text": "Tell them AI is right most of the time."
+      },
+      {
        "id": "D",
-       "text": "Show them how to paste in their bank details so the tool can help with bills."
+       "text": "Give them your password so they can use your account."
       }
      ],
-     "answerHash": "2a110e4fc71c81d3eb48b920",
-     "sealed": "891c36920b0d5fc1d4f343565237d4a5db3d366b1d8e48ca053dddf134dee428488e16d8396bb1"
+     "answerHash": "5a4ff1f13b8de66a6b391710",
+     "sealed": "c6c779ce184d35d80ca686f304a262df93194209ea4679587a6a289a26eb121ce9e7f4a4d6567f"
     },
     {
      "id": "l14-q5",
@@ -6246,11 +6246,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "When the AI tool sends you a reminder message asking you to update your plan."
+       "text": "Every few months, and after big changes."
       },
       {
        "id": "B",
-       "text": "Once, when you write it."
+       "text": "When the AI tool sends you a reminder message asking you to update your plan."
       },
       {
        "id": "C",
@@ -6258,11 +6258,11 @@
       },
       {
        "id": "D",
-       "text": "Every few months, and after big changes."
+       "text": "Once, when you write it."
       }
      ],
-     "answerHash": "e585d854e5fa07283cbe3b46",
-     "sealed": "c058f4ba91014492621bd31afb7bfee7204974c096089a3d6572711f4073723a03571220f752d2e1598870fe"
+     "answerHash": "09441b51543ef418489b6a3a",
+     "sealed": "a6ec61ca77d1b73d21c416b666f712ed636ee75e9d30361301adf0e865094a868b1c83457a42ada36cc9ad68"
     },
     {
      "id": "l14-q6",
@@ -6270,23 +6270,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Keep private details out and check before you trust."
-      },
-      {
-       "id": "B",
-       "text": "Trust answers that sound confident and use long words."
-      },
-      {
-       "id": "C",
        "text": "Switch to the newest tool when it comes out."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Share the answers you get with friends."
+      },
+      {
+       "id": "C",
+       "text": "Trust answers that sound confident and use long words."
+      },
+      {
+       "id": "D",
+       "text": "Keep private details out and check before you trust."
       }
      ],
-     "answerHash": "28feae318fb99910328c8cde",
-     "sealed": "3da67d3621354d85e6ecba623c1cd3d087125296dc28c68f65f30591c896155a"
+     "answerHash": "4070d31d00d01e090ccedfd1",
+     "sealed": "61be250ad38925068abcac3bf231265f225ef5d69c52c9235255aa3fd29f1993"
     }
    ],
    "files": [

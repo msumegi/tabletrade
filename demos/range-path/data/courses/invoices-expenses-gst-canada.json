@@ -354,23 +354,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A reminder to pay a household utility bill."
-      },
-      {
-       "id": "B",
-       "text": "A till slip you receive after you buy supplies."
-      },
-      {
-       "id": "C",
        "text": "The bill you give when you sell goods or services."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A reminder to pay a household utility bill."
+      },
+      {
+       "id": "C",
        "text": "A planned price sent before the work begins."
+      },
+      {
+       "id": "D",
+       "text": "A till slip you receive after you buy supplies."
       }
      ],
-     "answerHash": "d133783b15b3e49760c639e9",
-     "sealed": "f7d808e784376422cc1d5e54e0019ee44682a4eaf95062e036a63864e1eefaf13792cc16cbd14ed883168e2775dfd20b3000f0e01d6a012dfea6797b5d6d0f8a1f8c8f"
+     "answerHash": "10aa6bea523436517959fcb7",
+     "sealed": "60922ebab7864b03f9693a8d5bed8152285be4dd5a3c45c0883ba7052b547441e2515b8d117c189321952473ea1ff23df058163dc2a47df41fabaee2a55caebab04c45"
     },
     {
      "id": "l1-q2",
@@ -386,15 +386,15 @@
       },
       {
        "id": "C",
-       "text": "Proof that a cash payment has already been made."
+       "text": "A planned price written before the work is done."
       },
       {
        "id": "D",
-       "text": "A planned price written before the work is done."
+       "text": "Proof that a cash payment has already been made."
       }
      ],
-     "answerHash": "a75ae735dc8d848564a0e9a6",
-     "sealed": "5ccbef9e3488ac365f5bdbf4974825156dc5e96ed280a6935842ad622cc67c428ce24af85c7b9199544db176826b9d34df9ba1df0e9b12"
+     "answerHash": "a714d91df8303b858ce373fb",
+     "sealed": "53fa6fe575fda3f3c3b61892e3d3ab261b1a4db8745dd230f44c6861619ab3a1bbf9627f188cd8cb3f556a41ddb380ccb2675465486123"
     },
     {
      "id": "l1-q3",
@@ -402,23 +402,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Issue a sales invoice, even if the amount matches the quote."
+       "text": "Keep an e-transfer message and omit a description."
       },
       {
        "id": "B",
-       "text": "Throw the quote away and write a remembered total."
-      },
-      {
-       "id": "C",
        "text": "Cross out the quote and call the same paper a bill for the finished work."
       },
       {
+       "id": "C",
+       "text": "Throw the quote away and write a remembered total."
+      },
+      {
        "id": "D",
-       "text": "Keep an e-transfer message and omit a description."
+       "text": "Issue a sales invoice, even if the amount matches the quote."
       }
      ],
-     "answerHash": "bea954adf2f3fc6fd7fd5b2d",
-     "sealed": "63ed00f12fbb46df5a466216dae7edf8886c6a12d69fb5850934ed4d89fa4d218a6f2e59c038144b22980fef84334fe88005bd434fc5db0a98d062a996"
+     "answerHash": "aa63eb6337be660ac0bc259d",
+     "sealed": "9d272053ad9731716046dffb064a48cb0d4cf3f848f63cd55e7a55ae0f944b28e20fe752a7d76828675e4b18265fe4cf76be870020a44a2857ed2a31e7"
     },
     {
      "id": "l1-q4",
@@ -450,23 +450,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "File it with household groceries and add no note."
-      },
-      {
-       "id": "B",
-       "text": "Leave no paper because a cash job feels simple."
-      },
-      {
-       "id": "C",
        "text": "Give a receipt and keep a copy for your file."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Write a total from memory at the end of the month."
+      },
+      {
+       "id": "C",
+       "text": "Leave no paper because a cash job feels simple."
+      },
+      {
+       "id": "D",
+       "text": "File it with household groceries and add no note."
       }
      ],
-     "answerHash": "0e44a33d048b643f24f835f4",
-     "sealed": "31edc02e4a98061797da9b4ac9786e2ca3aa0954a1a825805d0df30a35a93e6b92af47e03d6ba8cfa5c3e8d701d2a3f7590429cc1e"
+     "answerHash": "acb1bb5a99de9561c6a62b82",
+     "sealed": "57eb93d73073114b86b62d839d111a12157113b64be0f58c7641fcfbd43bc51a318788152e0d6e57d824cfabc29139653180a7abde"
     },
     {
      "id": "l1-q6",
@@ -478,11 +478,11 @@
       },
       {
        "id": "B",
-       "text": "A guess is accepted in place of a scan of the original bill."
+       "text": "Guessed totals are listed as a required field on quotes."
       },
       {
        "id": "C",
-       "text": "Guessed totals are listed as a required field on quotes."
+       "text": "A guess is accepted in place of a scan of the original bill."
       },
       {
        "id": "D",
@@ -798,7 +798,7 @@
       },
       {
        "id": "B",
-       "text": "A United States state tax line with a state permit number."
+       "text": "Who sent it, the date, the buyer, the work, the amounts, and the terms."
       },
       {
        "id": "C",
@@ -806,11 +806,11 @@
       },
       {
        "id": "D",
-       "text": "Who sent it, the date, the buyer, the work, the amounts, and the terms."
+       "text": "A United States state tax line with a state permit number."
       }
      ],
-     "answerHash": "9a9d9f9c168237e09126e4a8",
-     "sealed": "0d52b669c851f3b9ff57a8a2fe5b84cea9cb90d8cf3f9d4f5b38bf50b414d3af9a7203655aa9b6b6e19b73b2ba72e2c1b8c19d44c86d082cbfa569a16402636f"
+     "answerHash": "72d29001719906e9e3c42321",
+     "sealed": "e76ec699134e9b5c4bf1d0a7de1d6d3f40abb5bc0cf8dd8aa646793467c164cda1f0ad27d4d48fd0bd5fe0a1f44c597fc89d3e340524d6956497578a2e05e996"
     },
     {
      "id": "l2-q2",
@@ -818,23 +818,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Use a Canadian style, with the month as a word or day-month-year order."
+       "text": "Leave the date blank until the buyer has paid the total written on the bill."
       },
       {
        "id": "B",
-       "text": "Use a month-first date and leave the year off the bill."
-      },
-      {
-       "id": "C",
        "text": "Write the word soon in place of a calendar date."
       },
       {
+       "id": "C",
+       "text": "Use a Canadian style, with the month as a word or day-month-year order."
+      },
+      {
        "id": "D",
-       "text": "Leave the date blank until the buyer has paid the total written on the bill."
+       "text": "Use a month-first date and leave the year off the bill."
       }
      ],
-     "answerHash": "9fee70c25c72d3af6d90855f",
-     "sealed": "a26bfc56fd551f6eac7cfe92ff0be6da76e176a80456f7a6b551edc8c87e11e27ff48f37a9280df30cf01e9a8427f84702118739365cd7"
+     "answerHash": "d9218286d1352ab418bf96b7",
+     "sealed": "d6b5f0489c7ffbb7d87f34a86840b658029324dda87413a7f009e8d92d0af0c70490398a58eaf243defa8c3c9aeca0ee139aa80cd83bed"
     },
     {
      "id": "l2-q3",
@@ -842,23 +842,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A private joke that you will try to recall later."
+       "text": "The abbreviation misc. printed in smaller type."
       },
       {
        "id": "B",
-       "text": "A short, specific line, such as “Replace two basement taps.”"
-      },
-      {
-       "id": "C",
        "text": "The word Services, and nothing more about what was done."
       },
       {
+       "id": "C",
+       "text": "A private joke that you will try to recall later."
+      },
+      {
        "id": "D",
-       "text": "The abbreviation misc. printed in smaller type."
+       "text": "A short, specific line, such as “Replace two basement taps.”"
       }
      ],
-     "answerHash": "8e7fd4298867500fc3a2a078",
-     "sealed": "8a4c859c380931a15bc4e4af0c9e2d52e5ccea8f42ac615f89c3806db55d42fecc475839b71b83a0dc18c3f2519f44e7d52722499c1a17"
+     "answerHash": "0769fb338ed2ea3ae972960c",
+     "sealed": "2877d843edd424ad73e1a731c45ce7308486f64f403a11ea972099c1ef2cea9151757df383eb76aff3a7f7f42250ffbf25b5e9722c8109"
     },
     {
      "id": "l2-q4",
@@ -866,23 +866,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The CRA requires shops to recycle voided numbers each month."
+       "text": "A voided number has to be used a second time in the same week."
       },
       {
        "id": "B",
-       "text": "A reused number can take the place of the invoice date."
+       "text": "The CRA requires shops to recycle voided numbers each month."
       },
       {
        "id": "C",
-       "text": "A gap is easier to explain than two jobs that share a number."
+       "text": "A reused number can take the place of the invoice date."
       },
       {
        "id": "D",
-       "text": "A voided number has to be used a second time in the same week."
+       "text": "A gap is easier to explain than two jobs that share a number."
       }
      ],
-     "answerHash": "cb9f5612daf7d2367d444240",
-     "sealed": "9cd8391cab42ff2d191f2f2838d14cc85e2f34a9e87439469455bdb37d836f75c89b25d4daff784abcaaf13842ec856b73bdf447247d0123f401d8f8ccf4a6ee8b1280"
+     "answerHash": "16583527c0a7f19d9ab9a4eb",
+     "sealed": "68fed7da00be7b0215a5a9b0eae9fa30c0b2269875a6e7845fc30d3e86f46b33272edc8d86f2a8f4b0aab2bbf280aab987b514a6f8ec66a95fbc839b216bbc78d777c9"
     },
     {
      "id": "l2-q5",
@@ -890,7 +890,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It is the required form for jobs done in Alberta, including local work."
+       "text": "It removes the need to put a date on the bill."
       },
       {
        "id": "B",
@@ -898,15 +898,15 @@
       },
       {
        "id": "C",
-       "text": "It removes the need to put a date on the bill."
+       "text": "It shows a state tax or a foreign number, which are not GST/HST records."
       },
       {
        "id": "D",
-       "text": "It shows a state tax or a foreign number, which are not GST/HST records."
+       "text": "It is the required form for jobs done in Alberta, including local work."
       }
      ],
-     "answerHash": "5894965c1191ac5ea23ae102",
-     "sealed": "04e2409f8dacef5975d0bac2750473bbc583197be4912b43a9783db8132cd87a1eb57dbd1d06b81ef90837b09103e611112b4fdfec7e1c947646614cd6659ea9910d1ff2dd3c08dbdb571d9b"
+     "answerHash": "c08a7d7f8d9ec90e6a377866",
+     "sealed": "7ab104939600349473e4c4d4ebcd4dfb2b9998f5b8bdbcbfb64601ed62d7a10fb6997a486b611c3d13cb87048d7efdf94520da20b6fecdbe72ba476e3ed8ab3ace1018968b6156980ef2e163"
     },
     {
      "id": "l2-q6",
@@ -918,11 +918,11 @@
       },
       {
        "id": "B",
-       "text": "Reuse a voided number as the number on the correction."
+       "text": "Change the sent copy quietly and delete the earlier version so the earlier figures disappear."
       },
       {
        "id": "C",
-       "text": "Change the sent copy quietly and delete the earlier version so the earlier figures disappear."
+       "text": "Reuse a voided number as the number on the correction."
       },
       {
        "id": "D",
@@ -1228,11 +1228,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Under CA$100, CA$100 to CA$499.99, and CA$500 or more."
+       "text": "Under CA$1,000, and a second band for anything larger."
       },
       {
        "id": "B",
-       "text": "Under CA$1,000, and a second band for anything larger."
+       "text": "Under CA$30, CA$30 to CA$149.99, and CA$150 or more."
       },
       {
        "id": "C",
@@ -1240,11 +1240,11 @@
       },
       {
        "id": "D",
-       "text": "Under CA$30, CA$30 to CA$149.99, and CA$150 or more."
+       "text": "Under CA$100, CA$100 to CA$499.99, and CA$500 or more."
       }
      ],
-     "answerHash": "1de8c79c249ef3aa58ef7a9c",
-     "sealed": "5887280bb28b318d5d17337aabbd3092aafbcf97ec864cfea8d7fc31560f3235b2cd943a6c315cafd286c664817af819c988ebd18b15fc1cd81a0bad2acaf5aabf41fa7e58f1e028d3ba5c8855dc15e5"
+     "answerHash": "5938548e5795e4aae493bd5b",
+     "sealed": "88781b5d6d83644d80a7637b20b7efea16a8ffadf6ddd7513b50f36c4ac9544886c777ffa54c84a0dfec3b8f7b26f5e427801e02c26e4b608e060d4dcd66f145774474daefa3d21ffbc72c20b037aae0"
     },
     {
      "id": "l3-q2",
@@ -1252,23 +1252,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A state tax line copied from a foreign template."
+       "text": "A colour logo in the header and a rounded total for the sale."
       },
       {
        "id": "B",
-       "text": "The supplier name, the date, and the total paid or payable."
-      },
-      {
-       "id": "C",
        "text": "A GST/HST number created so the box is filled."
       },
       {
+       "id": "C",
+       "text": "A state tax line copied from a foreign template."
+      },
+      {
        "id": "D",
-       "text": "A colour logo in the header and a rounded total for the sale."
+       "text": "The supplier name, the date, and the total paid or payable."
       }
      ],
-     "answerHash": "71630d73f6b079baa05da8ef",
-     "sealed": "77bbc2719cb0024d3603193fdf714b518b280f4c87b35c76517f73d486cf9d0c2cf105e00af82e37c4f2a265cd"
+     "answerHash": "8b705c7aa62af63f4685a2d2",
+     "sealed": "ae68226c65952bc4e82e6f64b663667f6b2ac88a95263c85a0742d2a1a45eb0ca3fcc8b1ce4ba6d7f310123b23"
     },
     {
      "id": "l3-q3",
@@ -1276,23 +1276,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "When the bill includes a printed logo."
+       "text": "At a total of CA$10,000 or more."
       },
       {
        "id": "B",
-       "text": "At a total of CA$30 or more, as before."
+       "text": "When the bill includes a printed logo."
       },
       {
        "id": "C",
-       "text": "At a total of CA$100 or more."
+       "text": "At a total of CA$30 or more, as before."
       },
       {
        "id": "D",
-       "text": "At a total of CA$10,000 or more."
+       "text": "At a total of CA$100 or more."
       }
      ],
-     "answerHash": "646d44fae47d1def49b0d1c3",
-     "sealed": "e8864a81fda755eaaeb9d60b367e655f9cae01755a3af068740b46aaf47c441dee5ec3"
+     "answerHash": "d15ae97453866e961f36d194",
+     "sealed": "13eea4b4d8e437ad58eadfd658cc3c6c634ad56661b62cca6dc479804ff00c7fec7808"
     },
     {
      "id": "l3-q4",
@@ -1300,7 +1300,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A state sales-tax permit attached to the bill."
+       "text": "A larger font size for the total, and no other changes."
       },
       {
        "id": "B",
@@ -1308,15 +1308,15 @@
       },
       {
        "id": "C",
-       "text": "A larger font size for the total, and no other changes."
+       "text": "The buyer name, a short description, and the terms of payment."
       },
       {
        "id": "D",
-       "text": "The buyer name, a short description, and the terms of payment."
+       "text": "A state sales-tax permit attached to the bill."
       }
      ],
-     "answerHash": "fa989c0cc5741a5689df9aef",
-     "sealed": "bd5c29d05f14e25a2d70635eb1adad6339be339c4a7ccbff63ba8d1d13be0236354128eb4d61a22220605d65e67a6f70f22ddc4cfa7561b7ec43e3ed1f3ee58545dbb5"
+     "answerHash": "8982d25269f1d8f76d26758e",
+     "sealed": "3045d8bc49eb4838398d97055821791de668c1a710a899ab567baa2b734b697e2e4241a40bf8083b999539cda92603b860cde0bd7a29b105239e645bfbcf55a6c49975"
     },
     {
      "id": "l3-q5",
@@ -1328,15 +1328,15 @@
       },
       {
        "id": "B",
-       "text": "On 1 January 1991, when GST first began."
-      },
-      {
-       "id": "C",
        "text": "On 1 April 2025, when the Nova Scotia HST rate changed."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "They are still the current bands on the live page."
+      },
+      {
+       "id": "D",
+       "text": "On 1 January 1991, when GST first began."
       }
      ],
      "answerHash": "f6afa94d1b0412c9a7bbcdd5",
@@ -1348,7 +1348,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Neither band, because the total is an exact amount."
+       "text": "The small band, because the total is a round number."
       },
       {
        "id": "B",
@@ -1356,11 +1356,11 @@
       },
       {
        "id": "C",
-       "text": "The large band, because the total includes cents."
+       "text": "Neither band, because the total is an exact amount."
       },
       {
        "id": "D",
-       "text": "The small band, because the total is a round number."
+       "text": "The large band, because the total includes cents."
       }
      ],
      "answerHash": "747d01d2a3e39aee3b5f425d",
@@ -1821,23 +1821,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Split HST into a federal line and a provincial line."
+       "text": "Write a state sales-tax amount in place of GST."
       },
       {
        "id": "B",
-       "text": "List the subtotal, then the GST or HST, then the total."
-      },
-      {
-       "id": "C",
        "text": "Show one combined total, and omit both a tax line and an included note."
       },
       {
+       "id": "C",
+       "text": "List the subtotal, then the GST or HST, then the total."
+      },
+      {
        "id": "D",
-       "text": "Write a state sales-tax amount in place of GST."
+       "text": "Split HST into a federal line and a provincial line."
       }
      ],
-     "answerHash": "f494bbe819ba0ffa0deb8438",
-     "sealed": "3f13ae4951fc6182cee5543b3b05617608caed4d2e96fdb1d838ccac61b02af2b13ae2c7b2084e3bb83a350b0aef95bb29cadbd966a6abea91f1ea6784163b8fb492"
+     "answerHash": "3bd86ae15fa7bded8dde44ff",
+     "sealed": "8b0b98474ed536ce194d0a17db9c41ea25e47788df2cae2fd55b352fefedfc20eed40663b7c4716873ef3372ba08191f4dfc5f67bb7bf457a063815efc422795b2ab"
     },
     {
      "id": "l4-q2",
@@ -1849,19 +1849,19 @@
       },
       {
        "id": "B",
-       "text": "Multiply the total by 5 percent, and stop there."
+       "text": "Divide the total by 5, then add the subtotal."
       },
       {
        "id": "C",
-       "text": "Multiply the total by 5, then divide by 105."
+       "text": "Multiply the total by 5 percent, and stop there."
       },
       {
        "id": "D",
-       "text": "Divide the total by 5, then add the subtotal."
+       "text": "Multiply the total by 5, then divide by 105."
       }
      ],
-     "answerHash": "a1cd0c537ca2307275ece5ca",
-     "sealed": "67b4e216c8e52449508ad2644ceba5cd5310d391b14d2e2424a034a2f91bab6d89756d0da36c259979ac7048a8f40340a6de5bd1c7ddc062ded5b5a72393a65d"
+     "answerHash": "6565ac1690f6373b72b3a0b4",
+     "sealed": "451bdfaf4cff57335cb821a33fc2c289ed8a3e29920deb1370397b1db1ce3eede736897a3abe017b878595240cd46fb9d8506ac850639d39331f843996941618"
     },
     {
      "id": "l4-q3",
@@ -1869,23 +1869,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "As a rounded figure that does not name the rate beside it."
-      },
-      {
-       "id": "B",
        "text": "As two separate federal and provincial HST parts on the same bill."
       },
       {
+       "id": "B",
+       "text": "As a rounded figure that does not name the rate beside it."
+      },
+      {
        "id": "C",
-       "text": "As a United States state tax with a state name."
+       "text": "As one line with the total HST rate, or a clear included note."
       },
       {
        "id": "D",
-       "text": "As one line with the total HST rate, or a clear included note."
+       "text": "As a United States state tax with a state name."
       }
      ],
-     "answerHash": "ef77d5f83b4c87a93e22c75f",
-     "sealed": "e01b68ece65af446aa0b7a6ab9f35eaae272bc3a2b976fd6b9d30bde5ee95e1240821d0413155e30c37ab6c8641c75943a41a02544ce99bc9bef569717723a"
+     "answerHash": "bc7e4602a2cc42eea25e2de6",
+     "sealed": "8104f9790a6cebd1d540a3eb83c1dc7059923a12289fec46ce222f7e5f057b2908acb8a9ee89df504db93fc15a4c5debaaa9f3a6aaf84d4167b7c921aad717"
     },
     {
      "id": "l4-q4",
@@ -1893,11 +1893,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$10.00, because 210 times 5, divided by 105, is 10."
+       "text": "CA$15.00, because 210 minus 195 is 15."
       },
       {
        "id": "B",
-       "text": "CA$15.00, because 210 minus 195 is 15."
+       "text": "CA$10.00, because 210 times 5, divided by 105, is 10."
       },
       {
        "id": "C",
@@ -1908,8 +1908,8 @@
        "text": "CA$5.00, because the rate is 5 percent of 100."
       }
      ],
-     "answerHash": "3b4d682d9d2905bbdacfed1b",
-     "sealed": "0156f7e054ffb262c33495499fce8afd80c09b9a62c838d962ef50657c15026090b481d1877b195bc47ec9d4c05c8fb1790872dca4"
+     "answerHash": "d08d02ce4309f1e835842c97",
+     "sealed": "3708fac013aaf431b9b452d7b730f5bdf0c77a2416057f532e3ba0f67d96a7cd8483b99f363277473dffb5e383666c4eb12efbb5c0"
     },
     {
      "id": "l4-q5",
@@ -1917,23 +1917,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Writing the tax and the total in CA$."
-      },
-      {
-       "id": "B",
        "text": "Splitting the federal part and the provincial part."
       },
       {
+       "id": "B",
+       "text": "Naming the total HST rate beside the tax amount."
+      },
+      {
        "id": "C",
-       "text": "Rounding the tax amount to the nearest cent."
+       "text": "Writing the tax and the total in CA$."
       },
       {
        "id": "D",
-       "text": "Naming the total HST rate beside the tax amount."
+       "text": "Rounding the tax amount to the nearest cent."
       }
      ],
-     "answerHash": "b04c1e3a12d0c04b15b7f426",
-     "sealed": "6dd57ff4dd13858ea99e8ff9067a24eb2db49766867240c64b1ced7c6a65ecad0d023db6"
+     "answerHash": "dc7230ad358f7e7a97abee0c",
+     "sealed": "8ac38300c9646c5403b39b0b897ff66ff170fdd0f5f8ed897b813d5aa1a16ee5cd75ad69"
     },
     {
      "id": "l4-q6",
@@ -1941,23 +1941,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Copy a state tax rate from a foreign template."
+       "text": "Hide the rate in a footnote the buyer is unlikely to read."
       },
       {
        "id": "B",
-       "text": "Leave the total unexplained if the paper looks tidy."
+       "text": "Copy a state tax rate from a foreign template."
       },
       {
        "id": "C",
-       "text": "Add a clear tax line or a clear included note, with the rate."
+       "text": "Leave the total unexplained if the paper looks tidy."
       },
       {
        "id": "D",
-       "text": "Hide the rate in a footnote the buyer is unlikely to read."
+       "text": "Add a clear tax line or a clear included note, with the rate."
       }
      ],
-     "answerHash": "9010c5c48f34d7e3b745670c",
-     "sealed": "57110974ba280a6facf75b83af03ebb73e4e2c6bbc34ec16a715ab0a9dec4ba8728d7bab1bdd80c1782fc5412cfac13b251efc399dbd4048"
+     "answerHash": "813ce82726ac8d69ff4fc752",
+     "sealed": "be394f826048f8e929c688710995cde74e31d3d89f6eb613b2a52c33085c3e63bd2a3e008bfc7778325dec5b1e087fec151150271f6071cd"
     }
    ],
    "files": [
@@ -2259,23 +2259,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "13 percent."
-      },
-      {
-       "id": "B",
-       "text": "15 percent."
-      },
-      {
-       "id": "C",
        "text": "5 percent."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "13 percent."
+      },
+      {
+       "id": "C",
        "text": "14 percent."
+      },
+      {
+       "id": "D",
+       "text": "15 percent."
       }
      ],
-     "answerHash": "b8430e99c35644197d1f2707",
-     "sealed": "b14d1a8ac205b13fa8b087c7f613f4a93ee11b4ba34289101731a3e38b962982c5a19d83a323517eceb0409ebe3e499578ea95"
+     "answerHash": "314fd6e5aa24fd1055808cfe",
+     "sealed": "9050d30ef02496f7ede05c4b5df229e6498efb5ea8a0a7762bd03c430329d4b78cae6b501e4b969f5383ebbd50d1c2a4f98720"
     },
     {
      "id": "l5-q2",
@@ -2283,11 +2283,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "15 percent HST, the earlier rate."
+       "text": "13 percent HST, the Ontario rate."
       },
       {
        "id": "B",
-       "text": "13 percent HST, the Ontario rate."
+       "text": "14 percent HST."
       },
       {
        "id": "C",
@@ -2295,11 +2295,11 @@
       },
       {
        "id": "D",
-       "text": "14 percent HST."
+       "text": "15 percent HST, the earlier rate."
       }
      ],
-     "answerHash": "e4266ad5706778a41159878c",
-     "sealed": "9be1adcb767a1044f1d9e86796769c29b618b6366d2588b77e4353c6d692a74bc6f181280892b48efc2190c6beb0f3b8d551e1a0686eaa77"
+     "answerHash": "e681a73a04712e552632286f",
+     "sealed": "0dd5a54c5f9686b31d4e70714efd0952cce16f34784f1e99e396a2069dcbc844ee661e63b3f282b0ae3bde856a13cc6c98af62c451432702"
     },
     {
      "id": "l5-q3",
@@ -2307,23 +2307,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The GST or HST rate follows the place of supply, not always your shop’s province."
-      },
-      {
-       "id": "B",
        "text": "The place of supply replaces the need for a date on the bill, and for a description of the work."
       },
       {
+       "id": "B",
+       "text": "The place of supply sets the small-supplier threshold."
+      },
+      {
        "id": "C",
-       "text": "The place of supply is used to choose a logo colour on the bill."
+       "text": "The GST or HST rate follows the place of supply, not always your shop’s province."
       },
       {
        "id": "D",
-       "text": "The place of supply sets the small-supplier threshold."
+       "text": "The place of supply is used to choose a logo colour on the bill."
       }
      ],
-     "answerHash": "9871a87d4f5b2a569e259775",
-     "sealed": "3a3351413d366ed4c7410c6ede6af19454a34623e73c2f9c3dd9a8d7488d4d22db780eebd951eb6fcdadead3d9a816b9f0df1d89e799237d1a0969b035215ee616bcdd77c729a1b560f95ef4fc"
+     "answerHash": "2fe2cb699ed0770d1aea0e36",
+     "sealed": "787c7315e84086ba008d67cda4d11fc1d453248747f0ec84e8e712920466bedc0a0bc77e21b5abc08862dd8d41bb7c92515325bc2e01f312e601ee367f915cb53eb15c3a9f537364a0fa9d0dea"
     },
     {
      "id": "l5-q4",
@@ -2335,19 +2335,19 @@
       },
       {
        "id": "B",
-       "text": "On its own line, with its own name and rate, not as HST."
-      },
-      {
-       "id": "C",
        "text": "Left off the bill if GST is already shown."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Folded into an HST line and labelled as harmonized tax."
+      },
+      {
+       "id": "D",
+       "text": "On its own line, with its own name and rate, not as HST."
       }
      ],
-     "answerHash": "2a090024cfc8bed9339abfe6",
-     "sealed": "9f003ce76387e4ed61afbbd7c5cf54e885156abb7fcd5ac07118c2262b485258f3346a1b1089a627f3e94264f0a7a49e8116"
+     "answerHash": "04c483df6c4459bb1996234c",
+     "sealed": "25a054eff26b8c0f4e5a3800c1ad29ed7d49c4edadb987c19ceaad1d503bea5c4eae3c5b70e580119e28c157bfedea84f642"
     },
     {
      "id": "l5-q5",
@@ -2355,23 +2355,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yukon, Nunavut, and the Northwest Territories, at the same 15 percent HST rate."
-      },
-      {
-       "id": "B",
-       "text": "Ontario, Alberta, and British Columbia."
-      },
-      {
-       "id": "C",
        "text": "New Brunswick, Newfoundland and Labrador, and Prince Edward Island."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Nova Scotia, Quebec, and Manitoba."
+      },
+      {
+       "id": "C",
+       "text": "Ontario, Alberta, and British Columbia."
+      },
+      {
+       "id": "D",
+       "text": "Yukon, Nunavut, and the Northwest Territories, at the same 15 percent HST rate."
       }
      ],
-     "answerHash": "ec9cd9fe7f88dff82f05f349",
-     "sealed": "8db574799e8033e7d5a2ff33ab37d10ae21b99d59b65bb0b66e6b32518559ecd10280ae79c468dca916164a36992c22bb9c5168ea39a63400c87fcc839e80cc760e716277466f65993a606d8126bf5a54ee4c9eb2f1eecd3fdb001d172497054682b733b204b9e8a8a9d1b427b57e83603904cfaaec8edca19174c54d44a84"
+     "answerHash": "54fe62d4ab0dc7a1951e2fcf",
+     "sealed": "9a23689abbdb7f3d38d68226fb7f790e1fdf94812f10c0ab13a3654ebdc718c59224a940f82ef59778aa4771c6e8809464b0170a080194a726a3434f41d6082028c2288287edf1af7c0753564fa510a378f26ba951d9d85ca96252220cff346785c1ac4c1ad07746c9eaf246468ff93ce30f56e68a1a032675d9b2ea2ddc8a"
     },
     {
      "id": "l5-q6",
@@ -2383,19 +2383,19 @@
       },
       {
        "id": "B",
-       "text": "On the price after PST has been added."
+       "text": "On the price without the PST."
       },
       {
        "id": "C",
-       "text": "On a rounded figure that you choose."
+       "text": "On the price after PST has been added."
       },
       {
        "id": "D",
-       "text": "On the price without the PST."
+       "text": "On a rounded figure that you choose."
       }
      ],
-     "answerHash": "fd3698ad11bc3a3a836c451a",
-     "sealed": "8777bd0ffcf39718f53b18909648221b68dafcda43530aa331af8f53e97e22e34d6679163e3ed9172972459c0b9d10c67c7c6e4c5e01c2e5b59f48"
+     "answerHash": "cd1237f2e9a210c86d74683c",
+     "sealed": "1d5c4e4c62132bbc6374608c9012fbd18acbbd20fcb732252f9d1b69bd2086f998f76aa85ca387b18ba6b094eaab0e19401feb886b46b934b7aaba"
     }
    ],
    "files": [
@@ -2697,7 +2697,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$50,000 of taxable supplies."
+       "text": "CA$30,000 of taxable supplies."
       },
       {
        "id": "B",
@@ -2705,15 +2705,15 @@
       },
       {
        "id": "C",
-       "text": "CA$15,000 of bank deposits."
+       "text": "CA$50,000 of taxable supplies."
       },
       {
        "id": "D",
-       "text": "CA$30,000 of taxable supplies."
+       "text": "CA$15,000 of bank deposits."
       }
      ],
-     "answerHash": "ad2c7c1ec3449367af63513c",
-     "sealed": "2a8db4c757b448416bf09e39acefd274a159ee4edda12d53ba09f819ac866da0468f4402a363246650d40c81c2f162d205d9491ed0a96d90d06ed3e3e793a5ce6254f9dd15c99a04cc7244b21a4c966024341e1320ad77b4ff32ea3382747ce628b8"
+     "answerHash": "33ef22cc4434d3a5fe661c5d",
+     "sealed": "9bca8b45efdf531ec5f2e286b8818c4a77c7c86b2c11f155f5f1f7204ee719286fa2cbc9a939cf65691d65c24bd18595a37ea297523ae8f43f43266c9b23f287652b3b9ae8ec30ae97379015465b28fe13c127cd63dc7084584a753b9b473d316261"
     },
     {
      "id": "l6-q2",
@@ -2721,23 +2721,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Four consecutive calendar quarters."
-      },
-      {
-       "id": "B",
        "text": "Your fiscal year, after expenses are deducted."
       },
       {
+       "id": "B",
+       "text": "Two busy months chosen from the year."
+      },
+      {
        "id": "C",
-       "text": "The last 30 days of bank deposits, ignoring sales."
+       "text": "Four consecutive calendar quarters."
       },
       {
        "id": "D",
-       "text": "Two busy months chosen from the year."
+       "text": "The last 30 days of bank deposits, ignoring sales."
       }
      ],
-     "answerHash": "f4507a8d7051aa78dad9123b",
-     "sealed": "67cda5b28b1bbb9ad052a7d6aacd3f82d7494ff41e500e300c7fd3a058ca3c48db23f293b43e7597646a64cae2c08a941721d2d0012ca16e7ddb6251b710354f10cddb3b9c"
+     "answerHash": "6d58a10853414b26e048980c",
+     "sealed": "e252350f0b64522e70b17670ac54e5bdf3dd27de89031357a2a2b69ae913f78f17fea2909ce85e20003b284ea19dccb89c98a469e5cd1c611e6ae5990af382315c3e3afdf0"
     },
     {
      "id": "l6-q3",
@@ -2745,23 +2745,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "PST is replaced by GST on the next bill you send."
-      },
-      {
-       "id": "B",
-       "text": "You are no longer a small supplier in that quarter, as the CRA describes."
-      },
-      {
-       "id": "C",
        "text": "You may ignore the quarter if the rest of the year looks smaller."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The threshold changes to CA$150,000 for the rest of the year."
+      },
+      {
+       "id": "C",
+       "text": "PST is replaced by GST on the next bill you send."
+      },
+      {
+       "id": "D",
+       "text": "You are no longer a small supplier in that quarter, as the CRA describes."
       }
      ],
-     "answerHash": "916cc8689671f37809b5a91a",
-     "sealed": "849bf1e32dc9a193e42e5d70a482338a4a8d50fb01ab8372383e3259931c74ab6ce0a45b698ddde4df81d1c951b56b04932de6a391e04301e4bd6f421beda0ad8d"
+     "answerHash": "1db18a450913a3f40c5065ea",
+     "sealed": "45e4b552ee484083215ef866aa2ec89015394977b47af346a8198a5c2c588ff2b96561582fad43c1b2fabcac6ff37eec0abc7be99d5bc3a4d86f49c8300405fad5"
     },
     {
      "id": "l6-q4",
@@ -2801,15 +2801,15 @@
       },
       {
        "id": "C",
-       "text": "CA$15,000."
+       "text": "CA$50,000."
       },
       {
        "id": "D",
-       "text": "CA$50,000."
+       "text": "CA$15,000."
       }
      ],
-     "answerHash": "c55f36f4f84e1cfb6eaa63fa",
-     "sealed": "b377e7e6a53fe2ea19fad4cbd9dc53a2c487aa3666aa5e17b243efb40b297ab2b75f0a7f621e629a952cea0b20aed3c503602830d6ef5c198af8c7b5bf053e51e68478e07f1f0bac0133c341dd22589f54f206a4210874c90923b3bbb4fa87fdbfc736d013e6867e035dc6ab9d77c426cd17ef67d9"
+     "answerHash": "9c2e9d7b6e8add0fee3181d8",
+     "sealed": "63823b8709182bbc27a209244994661808e226f7cb40a7d2bca762b3db11e70e89b3001bd3ecce55ddae8346bbefd8d66b32f81c10d3a926a5f10d00f4f12d45d758b871ad8571f14cf407221312cc97e914596a5599820614a7bc2287f544825fcf993b3826bedb242586d1067748ab1815c31c83"
     },
     {
      "id": "l6-q6",
@@ -2817,23 +2817,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "No. It shows how the tests are described. It does not decide your registration."
+       "text": "Yes, if you have sent more than three invoices."
       },
       {
        "id": "B",
-       "text": "Yes, if your four-quarter teaching file is under CA$30,000."
+       "text": "No. It shows how the tests are described. It does not decide your registration."
       },
       {
        "id": "C",
-       "text": "Yes. Anyone who finishes the lesson must register the same week they complete it."
+       "text": "Yes, if your four-quarter teaching file is under CA$30,000."
       },
       {
        "id": "D",
-       "text": "Yes, if you have sent more than three invoices."
+       "text": "Yes. Anyone who finishes the lesson must register the same week they complete it."
       }
      ],
-     "answerHash": "62043ed4d0879c8bea245015",
-     "sealed": "1dd838ba0b6aff68b4ee9249e60d7ba5eeb9b32d1074c806461a4e8ae89773ab599d3ca9d87435f191491ad53f5ee2c8f2f2ea34040e23236793af82c6a20de61415ed549dac"
+     "answerHash": "49517dfe472a9ed2109a2f32",
+     "sealed": "fdb462c1dd977e7d6dddbdb05dc16e2419e5838bf5247658d8eca4a636e83f5553db29bb162ec64009e35f855e3e92f3f60e427ce9c28c8b8a0f69e572ac2732646aeab759c8"
     }
    ],
    "files": [
@@ -3129,11 +3129,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Nine digits, and a program identifier such as RT0001."
+       "text": "A six-digit date, and a provincial tax code in the number box."
       },
       {
        "id": "B",
-       "text": "A six-digit date, and a provincial tax code in the number box."
+       "text": "A phone number, and a postal code."
       },
       {
        "id": "C",
@@ -3141,11 +3141,11 @@
       },
       {
        "id": "D",
-       "text": "A phone number, and a postal code."
+       "text": "Nine digits, and a program identifier such as RT0001."
       }
      ],
-     "answerHash": "7c6b55e1dd1b94a0982748de",
-     "sealed": "6935d5b3365a083245aeef9e1c204f6e562d013b4d627c5d3438eb530795c480ee7057971b847798d7ecd1664981f6d8715003af3d8d86f24c260104f6e85097a623c4c2a01b64dd61250827"
+     "answerHash": "83d0208f2b4cafc04b15e7a8",
+     "sealed": "cb7b5bd21bf9e03fdefb01ab37c1088fee21eb2008c707a338e95f955b13fc6cd01b0b1947f463ef0ae5c9d6f967f1d48aa30d3feb227f2da8c73bfb00cae993feb7e4081eee88198d6bb2aa"
     },
     {
      "id": "l7-q2",
@@ -3157,7 +3157,7 @@
       },
       {
        "id": "B",
-       "text": "The first nine digits, with no letters."
+       "text": "The letters BN plus the whole string from the bill."
       },
       {
        "id": "C",
@@ -3165,11 +3165,11 @@
       },
       {
        "id": "D",
-       "text": "The letters BN plus the whole string from the bill."
+       "text": "The first nine digits, with no letters."
       }
      ],
-     "answerHash": "3bc6bc15babce61ff8230370",
-     "sealed": "96150206f376b1152441989eb9e074827b09655ecd8f93147d0b69ad3df20c119a68283902a7ee1f56e91f9c6bca34f76cebf7af8a8d8f10c1c9b170108ba8b28fa8f50ac9faf738e51b28a30f"
+     "answerHash": "5e842886f2fecbbef56bac67",
+     "sealed": "91eab28b8407edd808735bd6e73603094a2aa334291ad9030bdfd3a3867f2d0471ed9c5f78cc16f8d675e55ba826bbc0e610671af20a9be26db90bf3dbcf3d269be230305af7d8c8c1746e0225"
     },
     {
      "id": "l7-q3",
@@ -3201,7 +3201,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A municipal licence database for shop hours."
+       "text": "A paid listing that a broker sells by the search, instead of the free CRA service."
       },
       {
        "id": "B",
@@ -3209,15 +3209,15 @@
       },
       {
        "id": "C",
-       "text": "A paid listing that a broker sells by the search, instead of the free CRA service."
+       "text": "A free CRA service you can use to confirm a GST/HST account number."
       },
       {
        "id": "D",
-       "text": "A free CRA service you can use to confirm a GST/HST account number."
+       "text": "A municipal licence database for shop hours."
       }
      ],
-     "answerHash": "48f3b98e51ed6d4c0f36909f",
-     "sealed": "6f9cfeace2f59558286f828309391c538021fb6dd92cddcae4f40a8dddfecc8839b34f503641b2d2b1583d171b0c5b9f1e69ebab2cdaa5f05ab6"
+     "answerHash": "fb4985a534775e2a4ede3fa1",
+     "sealed": "7c318f5b5fc3eb62c4b3d220f85e5294643f5b54590c7ddb5b23f5f9b07be5cef2dab15981c25e896056402ff053d27d04ba44fe8826456456fe"
     },
     {
      "id": "l7-q5",
@@ -3225,23 +3225,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Once the total is CA$100 or more."
+       "text": "On sales under CA$30, and on no larger sales."
       },
       {
        "id": "B",
-       "text": "On household receipts, and not on business bills."
+       "text": "Once the total is CA$100 or more."
       },
       {
        "id": "C",
-       "text": "On sales under CA$30, and on no larger sales."
+       "text": "On household receipts, and not on business bills."
       },
       {
        "id": "D",
        "text": "On quotes, and on estimates, before the work begins."
       }
      ],
-     "answerHash": "a576a3cf0f96aa69d60a36ba",
-     "sealed": "f7cd7723394ed52b6c2ed9fbaae7bfa06724f488cec797992717ef14d512e010c655fd18b1def99bd4589e1dd6501133dce9b8ce348c2bb134c510ae3915c916b35e1f7733510ea5"
+     "answerHash": "009038c36823c242ab882196",
+     "sealed": "20a4569ee76ae8458463cbab076ac67df8ed094f98ee61311992c508d7d210e379685b2a7b28852051e24cfdec873d9417d46c4bce995cf52898e357226c278e66d2bcf82e6fa7a5"
     },
     {
      "id": "l7-q6",
@@ -3249,23 +3249,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Copy a neighbour’s number and change one digit."
-      },
-      {
-       "id": "B",
        "text": "Leave the GST/HST number off the bill. Do not invent a number."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Invent nine digits so the mid-size bill looks complete."
+      },
+      {
+       "id": "C",
+       "text": "Copy a neighbour’s number and change one digit."
       },
       {
        "id": "D",
        "text": "Use a United States EIN in the GST/HST number box."
       }
      ],
-     "answerHash": "85066b2d835e9792a36428c3",
-     "sealed": "5ab3d002fa0896aee73e3e004962f229a4e42384512f4ecf18c178f0f10e48093bf7586a3948373a4e6609d9e3f831f8fb3f29d2f53c7156fc45211380"
+     "answerHash": "a2e8f2a61cd03071d80035f5",
+     "sealed": "408b890c43a3e2526579203ac6e10233540299b13ec1354421b886016106ea4073b494be73aa4029d12afa293709bb4093e1e906146bc5db63e9dfdbc4"
     }
    ],
    "files": [
@@ -3706,23 +3706,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A provincial grant toward the cost of new tools you bought for the business."
+       "text": "A fee you add to the bottom of each quote."
       },
       {
        "id": "B",
-       "text": "A credit a registrant claims for GST/HST on eligible business purchases."
+       "text": "A provincial grant toward the cost of new tools you bought for the business."
       },
       {
        "id": "C",
-       "text": "A bonus a supplier pays for a large order."
+       "text": "A credit a registrant claims for GST/HST on eligible business purchases."
       },
       {
        "id": "D",
-       "text": "A fee you add to the bottom of each quote."
+       "text": "A bonus a supplier pays for a large order."
       }
      ],
-     "answerHash": "d3aba1a008415e4af55a721f",
-     "sealed": "58021f4e8fb7ceadb068ae2a3f93c24c84b6b5710a4895faa2a15a9e952699efbcb44a30a2c4a144c87022f22433f9ad2446c1263176488610443ba211fa8889dc5143e1f845437adb7da01c4a8525d051f51d7709d1a7550443036997e9b8e596416f"
+     "answerHash": "4d22a4c1731ae72b2b165fb8",
+     "sealed": "9113631669384b1afa6a2f805d11ea4250ddcdea29804a9d8c3325b62a84a2884647c40ec7849bdfe6685aa55e916fed308f6b1c5f89009985341b0483a2db17435d3dd2867ad1e3e77c1fa7470827c661a8e6feeb4243a596703d9c331efe9f4b40bb"
     },
     {
      "id": "l8-q2",
@@ -3730,23 +3730,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The older CA$30 and CA$150 bands, on the purchase side of the file and not on sales."
-      },
-      {
-       "id": "B",
        "text": "No bands, because purchase papers do not need facts."
       },
       {
+       "id": "B",
+       "text": "A single band that starts at CA$1,000."
+      },
+      {
        "id": "C",
-       "text": "The same bands: under CA$100, CA$100 to CA$499.99, and CA$500 or more."
+       "text": "The older CA$30 and CA$150 bands, on the purchase side of the file and not on sales."
       },
       {
        "id": "D",
-       "text": "A single band that starts at CA$1,000."
+       "text": "The same bands: under CA$100, CA$100 to CA$499.99, and CA$500 or more."
       }
      ],
-     "answerHash": "06033b4095f2bcc3b8628891",
-     "sealed": "95d7f0ce80ead04e7c954f1c9a8946bf6a23675ef97b824d183a406d35c6df6219c3e1c66a5bf198b6b5ca79488b469cd45a5d7139b8"
+     "answerHash": "971d36737d74b5fbfd513b62",
+     "sealed": "e05e49b9b50b9ffd975580a866a1c716ecaa607111f2b59c781f5c4e26c4c3a48b1ac5ca8fa5ce4d3d786a4ff184bd657c136e119778"
     },
     {
      "id": "l8-q3",
@@ -3754,11 +3754,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Invent a second number for your own copy of the file."
+       "text": "Print or save the Search Details screen and keep it with the bill."
       },
       {
        "id": "B",
-       "text": "Delete the invoice, because the search replaces the paper."
+       "text": "Invent a second number for your own copy of the file."
       },
       {
        "id": "C",
@@ -3766,11 +3766,11 @@
       },
       {
        "id": "D",
-       "text": "Print or save the Search Details screen and keep it with the bill."
+       "text": "Delete the invoice, because the search replaces the paper."
       }
      ],
-     "answerHash": "01c6df49219d023ae3660548",
-     "sealed": "1350100d081084eb7d79ead636c260011b32c5d12904c5d64a663c856b28d9f1f685d6fb9d233c9d7b7bc72bd770f6b4b17d0a1a45"
+     "answerHash": "76e2112b8feff192798edc10",
+     "sealed": "3cc32544257d9f310c6ee53e83b065a9e1c7783df32de5e875db469ab43c43327ca56246682d2f1acc613d6cf82b9fb4e296209691"
     },
     {
      "id": "l8-q4",
@@ -3782,7 +3782,7 @@
       },
       {
        "id": "B",
-       "text": "The GST inside a tax-included business receipt, after you work it out."
+       "text": "The GST on a second eligible purchase in the same period."
       },
       {
        "id": "C",
@@ -3790,7 +3790,7 @@
       },
       {
        "id": "D",
-       "text": "The GST on a second eligible purchase in the same period."
+       "text": "The GST inside a tax-included business receipt, after you work it out."
       }
      ],
      "answerHash": "b4495e471624e660888b7f43",
@@ -3810,11 +3810,11 @@
       },
       {
        "id": "C",
-       "text": "A quote heading instead of an invoice heading."
+       "text": "A United States EIN in place of the GST/HST number on the purchase paper."
       },
       {
        "id": "D",
-       "text": "A United States EIN in place of the GST/HST number on the purchase paper."
+       "text": "A quote heading instead of an invoice heading."
       }
      ],
      "answerHash": "926bd36d1adf35456eb9f9e6",
@@ -3826,23 +3826,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes, if the supplier’s logo is in colour."
+       "text": "Yes. Anyone who adds two GST amounts may claim the total as a teaching credit."
       },
       {
        "id": "B",
-       "text": "Yes, if the teaching tracker shows a positive net tax."
-      },
-      {
-       "id": "C",
        "text": "No. It shows how to read and keep the papers. It does not approve a claim."
       },
       {
+       "id": "C",
+       "text": "Yes, if the supplier’s logo is in colour."
+      },
+      {
        "id": "D",
-       "text": "Yes. Anyone who adds two GST amounts may claim the total as a teaching credit."
+       "text": "Yes, if the teaching tracker shows a positive net tax."
       }
      ],
-     "answerHash": "02c04c0c6122551e111b05f4",
-     "sealed": "f859aab82a2062627b0c104610f3496aedc546d5874d344a424c085bea97929a41725a66e8bb3184a70cb77e30e15ccd62380554b34948814991f8dbb2df0a7831191486d5e7a4eea5bc450ce4d737"
+     "answerHash": "e02331c2703bc2965a75430d",
+     "sealed": "14172fdbe2f378a6231abbb8028e5cff6947b1ad1ecf6c7f3f54f1a0cf21f447c3a76ffae642a6c736216e1ee61ecb6c5967f3a2b0e9f3854db3d586d310b56a4489cb2eb158eceb3d3c6fa7537ceb"
     }
    ],
    "files": [
@@ -4150,19 +4150,19 @@
       },
       {
        "id": "B",
-       "text": "As a GST/HST return you file each quarter."
-      },
-      {
-       "id": "C",
        "text": "As a way to group expense papers, not as deduction advice."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "As a United States sales-tax form with a state rate."
+      },
+      {
+       "id": "D",
+       "text": "As a GST/HST return you file each quarter."
       }
      ],
-     "answerHash": "cae06b9b8798a2f9c0da8cc3",
-     "sealed": "010e8753dca70890de745855f50eafe21a7c26d781573255eb0c7e358d4c9d342116d9604cddaad9bc32eda9e1f760566732ce9de359bfb1ed7e0d48"
+     "answerHash": "3efa50762de568854af39b22",
+     "sealed": "0353c14ef3bf5a19917071fa011b891c1ebd9df3d1360265414b8dbe491b696e6f37d5353db50e9623131373d9b6d90697ac6dfc28096f4dcc9071a9"
     },
     {
      "id": "l9-q2",
@@ -4170,7 +4170,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "So you can delete the receipt after you type the total."
+       "text": "So the category column can be left blank."
       },
       {
        "id": "B",
@@ -4178,15 +4178,15 @@
       },
       {
        "id": "C",
-       "text": "So the category column can be left blank."
+       "text": "So you can see and add the tax later without guessing."
       },
       {
        "id": "D",
-       "text": "So you can see and add the tax later without guessing."
+       "text": "So you can delete the receipt after you type the total."
       }
      ],
-     "answerHash": "2c6d1ca429040cd1928978c8",
-     "sealed": "5c324d1a7bb3f7ce6cc77a5b117765702d405c55c7c50566885c78a54136ff1f7ffb0fea8cc480852ee44f2c72d7d9b751f05f705bc3d99a4c8ce9e6975a"
+     "answerHash": "2bd9e164ec4416ab60d3c708",
+     "sealed": "7d829f03371cd87f42217e07400c60fafa5a49706cb7767442e2fafddf6ab84734e8487721d373718095d981ca8ab6fe3861f086967f56c9745e19d9ce74"
     },
     {
      "id": "l9-q3",
@@ -4198,7 +4198,7 @@
       },
       {
        "id": "B",
-       "text": "Use the supplier’s advertising slogan, and omit the description."
+       "text": "Invent a new category name for each receipt you file."
       },
       {
        "id": "C",
@@ -4206,7 +4206,7 @@
       },
       {
        "id": "D",
-       "text": "Invent a new category name for each receipt you file."
+       "text": "Use the supplier’s advertising slogan, and omit the description."
       }
      ],
      "answerHash": "633db092bdffcac6f554fc65",
@@ -4218,11 +4218,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes, if the total of the month is over CA$500."
+       "text": "Yes, for fuel receipts, and no for other costs."
       },
       {
        "id": "B",
-       "text": "No. You keep the receipts, as the records pages describe."
+       "text": "Yes, if the total of the month is over CA$500."
       },
       {
        "id": "C",
@@ -4230,11 +4230,11 @@
       },
       {
        "id": "D",
-       "text": "Yes, for fuel receipts, and no for other costs."
+       "text": "No. You keep the receipts, as the records pages describe."
       }
      ],
-     "answerHash": "fdc78986c5f8bd43fd67019f",
-     "sealed": "c97a7b0b2f9f7d541563824bc024025e38f8b0a8e00b2fa9882e872aee4b520cc89283d2417f4e52329a567884018925435672b2ed46"
+     "answerHash": "2a30b14222cc4a5c3cf16d97",
+     "sealed": "61a47425eeb8bbcd2ace7d5d34577d3d76c9e98e7303e531a7ce76e83f69963566c40f56ef8e049c4b719eb3f3167e4ceaf9af593b79"
     },
     {
      "id": "l9-q5",
@@ -4242,11 +4242,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Copy a total from a different day and use that instead."
+       "text": "Leave it in a coat pocket until the ink has faded further and the name, date, and total are hard to read later."
       },
       {
        "id": "B",
-       "text": "Throw it away once you have typed a remembered total."
+       "text": "Copy a total from a different day and use that instead."
       },
       {
        "id": "C",
@@ -4254,7 +4254,7 @@
       },
       {
        "id": "D",
-       "text": "Leave it in a coat pocket until the ink has faded further and the name, date, and total are hard to read later."
+       "text": "Throw it away once you have typed a remembered total."
       }
      ],
      "answerHash": "02a9a3b7650b4ef4dc7e5e8e",
@@ -4266,23 +4266,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes, if the GST column has been filled in."
-      },
-      {
-       "id": "B",
-       "text": "Yes, if the supplier’s name includes the word hardware."
-      },
-      {
-       "id": "C",
        "text": "Yes. The category on the sheet is a deduction approval."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "No. Sorting a paper is not the same as claiming a deduction."
+      },
+      {
+       "id": "C",
+       "text": "Yes, if the supplier’s name includes the word hardware."
+      },
+      {
+       "id": "D",
+       "text": "Yes, if the GST column has been filled in."
       }
      ],
-     "answerHash": "2bbdb99317952d9094d85742",
-     "sealed": "dc9afe9e31cb74b89a286c5d5950687351b994ec928b45443689c34f9040332be5bd80c69a89224da104c08694084032b31a"
+     "answerHash": "786656752f7280ba8313a2a5",
+     "sealed": "5bdf71e40ad1a2876515d5357051214be9c21c34dbddd03caae72f09c7d0578690ed6bc54670d4ed403059aedd3dd8a58e70"
     }
    ],
    "files": [
@@ -4586,23 +4586,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Guess a round 50 km for each trip on the same road."
-      },
-      {
-       "id": "B",
        "text": "Use the fuel price in place of the distance."
       },
       {
+       "id": "B",
+       "text": "Subtract the start odometer reading from the end reading."
+      },
+      {
        "id": "C",
-       "text": "Copy a slogan from the fuel brand on the receipt."
+       "text": "Guess a round 50 km for each trip on the same road."
       },
       {
        "id": "D",
-       "text": "Subtract the start odometer reading from the end reading."
+       "text": "Copy a slogan from the fuel brand on the receipt."
       }
      ],
-     "answerHash": "f2791baab279e7a59366bdb9",
-     "sealed": "0aff3787ff800d3ee6fca025abbfa4a040d4c55ba09835cd27b3953b0c8312734044d7d68b2c2180ed5cf79a3b8c3e0f664c752043a6c7b274522005dd56"
+     "answerHash": "d9bbc7002b579992f202cc41",
+     "sealed": "494efdfcc0ec649b2ed4cbc0d34a4848482f02783b85d2efe6ae00c5533ab02e01a78fd83f017473d547604b0f0446a349458a17c537a2d757eba4ee9c31"
     },
     {
      "id": "l10-q2",
@@ -4610,23 +4610,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The date, the start reading, the end reading, and a short purpose."
+       "text": "A rounded 100 km figure, and no date."
       },
       {
        "id": "B",
-       "text": "The customer’s phone number, and no purpose or odometer readings for the trip."
-      },
-      {
-       "id": "C",
        "text": "The fuel brand, and no odometer readings."
       },
       {
+       "id": "C",
+       "text": "The customer’s phone number, and no purpose or odometer readings for the trip."
+      },
+      {
        "id": "D",
-       "text": "A rounded 100 km figure, and no date."
+       "text": "The date, the start reading, the end reading, and a short purpose."
       }
      ],
-     "answerHash": "73ff5c15b12d50822758606d",
-     "sealed": "3e096758ad0490b43839b2af391b6ba16c6d5bcd3aad8da14b46ebb46b78878dda6cf077add39464709983ba74201eefe53040c7c061cfc3f1192c4d12929e"
+     "answerHash": "cac7d0fe988121306c9cc4ee",
+     "sealed": "ecc3826ce31e742815146ae70ff39a73f5b2f2cb2c5c1ad2a319659e6d75a9a67f65910420a483160668654d4491c0c0c0b93ff74cb0e01b66f5ad116cffaa"
     },
     {
      "id": "l10-q3",
@@ -4634,23 +4634,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Change the date so the bill looks like two separate trips."
+       "text": "Throw the bill away and type a remembered work amount."
       },
       {
        "id": "B",
-       "text": "Keep the bill and add a clear note, or ask for a split receipt."
+       "text": "Change the date so the bill looks like two separate trips."
       },
       {
        "id": "C",
-       "text": "Code the whole total as a work cost and add no note."
+       "text": "Keep the bill and add a clear note, or ask for a split receipt."
       },
       {
        "id": "D",
-       "text": "Throw the bill away and type a remembered work amount."
+       "text": "Code the whole total as a work cost and add no note."
       }
      ],
-     "answerHash": "402336aed8c03f5072618be4",
-     "sealed": "f8558ce0f37e51ce335be198775b12cf20d19f4e012ccf7aec63d1c092efe19a434905a8c311fc09193fa7ea219742a5dbfca1c2ce99c82dae05d393198d1339ccee26e0"
+     "answerHash": "3e892a41798552e6ba015951",
+     "sealed": "40e6c70ac5c6f7e94eebd82e91a5b77154cf60235c334f6bbb1b95da0e446b66137fc5c1976b0f9e0f3261fa9120715c0b98213e3310a396e2f6ab5a8f3ae1a583a37318"
     },
     {
      "id": "l10-q4",
@@ -4658,7 +4658,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "When the fuel tank is full, and at no other time."
+       "text": "At year end, as a single guessed total."
       },
       {
        "id": "B",
@@ -4670,7 +4670,7 @@
       },
       {
        "id": "D",
-       "text": "At year end, as a single guessed total."
+       "text": "When the fuel tank is full, and at no other time."
       }
      ],
      "answerHash": "b52ce803963387fe01301bce",
@@ -4682,23 +4682,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes. A complete log is a deduction approval."
-      },
-      {
-       "id": "B",
        "text": "Yes, if the purpose line includes the word work beside the date."
       },
       {
+       "id": "B",
+       "text": "Yes. A complete log is a deduction approval."
+      },
+      {
        "id": "C",
-       "text": "Yes, if the trips add up to more than 100 km."
+       "text": "No. It is a recording habit. It does not decide a deduction."
       },
       {
        "id": "D",
-       "text": "No. It is a recording habit. It does not decide a deduction."
+       "text": "Yes, if the trips add up to more than 100 km."
       }
      ],
-     "answerHash": "5555c115a1bec8a5cfd7b27b",
-     "sealed": "ddacdb58c742fbbc63a327a864183406ba6e4513d30ba35f4b2bf5956761f7d7396afe165a29e4ae8d075f0a5c448d9060593addebfad069418d3e0d1b1b5579420982bfa542e8ef34"
+     "answerHash": "6c1407ef103cb1721b9ebad4",
+     "sealed": "e023459e8ec25bd3c06dcf72890e17eec6644ef3385af88695b57752f8d39c347e42331138e1db724a09a8d10df2f7695ad4da5bc8982b4e27ae8285c3e101b06602ed27d8657f7f6c"
     },
     {
      "id": "l10-q6",
@@ -4710,7 +4710,7 @@
       },
       {
        "id": "B",
-       "text": "The word misc. is the required wording on the log."
+       "text": "The word misc. sets the GST rate on fuel."
       },
       {
        "id": "C",
@@ -4718,7 +4718,7 @@
       },
       {
        "id": "D",
-       "text": "The word misc. sets the GST rate on fuel."
+       "text": "The word misc. is the required wording on the log."
       }
      ],
      "answerHash": "07f66c0d87baa64164734b10",
@@ -5213,7 +5213,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Unpaid invoices belong in the next calendar year, not in this period, until the buyer pays."
+       "text": "Unpaid invoices are held back until the customer pays."
       },
       {
        "id": "B",
@@ -5221,11 +5221,11 @@
       },
       {
        "id": "C",
-       "text": "Unpaid invoices are treated as quotes until payment arrives."
+       "text": "Unpaid invoices belong in the next calendar year, not in this period, until the buyer pays."
       },
       {
        "id": "D",
-       "text": "Unpaid invoices are held back until the customer pays."
+       "text": "Unpaid invoices are treated as quotes until payment arrives."
       }
      ],
      "answerHash": "688befd7a6e08ec4305a4e59",
@@ -5237,23 +5237,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A bank app, from your deposit history."
-      },
-      {
-       "id": "B",
        "text": "Your customer, on the first unpaid invoice you send in the period."
       },
       {
+       "id": "B",
+       "text": "This course, at the end of lesson 11."
+      },
+      {
        "id": "C",
-       "text": "The CRA, based on your taxable supplies and other facts."
+       "text": "A bank app, from your deposit history."
       },
       {
        "id": "D",
-       "text": "This course, at the end of lesson 11."
+       "text": "The CRA, based on your taxable supplies and other facts."
       }
      ],
-     "answerHash": "34d0c5ba190f6f5e20851f66",
-     "sealed": "d2222601a15d9ddc38f9ff830f2551d1871d22da24c86bebd67342f373c823ab60710e32235261d9f2d3951baa72e969149e1f3e9ae087e3483c046243110227ecffe0d03839a3f103d228f992f8fdafa1d542d1"
+     "answerHash": "2b9146940be40743c35baa83",
+     "sealed": "510a35ed43b1c56ee76d40645cee1f404874b6af516cdbc10fc0dbdaa7e595f176a5298330ff93e3257afc7a91a72a95c8c2ed8cb0a69ad305d88b608bae6acc9b635d48f98e8ebf7748b499a3c83a3e7ed91e90"
     },
     {
      "id": "l11-q4",
@@ -5261,23 +5261,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It can be dropped from a period if payment is late."
-      },
-      {
-       "id": "B",
-       "text": "It is extra profit you can spend as soon as you send the bill."
-      },
-      {
-       "id": "C",
        "text": "It belongs to the customer until the invoice is paid."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "You hold it in trust until you remit it to the CRA."
+      },
+      {
+       "id": "C",
+       "text": "It can be dropped from a period if payment is late."
+      },
+      {
+       "id": "D",
+       "text": "It is extra profit you can spend as soon as you send the bill."
       }
      ],
-     "answerHash": "d969b429b7e6b1be794d4081",
-     "sealed": "2250982d42d168e14554e8f63c975b7b77fda86f6c2a0731f323b2e364626a5dd163a5d7af1ee38b87523253673132a8829a83bf7ca0e299"
+     "answerHash": "7ac0e8deb0217ad91c9bb9c0",
+     "sealed": "f2257a0253e309769a2b35ff4698b7550d32e0bdb7248c157f073155753df5be0ddabadc989eaf64a1632f80346b03a850d1e0e7e77eec99"
     },
     {
      "id": "l11-q5",
@@ -5285,11 +5285,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "No. It is a picture for a period. You file on the official path."
+       "text": "Yes. Sending the tracker to a customer counts as filing the official return."
       },
       {
        "id": "B",
-       "text": "Yes, if you close the month on a Friday."
+       "text": "No. It is a picture for a period. You file on the official path."
       },
       {
        "id": "C",
@@ -5297,11 +5297,11 @@
       },
       {
        "id": "D",
-       "text": "Yes. Sending the tracker to a customer counts as filing the official return."
+       "text": "Yes, if you close the month on a Friday."
       }
      ],
-     "answerHash": "b0dcf26dbacaaa194d36daf0",
-     "sealed": "2b63fa9f39ce8005e128fee4becc62efbc2a8b3e1890bf961813d54bf90ef90fc06c5df7381095f6db4ae5"
+     "answerHash": "190808812395813672510119",
+     "sealed": "0f77df1a81f1eae85991712a7ab20e71f3dc8c5677ec4aaad8f58ed842f9d92ad09299b7ae03818510a9cb"
     },
     {
      "id": "l11-q6",
@@ -5309,23 +5309,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The date you remember adding the row to the tracker."
+       "text": "The date the customer later pays the bill."
       },
       {
        "id": "B",
-       "text": "The invoice date, in the usual teaching model."
+       "text": "The date you remember adding the row to the tracker."
       },
       {
        "id": "C",
-       "text": "The date you next visit the bank."
+       "text": "The invoice date, in the usual teaching model."
       },
       {
        "id": "D",
-       "text": "The date the customer later pays the bill."
+       "text": "The date you next visit the bank."
       }
      ],
-     "answerHash": "3933766a47bcc2888b2a199d",
-     "sealed": "3ee40aa3641f6f8fef380d264c691f770eb9adb0cff8f8dd99411658bf805e378235a0fdfd68fd5fa9f8a19e770c5e35fdd2aef32b0166abd2579fb37499aada4850fc9f47696aadf7c3"
+     "answerHash": "0a4e3e0519e8ef514f20d482",
+     "sealed": "8bd7d8b78ffe2c1bf4b9311785be7b8b9fbbe4cdd45b284a789277b66be6c60d9aed39d4a101e79204d8fbf1b6c05b84796a4a47bfbc95c56b618c25bfeb2f99047c6f73f4617a589402"
     }
    ],
    "files": [
@@ -5629,11 +5629,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Six weeks from the invoice date."
+       "text": "Two years, once the return has been filed for that tax year."
       },
       {
        "id": "B",
-       "text": "Six years from the end of the last tax year they relate to."
+       "text": "Six weeks from the invoice date."
       },
       {
        "id": "C",
@@ -5641,11 +5641,11 @@
       },
       {
        "id": "D",
-       "text": "Two years, once the return has been filed for that tax year."
+       "text": "Six years from the end of the last tax year they relate to."
       }
      ],
-     "answerHash": "a0cad2f92e790715d9cb7da5",
-     "sealed": "b73a4efe12ead33bf25109c9b34377df52448aa33f9223e05288265fd0ba7509fdc599ee8529c32fbd454d2abb881a3b68d43e60c4bb2d9225f573"
+     "answerHash": "c74234ac2352354d2e07356b",
+     "sealed": "071f2b6d666a123df3d577e648c9799831ac5be423fd821cfc2d3564d217b6273659eaff87e6c41781fae27ef4bbf967643cd955657b6c980aa68b"
     },
     {
      "id": "l12-q2",
@@ -5653,23 +5653,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "30 April 2017."
-      },
-      {
-       "id": "B",
-       "text": "31 December 2016."
-      },
-      {
-       "id": "C",
        "text": "31 December 2022."
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "1 January 2017."
+      },
+      {
+       "id": "C",
+       "text": "30 April 2017."
+      },
+      {
+       "id": "D",
+       "text": "31 December 2016."
       }
      ],
-     "answerHash": "81787c0c9f81e2442f4a49e2",
-     "sealed": "5c35f97f220bcd4336716325333b73da5f89fe8b2125a3f952f7c02837f8ee7729496fb217f68f1d5a0bfa223cb4b0e6cbac3c18c000636305b1e1a30de428ad0f439150b573983ba21dd8edd38b83e7"
+     "answerHash": "bdf2d1117ab8c7bbac791b7f",
+     "sealed": "0aa0b0bdac9165810b34f63c35d60fa2d35c109899d918eabb64663455021361b6b9cbdf6e0b5e17e021ddff0fa0f3f6ad579d1c1a05dbc3f3612f39c3ddb435c6b3e7794e3f8d82b818cfb7600cde11"
     },
     {
      "id": "l12-q3",
@@ -5677,23 +5677,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In a damp shed, if the box is labelled."
+       "text": "At your place of business or your residence in Canada."
       },
       {
        "id": "B",
-       "text": "On a server outside Canada that you can open from home."
-      },
-      {
-       "id": "C",
        "text": "In a sent-mail folder that deletes old messages after a year."
       },
       {
+       "id": "C",
+       "text": "In a damp shed, if the box is labelled."
+      },
+      {
        "id": "D",
-       "text": "At your place of business or your residence in Canada."
+       "text": "On a server outside Canada that you can open from home."
       }
      ],
-     "answerHash": "f91818e806cd9beaef314e8a",
-     "sealed": "f3f43ca8727ef4376a2995ac3401a0648294fa46a83cb9486fa40610184c7f0ae8bb6a17c26dce47f1e7a4a6ba6012e1165188e06ba8a107bc47c5de4cf8bdc483d15a952ae20d0ba271e917756cff9d9cd9d8fd66bc0dcbb06f519db9c9f92604bbd55921d287ff192c892c7ed1989c"
+     "answerHash": "2ede5c82bb475441ca718e17",
+     "sealed": "35acccf9d5f9e825f5c85bd130f3d0b2ddf4a10401e2a94cd3a693bcdda478d587b163899e7d3d0b61f783b23f3cb34b20fca597bf3226c96e29f2373f817409cdfc85e7bf7117d71c23a9312c33810cdad02a162cefa9a228b372732733a1474ed89ea02a00c7c7c21e98262a621442"
     },
     {
      "id": "l12-q4",
@@ -5701,23 +5701,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Get written permission from the CRA first."
-      },
-      {
-       "id": "B",
-       "text": "Shred them once the return for that year has been filed."
-      },
-      {
-       "id": "C",
        "text": "Move them to a recycling bin after two years."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Get written permission from the CRA first."
+      },
+      {
+       "id": "C",
        "text": "Keep a spreadsheet of totals and shred the source bills."
+      },
+      {
+       "id": "D",
+       "text": "Shred them once the return for that year has been filed."
       }
      ],
-     "answerHash": "2fba63058ac5b498a17f1a2b",
-     "sealed": "44304cdf8c5e369132deb3cd56c14907832ba3f2700686c35ede49e0e9b9bdef54ee074631b283e7e2c4d84689a794b644d3f58f3071da6748caf8637733e8f3d1990b3f3f2169fa15511d"
+     "answerHash": "34468cc36255b2c94bc1586f",
+     "sealed": "ca39cef9397916c564603bf846a9e185b73fa8efbe1c0f87c92ae28ac2838f9addbfb7a349f698f06a1b15911402bd08fc22962a3e8d86de20c2bc107c5cefb1bbc9624baad479f3538a8e"
     },
     {
      "id": "l12-q5",
@@ -5725,7 +5725,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "In a proprietary format you may not be able to open later."
+       "text": "In an inbox that deletes mail after 12 months."
       },
       {
        "id": "B",
@@ -5737,7 +5737,7 @@
       },
       {
        "id": "D",
-       "text": "In an inbox that deletes mail after 12 months."
+       "text": "In a proprietary format you may not be able to open later."
       }
      ],
      "answerHash": "225e6d4e7c2b530428be65e5",
@@ -5749,11 +5749,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes. The invoice date is the start of the six years."
+       "text": "Yes, for receipts, and no for invoices."
       },
       {
        "id": "B",
-       "text": "Yes, if the sale was paid in cash."
+       "text": "Yes. The invoice date is the start of the six years."
       },
       {
        "id": "C",
@@ -5761,7 +5761,7 @@
       },
       {
        "id": "D",
-       "text": "Yes, for receipts, and no for invoices."
+       "text": "Yes, if the sale was paid in cash."
       }
      ],
      "answerHash": "c86066b5e3fee7e6f9c91d9c",
@@ -6069,23 +6069,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "13 percent is the required Alberta GST rate on local jobs in this teaching file, including repairs and other Alberta work."
-      },
-      {
-       "id": "B",
-       "text": "13 percent is the Nova Scotia HST rate from 1 April 2025."
-      },
-      {
-       "id": "C",
        "text": "13 percent is an Ontario HST rate used on the wrong place. The teaching rate for a local Alberta sample is 5 percent."
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "13 percent is the required Alberta GST rate on local jobs in this teaching file, including repairs and other Alberta work."
+      },
+      {
+       "id": "C",
        "text": "13 percent is how PST is shown on an Alberta bill."
+      },
+      {
+       "id": "D",
+       "text": "13 percent is the Nova Scotia HST rate from 1 April 2025."
       }
      ],
-     "answerHash": "fcf745f2f0f3879ede6c8ec5",
-     "sealed": "78927d623898ae05fa8921df0151b1ed3c1d2f9c70b5122f37a121c25b36bbc3c7699f9f0ffbb748a8603b258872554dc1487fec8e672c27a1ad1379fb3f80ab922b8fe72cebf9348a682d"
+     "answerHash": "480efad9d13ea19517841ad1",
+     "sealed": "def506d2799ec11f5eff94a5234c609ec3f980767ea5f3adf284974e898e1c55c26d8551a56d2d383629a33ca3c7fce169b63d56fac7c0d8ac08976e56cf2086818772a0461ff9f87ed3f9"
     },
     {
      "id": "l13-q2",
@@ -6093,7 +6093,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Soon, leaving both the date and the invoice number blank."
+       "text": "Template, in the language of a foreign form."
       },
       {
        "id": "B",
@@ -6101,15 +6101,15 @@
       },
       {
        "id": "C",
-       "text": "Template, in the language of a foreign form."
+       "text": "Invoice, not Quote or Estimate."
       },
       {
        "id": "D",
-       "text": "Invoice, not Quote or Estimate."
+       "text": "Soon, leaving both the date and the invoice number blank."
       }
      ],
-     "answerHash": "11806a971d32002fedbf66a1",
-     "sealed": "ea0e0f4fe58598aa2dd7803d20ac87d1b7d94c00ed39c97ffe3ad76e6dbac5bde59db9b8f4658297cd50e1805583810e26f551659cfdf59db19738df59"
+     "answerHash": "b5af040aaaf2d37e72f964f8",
+     "sealed": "83f8c235d5fd58c24ed6292354fb4fe2730fe3fee037e2998a53e3f2769ed65fe128c0c264c87008d3edbbef277477241aecdf9e0b883c264309a53178"
     },
     {
      "id": "l13-q3",
@@ -6121,15 +6121,15 @@
       },
       {
        "id": "B",
-       "text": "It already shows CA$ amounts and a GST/HST number."
-      },
-      {
-       "id": "C",
        "text": "It is the official CRA invoice for Alberta jobs."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "It sets the correct HST rate from the place of supply on a Canadian sales bill."
+      },
+      {
+       "id": "D",
+       "text": "It already shows CA$ amounts and a GST/HST number."
       }
      ],
      "answerHash": "a1d594dbab426c2a1f31a69f",
@@ -6141,11 +6141,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Copy a neighbour’s number and change one digit."
+       "text": "Invent nine digits so the mid-size box is filled, and send the bill to the customer with that invented number on it."
       },
       {
        "id": "B",
-       "text": "Ask for a complete copy, or add your real number if you are the supplier and you have one. Do not invent a number."
+       "text": "Copy a neighbour’s number and change one digit."
       },
       {
        "id": "C",
@@ -6153,11 +6153,11 @@
       },
       {
        "id": "D",
-       "text": "Invent nine digits so the mid-size box is filled, and send the bill to the customer with that invented number on it."
+       "text": "Ask for a complete copy, or add your real number if you are the supplier and you have one. Do not invent a number."
       }
      ],
-     "answerHash": "38025c89210a939ed93cda1a",
-     "sealed": "84bea6a96110eecf4e9906b987233269623504093f095b116bc17d8aaa231a6989fe9ae19e354aea57c80930fd90be8e83cb48b5153fbe95bdcf4f894cf178dbe1db72"
+     "answerHash": "b685c2114f10904450c383e3",
+     "sealed": "70f5680080b2b5ae2a614ebc30a1dc7416e0fdde3e7a749a9b058dc699fe839edbfb959d43dae9193e7a7c832bb1d0aa8b31774df08c566fe4527ad36b107cfdda1b5a"
     },
     {
      "id": "l13-q5",
@@ -6165,23 +6165,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Edit the sent copy quietly and delete the earlier version."
+       "text": "Reuse a voided number as the number on the correction."
       },
       {
        "id": "B",
-       "text": "Ask the buyer to guess a new total and pay that."
-      },
-      {
-       "id": "C",
        "text": "Issue a new invoice or a credit note, and keep both papers."
       },
       {
+       "id": "C",
+       "text": "Edit the sent copy quietly and delete the earlier version."
+      },
+      {
        "id": "D",
-       "text": "Reuse a voided number as the number on the correction."
+       "text": "Ask the buyer to guess a new total and pay that."
       }
      ],
-     "answerHash": "5e0164734458dccb724d6223",
-     "sealed": "3c48dc9e062802be94f8cde7fb820dd232a38eb51f51c2ddb238ba2de975f2b4053594395b2b5d1c29eff1aac4f9b101b23b8217dc9052df31ed28e9ac2543eff0"
+     "answerHash": "da4f8cb72e031e546b31a08d",
+     "sealed": "0ba1760a5aaa25752e1569035c39affe49b040564f4315177ff4d3ec79e8f79ac059a9618d5ad1b1330dc5603ded563fbe2a9db44b7c21aac2aec7891918dac750"
     },
     {
      "id": "l13-q6",
@@ -6193,19 +6193,19 @@
       },
       {
        "id": "B",
-       "text": "Those amounts are still the current bands on the live chart the CRA publishes for sales invoices today."
+       "text": "Those amounts were replaced on 20 April 2021. Use the November 2026 bands, then check the live page."
       },
       {
        "id": "C",
-       "text": "Those amounts are how you choose an HST rate."
+       "text": "Those amounts are still the current bands on the live chart the CRA publishes for sales invoices today."
       },
       {
        "id": "D",
-       "text": "Those amounts were replaced on 20 April 2021. Use the November 2026 bands, then check the live page."
+       "text": "Those amounts are how you choose an HST rate."
       }
      ],
-     "answerHash": "418518d70ec3cabd6c7afc82",
-     "sealed": "5c24b76972b9b91d079caf6738c607711072e4368c40e2207ebb2d4cd5e8e148a0a8afb65229acb735269321fe7f7d13aab072cb49c5f60e41aa892e"
+     "answerHash": "a0acef7f4a3003dcfa209ab2",
+     "sealed": "16f60ea63621148508b6b27eb405ec332f286396f76ff96eceace2d12538c579159d1a63ae777ae48d71a003eab5b5873f9be3625ce34657344f17b6"
     }
    ],
    "files": [
@@ -6672,11 +6672,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Close the month from a bank app, and ignore the papers."
+       "text": "Delete teaching files and mix them with the real bills."
       },
       {
        "id": "B",
-       "text": "Delete teaching files and mix them with the real bills."
+       "text": "Gather and file the papers, count sales and unpaid invoices, and check quotes that were never billed."
       },
       {
        "id": "C",
@@ -6684,11 +6684,11 @@
       },
       {
        "id": "D",
-       "text": "Gather and file the papers, count sales and unpaid invoices, and check quotes that were never billed."
+       "text": "Close the month from a bank app, and ignore the papers."
       }
      ],
-     "answerHash": "4f0b05c47904ba8cf0220b5e",
-     "sealed": "8339672666115a7c396b51eaaa80ac07120ee4575fa36e88fa41fa5b797525bad3f613048ba77d6bfc4957d95cbb86546c62e37cc5452c621878b50d40"
+     "answerHash": "072bb324edeacf314d314de0",
+     "sealed": "98bafc6c9ae6380d83645c0130fd929dec78008a1764a605fc5f022d8a98637bc505d9e01d11a6625558014e2136a4c894f3086db081ea5af9e9d0786b"
     },
     {
      "id": "l14-q2",
@@ -6696,7 +6696,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the teaching model, the invoice date decides the period, even if the customer has not paid yet."
+       "text": "Unpaid invoices are treated as quotes until they are paid."
       },
       {
        "id": "B",
@@ -6704,15 +6704,15 @@
       },
       {
        "id": "C",
-       "text": "Unpaid invoices are treated as quotes until they are paid."
+       "text": "Unpaid invoices belong in the next year, not in this month."
       },
       {
        "id": "D",
-       "text": "Unpaid invoices belong in the next year, not in this month."
+       "text": "In the teaching model, the invoice date decides the period, even if the customer has not paid yet."
       }
      ],
-     "answerHash": "e7245b61f28b0a05f7978bd5",
-     "sealed": "de740aa7a418e9cb72487424415054381ca8f018931500f22f573675704d1178e898d9899e26d08376456d283fe55a949db0fbfdb258e1851cda6b80ae60ea4068348538087e89e8362a029462158f8dde"
+     "answerHash": "7f86bac31317833197d16c02",
+     "sealed": "61c21a62bc056abe30c05f7c0e0f0df535c4dcb115febd49bbc0942f3266b2f91482e9b352d25bbc28facc7d91c288380694a160d48cc7f6373166948533eb94fcac22136705b5cb5007b58ed6337b8cd4"
     },
     {
      "id": "l14-q3",
@@ -6720,11 +6720,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The bank app sets your reporting period for you from the deposits it can see."
+       "text": "The bank does not show unpaid invoices, and it may not split GST for you."
       },
       {
        "id": "B",
-       "text": "The bank does not show unpaid invoices, and it may not split GST for you."
+       "text": "The bank app sets your reporting period for you from the deposits it can see."
       },
       {
        "id": "C",
@@ -6735,8 +6735,8 @@
        "text": "The bank app replaces six-year record keeping."
       }
      ],
-     "answerHash": "bf1df4e4e4ad7bdd28c96df8",
-     "sealed": "880641148209355f79bbcde1cb0b7afb4f9905b16a6eec8c421e4b2b1e800d61e25843384050f0b65b874354fa7785328c18f076f457d09e604bf29bfdcb2f1f20b86f848c4c002fc94030b5"
+     "answerHash": "e13bc4eebfdf8768e942371c",
+     "sealed": "68204ed686cceb1a9a339b232fb33a631c46c951619635a83d3be8626a3a928ce286696e3ccf18062fc967af17410b9b5acc7523c2308f7c56d4054f06d60f01c0063b73a480c675cc58acc7"
     },
     {
      "id": "l14-q4",
@@ -6748,19 +6748,19 @@
       },
       {
        "id": "B",
-       "text": "Leave the quote as the sales record because the amount did not change after the work was finished."
+       "text": "Issue the invoice, file it, and add its GST to the teaching total for that invoice date."
       },
       {
        "id": "C",
-       "text": "Issue the invoice, file it, and add its GST to the teaching total for that invoice date."
+       "text": "Leave the quote as the sales record because the amount did not change after the work was finished."
       },
       {
        "id": "D",
        "text": "Write a new planned price and file that as the bill."
       }
      ],
-     "answerHash": "c586219cb153944d793b50cf",
-     "sealed": "8a554433f3eaf4f1893754f48ae2b145d576d3fd3f240a50766c0de46afe07d2"
+     "answerHash": "fa8ef6207c0f4e291a6dcf47",
+     "sealed": "47f1f2621738883cb6c77623e779809539da3af826fb289ff6e7fbaa0e32e5c9"
     },
     {
      "id": "l14-q5",
@@ -6768,23 +6768,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes. Ticking the list files the GST/HST return on the official path."
+       "text": "No. It is a teaching habit. File official returns on the CRA path."
       },
       {
        "id": "B",
-       "text": "Yes. The checklist sets your reporting period."
-      },
-      {
-       "id": "C",
        "text": "Yes. The checklist is a deduction approval."
       },
       {
+       "id": "C",
+       "text": "Yes. The checklist sets your reporting period."
+      },
+      {
        "id": "D",
-       "text": "No. It is a teaching habit. File official returns on the CRA path."
+       "text": "Yes. Ticking the list files the GST/HST return on the official path."
       }
      ],
-     "answerHash": "b6c6ea8a730d4a370bc45240",
-     "sealed": "545e47bb70f62346a5cd535dde29aac5ceaa598861e5f2bc3259a664020a32a57d03e6c018414c52070310d9092dc4ef140187b64ea3b9ae3b172f50e9b6"
+     "answerHash": "3b337b241e221906675f4a11",
+     "sealed": "062605bf01ba83dd3a3634ef3ccc8c0494ab12bb763f492c82b95e291e4f4cc4bd53431bb36dca7d37312a90953b3f929fa92af4de7681fd58c8da321f90"
     },
     {
      "id": "l14-q6",
@@ -6792,23 +6792,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "So a lost laptop or a failed phone does not take the only copy of the papers."
-      },
-      {
-       "id": "B",
        "text": "So you can shred the source bills the same week."
       },
       {
+       "id": "B",
+       "text": "So you can ignore the six-year keep-until dates."
+      },
+      {
        "id": "C",
-       "text": "So the backup can be kept on a server outside Canada without permission."
+       "text": "So a lost laptop or a failed phone does not take the only copy of the papers."
       },
       {
        "id": "D",
-       "text": "So you can ignore the six-year keep-until dates."
+       "text": "So the backup can be kept on a server outside Canada without permission."
       }
      ],
-     "answerHash": "b50882f90580b12f9cfb39ef",
-     "sealed": "1e4f1b137f2cb8550395ad5fca941ef19f46a4a301d0035c3822793fb524d2653f67"
+     "answerHash": "1c37979a09278de7a0cf48d9",
+     "sealed": "076ab1d284b02c380b3425c42cb1d1017264458395c037da0a89c9270e0e49bd0bf4"
     }
    ],
    "files": [

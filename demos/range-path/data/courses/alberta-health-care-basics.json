@@ -412,23 +412,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Health Link 811 nurse line"
+       "text": "911"
       },
       {
        "id": "B",
-       "text": "A registry agent near your home"
+       "text": "The Health Link 811 nurse line"
       },
       {
        "id": "C",
-       "text": "911"
+       "text": "A registry agent near your home"
       },
       {
        "id": "D",
        "text": "The AHCIP office during open hours"
       }
      ],
-     "answerHash": "a5816ad952f465baf08dc662",
-     "sealed": "843dc0451a22a1c4c87363455b136f7a21ef7fa62f9b70f61756a3b4d1ae0d62712f99dedb37eecb3d93675016dc7a6991a333096deb2d2906be5d"
+     "answerHash": "c562b2cd2a8777b6fdccf308",
+     "sealed": "1961254a11ae7c558b6298e5644e6a87240c40eaccc7c2abfc453b82af6cefd44891870fcaab730c6838fe64ef666a2b79e5513310b4e34e9a86d9"
     },
     {
      "id": "l1-q2",
@@ -460,23 +460,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Recovery Alberta"
-      },
-      {
-       "id": "B",
        "text": "Acute Care Alberta"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Assisted Living Alberta"
+      },
+      {
+       "id": "C",
+       "text": "Recovery Alberta"
       },
       {
        "id": "D",
        "text": "Primary Care Alberta"
       }
      ],
-     "answerHash": "c8f5d150aea96de40413aca9",
-     "sealed": "a1d361b9714bcc002eb2b6640b9340838f8e5cab3e4c65051a91a7b468827a18646ccc8ddff4760cfeb3476d3ebf7ae8cbfff31b7262b36648469c522a9d021de971a8d79d3807e1a0e5291651db80d153c7ae394621a1"
+     "answerHash": "e7ccf84993f36cb5842d5b58",
+     "sealed": "10e9b678f96d3a54cad0abffcd9b95d1694b34c5ff12ffef6be803932199a9a4c2dcc90f7ca363c5b051d4415a2aa759a942b4fde012f089f8ca14f19cdb621d4dc293087dfbe9f76812dfd1a24efec870c299e113b944"
     },
     {
      "id": "l1-q4",
@@ -492,11 +492,11 @@
       },
       {
        "id": "C",
-       "text": "Wait until the old agency name comes back online"
+       "text": "Assume the service has closed, and stop looking"
       },
       {
        "id": "D",
-       "text": "Assume the service has closed, and stop looking"
+       "text": "Wait until the old agency name comes back online"
       }
      ],
      "answerHash": "80a29ed73276b15b8e93328b",
@@ -508,7 +508,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "What 811 is used for and how to reach it"
+       "text": "What a sign or symptom would mean for you"
       },
       {
        "id": "B",
@@ -516,15 +516,15 @@
       },
       {
        "id": "C",
-       "text": "What a sign or symptom would mean for you"
+       "text": "What 811 is used for and how to reach it"
       },
       {
        "id": "D",
        "text": "What the letters in AHCIP stand for today"
       }
      ],
-     "answerHash": "a435c17f30e3d8bbe29462ad",
-     "sealed": "3ae433ff87af45f644f6a6b9a8dc185e901ac2570097bf5e6e28088c4f5c8dd03bcb3d9c4da623fc2611fc061382a3457b67f947d661a01614c3e851782455a91175e3"
+     "answerHash": "9499722791d79bdb8fef8670",
+     "sealed": "a5400732bceefb47150ce54f5832c4ef1945881fe383c4f3983fb2ea91de43314e9dde43016b2e4c560a2e8a12372752b4a04599356d0a81746168f2fa3b5bd9424313"
     },
     {
      "id": "l1-q6",
@@ -532,7 +532,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A directory of family doctors in Alberta"
+       "text": "Alberta's public health insurance plan"
       },
       {
        "id": "B",
@@ -544,11 +544,11 @@
       },
       {
        "id": "D",
-       "text": "Alberta's public health insurance plan"
+       "text": "A directory of family doctors in Alberta"
       }
      ],
-     "answerHash": "d82e3cdabe44ceb1d6a6c0f0",
-     "sealed": "f4c4d1f8037d9f7742a6d1658fbe20894fd587521b6c5fa9362f7e7fa5b0582edbe4a29177237aed1e0654d9e42fcfde"
+     "answerHash": "7c3bc93f8d3b3a11cb4af542",
+     "sealed": "f4a5c26799eda02d78ba5771848e870def6345655b862dfd4d53aaca5608310c3bfd2270676affb2e422f871f836d6ca"
     }
    ],
    "files": [
@@ -875,15 +875,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "It replaces a driver's licence at the registry"
+       "text": "It acts as a travel visa for other provinces"
       },
       {
        "id": "B",
-       "text": "It works like a bank card for AHCIP bills"
+       "text": "It replaces a driver's licence at the registry"
       },
       {
        "id": "C",
-       "text": "It acts as a travel visa for other provinces"
+       "text": "It works like a bank card for AHCIP bills"
       },
       {
        "id": "D",
@@ -903,15 +903,15 @@
       },
       {
        "id": "B",
-       "text": "Working for an Alberta employer for a year"
-      },
-      {
-       "id": "C",
        "text": "Owning a house in Alberta and not renting"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Living in Alberta for at least five years in a row"
+      },
+      {
+       "id": "D",
+       "text": "Working for an Alberta employer for a year"
       }
      ],
      "answerHash": "ff8cf0f6a1ab3e3e12fb9594",
@@ -923,23 +923,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "At least 90 days in a row in a year"
-      },
-      {
-       "id": "B",
-       "text": "At least 183 days in any 12-month period"
-      },
-      {
-       "id": "C",
        "text": "At least 30 days in a row each year"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "At least 300 days in total in any 12 months"
+      },
+      {
+       "id": "C",
+       "text": "At least 183 days in any 12-month period"
+      },
+      {
+       "id": "D",
+       "text": "At least 90 days in a row in a year"
       }
      ],
-     "answerHash": "b21a9b1c0d8672e5b900910f",
-     "sealed": "2f001e8d51653ecd684295b843f8f065dab3c87ce4a340a2a2e00baa5420a1b94fe1417b051b1d6864f80736e518620287111783253685e6c9"
+     "answerHash": "de094c8ea6d04049991972db",
+     "sealed": "3b4967f3450634fade133d8318953c04ab42c7bb9200d6cbcf3aac900076989fe4e4942d21b0f579f6c7259ff87e4836cb0c317191873c3022"
     },
     {
      "id": "l2-q4",
@@ -947,23 +947,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A neighbour's child who visits after school each day"
-      },
-      {
-       "id": "B",
        "text": "A friend who stays at the house for the whole summer"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A single child under 21 who depends on a parent"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A roommate who shares the rent and the meals for 12 months"
+      },
+      {
+       "id": "D",
+       "text": "A neighbour's child who visits after school each day"
       }
      ],
-     "answerHash": "aa8d5559a6e3f5677fd411d7",
-     "sealed": "3b84a401df2b7af228752a6c78526836cb111aca355bd135a4424c1723266f37360ba2958ba356aeae2ee0f139762365c93d2b63f5de"
+     "answerHash": "28dcd15a91c41e50dc9da10a",
+     "sealed": "90691009a3090a5ce0b71d67b40b6be2e71444c5f809691a6064a5b619e79761876c7d8050a3dd153b08565fe327ba758714f8fd1f5b"
     },
     {
      "id": "l2-q5",
@@ -971,7 +971,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Wait for the date to pass and then reapply"
+       "text": "Mail a letter to AHCIP and wait for a reply"
       },
       {
        "id": "B",
@@ -979,15 +979,15 @@
       },
       {
        "id": "C",
-       "text": "Mail a letter to AHCIP and wait for a reply"
+       "text": "Visit a registry agent and revalidate it"
       },
       {
        "id": "D",
-       "text": "Visit a registry agent and revalidate it"
+       "text": "Wait for the date to pass and then reapply"
       }
      ],
-     "answerHash": "38b1f0fd6e73d3d1b6c282e9",
-     "sealed": "58d1d2993d07b64dd6135513f07d10679d799a58b4143e16996631f6011f493e720a7dc44c3816fd9f86dd04461f77c8d453"
+     "answerHash": "353f29dcebabc3f3104fba48",
+     "sealed": "abaf7f9037c702ced370239229724f31b2ac2c53abc9bf73ce1e210f8765a250695003be18f18948547e79a293a867a69f8d"
     },
     {
      "id": "l2-q6",
@@ -995,7 +995,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A formal review of your application"
+       "text": "A same-day card from the registry agent"
       },
       {
        "id": "B",
@@ -1007,11 +1007,11 @@
       },
       {
        "id": "D",
-       "text": "A same-day card from the registry agent"
+       "text": "A formal review of your application"
       }
      ],
-     "answerHash": "58badbc8e4a839a247f9ebb7",
-     "sealed": "5fafd2b0203bf648da98f9c3c0cfd8189e9eec8be38342d1ba5b9c56da911138d92bc90a801cc72d7523eb587bb25d875a4781094f17"
+     "answerHash": "4a3c53afa5a7de523dc0aefa",
+     "sealed": "67ba019f47ff8fbf684d83b20596ad3667f11a03541104ec22fae8842d2fa59090ecca90ecbdb2ad7afbb49eac670566f81951d546b6"
     }
    ],
    "files": [
@@ -1333,11 +1333,11 @@
       },
       {
        "id": "B",
-       "text": "A passport with your name and photo"
+       "text": "A utility bill from your old province"
       },
       {
        "id": "C",
-       "text": "A utility bill from your old province"
+       "text": "A passport with your name and photo"
       },
       {
        "id": "D",
@@ -1357,19 +1357,19 @@
       },
       {
        "id": "B",
-       "text": "The service is free of charge"
+       "text": "The service charge for each paper you bring"
       },
       {
        "id": "C",
-       "text": "The service charge for each paper you bring"
+       "text": "The service is free of charge"
       },
       {
        "id": "D",
        "text": "A fee for the printing of the card"
       }
      ],
-     "answerHash": "996ab53ac1924f329ed08aed",
-     "sealed": "38f2f80c0ed8e36f8bfa45cb6c8d86db0cc0c5707125b11945b39f8eb7c3300789c3006cb65dc254b88d3179aa68660826a4f679d0678a05e6"
+     "answerHash": "5e3b14b7a65caf77de5277ec",
+     "sealed": "5141098c0b8cb08dbe372e03134537258d4a5462d6a8e5d7353cfd815a7d091ac4edf92f1a3e2869840a5017c91cae07905adfecf0e3fce087"
     },
     {
      "id": "l3-q3",
@@ -1377,23 +1377,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "To your employer for safe keeping"
-      },
-      {
-       "id": "B",
        "text": "AHCIP hands it over at the registry counter"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "To your home from the AHCIP office"
+      },
+      {
+       "id": "C",
+       "text": "To your employer for safe keeping"
       },
       {
        "id": "D",
        "text": "To the clinic you plan to use"
       }
      ],
-     "answerHash": "be43da2159c4307fcb5a34b6",
-     "sealed": "c579add3cc54d0ce847a3a4bf526567e57344516cafa77055301e5816210c6151d2008e13029768f78f31c1efa"
+     "answerHash": "d9dce104321da17e1a62c6c6",
+     "sealed": "28a9eaa3b091fe425f2df522f2fbd724b779cdee9810c1ef346b59c2731279c470904df966f2ec3d1a38ec47fb"
     },
     {
      "id": "l3-q4",
@@ -1401,23 +1401,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A proof of where you live in Alberta"
+       "text": "A document that shows your right to enter Canada"
       },
       {
        "id": "B",
-       "text": "A proof of your phone number"
+       "text": "A proof of where you live in Alberta"
       },
       {
        "id": "C",
-       "text": "A pharmacy receipt for a prescription"
+       "text": "A proof of your phone number"
       },
       {
        "id": "D",
-       "text": "A document that shows your right to enter Canada"
+       "text": "A pharmacy receipt for a prescription"
       }
      ],
-     "answerHash": "1fe60e8d545cccf9300d422b",
-     "sealed": "fbb49d0500ef72627d391362dd29cc6924ca0eab9242266fb2263122b29d75c40c4a4823516754861ac200644e4bfef65c09bdb87c127bb6758aacff6b"
+     "answerHash": "151319c51c4fdfcdb9c5a4b6",
+     "sealed": "75e101cdd145d0e941216ff965e790861c26adfd36173bc2258a18510faa61586aef912e2e480d7a113e8d93d42d6625dddb2810a9983a447e46d0e2a0"
     },
     {
      "id": "l3-q5",
@@ -1425,23 +1425,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The completed form and all your original papers"
-      },
-      {
-       "id": "B",
-       "text": "A printed screenshot of each paper"
-      },
-      {
-       "id": "C",
        "text": "Photocopies of each paper in a clear plastic folder"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A photo of your passport and your bank card"
+      },
+      {
+       "id": "C",
+       "text": "A printed screenshot of each paper"
+      },
+      {
+       "id": "D",
+       "text": "The completed form and all your original papers"
       }
      ],
-     "answerHash": "fbfc88cb20354541d69b4eee",
-     "sealed": "717299c6125f6e1db88c26b163ac6771"
+     "answerHash": "d429cf41871fd8e9a6663f98",
+     "sealed": "1a53bd759931f54c24a2371f8145cc7e"
     },
     {
      "id": "l3-q6",
@@ -1449,23 +1449,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes, until you have a card in your hand"
-      },
-      {
-       "id": "B",
        "text": "No, emergency care is not refused"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "No, but you must pay a deposit first"
+      },
+      {
+       "id": "C",
+       "text": "Yes, until you have a card in your hand"
       },
       {
        "id": "D",
        "text": "Yes, if it is a weekend or a holiday"
       }
      ],
-     "answerHash": "e22faf95ec66c48cbb5bd458",
-     "sealed": "1d31ec223f30d2d825e35021a88ec55e669725d039098e0e70fae84917ce26f2aaf3bba3185bc1b5fbdaff50e2cdb1aa8ec20740270c88"
+     "answerHash": "3b19553b721904635467cc48",
+     "sealed": "dbbf1943b418d7f7e5734804ac92eb6ff46530872683f88cdcf7189d5123e80c14a4ce898ba504e4b53c3286445dce8bce57e5e3af4980"
     }
    ],
    "files": [
@@ -1806,23 +1806,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The integrated licence card"
-      },
-      {
-       "id": "B",
-       "text": "The mobile health card on a phone"
-      },
-      {
-       "id": "C",
        "text": "A card issued by a pharmacy"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "The standalone health card"
+      },
+      {
+       "id": "C",
+       "text": "The mobile health card on a phone"
+      },
+      {
+       "id": "D",
+       "text": "The integrated licence card"
       }
      ],
-     "answerHash": "7ff55679482f96b8ce8c3a1a",
-     "sealed": "f31b1c89ea657a515261531065e86bdc310cc248312aab65cd04371f78597b8a188f"
+     "answerHash": "ee46591f3bf2dd73d75c2da2",
+     "sealed": "0c71dc5ad2ef47d8ef2ecb62ae81c2418fb2bef330e5b1fd09efac545e75170770e2"
     },
     {
      "id": "l4-q2",
@@ -1838,15 +1838,15 @@
       },
       {
        "id": "C",
-       "text": "A licence or ID with your health number"
+       "text": "A passport with your health number"
       },
       {
        "id": "D",
-       "text": "A passport with your health number"
+       "text": "A licence or ID with your health number"
       }
      ],
-     "answerHash": "5b41bccdd90a9c798db30eac",
-     "sealed": "76fe328a731a8122806b9c9512e5eafed1387a9fdd7dae35adeb9c90ce2ea85f3f2f736c6999026b32e1838dff463bb7d47c05d715ba9aa2fab854a049d1"
+     "answerHash": "7b276013b723cfaae12c8024",
+     "sealed": "8086acef4232cc54464ccec27379c363c1f631b08b48d0f7cc47623f0900ed1e9c50f477693e9e4b70a7086f0801497c1d54b77bf91f5f8a935064bfa203"
     },
     {
      "id": "l4-q3",
@@ -1854,23 +1854,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A pharmacy receipt for the visit"
-      },
-      {
-       "id": "B",
        "text": "A library card with your name"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A bank card with your name"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A photo ID with your name on it"
+      },
+      {
+       "id": "D",
+       "text": "A pharmacy receipt for the visit"
       }
      ],
-     "answerHash": "77c0d9a44ed05602ac5fc587",
-     "sealed": "037039565e9826a9e37e306a16b37472507fe10d5ced09"
+     "answerHash": "4891d88a604f2f65870de0b0",
+     "sealed": "70f67e3a0378a65f70209166baa862d3adae1dbc6d44db"
     },
     {
      "id": "l4-q4",
@@ -1878,23 +1878,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The standalone card"
+       "text": "The integrated card with your licence"
       },
       {
        "id": "B",
-       "text": "The mobile card in a letter with a code"
+       "text": "The standalone card"
       },
       {
        "id": "C",
-       "text": "A temporary clinic card"
+       "text": "The mobile card in a letter with a code"
       },
       {
        "id": "D",
-       "text": "The integrated card with your licence"
+       "text": "A temporary clinic card"
       }
      ],
-     "answerHash": "cdd22ee5867ac28bd875b485",
-     "sealed": "3ed130b3fea09d6f7a92de89c364013e684812343f7d92aa1c56e3a772e0"
+     "answerHash": "bba636fdef392e12ac3a22b9",
+     "sealed": "82973c95b5e035e8c5235af12070555f8b1800bd271df4940e028bd11bea"
     },
     {
      "id": "l4-q5",
@@ -1902,11 +1902,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your coverage becomes free of charge"
+       "text": "Your coverage is cancelled at that time"
       },
       {
        "id": "B",
-       "text": "Your coverage is cancelled at that time"
+       "text": "Your coverage becomes free of charge"
       },
       {
        "id": "C",
@@ -1917,8 +1917,8 @@
        "text": "Your coverage is extended without a visit"
       }
      ],
-     "answerHash": "6096936fccb4a8ba8b9484b2",
-     "sealed": "76c5c28ad7e7e0a3759203310be60cea5fdbfe66c4057b8011340cc24d1d19629c166ab9"
+     "answerHash": "8517c14a2b807e3c56210778",
+     "sealed": "4f918748c9284456ec9c7c56371aea50c945abd2439677f95c02f8c11ac2639278cd0ada"
     },
     {
      "id": "l4-q6",
@@ -1930,19 +1930,19 @@
       },
       {
        "id": "B",
-       "text": "An older sibling with a mobile card"
+       "text": "A teacher or a school nurse"
       },
       {
        "id": "C",
-       "text": "A parent or a legal guardian"
+       "text": "An older sibling with a mobile card"
       },
       {
        "id": "D",
-       "text": "A teacher or a school nurse"
+       "text": "A parent or a legal guardian"
       }
      ],
-     "answerHash": "1c587185464f490c434c2263",
-     "sealed": "5cc5ddd31dc9a3d42a93bd5d19761e4fbde57d48cd0967e0f6a831d7fd5cede199749201b4051ab74f48c0080a924783525425c734"
+     "answerHash": "9806d43a6d893cbd36571dd9",
+     "sealed": "a86e3f700b0218240fd537793312cd0851258a7c38f48b8e14a908d48604a3e623caea5aeb093ae131cc1acc066a78afc1d2521439"
     }
    ],
    "files": [
@@ -2268,23 +2268,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "After 5 years of living here"
+       "text": "Within 3 years of arriving"
       },
       {
        "id": "B",
-       "text": "Within 3 days of arriving"
+       "text": "After 5 years of living here"
       },
       {
        "id": "C",
-       "text": "Within 3 months of your move"
+       "text": "Within 3 days of arriving"
       },
       {
        "id": "D",
-       "text": "Within 3 years of arriving"
+       "text": "Within 3 months of your move"
       }
      ],
-     "answerHash": "268e67da10086b2e1cf7f34c",
-     "sealed": "99e3aec615d2fccef5b25c82422c69371a72eb5339cc17d2d38f18d6a66410e3453431e0b1eaa454b5aed143d0c90812434a271b14f6f81a1e7445673e4ce5dd75b381"
+     "answerHash": "003839bee0258af92ccc3bde",
+     "sealed": "a1984ab21f0711f543ca85fef87a3ce41745748c6b5bb10b9109470d2e35ffcb7b48482f4b5b8d36ec6b4759154b90e52d0452464ef58f908b137befd911eeca88c072"
     },
     {
      "id": "l5-q2",
@@ -2316,11 +2316,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your health card from your old province"
+       "text": "Your passport as proof of coverage"
       },
       {
        "id": "B",
-       "text": "Your passport as proof of coverage"
+       "text": "Your health card from your old province"
       },
       {
        "id": "C",
@@ -2331,8 +2331,8 @@
        "text": "No card is needed during the wait"
       }
      ],
-     "answerHash": "b1a4df52184ce46e9d845e84",
-     "sealed": "2d49d6857244d414a25dcff92d7079b680cd4ae3f526b395"
+     "answerHash": "b1a4ae0c82223a2ab059514e",
+     "sealed": "1f6ba2f63b21bd6f26d4df06b7931de95e76f4f80c0bd918"
     },
     {
      "id": "l5-q4",
@@ -2340,23 +2340,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A hotel bill or a bus ticket from your trip"
-      },
-      {
-       "id": "B",
        "text": "A valid work permit or study permit"
       },
       {
+       "id": "B",
+       "text": "An old bank statement"
+      },
+      {
        "id": "C",
-       "text": "An airline ticket from your home country"
+       "text": "A hotel bill or a bus ticket from your trip"
       },
       {
        "id": "D",
-       "text": "An old bank statement"
+       "text": "An airline ticket from your home country"
       }
      ],
-     "answerHash": "9384230ae2b469e80c1e8255",
-     "sealed": "3176f4a41c0c6a5188bdcef1a7b87ffa84fcb7a0cda51cf5f0d467515fed9173"
+     "answerHash": "1cbd87bce83bbe5eeed00ee2",
+     "sealed": "316543404fc4ded4c6548ae9aafdd74c4d6b6e35a20a908f678818a62cc670aa"
     },
     {
      "id": "l5-q5",
@@ -2364,23 +2364,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Cancel the home coverage and register here at once"
+       "text": "Go without coverage during school"
       },
       {
        "id": "B",
-       "text": "Register as a visitor for each term"
-      },
-      {
-       "id": "C",
        "text": "Keep health coverage from the home province"
       },
       {
+       "id": "C",
+       "text": "Register as a visitor for each term"
+      },
+      {
        "id": "D",
-       "text": "Go without coverage during school"
+       "text": "Cancel the home coverage and register here at once"
       }
      ],
-     "answerHash": "054b79261e35201db9970829",
-     "sealed": "0f8c3a55fdff1905490094258a9954092725d388bc8c49cbde56dc2bd5941c7c95cf84ada8bdca278d7ae356f1"
+     "answerHash": "c0c3238aa46fec4fd676bfd1",
+     "sealed": "99a45def7c0fc0087cdd65077e3be8cb912640aa80aecab4696968162b0efef2b0ce6259539056bec42ae1c069"
     },
     {
      "id": "l5-q6",
@@ -2392,19 +2392,19 @@
       },
       {
        "id": "B",
-       "text": "The name of your new family doctor"
-      },
-      {
-       "id": "C",
        "text": "Your new address on a note left at the clinic"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Your new address and the date you moved"
+      },
+      {
+       "id": "D",
+       "text": "The name of your new family doctor"
       }
      ],
-     "answerHash": "fa84d12cc1f3b10db8f10556",
-     "sealed": "871bcb2062af7621bc4b9fd135fc0667b6a56bbbeb4c17ddff1b514ca46b43d9bc77efb2f0e0f634031ba4e919141cccdf63"
+     "answerHash": "8e2024631f6e3c13c9cb4b3a",
+     "sealed": "cb3288ca90fc404f3dbc653444676c7fefb9fe46fcda75e74c13b82e8d78377df812c7074977fbb395f3567f39b92f0a0f6f"
     }
    ],
    "files": [
@@ -2738,11 +2738,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Eyeglasses and contact lenses for adults"
+       "text": "Medically necessary doctor visits"
       },
       {
        "id": "B",
-       "text": "Medicines bought at a pharmacy store"
+       "text": "Eyeglasses and contact lenses for adults"
       },
       {
        "id": "C",
@@ -2750,11 +2750,11 @@
       },
       {
        "id": "D",
-       "text": "Medically necessary doctor visits"
+       "text": "Medicines bought at a pharmacy store"
       }
      ],
-     "answerHash": "6d83568ced2c87773ead5838",
-     "sealed": "17abe9c0b60a230abcc9b521221bcc84bd63b367b0ca40c5652b0f07875f39e5d91478282ff8a9471c19057f277ab37aa5f01f"
+     "answerHash": "ab03cd737ed6e721c36a130c",
+     "sealed": "9d868dd6652bf5fcb8138c30b048d6a86c9caba50fa46e0cb32076f531c28ebb0c2c758d186fc81bbdfb45a4a626a173cc198e"
     },
     {
      "id": "l6-q2",
@@ -2762,23 +2762,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your physician"
-      },
-      {
-       "id": "B",
-       "text": "Your pharmacist"
-      },
-      {
-       "id": "C",
        "text": "A registry agent"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Your physician"
+      },
+      {
+       "id": "C",
        "text": "A receptionist"
+      },
+      {
+       "id": "D",
+       "text": "Your pharmacist"
       }
      ],
-     "answerHash": "92964ffdbbdbec0d296472c6",
-     "sealed": "db2a0cac0cafc6adf2fdb9758b629a4d811351d1899f851dd670a1f78e03c68963d7610e3e170f"
+     "answerHash": "cf79a42d54a0c5f704f2aa26",
+     "sealed": "2e8f3529edabc4188f2c681bf4bd99f36e7e6682b91b9d094fc96f9774e3286418375850e05b98"
     },
     {
      "id": "l6-q3",
@@ -2786,23 +2786,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A standard hospital room and meals"
-      },
-      {
-       "id": "B",
        "text": "Eyeglasses and contact lenses for adults"
       },
       {
+       "id": "B",
+       "text": "A standard hospital room and meals"
+      },
+      {
        "id": "C",
-       "text": "Medicines given to you in hospital"
+       "text": "Lab tests that are required in hospital"
       },
       {
        "id": "D",
-       "text": "Lab tests that are required in hospital"
+       "text": "Medicines given to you in hospital"
       }
      ],
-     "answerHash": "584fb8409bb3e6809b2cdfd3",
-     "sealed": "2abf3059f5fa73a8c59dec1ba754fe18bcf90c16343292f97d162858540459ac8b814cc83acfbfa8525935ad7bd9"
+     "answerHash": "b961805a6d00e5afbf6d0ebf",
+     "sealed": "e6493fcab29f0ef213bcf341debdf09b311b9db2919b2ea7609b1590d26c4a12f040376799f9b3f56369a5a0ca20"
     },
     {
      "id": "l6-q4",
@@ -2814,19 +2814,19 @@
       },
       {
        "id": "B",
-       "text": "April 1 to March 31"
-      },
-      {
-       "id": "C",
        "text": "July 1 to June 30"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "September 1 to August 31"
+      },
+      {
+       "id": "D",
+       "text": "April 1 to March 31"
       }
      ],
-     "answerHash": "286260e0931a9bd181384658",
-     "sealed": "ca8dee2f03f3b29ffa86d253e65cf03a3d314ba15783af61c8b831db184c8215861431"
+     "answerHash": "35098718640b1891798dca99",
+     "sealed": "931f865c17fe88f15eb6d063bf5f23b8199a76770377b81ed293c0b07cdac16d34df1f"
     },
     {
      "id": "l6-q5",
@@ -2834,7 +2834,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Assume that AHCIP will pay for it"
+       "text": "Sign the form first and read it later"
       },
       {
        "id": "B",
@@ -2842,7 +2842,7 @@
       },
       {
        "id": "C",
-       "text": "Sign the form first and read it later"
+       "text": "Assume that AHCIP will pay for it"
       },
       {
        "id": "D",
@@ -2858,23 +2858,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Dental and Optical Assistance for Seniors"
+       "text": "Virtual MD and video visits through 811"
       },
       {
        "id": "B",
-       "text": "Alberta Wallet digital card tool"
-      },
-      {
-       "id": "C",
        "text": "Alberta Find a Provider search site"
       },
       {
+       "id": "C",
+       "text": "Dental and Optical Assistance for Seniors"
+      },
+      {
        "id": "D",
-       "text": "Virtual MD and video visits through 811"
+       "text": "Alberta Wallet digital card tool"
       }
      ],
-     "answerHash": "db62c029fdb01b82255a628a",
-     "sealed": "f9a7d3998a5152693fdb7c09acecd16deddec2da72fe5fed67744fa7cdb6cb396998affbda28ce75ae6d72e4f0e9ff4cd1deb391f96b757e79a8696769f95e1e49bf55cc39b1cc"
+     "answerHash": "49af7a8d92c384bdabde8c9e",
+     "sealed": "429b9f54cd99f371d7c367610b920c66fc7eee8b3559ee16a03908364d95c9310eab25b27816e4546afd86ffe70f7b35d8614fe99bceb0884367003bbecd2e36e7e1bd10ec497d"
     }
    ],
    "files": [
@@ -3207,23 +3207,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The call is free of charge for you"
+       "text": "The call costs a fee for each minute"
       },
       {
        "id": "B",
-       "text": "A fee for each person in your family"
-      },
-      {
-       "id": "C",
        "text": "A small fee for each question asked"
       },
       {
+       "id": "C",
+       "text": "A fee for each person in your family"
+      },
+      {
        "id": "D",
-       "text": "The call costs a fee for each minute"
+       "text": "The call is free of charge for you"
       }
      ],
-     "answerHash": "022ae32bbc5450ba356d658d",
-     "sealed": "fb19465385011b0b1e450d51253f64a6245cc601334a50c6"
+     "answerHash": "b8aafb6199955e0e431b9305",
+     "sealed": "a238cfa62d1b1031380174c916b5e0df8f6df3f398e8d6f2"
     },
     {
      "id": "l7-q2",
@@ -3255,23 +3255,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your postal code so they find an interpreter"
-      },
-      {
-       "id": "B",
-       "text": "The date of birth on your health card"
-      },
-      {
-       "id": "C",
        "text": "The language you need"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Your health card number so it is matched"
+      },
+      {
+       "id": "C",
+       "text": "Your postal code so they find an interpreter"
+      },
+      {
+       "id": "D",
+       "text": "The date of birth on your health card"
       }
      ],
-     "answerHash": "e1f5172b843b8ce3263726de",
-     "sealed": "13b17132ed512e9ce6d717d740e51920b0ff6cebb0be63797c9ffba3845352936a588b1ff6a2646c69dd45"
+     "answerHash": "20f9674748dcb046f8a24a48",
+     "sealed": "0efa532e300f5141fc0e371bb6774f5e2b9913db5eee7fefa2786237883f1ce2db3b7731f702ece0cb30f8"
     },
     {
      "id": "l7-q4",
@@ -3283,7 +3283,7 @@
       },
       {
        "id": "B",
-       "text": "Home visits and rides to clinics"
+       "text": "Online chat and a callback from a nurse"
       },
       {
        "id": "C",
@@ -3291,11 +3291,11 @@
       },
       {
        "id": "D",
-       "text": "Online chat and a callback from a nurse"
+       "text": "Home visits and rides to clinics"
       }
      ],
-     "answerHash": "265e66265bf950448c5abc53",
-     "sealed": "4a1a0e517848c253eec7ec6ca198813cdda9125dbaab1d60823c7237d8b9d37c829c9fb970c45045a5c0f5b6b9db1e"
+     "answerHash": "356f0eb2da9d52d0c9a894c8",
+     "sealed": "1d65dc8787323f3cc4db3c6e38a169aca30bff3fbb553c4d7b21ad8adef1ac3578a190e725b0043374de7a0755aaa6"
     },
     {
      "id": "l7-q5",
@@ -3303,23 +3303,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A doctor visit by phone or video through 811"
-      },
-      {
-       "id": "B",
-       "text": "A text line for emergencies through 911"
-      },
-      {
-       "id": "C",
        "text": "A walk-in clinic or a pharmacy that opens at night"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A nurse callback that you request online"
+      },
+      {
+       "id": "C",
+       "text": "A text line for emergencies through 911"
+      },
+      {
+       "id": "D",
+       "text": "A doctor visit by phone or video through 811"
       }
      ],
-     "answerHash": "171df337506b2c814ced502d",
-     "sealed": "b578622fa92ed9cf8818bc907fdf2e3017bf1c24b82ac12f1f259881921433399b176b"
+     "answerHash": "f3850cc8aa871930714949c4",
+     "sealed": "90c743cf057f5cef6ea129a2cfc58a5288ae97b7f7c76f105167efa3f38a8ec11bc247"
     },
     {
      "id": "l7-q6",
@@ -3327,23 +3327,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Read the lesson again, then decide for yourself what to do"
+       "text": "Look up the symptom online and follow the first page"
       },
       {
        "id": "B",
-       "text": "Call 811 or a provider, or 911 if a life is in danger"
+       "text": "Read the lesson again, then decide for yourself what to do"
       },
       {
        "id": "C",
-       "text": "Look up the symptom online and follow the first page"
+       "text": "Call 811 or a provider, or 911 if a life is in danger"
       },
       {
        "id": "D",
        "text": "Ask a friend to decide which of 2 places fits best"
       }
      ],
-     "answerHash": "4044cba55bc589ccffa41bff",
-     "sealed": "5f743fab9fa91a1b239b446185013396bb92a033147d446c208777e60bd35cdf484c"
+     "answerHash": "de4fab6347bf10caaf48c40c",
+     "sealed": "ec05b1958175746233ff18f220e1a1912fb91f7876900ff5889b6987f9fa52aaa678"
     }
    ],
    "files": [
@@ -3676,19 +3676,19 @@
       },
       {
        "id": "B",
-       "text": "By how urgent the need is for each patient"
+       "text": "By who lives closest to the hospital"
       },
       {
        "id": "C",
-       "text": "By how early they arrived, like a line"
+       "text": "By how urgent the need is for each patient"
       },
       {
        "id": "D",
-       "text": "By who lives closest to the hospital"
+       "text": "By how early they arrived, like a line"
       }
      ],
-     "answerHash": "4b6ef18399c7e1df8097a3be",
-     "sealed": "25e6af8e2b874ecc49b35f7ac40535847cd15901ca724c1410e2b81e774683660ef3d1f2bbff91e38319c54bfd805d2d2931ce"
+     "answerHash": "99de9fad4c506e5dd932eb94",
+     "sealed": "faf288e32378557d40894c58c2dad92148d3e583fcaab520e470a1b63ffdb9dc80a3c63231c59bd546a658a18a421fcef18691"
     },
     {
      "id": "l8-q2",
@@ -3696,23 +3696,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A specialist's office"
+       "text": "A walk-in clinic"
       },
       {
        "id": "B",
-       "text": "An emergency department"
+       "text": "A specialist's office"
       },
       {
        "id": "C",
-       "text": "A walk-in clinic"
+       "text": "An emergency department"
       },
       {
        "id": "D",
        "text": "A hospital ward"
       }
      ],
-     "answerHash": "ddc2eee86eacd462c6db89d1",
-     "sealed": "b133817c2f7b0b5ecda0b160647805e92409d547b0e2834a69e786a45d58bf97289722359ef2e9e6e94bb052ed"
+     "answerHash": "57d9155b3eb4fc4559f92a2e",
+     "sealed": "d9430728faa1fc5d6e82e04695cf6717b7ba5b94bb03d29e66e2268d0afc5cc1e9997af1819898d4c8bd20fe44"
     },
     {
      "id": "l8-q3",
@@ -3744,23 +3744,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Call Health Link 811 and ask them"
-      },
-      {
-       "id": "B",
        "text": "Wait for 2 weeks and then decide"
       },
       {
+       "id": "B",
+       "text": "Search clinic names online and pick the first"
+      },
+      {
        "id": "C",
-       "text": "Call a registry agent in Alberta"
+       "text": "Call Health Link 811 and ask them"
       },
       {
        "id": "D",
-       "text": "Search clinic names online and pick the first"
+       "text": "Call a registry agent in Alberta"
       }
      ],
-     "answerHash": "5f57e72f4ed2f6e43a4200b6",
-     "sealed": "8985f8c0be51c94cffc694fee49f950b090db833625250c60af017bc"
+     "answerHash": "da47aa13d04159a624056576",
+     "sealed": "e2dc34fab8dcc29853f02c9c86a48f5a23ad288a871bde7a1db1e4bf"
     },
     {
      "id": "l8-q5",
@@ -3768,23 +3768,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "People who carry a health card"
+       "text": "Children under 18 years old"
       },
       {
        "id": "B",
-       "text": "Critically ill or injured patients"
-      },
-      {
-       "id": "C",
        "text": "Patients who arrive by bus or on foot"
       },
       {
+       "id": "C",
+       "text": "Critically ill or injured patients"
+      },
+      {
        "id": "D",
-       "text": "Children under 18 years old"
+       "text": "People who carry a health card"
       }
      ],
-     "answerHash": "3fbbb69f1cc508ff31ae388d",
-     "sealed": "e7e99b6afe18f8538f7b42c702211c5db7e73de85c3a593c82c75b18035d72a10c2e9b"
+     "answerHash": "6950e7d94a370a49617d36b9",
+     "sealed": "a0eb531085c237ffabe68f7d1cad1c54ef3eb73ce114171f6db9a617c254b4db781c31"
     },
     {
      "id": "l8-q6",
@@ -3792,23 +3792,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A pharmacy counter in a store"
+       "text": "A walk-in clinic of your choice"
       },
       {
        "id": "B",
-       "text": "A health records office in your town"
-      },
-      {
-       "id": "C",
        "text": "A community health centre in your area"
       },
       {
+       "id": "C",
+       "text": "A health records office in your town"
+      },
+      {
        "id": "D",
-       "text": "A walk-in clinic of your choice"
+       "text": "A pharmacy counter in a store"
       }
      ],
-     "answerHash": "c39e3d154ae1bbcac8ac2fd2",
-     "sealed": "a7009896cd7a1d5908f16e3295db6e236ec9f25c6cfdfdbe51bf53ee5ad0e10e937c353446314df0bbaa7dd9f9df"
+     "answerHash": "373e180e9ad6c33ee94ad279",
+     "sealed": "98a5f790fdaeee0848ace1d1b8e8471c8b5d2a62ce048fb50920979b0452fe5b29563539e5a915d1856bf81e15f9"
     }
    ],
    "files": [
@@ -4145,7 +4145,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The registry agent's list of local doctors"
+       "text": "A phone directory page from a search site"
       },
       {
        "id": "B",
@@ -4157,7 +4157,7 @@
       },
       {
        "id": "D",
-       "text": "A phone directory page from a search site"
+       "text": "The registry agent's list of local doctors"
       }
      ],
      "answerHash": "443c063772babdba7be7d738",
@@ -4169,23 +4169,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Pay a fee or sign a paper form at the registry"
+       "text": "Search online yourself or ask for help from a person"
       },
       {
        "id": "B",
-       "text": "Call 911 or visit the registry in person"
-      },
-      {
-       "id": "C",
        "text": "Write a letter or send a fax to a clinic"
       },
       {
+       "id": "C",
+       "text": "Pay a fee or sign a paper form at the registry"
+      },
+      {
        "id": "D",
-       "text": "Search online yourself or ask for help from a person"
+       "text": "Call 911 or visit the registry in person"
       }
      ],
-     "answerHash": "aa4e311963301608d2d42072",
-     "sealed": "532842de672661f8b5adbd2fa488c15b7c352a4701d84b87daed73f0efe8700f82ebee4de2183d937cbebc15740eef668c60a47bc1119d9a3250"
+     "answerHash": "ac9351f3d6d652e6feb07539",
+     "sealed": "3f3853a7ed561525605e7c1c4d00ff24410d60cd7a22082ef7b4746f244fa52b8455ad1849fa55ed047d84b64621aac22a380bc1fb69aa4afc1b"
     },
     {
      "id": "l9-q3",
@@ -4193,11 +4193,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Health Link 811 phone line"
+       "text": "The Alberta registry agent counter"
       },
       {
        "id": "B",
-       "text": "The 911 call centre by phone"
+       "text": "The Health Link 811 phone line"
       },
       {
        "id": "C",
@@ -4205,11 +4205,11 @@
       },
       {
        "id": "D",
-       "text": "The Alberta registry agent counter"
+       "text": "The 911 call centre by phone"
       }
      ],
-     "answerHash": "d7e53cccaf25557afd9e2d9a",
-     "sealed": "b962dabaa55ebd183ada0171f304ac691c60546c9d11b56d260b65dbc8cea4b34822c7e7a06098d786c7f5887a769046cb696f6158"
+     "answerHash": "7765bc2800d599c63488fafb",
+     "sealed": "aebe7d77564e7a8e44bab76e2712c939767ef6aabd78893c98fe0e9d7501953cc54c93c589c0841c6e73ebb68c9c863c9683a9f80d"
     },
     {
      "id": "l9-q4",
@@ -4217,11 +4217,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Register people for AHCIP"
+       "text": "Assess, diagnose, treat and prescribe"
       },
       {
        "id": "B",
-       "text": "Assess, diagnose, treat and prescribe"
+       "text": "Approve claims, check papers, print and mail cards"
       },
       {
        "id": "C",
@@ -4229,11 +4229,11 @@
       },
       {
        "id": "D",
-       "text": "Approve claims, check papers, print and mail cards"
+       "text": "Register people for AHCIP"
       }
      ],
-     "answerHash": "6488f31a399f14b2b25e97cf",
-     "sealed": "bc9a26513f6a72973bbde58e0851db20b533dc8af9cf31618ae7225cf6fdb20b5101f7cb5fddc296bd0f08158673ec77"
+     "answerHash": "78accad37dee862315874215",
+     "sealed": "3c4dcde5a3282cad00f9fc3b852c69d0e1b2ffcbb28006403aef5aa5a0b983d3e22ca7079a6c4b3f6aed4a659220f699"
     },
     {
      "id": "l9-q5",
@@ -4241,23 +4241,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A new clinic each time you need care"
-      },
-      {
-       "id": "B",
-       "text": "A different provider at each visit"
-      },
-      {
-       "id": "C",
        "text": "A lasting link with your provider"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Care given by whoever is free that day"
+      },
+      {
+       "id": "C",
+       "text": "A new clinic each time you need care"
+      },
+      {
+       "id": "D",
+       "text": "A different provider at each visit"
       }
      ],
-     "answerHash": "e0fe798ce13527efea681e19",
-     "sealed": "22718c4d3e7d2d07f8f3b73b92c77e483caeeee32c5c6b4bd0bf74435e176e41f0d7e37291a981190ce7559276d624229ab4f64badebbcbffb364b503ccd0a8aadbe75c021a9"
+     "answerHash": "e6aedc86741f70895a0a37a2",
+     "sealed": "b1400d0f5ade7260dc98ab561cb68d0a02745ae225858f4a2f203a144852014b27a03a79bb823328f83c99f73b0463a910e1c39358475891b679ee04455ba0dc9cb1792941dc"
     },
     {
      "id": "l9-q6",
@@ -4265,11 +4265,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "How many doctors work there on weekends"
+       "text": "Which patients are booked today and why"
       },
       {
        "id": "B",
-       "text": "Which patients are booked today and why"
+       "text": "How many doctors work there on weekends"
       },
       {
        "id": "C",
@@ -4618,15 +4618,15 @@
       },
       {
        "id": "C",
-       "text": "Most cost more than a clinic visit"
+       "text": "Some may be free of charge"
       },
       {
        "id": "D",
-       "text": "Some may be free of charge"
+       "text": "Most cost more than a clinic visit"
       }
      ],
-     "answerHash": "de11b4461c3afe805619abca",
-     "sealed": "ae34ebfe697613c221b2c82a1585cecbe1497336cb41e8406b96208fd37e4d27eb2bc8b47ced80d7f222038f0aefa78d11f967d3fa81ea33"
+     "answerHash": "b12b84dfd7112246203b89b3",
+     "sealed": "7ea73919e33ba799d74eeb82d161b06d5333098b4b9d1aac6639c61b801f67b6365056f3d5b4783a22c0308a5817d1d1008d8bb5c33eb807"
     },
     {
      "id": "l10-q2",
@@ -4634,11 +4634,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Renewing or adapting a prescription"
+       "text": "Registering for AHCIP at the counter"
       },
       {
        "id": "B",
-       "text": "Replacing a lost health card or a lost licence"
+       "text": "Renewing or adapting a prescription"
       },
       {
        "id": "C",
@@ -4646,11 +4646,11 @@
       },
       {
        "id": "D",
-       "text": "Registering for AHCIP at the counter"
+       "text": "Replacing a lost health card or a lost licence"
       }
      ],
-     "answerHash": "eed69c3d50f5d4b8f8b699d4",
-     "sealed": "0e74be44c9c0738a16a184f6829a9da83870d31b4bd612466cc3a60fd57392c7d68b640a8f13139614c85bbd71d6de2222cae5"
+     "answerHash": "05b8bea8e4fd9a20f3ddbcef",
+     "sealed": "5692daef2a86b935ed69f15564d4a36853037c44a3efa3cdbb4cd360527dc1c6d8f83f3472dee06b81c437f29a3148ddb30072"
     },
     {
      "id": "l10-q3",
@@ -4658,23 +4658,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The drug cost, a clinic fee and a service tax"
+       "text": "The doctor fee, the lab fee and an AHCIP fee"
       },
       {
        "id": "B",
-       "text": "The drug cost, a dispensing fee and set charges"
-      },
-      {
-       "id": "C",
        "text": "The visit fee, the lab fee and a service tax"
       },
       {
+       "id": "C",
+       "text": "The drug cost, a clinic fee and a service tax"
+      },
+      {
        "id": "D",
-       "text": "The doctor fee, the lab fee and an AHCIP fee"
+       "text": "The drug cost, a dispensing fee and set charges"
       }
      ],
-     "answerHash": "5e43f40e6a22d54805a62416",
-     "sealed": "0d008870c71c717c7d5619885e182941af97f94724312e38c5ba0144559a37c5536977"
+     "answerHash": "c48ab8a15a80b40f81c25664",
+     "sealed": "2de2d6a99b0f1582b4d8ef9eed8b011c129995caf407256b5dc3c119eefdd6a4c9898b"
     },
     {
      "id": "l10-q4",
@@ -4710,11 +4710,11 @@
       },
       {
        "id": "B",
-       "text": "A list of the clinic's opening hours"
+       "text": "A list of all the medicines your pharmacy sells"
       },
       {
        "id": "C",
-       "text": "A list of all the medicines your pharmacy sells"
+       "text": "A list of the clinic's opening hours"
       },
       {
        "id": "D",
@@ -5072,7 +5072,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Alberta.ca Account first"
+       "text": "The MyHealth Alberta Account first"
       },
       {
        "id": "B",
@@ -5080,15 +5080,15 @@
       },
       {
        "id": "C",
-       "text": "A pharmacy loyalty account"
+       "text": "The Alberta.ca Account first"
       },
       {
        "id": "D",
-       "text": "The MyHealth Alberta Account first"
+       "text": "A pharmacy loyalty account"
       }
      ],
-     "answerHash": "f3150ecc5dc4426f60f3bba5",
-     "sealed": "8f3533385fabf3cb55cde22806c9a709311865b0252692787e32d6de59bca6d2b50a97fac30640378d5635eac799cf"
+     "answerHash": "f726a13d4b5fe37f78c9ae6a",
+     "sealed": "99aab3eb12cd611f0d19e72c2dc92ac533386f839e2914348a95d8d0b8fde4495b6f51d7e479d78aa26cb78c9b64d1"
     },
     {
      "id": "l11-q2",
@@ -5096,23 +5096,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "My Account Settings"
+       "text": "My Card Payments"
       },
       {
        "id": "B",
-       "text": "My Health"
-      },
-      {
-       "id": "C",
        "text": "My Appointments List"
       },
       {
+       "id": "C",
+       "text": "My Health"
+      },
+      {
        "id": "D",
-       "text": "My Card Payments"
+       "text": "My Account Settings"
       }
      ],
-     "answerHash": "4e92e4064c6a785d9937eab6",
-     "sealed": "3876f42ed134a1b8505dd500465ce8827eea845e840c5139ea449d93cca57c5983f9f7161dd1434ae15f8c0717e2a885244bd50623521a596cc03db7"
+     "answerHash": "e530d9aaf1d15cdf48325ddb",
+     "sealed": "aff3fa099977a7f4279564470c77244a0a33fb554c8f49d76d6abdae753cc93ef2f2f2f5c0d9fdd15a3e334aea6c3f8cc78efae1284fbc07924d40ff"
     },
     {
      "id": "l11-q3",
@@ -5120,23 +5120,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Information about the price of a prescription"
-      },
-      {
-       "id": "B",
        "text": "The list of clinics taking new patients"
       },
       {
+       "id": "B",
+       "text": "The expiry date of a driver's licence"
+      },
+      {
        "id": "C",
-       "text": "Information about upcoming appointments"
+       "text": "Information about the price of a prescription"
       },
       {
        "id": "D",
-       "text": "The expiry date of a driver's licence"
+       "text": "Information about upcoming appointments"
       }
      ],
-     "answerHash": "3018b38ba4f05df45a8d3186",
-     "sealed": "acd518311385560813c6ae81b3ba742fd22d2678f6daeab1320433129afd4b86a3aa3fe24872e3548bb20da729f44d1596d387"
+     "answerHash": "742f74975fb07b3cbce0d5d9",
+     "sealed": "b01d1da00b3848d7d3ab50e198ab42ef7515e101a4021a395e20ff35e6921a45df67cc49da3e681bcc1483bb2576fb69f64954"
     },
     {
      "id": "l11-q4",
@@ -5148,19 +5148,19 @@
       },
       {
        "id": "B",
-       "text": "A parent asking about an adult child's records"
+       "text": "A parent asking about a child's records or card"
       },
       {
        "id": "C",
-       "text": "A teacher who works with the child"
+       "text": "A parent asking about an adult child's records"
       },
       {
        "id": "D",
-       "text": "A parent asking about a child's records or card"
+       "text": "A teacher who works with the child"
       }
      ],
-     "answerHash": "79b2904bb418efa2479830c8",
-     "sealed": "346a14d6b1094205bdd6fbd96ca800013e578ffd27c6ba0ec0ded894f49173f1987f2627b8ae9ed617b5c9b78fefaf55735c"
+     "answerHash": "c0596d1fe869f4cfa01e78a9",
+     "sealed": "4ce840f8a902e438ebf281b764e3b810d648cf65c5d335583b9a9b9ae23a817ff8f9a3d3e9173305f5d47feae0209dcff71f"
     },
     {
      "id": "l11-q5",
@@ -5172,7 +5172,7 @@
       },
       {
        "id": "B",
-       "text": "Write the password on a sticky note"
+       "text": "Leave the account open for the next person"
       },
       {
        "id": "C",
@@ -5180,7 +5180,7 @@
       },
       {
        "id": "D",
-       "text": "Leave the account open for the next person"
+       "text": "Write the password on a sticky note"
       }
      ],
      "answerHash": "3d02b04b597bd0bf9930e6db",
@@ -5192,23 +5192,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A stranger on a health message board"
-      },
-      {
-       "id": "B",
-       "text": "Your provider or a Health Link nurse"
-      },
-      {
-       "id": "C",
        "text": "The Alberta registry agent or a bank clerk"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A friend who works at a pharmacy"
+      },
+      {
+       "id": "C",
+       "text": "Your provider or a Health Link nurse"
+      },
+      {
+       "id": "D",
+       "text": "A stranger on a health message board"
       }
      ],
-     "answerHash": "88fe7c618e0a9504464b1752",
-     "sealed": "3ca3358bbc7da95d940b3ae2c10905d66bd089dac9f2614b6a36871ca12e83d131ec03f5aba040503e2af0cb631e96"
+     "answerHash": "edd6643ac48beffee4e587af",
+     "sealed": "74eda49200eee09e1880e80694dfee9d5a3e9345f1b5967549bd8668ddb027c133c3b526e6b7bcdfc5d275ef3a4d01"
     }
    ],
    "files": [
@@ -5541,23 +5541,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Your health card and an old registry form"
-      },
-      {
-       "id": "B",
-       "text": "Your health card and photo ID plus questions"
-      },
-      {
-       "id": "C",
        "text": "Your photo ID and a photocopy of your card"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Your health card and a library card for ID"
+      },
+      {
+       "id": "C",
+       "text": "Your health card and an old registry form"
+      },
+      {
+       "id": "D",
+       "text": "Your health card and photo ID plus questions"
       }
      ],
-     "answerHash": "369223f77f2a0b98d6cb7994",
-     "sealed": "51fca2af714aa65ed43ae90e41b20fa3167a2c115578c9379f5a0c7d803a189d375a"
+     "answerHash": "ffebf4cc4c10ff11fb047680",
+     "sealed": "a7c154b09427d2a39490433a275ceed3fcf5696a0652b9dd1de3c07190ecd9f8e536"
     },
     {
      "id": "l12-q2",
@@ -5565,23 +5565,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "On the day you pay the bill"
-      },
-      {
-       "id": "B",
-       "text": "In the middle of the visit"
-      },
-      {
-       "id": "C",
        "text": "When you book the visit"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Once the visit is over"
+      },
+      {
+       "id": "C",
+       "text": "In the middle of the visit"
+      },
+      {
+       "id": "D",
+       "text": "On the day you pay the bill"
       }
      ],
-     "answerHash": "562faf674fee02e2afb1de8e",
-     "sealed": "4d832d6a38455d1bdcb214ccea1817dfb5304603d296e71f68b2631316e4667357"
+     "answerHash": "3290991d6fce9dd311fc050c",
+     "sealed": "acf47a9db9aed84ca1904a3a26f061d40418aa0372dee50aff7282ef5b21d6a6f0"
     },
     {
      "id": "l12-q3",
@@ -5589,11 +5589,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "What the clinic charges other patients"
+       "text": "Who else visited the clinic that day"
       },
       {
        "id": "B",
-       "text": "Who else visited the clinic that day"
+       "text": "What comes next and when to come back"
       },
       {
        "id": "C",
@@ -5601,11 +5601,11 @@
       },
       {
        "id": "D",
-       "text": "What comes next and when to come back"
+       "text": "What the clinic charges other patients"
       }
      ],
-     "answerHash": "91adbcbdfe52fe395c3e25a7",
-     "sealed": "0817c27bca05b83221a0a9c7975e9ee7f582b6f0c2f0e6558f2d"
+     "answerHash": "6d164afbb8ab159a6be44b40",
+     "sealed": "8835734405ece812a7bcde60fe952b9c71d4448d87c561ca0691"
     },
     {
      "id": "l12-q4",
@@ -5613,11 +5613,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask for an interpreter"
+       "text": "Register for AHCIP at a registry"
       },
       {
        "id": "B",
-       "text": "Register for AHCIP at a registry"
+       "text": "Ask for an interpreter"
       },
       {
        "id": "C",
@@ -5628,8 +5628,8 @@
        "text": "Show who you are at the front desk"
       }
      ],
-     "answerHash": "851956ea2a04b96518cdaeac",
-     "sealed": "33c47bf822e4f9717e73e965741f1997d987a496d179cfbb67fd5b7e910b6a0a45cb55858127962406"
+     "answerHash": "4c717d3370b7e7fb15162e1e",
+     "sealed": "1e53c159c36887fdb86f227d7c4f7c877128cdfc5793e8b79b62f77878fc91992614679695fbf79f1c"
     },
     {
      "id": "l12-q5",
@@ -5637,7 +5637,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The registry pays for forms and notes"
+       "text": "The Alberta ambulance operator pays for them"
       },
       {
        "id": "B",
@@ -5645,7 +5645,7 @@
       },
       {
        "id": "C",
-       "text": "The Alberta ambulance operator pays for them"
+       "text": "The registry pays for forms and notes"
       },
       {
        "id": "D",
@@ -5661,11 +5661,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Alberta Supports phone benefits line"
+       "text": "The walk-in clinic front desk"
       },
       {
        "id": "B",
-       "text": "The walk-in clinic front desk"
+       "text": "The registry service desk and kiosk"
       },
       {
        "id": "C",
@@ -5673,7 +5673,7 @@
       },
       {
        "id": "D",
-       "text": "The registry service desk and kiosk"
+       "text": "The Alberta Supports phone benefits line"
       }
      ],
      "answerHash": "f188264e93ca3aa05597225b",
@@ -6013,19 +6013,19 @@
       },
       {
        "id": "B",
-       "text": "The Traffic Safety Act"
+       "text": "The Wildlife Act"
       },
       {
        "id": "C",
-       "text": "The Health Information Act"
+       "text": "The Traffic Safety Act"
       },
       {
        "id": "D",
-       "text": "The Wildlife Act"
+       "text": "The Health Information Act"
       }
      ],
-     "answerHash": "2ac21df586d6c0d4139659b6",
-     "sealed": "f4fbd94ce9e7b53b419650dad696b1e2393e1f9804ea07bdd0473526e2ff3e423e"
+     "answerHash": "eaeea17035ae8d9c994af766",
+     "sealed": "d4ae93f859ed8a11945003214e6820dfba32b68c81470c45ba7a371924019535bb"
     },
     {
      "id": "l13-q2",
@@ -6033,7 +6033,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A friend who visits the clinic"
+       "text": "A person who phones about your health number"
       },
       {
        "id": "B",
@@ -6041,7 +6041,7 @@
       },
       {
        "id": "C",
-       "text": "A person who phones about your health number"
+       "text": "A friend who visits the clinic"
       },
       {
        "id": "D",
@@ -6061,15 +6061,15 @@
       },
       {
        "id": "B",
-       "text": "Callers who ask about your health card"
-      },
-      {
-       "id": "C",
        "text": "Staff at a bank who handle your payments"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Other patients in the waiting room"
+      },
+      {
+       "id": "D",
+       "text": "Callers who ask about your health card"
       }
      ],
      "answerHash": "02bd095ca091d970ca2684aa",
@@ -6081,23 +6081,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Within 6 years of the decision"
+       "text": "There is no time limit"
       },
       {
        "id": "B",
-       "text": "Within 60 days"
+       "text": "Within 6 years of the decision"
       },
       {
        "id": "C",
-       "text": "Within 6 days of the decision"
+       "text": "Within 60 days"
       },
       {
        "id": "D",
-       "text": "There is no time limit"
+       "text": "Within 6 days of the decision"
       }
      ],
-     "answerHash": "868ab4baee0644a30681af77",
-     "sealed": "d1bb74f4afe1928bc8a27f3bfdb0ef673d71872e45ae01b2"
+     "answerHash": "d5219d8ebe936c9703c47469",
+     "sealed": "543139e5ac3a6625f9b129f66898711eaecf038b6e26eef8"
     },
     {
      "id": "l13-q5",
@@ -6105,23 +6105,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Share your records with anyone who asks"
-      },
-      {
-       "id": "B",
        "text": "Delete all of your records at once"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Give you a copy with limited exceptions"
+      },
+      {
+       "id": "C",
+       "text": "Share your records with anyone who asks"
       },
       {
        "id": "D",
        "text": "Show you another patient's file"
       }
      ],
-     "answerHash": "79cce6507359eeacb405cb9e",
-     "sealed": "e86fdfd41f6c59170e43734fd544e977546bcbf162d94d851fb4d9"
+     "answerHash": "ba7288309028bf82a4a1fc71",
+     "sealed": "19d1039a949167a319e68a01e8c047af4036ca5b64d8b93df1c953"
     },
     {
      "id": "l13-q6",
@@ -6129,23 +6129,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Save it in a note with your passwords"
+       "text": "Give it when it is needed for your care"
       },
       {
        "id": "B",
-       "text": "Write it on forms that do not need it"
-      },
-      {
-       "id": "C",
        "text": "Give it to any business that asks for it"
       },
       {
+       "id": "C",
+       "text": "Save it in a note with your passwords"
+      },
+      {
        "id": "D",
-       "text": "Give it when it is needed for your care"
+       "text": "Write it on forms that do not need it"
       }
      ],
-     "answerHash": "575efac9f17828c5c23f53e5",
-     "sealed": "cd9a78dab0a6e1dd223bfc38997bcf2a"
+     "answerHash": "ff49d4bacd0f4e075bce116d",
+     "sealed": "9315df9f2272981dd31918a8c947ce28"
     }
    ],
    "files": [
@@ -6497,7 +6497,7 @@
       },
       {
        "id": "B",
-       "text": "A pharmacy in your Alberta town"
+       "text": "AHCIP"
       },
       {
        "id": "C",
@@ -6505,11 +6505,11 @@
       },
       {
        "id": "D",
-       "text": "AHCIP"
+       "text": "A pharmacy in your Alberta town"
       }
      ],
-     "answerHash": "d4cb20b064e31b48e3f187fb",
-     "sealed": "0cd3d66f1617a60a04857695ac9edcb94263beb48927cc0e31216f9335ac9c0360383ce0474a0628c6b9"
+     "answerHash": "c1c8ed61a5deff5942388d2f",
+     "sealed": "1a2064efe4f431066886e7f47e7a3e1506bad08505402bbb68e5cfd00659536e3b1998ae80796ed26efc"
     },
     {
      "id": "l14-q2",
@@ -6517,23 +6517,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Alberta Blue Cross"
-      },
-      {
-       "id": "B",
        "text": "Primary Care Alberta"
       },
       {
+       "id": "B",
+       "text": "Alberta Blue Cross"
+      },
+      {
        "id": "C",
-       "text": "Acute Care Alberta"
+       "text": "The registry in your town"
       },
       {
        "id": "D",
-       "text": "The registry in your town"
+       "text": "Acute Care Alberta"
       }
      ],
-     "answerHash": "4e600474cac0cd187e04085e",
-     "sealed": "27e4d21b4cbd321725b5d4a050c80ecba8b1847b16916af8981ae13689f4171d8846f0968cf868e48a"
+     "answerHash": "a19a441062f9ab9e19ba9080",
+     "sealed": "5e114f728ed5f08f2c218d8f75bf235ed3f1c300c1e04c47618cb831afea3767ce8ab0085ca3c28160"
     },
     {
      "id": "l14-q3",
@@ -6541,23 +6541,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A pharmacy delivery service"
-      },
-      {
-       "id": "B",
        "text": "Alberta Supports"
       },
       {
+       "id": "B",
+       "text": "A pharmacy delivery service"
+      },
+      {
        "id": "C",
-       "text": "The Alberta registry office"
+       "text": "The 911 call centre"
       },
       {
        "id": "D",
-       "text": "The 911 call centre"
+       "text": "The Alberta registry office"
       }
      ],
-     "answerHash": "2e4f60938dd8d384b146b790",
-     "sealed": "d76a3a81a63537d96456189a4e239bd2afc6028dbd2aa0d032185205e9b891a6d8ae463fc7d397e59ef0deaa"
+     "answerHash": "da3300962421f9c3d66eb28a",
+     "sealed": "6178a94a23abd03ab15f043cc3551ae63f5a4bea95d426478f2afba71efc63bb41a522ada62a7dbd47a8127c"
     },
     {
      "id": "l14-q4",
@@ -6569,19 +6569,19 @@
       },
       {
        "id": "B",
-       "text": "The ambulance attendant who treated you"
+       "text": "The ambulance operator that sent it"
       },
       {
        "id": "C",
-       "text": "The ambulance operator that sent it"
+       "text": "The ambulance attendant who treated you"
       },
       {
        "id": "D",
        "text": "The bank that holds your account"
       }
      ],
-     "answerHash": "3b3a4785304d657989ea32da",
-     "sealed": "94f9bc9cf4815c2a0aeb4d3aebbd17d873528efb6f47d4eed3d67ac0b0f1d1ce1835c0185caf4ebbbe7f64b5b9b5724d841e8b809ad945da3e068fe3352c524b24c4827e6a59ba8b586801870601babf21cf9e700c429b397fd41340c76a3c63b12cc4adeb12a504aa1a92b829af9a1d62450e"
+     "answerHash": "c5fd43356b60d13c8ff8ab67",
+     "sealed": "746910fa1efce4bc64ce204aa198aaa30684a987550b6e80f67409c8369b4019bcbc60d7b4fedcd388853fce428a22fef66fdeddee18f65cbddd36c23380300e26927e1389d9397df15cdd03ab3dbe3c8bb322f1b5d249fe89eb6f58cd3edf453add63f913cc6488247aed8611f6949c97a455"
     },
     {
      "id": "l14-q5",
@@ -6589,23 +6589,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Leave old phone numbers on the fridge"
-      },
-      {
-       "id": "B",
        "text": "Throw away bills after you read them"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Keep your numbers on loose scraps of paper"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Keep a one-page plan with key numbers"
+      },
+      {
+       "id": "D",
+       "text": "Leave old phone numbers on the fridge"
       }
      ],
-     "answerHash": "761e70af7a44929483fcb28b",
-     "sealed": "7654326144cb71ac68a4dbdf22f6c36ee018fd56642c1681d78d98be56f940"
+     "answerHash": "87f28951e44414823964337c",
+     "sealed": "b01ee7a334d336f90d4f4849cf8f6c147543f58099db83797690d046103742"
     },
     {
      "id": "l14-q6",
@@ -6613,23 +6613,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Patient Relations team"
+       "text": "The registry office"
       },
       {
        "id": "B",
-       "text": "The AHCIP forms desk"
-      },
-      {
-       "id": "C",
        "text": "The ambulance operator's office"
       },
       {
+       "id": "C",
+       "text": "The AHCIP forms desk"
+      },
+      {
        "id": "D",
-       "text": "The registry office"
+       "text": "The Patient Relations team"
       }
      ],
-     "answerHash": "6cec2ee19358884fd6d80750",
-     "sealed": "fc5f18763209a9042d58dc2ab2c22e88e169946fb410532e8e60e99d27899d8cd1"
+     "answerHash": "35118d3f2d747afc5152673a",
+     "sealed": "6608a8009e3724db2a12180159b462f6121937ef0d84a340d43193dc13565ae27c"
     }
    ],
    "files": [

@@ -450,15 +450,15 @@
       },
       {
        "id": "C",
-       "text": "Residential Tenancies Act"
+       "text": "Rental Terms Agreement"
       },
       {
        "id": "D",
-       "text": "Rental Terms Agreement"
+       "text": "Residential Tenancies Act"
       }
      ],
-     "answerHash": "424dd599582e73757e2f3a15",
-     "sealed": "933bedbbca2260fc4f77b2f80ad68a52b27a1e6c7f9ca783512a438c25878b57ac8271f327844a5e1f9897c6e1363f948766c9ebc9eedcf4509003fde8afd8aad25da1372e5f7194338c60936186be6497b7f0bcc7"
+     "answerHash": "bfb69f187f0ecabe53567af2",
+     "sealed": "a71522f7f04a44facbf82041ef9de6531335c9baabe3272107c532db71435d7e8a9d16c69219b0dcc6187af9172be5a55aad06defb832e0e8b0375644dc9bbcb493ce10672dd872bec849fdc46d96645d108c8ee36"
     },
     {
      "id": "l1-q2",
@@ -466,11 +466,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A room shared with the landlord's own family"
+       "text": "An apartment suite rented from an owner"
       },
       {
        "id": "B",
-       "text": "A hotel room rented for two weeks"
+       "text": "A room shared with the landlord's own family"
       },
       {
        "id": "C",
@@ -478,11 +478,11 @@
       },
       {
        "id": "D",
-       "text": "An apartment suite rented from an owner"
+       "text": "A hotel room rented for two weeks"
       }
      ],
-     "answerHash": "09105a94830285f99c4f4adf",
-     "sealed": "bda79079f08f4a0fa8670ec4d3ff1f5bc8f4f92544a0c65156a0803c4a39dcc64648af648a9af5a2b6787ba6f6b4edd13eb4edb95701a2e71d2e754ebbe8e5c82b6281159e01c58c18cd22a920159494132be86f0da5287c2f6987e4668d7fab"
+     "answerHash": "49bf7508e0c0f2c0b36f6d81",
+     "sealed": "a2aafccf0dc34f0b0110ceb135ac0593b0fcd56c16db94734cac9cd2610f741802160eb195d374e9483a244ddcdf29c26c7a6680d2b1680f684b4a0f78ea0da79f1d5b49fd62f7da445ba7391cc07cc2f738d5c0d39f20748f990528b64b9400"
     },
     {
      "id": "l1-q3",
@@ -490,23 +490,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes, because it is more than 6 months in a row"
+       "text": "No, because it has no kitchen"
       },
       {
        "id": "B",
-       "text": "No, because it is under 12 months in a row"
-      },
-      {
-       "id": "C",
        "text": "Yes, because the hotel owner agrees"
       },
       {
+       "id": "C",
+       "text": "No, because it is under 12 months in a row"
+      },
+      {
        "id": "D",
-       "text": "No, because it has no kitchen"
+       "text": "Yes, because it is more than 6 months in a row"
       }
      ],
-     "answerHash": "a309b435ba42189b0447b9bc",
-     "sealed": "cf423d866cb462e6de9b85ae3c1d7767ab0b09c450aedfaaa966a8fcec36e0f697736144a34ff5f79d8a4db50c571f92fc45dfc81ef0a70bbb26e1d9a8789e7749d6f8c8acb0efaf"
+     "answerHash": "5b9dabc599de10e6ba8e631e",
+     "sealed": "c4f71cf7408e9128bb6250e56208af4d36056228ccbd28e93a0a112f755ebd9fb03b883adfd15e2564a35f017a103625d0fd24134b849bbb49f314fabb1fa5d137d9232060265ba9"
     },
     {
      "id": "l1-q4",
@@ -514,23 +514,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It decides who is right in a dispute"
+       "text": "It writes notices for learners to send"
       },
       {
        "id": "B",
-       "text": "It gives general legal information, not legal advice"
+       "text": "It decides who is right in a dispute"
       },
       {
        "id": "C",
-       "text": "It gives legal advice, not information"
+       "text": "It gives general legal information, not legal advice"
       },
       {
        "id": "D",
-       "text": "It writes notices for learners to send"
+       "text": "It gives legal advice, not information"
       }
      ],
-     "answerHash": "70d7ca10dd8c749ac25a2a80",
-     "sealed": "c605f3b6bcd05716f31b6d20350ee14d4ea45f195655bf480404e92a1d8676707e0384c6b53d25bbe649941d6ebf7f1fcbb20a673673595099a065c27b111cf5b55f319300af503922b48c2044abc74079649948250d50a86a0ae418385a51cb673da84b2fb9b74411e492407f983a63a26b23ddf91d95769b93ff88ed"
+     "answerHash": "1e4717face7241b277954a21",
+     "sealed": "f0a52ed6b3483a4f606089ad14dcc4eae13e8474cee53117e153b120c33288ffe980ab60ff2b3a107bd670583bb68d411ab20ca6359fc871471630f40838f3842dec6b7d3190c814f9fb1a7a7134ba96cdf88577b6b49411f506bb4626319b719fe36da9a0b1bc6d64b607decd47232206d803a4f1b387b888c9bea43a"
     },
     {
      "id": "l1-q5",
@@ -538,23 +538,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Alberta Land Titles Office"
+       "text": "A civil enforcement agency in Alberta"
       },
       {
        "id": "B",
-       "text": "The Court of King's Bench office in your district"
-      },
-      {
-       "id": "C",
        "text": "The Service Alberta Consumer Contact Centre"
       },
       {
+       "id": "C",
+       "text": "The Alberta Land Titles Office"
+      },
+      {
        "id": "D",
-       "text": "A civil enforcement agency in Alberta"
+       "text": "The Court of King's Bench office in your district"
       }
      ],
-     "answerHash": "aa0c41cd7e5c5f49eb713cd6",
-     "sealed": "9b1ea1da08932c11ffff1820a40a8b653db4d13850bf3fbd5b6dd21e7ffcffd9369c160c3afdc123cf8954f7b688c7ca1093ddfc92d243796f0db69430c8ce65dbbdb9021ff6e48f8587a176e5e5a1"
+     "answerHash": "822d0c29a21c1ddf22842118",
+     "sealed": "035fe8c9fb28c58082fccd6d7887e3ed3ea1d007350c8a28fbd3024be10a7dbb28a73a92b3ad53950e2cac0cdf91c684ffa05f545ff42a1b57173c720e9144f298092c98719217c94f3d795a995927"
     },
     {
      "id": "l1-q6",
@@ -562,11 +562,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The building where you live and sleep"
+       "text": "The person who owns the whole home"
       },
       {
        "id": "B",
-       "text": "The person who owns the whole home"
+       "text": "The time that you rent the place"
       },
       {
        "id": "C",
@@ -574,11 +574,11 @@
       },
       {
        "id": "D",
-       "text": "The time that you rent the place"
+       "text": "The building where you live and sleep"
       }
      ],
-     "answerHash": "967f65b7a3e66e4c3dc6f49b",
-     "sealed": "54aa3b42b9dae8105b135f7215e48d08859c8ce5ffc58752b67b198cdb729da3eac9adc4c234f8b40d89e6e100f81458018a3c64035e7b9c41345be7"
+     "answerHash": "e8e7c03d80b5b0380b1a0731",
+     "sealed": "ba24bd566506944c90f159790117c1a4d7685dfdcd0e72019f5bd396a6d872920ad22007f4c534cccf91f2861611877b2f79137e8823c8f33e7b0724"
     }
    ],
    "files": [
@@ -917,19 +917,19 @@
       },
       {
        "id": "B",
-       "text": "By a signed paper"
+       "text": "By how both sides act"
       },
       {
        "id": "C",
-       "text": "By a phone call recorded by the landlord"
+       "text": "By a signed paper"
       },
       {
        "id": "D",
-       "text": "By how both sides act"
+       "text": "By a phone call recorded by the landlord"
       }
      ],
-     "answerHash": "2e00989d95709fec819d4d58",
-     "sealed": "48ee36e5c1d974d6ec8f4b314dcd7800316cc1556075e1e275db6759a4a24b20503786742bfe332a8f19384519732b469b80e77dfc8e7da19c6c7158aab74c9f8b36a53144df14f49f03b5d96a91bdb590cdc6f1138b"
+     "answerHash": "a8c06d00267825f347f82be9",
+     "sealed": "54520b6e54c28b97b52f21921ca5dd63c969d0e8a0abe4f37f3eefb63155e9f1972d1e13b9a8969d1661f05385d5791cb6477a85cc3c7bfe78027a7127853ac909a53ff4f93c88f434acd33514e3f73e8aba64481838"
     },
     {
      "id": "l2-q2",
@@ -937,23 +937,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "21 days"
-      },
-      {
-       "id": "B",
-       "text": "7 days"
-      },
-      {
-       "id": "C",
        "text": "30 days"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "60 days"
+      },
+      {
+       "id": "C",
+       "text": "7 days"
+      },
+      {
+       "id": "D",
+       "text": "21 days"
       }
      ],
-     "answerHash": "728978edfd6b6fb9f1a04b20",
-     "sealed": "e544a4e0d88aa2713fe8c140371a990b04a9fc0cb3fd10077f1a5165d8847ac1e27a23ddf713afc8207c4d7a7d3f077e71fa68af4369abbaf912208e051f146d60e84d19cfbc4dbd426b"
+     "answerHash": "c219c86b4f93cce3ac875594",
+     "sealed": "139a76a460abf21adf22f754797546f981369229d759ceed35e2d3107f8c05833abbe3969ffc15e1f74eadd783a8142b6e94f459ad81fe1d2dc8e97b18008f9057bfaf6771f144c4c9f5"
     },
     {
      "id": "l2-q3",
@@ -961,23 +961,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "21 days"
+       "text": "30 days"
       },
       {
        "id": "B",
-       "text": "7 days"
+       "text": "21 days"
       },
       {
        "id": "C",
-       "text": "30 days"
+       "text": "7 days"
       },
       {
        "id": "D",
        "text": "2 days"
       }
      ],
-     "answerHash": "a6fed97881634ad80524919e",
-     "sealed": "05745d6a91f767bcf9e369b47f3027fb9c4b4cb069921507b148e0f7ddfdf01012879418243f4a04cdcd2c2f57c20712db11ac043df4c52d2606ba0f4fd1be2f985cf807567d31d86c4d5a196333"
+     "answerHash": "24316ce1bb362a022027098f",
+     "sealed": "6378a70b166fe581b836667c8d087d78e0b6e8de17d696e46b2f704a3844ef4a37ecf3e263af28b3c13a976923f07a14cb3424c1fd2bbf1003141730eeda0c14b73d936b28207312b4741fde1b6d"
     },
     {
      "id": "l2-q4",
@@ -985,23 +985,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The tenant gives up all of the rights in the RTA"
+       "text": "The landlord may enter at any time with no notice"
       },
       {
        "id": "B",
-       "text": "The tenant gives up the right to a deposit refund"
+       "text": "The tenant gives up all of the rights in the RTA"
       },
       {
        "id": "C",
-       "text": "No smoking inside the suite"
+       "text": "The tenant gives up the right to a deposit refund"
       },
       {
        "id": "D",
-       "text": "The landlord may enter at any time with no notice"
+       "text": "No smoking inside the suite"
       }
      ],
-     "answerHash": "f5f91027ba692954c75a0fe2",
-     "sealed": "a0d9b7d1760ef46f09d9adb90132f9c473e74dd311e30d756e57392aacb9b0157b9f02e81b23dbc1fe84b7e78012f51ccf4206c0d6319ecbe013b69bee9190762698e80380247b"
+     "answerHash": "f4679013c5c6079ea76f5d33",
+     "sealed": "bacab73a9ddc77ed76dab5e2187f7240fbd91412ac5cfcccca49b9dacb94f1d0fde48131ab0c3683dac2c0ad39e43065e779c5a94af98cb01061153fd30c435b215721d8b50397"
     },
     {
      "id": "l2-q5",
@@ -1009,7 +1009,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It lets the landlord change the rent any time"
+       "text": "It is proof of what both sides agreed"
       },
       {
        "id": "B",
@@ -1017,15 +1017,15 @@
       },
       {
        "id": "C",
-       "text": "It ends the need for inspection reports"
+       "text": "It lets the landlord change the rent any time"
       },
       {
        "id": "D",
-       "text": "It is proof of what both sides agreed"
+       "text": "It ends the need for inspection reports"
       }
      ],
-     "answerHash": "fbddbc8d79aac13037460668",
-     "sealed": "55f00995abd2be6b3c0eda2287879a727125e937575dce7462d5b8a7596884751ba36943c8e938e688123553ddca39e21a71f9037b48d5b180c6facaee7a54a441f19ce53c08"
+     "answerHash": "f7aa827f23739cbdb00d23c0",
+     "sealed": "fd421b206870dd1b40a9177f4c595d9983781607d3fc06f2304d345fd193da4a4a40521cb81aa442c02dcf27226e7adfa85cc004437ba3ffc2ceaefe721c464f7f9a7f3f9c78"
     },
     {
      "id": "l2-q6",
@@ -1033,7 +1033,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A mailing address and a physical location"
+       "text": "The tenant's bank account and phone number"
       },
       {
        "id": "B",
@@ -1045,11 +1045,11 @@
       },
       {
        "id": "D",
-       "text": "The tenant's bank account and phone number"
+       "text": "A mailing address and a physical location"
       }
      ],
-     "answerHash": "23a3d3fec81597cb0f836a7c",
-     "sealed": "4358a2018c82bced115ebb355f0b5a11869398f478feee27949c807d8113106473f9c5acbbca44cbce85665c77970a936641d680cbddf0469b6a6501b352903e1047f6b9efe29253d491bf011b7e2c"
+     "answerHash": "603e09ca5a5ed9eec27d2753",
+     "sealed": "56f995a8b5d51c1b8b96f5f2db945c2e19353225759c867fe6a0d36c4fcaea09e07130cf03a50a2d7ae83c8a0cbc58400be68c1d7e2bc912246aa37ee3fb202eb69d93d1e0e04ce3d92a109a061c77"
     }
    ],
    "files": [
@@ -1381,7 +1381,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A set start date and a set end date"
+       "text": "A yearly review"
       },
       {
        "id": "B",
@@ -1389,15 +1389,15 @@
       },
       {
        "id": "C",
-       "text": "A start date and no end date"
+       "text": "A set start date and a set end date"
       },
       {
        "id": "D",
-       "text": "A yearly review"
+       "text": "A start date and no end date"
       }
      ],
-     "answerHash": "c298e69c17295fc7bee8823f",
-     "sealed": "198614b57f60c09f967f4d844e1a46dcaa16c3ad69e3f9cca38139b8d052eea442a1cf730e924bf224"
+     "answerHash": "957429f5edbfed5fdd95f8a0",
+     "sealed": "3bd490945782ace036c1f94c79566c6eba1a501ac0b993a9a4398d008cb45869bd55ac2e39d1284a9b"
     },
     {
      "id": "l3-q2",
@@ -1405,23 +1405,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A tenancy of exactly one year"
-      },
-      {
-       "id": "B",
        "text": "A tenancy with a start date and no end date"
       },
       {
+       "id": "B",
+       "text": "A tenancy with no deposit"
+      },
+      {
        "id": "C",
-       "text": "A tenancy that ends on its own after twelve months"
+       "text": "A tenancy of exactly one year"
       },
       {
        "id": "D",
-       "text": "A tenancy with no deposit"
+       "text": "A tenancy that ends on its own after twelve months"
       }
      ],
-     "answerHash": "337844f90b43a66b37bed2f8",
-     "sealed": "a0e313daacd92f03e4af18720304f48bb58364a126ad19b1d4de160c7a329c6784a39526ec054ea5ac913bbde057fd70fc637bfcca0061918589"
+     "answerHash": "fb15b0f3ec78b7c61827d813",
+     "sealed": "b0c3d8cdeaef3754c111aaaac572a244d0e029c747ad83138c61c8a11b9400c0fd1c85fe8c67a20aa6868641bfd13569f7a02204650a56dee379"
     },
     {
      "id": "l3-q3",
@@ -1453,23 +1453,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "8 a.m."
-      },
-      {
-       "id": "B",
-       "text": "6 p.m."
-      },
-      {
-       "id": "C",
        "text": "Midnight"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Noon"
+      },
+      {
+       "id": "C",
+       "text": "8 a.m."
+      },
+      {
+       "id": "D",
+       "text": "6 p.m."
       }
      ],
-     "answerHash": "0b083351624067f71a64d5cd",
-     "sealed": "b1b5dfe022f1354e662a0bd6d02fb601ea79cd64b9cd8db2ec9633e9659f2a76c2367b8af8b244a35c5832850ef8d192b2230057f4ebb94e9b3d81b23fe061e5bca72e50163eb1d5bb5f64a4306caa12f9d52c251ad9"
+     "answerHash": "799d6212a8b0c49d50f58a69",
+     "sealed": "8f837859c116732d380a6ac86965a318b8b99847b51bcd4de1a023011bd15a3b95527fdf54d5beaee5c90c7a8f1f256f472b75073e09fa01b62f8373c8be5c23aed61d22c3b453acdbf1747c1d5f4b2dc8252e695e09"
     },
     {
      "id": "l3-q5",
@@ -1477,23 +1477,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A month that starts on the day the agreement sets"
+       "text": "A period of 30 days"
       },
       {
        "id": "B",
-       "text": "A period of four weeks"
-      },
-      {
-       "id": "C",
        "text": "A month that must start on the 1st"
       },
       {
+       "id": "C",
+       "text": "A period of four weeks"
+      },
+      {
        "id": "D",
-       "text": "A period of 30 days"
+       "text": "A month that starts on the day the agreement sets"
       }
      ],
-     "answerHash": "9107911b86c58a4d0e5192e0",
-     "sealed": "c85bf9bb7fdab21aa7b39e57c4f21eba2386ac32c0c13356a9a38e09fad1b81a706b55faeaf74e3d044ad1c1d021e54c0c62dfff2add1445dc1ab57bb184e7b7cc7eff3a86da20fd6e7e65fbdff91c"
+     "answerHash": "b7fc2f8b0f1c9fab44e968f6",
+     "sealed": "6f91bb22156c56b7613ae378b22fbb87cead861d474d3dc2b6089e9eb3a7291d63952f2902318e49faadd195c6492260720bb982b5a1a64309743f63a4fbecff305f0944fda4be416e6ad001d56763"
     },
     {
      "id": "l3-q6",
@@ -1501,23 +1501,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "No, it is against the law"
-      },
-      {
-       "id": "B",
        "text": "Yes, it is a best practice but not a duty"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Yes, the RTA requires it and a fine follows if it is skipped"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "No, it is not a good habit at all"
+      },
+      {
+       "id": "D",
+       "text": "No, it is against the law"
       }
      ],
-     "answerHash": "3bf462c8e506791ecba305bc",
-     "sealed": "11023d1634f90f64268b660d00cf809fcfb68ee263f75a7ee3d2b89d65d1d9e82de40341cf7afbc8ae8726f5cfec08f847f7ce32efd5b26a4ce5696ead139428fe579e105faf85ee97fb"
+     "answerHash": "48330a70ecc88c8d5723a83f",
+     "sealed": "0123ad38c3c06912a36d012620c17a5b5e6701794d22cef017071b2eff90781e5473b3fc555f42ed9ba909c18696a3f33e7ab223292a61e21baaf4bd8949f4d61438a7da2fc40004e403"
     }
    ],
    "files": [
@@ -1853,19 +1853,19 @@
       },
       {
        "id": "B",
-       "text": "One month's rent"
-      },
-      {
-       "id": "C",
        "text": "Two months' rent at the start"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "The whole year's rent"
+      },
+      {
+       "id": "D",
+       "text": "One month's rent"
       }
      ],
-     "answerHash": "ebf233f2f077b49e8bf06a30",
-     "sealed": "8049e413b547d0d211abc78db1e290fed4bca5138f9bd0cef21640be5187940484a40dc9026191b93ba6ee8ed8a01b7e2bc4f6b280f9e7dd8767cc3cd031"
+     "answerHash": "f4ea4b6f8269c75e3367ea0f",
+     "sealed": "cd71e5da9b180d2396f9aa2d888b53a5683770bb65da19655c42461dfc1d1dcc51bb29561342eabd460800f95f0031d843ee992ee3dd258a50ca98afbf36"
     },
     {
      "id": "l4-q2",
@@ -1873,23 +1873,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "CA$2,400"
+       "text": "CA$400"
       },
       {
        "id": "B",
-       "text": "CA$1,600"
-      },
-      {
-       "id": "C",
        "text": "CA$800"
       },
       {
+       "id": "C",
+       "text": "CA$2,400"
+      },
+      {
        "id": "D",
-       "text": "CA$400"
+       "text": "CA$1,600"
       }
      ],
-     "answerHash": "2022375222416d1f42066927",
-     "sealed": "5a6c43b6709c69c21dc5ef01d0f12499b772844b7c750c6a370426ddd6b7ea1b3e92821163b8437f49dce480012dc8"
+     "answerHash": "d511a8bee119158962a1be85",
+     "sealed": "2243b05616db96d8f5ecc5d59eb3b7d09fc3464e83f64ef189c8857a64296bc311238edc6452f33264544c12ef9db4"
     },
     {
      "id": "l4-q3",
@@ -1897,23 +1897,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It goes up to CA$950"
-      },
-      {
-       "id": "B",
        "text": "It goes up by CA$25"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The tenant pays a top-up of CA$50"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "It stays at CA$900"
+      },
+      {
+       "id": "D",
+       "text": "It goes up to CA$950"
       }
      ],
-     "answerHash": "bd6c58783fbf900163704281",
-     "sealed": "1057142ccd8e99df5ffc79f9fd057fe11fe8d43e5b40dc9a17b4c92a44b2bc1caa0ef6f2d8ef1aba78ae34b50ecf0fa8d8b3b951319f995624ffa662584b5f68b45dbc6ab9495119a1"
+     "answerHash": "87a90ee73f4fbcdacdc6e6d1",
+     "sealed": "441d9ccd3cd2b95082d0094a923cef8217d8e0256c3aa910167d2ab94cd768835c3c770d1bab8b2557c3a7cf93e0e7b7bd547c0fdfa249a331b1311df204280768c6599db8c6c7e888"
     },
     {
      "id": "l4-q4",
@@ -1925,15 +1925,15 @@
       },
       {
        "id": "B",
-       "text": "10 banking days"
-      },
-      {
-       "id": "C",
        "text": "One year after move-in"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "30 days from move-in"
+      },
+      {
+       "id": "D",
+       "text": "10 banking days"
       }
      ],
      "answerHash": "15e1f4106fe5ee09a18ee82b",
@@ -1945,11 +1945,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A loan account at a credit union in Alberta"
+       "text": "An interest-bearing trust account in Alberta"
       },
       {
        "id": "B",
-       "text": "An interest-bearing trust account in Alberta"
+       "text": "The landlord's chequing account at a bank in Alberta"
       },
       {
        "id": "C",
@@ -1957,11 +1957,11 @@
       },
       {
        "id": "D",
-       "text": "The landlord's chequing account at a bank in Alberta"
+       "text": "A loan account at a credit union in Alberta"
       }
      ],
-     "answerHash": "d828a048a87f2899e8ec662f",
-     "sealed": "f846fa8423ef786a07b28582be0bbf1242a3d6faaa97525723eebefde7b20ac0bdabf7cfb072bba367346c0ef2496f10eed94950db5c9991880d844c441f21dcca05f9fe078e857f7d7c17e9d3a539fa66af478d3fa58d364089a860201e4e28b73e32f59f838533ed99c2dbfa7decf144b3210c49134dd1ba43a8d573"
+     "answerHash": "361685f08b7c0b695e310a23",
+     "sealed": "0c13664fb85c6eeb1b650dad33297bd8df60f1c7874f4d9b77e0627ae84a51825347590817b5c040cd0d3f5e247a37eeb9ae6afdb5416664b01d989a8e5fffc41f419f5e2a23b11432aebff6c8e23bbc4b28d9c68fdf2d27ea9a11b6f39b8205ce9fa951ab5aba1ed533b6a1155e90c72d9540746303dd9963bde4c2a5"
     },
     {
      "id": "l4-q6",
@@ -1973,19 +1973,19 @@
       },
       {
        "id": "B",
-       "text": "A refundable fee"
-      },
-      {
-       "id": "C",
        "text": "Part of the rent and separate from the deposit"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Part of the deposit that is returned in full later"
+      },
+      {
+       "id": "D",
+       "text": "A refundable fee"
       }
      ],
-     "answerHash": "9fcb399fc00b2a073a355930",
-     "sealed": "dfcbcd02e625dde380792f7cf9527ca28b46d1fdc6c96c898938e213a4f25a895709619c8d82976be43e921282e3d2a6a4bc46cf123580d2ad8b2abc1b"
+     "answerHash": "153f1b602296505ddeccc9f4",
+     "sealed": "27fe21ad59bcdbaa4b21b31713d69340bfcf99f504a14e76149aeb2ce202c3b3c66b41f0b07579a8f04555d313d9964fcc5c5c33e50ff4020e3fd535cc"
     }
    ],
    "files": [
@@ -2321,23 +2321,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A burn mark on a counter"
+       "text": "A broken window"
       },
       {
        "id": "B",
-       "text": "A large hole in a bedroom door"
-      },
-      {
-       "id": "C",
        "text": "Paint that fades slowly over time"
       },
       {
+       "id": "C",
+       "text": "A large hole in a bedroom door"
+      },
+      {
        "id": "D",
-       "text": "A broken window"
+       "text": "A burn mark on a counter"
       }
      ],
-     "answerHash": "ae404c9511dc52f7d6bce494",
-     "sealed": "06595a9ac297d239300e32887342b40c29f6b5b40cce9cdd958160186479cd7f00b70106258cea463db7bd5f39ff683525b6808b3b922fe256c9e05dbebedbbe58a99df2b1"
+     "answerHash": "440667ce80c5507bdd82d653",
+     "sealed": "3adb90b1bb0580ce43d4b94a213157a6e39be070a529da2a0843a513f0c2f1d38b30a0bd8bea31a410d031a89389342e2b3fa4e8b606a7a1e289bcf6d71af42762aa70fba2"
     },
     {
      "id": "l5-q2",
@@ -2345,7 +2345,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Within 3 days"
+       "text": "Within 30 days after the tenant gave up the home"
       },
       {
        "id": "B",
@@ -2353,15 +2353,15 @@
       },
       {
        "id": "C",
-       "text": "Within one year"
+       "text": "Within 3 days"
       },
       {
        "id": "D",
-       "text": "Within 30 days after the tenant gave up the home"
+       "text": "Within one year"
       }
      ],
-     "answerHash": "a495152369cafd9edb18da28",
-     "sealed": "4604506ded1e9d5656313c43a0be7673ff0e39f39554ee04747e6051cb2a33ad842a663840e8b0681f225858fedd7210091b07ed2a8d05d18ff3e1d4"
+     "answerHash": "cb69f26ea076d3732fc2778a",
+     "sealed": "3c202b063c8bcdc03a1f8deab64de521f0a554fee4521471516571aa66518a6d6216ca4b1274777f34d0a27cb51aadbe5ef4b5a70bc0e551c83279c5"
     },
     {
      "id": "l5-q3",
@@ -2369,11 +2369,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A forwarding address in writing"
+       "text": "A rent increase notice"
       },
       {
        "id": "B",
-       "text": "A new lease"
+       "text": "A forwarding address in writing"
       },
       {
        "id": "C",
@@ -2381,11 +2381,11 @@
       },
       {
        "id": "D",
-       "text": "A rent increase notice"
+       "text": "A new lease"
       }
      ],
-     "answerHash": "f2a891071367594a63ade640",
-     "sealed": "68a810362b38ba1f79ee8fe7483b6c248af04d2c698cc37c0bc9f9a8c9a15b5631d2a5869d0aab487b8755df8500c890ff465942876b5e5b6426492cda20a8"
+     "answerHash": "2b95e7be76020c8b4badd551",
+     "sealed": "f066781c53c51244c6ad06c7b86b01ba11df4c74daf34e2e53da25cf04a7d269fec03128ab4e0ad643237898f0f6e84b09dacde63058c0376fd71268e4c8ed"
     },
     {
      "id": "l5-q4",
@@ -2393,7 +2393,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It is paid to the government"
+       "text": "It is a fee for the landlord's time"
       },
       {
        "id": "B",
@@ -2401,11 +2401,11 @@
       },
       {
        "id": "C",
-       "text": "It must stay in the bank for ten years"
+       "text": "It is paid to the government"
       },
       {
        "id": "D",
-       "text": "It is a fee for the landlord's time"
+       "text": "It must stay in the bank for ten years"
       }
      ],
      "answerHash": "dcc3b9410472edd1bc9de772",
@@ -2417,23 +2417,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "To the government"
-      },
-      {
-       "id": "B",
        "text": "Once, at the start, when the deposit is first paid"
       },
       {
+       "id": "B",
+       "text": "To the government"
+      },
+      {
        "id": "C",
-       "text": "Each year, or at the end if both agree in writing"
+       "text": "Monthly, with the rent"
       },
       {
        "id": "D",
-       "text": "Monthly, with the rent"
+       "text": "Each year, or at the end if both agree in writing"
       }
      ],
-     "answerHash": "d75fc0cef96fc86467eec1d7",
-     "sealed": "95536aa8c9d4e421dedca082eaf981f9cddef2d3cec5da96a5aaa8392ea5e90efdffb10f1aaa8d952299a6f73c168880a375ce4acdef6fb22822e19678a63eeff7d1aea1110d79b2c1b5d195226dbc1b58c39af2d9a04e17b95a1c5017765877f7"
+     "answerHash": "db0c0938b2f7a2e780f06298",
+     "sealed": "63c3b9404e7ecda72cd41731bd6a445626497c4325f592f0c9455755b9277648ab25614dba93c41a2222d10b80efc6ea6bb2bd45ed2218367983ede08c9d23b738512447cadf90037e7e3dc29af362d78637a69ede947166596dbd7e51829997fb"
     },
     {
      "id": "l5-q6",
@@ -2441,23 +2441,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A printed rent receipt book"
-      },
-      {
-       "id": "B",
-       "text": "A phone app for rent receipts"
-      },
-      {
-       "id": "C",
        "text": "A paper bank book kept by the landlord at home"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A printed rent receipt book"
+      },
+      {
+       "id": "C",
        "text": "An online interest rate calculator"
+      },
+      {
+       "id": "D",
+       "text": "A phone app for rent receipts"
       }
      ],
-     "answerHash": "fc0a05a15e097f16b26d2fd0",
-     "sealed": "a0b6a9d12dcbcb9da7eaeaecff030131887886799546b6c821047a00a6e6f80e81051a8dacacb4ad2232973ea4665be74b2bbfe6547f2c98ea4057f52f771e2c97c8fc591a"
+     "answerHash": "bf48fb1c2b341e7ce6e4ea40",
+     "sealed": "5803d4215ddfbb32787ff91d36a247329bd5aaaaf6bd2b20a43beba024cf102a879eb22dd399e15457bcf670bca25aa4982a0a1e8b8c14c8f50f767fe468b19fe15fe20bda"
     }
    ],
    "files": [
@@ -2797,23 +2797,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "One at move-in and one in each rent month"
-      },
-      {
-       "id": "B",
-       "text": "One at move-out"
-      },
-      {
-       "id": "C",
        "text": "Three, one at each year's end and one at the start"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Two: one at move-in and one at move-out"
+      },
+      {
+       "id": "C",
+       "text": "One at move-out"
+      },
+      {
+       "id": "D",
+       "text": "One at move-in and one in each rent month"
       }
      ],
-     "answerHash": "cc8649679913dca386d7f208",
-     "sealed": "e54f75fb8b0796c59a1b8b8d769e5e14ed663d55065aa6c6f0a0c04a605c11e71c658f647f4f2d71d124f5c320f048ac7264fe"
+     "answerHash": "938f34b50da0bcf2f883e445",
+     "sealed": "3aaf412419d6662910cba082f57aa5767d4f861e05bb7dee429b3f3756bfb8236d7a2ee13c62b5e4b4cb9d366c970ad985fe45"
     },
     {
      "id": "l6-q2",
@@ -2825,7 +2825,7 @@
       },
       {
        "id": "B",
-       "text": "Within one month before or after the day"
+       "text": "Within 3 days before the day, but not after it"
       },
       {
        "id": "C",
@@ -2833,7 +2833,7 @@
       },
       {
        "id": "D",
-       "text": "Within 3 days before the day, but not after it"
+       "text": "Within one month before or after the day"
       }
      ],
      "answerHash": "5993d8fa98d7065e561f5613",
@@ -2845,23 +2845,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "30 days"
+       "text": "One year"
       },
       {
        "id": "B",
-       "text": "At least 3 years after the tenancy ends"
+       "text": "30 days"
       },
       {
        "id": "C",
-       "text": "One year"
+       "text": "At least 3 years after the tenancy ends"
       },
       {
        "id": "D",
        "text": "Until the next rent increase is served on the tenant"
       }
      ],
-     "answerHash": "27a23184d76f93cbf90578d0",
-     "sealed": "daff9e519326c0e0963d195911f52b75d20c724335e00a00a4194321f0fe61055a20d917e4cdd30c2b9e2f5a06b2e041129491"
+     "answerHash": "105825f07b08446c87b475aa",
+     "sealed": "aa20c986e4742d2d0c65cc6d0a92fd0f23b9e205a50756dd1b970ec3b5429b732ea5a756cea898f438d4a98da28224c48f9ea4"
     },
     {
      "id": "l6-q4",
@@ -2869,7 +2869,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "When the tenant is at work"
+       "text": "When the home is empty, unless both agree otherwise"
       },
       {
        "id": "B",
@@ -2877,15 +2877,15 @@
       },
       {
        "id": "C",
-       "text": "When the home is empty, unless both agree otherwise"
+       "text": "When the tenant is at work"
       },
       {
        "id": "D",
        "text": "When the landlord is away"
       }
      ],
-     "answerHash": "dd982a32fc173c469614a977",
-     "sealed": "81ad2997551b4166a0a84f4f8df7985f074b198625d734917d2df0886b66a93ed6e7acef13ba003f887a3bbe8706a6f71691d3cfb602a46b72d4adb19a937cfe895d15ffb9180fb99370c400a4c1841710ba151940a7d1d607c71cfd4bca4eb499"
+     "answerHash": "88af98a74c49fddc5c276051",
+     "sealed": "a7ed53f53463f50d9326b34d950c65b11124f1e0200f41949c8f7dac482e1d5b7169e96f938ca91d8aa9efd686f13090e78ade69f04429e8b93c9a49ddd4cd63be66a9fc6e04b78bea2b5c79dfcee631598bae2290f2b17e54a01a34b2d740792e"
     },
     {
      "id": "l6-q5",
@@ -2893,15 +2893,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "A rent increase"
+       "text": "A waiver of the deposit, signed at move-out"
       },
       {
        "id": "B",
-       "text": "A new lease"
+       "text": "A rent increase"
       },
       {
        "id": "C",
-       "text": "A waiver of the deposit, signed at move-out"
+       "text": "A new lease"
       },
       {
        "id": "D",
@@ -2921,15 +2921,15 @@
       },
       {
        "id": "B",
-       "text": "Texting the landlord and keeping no copy"
+       "text": "Skipping the walk-through"
       },
       {
        "id": "C",
-       "text": "Painting the walls a new colour before the move-out inspection"
+       "text": "Texting the landlord and keeping no copy"
       },
       {
        "id": "D",
-       "text": "Skipping the walk-through"
+       "text": "Painting the walls a new colour before the move-out inspection"
       }
      ],
      "answerHash": "5c5dd3a1f7104310fdfd38a0",
@@ -3269,7 +3269,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "At least 365 days"
+       "text": "At least 6 months after the notice"
       },
       {
        "id": "B",
@@ -3277,15 +3277,15 @@
       },
       {
        "id": "C",
-       "text": "At least 6 months after the notice"
+       "text": "At least 90 days after the notice"
       },
       {
        "id": "D",
-       "text": "At least 90 days after the notice"
+       "text": "At least 365 days"
       }
      ],
-     "answerHash": "548658074837c0907d162d80",
-     "sealed": "94cfb46b183b9d142db024a88b192f56903218e4f278f68da343e9ee0a68fb444ea7fa5b0fe6b1c3b3a08e143ff0f295b3dc9c2dfc7169eada70"
+     "answerHash": "6a2e821f767657d5cef70dc2",
+     "sealed": "11da396b3c0df0beb4fdf217e862c64bd0883ae10287be8b0fcb73e4b94249e5e4195fd0671992835851d8201bc13517b1f37f92400b8a8b4d4c"
     },
     {
      "id": "l7-q2",
@@ -3297,19 +3297,19 @@
       },
       {
        "id": "B",
-       "text": "No, it sets how often and the notice time"
+       "text": "Yes, by one month's rent"
       },
       {
        "id": "C",
-       "text": "Yes, by one month's rent"
+       "text": "No, it sets how often and the notice time"
       },
       {
        "id": "D",
        "text": "Yes, by CA$100 a year"
       }
      ],
-     "answerHash": "97df6da0806a2e6131840447",
-     "sealed": "da7afa97a4c3c22e10bacb5fba9cefd13b5bc9fc1c111f3fe068964a42275d6fe03a556b7f0aa87aa1e0a4"
+     "answerHash": "dc072fd81413b37196596dda",
+     "sealed": "9634b451db960a1e6d0398037562db0e64aa54fab9b67694fed3bd7ac61537bd0f9e14b2fd1f229b85230c"
     },
     {
      "id": "l7-q3",
@@ -3321,19 +3321,19 @@
       },
       {
        "id": "B",
-       "text": "The tenant's income, job and employer"
+       "text": "The date, the effective date and the landlord's signature"
       },
       {
        "id": "C",
-       "text": "The date, the effective date and the landlord's signature"
+       "text": "The tenant's income, job and employer"
       },
       {
        "id": "D",
        "text": "The tenant's signature"
       }
      ],
-     "answerHash": "9e006b1a02a3a6ef870b6d6b",
-     "sealed": "45326c14255b953159935bc7dd24b49937dfed1c6dacdbba4834e7c0fd3a36509f7396e916bb1f11c4d4015ec62bd6d1641e1c714dad2fc823afac71f6129382ef4e7eaa7c3ef9be22d4260f3ed686f3c8cec661"
+     "answerHash": "0f190256b6b5065fdf30b92a",
+     "sealed": "76cb59491d050233fe592808a3cb90804d1599c8befcf9ecb2c83e803c67252485fc85d6a5e7db78d5bac26cc289c5f0be8b92c9f1c2c57c18cb40e902c53892b4ab3637d78948c95c8975892c2f06e67ea33c43"
     },
     {
      "id": "l7-q4",
@@ -3341,23 +3341,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The increase is cancelled until the tenant signs a new lease"
-      },
-      {
-       "id": "B",
        "text": "A dispute starts"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The tenant owes a fine"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "The tenant is treated as agreeing to the increase"
+      },
+      {
+       "id": "D",
+       "text": "The increase is cancelled until the tenant signs a new lease"
       }
      ],
-     "answerHash": "f60ff75a9b0502f82d065b0e",
-     "sealed": "d788833e2826d3994c4c702369b56b10afc602fdbb40df539bbcd3d286457c995fe8680600bfef6cd6810b16d19ef281a135a78a02d7c9450231fc4cb1f9611dba69d17488152274fb36b8ce6e45ee79db12b6c767d3de4ca52b"
+     "answerHash": "2ec89f189527e1fa54fc501e",
+     "sealed": "8806c12adc1571dc336224c4682b1db6bbfc9665b471256fabe116ce5c1d7b65f9d36c41abb73a2594db27541f763e343cb0a318eba1164d7152359932dbe7880932f8d70082a7a5d2a7cfa7e871f469d794083ddf4b8653d21d"
     },
     {
      "id": "l7-q5",
@@ -3369,11 +3369,11 @@
       },
       {
        "id": "B",
-       "text": "1 full tenancy week of written notice"
+       "text": "3 weeks"
       },
       {
        "id": "C",
-       "text": "3 weeks"
+       "text": "1 full tenancy week of written notice"
       },
       {
        "id": "D",
@@ -3389,23 +3389,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Hold back rent for repairs"
-      },
-      {
-       "id": "B",
-       "text": "Pay rent on time"
-      },
-      {
-       "id": "C",
        "text": "Set the rent for the next year"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Ask the landlord for a second deposit"
+      },
+      {
+       "id": "C",
+       "text": "Hold back rent for repairs"
+      },
+      {
+       "id": "D",
+       "text": "Pay rent on time"
       }
      ],
-     "answerHash": "2991050022101bf908f08143",
-     "sealed": "210a9724764e395ce0f3a1c50526bf408a12dd0f81dbc049d8cdfa26351c0ce6377a2f43e3f58a1a58a1c6"
+     "answerHash": "0c4c5b30d3dfa81d9e395cc2",
+     "sealed": "93a0cee82be01c0a05b0b24fa70cb299fc810c3329bc1bf807ed73bad17199f9682fc01a197a1d2007f907"
     }
    ],
    "files": [
@@ -3754,23 +3754,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The town office"
+       "text": "The previous owner"
       },
       {
        "id": "B",
-       "text": "The landlord"
-      },
-      {
-       "id": "C",
        "text": "The tenant"
       },
       {
+       "id": "C",
+       "text": "The town office"
+      },
+      {
        "id": "D",
-       "text": "The previous owner"
+       "text": "The landlord"
       }
      ],
-     "answerHash": "a0040f4b04e2714803ba7297",
-     "sealed": "d392c5025af634d407979662ba4c96f15d922b48ff21849ed334f57fcb89c519285dd24e14ffe8521612675ae6d9ec151798a62c83a21281"
+     "answerHash": "2f95ad1864067bb6b91b416d",
+     "sealed": "ac4a1c7ab995088a9993a759a637f7b30b0967f6faff725ad66ce49d6a45fca65785b2ba5aecac6024be29d4628f921f4c502101076255c6"
     },
     {
      "id": "l8-q2",
@@ -3778,23 +3778,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A condo bylaw"
+       "text": "The Public Health Act and its Housing Regulation"
       },
       {
        "id": "B",
-       "text": "The Traffic Safety Act"
+       "text": "A condo bylaw"
       },
       {
        "id": "C",
-       "text": "The Public Health Act and its Housing Regulation"
+       "text": "The Traffic Safety Act"
       },
       {
        "id": "D",
        "text": "The Condominium Property Act and its Regulation"
       }
      ],
-     "answerHash": "54babef842c6d9c916f1f7a1",
-     "sealed": "a9de526bcc2daeba5d814c1072295c69a4af3bf4d1ae75baa309d7933634b86274e7f7363cacc3bb4c409b41b655ebfce6a1a8ff6b051437c67cc381f37b56555102564ad03892826deb5cc6a186efffcb80dba55d91ae77fcbd98"
+     "answerHash": "8c0171a5cb42a15e5ad6f28e",
+     "sealed": "f27774fa63a8b990b9a11f63246df10aaac8afa6868a46b58dd0612150eae626db4addd9196ee40a2dc6c7a80dcfdc261153802f39ecbf8a6e936414e65a45262efe289da345a4883955b6f46c84f077e490052e0464ac8f9a287e"
     },
     {
      "id": "l8-q3",
@@ -3806,19 +3806,19 @@
       },
       {
        "id": "B",
-       "text": "Make a repair"
+       "text": "End the tenancy for using that right"
       },
       {
        "id": "C",
-       "text": "Ask for the rent"
+       "text": "Make a repair"
       },
       {
        "id": "D",
-       "text": "End the tenancy for using that right"
+       "text": "Ask for the rent"
       }
      ],
-     "answerHash": "958beb1f115bb38ab6a76611",
-     "sealed": "57682fc51e1378e45276b1e570ff886470e0cef864cb6b5843d91ccea9ee2753b155ce680d61a796820a0a922c0dc7ef75ac0a39597efe2dedee57315c1f686718fb"
+     "answerHash": "497fc6b453fecd63f5c0e129",
+     "sealed": "8cf43bad74d8965033cc072fd1d8e3bc4c06080762aabcca8e880a4b4f0d5289e32ee1305d949679c6d037a45e62228059da0d51fd3217663a01daf1221fd934f14b"
     },
     {
      "id": "l8-q4",
@@ -3826,23 +3826,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Tell the landlord in writing and keep a copy"
-      },
-      {
-       "id": "B",
        "text": "Hold back the rent"
       },
       {
+       "id": "B",
+       "text": "Tell the landlord in writing and keep a copy"
+      },
+      {
        "id": "C",
-       "text": "Fix it and send a bill with no warning"
+       "text": "Phone the landlord once and then wait several months"
       },
       {
        "id": "D",
-       "text": "Phone the landlord once and then wait several months"
+       "text": "Fix it and send a bill with no warning"
       }
      ],
-     "answerHash": "068c62992f406c613d8ac96f",
-     "sealed": "7d27cb664aad7edffcf91f3306f1da800613ed3233a863aa387f08e88fa8e7a548c6124b772a081c7707ede9f8172b0b1ac701bc29ab"
+     "answerHash": "8b633e4c811476278e1a6d98",
+     "sealed": "a4dbebbd6865119747a801c43483511984aa3abc98acf67115614d7e964e4fa5b8b32c86b0dcd001882cb940a80ef5aa4ad0dcbffc97"
     },
     {
      "id": "l8-q5",
@@ -3850,23 +3850,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A fine for the landlord"
-      },
-      {
-       "id": "B",
-       "text": "A reduction in rent for the lost benefit"
-      },
-      {
-       "id": "C",
        "text": "A change to the building code"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "An order that makes the landlord do the repair"
+      },
+      {
+       "id": "C",
+       "text": "A reduction in rent for the lost benefit"
+      },
+      {
+       "id": "D",
+       "text": "A fine for the landlord"
       }
      ],
-     "answerHash": "2f63e9997076a63b129603ac",
-     "sealed": "db020dd849e12996c47202032e94294d3ad3df621201c7452cf07fdbb8b15579062832b5de828167aabaebe16017a22ec3db8fc0d9f529aac4392eda61fd7daffb1aa992cbba45c8a764efb8c78e"
+     "answerHash": "6326fc96d149aea9684bb1e4",
+     "sealed": "568dd3d521abc5c8478b73c391a9f46323f7a2d130181b4ddb06aacd53e831ad43574cd6ab4e063200fec4e05a80924dac06fdd478f313825e90806d850b3f3bcab5f91a43b65a44c67fe2933763"
     },
     {
      "id": "l8-q6",
@@ -3874,7 +3874,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The RTDRS clerk who takes the applications"
+       "text": "A public health inspector"
       },
       {
        "id": "B",
@@ -3882,15 +3882,15 @@
       },
       {
        "id": "C",
-       "text": "A public health inspector"
+       "text": "The RTDRS clerk who takes the applications"
       },
       {
        "id": "D",
        "text": "The manager of the condo building"
       }
      ],
-     "answerHash": "6ab6cc254e41208f1bd87edc",
-     "sealed": "3b17c1389f9c1e8897d0f6b0851e96a65c58929eb661938fbfa198f3b3dfc591b86de7f2471660f99bb88130751e2e58ecf7b2a406f38e097648"
+     "answerHash": "752661560e9aee8b16958ddc",
+     "sealed": "323a7d558a03599f960056cd7a1dda50687cbdd8fc571f42d54ed6df865885089fbdb583f8a8e6bfc9c54afc2890ffa943cb3c4263e550c731fd"
     }
    ],
    "files": [
@@ -4245,23 +4245,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "To look around out of curiosity"
+       "text": "To make repairs"
       },
       {
        "id": "B",
-       "text": "To check on the tenant's guests"
-      },
-      {
-       "id": "C",
        "text": "To read the mail"
       },
       {
+       "id": "C",
+       "text": "To look around out of curiosity"
+      },
+      {
        "id": "D",
-       "text": "To make repairs"
+       "text": "To check on the tenant's guests"
       }
      ],
-     "answerHash": "296c654d294129111037a095",
-     "sealed": "7e1d44b07b2dea907a6e5b46b2f84193494f4f624e4c28a0a5041fc5440b38e6c5aae5d66ff3c130afca8c66a028b02a9b2a68e1b7917a60"
+     "answerHash": "5073c1ecdedf15d9c769d2ac",
+     "sealed": "78ddaa57530f474f46a12ca95d54b2abb7d231a9e1990f3b8d42806ca51cd73058807fb24afc4dc4db26425807e46dfdd4cd381712173a50"
     },
     {
      "id": "l9-q3",
@@ -4269,23 +4269,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Between 8 a.m. and 8 p.m."
-      },
-      {
-       "id": "B",
-       "text": "Between 10 a.m. and midnight"
-      },
-      {
-       "id": "C",
        "text": "At any hour of the day"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Between 6 a.m. and 6 p.m."
+      },
+      {
+       "id": "C",
+       "text": "Between 10 a.m. and midnight"
+      },
+      {
+       "id": "D",
+       "text": "Between 8 a.m. and 8 p.m."
       }
      ],
-     "answerHash": "9fceaa9b2577d39bf9e038ef",
-     "sealed": "13ef455af2e8fc946ab4f93f5958cc435141c28c9f9ce689cb039c32296bdde8f96218320593759321e2b8"
+     "answerHash": "71d90d7008351151f39cd4db",
+     "sealed": "5572709e149fc7980b0ccb52360e70cc8051bbe87c5f30709b0309ecdbb89377c4f52f9b2fdf7b6b773e35"
     },
     {
      "id": "l9-q4",
@@ -4293,7 +4293,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A padlock fixed on the outside of the door"
+       "text": "A keypad lock for the main door"
       },
       {
        "id": "B",
@@ -4301,7 +4301,7 @@
       },
       {
        "id": "C",
-       "text": "A keypad lock for the main door"
+       "text": "A padlock fixed on the outside of the door"
       },
       {
        "id": "D",
@@ -4317,23 +4317,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "When the rent is a week late"
-      },
-      {
-       "id": "B",
-       "text": "When rent is due"
-      },
-      {
-       "id": "C",
        "text": "In an emergency"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "When the landlord wants to show the home"
+      },
+      {
+       "id": "C",
+       "text": "When the rent is a week late"
+      },
+      {
+       "id": "D",
+       "text": "When rent is due"
       }
      ],
-     "answerHash": "f7c982351efdd7beb8b9eda7",
-     "sealed": "06ef4f5792d446c9239782bae305a26c74569b673f8e33785322e8a3646ae8e68f0e6f1ddb2a1fc9f47967cc05b67934cb605dc17f67"
+     "answerHash": "15a4a5853dd050033506c5c5",
+     "sealed": "e32f7e62d60ae82083c03498ddac00dafed0f0c9b0af28dec052156825adf6b93bee9e586ee716af80d9d2658636f0fc870b594a9cb1"
     },
     {
      "id": "l9-q6",
@@ -4341,23 +4341,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Change the locks so the landlord cannot enter"
-      },
-      {
-       "id": "B",
-       "text": "Charge the landlord a visit fee"
-      },
-      {
-       "id": "C",
        "text": "Hold back rent until the landlord stops"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Change the locks so the landlord cannot enter"
+      },
+      {
+       "id": "C",
        "text": "Say no to entry"
+      },
+      {
+       "id": "D",
+       "text": "Charge the landlord a visit fee"
       }
      ],
-     "answerHash": "3a242f8e4f13a00b5317e354",
-     "sealed": "641ebefdff2359ff395765c16fa67b5bae969269df1fe361df693856c6e8b7b0eef10fd137eac5005a09da48a10ce1ca80a2063f5df3ff2bececba505240"
+     "answerHash": "d80ba99b61ad34661b58a1fe",
+     "sealed": "7d43c6f30c57daa308c01403c511a758349ae14ab414b9a78727eb743f8b0df871282696e38812510b612c563423129d43b7719c6513622305740a426f2a"
     }
    ],
    "files": [
@@ -4686,23 +4686,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "No notice is needed at all"
-      },
-      {
-       "id": "B",
        "text": "At least 3 months after the notice"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "At least 1 day after the notice"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "At least 14 days"
+      },
+      {
+       "id": "D",
+       "text": "No notice is needed at all"
       }
      ],
-     "answerHash": "79c40f8e96205b25f3bc2b61",
-     "sealed": "0ef6e0d2f3dd3c7a28d5f6a19232de0630e9c0c493f9de82cf0c4a90b35857b87e6922a020367e9e536f48b39236efdaf95c087963b8b3d6bf6b3641e3"
+     "answerHash": "ddb4dd11df5d72e9aca716de",
+     "sealed": "ae54b5ba604371d97328c9a779320b5dc112c39991a53e8b97e25e75f5ff26536ad14856345c5da0975b906205778a57aaf6570a133ae5565a94188146"
     },
     {
      "id": "l10-q2",
@@ -4718,11 +4718,11 @@
       },
       {
        "id": "C",
-       "text": "The neighbour's signature"
+       "text": "A new deposit"
       },
       {
        "id": "D",
-       "text": "A new deposit"
+       "text": "The neighbour's signature"
       }
      ],
      "answerHash": "3646e9cfd60fa186e4508089",
@@ -4734,23 +4734,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The condo board but not the tenant"
+       "text": "The previous tenant"
       },
       {
        "id": "B",
-       "text": "The tenant, as well as the owner"
-      },
-      {
-       "id": "C",
        "text": "The owner alone, because the tenant is a guest"
       },
       {
+       "id": "C",
+       "text": "The tenant, as well as the owner"
+      },
+      {
        "id": "D",
-       "text": "The previous tenant"
+       "text": "The condo board but not the tenant"
       }
      ],
-     "answerHash": "f63efd1f86b06ed3e99d83ab",
-     "sealed": "c3ed2c3e5af2002e7759c6fa2f0c77bd9ad74234ca7e04ab9746f1e6374f618ced1c80956fbbe042727b7307247850c64f3a"
+     "answerHash": "4cb38cbb25263573345dfdf4",
+     "sealed": "dbeabb6fe816ca68ce278c7f72d0e4d1cb5d1db68102aef33cfe6ec2b8af295869611640c034e379dc55c1c64754dcdec83a"
     },
     {
      "id": "l10-q4",
@@ -4758,23 +4758,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A fee if the lease says so"
-      },
-      {
-       "id": "B",
        "text": "A fee up to half a month's rent"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "No fee of any kind"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A fee up to one month's rent"
+      },
+      {
+       "id": "D",
+       "text": "A fee if the lease says so"
       }
      ],
-     "answerHash": "3a99b1dcde81282d05c805b9",
-     "sealed": "81f65c0a2417d319ad0a3ca7f8aa0d9cb411f8f3908de0b8d5a256113b4a2b3aef68802c630449c4395fe323d144e5f25b196fa85ef9b97123b5"
+     "answerHash": "c33054cb83065f44cf64229e",
+     "sealed": "84489db8be1b9593af88071b4d3d46a36e47431582d250f9931f1005c863d6575e7c36d6a41252550697e4b58f84698e6ff0d4be82f15d712301"
     },
     {
      "id": "l10-q5",
@@ -4782,15 +4782,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "No rule may be set, since it is legal"
+       "text": "A rule that makes it free for all tenants"
       },
       {
        "id": "B",
-       "text": "A rule that lets the tenant sell it to other tenants"
+       "text": "No rule may be set, since it is legal"
       },
       {
        "id": "C",
-       "text": "A rule that makes it free for all tenants"
+       "text": "A rule that lets the tenant sell it to other tenants"
       },
       {
        "id": "D",
@@ -4806,23 +4806,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "As rent paid to the landlord"
+       "text": "As a fine"
       },
       {
        "id": "B",
-       "text": "As unpaid rent until the landlord agrees"
+       "text": "As rent paid to the landlord"
       },
       {
        "id": "C",
-       "text": "As a fine"
+       "text": "As unpaid rent until the landlord agrees"
       },
       {
        "id": "D",
        "text": "As a second deposit"
       }
      ],
-     "answerHash": "6e8838e1e10c5de5c164b93c",
-     "sealed": "547e7f54ea64c1838bf50ca1ce2a42ea8e9e2ed4bf92e94b153647235763c5ebadc8441b1c08fdaf0a87c9365a58c5fc37a85ca3a8e508ab3394a774c73d047e8d9583c375330ab3798a33b5"
+     "answerHash": "c2fb23d5ecbb7783eeab45be",
+     "sealed": "5be2f629c47c7458bac085c33217f75ca1e6bee13a8085f5bfacadfd7718926a0c8578f5e273e08e5f48af614d4e79b1d2526d22630ecfb6a2a8eccc3cea531382e00e427a67136b8667796a"
     }
    ],
    "files": [
@@ -5184,23 +5184,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "One full tenancy month"
-      },
-      {
-       "id": "B",
-       "text": "One full tenancy week"
-      },
-      {
-       "id": "C",
        "text": "Three full tenancy months"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "One week of written notice"
+      },
+      {
+       "id": "C",
+       "text": "One full tenancy week"
+      },
+      {
+       "id": "D",
+       "text": "One full tenancy month"
       }
      ],
-     "answerHash": "8e77efc684e04925054329bd",
-     "sealed": "166c0cc0ad09f6e58d091f2324a5bc4b356a0c683be12b3eeff78b132864375f5a5129c03da61dd6d6c7f90c731cfd7dcd9ee16d42"
+     "answerHash": "260401d72ff0d57a9aa10311",
+     "sealed": "2833aba21eefd9b238354b00903303f0e31456d49b3611dc9c7bbb6ccfdd58d83ed2e1665694cb1741ba6be1d49c1841ee8f27e5c3"
     },
     {
      "id": "l11-q2",
@@ -5208,23 +5208,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "One week"
+       "text": "One tenancy month"
       },
       {
        "id": "B",
-       "text": "Three full tenancy months"
-      },
-      {
-       "id": "C",
        "text": "24 hours"
       },
       {
+       "id": "C",
+       "text": "Three full tenancy months"
+      },
+      {
        "id": "D",
-       "text": "One tenancy month"
+       "text": "One week"
       }
      ],
-     "answerHash": "7ddd54d066e17205034d73dc",
-     "sealed": "8fe35df7627c4f2cbf814d9d8fb94d94d81b9b8a982ffe5959deba05106d847f18a1f5612f8c6d2fb93642"
+     "answerHash": "d2dfae1a80d8674fb37efd77",
+     "sealed": "8999f3aa6a6087b179ae28bd185a4648de2e2072ab86d0d69a69910e0478fd07a21e2a5cd1467ae8dad203"
     },
     {
      "id": "l11-q3",
@@ -5232,23 +5232,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The tenant's bank details"
+       "text": "A list of repairs that the landlord still owes"
       },
       {
        "id": "B",
-       "text": "Witness names, if any"
-      },
-      {
-       "id": "C",
        "text": "The address, the end date and a signature"
       },
       {
+       "id": "C",
+       "text": "The tenant's bank details"
+      },
+      {
        "id": "D",
-       "text": "A list of repairs that the landlord still owes"
+       "text": "Witness names, if any"
       }
      ],
-     "answerHash": "e1d82d926f99a75557eaa2de",
-     "sealed": "b7ea36a4842c74bb36c1b6d5107abe568d7f9391a0e9ff7bc6fbec9a2fb3986113f115b6c943de8b015e466cb40dcea0ad51df1caab0af1b166a4763d02b92750d885221"
+     "answerHash": "7b1a3bc19f63beb6c8f939c7",
+     "sealed": "d419f976d9a6d79afe596eeefecb57ac06dd1a998de13debb750888cc95dc42ed99b9d1615172862de377a142428a98d51b436b84b83ca10171df76eb98266911d18e33e"
     },
     {
      "id": "l11-q4",
@@ -5256,7 +5256,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "One day"
+       "text": "60 days before the last day of the tenancy year"
       },
       {
        "id": "B",
@@ -5264,15 +5264,15 @@
       },
       {
        "id": "C",
-       "text": "30 days after the last day of the tenancy year"
+       "text": "One day"
       },
       {
        "id": "D",
-       "text": "60 days before the last day of the tenancy year"
+       "text": "30 days after the last day of the tenancy year"
       }
      ],
-     "answerHash": "a8715315f4005c5ae5c92f02",
-     "sealed": "b38b8b5751750858dd7ea3f70fa1292a87dbfce3533ffc94a2b0f017eeeef46e213599ff7f67"
+     "answerHash": "0b29d0e240d855c79896f929",
+     "sealed": "6eec1bfe1a95dda2f0c6e6b9338e1d4b66534e234957564d0a49c72a85518ed26e407da44280"
     },
     {
      "id": "l11-q5",
@@ -5280,23 +5280,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A Safer Spaces certificate"
-      },
-      {
-       "id": "B",
        "text": "A notice of landlord"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "An inspection report"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "A Health Card from the tenant's doctor"
+      },
+      {
+       "id": "D",
+       "text": "A Safer Spaces certificate"
       }
      ],
-     "answerHash": "7f1af2363fbfc96babf2c478",
-     "sealed": "b395809b6dcaec13adc6fdddda43c868a2bf61316d4e810a812dac25f7d88a114e113f0d5b87cec2c1db2ab924d142965cb4afca758ba7df32a5462a424edeb565753374e08fd94c569bf9cc8df0f4efc636ca"
+     "answerHash": "de4ec439204edf2d9c2fbc14",
+     "sealed": "b0200ed3c2bb398c91fb51d4c95af2a0d257933c3635e79fde55793dc866d5a2b9cf9494311e2c9c6c090bffb10392fb91668da185651d2a7bcd1cf2da64ba7e2e212cb178d1de72f701ed0162ec90fbd89577"
     },
     {
      "id": "l11-q6",
@@ -5304,11 +5304,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Three months"
+       "text": "365 days"
       },
       {
        "id": "B",
-       "text": "365 days"
+       "text": "Three months"
       },
       {
        "id": "C",
@@ -5319,8 +5319,8 @@
        "text": "7 days"
       }
      ],
-     "answerHash": "56dd4f91c3fdf632e8b6677a",
-     "sealed": "6fba442ddf313b11251c1c478a5923284be93feb5c3b7e64f80658b62d449dcb3658a2db4c01b0b06d0555392aed7ad3fc95c5288e94842a748d91845d76"
+     "answerHash": "a25171816ae750194ba11cc9",
+     "sealed": "c96842e35d8bfd3b96a0501b1afdc605456a49b35bbb739260ecf64be6aeda7cdace17d3a25c256e672e78fbf980539c70e4452e4e0dbf4e019203cefe89"
     }
    ],
    "files": [
@@ -5667,11 +5667,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Too many visitors"
+       "text": "Not doing yard work"
       },
       {
        "id": "B",
-       "text": "Unpaid rent"
+       "text": "Too many visitors"
       },
       {
        "id": "C",
@@ -5679,11 +5679,11 @@
       },
       {
        "id": "D",
-       "text": "Not doing yard work"
+       "text": "Unpaid rent"
       }
      ],
-     "answerHash": "044007a3341954cd397f76f0",
-     "sealed": "162085897b80c47b46e9c8701402bd6b7598189e5f54f140bb832f29e82d9395"
+     "answerHash": "71143061de8788ca7fe6a73c",
+     "sealed": "6f174ce48e31d0a6303eda474662abe21c51c20c68cf3fe1cf42585297f45c08"
     },
     {
      "id": "l12-q2",
@@ -5715,15 +5715,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Hold back the next rent"
+       "text": "Give a new deposit"
       },
       {
        "id": "B",
-       "text": "Ignore it"
+       "text": "Hold back the next rent"
       },
       {
        "id": "C",
-       "text": "Give a new deposit"
+       "text": "Ignore it"
       },
       {
        "id": "D",
@@ -5739,23 +5739,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Give a written explanation before the 14 days are over"
+       "text": "Ignore it for 14 days"
       },
       {
        "id": "B",
-       "text": "Send the landlord a bill for the notice"
+       "text": "Give a written explanation before the 14 days are over"
       },
       {
        "id": "C",
-       "text": "Move out within 24 hours"
+       "text": "Send the landlord a bill for the notice"
       },
       {
        "id": "D",
-       "text": "Ignore it for 14 days"
+       "text": "Move out within 24 hours"
       }
      ],
-     "answerHash": "c09cf287266999302bfbc99e",
-     "sealed": "5949d38a078dc19f4eb21e68243c3fbf2659d64db2a8deb2b862cfcec057d683ddb3ebfc98a5a7bf622cae947201fed76e752e03341f5dda2465f6eb136199e9"
+     "answerHash": "1014b6ddcb98a6f6ad60151d",
+     "sealed": "b558139d91d3069a7d2e2baf77c16b3e2336d2357e4425160b944874b0f516f971cf266369f08d9ec5304dbd949d6507bd32be07933d49cb74601d7dc059532a"
     },
     {
      "id": "l12-q5",
@@ -5763,23 +5763,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A text from the landlord"
-      },
-      {
-       "id": "B",
-       "text": "An order for recovery of possession"
-      },
-      {
-       "id": "C",
        "text": "A letter from a relative of the landlord"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A text from the landlord"
+      },
+      {
+       "id": "C",
        "text": "A notice posted on the door by the landlord"
+      },
+      {
+       "id": "D",
+       "text": "An order for recovery of possession"
       }
      ],
-     "answerHash": "183424149be58171384d7bca",
-     "sealed": "5dcaf03ddadc91a7bf00159a941e137eadf6b226db82e0ef5e9581f73faf7dc34b8d47ac0625e19a9733345f84a01908f21c9132c73c83"
+     "answerHash": "3060f5061c2944d386fca2e6",
+     "sealed": "fbe995bde14595719bc3e909efb4bb16af018bd3758722ddaf981bdf50b9f1d5b76d7f28e5fb9bb86425ac09dbbe9a78cbf797b95428a2"
     },
     {
      "id": "l12-q6",
@@ -5787,7 +5787,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Store them until the tenant asks for them"
+       "text": "No storage time is required"
       },
       {
        "id": "B",
@@ -5795,15 +5795,15 @@
       },
       {
        "id": "C",
-       "text": "No storage time is required"
+       "text": "Store them for a year"
       },
       {
        "id": "D",
-       "text": "Store them for a year"
+       "text": "Store them until the tenant asks for them"
       }
      ],
-     "answerHash": "f70b11ef3facb53d1ad5e367",
-     "sealed": "fb4cc7e8a8263c39fd4256eb0c310092268dcbaa1642f78595f5130d766d48820cf7d387bdb7d7b5e07adfebe0c93a8d181cd4c06675542ab85400e93ebe3f24c68404a8e69cfe658e0b31ee9ea177a9f2c9479428df3681e7e8ab931683b362d8d6da32301f74549efa4713d9f85e17b96bb8d2939f5675cb03deaaab239095"
+     "answerHash": "132efa88598ccd2e6b29da9e",
+     "sealed": "7ad60baed7401e255f369742da43771478b13a622f672ba4118742ad5434fe73f21188e9ed5a35a73878d161d2f95bfb083ac34a1b26e3a6b6e26ba56d5eae1f1639c6a2f0b193d5949797d285c9c7b87e10beb538b41d2c921fb73648f1220e6edb8dd2b13833ebe1f2f4cda97eaf0b47a8521e0a7bddf69b5cbe66e5c73d1a"
     }
    ],
    "files": [
@@ -6161,19 +6161,19 @@
       },
       {
        "id": "B",
-       "text": "Go straight to a hearing"
-      },
-      {
-       "id": "C",
        "text": "Talk to the other side and keep notes"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Stop paying rent and wait"
+      },
+      {
+       "id": "D",
+       "text": "Go straight to a hearing"
       }
      ],
-     "answerHash": "8cb730328b7822232a5b021c",
-     "sealed": "fa71b89f4403caba8c37a5ae703aaf1c489b342a33ceaa2cad4a7981839c9b2f93e0495fba018e44e895f6e6f5d614a28d7d05c80fbc"
+     "answerHash": "1f655c23b2094b051c7695b0",
+     "sealed": "2e067386bc0bcd5df5ef5e6ead186c1811f5a23fd987e2537347e64ffaa5dade9928326f86e0e455f832de8dcf039043eddcdf2226ef"
     },
     {
      "id": "l13-q2",
@@ -6181,7 +6181,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A long list of old faults that go back several years"
+       "text": "The facts and the RTA section, if you know it"
       },
       {
        "id": "B",
@@ -6193,11 +6193,11 @@
       },
       {
        "id": "D",
-       "text": "The facts and the RTA section, if you know it"
+       "text": "A long list of old faults that go back several years"
       }
      ],
-     "answerHash": "eb5890a25bfb2f3c145c6df1",
-     "sealed": "a1878444bdc795286ff4c42edc28b5684c7f3d865390cad15823be6983b1fc19cf4d48e19c0e6f7237ef78e9"
+     "answerHash": "919def75ef9c7128a35288d6",
+     "sealed": "494bdb8b73f2d29e1ffbc2c80a72b68302ec374167e86c7b33c7ef6aa9d19b875c620d72beae8a114f7a1c68"
     },
     {
      "id": "l13-q3",
@@ -6205,23 +6205,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A Tenancy Dispute Officer"
-      },
-      {
-       "id": "B",
-       "text": "The landlord"
-      },
-      {
-       "id": "C",
        "text": "A police officer"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A Court of King's Bench judge"
+      },
+      {
+       "id": "C",
+       "text": "The landlord"
+      },
+      {
+       "id": "D",
+       "text": "A Tenancy Dispute Officer"
       }
      ],
-     "answerHash": "567baad9f1790b8536737ebb",
-     "sealed": "0e7c7be2b2e484b4087e0932438f1540c54196023881c3851054e327cc05fb54c96dd6d593fc3f7501983528e190f14cddba47becb0964fec695cc468c"
+     "answerHash": "8d477f4ebfabf1b313bb9fd4",
+     "sealed": "bc15b1e6dd801e12622ad24fad8b9588842ba078c9349dc9c6d324d4095de5810c81cd4a274918dd1aafc4bc4dc0d6effa502e1a2ec264b3d55530f5ce"
     },
     {
      "id": "l13-q4",
@@ -6229,11 +6229,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "10 years"
+       "text": "2 years from when the claim was first noticed"
       },
       {
        "id": "B",
-       "text": "2 years from when the claim was first noticed"
+       "text": "10 years"
       },
       {
        "id": "C",
@@ -6244,8 +6244,8 @@
        "text": "30 days from the first reply"
       }
      ],
-     "answerHash": "86c4cf17d5051f3cdcf45f88",
-     "sealed": "006e9662c9fd69b8ac70ba8ce54fa05c541cf1ef45d5399870e75ff7"
+     "answerHash": "24eb70eaa73e28427e0b144f",
+     "sealed": "94060a11f28be812fed2c29665dce56e9a5c2853812bbb63ecab0141"
     },
     {
      "id": "l13-q5",
@@ -6253,11 +6253,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Drop the application"
+       "text": "Wait for the landlord to decide to pay the fee for the tenant"
       },
       {
        "id": "B",
-       "text": "Ask CPLEA or the RTDRS to pay the fee for you"
+       "text": "Drop the application"
       },
       {
        "id": "C",
@@ -6265,7 +6265,7 @@
       },
       {
        "id": "D",
-       "text": "Wait for the landlord to decide to pay the fee for the tenant"
+       "text": "Ask CPLEA or the RTDRS to pay the fee for you"
       }
      ],
      "answerHash": "c9ef255e73d931e33438964a",
@@ -6277,23 +6277,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The Tenancy Dispute Officer who made it"
-      },
-      {
-       "id": "B",
        "text": "The Consumer Contact Centre"
       },
       {
+       "id": "B",
+       "text": "The Court of King's Bench"
+      },
+      {
        "id": "C",
-       "text": "Environmental Public Health"
+       "text": "The Tenancy Dispute Officer who made it"
       },
       {
        "id": "D",
-       "text": "The Court of King's Bench"
+       "text": "Environmental Public Health"
       }
      ],
-     "answerHash": "c3a87eef577e508ba683dcc6",
-     "sealed": "2710b022d4e2dcb5d3052d4d17dadb613143ee28eea952444ec26f18746562943a6cba41dc9e735a9a925401dde10aeaef59d6fed65bf5fcd4bf5a666da91a8ef484bff6eeddb667e2a0a5c83568c2c3a9343a449469323853c37f05edca3e2257fe582752aa46accdc78012b971d9a55f12e9b80505ac381d413600c62fa1bb"
+     "answerHash": "fbe4a9402e03f544d9c9098d",
+     "sealed": "291787e865db39e7b6187491d21bd32868eca70ace63aeaf7588d190945c03da34eec084d58dc67bc81abd4c11bf9922c2a82aaafa6c380ea017f47cdc29acc29c19954bd01a2d42bd902abbb71a64523743c7be858ec7fd9d6be1ad44d345f0fb27deb8bd3480fb5537338166d6f9d0b581eb543994a7d363e694ad001aeaab"
     }
    ],
    "files": [
@@ -6657,7 +6657,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Council for Public Law and Employment Alberta"
+       "text": "Centre for Property Leases and Evictions Alberta"
       },
       {
        "id": "B",
@@ -6665,15 +6665,15 @@
       },
       {
        "id": "C",
-       "text": "Centre for Property Leases and Evictions Alberta"
+       "text": "Centre for Public Legal Education Alberta"
       },
       {
        "id": "D",
-       "text": "Centre for Public Legal Education Alberta"
+       "text": "Council for Public Law and Employment Alberta"
       }
      ],
-     "answerHash": "7aab41a073ca8a73be44ff65",
-     "sealed": "ce54dd87e577cfb3761e74c9d72b887ce7569b7c5efba7601b1845aeed62a78fb60296b7da463cb594c4ed522c15e56fc2521c5d664d"
+     "answerHash": "f45a65c6965c1ac71bdeda03",
+     "sealed": "98ea053d3014bb2531d0152cb051b06da0fbc638184f572bfca048e7ec98f611f12bfb9759763f7bf350da47e86fbbf62d2ec44add08"
     },
     {
      "id": "l14-q2",
@@ -6681,23 +6681,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Alberta Health Services Environmental Public Health"
+       "text": "The Court of King's Bench"
       },
       {
        "id": "B",
-       "text": "A civil enforcement agency"
+       "text": "Alberta Health Services Environmental Public Health"
       },
       {
        "id": "C",
-       "text": "The Court of King's Bench"
+       "text": "A civil enforcement agency"
       },
       {
        "id": "D",
        "text": "The RTDRS"
       }
      ],
-     "answerHash": "f004c147fbebcdd5e61253dc",
-     "sealed": "e46a9bffb5a833e3bc8e4a6939048a30f0dcce43dc811675a63b95c97bb39cb248637b7bb7236f517bdb2a756a9d469d746e2ad92f047fa6bc1d50638c3223cf2fa7"
+     "answerHash": "bd46d76a269a1665fd09c3f8",
+     "sealed": "acae50d7ad7b65b8bc57aa28380d3c41f09f74dcc9d8d3b3241a708fe23a3bb3e22e77aa5c3e5cfd782a90619efd27f8d111ee210a98be9f41e4520900f52998f86e"
     },
     {
      "id": "l14-q3",
@@ -6705,23 +6705,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "By a text message, sent to the clerk"
-      },
-      {
-       "id": "B",
-       "text": "Online, by fax or by mail"
-      },
-      {
-       "id": "C",
        "text": "By a phone call to the clerk's desk"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "By an email to the landlord"
+      },
+      {
+       "id": "C",
+       "text": "Online, by fax or by mail"
+      },
+      {
+       "id": "D",
+       "text": "By a text message, sent to the clerk"
       }
      ],
-     "answerHash": "82b6f43079035e1f4c3319f9",
-     "sealed": "05a5b98302d47ce42014a70224d2bf772212a541df5200cd53c4d685ee2cdf81dc73befa70978666dda2adbeaedfa5fdd95260579bd7da"
+     "answerHash": "c23679895978e57abcdceafa",
+     "sealed": "9fa317e26773e0ef9f30d0f78824bc08e2a349180afa831404fadbdc09a684a6100e5eaa1e796592f3b06a9974d5c3657d4132050e9480"
     },
     {
      "id": "l14-q4",
@@ -6729,23 +6729,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Until the next move"
-      },
-      {
-       "id": "B",
        "text": "One year"
       },
       {
+       "id": "B",
+       "text": "30 days"
+      },
+      {
        "id": "C",
-       "text": "At least 3 years"
+       "text": "Until the next move"
       },
       {
        "id": "D",
-       "text": "30 days"
+       "text": "At least 3 years"
       }
      ],
-     "answerHash": "7fa9ed7e30b6a722f7c6bcd5",
-     "sealed": "c8dd157059797338264cc952396e5cfbc0004fd9ff2c3874421621f2a63b4bc0b3c315e216ac8a272d1ef3dcd06571e27980d776aec5"
+     "answerHash": "8bf5f623b40b11142cdf1604",
+     "sealed": "65643660b483bd555a61eba3a419dc5ec82eb57f05a079fd6248e36b5effb6d9a79afcbca200b65e718957b06d65fd907e7e553e0656"
     },
     {
      "id": "l14-q5",
@@ -6753,11 +6753,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A letter from a lawyer who agrees to act for you"
+       "text": "Whether you meet the clinic's rules"
       },
       {
        "id": "B",
-       "text": "Property you own"
+       "text": "A letter from a lawyer who agrees to act for you"
       },
       {
        "id": "C",
@@ -6765,11 +6765,11 @@
       },
       {
        "id": "D",
-       "text": "Whether you meet the clinic's rules"
+       "text": "Property you own"
       }
      ],
-     "answerHash": "903df183a7a54fb1cda7136d",
-     "sealed": "7d143c87c87845a2547d9bd156507d4fcba640d7e2b1422994cd9b9608bfb483e801d53c5d186e6a8d1f91ce931ec41edeb576a42b29"
+     "answerHash": "70549dd8a3fd42a6112ea5b5",
+     "sealed": "c02b0448a96d1beeed490ec039ad0d3616247d6f4a233428ee2272b3f8ea389394dd330575c1d070e4edeae14df228fe35b773ae3c3e"
     },
     {
      "id": "l14-q6",
@@ -6777,23 +6777,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "310-1818"
+       "text": "811"
       },
       {
        "id": "B",
-       "text": "780-427-4088"
-      },
-      {
-       "id": "C",
        "text": "310-4822"
       },
       {
+       "id": "C",
+       "text": "310-1818"
+      },
+      {
        "id": "D",
-       "text": "811"
+       "text": "780-427-4088"
       }
      ],
-     "answerHash": "69d40d72a65b9b4b55b897af",
-     "sealed": "78f2afa4a4155c9a2edc2f3452c404814fcc2758a59c837b3b7f12f7c4d2d3d2164cf5ee173dc7479d3db1cc"
+     "answerHash": "9802bb20a6f133a790aeae0d",
+     "sealed": "0675b13bcf6745db3407f41912b7570403da42fd1a244a5ed813a16db9fab82426a65f0680b372b55c941df9"
     }
    ],
    "files": [

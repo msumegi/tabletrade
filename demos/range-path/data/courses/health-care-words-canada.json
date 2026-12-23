@@ -410,23 +410,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Customers"
-      },
-      {
-       "id": "B",
        "text": "Patients"
       },
       {
+       "id": "B",
+       "text": "Customers"
+      },
+      {
        "id": "C",
-       "text": "Residents"
+       "text": "Clients"
       },
       {
        "id": "D",
-       "text": "Clients"
+       "text": "Residents"
       }
      ],
-     "answerHash": "a74907122ec71e42e4e96751",
-     "sealed": "2cbd48d36fbf70a04b14d8865513dd1b3a3c788044ae2e8e344b7d6c86b24d653f6b412f2a7ee44be28fef010b7e251ea443e4414be6f341b715b5d4f74656b622d23606437d68"
+     "answerHash": "789c8be4a4aebc129beb9406",
+     "sealed": "4f58edaf114642e74d9c9905d634f3c8c4f8db5ed8a0bf628dead2079e831d9cad0492a9018ccaf81413da4e0719cda99a5d812c823b12a6c2d7e8873abb61fd9140e4f63fd915"
     },
     {
      "id": "l1-q2",
@@ -434,23 +434,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A care home"
-      },
-      {
-       "id": "B",
-       "text": "A hospital unit"
-      },
-      {
-       "id": "C",
        "text": "A home support agency"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A clinic"
+      },
+      {
+       "id": "C",
+       "text": "A care home"
+      },
+      {
+       "id": "D",
+       "text": "A hospital unit"
       }
      ],
-     "answerHash": "b4d6d0298aaef9fe55162726",
-     "sealed": "f0eb9fcdff3198b24a10f8ad4b9a5d711c2688e29090295c4c2f607aec94915a2dd7ecfcd9915a9d3ecd5458927d13f643c539940db903fdd6291b"
+     "answerHash": "f61b4993267a1e2e8d32bbde",
+     "sealed": "c2c4dc9736d380a60371e3f00ae9d0eb423802c989d8380f44ff16530e6ff08f7f34dcd22ae007a939144ac56b2f0f74036f41e681daa2ab54e090"
     },
     {
      "id": "l1-q3",
@@ -462,7 +462,7 @@
       },
       {
        "id": "B",
-       "text": "How to give medicine on a unit"
+       "text": "How to judge what is wrong with a person"
       },
       {
        "id": "C",
@@ -470,7 +470,7 @@
       },
       {
        "id": "D",
-       "text": "How to judge what is wrong with a person"
+       "text": "How to give medicine on a unit"
       }
      ],
      "answerHash": "e1a86538dd5d583fd8b85744",
@@ -486,19 +486,19 @@
       },
       {
        "id": "B",
-       "text": "Your employer, in your job description"
+       "text": "The first co-worker you meet"
       },
       {
        "id": "C",
-       "text": "The first co-worker you meet"
+       "text": "Your employer, in your job description"
       },
       {
        "id": "D",
        "text": "The residents you serve each day, as they ask"
       }
      ],
-     "answerHash": "92e18395e82465e126bc04df",
-     "sealed": "1f75d94aca945abfca56e68ae3892bfca62a11265d8c96c7221c41899dad3148611e4bac3a4ab40973e1a8323c4f88488fa6455f9fc181f7478e4baa5546214ec85422c6509693aa14655c497110493b50790386d7ad1bd93ba28a636ac482b956bce4ee1c"
+     "answerHash": "aed0e4aade28d18612ce6350",
+     "sealed": "10dfd84e811080ab38f807e8f57577e5413a8acda8d83fd391f90aaac167d8bbe2267c5abd8d706e5c8dd1e11d38bb83b39a937c1307b43fac93c9e188db4b4df8bd8f0e10558fd892479319b7f959a1afb8af68ae0ef3d9f77f0434e6c18d2423672dfd74"
     },
     {
      "id": "l1-q5",
@@ -510,19 +510,19 @@
       },
       {
        "id": "B",
-       "text": "Helping a resident take a bath"
+       "text": "Setting out lunch trays"
       },
       {
        "id": "C",
-       "text": "Setting out lunch trays"
+       "text": "Helping a resident take a bath"
       },
       {
        "id": "D",
        "text": "Mopping the hallway floor"
       }
      ],
-     "answerHash": "43323c00ed457e6aab629568",
-     "sealed": "7425aeca51184ded5f8118220c687c48ee9275eb047b35a4c876479e27c58920dbe334aaf0fc37838fef07cc4595ebc6"
+     "answerHash": "2869a7df8aa48130d44a9ab1",
+     "sealed": "e0f3be2271616b10adb20c7fdacd48eb9ba011766c526c8da78e19e6fa0f237206fa26d141d9e986e3557cead5c0c531"
     },
     {
      "id": "l1-q6",
@@ -530,23 +530,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ask a resident which way they would prefer you do it"
-      },
-      {
-       "id": "B",
-       "text": "Do whichever way is faster that day"
-      },
-      {
-       "id": "C",
        "text": "Follow the course, since it is newer"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Ask a resident which way they would prefer you do it"
+      },
+      {
+       "id": "C",
        "text": "Follow your workplace and ask your supervisor"
+      },
+      {
+       "id": "D",
+       "text": "Do whichever way is faster that day"
       }
      ],
-     "answerHash": "c900753c4fe061770b8b963d",
-     "sealed": "710612804b0abbc90ce105d29c5848d6fdf6d94683be7fe09ba4282610de79a3a2d9a999c15d5068fd273a8f39996bfd2a03dd82ce68663051ad64a629a02d2e3d9ec856fb308e85701ab8105ba499ea4f83602d3512f3eded4124d3e9dac106"
+     "answerHash": "b938c18909339b3e083e471f",
+     "sealed": "abf87e20c0f2664acde65a2bc24f653557c7d4974089fa37737e2ea5c49390005bbc9fc6b00aa599091d7e40e1937565ffa0db0fe0d8d97bb50cabb1330afe5ea0257c8bf5158b1d394a3904df62b36d07e921e145c672a3a1b25ef9b821c54c"
     }
    ],
    "files": [
@@ -871,11 +871,11 @@
       },
       {
        "id": "B",
-       "text": "The dietitian"
+       "text": "The health care aide"
       },
       {
        "id": "C",
-       "text": "The health care aide"
+       "text": "The dietitian"
       },
       {
        "id": "D",
@@ -891,7 +891,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The nurse"
+       "text": "The cook"
       },
       {
        "id": "B",
@@ -899,15 +899,15 @@
       },
       {
        "id": "C",
-       "text": "The supervisor"
+       "text": "The nurse"
       },
       {
        "id": "D",
-       "text": "The cook"
+       "text": "The supervisor"
       }
      ],
-     "answerHash": "8958189d35946a390ee4c085",
-     "sealed": "f08634091cfbfab57884fcff9f0901908e32e74d02d8fe05d913aa93d4f93540cf9d1d55b533789f81a206937e2c54e3867c577de9e9f22422d93c"
+     "answerHash": "ba2a823959ab585d5aa143b4",
+     "sealed": "224b9497cccfdd4edd5a7b1fa996849933d66364069a68c88691dc66a7baf0ee221d134bcecb0a4f5d1f9a51c119a806a97e70885e8462023348c2"
     },
     {
      "id": "l2-q3",
@@ -915,7 +915,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The charge nurse"
+       "text": "The resident's doctor"
       },
       {
        "id": "B",
@@ -923,11 +923,11 @@
       },
       {
        "id": "C",
-       "text": "The resident's doctor"
+       "text": "The health care aide"
       },
       {
        "id": "D",
-       "text": "The health care aide"
+       "text": "The charge nurse"
       }
      ],
      "answerHash": "bf35d938eb36760c0946f8bd",
@@ -943,19 +943,19 @@
       },
       {
        "id": "B",
-       "text": "\"Ask someone else, I'm busy right now\""
+       "text": "\"I'll do it this time, but not again\""
       },
       {
        "id": "C",
-       "text": "\"I can't do that, but I'll get the nurse for you\""
+       "text": "\"Ask someone else, I'm busy right now\""
       },
       {
        "id": "D",
-       "text": "\"I'll do it this time, but not again\""
+       "text": "\"I can't do that, but I'll get the nurse for you\""
       }
      ],
-     "answerHash": "3e2981461d2a12723437e5ed",
-     "sealed": "bbd8e08896594da02c12eebc94d1a0e86b305e993a4f345968a44cfadff16786a045bd3840f9fc62e1d4fda85f0f3fe174322828a8ee27cdebfdc5491b60542796a8f92a4e857bf1ebf9f2e596436060da"
+     "answerHash": "063ea3dbba59ed7de505125a",
+     "sealed": "38a684dff858405348b97d3faf626f575b67112bcaacb2e333b3b5c38b129f2edb163e1e664480e0c794cd7749535a04bdb2670e0e2491b390dc902725e65b4eff0d7dd776b8f5ab467643d50e5055c253"
     },
     {
      "id": "l2-q5",
@@ -963,11 +963,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Putting a sheet over a bed"
+       "text": "Working an extra shift for pay"
       },
       {
        "id": "B",
-       "text": "Working an extra shift for pay"
+       "text": "Doing someone's work while they are away"
       },
       {
        "id": "C",
@@ -975,11 +975,11 @@
       },
       {
        "id": "D",
-       "text": "Doing someone's work while they are away"
+       "text": "Putting a sheet over a bed"
       }
      ],
-     "answerHash": "44c223635f3f0f52390faae1",
-     "sealed": "6df7f97272c3395cdedc5957398fd52a9bf1bb522285c57a61a558c527a8bb0719e835a83e978677c997b6fa74c4a2ffe52c98445369ebded6095787b9255639045405d267"
+     "answerHash": "31780695789783627f29d092",
+     "sealed": "caa3a766865809282359da73f2b0c412f180517f0fe02f54905ada2bb2d84196423b8ec223987c65d15c2062ceedde9ba81cfb4d1e132ff4d8def26f583b361225df5f0aa6"
     },
     {
      "id": "l2-q6",
@@ -991,11 +991,11 @@
       },
       {
        "id": "B",
-       "text": "Ask a resident how it is done"
+       "text": "Try it slowly and carefully"
       },
       {
        "id": "C",
-       "text": "Try it slowly and carefully"
+       "text": "Ask a resident how it is done"
       },
       {
        "id": "D",
@@ -1328,7 +1328,7 @@
       },
       {
        "id": "B",
-       "text": "The dining room"
+       "text": "The clean supply room, on a low shelf"
       },
       {
        "id": "C",
@@ -1336,7 +1336,7 @@
       },
       {
        "id": "D",
-       "text": "The clean supply room, on a low shelf"
+       "text": "The dining room"
       }
      ],
      "answerHash": "326a372e48c045e816b49e56",
@@ -1348,23 +1348,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the clean supply room"
+       "text": "In the servery"
       },
       {
        "id": "B",
-       "text": "At the nursing station"
+       "text": "In the clean supply room"
       },
       {
        "id": "C",
-       "text": "In the soiled utility room"
+       "text": "At the nursing station"
       },
       {
        "id": "D",
-       "text": "In the servery"
+       "text": "In the soiled utility room"
       }
      ],
-     "answerHash": "9c636e5e094e947e6c3c0bbc",
-     "sealed": "2300a407b5803b8b033a8b169c186f97a0af0ad672699321e42eaa2fbd80f49ecc29f98c8450d6b9e0a702c97de194f80be4bce8aac1a99be17011414ae157f7909705e4ec661b2748"
+     "answerHash": "1eec6c9c4d4ea2c6faaf4710",
+     "sealed": "a9e6bcd8fff434fe208add174f2dbcb4e28f461975bfef87b6ff75904d8f35c332b4d804eac7136367845da276ca0eb2e940388982f638ae381a8f9928fb0d8be1deba882f02509abc"
     },
     {
      "id": "l3-q3",
@@ -1376,19 +1376,19 @@
       },
       {
        "id": "B",
-       "text": "That visitors may not use the hallway"
+       "text": "What they must wear or do before going in"
       },
       {
        "id": "C",
-       "text": "What they must wear or do before going in"
+       "text": "That visitors may not use the hallway"
       },
       {
        "id": "D",
        "text": "That the room is empty and ready to clean"
       }
      ],
-     "answerHash": "9a45da7562e476f0fd450f5c",
-     "sealed": "bad9b97d46ae34c0a44846141d0bbdfe62eaa3cb17e40867d4ffc6480c26a163fd88846201d1dee380d7f133c9edec58037cf26701978ca9f99ff04a2d2def2ae8"
+     "answerHash": "0b402fe8fbff2c24e3bde38e",
+     "sealed": "fedf2b3ecaba588ea6c1889c51e08710e7b8ca221b6a5cae5457529720abd41ca49fcd825bf995bd2556ba74a630006d9d2e0cd2c52189793c99049e92eea4156d"
     },
     {
      "id": "l3-q4",
@@ -1400,11 +1400,11 @@
       },
       {
        "id": "B",
-       "text": "Put it back on the clean shelf"
+       "text": "Smell it to decide"
       },
       {
        "id": "C",
-       "text": "Smell it to decide"
+       "text": "Put it back on the clean shelf"
       },
       {
        "id": "D",
@@ -1420,11 +1420,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A short word over the speaker for an emergency"
+       "text": "A number on each resident's door for finding rooms"
       },
       {
        "id": "B",
-       "text": "The colour of a cleaning cloth"
+       "text": "A short word over the speaker for an emergency"
       },
       {
        "id": "C",
@@ -1432,11 +1432,11 @@
       },
       {
        "id": "D",
-       "text": "A number on each resident's door for finding rooms"
+       "text": "The colour of a cleaning cloth"
       }
      ],
-     "answerHash": "3b6bd8d75376347e2f99ca86",
-     "sealed": "8b9a5fa4d57b679040adaaf5c533a09756c21e2389c7e9a2af1a80a9d2afa0e7d9ebe94a22c2f8ca27582808e4132989f1c073ffba575b0a69d6a4425ddbfc9bc7dd080eb3515e462f52ec483a5168655fc6f846fabc620dfdd6a09d"
+     "answerHash": "63966e2d5807c17ce75dd6e6",
+     "sealed": "5a157db1ed15f8875370b335d5fc1944333b75ebf8cc6b1ace91f0335cd95dc4cd90d9e5d9e3e185c9b2394c7b62b9c2d2ea3219167e33519b5a5040f3bf4f0398219685cb70c53a3f4c6cd581d7cec896c7559dae945357b6bb39d4"
     },
     {
      "id": "l3-q6",
@@ -1444,7 +1444,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A shortcut through a staff room"
+       "text": "A full list of each turn and door along the way"
       },
       {
        "id": "B",
@@ -1456,7 +1456,7 @@
       },
       {
        "id": "D",
-       "text": "A full list of each turn and door along the way"
+       "text": "A shortcut through a staff room"
       }
      ],
      "answerHash": "01363bcddc9745d453b23fde",
@@ -1817,23 +1817,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "When you are in a hurry"
+       "text": "When you are about to leave"
       },
       {
        "id": "B",
-       "text": "When there is no sink nearby"
+       "text": "When you are in a hurry"
       },
       {
        "id": "C",
-       "text": "When your hands look dirty"
+       "text": "When there is no sink nearby"
       },
       {
        "id": "D",
-       "text": "When you are about to leave"
+       "text": "When your hands look dirty"
       }
      ],
-     "answerHash": "648b061a5b62b4ebb0694107",
-     "sealed": "204e3fac1987999150816a45ad7f02687589b62d177b3bfdd5ec66e2562bb9dedc6fcd598282eb217fb9a1c0c98a"
+     "answerHash": "ccbcf9b960e655b243a6f536",
+     "sealed": "2b2738e7757482f168f415b9ea0924d1fcc72b0335e7d20d730d110077956c100787f168e646ef77c76afa17563e"
     },
     {
      "id": "l4-q3",
@@ -1841,23 +1841,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Personal practice exam"
-      },
-      {
-       "id": "B",
-       "text": "Patient protection and privacy education"
-      },
-      {
-       "id": "C",
        "text": "Public protection rules"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Personal practice exam"
+      },
+      {
+       "id": "C",
        "text": "Personal protective equipment"
+      },
+      {
+       "id": "D",
+       "text": "Patient protection and privacy education"
       }
      ],
-     "answerHash": "f86fef7c6976365a048e03a1",
-     "sealed": "ea47652a83f2afbc1613b5333d90f1dcd10d604373a85d45fe36ef05b009e2121ceebf716c8bb4e2cb626a9fbca6b4d638d68c965064899d60fcf13c2302379a040e6992ad7ecf67d3928b59a8937e399bb66c"
+     "answerHash": "3ec46e95cf4b05ddc9b38cec",
+     "sealed": "ba87942a2dec6122c5e46ac37a33b72f27f3efe28b629d7c2e1cdc86461dc5f999c8231fa749249b07e229352abff79644f85fdd25129913168a4b06394898c4bfaa3063de01e3953191a93cebf9efee10d8b6"
     },
     {
      "id": "l4-q4",
@@ -1889,11 +1889,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Start the next task right away"
+       "text": "Clean your hands"
       },
       {
        "id": "B",
-       "text": "Clean your hands"
+       "text": "Start the next task right away"
       },
       {
        "id": "C",
@@ -1904,8 +1904,8 @@
        "text": "Wipe your hands on your uniform"
       }
      ],
-     "answerHash": "251a0638725bc6a35f675620",
-     "sealed": "22a79252cc5fa7dd778b9b499c352b968c44052d78e152817c8ff677b4a05b8b5af493556eb21ab94a825748c871a8a9a6137ce441e5229a3005f4b3d2bdc95073b3b99a2c77d3f5da5f"
+     "answerHash": "a918e459377706a1e5ffed23",
+     "sealed": "4a3c138695c45bc8e5e11c5eaf4234e90f4d4b56f30383bb7bc58913fac266a70dd4e68cb68cf037a393d67d68891e52e76421a0a0bee6be4b7f4aed4512bc55f670a32cd44913bc532a"
     },
     {
      "id": "l4-q6",
@@ -1913,23 +1913,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Cleaning is done daily; disinfecting is done weekly"
+       "text": "Cleaning is for floors; disinfecting is for food"
       },
       {
        "id": "B",
-       "text": "They mean the same thing on a unit"
-      },
-      {
-       "id": "C",
        "text": "Cleaning removes dirt; disinfecting kills germs"
       },
       {
+       "id": "C",
+       "text": "Cleaning is done daily; disinfecting is done weekly"
+      },
+      {
        "id": "D",
-       "text": "Cleaning is for floors; disinfecting is for food"
+       "text": "They mean the same thing on a unit"
       }
      ],
-     "answerHash": "5befff1c44b6881ca63a8936",
-     "sealed": "969b8611874c82f4626b0bb81aa5648960637aa12210d53e88d2c64ffc2de7579bdc991ed95b6389a9005620f5f0e765bce41bbfb8f7973d003d2aa1330c061a41147580fb5bde51f8"
+     "answerHash": "8c71688f95ee5bbf3140d68b",
+     "sealed": "0c2b8ce997742ec181f75fe675dc0ea1b6240b6459776abe4514dc6a2e7e05651711b6127b64eeaec95155780a97b93403959fc003a2982f6d1bcd4df59f63bbab537c737151880a35"
     }
    ],
    "files": [
@@ -2238,23 +2238,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Doing tasks as fast as you can"
-      },
-      {
-       "id": "B",
        "text": "Keeping all residents on the same routine, for fairness"
       },
       {
+       "id": "B",
+       "text": "Talking for the person when they are slow"
+      },
+      {
        "id": "C",
-       "text": "Treating each person as an adult who matters"
+       "text": "Doing tasks as fast as you can"
       },
       {
        "id": "D",
-       "text": "Talking for the person when they are slow"
+       "text": "Treating each person as an adult who matters"
       }
      ],
-     "answerHash": "aa68ede4fe82e6aeb905af9e",
-     "sealed": "2b85b06055c6c943641bb3cd0acd889358b3d1985e2f7ebe4ce139b543ba6bc891ad333db20e27a815c6d5e5b8648b577eed35d8a2eed9830f68ee288d518bc758eca3d07daf37dc7148e9979b6d"
+     "answerHash": "5ac38168ae08129de1a494c4",
+     "sealed": "735f54d647d8c2a3ae5f50ad24d0e72fd18aa9f2a89077d1036a32a93bdc593ac6c0d86834a5cc05388ab0194bd9549e5188d8e8a9d966209b9fa164e7f91b24090678575a8a4cef299f7c2bd142"
     },
     {
      "id": "l5-q2",
@@ -2262,15 +2262,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Knock, walk in, start cleaning"
-      },
-      {
-       "id": "B",
        "text": "Call out, wait, walk in"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Look in, nod, start the task"
+      },
+      {
+       "id": "C",
+       "text": "Knock, walk in, start cleaning"
       },
       {
        "id": "D",
@@ -2286,11 +2286,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Many adults find pet names rude"
+       "text": "It is too hard to remember"
       },
       {
        "id": "B",
-       "text": "It is too hard to remember"
+       "text": "Many adults find pet names rude"
       },
       {
        "id": "C",
@@ -2301,8 +2301,8 @@
        "text": "It sounds too formal for a home"
       }
      ],
-     "answerHash": "114688fb25d791283895c739",
-     "sealed": "1c643752df249432da135cc819b9d5c1f00e19ee65a8c471df0ef16ada020f832910ec75794dad76844dc1273afd"
+     "answerHash": "1e1eae19c7793b4951d60103",
+     "sealed": "28b04f833b67cf50f9bd86f678ec1f4301a72095dea4c90069a53507a12b5e3257d1e574289beefc195fc99f237a"
     },
     {
      "id": "l5-q4",
@@ -2310,23 +2310,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A wheelchair case"
-      },
-      {
-       "id": "B",
        "text": "A person who uses a wheelchair"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The wheelchair person in room 4"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Room 4's wheelchair lady"
+      },
+      {
+       "id": "D",
+       "text": "A wheelchair case"
       }
      ],
-     "answerHash": "e5c062342f29d69fd06fea9b",
-     "sealed": "9d38867024008500c3fc98ab4deb63e91f8fcca916b7953944eab504f21427b73eee301c97f3a5d033e5a160ab6d855733513037fb82b110b64165a15381d4956d2ddc55"
+     "answerHash": "3b9ca739f3b0cd666c8b9143",
+     "sealed": "6f5497aece4c0922b53a969c87566632999f0ada00f2687604048fed26190d3b9a82f32b0957bd7385e25e96e3c452b6d0342c422a9f015fe8a032b502cf836d253b7857"
     },
     {
      "id": "l5-q5",
@@ -2334,11 +2334,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Leave that shelf dusty for the rest of the year"
+       "text": "Move it and leave it on the bed"
       },
       {
        "id": "B",
-       "text": "Move it and leave it on the bed"
+       "text": "Put it in a drawer to keep it safe"
       },
       {
        "id": "C",
@@ -2346,7 +2346,7 @@
       },
       {
        "id": "D",
-       "text": "Put it in a drawer to keep it safe"
+       "text": "Leave that shelf dusty for the rest of the year"
       }
      ],
      "answerHash": "6c3135f286d501a22459ac67",
@@ -2358,7 +2358,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Not talking at all"
+       "text": "Asking another resident to explain in their language"
       },
       {
        "id": "B",
@@ -2366,7 +2366,7 @@
       },
       {
        "id": "C",
-       "text": "Asking another resident to explain in their language"
+       "text": "Not talking at all"
       },
       {
        "id": "D",
@@ -2692,7 +2692,7 @@
       },
       {
        "id": "B",
-       "text": "You share facts with any co-worker who asks"
+       "text": "You use only the information your job needs"
       },
       {
        "id": "C",
@@ -2700,11 +2700,11 @@
       },
       {
        "id": "D",
-       "text": "You use only the information your job needs"
+       "text": "You share facts with any co-worker who asks"
       }
      ],
-     "answerHash": "42cb36633716bdf3d2523b08",
-     "sealed": "a8f91c15aaafc889802edcf43e6c2ebbab96461ad890cce81a1c8dc548b3b99868212b9b11554caa50aefc4a3926190add796deecee1b2"
+     "answerHash": "9501966d9fd5333ee776135e",
+     "sealed": "b9aeea0b1d957e2410868de6b875dce1e77faef6346bc2dbe49b5562251054bb01cd1576d7f2c1c49154efd78a6089d0963f7bc35c37ee"
     },
     {
      "id": "l6-q2",
@@ -2712,23 +2712,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A resident's name with their test result"
-      },
-      {
-       "id": "B",
        "text": "The time the dining room opens for lunch each day"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "The name of the unit"
+      },
+      {
+       "id": "C",
+       "text": "A resident's name with their test result"
       },
       {
        "id": "D",
        "text": "The menu for lunch"
       }
      ],
-     "answerHash": "c4d072b917737b9b95571466",
-     "sealed": "45681d23412da74215fae6b02b542d6f0cf2232f8c6324d96d5e6554f5118ea8d347bb785b5d8cdfdc7b919df5bc0e1164e3212ba6dfe5b4f388bd6b7f57bb9d35f954dd03d9c6454b1e5cc2"
+     "answerHash": "f58b2d7ba0444570fa12b953",
+     "sealed": "2a06acea36849d54d241bbbe8b2efe6791f089ebe43b2eb646512132175338b3c9607a52b1278decd38a38ab9284dd3247437323627c771673b0f9a81000d562eb4610843d9bf9050b4b4ec3"
     },
     {
      "id": "l6-q3",
@@ -2736,11 +2736,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A form a person signs to share records with another office"
+       "text": "Private information lost, seen or shared wrongly"
       },
       {
        "id": "B",
-       "text": "Private information lost, seen or shared wrongly"
+       "text": "A form a person signs to share records with another office"
       },
       {
        "id": "C",
@@ -2751,8 +2751,8 @@
        "text": "A meeting about privacy rules"
       }
      ],
-     "answerHash": "e3072710ecd3c7d14baf3048",
-     "sealed": "08f258f4256c7f75735a63357ee92ae89a07607e2528c97262acb3295c88258ab3c9ce87653ebb17382ca656aeb3f9583296de3b8c630a8d89adef41ab12e22729413d954f879d465553840f"
+     "answerHash": "0222b223987f02d5d3dab4f2",
+     "sealed": "964149360aff34e48001e9ca41f9b1f152c207c7d4e5ece54fd4eb293881d78cd2553e5362191d9492d9ba50d75cdb2e3d462457d08c2aed7a34182b7475680fb91fee70dfd83d56648cd446"
     },
     {
      "id": "l6-q4",
@@ -2760,7 +2760,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "The elevator with visitors"
+       "text": "The front lobby"
       },
       {
        "id": "B",
@@ -2768,15 +2768,15 @@
       },
       {
        "id": "C",
-       "text": "The nursing station, speaking quietly"
+       "text": "The elevator with visitors"
       },
       {
        "id": "D",
-       "text": "The front lobby"
+       "text": "The nursing station, speaking quietly"
       }
      ],
-     "answerHash": "f822164e6714dfdad292b114",
-     "sealed": "2ddc9684fa494d82562d9dfdd381fc11ae75035136e6cca0573cf6e3087f370d401d5b3931a1"
+     "answerHash": "0cac88bb48e63f4bcd7f80f0",
+     "sealed": "5c37f205831efd7c1f3aa01c843b5c5838e465a96c4c73b1d5e15a1bcde973a1342aa397aa2c"
     },
     {
      "id": "l6-q5",
@@ -2784,23 +2784,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Leave it where it is"
-      },
-      {
-       "id": "B",
        "text": "Throw it in the regular garbage so no one sees it"
       },
       {
+       "id": "B",
+       "text": "Leave it where it is"
+      },
+      {
        "id": "C",
-       "text": "Read it to see whose it is"
+       "text": "Do not read it; give it to the nurse"
       },
       {
        "id": "D",
-       "text": "Do not read it; give it to the nurse"
+       "text": "Read it to see whose it is"
       }
      ],
-     "answerHash": "9132c8165d7c2f2db98b6aa7",
-     "sealed": "a533d5af0df0495f15dc26a4b94b78d4d92eba5d2ffa8bfae04367feb653923f78f4255b7668aea20b17f3148adea5f8bc8ba624a747"
+     "answerHash": "06ae38e0e8e53af46e3346b5",
+     "sealed": "a3de10e5e23d4bb5d68a32002fdaf040f6f1f46a5f879daf8f242c098bed5d4b092192d7444e1d1b1f6d6d6c0156d40a76c0537a21c6"
     },
     {
      "id": "l6-q6",
@@ -2816,11 +2816,11 @@
       },
       {
        "id": "C",
-       "text": "The floor she is on, but not the room number"
+       "text": "Yes, if she promises not to tell"
       },
       {
        "id": "D",
-       "text": "Yes, if she promises not to tell"
+       "text": "The floor she is on, but not the room number"
       }
      ],
      "answerHash": "8e1e571dc148a58e6db3c745",
@@ -3133,23 +3133,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The person's name"
+       "text": "The time of the meal"
       },
       {
        "id": "B",
-       "text": "The dessert"
-      },
-      {
-       "id": "C",
        "text": "The drink size"
       },
       {
+       "id": "C",
+       "text": "The person's name"
+      },
+      {
        "id": "D",
-       "text": "The time of the meal"
+       "text": "The dessert"
       }
      ],
-     "answerHash": "b48fb8d874e40664d1325ee1",
-     "sealed": "0714052a478289b1fd8c822f77abde3ee18428c74f9ee9eacf15496c237aafd1ed54ec778005c71ad818261abec7d74463704dad636563"
+     "answerHash": "44cebcef6dd7091bd3b4e029",
+     "sealed": "c4b5a8bc895dd36ce087fce3a851235f6bd1c85570de8fa157341cec3ea6ff194d37f1c3bb9512cc0ebc6146ced09007f82a803d6f299c"
     },
     {
      "id": "l7-q2",
@@ -3157,23 +3157,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Serve it and tell the nurse later"
-      },
-      {
-       "id": "B",
-       "text": "Hold it and ask the cook or nurse"
-      },
-      {
-       "id": "C",
        "text": "Fix it yourself at the table"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Serve it and tell the nurse later"
+      },
+      {
+       "id": "C",
        "text": "Ask the resident if it is okay"
+      },
+      {
+       "id": "D",
+       "text": "Hold it and ask the cook or nurse"
       }
      ],
-     "answerHash": "83c25e4b453778134fa5e876",
-     "sealed": "c615f918f1b469463b34336ccbbb95fb409216b302bb23f1d52ad6df6a392c8b85c149dae7639419657896d26485a879362292182068ad2e4b"
+     "answerHash": "c2fc88bfb59534775aa5c332",
+     "sealed": "2a716fb49e2018aceeb21df811094df5eb7ac84634e48bf4d97c824e45a92446fe3552ae6a3277c589f6633fa78aac6d5d9e69faad52aeb028"
     },
     {
      "id": "l7-q3",
@@ -3185,19 +3185,19 @@
       },
       {
        "id": "B",
-       "text": "Served cold, straight from the fridge"
+       "text": "Easy to chew, with no hard parts"
       },
       {
        "id": "C",
-       "text": "Blended smooth, with no lumps"
+       "text": "Served cold, straight from the fridge"
       },
       {
        "id": "D",
-       "text": "Easy to chew, with no hard parts"
+       "text": "Blended smooth, with no lumps"
       }
      ],
-     "answerHash": "45b799d8f2d43521b6080f02",
-     "sealed": "b039583428cc1a6b70e99401b7079d50f9355bac6c3cc9afefa22955fefeb305a17838dd"
+     "answerHash": "c4090a864e9b5aa35a97f5fe",
+     "sealed": "f4117068ec2ec226652eb4ed46b7af2cdbed397b2de45c88343f3f80d6bbe49f21080610"
     },
     {
      "id": "l7-q4",
@@ -3205,7 +3205,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A diet card on the wrong tray"
+       "text": "A small amount of an allergen gets into food"
       },
       {
        "id": "B",
@@ -3213,15 +3213,15 @@
       },
       {
        "id": "C",
-       "text": "Two trays touching on a cart"
+       "text": "A diet card on the wrong tray"
       },
       {
        "id": "D",
-       "text": "A small amount of an allergen gets into food"
+       "text": "Two trays touching on a cart"
       }
      ],
-     "answerHash": "df30cf6c1af5a5800cc54bc0",
-     "sealed": "397e35e221c22e675e95760b85e8cda9c2f5bdb8582b8eb4084a329f5a037ecf6d320526d83685a2e9aaade69729cc635819c9869f25a83c0f042a8c709a3a8561"
+     "answerHash": "bbf625e633d5607c052fb76e",
+     "sealed": "19107027437b5d186ff846c4dbf8092e4a88b9bd6912fa0064c24db90c5b91658570a3abd2e4cade0956f1db16cd1d8011bea560c669f4e42b4ec20dc6027d984d"
     },
     {
      "id": "l7-q5",
@@ -3229,23 +3229,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The care team"
+       "text": "The dietary aide"
       },
       {
        "id": "B",
-       "text": "Whoever serves the meal"
+       "text": "The care team"
       },
       {
        "id": "C",
-       "text": "The resident's friends"
+       "text": "Whoever serves the meal"
       },
       {
        "id": "D",
-       "text": "The dietary aide"
+       "text": "The resident's friends"
       }
      ],
-     "answerHash": "2b8b1aaa105cf0052200b06b",
-     "sealed": "77e5cbef30d70f524d2cc8cb353ce28a7972db616a3868dc68732c7db1b5850bd4aab24e723623fa2d1e5db47519ffbae2ba55d48a"
+     "answerHash": "c0ab3a4d9032631230f7797f",
+     "sealed": "dfed837b2e962792c45d9159b326db53804bcfa90d1ce33bcd7e0d2ddaccadee444c413b630db0b3effa7eecde440732ddad5dd81c"
     },
     {
      "id": "l7-q6",
@@ -3253,7 +3253,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Give it, since the resident asked"
+       "text": "Give half a steak cut up small, as a middle ground"
       },
       {
        "id": "B",
@@ -3265,7 +3265,7 @@
       },
       {
        "id": "D",
-       "text": "Give half a steak cut up small, as a middle ground"
+       "text": "Give it, since the resident asked"
       }
      ],
      "answerHash": "f6813ecbce8fab2eb70746b3",
@@ -3613,11 +3613,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A surface higher than your head"
+       "text": "A wall near the nursing station that people walk past"
       },
       {
        "id": "B",
-       "text": "Something many hands touch many times a day"
+       "text": "A surface higher than your head"
       },
       {
        "id": "C",
@@ -3625,11 +3625,11 @@
       },
       {
        "id": "D",
-       "text": "A wall near the nursing station that people walk past"
+       "text": "Something many hands touch many times a day"
       }
      ],
-     "answerHash": "799fdf2b4bef26d37e22481e",
-     "sealed": "3b5b98667a5588889858e897d7082b9e750de893b0bdffc8dcb2e19a7ac000e2a91a65b927219f3cb9d973dc3e33f8b13bc83b6ade995592475d2307b9cdfb"
+     "answerHash": "01760723f0a56a9f64631953",
+     "sealed": "bf5a6c2c96e70918965d60f6d4274ccf86eef56b2d7bca8568d03c04aa95d3e713b9481732a0031f259d7158ddb7a4954e0c21e69a952495bb6538795b5791"
     },
     {
      "id": "l8-q2",
@@ -3637,23 +3637,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Start wherever the room looks worst"
-      },
-      {
-       "id": "B",
-       "text": "Floor first, then the bathroom"
-      },
-      {
-       "id": "C",
        "text": "Clean to dirty, and high to low"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Bathroom first, while your gloves are fresh"
+      },
+      {
+       "id": "C",
+       "text": "Start wherever the room looks worst"
+      },
+      {
+       "id": "D",
+       "text": "Floor first, then the bathroom"
       }
      ],
-     "answerHash": "a9aff390ce06f424b7002cdc",
-     "sealed": "ace6ce3e9d67e5d0a5a7ac1cd7f89530e92a85cfc5017ebabcd4bdeb6cfd38746cb624d73e3a94b8e782a8cbbcb8421406b6017c4433e0ea8d57599a7d7f19355718159d50"
+     "answerHash": "7c50adecfb14ddc3d9b38af8",
+     "sealed": "f419996ed9c80d541d4d88e519e138f65709c8f08d9bb3ea60d67fa40a7ae214ae3acde10e355df5ec4c65cf9288b348b6c94bc75d6f264be3b84b5d28b504e18de6e5df85"
     },
     {
      "id": "l8-q3",
@@ -3665,11 +3665,11 @@
       },
       {
        "id": "B",
-       "text": "To make the cart look tidy"
+       "text": "To show which worker used them on each shift"
       },
       {
        "id": "C",
-       "text": "To show which worker used them on each shift"
+       "text": "To make the cart look tidy"
       },
       {
        "id": "D",
@@ -3685,23 +3685,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Put out a wet-floor sign"
+       "text": "Wait until the hallway is empty all day"
       },
       {
        "id": "B",
-       "text": "Ask residents to stay in their rooms"
-      },
-      {
-       "id": "C",
        "text": "Turn off the hallway lights"
       },
       {
+       "id": "C",
+       "text": "Put out a wet-floor sign"
+      },
+      {
        "id": "D",
-       "text": "Wait until the hallway is empty all day"
+       "text": "Ask residents to stay in their rooms"
       }
      ],
-     "answerHash": "d671e4a9e42ab8dadfb5d2e6",
-     "sealed": "8ab948ed0ab454ef22586b9621ec8942df7f78efdeb2a6f24f2af0a6327f3b1da00ca6ebec9f098566cd1688cb308c481e102ca2fa9c7917b068992858c67c"
+     "answerHash": "4443481b8ab7cf78abbdaf1f",
+     "sealed": "564b6629af3a42f101ab717eb48a01f3bf9ae0198262d88cdb954785fbcdea1827e36f5bc5d890597e4b63dbd512c339499db75363f74f8e7724a813520bfa"
     },
     {
      "id": "l8-q5",
@@ -3717,11 +3717,11 @@
       },
       {
        "id": "C",
-       "text": "Push the needles down to make room"
+       "text": "Tape the lid and leave it"
       },
       {
        "id": "D",
-       "text": "Tape the lid and leave it"
+       "text": "Push the needles down to make room"
       }
      ],
      "answerHash": "f47b1c53f50f5975ede89a79",
@@ -3733,7 +3733,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Shake it out first to check for items"
+       "text": "Carry it close against your chest"
       },
       {
        "id": "B",
@@ -3741,15 +3741,15 @@
       },
       {
        "id": "C",
-       "text": "Roll it up and hold it away from you"
+       "text": "Shake it out first to check for items"
       },
       {
        "id": "D",
-       "text": "Carry it close against your chest"
+       "text": "Roll it up and hold it away from you"
       }
      ],
-     "answerHash": "20b83f3a61c761e5b90ace7a",
-     "sealed": "0eacac4f8c4e80e2b189d197503de226bb655085dc026e589bb31e319608da78318e05faaee6569fdd771cb5c726d98baf20aae748167d5c55c2217d93fd66a0d9af646218"
+     "answerHash": "6c5ad3b35dfd196b29f56ee5",
+     "sealed": "e734d0857b7487c0c4c1650165b36a8e5c0488944f01c68d6ba37ae7922649476ee082b65da9e8c05f5faf7c50c8901698eebb1158468c14aa093d5470a28367b0ccd4e72a"
     }
    ],
    "files": [
@@ -4067,19 +4067,19 @@
       },
       {
        "id": "B",
-       "text": "A transfer"
+       "text": "A cane"
       },
       {
        "id": "C",
-       "text": "A rollator"
+       "text": "A transfer"
       },
       {
        "id": "D",
-       "text": "A cane"
+       "text": "A rollator"
       }
      ],
-     "answerHash": "d8a6987f8df5de362dd9243d",
-     "sealed": "45dc29b9d0f8c3888a143a32503e2398071b2bdec469ae8d75c040d395128373285e7aae17ab92e176068dfb6a577503317495d1f4ba882caf54778d2fa89051b61bd2"
+     "answerHash": "e45854d6b025c503043b6b12",
+     "sealed": "ce70bd3c6e157ea9a19672a8305c5db7c2031ebcf331a47740b6069cd15accbba5e2813cc153f00b7ef15b88d7f6151423f3c76d29d9fd6f7c145bb247017f678c30b7"
     },
     {
      "id": "l9-q2",
@@ -4095,15 +4095,15 @@
       },
       {
        "id": "C",
-       "text": "On the night table out of the way"
+       "text": "Within the person's reach"
       },
       {
        "id": "D",
-       "text": "Within the person's reach"
+       "text": "On the night table out of the way"
       }
      ],
-     "answerHash": "4f1c6d496de77a402cac6ff8",
-     "sealed": "4df4794a2100641fbe149498fad55e8e80c07b7209fa0530c8ca0be01eead7da67458563b1b4c6f800293887d42e9ac80f2f"
+     "answerHash": "30dfc8fa4acf7bb4ef778264",
+     "sealed": "9edb2ef254ec42f4992aafb2082dc097332e5ea0a6e6418267afad168e4ac2f8615e1b003cd11c88d535e92163eefb03fbef"
     },
     {
      "id": "l9-q3",
@@ -4111,23 +4111,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Stay with them and call for help"
+       "text": "Help them sit up in a chair, then call the nurse"
       },
       {
        "id": "B",
-       "text": "Go and find their family"
+       "text": "Stay with them and call for help"
       },
       {
        "id": "C",
-       "text": "Lift them back into bed"
+       "text": "Go and find their family"
       },
       {
        "id": "D",
-       "text": "Help them sit up in a chair, then call the nurse"
+       "text": "Lift them back into bed"
       }
      ],
-     "answerHash": "bba6e92791680486c7c73d68",
-     "sealed": "a58f5010d238ad969076aa109e16577f31a0ca4960fe07a303cb53002ce3237a3a2c06accaffa8f05ba6b1cf83a833b30ec7085d3f648c0e7b"
+     "answerHash": "bc7b1ac24c49f650c0052c54",
+     "sealed": "2dba391908034ba412a1173fa7d6a364844e32a58303394c28c1f39ddfd2a0ac111a6c3ff7f944d2bdf35673ffa48807ab7aa8cc845849636d"
     },
     {
      "id": "l9-q4",
@@ -4139,19 +4139,19 @@
       },
       {
        "id": "B",
-       "text": "That a person who may fall is getting up"
+       "text": "That it is time for a meal"
       },
       {
        "id": "C",
-       "text": "That the bed needs to be cleaned and made again"
+       "text": "That a person who may fall is getting up"
       },
       {
        "id": "D",
-       "text": "That it is time for a meal"
+       "text": "That the bed needs to be cleaned and made again"
       }
      ],
-     "answerHash": "ca182e323f8ab40a85fffbec",
-     "sealed": "183343fd25e027ec103815e052a343978d12974085bdecd02e0cb9af89939ae19da46f996a0086cb2f7097d1"
+     "answerHash": "e3810dd91be2d1dd91602538",
+     "sealed": "1343f9a418081258498e94eee2783910015eb71476f2e4b6ad847cd5681b7958b3ac7bd32e7a6b722d0a7cd1"
     },
     {
      "id": "l9-q5",
@@ -4159,23 +4159,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Moving a resident's things to a new room on the unit"
-      },
-      {
-       "id": "B",
-       "text": "Passing a task to another worker"
-      },
-      {
-       "id": "C",
        "text": "Moving a person from one place to another"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Changing shifts with a co-worker"
+      },
+      {
+       "id": "C",
+       "text": "Passing a task to another worker"
+      },
+      {
+       "id": "D",
+       "text": "Moving a resident's things to a new room on the unit"
       }
      ],
-     "answerHash": "e84f6228fbbf645f34c31cdd",
-     "sealed": "a539bbad33b3042e03b36500e98f0f2c80f653dbe08be9a20bb2a66a6aa6fa85473bd718a885965d78b07e86f7760039afbc7945425110a3e0d4b36cc34c1b"
+     "answerHash": "57befae98b40e0d2fe9b1170",
+     "sealed": "2df839dce3d9b5bbff76ecf73ce59ae55fc11c8667634451ce066d760c1518fe4fa8e0e6382ee5261904a852114e6ebbb216c71e384ba9521a16cbac52e7a1"
     },
     {
      "id": "l9-q6",
@@ -4183,23 +4183,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A cart parked to one side"
-      },
-      {
-       "id": "B",
-       "text": "A handrail on the wall"
-      },
-      {
-       "id": "C",
        "text": "A wet-floor sign by a spill"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A cart parked to one side"
+      },
+      {
+       "id": "C",
        "text": "A cord across a walkway"
+      },
+      {
+       "id": "D",
+       "text": "A handrail on the wall"
       }
      ],
-     "answerHash": "62858249346aa5eaac07af0d",
-     "sealed": "8709efc31e182765cc33af0b834b67c7e8bd7ea952f4347320b767dcff6fefb4ff342e5cb6127f60c7ad2dfa2d3c3722c175"
+     "answerHash": "81f50dc6b37e51f8f7bf099c",
+     "sealed": "42b9ce79b9e2b8aad5953f0bb7d4aee70267586265c041e3eb5826e4aed8782762e9a4a01101084539003eb28fab44b2f110"
     }
    ],
    "files": [
@@ -4521,23 +4521,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A person who comes in without a booking or a call"
-      },
-      {
-       "id": "B",
        "text": "A person who arrives late"
       },
       {
+       "id": "B",
+       "text": "A person who comes in without a booking or a call"
+      },
+      {
        "id": "C",
-       "text": "A person who calls to cancel"
+       "text": "A person who does not come and does not call"
       },
       {
        "id": "D",
-       "text": "A person who does not come and does not call"
+       "text": "A person who calls to cancel"
       }
      ],
-     "answerHash": "7609da0153c83601714ab1a4",
-     "sealed": "48f40323bf16fa2868b2074ed52f10cf022939fe3959f91c05daa0b472bb3cd13335e90dd439f4ed8e"
+     "answerHash": "6cefa32f47f4feaf68ae433b",
+     "sealed": "d7c338a69ec2ed61bd6ef20dd04c41369c57d03b942d65afa2fbc0937984a026cc74b294d2a4af9064"
     },
     {
      "id": "l10-q2",
@@ -4545,7 +4545,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "One health worker sending a person to another"
+       "text": "A second visit to check on something from the first"
       },
       {
        "id": "B",
@@ -4553,15 +4553,15 @@
       },
       {
        "id": "C",
-       "text": "A second visit to check on something from the first"
+       "text": "A form to change an address"
       },
       {
        "id": "D",
-       "text": "A form to change an address"
+       "text": "One health worker sending a person to another"
       }
      ],
-     "answerHash": "63bbe9e868bb0e60f121ccc7",
-     "sealed": "397df8705efa63b079cfd3c1f8aadf6b6d574c537a7596455b0947d7a2f0c7a4215ca32f8e86d7da"
+     "answerHash": "4c001f4f672fa43aea89551a",
+     "sealed": "a44dafa92b8d9c94c02d2f0ee19b82c057aead16d0ee639de2b35c475baf1274bd36806345d9aa7e"
     },
     {
      "id": "l10-q3",
@@ -4569,7 +4569,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "To check the person's health card"
+       "text": "To fill time while the system loads"
       },
       {
        "id": "B",
@@ -4577,11 +4577,11 @@
       },
       {
        "id": "C",
-       "text": "To show the person you are polite and that you listened"
+       "text": "To check the person's health card"
       },
       {
        "id": "D",
-       "text": "To fill time while the system loads"
+       "text": "To show the person you are polite and that you listened"
       }
      ],
      "answerHash": "899923c2f6acdb47a3da9c9e",
@@ -4593,7 +4593,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Why do you think it came back?\""
+       "text": "\"What medicine do you take?\""
       },
       {
        "id": "B",
@@ -4601,15 +4601,15 @@
       },
       {
        "id": "C",
-       "text": "\"Has your phone number changed?\""
+       "text": "\"Why do you think it came back?\""
       },
       {
        "id": "D",
-       "text": "\"What medicine do you take?\""
+       "text": "\"Has your phone number changed?\""
       }
      ],
-     "answerHash": "a74bb4975be06f4c23f035d4",
-     "sealed": "60bc9e677eed63ea34103c066c37e5eb8ded4c09db235106b5a542b87aeaf34a90d03dc393a74295c058cfe719609dd63a0ae13cdd264f02a0b7173987c06f0484e7aab680957ce6ca8493cfa8d53efb"
+     "answerHash": "06ec162e46748eb6afcfaeb1",
+     "sealed": "f74d8d13be7a9c1cebc7c2a7269d4a81e2a551366878ebeda922e782b9f5c0bd7ef6508367828a6dc0a125c2148bc949b15df7c63e27f20fc9bdd6dde18b395d8f3892ab58643751eebe7a725cacff58"
     },
     {
      "id": "l10-q5",
@@ -4617,23 +4617,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"Call back next week\""
+       "text": "\"I'll pass a message to the nurse to call you\""
       },
       {
        "id": "B",
-       "text": "\"They look fine to me\""
-      },
-      {
-       "id": "C",
        "text": "\"I can read them to you now if you give your birth date\""
       },
       {
+       "id": "C",
+       "text": "\"Call back next week\""
+      },
+      {
        "id": "D",
-       "text": "\"I'll pass a message to the nurse to call you\""
+       "text": "\"They look fine to me\""
       }
      ],
-     "answerHash": "5041ebb2a842b7f312d047a9",
-     "sealed": "204d5450bd41a4576b301c3ee0ede734563e16f1039b6d6595379c94bc721746ef6fffee1f574aa5c3a87e1351bf"
+     "answerHash": "7f2309d816665e0b73b34ec4",
+     "sealed": "48ad68ef0d972eaffb3d089286e62c36e583268f955a759532fd9a0f36d8bc902763b74e64f172ec5d1ddad94f3c"
     },
     {
      "id": "l10-q6",
@@ -4641,23 +4641,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A person who comes without an appointment"
-      },
-      {
-       "id": "B",
-       "text": "A person who comes for a follow-up"
-      },
-      {
-       "id": "C",
        "text": "A person who cancels at the door when they arrive"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A person who books online"
+      },
+      {
+       "id": "C",
+       "text": "A person who comes without an appointment"
+      },
+      {
+       "id": "D",
+       "text": "A person who comes for a follow-up"
       }
      ],
-     "answerHash": "b88e3b15d57d923cf6373b90",
-     "sealed": "aeef67eca12a46064f25850d90485c1400c55e071ec3e451a2714d2820e183d3145ecf10de025110e9ff"
+     "answerHash": "81298c8999ab4a6f94e1794c",
+     "sealed": "3a51484110a3dcd6cfe5e09ae38f0fe9daf0754bb740d0dc8247794215392e9a649aa8fe82a366fff152"
     }
    ],
    "files": [
@@ -5001,23 +5001,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The list of jobs for your visit"
+       "text": "The agency's phone list"
       },
       {
        "id": "B",
-       "text": "A list of all your clients"
-      },
-      {
-       "id": "C",
        "text": "A list of the client's family and their phone numbers"
       },
       {
+       "id": "C",
+       "text": "A list of all your clients"
+      },
+      {
        "id": "D",
-       "text": "The agency's phone list"
+       "text": "The list of jobs for your visit"
       }
      ],
-     "answerHash": "4aabbf9fad883d3d192cb1ed",
-     "sealed": "918229d314486f8781ebb5221ffd4577f6599a2ebfb197452112c6b773b65ab4d9639837eac2a5"
+     "answerHash": "af476ca92ff1d7fb3388ec26",
+     "sealed": "a68aab07a1f2aae12600ae22ab326fff2768e85e63d6ebc00b0a1bc40b2ad92e93986ad9490d09"
     },
     {
      "id": "l11-q2",
@@ -5025,23 +5025,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Do it next visit instead, so you are not late"
-      },
-      {
-       "id": "B",
        "text": "Say so kindly and call the office"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Ask the client's family"
+      },
+      {
+       "id": "C",
+       "text": "Do it next visit instead, so you are not late"
       },
       {
        "id": "D",
        "text": "Do it if it is quick"
       }
      ],
-     "answerHash": "501ffb72999ecef7fb1363f7",
-     "sealed": "20a14767d655ff62b8faa794f25816562708651a8455a03b18bbc969b9873912d904eefb96cf307ae5c59ca18e7e462964b151a4d480ca63e04c846f7a"
+     "answerHash": "e2d87cedee554a5c3fd2607f",
+     "sealed": "f6ed3827953f0787d0ed312f8c2fce8509945c8197f5671f3b0ff0d5f449c9ace489ddd63796893cc894cafb0ef3a72f24cad999bc44d0aca93de184c4"
     },
     {
      "id": "l11-q3",
@@ -5049,23 +5049,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The client's neighbour"
-      },
-      {
-       "id": "B",
-       "text": "You, if the client agrees it is a better plan"
-      },
-      {
-       "id": "C",
        "text": "The care team, with the client"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "The client's neighbour"
+      },
+      {
+       "id": "C",
        "text": "Whoever is on that visit"
+      },
+      {
+       "id": "D",
+       "text": "You, if the client agrees it is a better plan"
       }
      ],
-     "answerHash": "281d9472b8a957cefe3fc9d8",
-     "sealed": "3f79a8a9d223c2ee57254a480378a9e97047eb1425621084f2c2735e48e0430a5944f9ef554e54a04c8b0a085190371999eb6852f2ef3737880ae6"
+     "answerHash": "32056993abffdec50db8bce4",
+     "sealed": "e7f9387ab08bdee969dad7eb49d96d08f5d078f37320613bcf7b08341fd6321f89a7e5070afe3b515ba2fb6b04dd2993a8c049e7d3e3ed6831f03a"
     },
     {
      "id": "l11-q4",
@@ -5073,23 +5073,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Notes about your other clients on the same day"
-      },
-      {
-       "id": "B",
-       "text": "Guesses about the client's mood"
-      },
-      {
-       "id": "C",
        "text": "Your opinion of the client's family"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Times, tasks done and not done, and facts"
+      },
+      {
+       "id": "C",
+       "text": "Notes about your other clients on the same day"
+      },
+      {
+       "id": "D",
+       "text": "Guesses about the client's mood"
       }
      ],
-     "answerHash": "24cd1d1b179e887874cd2d93",
-     "sealed": "8e6934dee0bf07707c3529befff3584f815c2787e21bb4d3800b0c8458f47a088a817354add866c7b9488edfee10707db588d955b88bce88b10bd37605ef0c9f"
+     "answerHash": "278a0f73ab3db83eadecc1a0",
+     "sealed": "ff4d02058ecb580f83636ee15a43494a66319fd68e72eef77c3107b8e697aa0725197b9b80b43a93b89b591baa37d113e8e6a3dc06d77237eb234e9eff80f0cb"
     },
     {
      "id": "l11-q5",
@@ -5097,23 +5097,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Kindly say no and follow agency rules"
-      },
-      {
-       "id": "B",
        "text": "Take it and tell no one"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Take it, since the client insists and it is a small amount"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Take half and give half back"
+      },
+      {
+       "id": "D",
+       "text": "Kindly say no and follow agency rules"
       }
      ],
-     "answerHash": "1ef81ca8764a013b8ae75c90",
-     "sealed": "adebea0ad50d6d7fafebaec07bf899fff7fcac966e90d724378b9d8b0f126df3211947e74eca5dcfb5c83d8cea88ea59acf6"
+     "answerHash": "bf0eba93df6e1213655eb963",
+     "sealed": "7e8a58ac36b25f85d16b171dcffa41a3ea39adfa1fb1aaa43aeafbf846cb8d57af02dede9989f04a2e7d61ca5ba29f759760"
     },
     {
      "id": "l11-q6",
@@ -5121,23 +5121,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Stay and hope it calms down"
+       "text": "Finish the visit quickly first"
       },
       {
        "id": "B",
-       "text": "Leave and call the office from a safe place"
+       "text": "Stay and hope it calms down"
       },
       {
        "id": "C",
-       "text": "Call the client's family to come and calm things down"
+       "text": "Leave and call the office from a safe place"
       },
       {
        "id": "D",
-       "text": "Finish the visit quickly first"
+       "text": "Call the client's family to come and calm things down"
       }
      ],
-     "answerHash": "ce1e06f7e8020cbed3aabc05",
-     "sealed": "117ddb9470e4daaace6704c354fd4f1a7519414559a277597fdb39eed3a10db14ecf666d14ad4f90009cb29c28e4ba26"
+     "answerHash": "957c51057522d96bd887da49",
+     "sealed": "9c1704d7056e86b47d3812973827dccb35d15f326536a4b975047fa0f9ed54aa4863ce068412aa0f7a892d5cf220e726"
     }
    ],
    "files": [
@@ -5463,7 +5463,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"He is sad today.\""
+       "text": "\"He is being stubborn.\""
       },
       {
        "id": "B",
@@ -5471,11 +5471,11 @@
       },
       {
        "id": "C",
-       "text": "\"He is being stubborn.\""
+       "text": "\"He must be getting sick this week.\""
       },
       {
        "id": "D",
-       "text": "\"He must be getting sick this week.\""
+       "text": "\"He is sad today.\""
       }
      ],
      "answerHash": "34dc865f9d70469928bb21e3",
@@ -5487,23 +5487,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"You should check her for...\""
-      },
-      {
-       "id": "B",
-       "text": "\"I think she has...\""
-      },
-      {
-       "id": "C",
        "text": "\"I noticed that...\""
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "\"She's being difficult again...\""
+      },
+      {
+       "id": "C",
+       "text": "\"You should check her for...\""
+      },
+      {
+       "id": "D",
+       "text": "\"I think she has...\""
       }
      ],
-     "answerHash": "6e13b16e79c333e11ed6ed26",
-     "sealed": "ebef1718b6a54fa54ef02dced95914df6d39a17f50066b67fd64b1301a85"
+     "answerHash": "94fa930b85fed2c7d953c089",
+     "sealed": "c6425867dd21d9cd0bf94b74090c93e267b9d9791770c4afa441b839a04f"
     },
     {
      "id": "l12-q3",
@@ -5511,15 +5511,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "They use too many big words for the nurse to follow"
+       "text": "They take too long to write"
       },
       {
        "id": "B",
-       "text": "They make the report too short"
+       "text": "They use too many big words for the nurse to follow"
       },
       {
        "id": "C",
-       "text": "They take too long to write"
+       "text": "They make the report too short"
       },
       {
        "id": "D",
@@ -5535,7 +5535,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Treat it as urgent"
+       "text": "Ask a co-worker to decide"
       },
       {
        "id": "B",
@@ -5543,15 +5543,15 @@
       },
       {
        "id": "C",
-       "text": "Wait to see if it gets worse"
+       "text": "Treat it as urgent"
       },
       {
        "id": "D",
-       "text": "Ask a co-worker to decide"
+       "text": "Wait to see if it gets worse"
       }
      ],
-     "answerHash": "824ac3f5e53666404f376353",
-     "sealed": "8712bbdfc5300ae01876e31016f2099eaee1938c85d6c695e363fc540b0b0363330fb99bf99567a0"
+     "answerHash": "75235d75c857c1b276b3f1fd",
+     "sealed": "dc366a2f18cc14c53d2e3b57c6b27ee088082342e1e41e3f95e2d09111db08040e97a88d164108b8"
     },
     {
      "id": "l12-q5",
@@ -5559,23 +5559,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Find out what is wrong"
+       "text": "Treat the problem"
       },
       {
        "id": "B",
-       "text": "Notice it and tell the right person"
+       "text": "Find out what is wrong"
       },
       {
        "id": "C",
-       "text": "Treat the problem"
+       "text": "Notice it and tell the right person"
       },
       {
        "id": "D",
        "text": "Decide if the nurse really needs to know about it"
       }
      ],
-     "answerHash": "92f35099ab39caab6bdd91cd",
-     "sealed": "65c29eed690e662ab87d44346b6877ac31dbaa2b8aa097d64563ca348acd51d0d3e1b53986dcb542a8129eddc0"
+     "answerHash": "f601ce9fac809ef21f3c8c02",
+     "sealed": "d9f6e263eb9be9fe4b0d908e0caeb97fac1ab838fe866d7ae51aa16670dc459ef5395934971185107dcd2fbc74"
     },
     {
      "id": "l12-q6",
@@ -5587,19 +5587,19 @@
       },
       {
        "id": "B",
-       "text": "\"Let's talk about it next week\""
-      },
-      {
-       "id": "C",
        "text": "\"I need to tell someone who can help\""
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "\"Are you sure that's really what happened to you?\""
+      },
+      {
+       "id": "D",
+       "text": "\"Let's talk about it next week\""
       }
      ],
-     "answerHash": "a323a3b948e180c8732247a0",
-     "sealed": "bed93c39fe13d78eb2131136449cb08f216ae6832ad0acdbd38fd0528a1ffd15f3fc05b5917d9dd0ebfa2f3ba232f0f7"
+     "answerHash": "191e1f86b6bfb284ec6f297f",
+     "sealed": "d4c0d5162cdf3f90299157d80d9c46b00f2efc3590b1370465d9ef961370218d26bcb00513d3c320e248dac40491e649"
     }
    ],
    "files": [
@@ -5917,11 +5917,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A hazard that has been fixed"
+       "text": "A late arrival to a shift"
       },
       {
        "id": "B",
-       "text": "An injury that heals in a day or two without a report"
+       "text": "A hazard that has been fixed"
       },
       {
        "id": "C",
@@ -5929,7 +5929,7 @@
       },
       {
        "id": "D",
-       "text": "A late arrival to a shift"
+       "text": "An injury that heals in a day or two without a report"
       }
      ],
      "answerHash": "db417bac00cf8fa4e37a0d42",
@@ -5941,23 +5941,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Standing outside in the cold without a jacket on"
+       "text": "Contact with something that could make you sick"
       },
       {
        "id": "B",
-       "text": "A photo posted at work"
-      },
-      {
-       "id": "C",
        "text": "A new hazard sign on a wall"
       },
       {
+       "id": "C",
+       "text": "Standing outside in the cold without a jacket on"
+      },
+      {
        "id": "D",
-       "text": "Contact with something that could make you sick"
+       "text": "A photo posted at work"
       }
      ],
-     "answerHash": "e2ea5486b0083ad68214b50f",
-     "sealed": "3f9840e3f5eb25e03d690c1263f58dbcf3a700da9b676af297e92b5d8226d2a3cca33da3760339c9896c9f92"
+     "answerHash": "e9055eb98565e474d254f4c7",
+     "sealed": "1fc98e2c5c6effd916dcf387e12e6f6fbc7e784ed386091ef49ad13996ed6341219ce8f0f50c63ab2c1ed67d"
     },
     {
      "id": "l13-q3",
@@ -5973,11 +5973,11 @@
       },
       {
        "id": "C",
-       "text": "At the end of the shift"
+       "text": "Next week, if it hurts"
       },
       {
        "id": "D",
-       "text": "Next week, if it hurts"
+       "text": "At the end of the shift"
       }
      ],
      "answerHash": "479eb469dcc128b2037516f6",
@@ -5989,7 +5989,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Lift them over your head"
+       "text": "Carry two at a time to save trips"
       },
       {
        "id": "B",
@@ -5997,11 +5997,11 @@
       },
       {
        "id": "C",
-       "text": "Drag them along the floor"
+       "text": "Lift them over your head"
       },
       {
        "id": "D",
-       "text": "Carry two at a time to save trips"
+       "text": "Drag them along the floor"
       }
      ],
      "answerHash": "1b96674c67be5e3cacf7db64",
@@ -6013,23 +6013,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "An empty glove box"
+       "text": "A missed break"
       },
       {
        "id": "B",
-       "text": "A cluttered hallway"
+       "text": "An empty glove box"
       },
       {
        "id": "C",
-       "text": "A wet-floor sign"
+       "text": "A cluttered hallway"
       },
       {
        "id": "D",
-       "text": "A missed break"
+       "text": "A wet-floor sign"
       }
      ],
-     "answerHash": "98a8f5e0b307831c53e93489",
-     "sealed": "aed087ec531ef7fa89f35d97aaa04285274910b98eec24a8d99328ede0929734966b9beac74fbb2d63083ac15b326c954c"
+     "answerHash": "1a2b2954fd330c7c858bdb75",
+     "sealed": "447840ce4edfbea470c6bc97518e1d6fa7ebea2feb9506ed8afd518952b21affe4486de0fe415aff4a60f04baefce60aed"
     },
     {
      "id": "l13-q6",
@@ -6037,23 +6037,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Yes, but there is no need to report it"
+       "text": "Yes; step back, get help and report it"
       },
       {
        "id": "B",
-       "text": "No, since she did not mean it"
+       "text": "Yes, but there is no need to report it"
       },
       {
        "id": "C",
-       "text": "No, it is part of the job"
+       "text": "No, since she did not mean it"
       },
       {
        "id": "D",
-       "text": "Yes; step back, get help and report it"
+       "text": "No, it is part of the job"
       }
      ],
-     "answerHash": "04047dff263a3cc5c53a57b0",
-     "sealed": "787b5e28c9c3d5a21c6b489541d49bce902c55ec3780516e2fb45e0843b185dc11b60ac6e22c57a89a9aa477"
+     "answerHash": "9a270a08e0577d8bcd50fcd1",
+     "sealed": "c9e4b3d35104eee287fc24081fa663b9f7404a3f864c730f5944de78683b8e3bb63146907135dfa1c582c1e9"
     }
    ],
    "files": [
@@ -6381,7 +6381,7 @@
       },
       {
        "id": "B",
-       "text": "Bring the tray in as usual, since meals cannot wait"
+       "text": "Ask the nurse before she brings a tray"
       },
       {
        "id": "C",
@@ -6389,11 +6389,11 @@
       },
       {
        "id": "D",
-       "text": "Ask the nurse before she brings a tray"
+       "text": "Bring the tray in as usual, since meals cannot wait"
       }
      ],
-     "answerHash": "dc912f7827571b1996434a49",
-     "sealed": "803316f699373f9bafbb908a602b9657bca7f633ebc89ccd8f328d5c6c1f7b5d4a00bb0770d7a1eb"
+     "answerHash": "3f829ecbb548e61a5cdc0858",
+     "sealed": "0acc45763f880a07c1b241364dc41d6b12bb515e954bfc57b3c0d986587cbe5ad4eff8a7280aced2"
     },
     {
      "id": "l14-q2",
@@ -6401,23 +6401,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "\"I can't do that, but I'll tell your nurse\""
-      },
-      {
-       "id": "B",
-       "text": "\"You don't need them today, so let's wait for now\""
-      },
-      {
-       "id": "C",
        "text": "\"Ask me again after lunch\""
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "\"Here, take them with your juice\""
+      },
+      {
+       "id": "C",
+       "text": "\"I can't do that, but I'll tell your nurse\""
+      },
+      {
+       "id": "D",
+       "text": "\"You don't need them today, so let's wait for now\""
       }
      ],
-     "answerHash": "098ad1922b6fca0cba3739d0",
-     "sealed": "e354dc173cfb25fc6c33c00386030a24bd060db3732cc0"
+     "answerHash": "72e71150314e5f39ba0a97fa",
+     "sealed": "e9bad2c5edb2e7656885919fd33d71a0b0a65a93e55729"
     },
     {
      "id": "l14-q3",
@@ -6425,23 +6425,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Talk about the day on the bus"
-      },
-      {
-       "id": "B",
        "text": "Think back: did I tell everything?"
       },
       {
+       "id": "B",
+       "text": "Talk about the day on the bus"
+      },
+      {
        "id": "C",
-       "text": "Leave the restocking for tomorrow"
+       "text": "Post a short note about the day online"
       },
       {
        "id": "D",
-       "text": "Post a short note about the day online"
+       "text": "Leave the restocking for tomorrow"
       }
      ],
-     "answerHash": "3cb573010235423965aa35c4",
-     "sealed": "67d3f32e4be750c5a56ac112102a318b8c210e66eb3166d640ab71e58b5539cd506f0d6b5334a878723e5c522ac861c8d3b7c6"
+     "answerHash": "85bae912f64b20b7764e307f",
+     "sealed": "103d0a5ec851304749849dc1322d78157ddbd807cbafff94e35a14f43b96af970c736f59f51549410db95d23e7a7e55504b1da"
     },
     {
      "id": "l14-q4",
@@ -6449,23 +6449,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The resident did not ask nicely or say please first"
+       "text": "Helping a person stand needs training"
       },
       {
        "id": "B",
-       "text": "She was too busy with trays"
+       "text": "The resident did not ask nicely or say please first"
       },
       {
        "id": "C",
-       "text": "Helping a person stand needs training"
+       "text": "She was too busy with trays"
       },
       {
        "id": "D",
        "text": "The sign said not to talk to her"
       }
      ],
-     "answerHash": "41bd34be1e06f37bf06772da",
-     "sealed": "bff1de189c2aa4d64d52c64dae214f42897b6da4d2cf07b39d7c7a89840b0d66c43f03b10dced1b2a2b326df"
+     "answerHash": "2a70ea672ab7d0a05db2c174",
+     "sealed": "18aaa348440d70e62145f06e49fe8e9756e1bd4c4929d808c464bb214580b9e5cfd2805e2cef1b246690388f"
     },
     {
      "id": "l14-q5",
@@ -6473,11 +6473,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ignore requests that are not on your job description"
+       "text": "Tell residents you are too busy"
       },
       {
        "id": "B",
-       "text": "Tell residents you are too busy"
+       "text": "Ignore requests that are not on your job description"
       },
       {
        "id": "C",
@@ -6497,23 +6497,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A training program for that role"
+       "text": "A few shifts watching others"
       },
       {
        "id": "B",
-       "text": "This course and a pass"
+       "text": "A training program for that role"
       },
       {
        "id": "C",
-       "text": "A few shifts watching others"
+       "text": "This course and a pass"
       },
       {
        "id": "D",
        "text": "A note from your supervisor saying you may do it"
       }
      ],
-     "answerHash": "8ceb5def3f98b5702481da2d",
-     "sealed": "f2d03ee366604bb460583184e05af570aa7b209cb1a486b03eefa7f49b0a16faa7e1f237c982ab31c065b10f8d6601"
+     "answerHash": "bc870ee83652c3c38b9a2963",
+     "sealed": "a16f146ec3b3134c29f3d9202ce3d8d50c9b237eede5ebba06b6b94cbe254fe9fbe2ce8ef969170f9283879f84ff74"
     }
    ],
    "files": [

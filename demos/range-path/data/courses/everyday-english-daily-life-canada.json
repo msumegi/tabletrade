@@ -446,7 +446,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Good night, sleep well."
+       "text": "Good morning."
       },
       {
        "id": "B",
@@ -454,15 +454,15 @@
       },
       {
        "id": "C",
-       "text": "Good morning."
+       "text": "See you later."
       },
       {
        "id": "D",
-       "text": "See you later."
+       "text": "Good night, sleep well."
       }
      ],
-     "answerHash": "6692f14dfab63b37b7a202f4",
-     "sealed": "7cbc419f3ed4261331535ea98d28d1013ecd00de839d4aba8ada8dd80406031727587e2a8d4f3cac5ff3341a65"
+     "answerHash": "88e76043b92ec9804e829d24",
+     "sealed": "57f11c107e2093000f6e2223416a4351ed7c41511712d1123f19d250e7c488115e9ebfd5006816ece9f9448d1b"
     },
     {
      "id": "l1-q2",
@@ -474,19 +474,19 @@
       },
       {
        "id": "B",
-       "text": "Where is the bus?"
-      },
-      {
-       "id": "C",
        "text": "How are you doing today?"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "My name is Lena."
+      },
+      {
+       "id": "D",
+       "text": "Where is the bus?"
       }
      ],
-     "answerHash": "d2e5a2083d8c8efcfee1758f",
-     "sealed": "886051b0f1fc49b932bc7f1b80da8cae37f1082ee58eda8f458c29a05481925a865c2f67a15ed26f977c"
+     "answerHash": "385f647edcdf18b64923fe3e",
+     "sealed": "2eee698c11fb102584e37bad55e93aec258b8c8fa243d55aac4918f18b2480ad97225ff6fcdfaf73d2c4"
     },
     {
      "id": "l1-q3",
@@ -494,7 +494,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "I'm fine, thank you."
+       "text": "It is five dollars and fifty cents."
       },
       {
        "id": "B",
@@ -502,15 +502,15 @@
       },
       {
        "id": "C",
-       "text": "It is five dollars and fifty cents."
+       "text": "It is three o'clock."
       },
       {
        "id": "D",
-       "text": "It is three o'clock."
+       "text": "I'm fine, thank you."
       }
      ],
-     "answerHash": "19571e0d9a1e6ae5688fcd21",
-     "sealed": "169cf9129560f4c37fcf467333276443c347c7b7492564ad0317f5d727672acd018f34ff45246080916d7900646724cd2b75dc4ff2200311f95d72c48c2a"
+     "answerHash": "49dc13995e2d98ad4b4420ba",
+     "sealed": "e18a6dd112ce3199c7ef8867b381c0fea5d77304bfb114248718f1c1f5da024540eaa5c67d870296d2fc665b949f679de1d773148b075c63d220eabe8edc"
     },
     {
      "id": "l1-q4",
@@ -542,11 +542,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Good afternoon."
+       "text": "What is your name?"
       },
       {
        "id": "B",
-       "text": "What is your name?"
+       "text": "Good afternoon."
       },
       {
        "id": "C",
@@ -566,7 +566,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "I have"
+       "text": "I will"
       },
       {
        "id": "B",
@@ -574,15 +574,15 @@
       },
       {
        "id": "C",
-       "text": "I will"
+       "text": "I am"
       },
       {
        "id": "D",
-       "text": "I am"
+       "text": "I have"
       }
      ],
-     "answerHash": "1c3cc011979ab66db644b8ff",
-     "sealed": "103ab8985fc6ad42397afb2c1dec359ae29a4499ab84b13b15c4"
+     "answerHash": "c12fb8f65f250659f48f78c2",
+     "sealed": "a297a0124137122a972d042cbce66f3c3212c9c386a9d091ffee"
     }
    ],
    "files": [
@@ -946,23 +946,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "See you later, and have a good weekend."
+       "text": "Can you say that again, please?"
       },
       {
        "id": "B",
-       "text": "Nice to meet you."
-      },
-      {
-       "id": "C",
        "text": "How much is it?"
       },
       {
+       "id": "C",
+       "text": "Nice to meet you."
+      },
+      {
        "id": "D",
-       "text": "Can you say that again, please?"
+       "text": "See you later, and have a good weekend."
       }
      ],
-     "answerHash": "6c01e9ee2625cc12f9578eec",
-     "sealed": "f8a0148d3a668d9546a6533a9f02dd8c54e238a6b11d567fcb3feeb2438d18fa366567556a0e59a672c0feae1a40087448850eda133d79a7c9e275c9"
+     "answerHash": "8974fa794db79f3c312137ad",
+     "sealed": "6661dbace8758705faa1aee27111e2aae1e256c1e00a21275ce7c2ab7827fce06ca9c29c01096f2082ed42697caab9a2381bcbdbac833d99f76eb75f"
     },
     {
      "id": "l2-q2",
@@ -970,23 +970,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Can you speak slowly, please?"
-      },
-      {
-       "id": "B",
        "text": "What time does the library close today?"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "What is your name?"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Where is the store?"
+      },
+      {
+       "id": "D",
+       "text": "Can you speak slowly, please?"
       }
      ],
-     "answerHash": "17706a0ae8e262514220de9f",
-     "sealed": "1f75eadc56d8ac5aaa7124cba17697fc670f389c4ab9227eaee7865a66b6e7174dead8a1b39b57c071e889dff643edb6871c20f0b056870a3eea3dba942388947ad8e6e6c0"
+     "answerHash": "72937a3aeb4e06a71e5a5af3",
+     "sealed": "de0a08099f34277fb3fd4d561256b6004b866fc692b254f261e7eb941a47b1dc55b87370d89954a2096c56f0a6d829d856a8515838272e8b95f35f5ff5579addc24e4f51bf"
     },
     {
      "id": "l2-q3",
@@ -994,11 +994,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "How much does it cost to send this parcel?"
+       "text": "How are you?"
       },
       {
        "id": "B",
-       "text": "How do you spell that?"
+       "text": "How much does it cost to send this parcel?"
       },
       {
        "id": "C",
@@ -1006,11 +1006,11 @@
       },
       {
        "id": "D",
-       "text": "How are you?"
+       "text": "How do you spell that?"
       }
      ],
-     "answerHash": "f888642ed67d93f390caadf3",
-     "sealed": "bce9d2f6ff140092b56ef5128789261ff46b068610dfeae000bcb499ee0e52a3a06d7b615c9ce2413e5c76670a573c75a3d12873171c8fa8"
+     "answerHash": "0f160b9279ef19a1f13e612d",
+     "sealed": "5d1f2d1090078b4f6bbf722e29c129b683569e9e3d01ff7ee935eadefe136f20ac9da1f661ccfa42a8d43c7b0fa39f5a757c3389d61fe638"
     },
     {
      "id": "l2-q4",
@@ -1018,23 +1018,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Where is it?"
-      },
-      {
-       "id": "B",
-       "text": "What time is it?"
-      },
-      {
-       "id": "C",
        "text": "What does that mean?"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Where is it?"
+      },
+      {
+       "id": "C",
        "text": "How much is it?"
+      },
+      {
+       "id": "D",
+       "text": "What time is it?"
       }
      ],
-     "answerHash": "bdce7ff8309d5f7361be1c2c",
-     "sealed": "0957a527bc78545485dd1223718fb4324c7af6475a564a2deaee5c805f1bba4aaca8e9482603270faf0a487a2fb761468f34e0c3fdd800e2"
+     "answerHash": "7b37be371c3ecca4d2d741e8",
+     "sealed": "32bf567d4246fb32008a57d7429058327fa875ff089d65f49ec47a46eacc43d5424f3b80b0aec3c7b4ec252873ac7c6aed8e3482db41450a"
     },
     {
      "id": "l2-q5",
@@ -1042,11 +1042,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Thank you very much for all your help."
+       "text": "I do not want it."
       },
       {
        "id": "B",
-       "text": "I do not want it."
+       "text": "Please say that again."
       },
       {
        "id": "C",
@@ -1054,11 +1054,11 @@
       },
       {
        "id": "D",
-       "text": "Please say that again."
+       "text": "Thank you very much for all your help."
       }
      ],
-     "answerHash": "dbcd85e061437acd9b4621c9",
-     "sealed": "434235b6fbd78a7e11392f25dd7c1520f066aa5188556afcd80ac0a91293ab70e8e1857ce0d3142ba000e48e6eba44d9daea9032af38599f1573a67d4f82b0da16403c"
+     "answerHash": "9aaa95cc4cd198be35cd07e4",
+     "sealed": "9491dc31787e59ba4021140e4e75cc4d1144cc8b9121027e5333f7cc097af45a1de09f8603205b45ad262dc6d8ce48abb79600d42d537044c007e079860a979f7f87d6"
     },
     {
      "id": "l2-q6",
@@ -1066,23 +1066,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "You may miss important information"
-      },
-      {
-       "id": "B",
        "text": "It makes the talk shorter and easier for everyone"
       },
       {
+       "id": "B",
+       "text": "It is faster to leave"
+      },
+      {
        "id": "C",
-       "text": "It is the only polite word"
+       "text": "You may miss important information"
       },
       {
        "id": "D",
-       "text": "It is faster to leave"
+       "text": "It is the only polite word"
       }
      ],
-     "answerHash": "440750d6345095f1d689e218",
-     "sealed": "5ba00283f538e7f6b5e2f75498d78535bf26d67651ebce9839b20b315c68ffc5ac0e56a295d3305b843059a4e3a7557e8c7ebc0fe2380df1ea90ac1d26d2c5bf2580b11ec98b3a9534883824b419dca5d9cb376d"
+     "answerHash": "7cec56b964bb9cd35274713c",
+     "sealed": "565790a95b50fbc28c51b196c2ff5184e7ede0543497a10bf65e4c302ee958f1e06ca5fdb1f6c1488b4148a6ac55624faa5a77b19a207459f5064d08efce8b2a4d3b3e20ddf3a58a03fe20ffcb108b587c22152d"
     }
    ],
    "files": [
@@ -1435,23 +1435,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Thirteen"
-      },
-      {
-       "id": "B",
        "text": "Thirty-three"
       },
       {
+       "id": "B",
+       "text": "Three"
+      },
+      {
        "id": "C",
-       "text": "Thirty"
+       "text": "Thirteen"
       },
       {
        "id": "D",
-       "text": "Three"
+       "text": "Thirty"
       }
      ],
-     "answerHash": "cee90c8be36f4f32f47e2639",
-     "sealed": "2cb4e8e81a19357da47db419698bc881368f7c87d24377685b9d835e6f1ece2f31"
+     "answerHash": "08ddcc3dd0e3d2ecb5e24155",
+     "sealed": "9d6d320d5f45e19319003d533409646c7293318f4eb33c8a58cab2167360640b54"
     },
     {
      "id": "l3-q2",
@@ -1463,19 +1463,19 @@
       },
       {
        "id": "B",
-       "text": "Forty"
-      },
-      {
-       "id": "C",
        "text": "Fourteen"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Fourty"
+      },
+      {
+       "id": "D",
+       "text": "Forty"
       }
      ],
-     "answerHash": "acd64e762e045065c90c77c6",
-     "sealed": "85820f6aef08def4038345791f93616af191cf9e4cdee958f416bef991e2c20672cc0215ff411a"
+     "answerHash": "ebdd2a6e0274428e654cece7",
+     "sealed": "d9e93cf104dd4c14b34e6b6d9f1bda92311c41375dee01120ad196bf3cf4dc18f64d549c62bd1d"
     },
     {
      "id": "l3-q3",
@@ -1483,7 +1483,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "What time is it?"
+       "text": "Who is this?"
       },
       {
        "id": "B",
@@ -1495,7 +1495,7 @@
       },
       {
        "id": "D",
-       "text": "Who is this?"
+       "text": "What time is it?"
       }
      ],
      "answerHash": "62c57bb3a5e22beef40c9c8a",
@@ -1507,11 +1507,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Fifty-five"
+       "text": "Five dollars"
       },
       {
        "id": "B",
-       "text": "Five dollars"
+       "text": "Fifty-five"
       },
       {
        "id": "C",
@@ -1563,11 +1563,11 @@
       },
       {
        "id": "C",
-       "text": "Nothing"
+       "text": "Ten"
       },
       {
        "id": "D",
-       "text": "Ten"
+       "text": "Nothing"
       }
      ],
      "answerHash": "76dc079a4e760e2f130f0ccd",
@@ -1923,23 +1923,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Friday and Monday"
+       "text": "Monday and Tuesday"
       },
       {
        "id": "B",
-       "text": "Saturday and Sunday"
+       "text": "Friday and Monday"
       },
       {
        "id": "C",
-       "text": "Wednesday and Thursday"
+       "text": "Saturday and Sunday"
       },
       {
        "id": "D",
-       "text": "Monday and Tuesday"
+       "text": "Wednesday and Thursday"
       }
      ],
-     "answerHash": "ce8b48b997561a31fc7d29a7",
-     "sealed": "2960c1b11dd3ea8ef1eef7b6179e9242b7c4a4e289c1ee3f9175e69c3997480a89a169c13be12feb79d2664d2fb46f7aca"
+     "answerHash": "a7ff3573567f437b3dc06e62",
+     "sealed": "d93bacfca2ef912d8594183c3d4cc9f97fea2091eb52848d8474f4858922d82db0b73a96a73f6e037a5175c6ee874f98bd"
     },
     {
      "id": "l4-q2",
@@ -1975,11 +1975,11 @@
       },
       {
        "id": "B",
-       "text": "The weekend"
+       "text": "The afternoon and evening, from noon to midnight"
       },
       {
        "id": "C",
-       "text": "The afternoon and evening, from noon to midnight"
+       "text": "The weekend"
       },
       {
        "id": "D",
@@ -1995,23 +1995,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "March"
+       "text": "Monday"
       },
       {
        "id": "B",
-       "text": "Friday"
-      },
-      {
-       "id": "C",
        "text": "Sunday"
       },
       {
+       "id": "C",
+       "text": "Friday"
+      },
+      {
        "id": "D",
-       "text": "Monday"
+       "text": "March"
       }
      ],
-     "answerHash": "5fc63db1f6cad656de107284",
-     "sealed": "b9eb119ac17066547c0939fd0b3505da0269ef2ed37d0d4cad53b19a4fcff1764b619afd4a9917638956d60ab9b713333df7545388"
+     "answerHash": "8e29c67f9e9f42eec301f757",
+     "sealed": "4b9fb24affcb0d78d2a87f619749510a12ebdabb23923a41d22ab1f5102066b7044956f61499477e3feb75287a7d62d2c16d7ef3fd"
     },
     {
      "id": "l4-q5",
@@ -2019,7 +2019,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "To Monday"
+       "text": "At Monday"
       },
       {
        "id": "B",
@@ -2027,11 +2027,11 @@
       },
       {
        "id": "C",
-       "text": "In Monday"
+       "text": "To Monday"
       },
       {
        "id": "D",
-       "text": "At Monday"
+       "text": "In Monday"
       }
      ],
      "answerHash": "117c104ec16305ebf5dd8671",
@@ -2043,23 +2043,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "This day"
-      },
-      {
-       "id": "B",
-       "text": "The day before today"
-      },
-      {
-       "id": "C",
        "text": "The day after today"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Last week"
+      },
+      {
+       "id": "C",
+       "text": "This day"
+      },
+      {
+       "id": "D",
+       "text": "The day before today"
       }
      ],
-     "answerHash": "afaa8586e2b54c7245fc2ee7",
-     "sealed": "0e22fc384e28be78b3dbb70cd881772b804044031f23c7ebd4f5d5b6eb211bf1"
+     "answerHash": "1339a8c5de218fb7adca14e8",
+     "sealed": "aa9dc4c5e5fe033a39034df643fee28ae85c4251240e10c3052aad63c1571014"
     }
    ],
    "files": [
@@ -2412,7 +2412,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Hey, you!"
+       "text": "Excuse me."
       },
       {
        "id": "B",
@@ -2420,15 +2420,15 @@
       },
       {
        "id": "C",
-       "text": "Excuse me."
+       "text": "Hey, you!"
       },
       {
        "id": "D",
        "text": "Goodbye."
       }
      ],
-     "answerHash": "954b6aef0a4b6b3cdc9eee7e",
-     "sealed": "47c74059c14f592fe13974029d689b2682affd936100031936931a04358af22863d9798815e467429729837a682c8e78a037135f32690664b3be849258a40414b4bc2815c1e15f4f32da9b42588e18"
+     "answerHash": "27581d1ca46ff523284fc4bd",
+     "sealed": "af85135306fa9b79e7f17c009de0639be4cfd73d74e17d7cfe4b3040411a847d63d5cb600e96e1aa8b3a26d5d9e99cfa30029b6a52e90a3f3efc90c342c713760f9ce3fc03ec6471305f74c5cce203"
     },
     {
      "id": "l5-q2",
@@ -2436,15 +2436,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "A way to pay"
-      },
-      {
-       "id": "B",
        "text": "A kind of receipt that a store gives you"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A bag for food"
+      },
+      {
+       "id": "C",
+       "text": "A way to pay"
       },
       {
        "id": "D",
@@ -2468,11 +2468,11 @@
       },
       {
        "id": "C",
-       "text": "Where is it?"
+       "text": "I want it now, so give it to me right away."
       },
       {
        "id": "D",
-       "text": "I want it now, so give it to me right away."
+       "text": "Where is it?"
       }
      ],
      "answerHash": "e2967ca0bca0dcb495606832",
@@ -2484,7 +2484,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "I will go"
+       "text": "I do not like"
       },
       {
        "id": "B",
@@ -2492,11 +2492,11 @@
       },
       {
        "id": "C",
-       "text": "I do not like"
+       "text": "I did like"
       },
       {
        "id": "D",
-       "text": "I did like"
+       "text": "I will go"
       }
      ],
      "answerHash": "bb36086f29dae8d18bff8880",
@@ -2512,7 +2512,7 @@
       },
       {
        "id": "B",
-       "text": "A card to pay with"
+       "text": "A bag from the store"
       },
       {
        "id": "C",
@@ -2520,7 +2520,7 @@
       },
       {
        "id": "D",
-       "text": "A bag from the store"
+       "text": "A card to pay with"
       }
      ],
      "answerHash": "d23236fd63fe0f3f5932fc72",
@@ -2532,7 +2532,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "If you need help"
+       "text": "How you want to pay"
       },
       {
        "id": "B",
@@ -2544,11 +2544,11 @@
       },
       {
        "id": "D",
-       "text": "How you want to pay"
+       "text": "If you need help"
       }
      ],
-     "answerHash": "9bcfebb4258813d946f48fa2",
-     "sealed": "dce61458cf87b5743b93a43a23270e2b6e58f39d30112b3ff4362d21a1d29c5498515e4b8e7213232c"
+     "answerHash": "f914381add890c3fe1da4d83",
+     "sealed": "bab842cb2852d037f35efe03d421d0c97424a29dfa7c5290a38ef3680505023817261f737749f51e72"
     }
    ],
    "files": [
@@ -2924,23 +2924,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Go straight."
+       "text": "Turn right."
       },
       {
        "id": "B",
-       "text": "Turn left."
+       "text": "Go straight."
       },
       {
        "id": "C",
-       "text": "Turn right."
+       "text": "Turn left."
       },
       {
        "id": "D",
        "text": "Turn around."
       }
      ],
-     "answerHash": "f4de9b16539cbe39426c8769",
-     "sealed": "e5e8d3857ba34c67f18bf4e7aa68d9ded3cdc93e7c3e3fa0d21653a84adedb04ffbe5e2ef613306fe79d4b315259b014375316"
+     "answerHash": "d08fb56d4f9a212d8f9b5d25",
+     "sealed": "6e191071b1c667eae062de75ce1e6070e3fcf3f86e7c5deeb21027cab9f0e07d8b329a805e8ee7cdb27f69b10259dc4ed6315e"
     },
     {
      "id": "l6-q3",
@@ -2948,23 +2948,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Behind"
+       "text": "Above"
       },
       {
        "id": "B",
-       "text": "Beside"
+       "text": "Behind"
       },
       {
        "id": "C",
-       "text": "Far from"
+       "text": "Beside"
       },
       {
        "id": "D",
-       "text": "Above"
+       "text": "Far from"
       }
      ],
-     "answerHash": "696e4e03c23560738ee5a21c",
-     "sealed": "19949ff3b5ba03cf411ae033638412808d1c3d6f667072"
+     "answerHash": "41181e494aea2ca374bd9ac7",
+     "sealed": "f91e6f9e1413697a71681bc161a8253bb0881c84469110"
     },
     {
      "id": "l6-q4",
@@ -2972,23 +2972,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A map of a town with all the streets and stores"
-      },
-      {
-       "id": "B",
-       "text": "A kind of bus"
-      },
-      {
-       "id": "C",
        "text": "The part of a street between two cross streets"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A map of a town with all the streets and stores"
+      },
+      {
+       "id": "C",
        "text": "A store sign"
+      },
+      {
+       "id": "D",
+       "text": "A kind of bus"
       }
      ],
-     "answerHash": "1f0186b97c1348381d770ed4",
-     "sealed": "8ce698fe0a438a3edf88ece02460eab551e2ef5f3e94e3797093139514c8e3a46e9a1f6db2cb3170e8be97a0f8505f36e60c77f43d4d7a3eb2e1"
+     "answerHash": "364ac3f4877781a2ce4eb56b",
+     "sealed": "64394657c3c69e1ec16f77083bce3b4e8695000fc62588d7157a33e1a74cafe6264d7b0ad969d2dda514170c6715404e1eeb21ca7523319e34a7"
     },
     {
      "id": "l6-q5",
@@ -2996,11 +2996,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "By bike"
+       "text": "By car"
       },
       {
        "id": "B",
-       "text": "By car"
+       "text": "Walking"
       },
       {
        "id": "C",
@@ -3008,11 +3008,11 @@
       },
       {
        "id": "D",
-       "text": "Walking"
+       "text": "By bike"
       }
      ],
-     "answerHash": "5418e391fe98282cab1294e6",
-     "sealed": "39ac16d70920eaf82c3055b074a8ac4b31305b76af1e3181"
+     "answerHash": "52f381c9f90e0cbfd9089386",
+     "sealed": "43894aa7d1e08ce73ef3c80595a9e4e02d163d73134f6c0d"
     },
     {
      "id": "l6-q6",
@@ -3020,23 +3020,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Sorry, I don't know."
+       "text": "It is next to the bank."
       },
       {
        "id": "B",
-       "text": "Turn left here."
+       "text": "Sorry, I don't know."
       },
       {
        "id": "C",
-       "text": "Go straight for ten blocks."
+       "text": "Turn left here."
       },
       {
        "id": "D",
-       "text": "It is next to the bank."
+       "text": "Go straight for ten blocks."
       }
      ],
-     "answerHash": "7b07532c01d0ce8db18480e2",
-     "sealed": "c8075b7507843251a3217ae6a02b4e13aaa10a4f0de47c1aa0254d856e5569ad522ffcae5e3a239601a997740a78ee54ee0a3610ecf744"
+     "answerHash": "8e8b26080021652800705d6e",
+     "sealed": "20176e31ae1a3db13ba87e18dd171236976d473b1e3ae73c60ae5a07ecbbdc35cd7b1343ca0f1b1edd11e015890763e45229d19e482bb9"
     }
    ],
    "files": [
@@ -3398,11 +3398,11 @@
       },
       {
        "id": "C",
-       "text": "Can I leave a message?"
+       "text": "Please hold."
       },
       {
        "id": "D",
-       "text": "Please hold."
+       "text": "Can I leave a message?"
       }
      ],
      "answerHash": "d73a326c5af7ec1e4c0832f0",
@@ -3414,7 +3414,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Please tell Ben that I called him today."
+       "text": "Ben is not here."
       },
       {
        "id": "B",
@@ -3426,7 +3426,7 @@
       },
       {
        "id": "D",
-       "text": "Ben is not here."
+       "text": "Please tell Ben that I called him today."
       }
      ],
      "answerHash": "df950dbf9f70b37cad0d1f23",
@@ -3438,23 +3438,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Please hang up."
-      },
-      {
-       "id": "B",
        "text": "Please speak louder, because I cannot hear you."
       },
       {
+       "id": "B",
+       "text": "Please hang up."
+      },
+      {
        "id": "C",
-       "text": "Please wait on the phone."
+       "text": "Please call later."
       },
       {
        "id": "D",
-       "text": "Please call later."
+       "text": "Please wait on the phone."
       }
      ],
-     "answerHash": "ae5de4d8f4558cf7c021bff8",
-     "sealed": "1373d18075033d250a98864cf6f611c2769b00d899985474eaaaff86bde7d369fe0e0d266661"
+     "answerHash": "9e2d6d19ff52a34f309dd8c6",
+     "sealed": "81bc4ae051ef9bad82b950aba73475736b8c11fa853ee25edcdd0f6079ce15bfd910594ca4b8"
     },
     {
      "id": "l7-q4",
@@ -3462,7 +3462,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Can I speak to Ben now?"
+       "text": "Can I leave a message?"
       },
       {
        "id": "B",
@@ -3470,15 +3470,15 @@
       },
       {
        "id": "C",
-       "text": "How much is it?"
+       "text": "Can I speak to Ben now?"
       },
       {
        "id": "D",
-       "text": "Can I leave a message?"
+       "text": "How much is it?"
       }
      ],
-     "answerHash": "83126eeaf5bc39bb965ee6c5",
-     "sealed": "c777d5d3b78695db05530c3382cd4edfc289738030e33a288a758a3c23a4bb26f6c9d7d169530da2f7d2de76f9d683bfdd4a319339f82b49a44d34039abc9af3bd"
+     "answerHash": "ed12ae88a62d399c538dca33",
+     "sealed": "0562e8eecf098806f40889c4c39fa27eff53bd5d8aff5402f847cb82df2ac9c956363ceb245072ea1363e4b77786cf65d73568fc054ef317f12773c1b85635d992"
     },
     {
      "id": "l7-q5",
@@ -3486,23 +3486,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A recorded message when the person does not answer"
-      },
-      {
-       "id": "B",
-       "text": "A phone number that you call to reach a person"
-      },
-      {
-       "id": "C",
        "text": "A text message"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "A recorded message when the person does not answer"
+      },
+      {
+       "id": "C",
        "text": "A phone menu"
+      },
+      {
+       "id": "D",
+       "text": "A phone number that you call to reach a person"
       }
      ],
-     "answerHash": "82f755d6d9f389d6a03923c7",
-     "sealed": "5d25b93892df8e857466509fdc7c97c4e55ac7c26e8d3ad4202d9629128c9e0b4a84df0a6927fb7cebfafdd17b91e77bb590c67f78903d8ec030decf"
+     "answerHash": "42214296ad557a0914490ef3",
+     "sealed": "a4e7a672210ad5d5685a870caa780304f6c47cccfb327f91c1847b9f26e6d6b3356fcc540a43664157d98b50a54c3b4feff83ba09a2de329a5b3f13e"
     },
     {
      "id": "l7-q6",
@@ -3510,23 +3510,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "In a whisper, so that nobody else can hear you"
+       "text": "Very fast"
       },
       {
        "id": "B",
-       "text": "Slowly, one digit at a time"
+       "text": "In a whisper, so that nobody else can hear you"
       },
       {
        "id": "C",
-       "text": "Backwards"
+       "text": "Slowly, one digit at a time"
       },
       {
        "id": "D",
-       "text": "Very fast"
+       "text": "Backwards"
       }
      ],
-     "answerHash": "cecde213a5bfb81dca7e377a",
-     "sealed": "1f9ed080d5a86fc56c852880b9157dbb04645dcbff7dff1fccec00305e63b47abd55a04d31d7f6df8b370654a4f0aadfc42880d6cd92c42756c2032ba3781b7dc8c530a905b1dea9290f"
+     "answerHash": "68965df20a43b0c1716a96bc",
+     "sealed": "b397d59ee2c9d7ac61e785858050445df3d1fbda4ec6ea12fd7432d38435ef8df3d9d8d33295c74d89dcc6bff7a394a878fb376929bb5ad29e530cd36a0c460ee8cd64c1b8cf8385135d"
     }
    ],
    "files": [
@@ -3881,23 +3881,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "I need to cancel my appointment, because I do not need it."
+       "text": "How much is this?"
       },
       {
        "id": "B",
-       "text": "I'd like to make an appointment, please."
+       "text": "I need to cancel my appointment, because I do not need it."
       },
       {
        "id": "C",
-       "text": "How much is this?"
+       "text": "I'd like to make an appointment, please."
       },
       {
        "id": "D",
        "text": "Where is the bus stop?"
       }
      ],
-     "answerHash": "96381a74988fbced8c70a38a",
-     "sealed": "b516f8360a0a5bae68ab98dac30cff02f43d78b7ef2e60b7604d7f4f8dfc6c3134ac057cb400bbee03845a714e197fb9dc9df8f65f97fd1b87775663198945ff010c5b0edb"
+     "answerHash": "65d1b7060e77945b73e53c0a",
+     "sealed": "2d455cbca0739e81ddbe1f34f82e4369aa775e0852e06d4d277e5342d6ab80f9d237f32334df5097dd9ccf100dde542d80e820453f31bc79a32e8d4ca35f9a1ba24235455e"
     },
     {
      "id": "l8-q2",
@@ -3905,23 +3905,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "What is your name?"
-      },
-      {
-       "id": "B",
        "text": "Thank you for the appointment. I will come on Tuesday."
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "I need to change my appointment, please."
+      },
+      {
+       "id": "C",
+       "text": "What is your name?"
       },
       {
        "id": "D",
        "text": "I will come on Tuesday."
       }
      ],
-     "answerHash": "a53e6599b0b2b97ef382122a",
-     "sealed": "6e4e27065cbdb24893ce2740c7a8f506d1d54de12a4c1064c423159aa01e34b99ad80f0efb81a2f0403287bdc9174d033e97b3b069174ff459f0776c601ff8af91a327f8d07cf9a9b8"
+     "answerHash": "7921ed408fcd1503121e6a20",
+     "sealed": "e0f90478f03d0a9a3eefd53a9ffbd59ca80fe3ad75dd724b730bf5d9dd1647183196d695b3e27c6c43a97e2311777c402471a1411d5852892fd461773fbc7c99038b35da43bdfd3063"
     },
     {
      "id": "l8-q3",
@@ -3929,7 +3929,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Will"
+       "text": "Could"
       },
       {
        "id": "B",
@@ -3937,7 +3937,7 @@
       },
       {
        "id": "C",
-       "text": "Could"
+       "text": "Will"
       },
       {
        "id": "D",
@@ -3957,15 +3957,15 @@
       },
       {
        "id": "B",
-       "text": "How much is it?"
-      },
-      {
-       "id": "C",
        "text": "See you later."
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Where is the store that sells shoes near here?"
+      },
+      {
+       "id": "D",
+       "text": "How much is it?"
       }
      ],
      "answerHash": "76e5221353f8ba5271f61c17",
@@ -3977,23 +3977,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Please come back."
+       "text": "Please leave now."
       },
       {
        "id": "B",
-       "text": "Please sit down."
+       "text": "Please come back."
       },
       {
        "id": "C",
-       "text": "Please leave now."
+       "text": "Please sit down."
       },
       {
        "id": "D",
        "text": "Please stand up."
       }
      ],
-     "answerHash": "3a559d7da5a34bf849de8f02",
-     "sealed": "1b28f4d8989bbc97214bb437984a099d08443ae93b92ec0b0a11c704fe7807e5499ac61691afbf8c203cbb"
+     "answerHash": "fdae0721e0138bf623a4a4dc",
+     "sealed": "5416d3326afc0be5518590d7beb7676ef9ece8b3538034ec77ff7e4118517d49b6ee0d0bf6475e500cde0e"
     },
     {
      "id": "l8-q6",
@@ -4005,7 +4005,7 @@
       },
       {
        "id": "B",
-       "text": "A person who fixes taps"
+       "text": "A person who drives a bus in a town or a city"
       },
       {
        "id": "C",
@@ -4013,7 +4013,7 @@
       },
       {
        "id": "D",
-       "text": "A person who drives a bus in a town or a city"
+       "text": "A person who fixes taps"
       }
      ],
      "answerHash": "45f2630a69464c9b993188ca",
@@ -4368,23 +4368,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The colour of the paper"
-      },
-      {
-       "id": "B",
-       "text": "The size of the paper"
-      },
-      {
-       "id": "C",
        "text": "The date"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "The colour of the paper"
+      },
+      {
+       "id": "C",
        "text": "The name of the paper"
+      },
+      {
+       "id": "D",
+       "text": "The size of the paper"
       }
      ],
-     "answerHash": "b1fdbd9b9e476054df0a0d20",
-     "sealed": "a6031009f5fa76b565fc76b91ce68f9c8bfc5e1a869b18011f6530288e2a0a81827d5047028f3eaac7fe1f5f9bac20ae33febb137f76d531ef3390c23bf1b2c3605c575799d75f138095e27bef3ea2f24f9e28ef9f877be619c227ae8975c7c143de59d5"
+     "answerHash": "d520a0d48f536bd9d4dd5bab",
+     "sealed": "7edc928c354010a6f01466ef833f940414082e858226c9f2fe7a3e8be30fc63fb824edd535b147239a5172a02c8db6daba075172425bd841ae9b8ee36d7c02366be0fc5bf001ee80b44a1f98e58f342084d335e43bc4dcd4042153b57c9406113f354e3f"
     },
     {
      "id": "l9-q2",
@@ -4396,11 +4396,11 @@
       },
       {
        "id": "B",
-       "text": "On a school trip"
+       "text": "At school early"
       },
       {
        "id": "C",
-       "text": "At school early"
+       "text": "On a school trip"
       },
       {
        "id": "D",
@@ -4416,7 +4416,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "After the start time"
+       "text": "At the start time"
       },
       {
        "id": "B",
@@ -4428,11 +4428,11 @@
       },
       {
        "id": "D",
-       "text": "At the start time"
+       "text": "After the start time"
       }
      ],
-     "answerHash": "9698079cfdac66be264e1c66",
-     "sealed": "073033d374464917d0b1a3d7053d3802f893dd0e08db0864db2497b9d0cb989e"
+     "answerHash": "a917aed46ded78a15f4a2a92",
+     "sealed": "56685b0c287bbb582150242633a56ce6b67d39d3ffbbb7a4e524a6e4541cf915"
     },
     {
      "id": "l9-q4",
@@ -4440,7 +4440,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Nice to meet you."
+       "text": "Where is the library?"
       },
       {
        "id": "B",
@@ -4448,11 +4448,11 @@
       },
       {
        "id": "C",
-       "text": "Where is the library?"
+       "text": "How much is it?"
       },
       {
        "id": "D",
-       "text": "How much is it?"
+       "text": "Nice to meet you."
       }
      ],
      "answerHash": "47b55eff9001d62012d4005b",
@@ -4468,7 +4468,7 @@
       },
       {
        "id": "B",
-       "text": "A note about a day off"
+       "text": "A class trip outside the school"
       },
       {
        "id": "C",
@@ -4476,7 +4476,7 @@
       },
       {
        "id": "D",
-       "text": "A class trip outside the school"
+       "text": "A note about a day off"
       }
      ],
      "answerHash": "ba02d1c76c59f81c1d3a2255",
@@ -4488,7 +4488,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A bus schedule"
+       "text": "A receipt from a store"
       },
       {
        "id": "B",
@@ -4496,7 +4496,7 @@
       },
       {
        "id": "C",
-       "text": "A receipt from a store"
+       "text": "A bus schedule"
       },
       {
        "id": "D",
@@ -4856,23 +4856,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Where is the school?"
-      },
-      {
-       "id": "B",
-       "text": "What time is it?"
-      },
-      {
-       "id": "C",
        "text": "How much does it cost to borrow books from the library?"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Excuse me, which bus goes to the library?"
+      },
+      {
+       "id": "C",
+       "text": "Where is the school?"
+      },
+      {
+       "id": "D",
+       "text": "What time is it?"
       }
      ],
-     "answerHash": "caf7ddec1a939bd9ae05fd0c",
-     "sealed": "611242c784d92c90fdf07154409fd257da0b8c179fe78ac4723dcce98027cd25f34876e4f7c28eff2e09a3fe742c01b6bc7e3f59ae2193b6634e8a5efc6b36d5d0a2b1"
+     "answerHash": "4964cebac08a5c731606d0bc",
+     "sealed": "e10ddb819eb7fae0b7d807b9657d89cb5081c9a77ea9743f14cf541d7f5fa4918fee02f0fd6ecd63a3d657d7e1fa1e11f6646ce31be75112ef8ac2cda6038ca3cfed43"
     },
     {
      "id": "l10-q2",
@@ -4888,11 +4888,11 @@
       },
       {
        "id": "C",
-       "text": "The edge of a town, far from the centre"
+       "text": "A bus stop"
       },
       {
        "id": "D",
-       "text": "A bus stop"
+       "text": "The edge of a town, far from the centre"
       }
      ],
      "answerHash": "22930358ff778e178d9f7494",
@@ -4904,23 +4904,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A bus stop"
+       "text": "A bus driver"
       },
       {
        "id": "B",
-       "text": "The money you pay to ride the bus"
-      },
-      {
-       "id": "C",
        "text": "A bus schedule that shows the times of each bus"
       },
       {
+       "id": "C",
+       "text": "The money you pay to ride the bus"
+      },
+      {
        "id": "D",
-       "text": "A bus driver"
+       "text": "A bus stop"
       }
      ],
-     "answerHash": "45848ef410ea68d49e754600",
-     "sealed": "736e5ce54424da5cde2a97e37003f9bb556c2cf34600f66a72beb2424b7dc3d7e95c1d9245d4aedaeacd361f6ffb"
+     "answerHash": "655ac04686a9c08a13dcaa2c",
+     "sealed": "8bbb1251bac6eeb59b07089307ca55aeaa3a2cf5d779c48184b9b4061b1b417d6b81829b482e8e5f4584ab73b35a"
     },
     {
      "id": "l10-q4",
@@ -4928,23 +4928,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A free ride"
+       "text": "Any amount of money, even more than the fare"
       },
       {
        "id": "B",
-       "text": "A bus pass"
+       "text": "A free ride"
       },
       {
        "id": "C",
-       "text": "The exact amount of money, with no change back"
+       "text": "A bus pass"
       },
       {
        "id": "D",
-       "text": "Any amount of money, even more than the fare"
+       "text": "The exact amount of money, with no change back"
       }
      ],
-     "answerHash": "b769914bf9ec300b10df4de2",
-     "sealed": "316c526776b708c08976865001553515bbf60edc27e722eddd4f18d49a4aac1d802027bea5a841ccee2cc25e328a98c8d2c3bfb4b398ca65bf9113cac1b19a43ec152f42"
+     "answerHash": "a44d2e5741bc62b3516423d6",
+     "sealed": "0bac35a199342091f2853f7036f695ad79b5a72b7bba5a41045982c79a1d298f68f1e3c176ae8cdb07ae4e3ec79f7b05710a4fdcdce971cf91d99c96795c6e8819373f32"
     },
     {
      "id": "l10-q5",
@@ -4952,23 +4952,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Wednesday and Thursday"
+       "text": "Saturday and Sunday"
       },
       {
        "id": "B",
-       "text": "Monday to Friday"
+       "text": "Wednesday and Thursday"
       },
       {
        "id": "C",
-       "text": "Monday and Tuesday"
+       "text": "Monday to Friday"
       },
       {
        "id": "D",
-       "text": "Saturday and Sunday"
+       "text": "Monday and Tuesday"
       }
      ],
-     "answerHash": "8d348b65390b7f0c7a8cadce",
-     "sealed": "e3674e334d6fbdd8317a39bdd53d5b96406b566415778e3721a22ed18893af6949"
+     "answerHash": "4ed679528bbcbbe98cdc3d3f",
+     "sealed": "132799d3575759175dcf957ca30edab7d211016249bf9fbaed12e224608068f6ad"
     },
     {
      "id": "l10-q6",
@@ -4976,23 +4976,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Bus times"
-      },
-      {
-       "id": "B",
        "text": "Store prices"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "School notes"
+      },
+      {
+       "id": "C",
+       "text": "Bus times"
       },
       {
        "id": "D",
        "text": "Phone numbers"
       }
      ],
-     "answerHash": "51ca23807416d3155b62165e",
-     "sealed": "95b1d8326980bc76868bf6fc01e74270c7d3e2c3567e1b57b219e0a15888e7"
+     "answerHash": "792486bf35df33a4df69fedf",
+     "sealed": "d08f6e9ff18495b2411902bec9179ff4ea34ad3d28ff7fda6e74fcd35d0849"
     }
    ],
    "files": [
@@ -5345,23 +5345,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A person who lives near you"
-      },
-      {
-       "id": "B",
-       "text": "A person who drives a bus"
-      },
-      {
-       "id": "C",
        "text": "A person who teaches school"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A person who works in a store"
+      },
+      {
+       "id": "C",
+       "text": "A person who drives a bus"
+      },
+      {
+       "id": "D",
+       "text": "A person who lives near you"
       }
      ],
-     "answerHash": "ad149486933a88a908f43278",
-     "sealed": "63effa9ae15c26aec2ab45cf34877efb1d98b5a99eaa91b12320f1f13254f0ccbb6c4f78bad1aad8"
+     "answerHash": "0ffea0b8d2282b15001f99e5",
+     "sealed": "981fbe6d547ad876b464ba3070e08b2a686ab46d0f9ad02a7b40f997be5654c7f80595b925950267"
     },
     {
      "id": "l11-q2",
@@ -5369,23 +5369,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A phone call to 911 when there is an emergency"
-      },
-      {
-       "id": "B",
        "text": "A short, friendly talk"
       },
       {
+       "id": "B",
+       "text": "A phone call to 911 when there is an emergency"
+      },
+      {
        "id": "C",
-       "text": "A long meeting"
+       "text": "A school note"
       },
       {
        "id": "D",
-       "text": "A school note"
+       "text": "A long meeting"
       }
      ],
-     "answerHash": "735584f77afff4d2e29189bc",
-     "sealed": "37ca7fc7836ee30db650de7d23d4f00524f6413453a520fdc4a7d5f9adeeecff73b7548afa"
+     "answerHash": "a7012b16fda41efadfd6c526",
+     "sealed": "40ea6849e1e3f4c8022d3b2b3993ed3d74d26982a9d0f7a5cd0ca7b6ab9129b2c32e5c12e1"
     },
     {
      "id": "l11-q3",
@@ -5393,11 +5393,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A room in a home"
+       "text": "A kind of heater"
       },
       {
        "id": "B",
-       "text": "A kind of heater"
+       "text": "A light in the kitchen"
       },
       {
        "id": "C",
@@ -5405,7 +5405,7 @@
       },
       {
        "id": "D",
-       "text": "A light in the kitchen"
+       "text": "A room in a home"
       }
      ],
      "answerHash": "b6cca07a3d579efb0f2633f9",
@@ -5417,23 +5417,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Where is the kitchen?"
-      },
-      {
-       "id": "B",
        "text": "I like the kitchen."
       },
       {
+       "id": "B",
+       "text": "The kitchen tap is dripping. Can someone come to fix it, please?"
+      },
+      {
        "id": "C",
-       "text": "How much does it cost to fix the kitchen tap today?"
+       "text": "Where is the kitchen?"
       },
       {
        "id": "D",
-       "text": "The kitchen tap is dripping. Can someone come to fix it, please?"
+       "text": "How much does it cost to fix the kitchen tap today?"
       }
      ],
-     "answerHash": "487d82f9dc27952a4e32ced7",
-     "sealed": "df979dcc46c9bbb03f8b419f74372bfcf8e97b8fb7d4a6ad7f976cb20612d7de2c580337dc26d463d414ef6d84cf891fa81a74c3217d42385a5cea9b8a44a6100996"
+     "answerHash": "08af9a2459a38980aafad004",
+     "sealed": "d3e1da4842897883fdcf26a181bd9a814f356b86f6714621c94ade606032ae794617473a9a8bdef43728f0ba63f7f998b48152a1622b43a44a9955c255ed19d1cf02"
     },
     {
      "id": "l11-q5",
@@ -5441,11 +5441,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The date you reported it"
+       "text": "The bus times"
       },
       {
        "id": "B",
-       "text": "Your favourite colour"
+       "text": "The date you reported it"
       },
       {
        "id": "C",
@@ -5453,11 +5453,11 @@
       },
       {
        "id": "D",
-       "text": "The bus times"
+       "text": "Your favourite colour"
       }
      ],
-     "answerHash": "0cba2d65e4695531d18d31d1",
-     "sealed": "eb2533042d4cac3456f619e57c1dbcc17cfb3ed42fb8e408aed1256556acca7ec121a335de715e00cba21aa10ac7bdef2bbe29c2fb89"
+     "answerHash": "e33a502f1359e3d5592f1745",
+     "sealed": "4ab8886338793f2d9afb2370a4075bb4a9f43fb37f1b48e043bd5e321226c523ba5f2eeac8babe919d256be751d9a133e4ce3cbe12a7"
     },
     {
      "id": "l11-q6",
@@ -5465,23 +5465,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A passage between rooms"
-      },
-      {
-       "id": "B",
        "text": "The part of a building below the ground"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A room at the very top of a tall building"
+      },
+      {
+       "id": "C",
+       "text": "A passage between rooms"
       },
       {
        "id": "D",
        "text": "A small space for clothes"
       }
      ],
-     "answerHash": "45b4d4984ac99665e0e34844",
-     "sealed": "29187a12fa5833725faa616c5def36f045c1abb0fc75c14a06521309dce11257ef97faecc0658b1f7cb079951b562da8f204433aa72e"
+     "answerHash": "b4b60d0602dcf659a4e35be2",
+     "sealed": "975815fd06246374d5e996a2f88924ac0e08f98d81be5ac56ac0798ab852a868f36b2ab71579574a94cd600e6e501e153ec16f94fe7a"
     }
    ],
    "files": [
@@ -5839,19 +5839,19 @@
       },
       {
        "id": "B",
-       "text": "Borrow books"
+       "text": "Ride the bus downtown"
       },
       {
        "id": "C",
-       "text": "Ride the bus downtown"
+       "text": "Borrow books"
       },
       {
        "id": "D",
        "text": "Pay at a store"
       }
      ],
-     "answerHash": "6e2c3f615f6a4fe40d8a1f52",
-     "sealed": "36155f8c89b4083e72de3a9e910e1b309e8e2f3043361c65b083c60d923bf7ed36cb39207a"
+     "answerHash": "5e750df159dce43cb177bb0c",
+     "sealed": "2ad4086db8ad9b47d340e638befd6da662913cdc711ed39c55f772e4c3f7e87286607b1579"
     },
     {
      "id": "l12-q2",
@@ -5859,7 +5859,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A parcel"
+       "text": "A secret number for your bank card"
       },
       {
        "id": "B",
@@ -5867,15 +5867,15 @@
       },
       {
        "id": "C",
-       "text": "A secret number for your bank card"
+       "text": "A parcel"
       },
       {
        "id": "D",
        "text": "A stamp"
       }
      ],
-     "answerHash": "54cbb6c6ed16a4a3414feade",
-     "sealed": "0d5c917bad2475d5e8d62671d1cffc1af6161c27ac108eb3e2720005e2b7170880a02f3930cb9b04e334bf5b"
+     "answerHash": "a373a57215eec76a00d0ab60",
+     "sealed": "e121fa058b070f93feb938dba3b9082254021af33ee2604d36b444edfaff4852b841c4e776f099b6e0bc46cc"
     },
     {
      "id": "l12-q3",
@@ -5883,23 +5883,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A kind of stamp"
+       "text": "A card or document that shows who you are"
       },
       {
        "id": "B",
-       "text": "A bus ticket"
-      },
-      {
-       "id": "C",
        "text": "A library book that you borrow and bring back"
       },
       {
+       "id": "C",
+       "text": "A kind of stamp"
+      },
+      {
        "id": "D",
-       "text": "A card or document that shows who you are"
+       "text": "A bus ticket"
       }
      ],
-     "answerHash": "78050d35cf2bd39cc56e45da",
-     "sealed": "ed6716c7a5140dff8d16da6f3d7f4e138ee07d7abbc46a137026b8ae945ac628deaf32cf1b5df6c2cffc5b36609a3bcf"
+     "answerHash": "dbb0b0d0df3873c037a7dda6",
+     "sealed": "f2af27eb0b1da62a6507a3fda3e5a0cdb8f89cc3b7c06f44fc0c72725c56146c83b53914e4d96ffb264ea6fbfe389cf6"
     },
     {
      "id": "l12-q4",
@@ -5907,23 +5907,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A package"
-      },
-      {
-       "id": "B",
        "text": "A bank account"
       },
       {
+       "id": "B",
+       "text": "A package"
+      },
+      {
        "id": "C",
-       "text": "A library card"
+       "text": "A letter stamp"
       },
       {
        "id": "D",
-       "text": "A letter stamp"
+       "text": "A library card"
       }
      ],
-     "answerHash": "2ce282452a2d581f11fb678b",
-     "sealed": "09d1275965898046b4923c15cf11eec0c12da35600e2"
+     "answerHash": "455e279fac2e4f99f05a2079",
+     "sealed": "46f8a8154aaf7d664780b3b73e3787b793eb0878bfe8"
     },
     {
      "id": "l12-q5",
@@ -5931,7 +5931,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Where is the bus stop?"
+       "text": "I'd like to borrow this book from the library, please."
       },
       {
        "id": "B",
@@ -5939,7 +5939,7 @@
       },
       {
        "id": "C",
-       "text": "I'd like to borrow this book from the library, please."
+       "text": "Where is the bus stop?"
       },
       {
        "id": "D",
@@ -5963,15 +5963,15 @@
       },
       {
        "id": "C",
-       "text": "The day you must bring the book back"
+       "text": "The day you borrow the book"
       },
       {
        "id": "D",
-       "text": "The day you borrow the book"
+       "text": "The day you must bring the book back"
       }
      ],
-     "answerHash": "73e4980c784751471c0ca59f",
-     "sealed": "143c978b8835f0ae861fbcee5f52decef2153c744aa1a83d96b1d2be46bd81f18ce37e12431359f6560eedeff5fe717d3f15571011"
+     "answerHash": "7cad52157a49ec111fc64dd6",
+     "sealed": "d069dbf79b30abcc52900ce6b3d2ed28229649f15881432cef770514bc56d69c06f7f5316e2cc05bbeead5dda4ef741a4997d6d58b"
     }
    ],
    "files": [
@@ -6323,23 +6323,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "411"
-      },
-      {
-       "id": "B",
-       "text": "811"
-      },
-      {
-       "id": "C",
        "text": "911"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "311"
+      },
+      {
+       "id": "C",
+       "text": "811"
+      },
+      {
+       "id": "D",
+       "text": "411"
       }
      ],
-     "answerHash": "d763e9ddbbad86817cce5e19",
-     "sealed": "686b3323055ea781dfaecd83b9fb7cdec6c4a349a32fd5efbbca75d1b28c817ae354ff18dd4174f5"
+     "answerHash": "c34d7ebe4a258ef893b9be42",
+     "sealed": "fb3daf5942c2dd401d3dc88bffcdf4cdfc866fd78b9b0564308789448cdb665f7a96a798e86aa9ba"
     },
     {
      "id": "l13-q2",
@@ -6347,7 +6347,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "To ask for directions to a store or a library"
+       "text": "To ask about bus times"
       },
       {
        "id": "B",
@@ -6355,7 +6355,7 @@
       },
       {
        "id": "C",
-       "text": "To ask about bus times"
+       "text": "To ask for directions to a store or a library"
       },
       {
        "id": "D",
@@ -6371,23 +6371,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Where you are"
+       "text": "Your favourite food"
       },
       {
        "id": "B",
-       "text": "Your email address"
+       "text": "Where you are"
       },
       {
        "id": "C",
-       "text": "The weather"
+       "text": "Your email address"
       },
       {
        "id": "D",
-       "text": "Your favourite food"
+       "text": "The weather"
       }
      ],
-     "answerHash": "048adefc8c24d6d35bd04342",
-     "sealed": "02db40af8033bbe756099041de3a470575b2c2e411c8cad4a26d7c614f38a58c915cb17946a61dbc"
+     "answerHash": "9f384b6bdd57e865773bf055",
+     "sealed": "99864c363c5174adbdfa64d183a20182ae7c20bf5c6222dc50310fbee1ecbc441fbaf6422f317760"
     },
     {
      "id": "l13-q4",
@@ -6395,23 +6395,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Texts can go to the wrong place or to the wrong person"
+       "text": "Texts cost money"
       },
       {
        "id": "B",
-       "text": "A text does not let the operator ask questions"
-      },
-      {
-       "id": "C",
        "text": "Texts are too slow to type"
       },
       {
+       "id": "C",
+       "text": "A text does not let the operator ask questions"
+      },
+      {
        "id": "D",
-       "text": "Texts cost money"
+       "text": "Texts can go to the wrong place or to the wrong person"
       }
      ],
-     "answerHash": "d652d52263f91783c7b64363",
-     "sealed": "28fed79d335bca8431521efa33aa85230c287a36ac98643e774970baf3fa7aa99134a024256a7e0e2cc671a1322de54832f95650ab8bba64925ba7869d2e8ba0851082747f63b72954e27bf036db29"
+     "answerHash": "bd8c1e74c0687b665866b397",
+     "sealed": "ed398ecf8a65d9b283a888325a427bc95cc99f155491cf0fb71764dda29e977997b5d8f968dd367f7714852f541809d4b1b5033e5f0151a23ce6a9dddfcf8f2ddd7141fc571b72df8ab41fa4fc8227"
     },
     {
      "id": "l13-q5",
@@ -6427,15 +6427,15 @@
       },
       {
        "id": "C",
-       "text": "Stay on the line and say it was a mistake"
+       "text": "Send a text"
       },
       {
        "id": "D",
-       "text": "Send a text"
+       "text": "Stay on the line and say it was a mistake"
       }
      ],
-     "answerHash": "f32d2e284d4cbba8c94a367c",
-     "sealed": "01c333e23fa36f9f09e0198078b5ba596ad901a8b3aae7d1b409ce2f986d78bffc06963e3be23499e8f03758f757f289aab13155058e66c95a3030c7e9a545e4131bda9c4de61436a542673e17a5efaa05ce8d667eded68e1a5867362242b88325ac9a3737"
+     "answerHash": "20ee772825a482307542fa5c",
+     "sealed": "caf49f1385de1f506700bf707a5cdcfd3af216c51efe729415b0ae6854bd585ff0bc941d91e311d4231286ab56c867f24368f8ef6fd7d5d5ddb183a942ab1cf396e0530cb9b7312640cb653788856481c7a0c7094ff028a7a3780cfe47b3f1c6cde27acb5e"
     },
     {
      "id": "l13-q6",
@@ -6447,7 +6447,7 @@
       },
       {
        "id": "B",
-       "text": "The weather"
+       "text": "A cross street or a landmark"
       },
       {
        "id": "C",
@@ -6455,11 +6455,11 @@
       },
       {
        "id": "D",
-       "text": "A cross street or a landmark"
+       "text": "The weather"
       }
      ],
-     "answerHash": "f20ea259dfe73f7a4441c5f0",
-     "sealed": "92db5c0c3cd6d3e3d91d8988a9d6ddbd376a8a21e044ef246f6d28b64d79b74875bf2fad3cbcab2df3082282d28113940dd4e56db4a19a0f3789a9ba95cf8caa2923d683b8c2525b"
+     "answerHash": "b12e093090bdd6fb2b7b2f9f",
+     "sealed": "fa17cf3d459797945acea277279508cad613c651aa3a001a7aeceb8016211c9cbc3218d388e19e467210c9fe5bca0dc37711d2ccb43b80c005ad9713e27498cbe9f6c425fbaed2fe"
     }
    ],
    "files": [
@@ -6811,23 +6811,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "No practice after the course"
+       "text": "Short practice most days"
       },
       {
        "id": "B",
-       "text": "One long day once a year"
-      },
-      {
-       "id": "C",
        "text": "Practice only when it is easy"
       },
       {
+       "id": "C",
+       "text": "No practice after the course"
+      },
+      {
        "id": "D",
-       "text": "Short practice most days"
+       "text": "One long day once a year"
       }
      ],
-     "answerHash": "1fe2d8457ad86dcdfc3a181f",
-     "sealed": "33c6e500d7a0599e4bf38c21ded210ecac411b5c1976d47b574e32eaf223be616b8cd5e3"
+     "answerHash": "898d0f5c0490731bbef41fd8",
+     "sealed": "292e9067052cdb9fddb4695b0d49e29ec0e1cb629b6dcf5649426f05e838dd09587d7b87"
     },
     {
      "id": "l14-q2",
@@ -6835,23 +6835,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "New words and phrases"
+       "text": "The passwords of other people"
       },
       {
        "id": "B",
-       "text": "Your secret bank PIN"
+       "text": "New words and phrases"
       },
       {
        "id": "C",
-       "text": "Your SIN"
+       "text": "Your secret bank PIN"
       },
       {
        "id": "D",
-       "text": "The passwords of other people"
+       "text": "Your SIN"
       }
      ],
-     "answerHash": "3b86ad8390cbb45c3a1a98db",
-     "sealed": "bdc0fad5d5141810c160e775bad06aa52677dbf84deddb5c8872900c023c59a5a6810db6cc275283f5a4"
+     "answerHash": "4fa178bb6723ad6388d84145",
+     "sealed": "efca1c00395e9daef4418a89d73d4d7ba597df5488b20ce7b8f02c4d864bdad726301761d2017ed6237b"
     },
     {
      "id": "l14-q3",
@@ -6859,23 +6859,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Never speaking English"
-      },
-      {
-       "id": "B",
-       "text": "Saying new phrases out loud"
-      },
-      {
-       "id": "C",
        "text": "Stopping after one lesson"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Avoiding English words"
+      },
+      {
+       "id": "C",
+       "text": "Saying new phrases out loud"
+      },
+      {
+       "id": "D",
+       "text": "Never speaking English"
       }
      ],
-     "answerHash": "acd427a62f6b2f2a0c5ff6e7",
-     "sealed": "b6ff75be03613c02af66c31733001d4d38d22376e6e1376fa9"
+     "answerHash": "e467d202a428cdfbe83f0adf",
+     "sealed": "50f4f5cb55c9d10f29c83525b6f4e11121e8aca1687a9edda2"
     },
     {
      "id": "l14-q4",
@@ -6883,23 +6883,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "At a bus stop"
-      },
-      {
-       "id": "B",
        "text": "Nowhere"
       },
       {
+       "id": "B",
+       "text": "At a store checkout when you pay for your food"
+      },
+      {
        "id": "C",
-       "text": "At your local library or adult learning program"
+       "text": "At a bus stop"
       },
       {
        "id": "D",
-       "text": "At a store checkout when you pay for your food"
+       "text": "At your local library or adult learning program"
       }
      ],
-     "answerHash": "427704b885151e8164b8f152",
-     "sealed": "e8819aabd71c3dbe9bc7f8fcae9aa9bb38a0e80146a8aa32b7153235e5602865502b9af467e94bebe3336284e67d1ffc901cb519"
+     "answerHash": "c1419a90211420de1b02a1d1",
+     "sealed": "6c23277d34eeb160ede52d99bbed326794fe6fe09354fc1cec2760d29697d9f75b2e3a42fb768a05a736eca2e886a0360bef08c4"
     },
     {
      "id": "l14-q5",
@@ -6907,23 +6907,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Stop learning"
-      },
-      {
-       "id": "B",
        "text": "Give up"
       },
       {
+       "id": "B",
+       "text": "Stop learning"
+      },
+      {
        "id": "C",
-       "text": "Hide it"
+       "text": "Try again"
       },
       {
        "id": "D",
-       "text": "Try again"
+       "text": "Hide it"
       }
      ],
-     "answerHash": "cab6eac8e0e94c92b33afc74",
-     "sealed": "37d7c263189796efd70ee4bd3cbcfb93081d1668fee5d48e0c16c46518d0712436d0ab5509c797e9f75f187406ab"
+     "answerHash": "374fa131c641138886e11184",
+     "sealed": "27d72a04659e963ab585cf7f29e2963c5e9c8958827810febcab39a9bde45fbb1b7880b5b37a2e5dda0e494c6d96"
     },
     {
      "id": "l14-q6",
@@ -6931,11 +6931,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "It helps you get used to real conversations"
+       "text": "It replaces reading"
       },
       {
        "id": "B",
-       "text": "It replaces reading"
+       "text": "It makes lessons longer"
       },
       {
        "id": "C",
@@ -6943,11 +6943,11 @@
       },
       {
        "id": "D",
-       "text": "It makes lessons longer"
+       "text": "It helps you get used to real conversations"
       }
      ],
-     "answerHash": "c19909155397d4e2a21d1c01",
-     "sealed": "94f3f21a90ed5ae4efb4e5f7cbbbe2d8ba6b60cb8660d3082f83efa54c2d379f84345eca1322cf8d020e21442818f7e869b76fe2bcd5d823893ae8cc28"
+     "answerHash": "c1817d0861d6476f5534e50d",
+     "sealed": "5376cd6ddaa4fdc4126e7ec4634527048a459a05e721b5ad0611390f892ac1833c3c82006a2cb520bdf07110592bc15f06bdef956f15a016886c67e76a"
     }
    ],
    "files": [

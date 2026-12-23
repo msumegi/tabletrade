@@ -364,7 +364,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "A ribbon"
+       "text": "A workbook"
       },
       {
        "id": "B",
@@ -372,15 +372,15 @@
       },
       {
        "id": "C",
-       "text": "A workbook"
+       "text": "A cell"
       },
       {
        "id": "D",
-       "text": "A cell"
+       "text": "A ribbon"
       }
      ],
-     "answerHash": "da64a8ff59263682f87df358",
-     "sealed": "01896f5584974282f01d60b68ecf5bae824f1a3b71d4cccb91eb7312d89ffa286ccced5fb6c08b8a4866c973404d7cf4c6d77fea1c244460b559407c503a75ea"
+     "answerHash": "a1c39d08e2fbd6cd4ff74b89",
+     "sealed": "b8d41c2e8d4fdabf0a257beed65dc27727af8163c90a00cae85c510611fd0ab6e482a78edbec9b00497767b5a4173cb56fbc13a790f96abba07e185aceeb6f39"
     },
     {
      "id": "l1-q2",
@@ -412,23 +412,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "What is really inside the active cell"
-      },
-      {
-       "id": "B",
        "text": "The name of the sheet"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "A list of all formulas in the workbook"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "The file name"
+      },
+      {
+       "id": "D",
+       "text": "What is really inside the active cell"
       }
      ],
-     "answerHash": "5315a3a9c0e22b1fb3fce6dc",
-     "sealed": "338c03d07e390fd81fca946850edd9906c52c159cadb10a74698c268cb43062dad652aa86ebd1200367dd8dd0febe91ce9c68c10ca2de181adfc7ff99a63a22f4ad1d16e59db6335dc9e7032d334df7c3d0d"
+     "answerHash": "4bf824d6f0ed02d4a79e68b9",
+     "sealed": "2dca68d8aadeddf478be44f2022e1cbd549d4127516b9a0bed48add0bb36ea2014f34a641b56bd0ce1ad3765412857496b4f08024ea0551f3860f6ecf080ff3542435b1e385859b73b9a4f18762ea22298ba"
     },
     {
      "id": "l1-q4",
@@ -444,11 +444,11 @@
       },
       {
        "id": "C",
-       "text": "Enter"
+       "text": "F2"
       },
       {
        "id": "D",
-       "text": "F2"
+       "text": "Enter"
       }
      ],
      "answerHash": "fb2aebc79c666c3c0f56e8a7",
@@ -464,7 +464,7 @@
       },
       {
        "id": "B",
-       "text": "Ctrl+End"
+       "text": "Alt+="
       },
       {
        "id": "C",
@@ -472,7 +472,7 @@
       },
       {
        "id": "D",
-       "text": "Alt+="
+       "text": "Ctrl+End"
       }
      ],
      "answerHash": "57bd2f2867d5642d876b2452",
@@ -484,23 +484,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Insert a new sheet"
+       "text": "Type M200 in the Name Box and press Enter"
       },
       {
        "id": "B",
-       "text": "Click the M column letter"
-      },
-      {
-       "id": "C",
        "text": "Scroll down and across with the mouse"
       },
       {
+       "id": "C",
+       "text": "Click the M column letter"
+      },
+      {
        "id": "D",
-       "text": "Type M200 in the Name Box and press Enter"
+       "text": "Insert a new sheet"
       }
      ],
-     "answerHash": "2be441c5fe1ae7806e0552e3",
-     "sealed": "9a29478cecdf9ab6a3339dddc18651ae7ca5b85ba0aa8c88982f01672225bfaccc2950c16626f40c1c82238dc7eb8bf114df5035872f"
+     "answerHash": "9718d7d0116ae0e1017359ea",
+     "sealed": "c392dffdc9d0241eade9e7b414abfa64d5ada6862bba9fc1d77a7f049aa64eff0a3fa52b0bf9b9c2d2088e67ab621ae2550b0dcc966b"
     }
    ],
    "files": [
@@ -829,7 +829,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "On the left, because it is text"
+       "text": "On the right, because it is a number"
       },
       {
        "id": "B",
@@ -837,15 +837,15 @@
       },
       {
        "id": "C",
-       "text": "It depends on the font"
+       "text": "On the left, because it is text"
       },
       {
        "id": "D",
-       "text": "On the right, because it is a number"
+       "text": "It depends on the font"
       }
      ],
-     "answerHash": "306021a51eb2764f3f0a01f6",
-     "sealed": "cc4c4f420e910db184f3f4ba0b69c4034a284b64d51c90c3f01a87376832d0a5416fdd4bf888cd2dea8b3d97381c4b7149d1defd5890080d28d5914c7674d3b91b0b"
+     "answerHash": "60c3e5ef9e4abb0d19971ad1",
+     "sealed": "1d9aa7428abb69b5c37160d2f45cc2ca6a00aeb7cd40a1b5855994280fdf83b99eba64d563da43f9df2430fe47e65cae6c42d7f0ed9f11cfa2078f675b57f2179333"
     },
     {
      "id": "l2-q2",
@@ -857,15 +857,15 @@
       },
       {
        "id": "B",
-       "text": "5.12.26"
-      },
-      {
-       "id": "C",
        "text": "05/12/2026"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "12/05/2026"
+      },
+      {
+       "id": "D",
+       "text": "5.12.26"
       }
      ],
      "answerHash": "a8bd648279528b2245ad8ec5",
@@ -877,11 +877,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The price in words"
+       "text": "Just the numbers, such as 3.99"
       },
       {
        "id": "B",
-       "text": "Just the numbers, such as 3.99"
+       "text": "The price in words"
       },
       {
        "id": "C",
@@ -892,8 +892,8 @@
        "text": "CA$ before every number"
       }
      ],
-     "answerHash": "e172f8026a499f90344ced66",
-     "sealed": "7a526566321d680091dd6b43455012b9ad46aef37bdb97683bdc37ecca221c91b9cd679624abda738586174ad28009abcdd98e7fc65b94f5505d0c2ab0f8df27014c"
+     "answerHash": "d46d15c8759f15ff52d380a1",
+     "sealed": "f75b4fda8223863e4fb7bca0ee035248b72644c49a042a6532ef5045f537e9770f27a472324dbd4640fb3273645fde591fb6e9bedb6e721887df4a98c6dddf50f3d7"
     },
     {
      "id": "l2-q4",
@@ -905,7 +905,7 @@
       },
       {
        "id": "B",
-       "text": "Tab"
+       "text": "F11"
       },
       {
        "id": "C",
@@ -913,7 +913,7 @@
       },
       {
        "id": "D",
-       "text": "F11"
+       "text": "Tab"
       }
      ],
      "answerHash": "3f7c93093295ac301c8038d3",
@@ -925,11 +925,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Nothing until you press Enter"
+       "text": "The numbers 1 to 6"
       },
       {
        "id": "B",
-       "text": "The numbers 1 to 6"
+       "text": "Tuesday to Sunday"
       },
       {
        "id": "C",
@@ -937,11 +937,11 @@
       },
       {
        "id": "D",
-       "text": "Tuesday to Sunday"
+       "text": "Nothing until you press Enter"
       }
      ],
-     "answerHash": "40965aadb3624e1f70974b37",
-     "sealed": "11ac5abad58e585b10e185296b89abe879b025c87c21e90175fb973ded62d79840dcab36cbd73d088a9b3dde0d55316ef7f7fc11f687b63306c2cef909"
+     "answerHash": "ca3eab6e238564a31b480974",
+     "sealed": "91833dd0001a1d3e3bed95add29d4b8c36280fa25484e28f5b6c9be013bf2c9c48ae744751f9cfe26ea39d8b18c575336f4f3e67581e3ec2166364e5fd"
     },
     {
      "id": "l2-q6",
@@ -949,7 +949,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "On your own USB stick or your own OneDrive"
+       "text": "On the library computer's desktop"
       },
       {
        "id": "B",
@@ -961,11 +961,11 @@
       },
       {
        "id": "D",
-       "text": "On the library computer's desktop"
+       "text": "On your own USB stick or your own OneDrive"
       }
      ],
-     "answerHash": "dfc0dc22cd96def7f6c65939",
-     "sealed": "e8cca749c765228ef35df790ca76381bbbef990b1e666f614ecfe0d6ac738c05cc00044c56413da36603f16033f89775fed4df7b197638625d0a615f918abef6a618a0f1c800b1b2e4cd941066637e"
+     "answerHash": "72882fd0cd7bae60b15ec572",
+     "sealed": "2b7a1cfd2390ab9dea17b6a933c9f77d4b29cdae067f0c9c40dd05c6bf2daac137babccdf527d4a0e0b6945ab322837b3bc4eb769056f3619bdde877f4d10375774a26eba7d750347bfd3dec77b2bb"
     }
    ],
    "files": [
@@ -1284,23 +1284,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A new row appears above row 6"
-      },
-      {
-       "id": "B",
-       "text": "A new column appears"
-      },
-      {
-       "id": "C",
        "text": "Row 6 is deleted"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "A new row appears at the bottom of the list"
+      },
+      {
+       "id": "C",
+       "text": "A new row appears above row 6"
+      },
+      {
+       "id": "D",
+       "text": "A new column appears"
       }
      ],
-     "answerHash": "de2a476677c3ca12820d11f0",
-     "sealed": "f948f6062ca155c3664849def21d429eb76fd8ea23ebae3823c4f3d8e3ac83e4961144858749644537689257c777a651a5fb58696a8e17fb580404f96f8953"
+     "answerHash": "09e5f843192df7d0c40da07b",
+     "sealed": "1780123cac6018fb11f3473f7f0ff13c2c8350d872e8c2c3cb9105bc9e8450fe8fea0892296c29d28e49b1586ad3c14bc489361f63eb0dadb6e451a4b91239"
     },
     {
      "id": "l3-q2",
@@ -1312,7 +1312,7 @@
       },
       {
        "id": "B",
-       "text": "The column is too narrow"
+       "text": "The file is damaged"
       },
       {
        "id": "C",
@@ -1320,11 +1320,11 @@
       },
       {
        "id": "D",
-       "text": "The file is damaged"
+       "text": "The column is too narrow"
       }
      ],
-     "answerHash": "8ab3fc25aaae1faa214f1aac",
-     "sealed": "3b5646db9df15cb1b29e0a0ddb05d8a713963d66a952276ccdf688e6278fb5dfaa74b3eec8824dbecd59aa0344894bc0e32662442b105db8fadc1264d32b"
+     "answerHash": "88aa7fe1fccd784e36e8e626",
+     "sealed": "fa039f95a8d0c6be8736a9290044c09aaf5a2928a1c9e56bf1eeb892eb3c87ee5dcbc5f3dee9fb9973f34e2cd629b964fe80a66bdf502c7c5cf1cf333148"
     },
     {
      "id": "l3-q3",
@@ -1332,7 +1332,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Click Wrap Text"
+       "text": "Press Ctrl+A"
       },
       {
        "id": "B",
@@ -1344,7 +1344,7 @@
       },
       {
        "id": "D",
-       "text": "Press Ctrl+A"
+       "text": "Click Wrap Text"
       }
      ],
      "answerHash": "d1f4e60ec89ce05f598a3630",
@@ -1356,23 +1356,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "On the File menu"
-      },
-      {
-       "id": "B",
        "text": "On the Data tab"
       },
       {
+       "id": "B",
+       "text": "On the File menu"
+      },
+      {
        "id": "C",
-       "text": "On the Insert tab"
+       "text": "On the View tab"
       },
       {
        "id": "D",
-       "text": "On the View tab"
+       "text": "On the Insert tab"
       }
      ],
-     "answerHash": "a46ee44c2da9aa9667260eee",
-     "sealed": "591c9d12ce0d71aa48774f9e6c3adad84bf1bd7bb54c8d1f14fa3af68327c5a352cccc069890b56d4ef3f74a0a1be881fb884a73ad67dba94cca57bc97fd47"
+     "answerHash": "41c9fe5aed9ff92e5cabe3bc",
+     "sealed": "2d4154dabeea278fda7681eb9ab2d7ae649208dd887bfda56e846cea13a7072ef30ff0ee682b066fa247a487eec48142f905e6420d762592cbdc2df285b956"
     },
     {
      "id": "l3-q5",
@@ -1380,23 +1380,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Column C is hidden"
+       "text": "Column C was renamed"
       },
       {
        "id": "B",
-       "text": "The sheet is filtered"
+       "text": "Column C is hidden"
       },
       {
        "id": "C",
-       "text": "Column C is frozen"
+       "text": "The sheet is filtered"
       },
       {
        "id": "D",
-       "text": "Column C was renamed"
+       "text": "Column C is frozen"
       }
      ],
-     "answerHash": "65e32a6c008caef736260fab",
-     "sealed": "4e1954c69dcafc9e9c0c504375f49520aecedda53c768c1923dd9a5042d5b13c10e71bc43723723bda84bebe8b1e64b6"
+     "answerHash": "463fa1964db543f6413083d7",
+     "sealed": "8dbee5ed6b3d75bc6a4472466bb6110e4d49c5e401dccd83cd341c8cbaa8830ad2a81ee25ce61eda742dde3045af066b"
     },
     {
      "id": "l3-q6",
@@ -1404,23 +1404,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Type the data again"
-      },
-      {
-       "id": "B",
        "text": "Press Ctrl+Z to undo"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Close Excel without saving"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Insert a new sheet"
+      },
+      {
+       "id": "D",
+       "text": "Type the data again"
       }
      ],
-     "answerHash": "ddcd506f5b46a3de5c42dbb9",
-     "sealed": "39fd7430f5657027338405097e0f6150a0decd204dce7bf36201d1448b9962a98462f8063cbe8124"
+     "answerHash": "7b4e3b247cc4e6f4eb91aef6",
+     "sealed": "1d8126b9d45ec808897ae94a810a5f4053ae86d52b25028cc5ab85557a934a664fa8196c40c7db12"
     }
    ],
    "files": [
@@ -2000,11 +2000,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "A plus sign at the start (+)"
+       "text": "An equals sign"
       },
       {
        "id": "B",
-       "text": "An equals sign"
+       "text": "A plus sign at the start (+)"
       },
       {
        "id": "C",
@@ -2015,8 +2015,8 @@
        "text": "A dollar sign before it ($)"
       }
      ],
-     "answerHash": "032e63984351514e9dda7c56",
-     "sealed": "95f9f8388fb4e6d2f1d2c35caeaf40c4eca8fc8bb398ee3147003e0a4b3bf34c78248b949956d32f7bee97714fb5c4"
+     "answerHash": "7749e751d1a4189f78448242",
+     "sealed": "8e06b239cee2db6ce08190fe2fa30b720222aae9c4820782028ab9c584e9482705524575dfefd731a7d0ec90634eec"
     },
     {
      "id": "l4-q2",
@@ -2024,23 +2024,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "`x`"
+       "text": "`#`"
       },
       {
        "id": "B",
-       "text": "`×`"
-      },
-      {
-       "id": "C",
        "text": "`*`"
       },
       {
+       "id": "C",
+       "text": "`×`"
+      },
+      {
        "id": "D",
-       "text": "`#`"
+       "text": "`x`"
       }
      ],
-     "answerHash": "6669a74396991862f365fc34",
-     "sealed": "626188aa182d4c5d34b7f31c8234a100fd2d9a6b0cf321f5f393a4b439450f087c357e1ef85d9a2920b066d6b39d"
+     "answerHash": "bf208ce54232dfbb29e3558e",
+     "sealed": "3a7cdc3a074bd127c8149b3fb76ea8c1bfb9a49ed225e6a4bfce408cea14b2671fbf278685cea0aab86cf5c5e0da"
     },
     {
      "id": "l4-q3",
@@ -2052,19 +2052,19 @@
       },
       {
        "id": "B",
-       "text": "Excel cannot multiply plain numbers typed into a cell"
-      },
-      {
-       "id": "C",
        "text": "It is shorter to type"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "It updates when B2 or B3 changes"
+      },
+      {
+       "id": "D",
+       "text": "Excel cannot multiply plain numbers typed into a cell"
       }
      ],
-     "answerHash": "a8c378b39c4be7b231b6f978",
-     "sealed": "7ad8a9f858cddaa9c07c10e39bc8007f3eb0018b06af2cf15062ef7e9109ee224a28ff4c124126ab9a2468fc14da9b2e877ae39940e21ee60330b1cc47f2f6f87b"
+     "answerHash": "76e5064ddc0895f1559d755e",
+     "sealed": "2aa89ce747ca7fe508fd2c6843c9797f61058246babbffc50d98498e90c2d02abd7cee6e29658178ff35a5a40afaae201d0d500e372343cb0c0eac6e1f6fbbdbb9"
     },
     {
      "id": "l4-q4",
@@ -2072,23 +2072,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "21"
+       "text": "10"
       },
       {
        "id": "B",
-       "text": "30"
-      },
-      {
-       "id": "C",
        "text": "11"
       },
       {
+       "id": "C",
+       "text": "21"
+      },
+      {
        "id": "D",
-       "text": "10"
+       "text": "30"
       }
      ],
-     "answerHash": "e5a35647a8aee432844d0be1",
-     "sealed": "d7ad714969ecf455ba20cfd4135bf150d4daf861d62425de8ecfdbbfe404a2583e8c106e805be444e2b813a83001e44677613f"
+     "answerHash": "d3b3f23610ba6592b534d55b",
+     "sealed": "2730f228195868859a8f93187071c7a0c457e8e31cef5211f3eb0e14f0e77b169e2f988d78defd6c26368d02db4793c7788624"
     },
     {
      "id": "l4-q5",
@@ -2100,19 +2100,19 @@
       },
       {
        "id": "B",
-       "text": "=B4*0.05"
+       "text": "=B4*5"
       },
       {
        "id": "C",
-       "text": "=B4*5"
+       "text": "=B4*0.05"
       },
       {
        "id": "D",
        "text": "=B4/5"
       }
      ],
-     "answerHash": "273bb6916b157ddc8041c0cf",
-     "sealed": "171fd4ee7e969ab31ee3c91c178a66c564028884354267dac10a96de80759161"
+     "answerHash": "d9660556ba569b114c27622d",
+     "sealed": "139e8bb36fae5918b38230619014734f2bc94540804ea76fb2c304491cc16a0b"
     },
     {
      "id": "l4-q6",
@@ -2128,15 +2128,15 @@
       },
       {
        "id": "C",
-       "text": "Check the formula bar"
+       "text": "Press Ctrl+S"
       },
       {
        "id": "D",
-       "text": "Press Ctrl+S"
+       "text": "Check the formula bar"
       }
      ],
-     "answerHash": "7523278e175a59fed3fa0a8f",
-     "sealed": "76e9a6aaa8189cd8262346bce3fbbc92fd1fe87444bf005111c68012048d479766e94ca8150b079e3e67b22b63bc72dfc9e4afa9"
+     "answerHash": "e35aa2952fc7e3e0c658d71f",
+     "sealed": "c02dd81f8f25f00f26559262bb74709da0c2a2cf6745907375cd857bf4db8087a970e6b383e850cff45ab25a75a84c4c8e7baf5d"
     }
    ],
    "files": [
@@ -2539,7 +2539,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Adds only B2 and B9"
+       "text": "Finds the biggest number in B2 to B9"
       },
       {
        "id": "B",
@@ -2547,15 +2547,15 @@
       },
       {
        "id": "C",
-       "text": "Adds every number from B2 to B9"
+       "text": "Adds only B2 and B9"
       },
       {
        "id": "D",
-       "text": "Finds the biggest number in B2 to B9"
+       "text": "Adds every number from B2 to B9"
       }
      ],
-     "answerHash": "d9ebb3d9bed862ae476570a4",
-     "sealed": "ee0097b1b7f0d40c48dab63f90ae029dfee37bc59bc9975364c7588cf85f52fee4d5a3db4b24124f679a5a1eb14e8d43b27597"
+     "answerHash": "bbd623a14ff5d45644183ab7",
+     "sealed": "34ee798ef84651c10e4b360fa5c815d2651e2ec42a1410352b02c29f8862346221fd9252f315859f77483d2ea4490c19d79b1c"
     },
     {
      "id": "l5-q2",
@@ -2563,15 +2563,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "In the Clipboard group"
-      },
-      {
-       "id": "B",
        "text": "In the Cells group"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "In the Font group"
+      },
+      {
+       "id": "C",
+       "text": "In the Clipboard group"
       },
       {
        "id": "D",
@@ -2591,11 +2591,11 @@
       },
       {
        "id": "B",
-       "text": "COUNT"
+       "text": "MIN"
       },
       {
        "id": "C",
-       "text": "MIN"
+       "text": "COUNT"
       },
       {
        "id": "D",
@@ -2611,23 +2611,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "That the sheet is saved"
+       "text": "That the font is bold"
       },
       {
        "id": "B",
-       "text": "That the shaded range covers the right cells"
+       "text": "That the sheet is saved"
       },
       {
        "id": "C",
-       "text": "That the column is wide"
+       "text": "That the shaded range covers the right cells"
       },
       {
        "id": "D",
-       "text": "That the font is bold"
+       "text": "That the column is wide"
       }
      ],
-     "answerHash": "119486665a698b55a95042d8",
-     "sealed": "1a91c0d8207c2bada377911cdf9d011a1e80e683b1991642d7b44aa5087a0440333ebb74d825aba9016768daa73a74481680cd56c21eb05f12c4b2af6859d2feba3b3f3a111e9c4ac0f424"
+     "answerHash": "edef7ca6b57f5041574d1cdb",
+     "sealed": "b495d93dfb3dda651d6216e82ba1cc247fb768c3c2ae75d80c8922705b903171f3cd07e6627ceeb4cb20919382fe5314bac6155302e0de88d2830367a217476da1cef7f1bd4a8102acb827"
     },
     {
      "id": "l5-q5",
@@ -2635,23 +2635,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Open File > Info"
-      },
-      {
-       "id": "B",
        "text": "Right-click the sheet tab"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Select them and look at the status bar"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Press F4"
+      },
+      {
+       "id": "D",
+       "text": "Open File > Info"
       }
      ],
-     "answerHash": "b542c2bc2da8a9a1739c7c43",
-     "sealed": "43d4e0ba35233656f2f8d39bbd771faacd5a22d4c202cd94bfb0c1d4bf12c9e0b1d90641685a2776be997e4cccc9396fc118dae29ca4934f80320f241bfdf3c11357e5"
+     "answerHash": "6ee8c857fd90285fe48d1593",
+     "sealed": "799c4367d986ccf5472d0dfa13fc208da25b0e25e4317860f2e8f746a965b5d29c72182af598810f4c801f66206ef37f7188f501a853ac4b2476120b27fdd440e1214c"
     },
     {
      "id": "l5-q6",
@@ -2659,15 +2659,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Finds the middle cell"
-      },
-      {
-       "id": "B",
        "text": "Counts the empty cells"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Rounds the numbers"
+      },
+      {
+       "id": "C",
+       "text": "Finds the middle cell"
       },
       {
        "id": "D",
@@ -3057,23 +3057,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Locks the cell"
-      },
-      {
-       "id": "B",
-       "text": "Deletes the formula from every cell in the column"
-      },
-      {
-       "id": "C",
        "text": "Opens the formula bar so you can edit the whole row"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Locks the cell"
+      },
+      {
+       "id": "C",
        "text": "Fills the formula down the list"
+      },
+      {
+       "id": "D",
+       "text": "Deletes the formula from every cell in the column"
       }
      ],
-     "answerHash": "1de5599d60ee740d4b7fe244",
-     "sealed": "60a2ae8f217d2e7ced90f922b6b45d7a626333273a891bef0cfa2b852e1308ed36c82c609de8f4713a367d4c3af6d45934ed412feb9ff34a34"
+     "answerHash": "73c4c05969803cf145f7a7d6",
+     "sealed": "98f1da450bbcd2e99956e4c3948ed17f88ae3daa951bdeadccc9cd929c15221eae00b1c06042e694bc10b0e4c3c0ed071ca8914f121f791e46"
     },
     {
      "id": "l6-q2",
@@ -3081,23 +3081,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "=B3*C3"
-      },
-      {
-       "id": "B",
-       "text": "=C3*D3"
-      },
-      {
-       "id": "C",
        "text": "=B2*C2"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "=B3*C2"
+      },
+      {
+       "id": "C",
+       "text": "=C3*D3"
+      },
+      {
+       "id": "D",
+       "text": "=B3*C3"
       }
      ],
-     "answerHash": "0fbcc71f004f749a95766cd1",
-     "sealed": "eed56d4e08896a18cb43b60a023aa485cda02b014482a9cc41b33cebf13cb02b7fea74c0fa3d9088613b5e35c7ea755ea713ac4aa9d784"
+     "answerHash": "4bde01db6f187bb31b0af3b8",
+     "sealed": "19e21d7d4e74bce963b55fb93d29a8a5b1ffcaa2d11a96eed3545a5d1fe51b7e447e7bfbe237761347257467764d7e9091afdaf0776323"
     },
     {
      "id": "l6-q3",
@@ -3105,7 +3105,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Add GST to the cell"
+       "text": "Format the cell as Canadian dollars automatically"
       },
       {
        "id": "B",
@@ -3113,11 +3113,11 @@
       },
       {
        "id": "C",
-       "text": "Format the cell as Canadian dollars automatically"
+       "text": "Hide the cell"
       },
       {
        "id": "D",
-       "text": "Hide the cell"
+       "text": "Add GST to the cell"
       }
      ],
      "answerHash": "8623d7f08adf4df4debe0f29",
@@ -3129,23 +3129,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "F9"
-      },
-      {
-       "id": "B",
-       "text": "F2"
-      },
-      {
-       "id": "C",
        "text": "F4"
       },
       {
-       "id": "D",
+       "id": "B",
        "text": "Ctrl+D"
+      },
+      {
+       "id": "C",
+       "text": "F9"
+      },
+      {
+       "id": "D",
+       "text": "F2"
       }
      ],
-     "answerHash": "63aac7fb5b7701884d23f7b6",
-     "sealed": "28db65fb51b7ddd16e81a2a9e70bcaf773b0c120df119c71f5202d19d75cf1260e4eb786b3a1d0820653dd1dcfc9058cc51a4b"
+     "answerHash": "69d6a799c19653c4611bedc0",
+     "sealed": "da1ce6ee3350d08fe9a480cb9a0415a9b40d6bddf75643aa745289c43e724eddab8e868bc76c1a2cb43a2e0a87030b7fa12861"
     },
     {
      "id": "l6-q5",
@@ -3153,23 +3153,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Excel refuses to multiply a number typed inside a formula"
-      },
-      {
-       "id": "B",
-       "text": "It hides the rate from others"
-      },
-      {
-       "id": "C",
        "text": "It makes the file smaller"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "Excel refuses to multiply a number typed inside a formula"
+      },
+      {
+       "id": "C",
        "text": "One edit updates every row if the rate changes"
+      },
+      {
+       "id": "D",
+       "text": "It hides the rate from others"
       }
      ],
-     "answerHash": "416da1ee5f5db2684841b40f",
-     "sealed": "c7c0869dc5cf03779245f2191cc3c670c861cf2eb12d599ec94febabb3194d6371adcabf431412ba0cdce8e774ec1afbfcf52436815b49d160ad120e14206d9e32fa1b9400c06a5b373a67de57c63c"
+     "answerHash": "c3a9ee84bc58e90eaf9ef362",
+     "sealed": "a008a0a47afb244e10946046b61cde211e0470918a37b973aea7748e9b1f7a6ab1232e3789e0ae4f1f27eeb3fe418764f387f4a65e272e7f9f5cd5566ad5f370793a15e348e4613838138a2082cefd"
     },
     {
      "id": "l6-q6",
@@ -3177,7 +3177,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "F1 shifted to empty F2"
+       "text": "Row 3 is hidden"
       },
       {
        "id": "B",
@@ -3189,11 +3189,11 @@
       },
       {
        "id": "D",
-       "text": "Row 3 is hidden"
+       "text": "F1 shifted to empty F2"
       }
      ],
-     "answerHash": "7fa73a4741c653ee267c4fd0",
-     "sealed": "5717d593a0ab16c402361632dc98889d0704220a4abba8b0865932e570e4bece029a5270331d851ea7572ea8188bd8dbe166723b0d3016691d"
+     "answerHash": "ba99dd02f6f71efd7f2018a4",
+     "sealed": "7c644510f6282f3d43bc8596323d99eeb6659bd2ebc2d236b5955b97083f881a3cbebf5eada48ddd46f4100d9dc7bf37ae71cc7af5d73fe348"
     }
    ],
    "files": [
@@ -3517,23 +3517,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "1450"
-      },
-      {
-       "id": "B",
        "text": "$1,450.00"
       },
       {
+       "id": "B",
+       "text": "Currency"
+      },
+      {
        "id": "C",
-       "text": "1,450"
+       "text": "1450"
       },
       {
        "id": "D",
-       "text": "Currency"
+       "text": "1,450"
       }
      ],
-     "answerHash": "3e96260fbcbdb73312d0be22",
-     "sealed": "ba43fc0341d606a450978ebffa5ab7ac24b0453a3342e9e433b7b5510fb38ea8d4e747af0337bd7393e419a11daab0bf2791fc3825b9fb"
+     "answerHash": "40406e43dc0684c48dfe0aac",
+     "sealed": "b5af3174ae95ecdceafffbf6c076f5eea2affd6345f6420b9540728e444a861b7ae856a2dde4be69c7e925c11e66ffcf81194e508228c0"
     },
     {
      "id": "l7-q2",
@@ -3545,19 +3545,19 @@
       },
       {
        "id": "B",
-       "text": "Accounting"
-      },
-      {
-       "id": "C",
        "text": "Currency format"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Text"
+      },
+      {
+       "id": "D",
+       "text": "Accounting"
       }
      ],
-     "answerHash": "7d8c6793193c9aad72325a27",
-     "sealed": "34a3501170c72b4d8dacb487cbfdc3c46f9e3cfbaabac0c6b9f4e4b93a7c70fd94c583da35014585971c7f6645842b4c42f6185228f40bac061e2486810018728a688d4d27f6cde8"
+     "answerHash": "69ceac8f544a3403361dc1e8",
+     "sealed": "a18b6cad385a2e293ee1b5a46527cacf2d3146061a25887ffcc5a904a48397f1a5bac9501ef6c67bbc8b3070df8f7cb1666988ab9cb29f41b8dd065c306d14e6beb7c36fcf4cc11e"
     },
     {
      "id": "l7-q3",
@@ -3565,23 +3565,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The column width"
-      },
-      {
-       "id": "B",
        "text": "The stored number, permanently rounded"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "How many decimals show"
+      },
+      {
+       "id": "C",
+       "text": "The column width"
       },
       {
        "id": "D",
        "text": "The font size"
       }
      ],
-     "answerHash": "fd153ed4a34df5bdda5edfd3",
-     "sealed": "a2e84c2f52368ed6737b8726b0c61e132887b4ad6e74e72cf6b07f1490b184918cf097"
+     "answerHash": "50888af49511ad2d0b8f6cbc",
+     "sealed": "5a41565ea5397b1f4aa952b7d7e43505f478336e81f8df97633b122976d66cea77b466"
     },
     {
      "id": "l7-q4",
@@ -3589,23 +3589,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Puts a border around the cell"
-      },
-      {
-       "id": "B",
        "text": "Moves overflowing text into the empty cell beside it"
       },
       {
+       "id": "B",
+       "text": "Puts a border around the cell"
+      },
+      {
        "id": "C",
-       "text": "Deletes extra spaces"
+       "text": "Wraps text onto extra lines"
       },
       {
        "id": "D",
-       "text": "Wraps text onto extra lines"
+       "text": "Deletes extra spaces"
       }
      ],
-     "answerHash": "66c707bc3af63fec29c29a3e",
-     "sealed": "fa298435292ed8cef17bdac595f0f74b0c068705044ee1dc0ff65987001af69aee51d4cc78125249e9d51b4e75125b60bd32c556"
+     "answerHash": "0777c253477509ea0aa9d974",
+     "sealed": "296a4c10afca930bf12d76cd742f5fa67863ce21b046496c55790a353a4ec3058cf23183f4ca077605c5b4cecc01e6b667babc8a"
     },
     {
      "id": "l7-q5",
@@ -3617,15 +3617,15 @@
       },
       {
        "id": "B",
-       "text": "Data Validation"
+       "text": "Fill Color"
       },
       {
        "id": "C",
-       "text": "Format Painter"
+       "text": "Data Validation"
       },
       {
        "id": "D",
-       "text": "Fill Color"
+       "text": "Format Painter"
       }
      ],
      "answerHash": "9a6f6585847d1026439d41d2",
@@ -3637,7 +3637,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Colours make files too big"
+       "text": "Colours stop formulas working"
       },
       {
        "id": "B",
@@ -3645,7 +3645,7 @@
       },
       {
        "id": "C",
-       "text": "Colours stop formulas working"
+       "text": "Colours make files too big"
       },
       {
        "id": "D",
@@ -4231,11 +4231,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Two header rows and a blank row after every 10 rows"
+       "text": "One header row, no blank rows, one kind of data in each column"
       },
       {
        "id": "B",
-       "text": "One header row, no blank rows, one kind of data in each column"
+       "text": "Two header rows and a blank row after every 10 rows"
       },
       {
        "id": "C",
@@ -4246,8 +4246,8 @@
        "text": "Totals mixed in between the rows"
       }
      ],
-     "answerHash": "d53da58ec98a2ea26aa1b92d",
-     "sealed": "1d5dd81ff8d72a55da0300518022cf32a3f9a3b53fc5704b90c871ff545ef61c0424e77d3c018f622c647f1f9c78f032f4fcf3"
+     "answerHash": "cee3793aedf4e7ecb7869ae0",
+     "sealed": "6f9f77064decf40b9111784e98a12ee188da5afa145829631e04817f51958529e6edc3e11f5d54fd1c7b638179e36e5c94bf4f"
     },
     {
      "id": "l8-q2",
@@ -4255,23 +4255,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The whole sheet"
-      },
-      {
-       "id": "B",
        "text": "The File menu"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "One cell in that column"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "The sheet tab"
+      },
+      {
+       "id": "D",
+       "text": "The whole sheet"
       }
      ],
-     "answerHash": "c5fd6a496a08d4ef82143a83",
-     "sealed": "a1afb82055d69e7bc327fb695d73f347fc4dd0217612695e8cef8b228e289f6e33e38a118479abc13afb3b5a55816afd22e518ead034b1b776520df59607c6f5"
+     "answerHash": "fe957a4078c45830637bd32d",
+     "sealed": "b4ca82f831fc227c6bd167f9e50cdd5532b493147e53bac183811a157b9a5412c2cf8f9b76bbcf0eb6323520e45317a50912d8e8df053c31a8f94bda89649e42"
     },
     {
      "id": "l8-q3",
@@ -4279,11 +4279,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Colours them red"
+       "text": "Moves them to a new sheet"
       },
       {
        "id": "B",
-       "text": "Moves them to a new sheet"
+       "text": "Colours them red"
       },
       {
        "id": "C",
@@ -4303,7 +4303,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Ctrl+T"
+       "text": "Ctrl+Home"
       },
       {
        "id": "B",
@@ -4311,15 +4311,15 @@
       },
       {
        "id": "C",
-       "text": "Ctrl+P"
+       "text": "Ctrl+T"
       },
       {
        "id": "D",
-       "text": "Ctrl+Home"
+       "text": "Ctrl+P"
       }
      ],
-     "answerHash": "dc57f4f0e29293c90893ba00",
-     "sealed": "d48db7c2047e5da76330d933bda6026ff5c70c2b032876bf1293e917e168895fa504"
+     "answerHash": "f8cd7514b384f455c1bf053b",
+     "sealed": "ebb29e1ceb6f2a78eceac7e407018dee59e644a5d864382e7c2de41d04f971794a66"
     },
     {
      "id": "l8-q5",
@@ -4335,11 +4335,11 @@
       },
       {
        "id": "C",
-       "text": "The total of every row"
+       "text": "Only the first row"
       },
       {
        "id": "D",
-       "text": "Only the first row"
+       "text": "The total of every row"
       }
      ],
      "answerHash": "035fc0ae3adf7b6436330bc1",
@@ -4351,23 +4351,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "My data has headers"
+       "text": "Clear Filter"
       },
       {
        "id": "B",
-       "text": "Total Row"
-      },
-      {
-       "id": "C",
        "text": "Add Level"
       },
       {
+       "id": "C",
+       "text": "Total Row"
+      },
+      {
        "id": "D",
-       "text": "Clear Filter"
+       "text": "My data has headers"
       }
      ],
-     "answerHash": "61dfead57b1749529b687d17",
-     "sealed": "1b5e1585b69e6f51da00c888aaaf69007e5e222fe7dc042eca5c20af68fd80654561c130d67170c9d0db05bfeafec26120f81056"
+     "answerHash": "f3be12750cdbab2988d27b66",
+     "sealed": "7176cc6f30d34716c47b5cb75fe148b8c50f734735b117d3764517374c1b9d19fac9dd6092bb8c5f20e5f876ab11992a1d0ade13"
     }
    ],
    "files": [
@@ -4699,7 +4699,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Click cell A1 and press F2 to rename the whole sheet"
+       "text": "Double-click the tab and type"
       },
       {
        "id": "B",
@@ -4707,15 +4707,15 @@
       },
       {
        "id": "C",
-       "text": "Double-click the tab and type"
+       "text": "Click cell A1 and press F2 to rename the whole sheet"
       },
       {
        "id": "D",
        "text": "Click the Name Box"
       }
      ],
-     "answerHash": "2e39cdc47a98658536d146be",
-     "sealed": "ddb457d32891f142744258d0346111128f05e0c0bd9ffd56eb34919343fcaac2c8fbc79935a41c07defd11a78e"
+     "answerHash": "a89361a426dde7ecca78a295",
+     "sealed": "5c868842ad7197ef3ab7bfe81e00e50a2d5889337b698748bdab5485ecf1d38500e9b6adfcb7e110acc1b443c7"
     },
     {
      "id": "l9-q2",
@@ -4723,11 +4723,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "October 6"
+       "text": "Add Oct and B6"
       },
       {
        "id": "B",
-       "text": "Add Oct and B6"
+       "text": "Cell B6 on sheet Oct"
       },
       {
        "id": "C",
@@ -4735,11 +4735,11 @@
       },
       {
        "id": "D",
-       "text": "Cell B6 on sheet Oct"
+       "text": "October 6"
       }
      ],
-     "answerHash": "ca0d040be356924982169bb4",
-     "sealed": "f71d1cb66ca2a494b46eafa4e434b7541ba808f4710f111ed04c95fe1ea6bd2d13323954037e9ed72135bf8f"
+     "answerHash": "3bf1b9ae2a3e5672dfa2430e",
+     "sealed": "e04f2c993f401fe2ef57e1588358e2d7461f94de652257392a8acf086d8fd312d0afc5000ca9ed3e2c2ba3ff"
     },
     {
      "id": "l9-q3",
@@ -4747,7 +4747,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "B6 on every sheet from Oct to Dec"
+       "text": "Only B6 on Oct and Dec"
       },
       {
        "id": "B",
@@ -4755,15 +4755,15 @@
       },
       {
        "id": "C",
-       "text": "All cells on the Oct sheet"
+       "text": "B6 on every sheet from Oct to Dec"
       },
       {
        "id": "D",
-       "text": "Only B6 on Oct and Dec"
+       "text": "All cells on the Oct sheet"
       }
      ],
-     "answerHash": "8f4e72a8e557dbfda119cd40",
-     "sealed": "456dd5ebcacb21da8edca6d3c3546019da32224076b405e2e378a4c80af9c5fb78aa5ad42e4fdf94667947643aa591abff485e32418d35349fcea9f7631e0716bd"
+     "answerHash": "127bdcb43ae5214dd1680fc0",
+     "sealed": "e32b3973d48b26c2297ca48d692cc3728524b8c8222fd607806bf3aba7c0c5d10875383d9272ae57bde87b13abcc3f55e409c47877345582eb07330242cf3fa544"
     },
     {
      "id": "l9-q4",
@@ -4795,7 +4795,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Delete the extra sheets"
+       "text": "Nothing at all, because grouping turns off as soon as you press Enter"
       },
       {
        "id": "B",
@@ -4803,15 +4803,15 @@
       },
       {
        "id": "C",
-       "text": "Right-click a tab and Ungroup"
+       "text": "Delete the extra sheets"
       },
       {
        "id": "D",
-       "text": "Nothing at all, because grouping turns off as soon as you press Enter"
+       "text": "Right-click a tab and Ungroup"
       }
      ],
-     "answerHash": "e56fdb82d7739de36371e1df",
-     "sealed": "cf70a4b34eb3ec015b8c9f5d7d0a16fd170950e68128deda353514e71c48d883a9bb29cfa0fbc711fab6ae30168438723138bffcf0879975212eef898e3db6585f"
+     "answerHash": "cb72be87d5508d4aed9374fa",
+     "sealed": "deead7fe23a1ab378de4a57026cb93c6c66301fc1a2ffe323fc017c1248e7e06a0ddc2979d7c7489d34882be1fd4c25c0c7e85890e5363aded9f465c99ee45993e"
     },
     {
      "id": "l9-q6",
@@ -4823,19 +4823,19 @@
       },
       {
        "id": "B",
-       "text": "The other file was printed"
-      },
-      {
-       "id": "C",
        "text": "The linked cell was formatted as Currency or Accounting"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "The source file moved"
+      },
+      {
+       "id": "D",
+       "text": "The other file was printed"
       }
      ],
-     "answerHash": "273bee794816f51565340b3d",
-     "sealed": "29a3973be45eca68105e279390e694a6105e12f91c622dd373d1d7585e5460fab53b25ee39b64eec2e2645facb2036ff59d7bd7a291a3681b8d21ddaab862c753b09d0298597f55d0ae9f3672a8a"
+     "answerHash": "789173eaa23a735b77d30656",
+     "sealed": "aaf12f690d4e96789c71b7b3d453deced263fd7d44eb609fb27b9ec84abae6e625625e620cc044df8ca93d11ef176ee8090cb91d619a158651f04a79257e8a3d256d1bc079f4ad820587e86d0dc7"
     }
    ],
    "files": [
@@ -5242,7 +5242,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Line chart with one point"
+       "text": "Pie chart"
       },
       {
        "id": "B",
@@ -5250,7 +5250,7 @@
       },
       {
        "id": "C",
-       "text": "Pie chart"
+       "text": "Line chart with one point"
       },
       {
        "id": "D",
@@ -5266,7 +5266,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "Showing parts of a whole with a few slices"
+       "text": "Showing change over 12 months"
       },
       {
        "id": "B",
@@ -5278,11 +5278,11 @@
       },
       {
        "id": "D",
-       "text": "Showing change over 12 months"
+       "text": "Showing parts of a whole with a few slices"
       }
      ],
-     "answerHash": "dd1820d1de11ad800b6082f4",
-     "sealed": "88c1ff12bb5b7c67031f0ae91791b34f83bdf91c3a3e1da0044ec61190c59f92240dc6c056c2f56ef29d63"
+     "answerHash": "9b6fdc33092dd530e01c6d3c",
+     "sealed": "b086b44a072376253468bf0c8c802ec6fa1748053c0e0b44e704f16e7c87e448f1ca577a9c6051ed1b6016"
     },
     {
      "id": "l10-q3",
@@ -5290,23 +5290,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Only the header row"
-      },
-      {
-       "id": "B",
        "text": "The headers and data, but not the total row"
       },
       {
+       "id": "B",
+       "text": "Only the header row"
+      },
+      {
        "id": "C",
-       "text": "The whole sheet"
+       "text": "Only the total row"
       },
       {
        "id": "D",
-       "text": "Only the total row"
+       "text": "The whole sheet"
       }
      ],
-     "answerHash": "b6cc8dc9d61c74328e04832a",
-     "sealed": "e2baa29168ed137943f1cb7dd3bca20bab68d730b00800cea5e20b19fe08d701c5e9fabf44b61e99"
+     "answerHash": "d5a0b8dd00e9573cae528750",
+     "sealed": "b71b6a49d0bc7a37c9a6c151f484c71ede18a72d1d8e8cdeeed50db2c53568b4e733c95452dff0d5"
     },
     {
      "id": "l10-q4",
@@ -5338,23 +5338,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "A title for the chart"
-      },
-      {
-       "id": "B",
        "text": "Grid lines"
       },
       {
+       "id": "B",
+       "text": "The number on each bar or point"
+      },
+      {
        "id": "C",
-       "text": "A legend"
+       "text": "A title for the chart"
       },
       {
        "id": "D",
-       "text": "The number on each bar or point"
+       "text": "A legend"
       }
      ],
-     "answerHash": "be531f309de6257b20717891",
-     "sealed": "4c3c39bc3789ff975fc948c1c68d8a920ab03bd44e1c7c3a745c8400cab5f6175b5659a6a2275525ac"
+     "answerHash": "fee4bcbbbd99776642d00478",
+     "sealed": "9b732d39c05e20d135b93c606b09538ab1dd77e069c0fcb93667738a7b9d205511cd1fe96156b7591f"
     },
     {
      "id": "l10-q6",
@@ -5362,23 +5362,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "It updates by itself"
-      },
-      {
-       "id": "B",
-       "text": "Nothing, until you make a new chart"
-      },
-      {
-       "id": "C",
        "text": "It is deleted"
       },
       {
-       "id": "D",
+       "id": "B",
+       "text": "It updates by itself"
+      },
+      {
+       "id": "C",
        "text": "It turns grey"
+      },
+      {
+       "id": "D",
+       "text": "Nothing, until you make a new chart"
       }
      ],
-     "answerHash": "9414debbf69494413be78803",
-     "sealed": "0f68093183c828949c34545f6884838d6ee6cdc04db1083c3456a78306619619c3"
+     "answerHash": "889d69176474797dc6e67999",
+     "sealed": "cc813a49e328b089d53609bdff63a81e7a7b745d88d4881ffaeca9fc57b26a509a"
     }
    ],
    "files": [
@@ -5866,23 +5866,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "C2>=B2"
-      },
-      {
-       "id": "B",
        "text": "\"Paid\""
       },
       {
+       "id": "B",
+       "text": "\"Owing\""
+      },
+      {
        "id": "C",
-       "text": "IF"
+       "text": "C2>=B2"
       },
       {
        "id": "D",
-       "text": "\"Owing\""
+       "text": "IF"
       }
      ],
-     "answerHash": "21c98a18ba5f3be1e17ec130",
-     "sealed": "44cd490c3fce24b8f477434a884473eee24f48ce162023f28098e2633bcdc44d2b2c5fcabf645108f8d208d605198a105a6e30405d1749af9110c36e1e5e0ab84ca6ab42dbb16fee"
+     "answerHash": "27e21d831b2a688d16380a10",
+     "sealed": "11bd91c7ac52d9968c852257700e4cbf04d0da97db36466a9014cb769d4b0e1d4aead06e44096d033e09f4b855f68600ea769cba3983485f897eb8722bfb0fdca824e80b86632f9d"
     },
     {
      "id": "l11-q2",
@@ -5890,23 +5890,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "><"
-      },
-      {
-       "id": "B",
        "text": "<>"
       },
       {
+       "id": "B",
+       "text": "!="
+      },
+      {
        "id": "C",
-       "text": "=/"
+       "text": "><"
       },
       {
        "id": "D",
-       "text": "!="
+       "text": "=/"
       }
      ],
-     "answerHash": "4a34e4ace3d3667c6e042cec",
-     "sealed": "772b75c01027f51d0cc05f66984009a8353002a0b92530c317e877cd4a1fb3"
+     "answerHash": "fd68cce9f05e4fb79afffe07",
+     "sealed": "61bfc564184e8c41c79485305c0191c353014588eb3acfa507f232ddd53768"
     },
     {
      "id": "l11-q3",
@@ -5914,23 +5914,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "2.99"
+       "text": "2.9985"
       },
       {
        "id": "B",
-       "text": "2.998"
-      },
-      {
-       "id": "C",
        "text": "3"
       },
       {
+       "id": "C",
+       "text": "2.998"
+      },
+      {
        "id": "D",
-       "text": "2.9985"
+       "text": "2.99"
       }
      ],
-     "answerHash": "d95db36b730858d2a7d5bef8",
-     "sealed": "2909a37fc7b103c10a5687c8a22e662822fd958be00bcffa4c5d9e613880930374a554dde2b04df975ace5"
+     "answerHash": "b259a1939a22548fb15a6872",
+     "sealed": "d5b9499784a133afece9a326ba14fd04a7cdbe469ddc247139bf9cae0bafa05d08650951b9f6be5823a63d"
     },
     {
      "id": "l11-q4",
@@ -5938,11 +5938,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "So the formula is shorter"
+       "text": "So the real values add up to the cent"
       },
       {
        "id": "B",
-       "text": "So the GST rate changes"
+       "text": "So the formula is shorter"
       },
       {
        "id": "C",
@@ -5950,11 +5950,11 @@
       },
       {
        "id": "D",
-       "text": "So the real values add up to the cent"
+       "text": "So the GST rate changes"
       }
      ],
-     "answerHash": "7bdefe9a8d32ece20cf53b40",
-     "sealed": "9425ed6d482c7b509cfed9cf85544462f19ca7aa01df54a72af4bee06c829bafbee9ea03c0b5a3a9a8eb29a34d9863d780c1f96aac4ac651baa2c1b881e583f9d305688a00"
+     "answerHash": "51242f713858fd551e59b518",
+     "sealed": "d379c72dd5c0a49a223bace96cf99b67ea1a5bb7b7bd99323aef8b33a5d6989c444164c9ac7e442b658774459e9a99cb323c60288363a66815562958e140d5116f5264fc76"
     },
     {
      "id": "l11-q5",
@@ -5962,23 +5962,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Counts the cells in D2 to D13 that say Owing"
-      },
-      {
-       "id": "B",
        "text": "Shows Owing in every cell"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Adds the money owing"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Deletes the Owing rows"
+      },
+      {
+       "id": "D",
+       "text": "Counts the cells in D2 to D13 that say Owing"
       }
      ],
-     "answerHash": "bfea513f3e8c47774b0b7037",
-     "sealed": "fb2f3f8fa3b6d972d7791efda511017df22b4f4ab61e85bf2a9cd189bad1924f4c27145b0999ccefd23140021fb440c5f3c2"
+     "answerHash": "5eed9cbb2b775aeecd7fc252",
+     "sealed": "3f8a212abda1aa786d57abf4e019d29f90f430b06b1988eea52f6421ea27dd4b207194897103e28028d334326d69cf2568b8"
     },
     {
      "id": "l11-q6",
@@ -5986,11 +5986,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Every cell from A2 to C7"
+       "text": "Only cell C1"
       },
       {
        "id": "B",
-       "text": "The cells in C2 to C7 on rows where column A is 1"
+       "text": "Every cell from A2 to C7"
       },
       {
        "id": "C",
@@ -5998,11 +5998,11 @@
       },
       {
        "id": "D",
-       "text": "Only cell C1"
+       "text": "The cells in C2 to C7 on rows where column A is 1"
       }
      ],
-     "answerHash": "269ace9839c0b760c34bf552",
-     "sealed": "3a63b58343a782d339d144476f338a01cfa4e6539a5dd747396f25c7a0f1d2ef951b35ed11657800135373c50922c5be719e428a0d8627948ad96b2f"
+     "answerHash": "dedeab8fdd995ea84e0b48d9",
+     "sealed": "47f59e26d3ababfdb1443486dd997c0e8728938aadb413b392b03091cebc668d1a40fc186336dd22f0b2de585bffbbf6032256c509242eab4c661028"
     }
    ],
    "files": [
@@ -6332,11 +6332,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "The sheet has no labels"
+       "text": "The input cells are shaded, such as pale yellow"
       },
       {
        "id": "B",
-       "text": "The input cells are shaded, such as pale yellow"
+       "text": "The formulas are bold"
       },
       {
        "id": "C",
@@ -6344,11 +6344,11 @@
       },
       {
        "id": "D",
-       "text": "The formulas are bold"
+       "text": "The sheet has no labels"
       }
      ],
-     "answerHash": "d7677876ea7dfa81389b9696",
-     "sealed": "7ecb155f96cb95cd2febd86446c5b8a1bc07cdc2d63d1313a7096d4abf463adacf0fc8790eb7f4ded99bac159671dd82f1e8a3b9f552091449f348c2f88ce0fc0550"
+     "answerHash": "551cc38c8084c08aad4b137d",
+     "sealed": "42893c316f6570a69c669394456598c79a659218e7819a7ca4b14b9141f9bb33453929a5cc041fb2030898db56dac8a15761f50a7188c0617334753157f4ac9a2304"
     },
     {
      "id": "l12-q2",
@@ -6356,23 +6356,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "Conditional Formatting"
+       "text": "Freeze Panes"
       },
       {
        "id": "B",
-       "text": "Format Painter"
-      },
-      {
-       "id": "C",
        "text": "Data Validation"
       },
       {
+       "id": "C",
+       "text": "Format Painter"
+      },
+      {
        "id": "D",
-       "text": "Freeze Panes"
+       "text": "Conditional Formatting"
       }
      ],
-     "answerHash": "086500e9bec7018510190244",
-     "sealed": "46098db2d065d26b8d40f20febfb8bee4cbad7c6bae3b044eb9f97d12a4c9081148b41d5d4"
+     "answerHash": "cedb96ede1010ce1c1c47c55",
+     "sealed": "23130cf58952b6208fd7e3c85d22d503b256e94b3696b86008940ff22b3f6022d9cf99cf42"
     },
     {
      "id": "l12-q3",
@@ -6380,15 +6380,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Deletes the formulas"
-      },
-      {
-       "id": "B",
        "text": "Emails the file"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "Hides the sheet"
+      },
+      {
+       "id": "C",
+       "text": "Deletes the formulas"
       },
       {
        "id": "D",
@@ -6428,23 +6428,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The template itself opens for editing"
-      },
-      {
-       "id": "B",
        "text": "Excel opens a new copy, and the template stays clean"
       },
       {
+       "id": "B",
+       "text": "It deletes the old copy"
+      },
+      {
        "id": "C",
-       "text": "It opens as a PDF"
+       "text": "The template itself opens for editing"
       },
       {
        "id": "D",
-       "text": "It deletes the old copy"
+       "text": "It opens as a PDF"
       }
      ],
-     "answerHash": "e5f560d1cabbe643ce726e4a",
-     "sealed": "c481357f3e53dbd5570df591e76b37acb4941a77ab8612c750f0972bb91dab20efc3e834a1dcb3a23d57"
+     "answerHash": "b47e53502eb1b12f326d6e76",
+     "sealed": "f7681eef8b45474429b0634e3ad885639e34abbb473eb2a78b71c0a035b279d73dac9b9e467457a032b2"
     },
     {
      "id": "l12-q6",
@@ -6452,7 +6452,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "View > Freeze Panes"
+       "text": "Review > Spelling"
       },
       {
        "id": "B",
@@ -6464,7 +6464,7 @@
       },
       {
        "id": "D",
-       "text": "Review > Spelling"
+       "text": "View > Freeze Panes"
       }
      ],
      "answerHash": "3307cee3dfca4586802f8333",
@@ -6794,11 +6794,11 @@
      "choices": [
       {
        "id": "A",
-       "text": "Delete the headers"
+       "text": "Protect the sheet"
       },
       {
        "id": "B",
-       "text": "Freeze the top row and first column panes"
+       "text": "Delete the headers"
       },
       {
        "id": "C",
@@ -6806,7 +6806,7 @@
       },
       {
        "id": "D",
-       "text": "Protect the sheet"
+       "text": "Freeze the top row and first column panes"
       }
      ],
      "answerHash": "49f9eb84afba10fbf787948d",
@@ -6822,19 +6822,19 @@
       },
       {
        "id": "B",
-       "text": "Portrait Orientation with default margins"
+       "text": "Fit All Columns on 1 Page"
       },
       {
        "id": "C",
-       "text": "No Scaling"
+       "text": "Portrait Orientation with default margins"
       },
       {
        "id": "D",
-       "text": "Fit All Columns on 1 Page"
+       "text": "No Scaling"
       }
      ],
-     "answerHash": "4ce32e2672f07a7ce8289208",
-     "sealed": "a6ab2382294fc23b59f79ba8d2b384f7345cab88793a6fb8cbb50e82ada775a6b263f74e6559f5ba85327718051ead6a5f7bd0dc672249f187"
+     "answerHash": "8476c4ff25bab253bf83869f",
+     "sealed": "75e91991d3e02d51350a6197eac381401257d9f888850df46bab46a6ecf47515523f76933f169a08753e88184ebf763b30d7b1db29da1a159e"
     },
     {
      "id": "l13-q3",
@@ -6850,11 +6850,11 @@
       },
       {
        "id": "C",
-       "text": "Insert > Table"
+       "text": "Home > Bold"
       },
       {
        "id": "D",
-       "text": "Home > Bold"
+       "text": "Insert > Table"
       }
      ],
      "answerHash": "bdd059dc31c6d5e5ff0756c5",
@@ -6866,7 +6866,7 @@
      "choices": [
       {
        "id": "A",
-       "text": "It hides private data by itself"
+       "text": "It makes the numbers bigger"
       },
       {
        "id": "B",
@@ -6874,11 +6874,11 @@
       },
       {
        "id": "C",
-       "text": "It keeps every Excel formula live so board members can test numbers"
+       "text": "It hides private data by itself"
       },
       {
        "id": "D",
-       "text": "It makes the numbers bigger"
+       "text": "It keeps every Excel formula live so board members can test numbers"
       }
      ],
      "answerHash": "ea680711a8505553c1d3369c",
@@ -6894,19 +6894,19 @@
       },
       {
        "id": "B",
-       "text": "Yes, if you save first"
-      },
-      {
-       "id": "C",
        "text": "No, anyone can unhide them"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Yes, if the file is .xlsx"
+      },
+      {
+       "id": "D",
+       "text": "Yes, if you save first"
       }
      ],
-     "answerHash": "a40520e1296c667d4e5a8fa2",
-     "sealed": "d2d263999521605cc5638badd5739b9a700f7343052189c2b1d6107eeeb23af9365b1873b4383027884aefc5c6fd02efde5d6e6731070efd758b"
+     "answerHash": "bd1cc32c90ad2c108d70fd36",
+     "sealed": "8914659a605bd4ed3791130f183da1f981177d2ee7194a2eded7a900c816c0feb48d96ec38304f2c308438c92c3a5b969bd871ca3a2d9e9e6aa4"
     },
     {
      "id": "l13-q6",
@@ -6914,15 +6914,15 @@
      "choices": [
       {
        "id": "A",
-       "text": "Data > Filter"
+       "text": "Insert > Header & Footer > Show Hidden Elements"
       },
       {
        "id": "B",
-       "text": "Home > Find & Select"
+       "text": "Data > Filter"
       },
       {
        "id": "C",
-       "text": "Insert > Header & Footer > Show Hidden Elements"
+       "text": "Home > Find & Select"
       },
       {
        "id": "D",
@@ -7472,23 +7472,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "The percentage of a number"
-      },
-      {
-       "id": "B",
        "text": "The date a loan ends"
       },
       {
+       "id": "B",
+       "text": "The payment for a loan"
+      },
+      {
        "id": "C",
-       "text": "The total of a column"
+       "text": "The percentage of a number"
       },
       {
        "id": "D",
-       "text": "The payment for a loan"
+       "text": "The total of a column"
       }
      ],
-     "answerHash": "54978412d85ec353a14a1ff9",
-     "sealed": "95481c443417ad1057cc3df724917680c10c724a2a86438a1978606adad72d53f64c02107e67994a69be3562d721916aa165b1813b33a0f4a858da16487d0980745e646a67"
+     "answerHash": "b0b968bce5018a642db39079",
+     "sealed": "69ab789e8979bcddc37c090cd2d2900d6357f67dfb1d3f3fa4238fdbac5406510971fcc4d7abceb57d3073815be8684b8f151d5509d1a73a5d3e220f8b027a5316c2a8fad1"
     },
     {
      "id": "l14-q2",
@@ -7496,23 +7496,23 @@
      "choices": [
       {
        "id": "A",
-       "text": "36"
-      },
-      {
-       "id": "B",
        "text": "12"
       },
       {
-       "id": "C",
+       "id": "B",
        "text": "3"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "30"
+      },
+      {
+       "id": "D",
+       "text": "36"
       }
      ],
-     "answerHash": "5b4dd7fc48c05c3a33379a61",
-     "sealed": "18f9e797032aeef50af4122278be798e520da863ba3272039f1c1eca0965d5090bb1e956ca9ae51ba8ea263e42bb33"
+     "answerHash": "ebbfc51ce718a81ac2cda640",
+     "sealed": "4bb06fdba3b2f8ac00e3bbbc9b7ae5f104819221b7a41236b32962f0fb7b6349444578a1fed137051f1362dc546ebe"
     },
     {
      "id": "l14-q3",
@@ -7524,19 +7524,19 @@
       },
       {
        "id": "B",
-       "text": "Put a minus before the loan"
+       "text": "Format the result cell as a percentage instead of Currency"
       },
       {
        "id": "C",
-       "text": "Divide the rate by 100"
+       "text": "Put a minus before the loan"
       },
       {
        "id": "D",
-       "text": "Format the result cell as a percentage instead of Currency"
+       "text": "Divide the rate by 100"
       }
      ],
-     "answerHash": "532fd8da4bb7b880a72d9c12",
-     "sealed": "fdfa38a4c090c18926a3e4d022d1ac4de8e777b57b56eceb382c44e631d264b45b22a8bb96deb11c130db34cc71b81faf786dd626ea3e2b86f8bff52f3e15067eab1980a8855b3c2008c53d82a0529f2198af2b7805440ba91e05894501532af18af36db32688044889a6388a1ed907e94"
+     "answerHash": "276c30d5053af53e77f06d71",
+     "sealed": "20d9c827b2aa41abdfe1657fd83987648f52e12d2cadda5c2c17fa2d3c644b6ad98dad6f166e1ed1b6ecc0f6850ace4867cc86147727865fc0178cabaaf13b0a00a4674f223ca5250f900b159c49b4a6e8abc6ae57c93986089e2bc9b315017da3bac53c0267d74081d7dd902e6bba6566"
     },
     {
      "id": "l14-q4",
@@ -7548,19 +7548,19 @@
       },
       {
        "id": "B",
-       "text": "Amount borrowed multiplied by the yearly interest rate"
-      },
-      {
-       "id": "C",
        "text": "Total paid minus the loan amount"
       },
       {
-       "id": "D",
+       "id": "C",
        "text": "Number of payments divided by the rate"
+      },
+      {
+       "id": "D",
+       "text": "Amount borrowed multiplied by the yearly interest rate"
       }
      ],
-     "answerHash": "8f078c05da51f64572da3eb5",
-     "sealed": "dc0a44badb49f97c8095385f6ff9c3e2033d5cce4ede9ad2b35e8a4fb7eda03dc01812a40f84871186a1c7667b8b5619a5ce13dab1a782d4c67a687cc7acf928cb5f"
+     "answerHash": "8bd2e156bf058d0110d28482",
+     "sealed": "4fc6bcd6fac9311b318bdd46ccf0898f3804a0006ae1afbb315715bd3a4e4bc9596f3e41fe9e525a334da85495936d6d8d93546470dee4cc7ab47e5eb0cd8476b4ec"
     },
     {
      "id": "l14-q5",
@@ -7576,15 +7576,15 @@
       },
       {
        "id": "C",
-       "text": "Counts how many cells in A2:A7 match E2 and shows the total in B2:B7"
+       "text": "Looks up E2 in A2:A7 and returns B2:B7"
       },
       {
        "id": "D",
-       "text": "Looks up E2 in A2:A7 and returns B2:B7"
+       "text": "Counts how many cells in A2:A7 match E2 and shows the total in B2:B7"
       }
      ],
-     "answerHash": "4b0eda7cf29150b9d1985c36",
-     "sealed": "66ed314962e80841d6ef48fb1bffbeb870cc92df46a5049499e20edb0edae75ec9075f3551215c88f53dbc979df4e3bd0e103bb091a61cea2a218fc04c106187615610101385402a989366c7fad660bc55"
+     "answerHash": "135edf0de23407016d89fb09",
+     "sealed": "583dfa6983958651a86188e9fd47575ccbdaaa03fe74c22b072a743640f8a9b63dcb1a39887198c68f1406a9933b5c03c67980d86ae615ec66550e29d3cdf7aec1c7c03038b25e730e9a493424696345b1"
     },
     {
      "id": "l14-q6",
@@ -7596,11 +7596,11 @@
       },
       {
        "id": "B",
-       "text": "So it ignores empty cells"
+       "text": "So Excel highlights any missing lookup value in red"
       },
       {
        "id": "C",
-       "text": "So Excel highlights any missing lookup value in red"
+       "text": "So it ignores empty cells"
       },
       {
        "id": "D",
