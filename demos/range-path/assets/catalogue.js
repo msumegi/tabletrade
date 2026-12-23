@@ -21088,6 +21088,860 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "citizenship-test-reading-study-prep",
+      "title": "Citizenship Test Reading and Study Prep (Canada)",
+      "shortTitle": "Citizenship test reading prep",
+      "navLabel": "Citizenship prep",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not Canadian citizenship, a citizenship test pass, an official IRCC course, legal advice, or a college credit. It is not run by or linked to Immigration, Refugees and Citizenship Canada (IRCC) or the Government of Canada.",
+      "certificatePrintNote": "This certificate is not an official IRCC document or test pass, and is not linked to the Government of Canada.",
+      "plan": {
+        "id": "citizenship-test-reading-study-prep",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 16.2,
+        "hoursLabel": "About 16.2 hours in total: 14 lessons of about 58 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. That includes about 2.8 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Know the citizenship test and this course",
+            "sections": [
+              {
+                "id": "the-test",
+                "title": "What the Canadian citizenship test is",
+                "optional": false
+              },
+              {
+                "id": "this-course",
+                "title": "What this course is and is not",
+                "optional": false
+              },
+              {
+                "id": "why-reading",
+                "title": "Why reading skills help so much",
+                "optional": false
+              },
+              {
+                "id": "official-guide",
+                "title": "Always pair this course with the free official guide",
+                "optional": false
+              },
+              {
+                "id": "check-rumours",
+                "title": "Check advice from friends against canada.ca",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: practise reading calmly",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a friend's test tip",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Know where to ask a question",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Get Discover Canada and find your way around it",
+            "sections": [
+              {
+                "id": "free-formats",
+                "title": "Get the free official guide in your best format",
+                "optional": false
+              },
+              {
+                "id": "map-the-book",
+                "title": "Find your way around the Table of Contents",
+                "optional": false
+              },
+              {
+                "id": "scan-first",
+                "title": "Scan headings, bold words, and sidebars",
+                "optional": false
+              },
+              {
+                "id": "search-fast",
+                "title": "Use Find on Page to check a fact fast",
+                "optional": false
+              },
+              {
+                "id": "audio-habit",
+                "title": "Build an easy audio-plus-reading routine",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: using text and audio together",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Practise with a partner or on your own",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find a fact in thirty seconds",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Pair audio with Large Print",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Make a steady weekly study plan",
+            "sections": [
+              {
+                "id": "short-sessions",
+                "title": "Why short, steady sessions beat cramming",
+                "optional": false
+              },
+              {
+                "id": "active-recall",
+                "title": "Test your memory instead of just rereading",
+                "optional": false
+              },
+              {
+                "id": "spaced-review",
+                "title": "Use spaced review so facts stay fresh",
+                "optional": false
+              },
+              {
+                "id": "word-notebook",
+                "title": "Keep a plain-language word notebook",
+                "optional": false
+              },
+              {
+                "id": "protect-time",
+                "title": "Pick realistic days and protect rest days",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: a plan that fits real life",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Keep your weekly habit simple",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build a 90-minute workweek plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Turn passive reading into active recall",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Read for the main idea in civics and history passages",
+            "sections": [
+              {
+                "id": "main-idea",
+                "title": "Separate the main idea from small details",
+                "optional": false
+              },
+              {
+                "id": "topic-sentence",
+                "title": "Check the first and last sentences",
+                "optional": false
+              },
+              {
+                "id": "clue-words",
+                "title": "Watch for clue words that guide meaning",
+                "optional": false
+              },
+              {
+                "id": "hard-words",
+                "title": "What to do when you meet an unknown word",
+                "optional": false
+              },
+              {
+                "id": "spaced-review-1",
+                "title": "Spaced review: Lessons 1 to 3",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: find the main idea",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Three-step drill for any short passage",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sum up a paragraph in one sentence",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Spot a contrast clue word",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Rights and responsibilities of Canadian citizenship",
+            "sections": [
+              {
+                "id": "two-sides",
+                "title": "Two words you must never mix up: right vs responsibility",
+                "optional": false
+              },
+              {
+                "id": "charter-rights",
+                "title": "Key rights in the Canadian Charter (1982)",
+                "optional": false
+              },
+              {
+                "id": "responsibilities",
+                "title": "Core responsibilities of Canadian citizens",
+                "optional": false
+              },
+              {
+                "id": "plain-words",
+                "title": "Plain meanings for formal rights words",
+                "optional": false
+              },
+              {
+                "id": "pair-with-guide",
+                "title": "Read the official chapter next",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: rights and duties in daily life",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Plain-language check: right or duty?",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort a list of citizenship statements",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Decode a formal word in context",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Three levels of government: federal, provincial or territorial, and municipal",
+            "sections": [
+              {
+                "id": "federal-state",
+                "title": "Why Canada has three levels of government",
+                "optional": false
+              },
+              {
+                "id": "monarchy-parliament",
+                "title": "Constitutional monarchy and Parliament",
+                "optional": false
+              },
+              {
+                "id": "three-branches",
+                "title": "Three branches of government",
+                "optional": false
+              },
+              {
+                "id": "provincial-local",
+                "title": "Words for provincial and local leaders",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: one town, three levels",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Quick everyday sorting drill",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Decide which level handles a service",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Trace how a bill becomes federal law",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Elections and voting words",
+            "sections": [
+              {
+                "id": "riding-mp",
+                "title": "Ridings, candidates, and MPs",
+                "optional": false
+              },
+              {
+                "id": "secret-ballot",
+                "title": "How voting works: the secret ballot",
+                "optional": false
+              },
+              {
+                "id": "majority-minority",
+                "title": "Majority government vs minority government",
+                "optional": false
+              },
+              {
+                "id": "opposition",
+                "title": "The Official Opposition",
+                "optional": false
+              },
+              {
+                "id": "election-timing",
+                "title": "When federal elections happen",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: election day in plain words",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Talk through election day in plain steps",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Tell apart majority and minority",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Match election words in a passage",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Canadian history in order: timelines and dates",
+            "sections": [
+              {
+                "id": "why-timelines",
+                "title": "Why reading history in order makes dates easier",
+                "optional": false
+              },
+              {
+                "id": "century-words",
+                "title": "Do not get tricked by century words",
+                "optional": false
+              },
+              {
+                "id": "women-vote",
+                "title": "Expanding democracy and voting rights",
+                "optional": false
+              },
+              {
+                "id": "spaced-review-2",
+                "title": "Spaced review: Lessons 4 to 7",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: walking down Canada's timeline",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Convert a century word while reading",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Put three events in time order",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Indigenous peoples, French and English heritage, and multiculturalism",
+            "sections": [
+              {
+                "id": "founding-peoples",
+                "title": "Canada's three founding peoples",
+                "optional": false
+              },
+              {
+                "id": "three-indigenous",
+                "title": "Three distinct groups of Indigenous peoples",
+                "optional": false
+              },
+              {
+                "id": "official-languages",
+                "title": "English and French: Canada's two official languages",
+                "optional": false
+              },
+              {
+                "id": "multiculturalism",
+                "title": "Multiculturalism and shared Canadian values",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: many roots, one country",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Short facts to say aloud and remember",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Identify the right Indigenous group",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Read an official-languages sentence carefully",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Provinces, territories, capitals, and regions",
+            "sections": [
+              {
+                "id": "big-picture",
+                "title": "Canada's geography in plain numbers",
+                "optional": false
+              },
+              {
+                "id": "five-regions",
+                "title": "Canada's five regions, capitals, and highlights",
+                "optional": false
+              },
+              {
+                "id": "map-words",
+                "title": "Helpful map and direction words",
+                "optional": false
+              },
+              {
+                "id": "study-tip-map",
+                "title": "How to memorize regions without stress",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: across five regions",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Easy way to learn all thirteen places",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a capital city trap",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Count all 13 parts by region",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Canadian symbols, holidays, and national days",
+            "sections": [
+              {
+                "id": "core-symbols",
+                "title": "Canada's best-known national symbols",
+                "optional": false
+              },
+              {
+                "id": "national-days",
+                "title": "Important holidays and national days",
+                "optional": false
+              },
+              {
+                "id": "honours",
+                "title": "National honours: the Order of Canada and Victoria Cross",
+                "optional": false
+              },
+              {
+                "id": "spaced-review-3",
+                "title": "Spaced review: Lessons 8 to 10",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: symbols you see every week",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Match the date or symbol in five seconds",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Match a symbol to its meaning",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Connect a national day to its symbol",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Laws, justice, policing, and the economy: key words",
+            "sections": [
+              {
+                "id": "justice-rules",
+                "title": "Core principles of Canada's justice system",
+                "optional": false
+              },
+              {
+                "id": "police",
+                "title": "Police services in Canada",
+                "optional": false
+              },
+              {
+                "id": "economy",
+                "title": "Canada's economy: a trading nation with three main industries",
+                "optional": false
+              },
+              {
+                "id": "key-words",
+                "title": "Plain meanings for formal justice and economy words",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: fair laws and everyday work",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "Four short rules for justice and jobs",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort three jobs into Canada's three industries",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Apply \"presumption of innocence\"",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "How test questions are built: multiple choice, true or false, and tricky words",
+            "sections": [
+              {
+                "id": "question-parts",
+                "title": "How a multiple-choice question is built",
+                "optional": false
+              },
+              {
+                "id": "flip-words",
+                "title": "Watch out for flip words: NOT, EXCEPT, FALSE",
+                "optional": false
+              },
+              {
+                "id": "true-false",
+                "title": "How to read true-or-false questions carefully",
+                "optional": false
+              },
+              {
+                "id": "rule-out",
+                "title": "Ruling out wrong choices calmly",
+                "optional": false
+              },
+              {
+                "id": "pacing",
+                "title": "Calm pacing for 20 questions in 45 minutes",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: slow down and spot the trap",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "practice-aloud",
+                "title": "A calm 4-step habit for every test question",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Solve a NOT question step by step",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Check a half-true statement",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Test day, oral and written words, and your review plan",
+            "sections": [
+              {
+                "id": "online-ready",
+                "title": "Official online test checklist (checked 23 December 2026)",
+                "optional": false
+              },
+              {
+                "id": "calm-words",
+                "title": "Calm oral and written words for test day and interviews",
+                "optional": false
+              },
+              {
+                "id": "error-log",
+                "title": "Keep a Reading vs Knowledge error log",
+                "optional": false
+              },
+              {
+                "id": "whole-review",
+                "title": "Whole-course review: your 14-lesson toolkit",
+                "optional": false
+              },
+              {
+                "id": "reading-practice",
+                "title": "Short reading passage: a calm test-day morning",
+                "optional": false
+              },
+              {
+                "id": "word-list",
+                "title": "Words to know and say aloud",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a test-day setup",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Turn four quiz misses into a 20-minute review plan",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };
