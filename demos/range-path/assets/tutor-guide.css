@@ -149,3 +149,13 @@
   .tg-sessions th, .tg-sessions td, .tg-reflect-table td { display: table-cell !important; border: 1px solid #444; width: auto; }
   .tg-sessions td::before, .tg-reflect-table td::before { content: none !important; display: none !important; }
 }
+
+
+/* Rollout (2026-12-23): CCB coordinator line and phone breadcrumb wrap fix. */
+.tg-ccb-note { margin: 0.25rem 0 0.55rem; padding: 0.4rem 0.7rem; border-left: 4px solid #8c8474; background: #f4f2ec; font-size: 0.92rem; color: #2b2720; }
+.tutor-guide .crumbs { line-height: 1.55; }
+.tutor-guide .crumbs a { display: inline; min-height: auto; padding: 0.35rem 0; }
+.tutor-guide .crumbs a::after { content: "\00a0/\0020"; }
+@media print {
+  .tg-ccb-note { margin: 0.03in 0 0.05in; padding: 0.03in 0.07in; font-size: 8.1pt; border-left-width: 3px; background: #f6f6f6; }
+}

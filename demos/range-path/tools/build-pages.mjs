@@ -523,7 +523,9 @@ const TUTOR_CALP_LABELS = {
   none: ["Community learning \u00b7 Tutor companion"]
 };
 const TUTOR_STUCK_COUNT = 5;
+const TUTOR_MAX_SESSIONS = 6;
 const TUTOR_WHAT_YOU_NEED_ID = "what-you-need";
+const TUTOR_CCB_LINE = "This topic is usually offered as a fee-based Community Capacity Building (CCB) workshop. Your council coordinator decides placement and cost-recovery fees.";
 
 function tutorFail(course, message) {
   throw new Error(course.slug + " tutorGuide: " + message);
@@ -562,6 +564,7 @@ function validateTutorGuideData(course) {
   if (!tutorNonEmptyString(tg.aloudTask)) tutorFail(course, "aloudTask is missing or empty");
 
   if (!Array.isArray(tg.sessions) || tg.sessions.length === 0) tutorFail(course, "needs a sessions list with at least 1 session");
+  if (tg.sessions.length > TUTOR_MAX_SESSIONS) tutorFail(course, "supports at most " + TUTOR_MAX_SESSIONS + " sessions so the printed guide fits on 2 US Letter pages (got " + tg.sessions.length + ")");
   const order = [];
   tg.sessions.forEach((s, i) => {
     const where = "session " + (i + 1);
@@ -621,12 +624,23 @@ function tutorResolveLink(course, href, pageDir) {
   return { ok: true, file: asFile };
 }
 
+function tutorIsWithin(filePath, rootDir) {
+  if (!fs.existsSync(rootDir)) return false;
+  const realFile = fs.realpathSync(filePath);
+  const realRoot = fs.realpathSync(rootDir);
+  return realFile === realRoot || realFile.startsWith(realRoot + path.sep);
+}
+
 function validateTutorGuideLinks(course, courseDir) {
   const tg = course.tutorGuide;
   const pageDir = path.join(courseDir, "tutor-guide");
+  const practiceDir = path.join(demoRoot, "practice", course.slug);
   tg.stuck.forEach((p, i) => p.links.forEach(([href]) => {
     const res = tutorResolveLink(course, href, pageDir);
     if (!res.ok) tutorFail(course, "stuck point " + (i + 1) + " link is " + res.reason);
+    if (!tutorIsWithin(res.file, courseDir) && !tutorIsWithin(res.file, practiceDir)) {
+      tutorFail(course, "stuck point " + (i + 1) + " link must stay inside this course (no cross-course or council links): " + href);
+    }
   }));
   const overview = path.join(courseDir, "index.html");
   if (fs.existsSync(overview)) {
@@ -677,9 +691,10 @@ function tutorSessionLogHtml(course) {
 
 function tutorPrepLine(course) {
   const skim = tutorHasCheatSheet(course) ? "skim the cheat sheet" : tutorHasStudyPlan(course) ? "skim the study plan" : "";
+  const hasPractice = fs.existsSync(path.join(demoRoot, "practice", course.slug));
   const parts = ["open the lessons below"];
   if (skim) parts.push(skim);
-  parts.push("have any practice files and answer files for those lessons ready");
+  parts.push(hasPractice ? "have any practice files and answer files for those lessons ready" : "have paper and a pen ready");
   return "Before the session: " + parts.slice(0, -1).join(", ") + ", and " + parts[parts.length - 1] +
     ". The learner can use the same course on their own between visits.";
 }
@@ -703,6 +718,7 @@ function tutorGuidePage(course, navLabel) {
     '<header class="tg-head"><p class="tg-kicker">Tutor guide</p>' +
     "<h1>" + esc(course.title) + "</h1>" +
     '<p class="tg-meta">' + tutorCategoryHtml(tg) + '<span>Classroom instructional aid \u00b7 Companion for scheduled tutor or facilitator sessions</span></p>' +
+    (tg.calpCategory === "ccb" ? '<p class="tg-ccb-note">' + esc(TUTOR_CCB_LINE) + "</p>" : "") +
     (tg.note ? '<p class="tg-note">' + esc(tg.note) + "</p>" : "") +
     "</header>" +
     '<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button> <a class="btn btn-secondary" href="../">Back to the course</a>' +
@@ -1484,12 +1500,28 @@ function main() {
     courses.forEach(({ course }) => {
       const live = path.join(coursesDir, course.slug);
       const staged = path.join(tutorStageRoot, "courses", course.slug);
-      // Copy to a sibling folder first, then swap by renaming, so a copy error leaves the live folder alone.
+      // Copy to a sibling folder first, then swap with a .__backup rollback so the live folder is never deleted before rename succeeds.
       const incoming = live + ".__incoming";
+      const backup = live + ".__backup";
       fs.rmSync(incoming, { recursive: true, force: true });
-      copyTree(staged, incoming);
-      fs.rmSync(live, { recursive: true, force: true });
-      fs.renameSync(incoming, live);
+      fs.rmSync(backup, { recursive: true, force: true });
+      try {
+        copyTree(staged, incoming);
+      } catch (err) {
+        fs.rmSync(incoming, { recursive: true, force: true });
+        throw err;
+      }
+      const hadLive = fs.existsSync(live);
+      if (hadLive) fs.renameSync(live, backup);
+      try {
+        fs.renameSync(incoming, live);
+      } catch (err) {
+        if (hadLive && !fs.existsSync(live) && fs.existsSync(backup)) {
+          fs.renameSync(backup, live);
+        }
+        throw err;
+      }
+      if (hadLive) fs.rmSync(backup, { recursive: true, force: true });
     });
   } finally {
     courseOutRoot = demoRoot;
