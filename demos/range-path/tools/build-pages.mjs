@@ -418,7 +418,7 @@ function syllabusExtras(course, passLabel) {
   ${outcomes ? `<h3>Learning outcomes</h3><ul class="check">${outcomes}</ul>` : ""}
   ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic || row.benchmark || "")}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
   ${course.player && course.player.screensNote ? `<p class="meta">${md(course.player.screensNote)}</p>` : ""}
-  ${need ? `<h3>What you need</h3><ul class="check">${need}</ul>` : ""}
+  ${need ? `<h3${course.tutorGuide ? ` id="what-you-need"` : ""}>What you need</h3><ul class="check">${need}</ul>` : ""}
   <h3>${course.shortGuide ? "Final quiz" : "Final exam and certificate"}</h3>
   <p>${course.shortGuide
     ? `The final quiz covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You can try it as many times as you like. Your score is saved on this device only. There is no timer. Free short guides do not issue certificates.`
@@ -496,42 +496,150 @@ ${lessonLists}
   });
 }
 
-// Tutor guides (pilot, 2026-12-23). Optional course.tutorGuide object. A course without it builds
-// exactly as before. With it, the build adds courses/<slug>/tutor-guide/ (a printable
-// two-page guide for a scheduled tutor or facilitator session) and a quiet link on the course overview.
+// Tutor guides (2026-12-23). Optional course.tutorGuide object. A course without it builds
+// exactly as before. With it, the build adds courses/<slug>/tutor-guide/ (a printable two-page,
+// front-and-back guide for scheduled tutor or facilitator sessions) and a quiet link on the course overview.
+//
+// tutorGuide fields (all required unless marked optional):
+//   calpCategory  "lfl" | "ccb" | "none"   strict enum; picks the header label from TUTOR_CALP_LABELS
+//   category      exact label text, must be on the allowlist for calpCategory
+//   note          optional short course note
+//   sessions      1 or more sessions, each { lessons: [numbers], together, solo }; together they must
+//                 cover every lesson of the course once, in order (works for 5, 14, 15 ... lessons)
+//   prompts       exactly 3 discussion prompts
+//   aloudTask     the "Practise aloud" task
+//   stuck         exactly 5 stuck points, each { text, action, links: [[href, label], ...] }
+//                 action is one short line saying what the tutor should do
+const TUTOR_CALP_LABELS = {
+  lfl: [
+    "LFL \u00b7 Literacy",
+    "LFL \u00b7 Numeracy",
+    "LFL \u00b7 Skills for Learning",
+    "LFL \u00b7 Basic Digital Skills",
+    "LFL \u00b7 English Language Learning",
+    "LFL \u00b7 CAEC Preparation"
+  ],
+  ccb: ["CCB \u00b7 Workplace and software skills (learner fees may apply)"],
+  none: ["Community learning \u00b7 Tutor companion"]
+};
+const TUTOR_STUCK_COUNT = 5;
+const TUTOR_WHAT_YOU_NEED_ID = "what-you-need";
+
+function tutorFail(course, message) {
+  throw new Error(course.slug + " tutorGuide: " + message);
+}
+
+function tutorNonEmptyString(value) {
+  return typeof value === "string" && value.trim().length > 0;
+}
+
+function tutorHasCheatSheet(course) {
+  return (course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet")));
+}
+
+function tutorHasStudyPlan(course) {
+  return Boolean(course.player && course.player.version === 3);
+}
+
 function tutorLessonLabel(course, n) {
-  const lesson = course.lessons[n - 1];
-  if (!lesson) throw new Error(course.slug + " tutorGuide names lesson " + n + ", which does not exist");
+  const lesson = Number.isInteger(n) ? course.lessons[n - 1] : undefined;
+  if (!lesson) tutorFail(course, "names lesson " + JSON.stringify(n) + ", which does not exist");
   return "Lesson " + n + " \u2014 " + esc(lesson.title);
 }
 
-function tutorLinkTargetExists(slug, href) {
-  const clean = href.split("#")[0];
-  const target = path.resolve(demoRoot, "courses", slug, "tutor-guide", clean);
-  const asFile = clean.endsWith("/") || !path.extname(target) ? path.join(target, "index.html") : target;
-  return fs.existsSync(asFile);
+// Data-only checks. These run before the build deletes or writes anything.
+function validateTutorGuideData(course) {
+  const tg = course.tutorGuide;
+  if (!tg || typeof tg !== "object" || Array.isArray(tg)) tutorFail(course, "must be an object");
+  if (!Object.prototype.hasOwnProperty.call(TUTOR_CALP_LABELS, tg.calpCategory)) {
+    tutorFail(course, "calpCategory must be one of " + Object.keys(TUTOR_CALP_LABELS).join(", ") + " (got " + JSON.stringify(tg.calpCategory) + ")");
+  }
+  if (!tutorNonEmptyString(tg.category) || !TUTOR_CALP_LABELS[tg.calpCategory].includes(tg.category)) {
+    tutorFail(course, "category " + JSON.stringify(tg.category) + " is not an allowed label for calpCategory " + tg.calpCategory +
+      " (allowed: " + TUTOR_CALP_LABELS[tg.calpCategory].map((l) => JSON.stringify(l)).join(", ") + ")");
+  }
+  if (tg.note !== undefined && !tutorNonEmptyString(tg.note)) tutorFail(course, "note must be a non-empty string when present");
+  if (!tutorNonEmptyString(tg.aloudTask)) tutorFail(course, "aloudTask is missing or empty");
+
+  if (!Array.isArray(tg.sessions) || tg.sessions.length === 0) tutorFail(course, "needs a sessions list with at least 1 session");
+  const order = [];
+  tg.sessions.forEach((s, i) => {
+    const where = "session " + (i + 1);
+    if (!s || typeof s !== "object") tutorFail(course, where + " must be an object");
+    if (!Array.isArray(s.lessons) || s.lessons.length === 0) tutorFail(course, where + " needs at least 1 lesson");
+    if (!tutorNonEmptyString(s.together)) tutorFail(course, where + " has an empty 'together' text");
+    if (!tutorNonEmptyString(s.solo)) tutorFail(course, where + " has an empty 'solo' text");
+    s.lessons.forEach((n) => {
+      if (order.includes(n)) tutorFail(course, "lists lesson " + n + " twice");
+      tutorLessonLabel(course, n);
+      order.push(n);
+    });
+  });
+  course.lessons.forEach((_, i) => {
+    if (!order.includes(i + 1)) tutorFail(course, "leaves out lesson " + (i + 1));
+  });
+  order.forEach((n, i) => {
+    if (n !== i + 1) tutorFail(course, "sessions must list lessons in course order (found lesson " + n + " in position " + (i + 1) + ")");
+  });
+
+  if (!Array.isArray(tg.prompts) || tg.prompts.length !== 3) tutorFail(course, "needs exactly 3 discussion prompts");
+  tg.prompts.forEach((p, i) => { if (!tutorNonEmptyString(p)) tutorFail(course, "discussion prompt " + (i + 1) + " is empty"); });
+
+  if (!Array.isArray(tg.stuck) || tg.stuck.length !== TUTOR_STUCK_COUNT) {
+    tutorFail(course, "needs exactly " + TUTOR_STUCK_COUNT + " stuck points (got " + (Array.isArray(tg.stuck) ? tg.stuck.length : JSON.stringify(tg.stuck)) + ")");
+  }
+  tg.stuck.forEach((p, i) => {
+    const where = "stuck point " + (i + 1);
+    if (!p || typeof p !== "object") tutorFail(course, where + " must be an object");
+    if (!tutorNonEmptyString(p.text)) tutorFail(course, where + " has an empty text");
+    if (!tutorNonEmptyString(p.action)) tutorFail(course, where + " needs a short tutor action line");
+    if (!Array.isArray(p.links) || p.links.length === 0) tutorFail(course, where + " needs at least 1 link");
+    p.links.forEach((pair) => {
+      if (!Array.isArray(pair) || pair.length !== 2 || !tutorNonEmptyString(pair[0]) || !tutorNonEmptyString(pair[1])) {
+        tutorFail(course, where + " has a link that is not a [href, label] pair");
+      }
+      if (/^[a-z][a-z0-9+.-]*:/i.test(pair[0]) || pair[0].startsWith("//")) tutorFail(course, where + " links outside this site: " + pair[0]);
+    });
+  });
 }
 
-function validateTutorGuide(course) {
+// Link checks. These run against the rendered course pages (staged in a temp folder during the build).
+function tutorResolveLink(course, href, pageDir) {
+  const [clean, fragment] = [href.split("#")[0], href.includes("#") ? href.split("#").slice(1).join("#") : null];
+  const target = path.resolve(pageDir, clean || "index.html");
+  const asFile = clean === "" ? path.join(pageDir, "index.html") : (clean.endsWith("/") || !path.extname(target) ? path.join(target, "index.html") : target);
+  if (!fs.existsSync(asFile)) return { ok: false, reason: "missing " + href };
+  if (fragment !== null) {
+    if (!fragment) return { ok: false, reason: "empty anchor in " + href };
+    if (!asFile.endsWith(".html")) return { ok: false, reason: "anchor on a non-page file " + href };
+    const html = fs.readFileSync(asFile, "utf8");
+    const id = fragment.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    if (!new RegExp("\\sid=\"" + id + "\"").test(html) && !new RegExp("\\sname=\"" + id + "\"").test(html)) {
+      return { ok: false, reason: "anchor #" + fragment + " not found in " + (clean || "this page") };
+    }
+  }
+  return { ok: true, file: asFile };
+}
+
+function validateTutorGuideLinks(course, courseDir) {
   const tg = course.tutorGuide;
-  const seen = new Set();
-  (tg.sessions || []).forEach((s) => (s.lessons || []).forEach((n) => {
-    if (seen.has(n)) throw new Error(course.slug + " tutorGuide lists lesson " + n + " twice");
-    seen.add(n);
-    tutorLessonLabel(course, n);
+  const pageDir = path.join(courseDir, "tutor-guide");
+  tg.stuck.forEach((p, i) => p.links.forEach(([href]) => {
+    const res = tutorResolveLink(course, href, pageDir);
+    if (!res.ok) tutorFail(course, "stuck point " + (i + 1) + " link is " + res.reason);
   }));
-  course.lessons.forEach((_, i) => {
-    if (!seen.has(i + 1)) throw new Error(course.slug + " tutorGuide leaves out lesson " + (i + 1));
-  });
-  if ((tg.prompts || []).length !== 3) throw new Error(course.slug + " tutorGuide needs exactly 3 discussion prompts");
+  const overview = path.join(courseDir, "index.html");
+  if (fs.existsSync(overview)) {
+    const hasAnchor = fs.readFileSync(overview, "utf8").includes('id="' + TUTOR_WHAT_YOU_NEED_ID + '"');
+    const wantsAnchor = tg.stuck.some((p) => p.links.some(([href]) => href === "../#" + TUTOR_WHAT_YOU_NEED_ID));
+    if (wantsAnchor && !hasAnchor) tutorFail(course, "links to the course overview 'What you need' anchor, which is missing");
+  }
 }
 
 function tutorStuckHtml(course, point) {
-  const links = (point.links || []).map(([href, label]) => {
-    if (!tutorLinkTargetExists(course.slug, href)) throw new Error(course.slug + " tutorGuide links to missing " + href);
-    return '<a href="' + esc(href) + '">' + esc(label) + "</a>";
-  });
-  return "<li>" + esc(point.text) + (links.length ? ' <span class="tg-where">See ' + links.join(", ") + ".</span>" : "") + "</li>";
+  const links = point.links.map(([href, label]) => '<a href="' + esc(href) + '">' + esc(label) + "</a>");
+  return "<li>" + esc(point.text) + ' <span class="tg-do"><strong>Tutor:</strong> ' + esc(point.action) + "</span>" +
+    ' <span class="tg-where">See ' + links.join(", ") + ".</span></li>";
 }
 
 function tutorReflectionHtml() {
@@ -543,45 +651,73 @@ function tutorReflectionHtml() {
   ];
   const rows = wanted.map(([name, question]) => {
     const field = fields.find((f) => f.name === name);
-    if (!field) throw new Error("report-fields.json is missing " + name);
+    if (!field || !tutorNonEmptyString(field.label)) throw new Error("report-fields.json is missing " + name);
     const area = field.label.replace(/\s*\([^)]*\)\s*$/, "");
     return '<tr><td class="tg-area">' + esc(area) + '</td><td>' + esc(question) + '</td><td class="tg-tick">\u2610 Yes</td><td class="tg-tick">\u2610 Partly</td><td class="tg-tick">\u2610 Not yet</td><td class="tg-words"></td></tr>';
   }).join("\n");
+  const notesLines = '<p class="tg-notes-line"></p>'.repeat(5);
   return '<section class="tg-reflect"><h2>Learner reflection <span class="tg-sub">(for the council\u2019s CALP outcomes)</span></h2>' +
     '<div class="table-wrap"><table class="tg-table tg-reflect-table"><thead><tr><th scope="col">Outcome area</th><th scope="col">Ask the learner</th><th scope="col" colspan="3">Learner\u2019s answer</th><th scope="col">Notes in the learner\u2019s words</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
     '<p class="tg-session-line"><span>Session date: ____________________</span><span>Tutor or facilitator time with the learner: __________ minutes</span></p>' +
-    '<div class="tg-notes"><p class="tg-notes-title">Tutor or facilitator notes for the next session</p><p class="tg-notes-line"></p><p class="tg-notes-line"></p><p class="tg-notes-line"></p></div>' +
-    '<p class="tg-privacy">Paper only. Do not write the learner\u2019s name, email or ID numbers on a copy you share online. This page stores nothing.</p></section>';
+    '<div class="tg-notes"><p class="tg-notes-title">Tutor or facilitator notes for the next session</p>' + notesLines + "</div>" +
+    '<p class="tg-privacy">Paper only. If you scan or share this sheet, leave off the learner\u2019s name, email and ID numbers. This page stores nothing.</p></section>';
+}
+
+function tutorSessionLogHtml(course) {
+  const count = Math.max(5, course.tutorGuide.sessions.length);
+  const rows = [];
+  for (let i = 1; i <= count; i++) {
+    rows.push('<tr><th scope="row">' + i + '</th><td class="tg-log-date"></td><td class="tg-log-min"></td><td class="tg-log-what"></td></tr>');
+  }
+  return '<section class="tg-log"><h2>Session log <span class="tg-sub">(fill in by hand)</span></h2>' +
+    '<div class="table-wrap"><table class="tg-table tg-log-table"><thead><tr><th scope="col">Session</th><th scope="col">Date</th><th scope="col">Minutes</th><th scope="col">What we covered / next step</th></tr></thead><tbody>' +
+    rows.join("\n") + "</tbody></table></div>" +
+    '<p class="tg-log-note">Minutes are the tutor or facilitator time with the learner. If you scan or share this log, leave off the learner\u2019s name, email and ID numbers.</p></section>';
+}
+
+function tutorPrepLine(course) {
+  const skim = tutorHasCheatSheet(course) ? "skim the cheat sheet" : tutorHasStudyPlan(course) ? "skim the study plan" : "";
+  const parts = ["open the lessons below"];
+  if (skim) parts.push(skim);
+  parts.push("have any practice files and answer files for those lessons ready");
+  return "Before the session: " + parts.slice(0, -1).join(", ") + ", and " + parts[parts.length - 1] +
+    ". The learner can use the same course on their own between visits.";
+}
+
+function tutorCategoryHtml(tg) {
+  const label = tg.calpCategory === "none" ? tg.category : "CALP: " + tg.category;
+  return '<span class="tg-cat">' + esc(label) + "</span>";
 }
 
 function tutorGuidePage(course, navLabel) {
   const tg = course.tutorGuide;
-  validateTutorGuide(course);
-  const hasSheets = (course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet")));
-  const hasPlan = Boolean(course.player && course.player.version === 3);
+  validateTutorGuideData(course);
+  const hasSheets = tutorHasCheatSheet(course);
+  const hasPlan = tutorHasStudyPlan(course);
   const rows = tg.sessions.map((s, i) => {
-    const nums = s.lessons;
-    const list = nums.map((n) => "<li>" + tutorLessonLabel(course, n) + "</li>").join("");
+    const list = s.lessons.map((n) => "<li>" + tutorLessonLabel(course, n) + "</li>").join("");
     return '<tr><th scope="row">Session ' + (i + 1) + "</th><td><ul class='tg-lessons'>" + list + "</ul></td><td>" + esc(s.together) + "</td><td>" + esc(s.solo) + "</td></tr>";
   }).join("\n");
   const main = '<article class="tutor-guide">' +
     '<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">' + esc(course.title) + '</a><span class="crumb-here">Tutor guide</span></p>' +
-    '<header class="tg-head"><p class="tg-kicker">Tutor guide \u00b7 pilot</p>' +
+    '<header class="tg-head"><p class="tg-kicker">Tutor guide</p>' +
     "<h1>" + esc(course.title) + "</h1>" +
-    '<p class="tg-meta"><span class="tg-cat">CALP: ' + esc(tg.category) + '</span><span>Classroom instructional aid \u00b7 Companion for scheduled tutor or facilitator sessions</span></p>' +
+    '<p class="tg-meta">' + tutorCategoryHtml(tg) + '<span>Classroom instructional aid \u00b7 Companion for scheduled tutor or facilitator sessions</span></p>' +
     (tg.note ? '<p class="tg-note">' + esc(tg.note) + "</p>" : "") +
     "</header>" +
     '<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button> <a class="btn btn-secondary" href="../">Back to the course</a>' +
     (hasPlan ? ' <a class="btn btn-secondary" href="../study-plan/">Study plan</a>' : "") +
     (hasSheets ? ' <a class="btn btn-secondary" href="../cheat-sheet/">Cheat sheet</a>' : "") + "</p>" +
     '<section><h2>5-minute prep and session split</h2>' +
-    '<p class="tg-prep">Before the session: open the lessons below, skim the cheat sheet, and have the practice files and answer files ready. The learner can use the same course on their own between visits.</p>' +
-    '<div class="table-wrap"><table class="tg-table tg-sessions"><thead><tr><th scope="col">Session</th><th scope="col">Lessons</th><th scope="col">Together in session (30\u201360 min)</th><th scope="col">Solo practice between visits</th></tr></thead><tbody>' + rows + "</tbody></table></div></section>" +
+    '<p class="tg-prep">' + esc(tutorPrepLine(course)) + "</p>" +
+    '<div class="table-wrap"><table class="tg-table tg-sessions"><thead><tr><th scope="col">Session</th><th scope="col">Lessons</th><th scope="col">Together in session (30\u201360 min)</th><th scope="col">Solo practice (between visits)</th></tr></thead><tbody>' + rows + "</tbody></table></div></section>" +
+    tutorSessionLogHtml(course) +
     '<div class="tg-cols"><section><h2>Talk about it</h2><ol class="tg-prompts">' + tg.prompts.map((p) => "<li>" + esc(p) + "</li>").join("") + "</ol>" +
     '<p class="tg-aloud"><strong>Practise aloud:</strong> ' + esc(tg.aloudTask) + "</p></section>" +
     '<section><h2>Common stuck points</h2><ul class="tg-stuck">' + tg.stuck.map((p) => tutorStuckHtml(course, p)).join("") + "</ul></section></div>" +
     tutorReflectionHtml() +
     "</article>";
+  if (/\bundefined\b|\bNaN\b|\[object Object\]/.test(main)) tutorFail(course, "rendered page contains undefined, NaN or [object Object]");
   return page({
     depth: 3,
     title: branded("Tutor guide \u2014 " + course.title),
@@ -705,9 +841,25 @@ function serverGradedExamPage(course, passLabel) {
 <section class="p1-panel" data-phase1-exam="${esc(course.slug)}"><p>Loading server-graded final exam…</p></section></div>`;
 }
 
+// Tutor guide staging (2026-12-23). Course folders are built in a temp folder that mirrors
+// demos/range-path (assets, practice and data are symlinked), so a failed build never deletes or
+// half-writes an existing course folder. After every course passes, the staged folders replace the live ones.
+let tutorStageRoot = null;
+let courseOutRoot = demoRoot;
+
+function copyTree(from, to) {
+  fs.mkdirSync(to, { recursive: true });
+  for (const entry of fs.readdirSync(from, { withFileTypes: true })) {
+    const a = path.join(from, entry.name);
+    const b = path.join(to, entry.name);
+    if (entry.isDirectory()) copyTree(a, b);
+    else fs.copyFileSync(a, b);
+  }
+}
+
 function buildCoursePages(course, entry, passMark) {
   const slug = course.slug;
-  const dir = path.join(demoRoot, "courses", slug);
+  const dir = path.join(courseOutRoot, "courses", slug);
   fs.rmSync(dir, { recursive: true, force: true });
   const count = course.lessons.length;
   const finalCount = course.finalQuiz && course.finalQuiz.questions
@@ -916,9 +1068,13 @@ ${planScript}`;
     })
   );
 
-  // Tutor guide is written last so its link check can see every lesson, study plan and cheat sheet page.
+  // Tutor guide is rendered last so its link check can see every lesson, study plan and cheat sheet page.
+  // It is staged in the temp folder first; nothing under courses/ is replaced until every course passes.
   if (course.tutorGuide) {
-    write(path.join(dir, "tutor-guide", "index.html"), tutorGuidePage(course, navLabel));
+    const html = tutorGuidePage(course, navLabel);
+    const staged = path.join(tutorStageRoot, "courses", slug);
+    write(path.join(staged, "tutor-guide", "index.html"), html);
+    validateTutorGuideLinks(course, staged);
   }
 }
 
@@ -1307,7 +1463,39 @@ function main() {
     }
   });
   courses.forEach(({ entry, course }) => { course.shortGuide = Boolean(entry.shortGuide); });
-  courses.forEach(({ entry, course }) => buildCoursePages(course, entry, passMark));
+
+  // Tutor guides: check the course data before anything is written, then build every course folder
+  // in a temp staging folder. Live course folders are replaced only after all courses have built.
+  courses.forEach(({ course }) => { if (course.tutorGuide !== undefined) validateTutorGuideData(course); });
+  // Stage beside the demo folder so the staged folders are on the same file system as courses/.
+  tutorStageRoot = fs.mkdtempSync(path.join(path.dirname(demoRoot), ".learnhere-build-"));
+  try {
+    for (const name of fs.readdirSync(demoRoot)) {
+      if (name !== "courses") fs.symlinkSync(path.join(demoRoot, name), path.join(tutorStageRoot, name));
+    }
+    fs.mkdirSync(path.join(tutorStageRoot, "courses"), { recursive: true });
+    if (fs.existsSync(path.join(coursesDir, "index.html"))) {
+      fs.copyFileSync(path.join(coursesDir, "index.html"), path.join(tutorStageRoot, "courses", "index.html"));
+    }
+    courseOutRoot = tutorStageRoot;
+    courses.forEach(({ entry, course }) => buildCoursePages(course, entry, passMark));
+    courseOutRoot = demoRoot;
+    // Every course built and every tutor guide passed: swap the staged course folders into place.
+    courses.forEach(({ course }) => {
+      const live = path.join(coursesDir, course.slug);
+      const staged = path.join(tutorStageRoot, "courses", course.slug);
+      // Copy to a sibling folder first, then swap by renaming, so a copy error leaves the live folder alone.
+      const incoming = live + ".__incoming";
+      fs.rmSync(incoming, { recursive: true, force: true });
+      copyTree(staged, incoming);
+      fs.rmSync(live, { recursive: true, force: true });
+      fs.renameSync(incoming, live);
+    });
+  } finally {
+    courseOutRoot = demoRoot;
+    fs.rmSync(tutorStageRoot, { recursive: true, force: true });
+    tutorStageRoot = null;
+  }
 
   const featured = courses.filter(({ entry }) => entry.featured !== false && !entry.extra);
   const mainCourses = courses.filter(({ entry }) => !entry.extra && !entry.shortGuide);

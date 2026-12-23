@@ -7138,6 +7138,7 @@
   "alt": "A simple drawing of two people talking, with speech bubbles that say Hello and Thank you."
  },
  "tutorGuide": {
+  "calpCategory": "lfl",
   "category": "LFL · English Language Learning",
   "note": "This course is English practice for daily life. It is not a language test, a language benchmark assessment or an immigration document, and it gives no immigration or legal advice.",
   "sessions": [
@@ -7189,7 +7190,7 @@
   "prompts": [
    "Where do you use English in your week, such as at a store, at work or at your child's school?",
    "When is it hard to understand someone? What do you do then?",
-   "Which talk would you most like to feel ready for, like a phone call, a clinic visit or a parent-teacher meeting?"
+   "Which conversation would you most like to feel ready for, like a phone call, a clinic visit or a parent-teacher meeting?"
   ],
   "aloudTask": "Role-play a short phone call. The tutor is the clinic desk and the learner books an appointment, asks for the day and time to be repeated, and says goodbye. Then swap roles.",
   "stuck": [
@@ -7204,7 +7205,8 @@
       "../lesson-2/",
       "Lesson 2, asking again"
      ]
-    ]
+    ],
+    "action": "Give the learner time, accept short answers, and practise one phrase together before asking for more."
    },
    {
     "text": "Teens and tens sound alike (thirteen and thirty), so numbers and prices get mixed up.",
@@ -7217,7 +7219,8 @@
       "../../../practice/everyday-english-daily-life-canada/lesson-03-answers.xlsx",
       "Lesson 3 answer file"
      ]
-    ]
+    ],
+    "action": "Say both numbers slowly and stress the last syllable: thir-TEEN, then THIR-ty."
    },
    {
     "text": "Phone calls feel scary because the learner cannot see the other person.",
@@ -7230,33 +7233,28 @@
       "../../../practice/everyday-english-daily-life-canada/project-2-calls-practice.xlsx",
       "Project 2 phone calls practice"
      ]
-    ]
+    ],
+    "action": "Start with a very short call, and let the learner use the phrases from Lesson 7 as a script."
    },
    {
-    "text": "Canadian date order (day, month or month, day) is confusing on forms.",
+    "text": "Dates on forms can be written in different orders (2027-03-04, or month first).",
     "links": [
      [
       "../lesson-4/",
       "Lesson 4"
-     ],
-     [
-      "../cheat-sheet/",
-      "cheat sheet, Lesson 4"
      ]
-    ]
+    ],
+    "action": "Write one date both ways, and have the learner say which part is the month."
    },
    {
     "text": "The learner cannot open the .xlsx practice files.",
     "links": [
      [
-      "../study-plan/",
-      "study plan"
-     ],
-     [
-      "../../../practice/everyday-english-daily-life-canada/lesson-01-answers.xlsx",
-      "Lesson 1 answer file"
+      "../#what-you-need",
+      "course overview, What you need"
      ]
-    ]
+    ],
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them, or have the learner write the answers on paper."
    }
   ]
  }

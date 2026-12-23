@@ -1,4 +1,4 @@
-/* Tutor guides (pilot, 2026-12-23). Loaded only by courses/<slug>/tutor-guide/ pages and /council/. */
+/* Tutor guides (2026-12-23). Loaded only by courses/<slug>/tutor-guide/ pages and /council/. */
 
 .tutor-guide-link { font-size: 0.92rem; color: var(--muted, #3a362f); }
 .tutor-guide-link a { color: var(--muted, #3a362f); }
@@ -45,7 +45,7 @@
   .tg-words { min-height: 1.8rem; }
 }
 
-/* Council page: Tutor Guides (pilot) */
+/* Council page: Tutor Guides */
 .council-tutor-guides { margin: 2rem 0 1rem; padding: 1rem 1.25rem 1.1rem; border: 1px solid #c9c1b0; border-radius: 10px; background: #fbf9f4; }
 .council-tutor-guides h2 { margin-top: 0; }
 .council-tutor-guides ul { padding-left: 1.2rem; }
@@ -96,4 +96,56 @@
   .tg-notes { margin-top: 0.3in; }
   .tg-notes-line { height: 0.36in; border-bottom-color: #444; }
   .tg-sessions th:nth-child(2), .tg-sessions td:nth-child(2) { width: 30%; }
+}
+
+
+/* Round 2 (2026-12-23): session log on the front page, tutor action lines, taller writing space. */
+.tg-do { display: block; margin-top: 0.1rem; }
+.tg-log { margin-top: 1rem; }
+.tg-log-table th[scope="row"] { text-align: center; width: 9%; }
+.tg-log-table th:nth-child(2), .tg-log-table td:nth-child(2) { width: 17%; }
+.tg-log-table th:nth-child(3), .tg-log-table td:nth-child(3) { width: 13%; }
+.tg-log-table tbody td, .tg-log-table tbody th { height: 2.2rem; }
+.tg-log-note { margin: 0.2rem 0 0; font-size: 0.88rem; color: var(--muted, #4c463c); }
+.tg-sessions th:nth-child(4), .tg-sessions td:nth-child(4) { min-width: 8.5rem; }
+
+@media (max-width: 760px) {
+  .tg-sessions td:nth-child(4)::before { content: "Solo practice (between visits)"; }
+  .tg-log-table thead { display: none; }
+  .tg-log-table, .tg-log-table tbody, .tg-log-table tr, .tg-log-table th, .tg-log-table td { display: block; width: auto; }
+  .tg-log-table tr { border: 1px solid #8c8474; margin: 0 0 0.6rem; }
+  .tg-log-table th, .tg-log-table td { border: 0; }
+  .tg-log-table td + td { border-top: 1px dashed #c9c1b0; }
+  .tg-log-table th, .tg-log-table td, .tg-log-table th:nth-child(2), .tg-log-table td:nth-child(2),
+  .tg-log-table th:nth-child(3), .tg-log-table td:nth-child(3) { width: auto; }
+  .tg-log-table th[scope="row"] { text-align: left; background: #eef3ef; width: auto; }
+  .tg-log-table th[scope="row"]::before { content: "Session "; }
+  .tg-log-table td::before { display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #6b5a2a; }
+  .tg-log-table td:nth-child(2)::before { content: "Date"; }
+  .tg-log-table td:nth-child(3)::before { content: "Minutes"; }
+  .tg-log-table td:nth-child(4)::before { content: "What we covered / next step"; }
+}
+
+@media print {
+  .tg-do { margin-top: 0.01in; }
+  .tg-log { margin-top: 0.18in; break-inside: avoid; }
+  .tg-log h2 { margin-top: 0.06in; }
+  .tg-log-table, .tg-log-table tbody, .tg-log-table thead { display: table !important; width: 100% !important; }
+  .tg-log-table thead { display: table-header-group !important; }
+  .tg-log-table tbody { display: table-row-group !important; }
+  .tg-log-table tr { display: table-row !important; border: 0; margin: 0; }
+  .tg-log-table th, .tg-log-table td { display: table-cell !important; border: 1px solid #444; }
+  .tg-log-table th[scope="row"]::before, .tg-log-table td::before { content: none !important; display: none !important; }
+  .tg-log-table tbody td, .tg-log-table tbody th { height: 0.42in; background: #fff; }
+  .tg-log-note { font-size: 7.8pt; margin: 0.03in 0 0; }
+  .tg-words { height: 0.4in; }
+  .tg-reflect-table td { padding-top: 0.05in; padding-bottom: 0.05in; }
+  .tg-notes { margin-top: 0.16in; }
+  .tg-notes-line { height: 0.36in; }
+  .tg-sessions, .tg-sessions tbody, .tg-reflect-table, .tg-reflect-table tbody { display: table !important; width: 100% !important; }
+  .tg-sessions thead, .tg-reflect-table thead { display: table-header-group !important; }
+  .tg-sessions tbody, .tg-reflect-table tbody { display: table-row-group !important; }
+  .tg-sessions tr, .tg-reflect-table tr { display: table-row !important; border: 0; margin: 0; }
+  .tg-sessions th, .tg-sessions td, .tg-reflect-table td { display: table-cell !important; border: 1px solid #444; width: auto; }
+  .tg-sessions td::before, .tg-reflect-table td::before { content: none !important; display: none !important; }
 }

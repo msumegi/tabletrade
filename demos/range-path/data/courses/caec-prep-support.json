@@ -7037,6 +7037,7 @@
   "alt": "A simple drawing of a study planner, a pencil and a check list."
  },
  "tutorGuide": {
+  "calpCategory": "lfl",
   "category": "LFL · CAEC Preparation",
   "note": "This is a support course. It has no official CAEC questions, it is not the CAEC test, and it is not connected to the CAEC program, its test provider or Alberta Education. Finishing it does not mean the learner will pass the CAEC. Check fees, ID and test dates on the official alberta.ca CAEC pages with the learner.",
   "sessions": [
@@ -7073,7 +7074,7 @@
      11,
      12
     ],
-    "together": "Work two or three maths problems side by side, one without a calculator. Read one chart or table together.",
+    "together": "Work two or three math problems side by side, one without a calculator. Read one chart or table together.",
     "solo": "Lessons 10–12 workbooks. Try the Practice more tasks."
    },
    {
@@ -7103,7 +7104,8 @@
       "../cheat-sheet/",
       "cheat sheet, Lesson 1"
      ]
-    ]
+    ],
+    "action": "Say plainly that this course is practice, and that the real test is booked through a test centre."
    },
    {
     "text": "Fees, ID or registration rules feel confusing or have changed.",
@@ -7116,10 +7118,11 @@
       "../../../practice/caec-prep-support/lesson-03-answers.xlsx",
       "Lesson 3 answer file"
      ]
-    ]
+    ],
+    "action": "Read the Lesson 3 steps together, and check current fees, ID and dates on the alberta.ca CAEC pages."
    },
    {
-    "text": "Scores and percents are hard to read, especially for a learner who is nervous about maths.",
+    "text": "Scores and percents are hard to read, especially for a learner who is nervous about math.",
     "links": [
      [
       "../lesson-4/",
@@ -7129,10 +7132,11 @@
       "../../../practice/caec-prep-support/lesson-04-answers.xlsx",
       "Lesson 4 answer file"
      ]
-    ]
+    ],
+    "action": "Turn one score into a percent together, slowly, using a calculator if that helps."
    },
    {
-    "text": "Maths without a calculator brings back bad memories of school.",
+    "text": "Math without a calculator brings back bad memories of school.",
     "links": [
      [
       "../lesson-10/",
@@ -7142,20 +7146,18 @@
       "../../../practice/caec-prep-support/lesson-10-more-practice.xlsx",
       "Lesson 10 Practice more"
      ]
-    ]
+    ],
+    "action": "Start with an easy problem, let the learner use paper, and praise the steps, not just the answer."
    },
    {
     "text": "The learner cannot open the .xlsx practice files.",
     "links": [
      [
-      "../study-plan/",
-      "study plan"
-     ],
-     [
-      "../../../practice/caec-prep-support/project-1-plan-practice.xlsx",
-      "Project 1 practice file"
+      "../#what-you-need",
+      "course overview, What you need"
      ]
-    ]
+    ],
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, the learner can write the answers on paper."
    }
   ]
  }

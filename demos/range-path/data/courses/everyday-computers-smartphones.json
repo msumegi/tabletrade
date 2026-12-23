@@ -7755,6 +7755,7 @@
   "alt": "A simple drawing of a computer and a smartphone."
  },
  "tutorGuide": {
+  "calpCategory": "lfl",
   "category": "LFL · Basic Digital Skills",
   "note": "This course teaches everyday computer and phone skills. It is not a professional certification, and it is not privacy, legal or employment advice.",
   "sessions": [
@@ -7821,7 +7822,8 @@
       "../lesson-4/",
       "Lesson 4, copies and moves"
      ]
-    ]
+    ],
+    "action": "Let the learner try on a spare file or a practice screen first, and show how to undo."
    },
    {
     "text": "Words like desktop, browser, tab or cloud are new, especially for ESL learners.",
@@ -7834,7 +7836,8 @@
       "../cheat-sheet/",
       "cheat sheet, Lesson 1"
      ]
-    ]
+    ],
+    "action": "Point to the real thing on the screen as you say each word, and repeat it often."
    },
    {
     "text": "Files get lost after saving or downloading.",
@@ -7847,7 +7850,8 @@
       "../../../practice/everyday-computers-smartphones/lesson-04-answers.txt",
       "Lesson 4 answer file"
      ]
-    ]
+    ],
+    "action": "Show the Downloads and Documents folders, and practise saving one file with a clear name."
    },
    {
     "text": "Scam messages look real, and the learner feels embarrassed about being fooled.",
@@ -7860,20 +7864,18 @@
       "../../../practice/everyday-computers-smartphones/lesson-11-answers.txt",
       "Lesson 11 answer file"
      ]
-    ]
+    ],
+    "action": "Say that anyone can be fooled, and practise checking the sender and the link together."
    },
    {
-    "text": "Practice files come as .zip, .csv or .txt and are hard to open on a phone.",
+    "text": "The learner cannot open the practice files, or finds .zip, .csv or .txt files hard to open on a phone.",
     "links": [
      [
-      "../study-plan/",
-      "study plan"
-     ],
-     [
-      "../../../practice/everyday-computers-smartphones/project-1-folder-kit-answers.txt",
-      "Project 1 answer file"
+      "../#what-you-need",
+      "course overview, What you need"
      ]
-    ]
+    ],
+    "action": "Use a computer if you can, or a free app that opens these files. If no device can open them, the learner can do the task on paper."
    }
   ]
  }
