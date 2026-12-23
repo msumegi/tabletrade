@@ -21942,6 +21942,809 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "forms-documents-canada",
+      "title": "Forms and Paperwork for Daily Life in Canada",
+      "shortTitle": "Forms and paperwork",
+      "navLabel": "Forms & paperwork",
+      "lessons": 12,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not legal advice, immigration advice, a government credential or a college diploma. A pass means you passed a knowledge exam on this course.",
+      "certificatePrintNote": "This certificate is not legal or immigration advice or a government credential.",
+      "plan": {
+        "id": "forms-documents-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 14.8,
+        "hoursLabel": "About 14.8 hours in total: 12 lessons of about 63 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. That includes about 3 hours of Practice more tasks. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Forms and paperwork in daily life, and how this course helps",
+            "sections": [
+              {
+                "id": "why-forms",
+                "title": "Why forms and paperwork matter in Canada",
+                "optional": false
+              },
+              {
+                "id": "common-places",
+                "title": "Where you see paperwork each month",
+                "optional": false
+              },
+              {
+                "id": "four-steps",
+                "title": "Four calm steps for any form or letter",
+                "optional": false
+              },
+              {
+                "id": "how-course-helps",
+                "title": "How this course helps you",
+                "optional": false
+              },
+              {
+                "id": "pace",
+                "title": "Going at your own pace",
+                "optional": false
+              },
+              {
+                "id": "real-life-walk",
+                "title": "What a normal paperwork week looks like",
+                "optional": false
+              },
+              {
+                "id": "paper-and-screen",
+                "title": "Paper forms and screen forms use the same habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort a stack of mail",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Use the four calm steps",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Common form words: surname, given name, date of birth, postal code, signature, N/A",
+            "sections": [
+              {
+                "id": "name-words",
+                "title": "Name words on Canadian forms",
+                "optional": false
+              },
+              {
+                "id": "dob-postal",
+                "title": "Date of birth, postal code and contact words",
+                "optional": false
+              },
+              {
+                "id": "signature-na",
+                "title": "Signature, print name, N/A and optional",
+                "optional": false
+              },
+              {
+                "id": "other-words",
+                "title": "More helpful form words",
+                "optional": false
+              },
+              {
+                "id": "match-id",
+                "title": "Matching the words to your ID",
+                "optional": false
+              },
+              {
+                "id": "practice-reading-labels",
+                "title": "Practise spotting labels in different orders",
+                "optional": false
+              },
+              {
+                "id": "short-forms",
+                "title": "Short forms you will see on Canadian forms",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Decode a sample form header",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Choose between Required and Optional",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Reading the instructions before you start",
+            "sections": [
+              {
+                "id": "scan-first",
+                "title": "Why two minutes of reading saves an hour",
+                "optional": false
+              },
+              {
+                "id": "five-things",
+                "title": "Five things to look for in instructions",
+                "optional": false
+              },
+              {
+                "id": "office-use",
+                "title": "Boxes you should NOT fill in",
+                "optional": false
+              },
+              {
+                "id": "draft-copy",
+                "title": "A smart habit: make a rough copy first",
+                "optional": false
+              },
+              {
+                "id": "multi-page",
+                "title": "Checking every page before you start",
+                "optional": false
+              },
+              {
+                "id": "reading-aloud",
+                "title": "A simple trick: read the instructions out loud",
+                "optional": false
+              },
+              {
+                "id": "check-attachments",
+                "title": "Making a quick attachment list",
+                "optional": false
+              },
+              {
+                "id": "when-instructions-unclear",
+                "title": "What if an instruction is unclear?",
+                "optional": false
+              },
+              {
+                "id": "checking-fees",
+                "title": "Checking for fees and return rules",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spot the rules on a sample form",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix a small mistake cleanly",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Personal details: names, addresses, phone numbers, dates in Canadian format",
+            "sections": [
+              {
+                "id": "names-id",
+                "title": "Writing your name consistently",
+                "optional": false
+              },
+              {
+                "id": "canadian-address",
+                "title": "Canadian addresses and postal codes",
+                "optional": false
+              },
+              {
+                "id": "phones",
+                "title": "Canadian phone numbers",
+                "optional": false
+              },
+              {
+                "id": "dates",
+                "title": "Dates in Canadian format",
+                "optional": false
+              },
+              {
+                "id": "review-1",
+                "title": "Spaced Review 1 (Lessons 1 to 4)",
+                "optional": false
+              },
+              {
+                "id": "double-check-numbers",
+                "title": "Double-checking numbers and letters",
+                "optional": false
+              },
+              {
+                "id": "personal-info-card",
+                "title": "Make a personal details cheat card for home",
+                "optional": false
+              },
+              {
+                "id": "apartment-and-rural",
+                "title": "Writing apartment units and rural box numbers cleanly",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Write a rural Alberta address",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Convert a birthday to YYYY-MM-DD",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Check boxes, lists and \"choose one\" questions",
+            "sections": [
+              {
+                "id": "squares-circles",
+                "title": "Check boxes vs \"choose one\" circles",
+                "optional": false
+              },
+              {
+                "id": "yes-no",
+                "title": "Yes/No questions and follow-up lines",
+                "optional": false
+              },
+              {
+                "id": "other-lists",
+                "title": "\"Other (please specify)\" and drop-down lists",
+                "optional": false
+              },
+              {
+                "id": "how-to-mark",
+                "title": "Marking paper boxes clearly",
+                "optional": false
+              },
+              {
+                "id": "scales",
+                "title": "Rating lists and schedules",
+                "optional": false
+              },
+              {
+                "id": "reading-carefully",
+                "title": "Reading long lists without losing your place",
+                "optional": false
+              },
+              {
+                "id": "dropdown-and-mobile",
+                "title": "Handling lists and boxes on a phone screen",
+                "optional": false
+              },
+              {
+                "id": "leaving-none",
+                "title": "When none of the boxes apply to you",
+                "optional": false
+              },
+              {
+                "id": "checking-choices-twice",
+                "title": "Checking every choice before you turn the page",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Answer a \"Check all that apply\" question",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Answer a \"Choose one\" question with Other",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Documents and copies: originals, copies, certified copies, expiry dates",
+            "sections": [
+              {
+                "id": "three-types",
+                "title": "Originals, plain copies and certified copies",
+                "optional": false
+              },
+              {
+                "id": "official-list",
+                "title": "Always check the official list",
+                "optional": false
+              },
+              {
+                "id": "expiry-dates",
+                "title": "Checking expiry dates and matching names",
+                "optional": false
+              },
+              {
+                "id": "good-copies",
+                "title": "Making clear, readable copies",
+                "optional": false
+              },
+              {
+                "id": "keeping-originals",
+                "title": "Keeping original documents safe",
+                "optional": false
+              },
+              {
+                "id": "who-certifies",
+                "title": "Who can certify a copy in Alberta?",
+                "optional": false
+              },
+              {
+                "id": "name-changes",
+                "title": "When your name looks different on two documents",
+                "optional": false
+              },
+              {
+                "id": "proof-of-address",
+                "title": "Common examples of proof of address",
+                "optional": false
+              },
+              {
+                "id": "translations",
+                "title": "When a document is not in English or French",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check what kind of copy a program wants",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Spot an expired ID early",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Letters and notices that ask you to do something: find the action and the deadline",
+            "sections": [
+              {
+                "id": "four-facts",
+                "title": "Four facts to pull from every letter or notice",
+                "optional": false
+              },
+              {
+                "id": "info-vs-action",
+                "title": "Information-only vs Action-needed letters",
+                "optional": false
+              },
+              {
+                "id": "countdown",
+                "title": "Working backward from a deadline",
+                "optional": false
+              },
+              {
+                "id": "if-late",
+                "title": "What if you cannot meet a deadline?",
+                "optional": false
+              },
+              {
+                "id": "check-real",
+                "title": "Checking that a notice is real",
+                "optional": false
+              },
+              {
+                "id": "reading-calmly",
+                "title": "How to calm down when an official envelope arrives",
+                "optional": false
+              },
+              {
+                "id": "calendar-habit",
+                "title": "Putting deadlines where you will see them",
+                "optional": false
+              },
+              {
+                "id": "keeping-envelope",
+                "title": "Should you keep the envelope?",
+                "optional": false
+              },
+              {
+                "id": "reply-methods",
+                "title": "Choosing the best way to reply to a notice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pull the four facts from a sample notice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Handle a missing-item notice calmly",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Online forms and PDFs: saving, printing, uploading",
+            "sections": [
+              {
+                "id": "two-kinds",
+                "title": "Web forms vs fillable PDFs",
+                "optional": false
+              },
+              {
+                "id": "save-pdf",
+                "title": "Saving a fillable PDF so you do not lose your work",
+                "optional": false
+              },
+              {
+                "id": "upload-check",
+                "title": "Taking clear photos and uploading files",
+                "optional": false
+              },
+              {
+                "id": "confirmation",
+                "title": "Saving your confirmation after you click Submit",
+                "optional": false
+              },
+              {
+                "id": "review-2",
+                "title": "Spaced Review 2 (Lessons 5 to 8)",
+                "optional": false
+              },
+              {
+                "id": "printing-library",
+                "title": "Printing and scanning when you do not own a printer",
+                "optional": false
+              },
+              {
+                "id": "filling-on-phone",
+                "title": "Tips for filling online forms on a phone",
+                "optional": false
+              },
+              {
+                "id": "troubleshooting-upload",
+                "title": "When an upload button rejects your file",
+                "optional": false
+              },
+              {
+                "id": "saving-drafts",
+                "title": "Saving your progress on long online forms",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Save and name a fillable PDF cleanly",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Fix a bad upload photo before submitting",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Consent, signatures and dates: what signing means",
+            "sections": [
+              {
+                "id": "what-signing-means",
+                "title": "What your signature means",
+                "optional": false
+              },
+              {
+                "id": "consent-boxes",
+                "title": "Understanding consent boxes",
+                "optional": false
+              },
+              {
+                "id": "how-to-sign",
+                "title": "Signing, printing your name, and dating",
+                "optional": false
+              },
+              {
+                "id": "never-do",
+                "title": "When to stop and say \"Wait\"",
+                "optional": false
+              },
+              {
+                "id": "witness",
+                "title": "Witness and parent/guardian lines",
+                "optional": false
+              },
+              {
+                "id": "plain-words-legal",
+                "title": "Decoding common words above the signature line",
+                "optional": false
+              },
+              {
+                "id": "signing-for-others",
+                "title": "Signing for yourself vs signing for someone else",
+                "optional": false
+              },
+              {
+                "id": "keeping-signed-copy",
+                "title": "Always copy AFTER you sign",
+                "optional": false
+              },
+              {
+                "id": "reading-small-print",
+                "title": "Handling small print without feeling rushed",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check a sample consent block before signing",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Ask for time to read a form",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Protecting your information on forms",
+            "sections": [
+              {
+                "id": "share-only-needed",
+                "title": "Share only what is needed",
+                "optional": false
+              },
+              {
+                "id": "protect-sin",
+                "title": "Protecting your SIN on forms",
+                "optional": false
+              },
+              {
+                "id": "ask-why",
+                "title": "You have the right to ask \"Why?\"",
+                "optional": false
+              },
+              {
+                "id": "red-flags",
+                "title": "Spotting privacy red flags",
+                "optional": false
+              },
+              {
+                "id": "dispose-safe",
+                "title": "Disposing of old forms safely",
+                "optional": false
+              },
+              {
+                "id": "why-privacy-matters",
+                "title": "Why scammers want personal details from forms",
+                "optional": false
+              },
+              {
+                "id": "safe-paper-habits",
+                "title": "Protecting paper forms in public places",
+                "optional": false
+              },
+              {
+                "id": "if-worried",
+                "title": "What to do if you shared a number by mistake",
+                "optional": false
+              },
+              {
+                "id": "checking-senders",
+                "title": "Checking who really sent a form or email",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Handle a rental form that has a SIN box",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Spot a fake text asking you to fill out a form",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Keeping copies and a simple paperwork folder",
+            "sections": [
+              {
+                "id": "why-copies",
+                "title": "Why keeping a copy saves stress later",
+                "optional": false
+              },
+              {
+                "id": "four-tabs",
+                "title": "Building a simple four-tab home folder",
+                "optional": false
+              },
+              {
+                "id": "how-long",
+                "title": "How long to keep papers",
+                "optional": false
+              },
+              {
+                "id": "digital-folder",
+                "title": "A matching folder on your phone or computer",
+                "optional": false
+              },
+              {
+                "id": "submission-log",
+                "title": "Keeping a 1-page submission log",
+                "optional": false
+              },
+              {
+                "id": "weekly-five-min",
+                "title": "A 5-minute Friday paperwork habit",
+                "optional": false
+              },
+              {
+                "id": "moving-home",
+                "title": "Why a neat folder helps when you move or renew",
+                "optional": false
+              },
+              {
+                "id": "backup-copies",
+                "title": "Keeping a safe backup of key digital files",
+                "optional": false
+              },
+              {
+                "id": "colour-or-labels",
+                "title": "Making your folder easy for anyone in your home to use",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Set up a 4-tab folder in 10 minutes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Follow up using a submission log",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Asking for help with a form, and your paperwork checklist",
+            "sections": [
+              {
+                "id": "okay-to-ask",
+                "title": "Asking for help is a smart skill",
+                "optional": false
+              },
+              {
+                "id": "stay-in-charge",
+                "title": "Staying in charge when someone helps you",
+                "optional": false
+              },
+              {
+                "id": "what-to-bring",
+                "title": "What to bring to a help appointment",
+                "optional": false
+              },
+              {
+                "id": "six-point-check",
+                "title": "Your 6-point before-you-submit checklist",
+                "optional": false
+              },
+              {
+                "id": "review-3",
+                "title": "Spaced Review 3 (Lessons 9 to 12)",
+                "optional": false
+              },
+              {
+                "id": "preparing-questions",
+                "title": "How to ask clear questions when you feel stuck",
+                "optional": false
+              },
+              {
+                "id": "building-confidence",
+                "title": "How your paperwork confidence grows",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Prepare for a CALP help appointment",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Run the 6-point checklist on an online form",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };

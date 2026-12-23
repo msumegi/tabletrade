@@ -476,7 +476,7 @@ def body_blocks(body, ctx, lesson_no):
                 "steps": spec.get("steps", []),
                 "crops": ([f"media/{ctx.slug}/{fid}-part{c.get('n', k)}.svg" for k, c in enumerate(crop_src, 1)]
                           if ctx.slug != "invoices-expenses-gst-canada" else _figure_crops(ctx.slug, fid, spec)),
-                "label": spec.get("label") or (
+                "label": spec["label"] if "label" in spec else (
                     "Drawn to match Word for Microsoft 365." if "word" in ctx.slug and "english" not in ctx.slug
                     else "Drawn for Canadian small-business bookkeeping." if "bookkeeping" in ctx.slug
                     else "Drawn to match Outlook for Microsoft 365." if "outlook" in ctx.slug
@@ -800,7 +800,7 @@ def parse_lesson(path, ctx, quiz):
     quiz_out = []
     for qi, q in enumerate(qlist, 1):
         qid = f"l{n}-q{qi}"
-        q = shuffle_q(dict(q), ctx.slug + qid, target=(qi + n) )
+        q = dict(q) if ctx.slug == "forms-documents-canada" else shuffle_q(dict(q), ctx.slug + qid, target=(qi + n) )
         quiz_out.append({
             "id": qid, "prompt": q["prompt"], "choices": q["choices"],
             "answerHash": answer_hash(ctx.slug, qid, norm_choice(q["answer"])),
@@ -1001,7 +1001,7 @@ def build(slug, private, with_bank=False):
     bank = []
     for i, q in enumerate(exam, 1):
         qid = f"x{i}"
-        q = shuffle_q(dict(q), slug + qid, target=i * 3 + 1)
+        q = dict(q) if slug == "forms-documents-canada" else shuffle_q(dict(q), slug + qid, target=i * 3 + 1)
         n = q["lesson"]
         sid = q.get("section") or ""
         if sid and sid not in sec_ids[n]:

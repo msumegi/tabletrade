@@ -70,6 +70,7 @@ const PHONE_PAN = new Set(["word-basics-canada", "bookkeeping-fundamentals-canad
 // ("A labelled drawing." then "A labelled drawing of ...", or the same sentence twice).
 // Drop the label line only when the caption already starts with it, so nothing is lost.
 function figureLabel(block) {
+  if (block.label === "") return "";
   const label = block.label || "Drawn to match Excel for Microsoft 365.";
   const stem = String(label).trim().replace(/\.$/, "").toLowerCase();
   const caption = String(block.caption || "").replace(/\s+/g, " ").trim().toLowerCase();
