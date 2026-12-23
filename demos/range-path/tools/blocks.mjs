@@ -66,6 +66,17 @@ const FIGURE_SCROLL_ALWAYS = new Set(["workplace-writing-grammar-canada"]);
 // drawing uses the full-figure sideways scroller on a phone instead (per-course width in site.css).
 const PHONE_PAN = new Set(["word-basics-canada", "bookkeeping-fundamentals-canada", "job-search-canada"]);
 
+// Polish 2026-12-23: some figures repeat their label at the start of the caption
+// ("A labelled drawing." then "A labelled drawing of ...", or the same sentence twice).
+// Drop the label line only when the caption already starts with it, so nothing is lost.
+function figureLabel(block) {
+  const label = block.label || "Drawn to match Excel for Microsoft 365.";
+  const stem = String(label).trim().replace(/\.$/, "").toLowerCase();
+  const caption = String(block.caption || "").replace(/\s+/g, " ").trim().toLowerCase();
+  if (stem && caption.startsWith(stem)) return "";
+  return `<p class="figure-label">${esc(label)}</p>`;
+}
+
 function figure(block, ctx) {
   // Opt-in per figure (Email & Online Safety): phoneView: "scroll" keeps the full drawing in a
   // sideways scroller on a phone instead of stacking cropped close-ups with each step.
@@ -106,7 +117,7 @@ function figure(block, ctx) {
   }
   return `<figure class="block block-figure block-illustration" data-block="figure" id="fig-${esc(block.id || "")}">
   ${scrollOpen}<img src="${esc(src)}" alt="${esc(block.alt || "")}" loading="lazy" decoding="async"></div>${hint}
-  <figcaption><p class="figure-label">${esc(block.label || "Drawn to match Excel for Microsoft 365.")}</p><p class="caption">${md(block.caption || "")}</p>${steps ? `<ol class="callouts">${steps}</ol>` : ""}<p class="meta"><a class="zoom-link" href="${esc(src)}" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
+  <figcaption>${figureLabel(block)}<p class="caption">${md(block.caption || "")}</p>${steps ? `<ol class="callouts">${steps}</ol>` : ""}<p class="meta"><a class="zoom-link" href="${esc(src)}" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>`;
 }
 
