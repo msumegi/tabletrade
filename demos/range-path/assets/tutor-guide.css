@@ -1,0 +1,99 @@
+/* Tutor guides (pilot, 2026-12-23). Loaded only by courses/<slug>/tutor-guide/ pages and /council/. */
+
+.tutor-guide-link { font-size: 0.92rem; color: var(--muted, #3a362f); }
+.tutor-guide-link a { color: var(--muted, #3a362f); }
+.tg-kicker { margin: 0.5rem 0 0.1rem; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #6b5a2a; }
+.tutor-guide h1 { margin-top: 0; }
+.tg-meta { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; margin: 0.25rem 0 0.6rem; }
+.tg-cat { font-weight: 700; color: #123c2e; }
+.tg-note { margin: 0.4rem 0 0.8rem; padding: 0.5rem 0.75rem; border-left: 4px solid #e4c27a; background: #fbf7ee; font-size: 0.95rem; }
+.tg-prep { margin-top: 0.2rem; }
+.tutor-guide h2 { margin: 1.2rem 0 0.4rem; font-size: 1.25rem; }
+.tg-sub { font-weight: 400; font-size: 0.9em; color: var(--muted, #4c463c); }
+.tg-table { width: 100%; border-collapse: collapse; margin: 0.3rem 0 0.6rem; }
+.tg-table th, .tg-table td { border: 1px solid #8c8474; padding: 0.4rem 0.55rem; vertical-align: top; text-align: left; }
+.tg-table thead th { background: #eef3ef; color: #123c2e; }
+.tg-sessions th[scope="row"] { white-space: nowrap; }
+.tg-lessons { margin: 0; padding-left: 1.1rem; }
+.tg-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.5rem; }
+.tg-prompts, .tg-stuck { margin-top: 0.2rem; padding-left: 1.3rem; }
+.tg-prompts li, .tg-stuck li { margin: 0.25rem 0; }
+.tg-aloud { margin: 0.5rem 0; padding: 0.45rem 0.7rem; background: #eef3ef; border-radius: 6px; }
+.tg-where { color: var(--muted, #4c463c); }
+.tg-reflect { margin-top: 0.6rem; padding: 0.2rem 0.8rem 0.5rem; border: 2px solid #123c2e; border-radius: 8px; }
+.tg-reflect h2 { margin-top: 0.4rem; }
+.tg-tick { white-space: nowrap; text-align: center; }
+.tg-words { min-width: 9rem; }
+.tg-session-line { display: flex; flex-wrap: wrap; gap: 0.3rem 2rem; margin: 0.4rem 0 0.2rem; }
+.tg-privacy { margin: 0.2rem 0 0; font-size: 0.88rem; color: var(--muted, #4c463c); }
+
+@media (max-width: 760px) {
+  .tg-cols { grid-template-columns: 1fr; }
+  .tg-sessions thead, .tg-reflect-table thead { display: none; }
+  .tg-sessions, .tg-sessions tbody, .tg-sessions tr, .tg-sessions th, .tg-sessions td,
+  .tg-reflect-table, .tg-reflect-table tbody, .tg-reflect-table tr, .tg-reflect-table td { display: block; width: auto; }
+  .tg-sessions tr, .tg-reflect-table tr { border: 1px solid #8c8474; margin: 0 0 0.6rem; }
+  .tg-sessions th, .tg-sessions td, .tg-reflect-table td { border: 0; }
+  .tg-sessions td + td, .tg-reflect-table td + td { border-top: 1px dashed #c9c1b0; }
+  .tg-sessions td::before, .tg-reflect-table td::before { display: block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #6b5a2a; }
+  .tg-sessions td:nth-child(2)::before { content: "Lessons"; }
+  .tg-sessions td:nth-child(3)::before { content: "Together in session (30–60 min)"; }
+  .tg-sessions td:nth-child(4)::before { content: "Solo practice between visits"; }
+  .tg-reflect-table td:nth-child(2)::before { content: "Ask the learner"; }
+  .tg-reflect-table td:nth-child(6)::before { content: "Notes in the learner's words"; }
+  .tg-tick { text-align: left; display: inline-block !important; border-top: 0 !important; }
+  .tg-words { min-height: 1.8rem; }
+}
+
+/* Council page: Tutor Guides (pilot) */
+.council-tutor-guides { margin: 2rem 0 1rem; padding: 1rem 1.25rem 1.1rem; border: 1px solid #c9c1b0; border-radius: 10px; background: #fbf9f4; }
+.council-tutor-guides h2 { margin-top: 0; }
+.council-tutor-guides ul { padding-left: 1.2rem; }
+.council-tutor-guides li { margin: 0.3rem 0; }
+.council-tutor-guides .ctg-note { font-size: 0.95rem; }
+
+@media print {
+  @page tutor-guide {
+    size: letter portrait;
+    margin: 0.45in 0.5in 0.45in;
+    @bottom-center { content: counter(page); font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; color: #333; }
+  }
+  body.tutor-guide-page { page: tutor-guide; background: #fff !important; color: #000; font-size: 9pt; line-height: 1.28; }
+  body.tutor-guide-page header.site,
+  body.tutor-guide-page footer.site,
+  body.tutor-guide-page .skip,
+  body.tutor-guide-page .crumbs,
+  body.tutor-guide-page .actions,
+  body.tutor-guide-page [data-storage-note] { display: none !important; }
+  body.tutor-guide-page main, body.tutor-guide-page .wrap { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  body.tutor-guide-page a { color: #000 !important; text-decoration: none !important; }
+  .tutor-guide h1 { font-size: 16pt; margin: 0 0 0.08in; }
+  .tg-kicker { margin: 0; font-size: 8pt; }
+  .tg-meta { margin: 0 0 0.06in; font-size: 9pt; }
+  .tg-note { margin: 0.04in 0 0.06in; padding: 0.04in 0.08in; font-size: 8.3pt; border-left-width: 3px; }
+  .tutor-guide h2 { font-size: 11pt; margin: 0.1in 0 0.03in; break-after: avoid; }
+  .tg-prep { margin: 0 0 0.04in; }
+  .tg-table { margin: 0.02in 0 0.04in; font-size: 8.4pt; }
+  .tg-table th, .tg-table td { padding: 0.03in 0.06in; border-color: #444; }
+  .tg-table tr, .tg-reflect, .tg-cols section { break-inside: avoid; }
+  .tg-cols { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 0 0.25in;  break-before: page; page-break-before: always; }
+  .tg-cols h2 { margin-top: 0.05in; }
+  body.tutor-guide-page .tg-cols { font-size: 9.5pt; }
+  .tg-reflect { margin-top: 0.2in; }
+  .tg-words { height: 0.34in; }
+  .tg-prompts li, .tg-stuck li { margin: 0.02in 0; }
+  .tg-aloud { margin: 0.04in 0 0; padding: 0.04in 0.07in; }
+  .tg-reflect { margin-top: 0.08in; padding: 0.02in 0.1in 0.05in; border-color: #000; }
+  .tg-words { height: 0.26in; }
+  .tg-session-line { margin: 0.05in 0 0.02in; }
+  .tg-privacy { font-size: 7.8pt; }
+  .council-tutor-guides { break-inside: avoid; }
+}
+.tg-notes { margin-top: 1rem; }
+.tg-notes-title { font-weight: 700; margin: 0 0 0.3rem; }
+.tg-notes-line { border-bottom: 1px solid #8c8474; height: 1.8rem; margin: 0; }
+@media print {
+  .tg-notes { margin-top: 0.3in; }
+  .tg-notes-line { height: 0.36in; border-bottom-color: #444; }
+  .tg-sessions th:nth-child(2), .tg-sessions td:nth-child(2) { width: 30%; }
+}

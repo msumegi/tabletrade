@@ -7753,5 +7753,128 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a computer and a smartphone."
+ },
+ "tutorGuide": {
+  "category": "LFL · Basic Digital Skills",
+  "note": "This course teaches everyday computer and phone skills. It is not a professional certification, and it is not privacy, legal or employment advice.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Name the parts of the device in front of you. Practise locking the screen, opening Settings, and copying and pasting.",
+    "solo": "Lessons 1–3 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Make a folder, give a file a clear name, and find it again. Open an email and find its attachment.",
+    "solo": "Lessons 4–6 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Look at an address bar together and check for HTTPS. Fill in a sample online form or PDF, then find where updates are.",
+    "solo": "Lessons 7–9 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Talk about strong passwords and a second sign-in step. Look at sample messages and decide which ones look like scams. Never ask for a real password.",
+    "solo": "Lessons 10–12 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Go through simple checks when something goes wrong, and when to stop and ask for help. Check a sample notice before sharing it.",
+    "solo": "Lessons 13–14 practice files and the three longer projects."
+   }
+  ],
+  "prompts": [
+   "Which device do you use most, a phone, a computer or a tablet? What do you use it for?",
+   "Has a message or phone call ever made you worry that it was a scam? What did you do?",
+   "What is one computer or phone task you would like to do on your own, without asking someone else?"
+  ],
+  "aloudTask": "The learner shows the tutor, on a real device or by describing each step, how to lock the screen, open Settings and find the update screen, saying each step out loud as they go.",
+  "stuck": [
+   {
+    "text": "The learner is afraid of breaking the device or deleting something.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../lesson-4/",
+      "Lesson 4, copies and moves"
+     ]
+    ]
+   },
+   {
+    "text": "Words like desktop, browser, tab or cloud are new, especially for ESL learners.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1, shared words"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet, Lesson 1"
+     ]
+    ]
+   },
+   {
+    "text": "Files get lost after saving or downloading.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/everyday-computers-smartphones/lesson-04-answers.txt",
+      "Lesson 4 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Scam messages look real, and the learner feels embarrassed about being fooled.",
+    "links": [
+     [
+      "../lesson-11/",
+      "Lesson 11"
+     ],
+     [
+      "../../../practice/everyday-computers-smartphones/lesson-11-answers.txt",
+      "Lesson 11 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Practice files come as .zip, .csv or .txt and are hard to open on a phone.",
+    "links": [
+     [
+      "../study-plan/",
+      "study plan"
+     ],
+     [
+      "../../../practice/everyday-computers-smartphones/project-1-folder-kit-answers.txt",
+      "Project 1 answer file"
+     ]
+    ]
+   }
+  ]
  }
 }

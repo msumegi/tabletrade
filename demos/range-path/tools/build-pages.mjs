@@ -413,7 +413,8 @@ function syllabusExtras(course, passLabel) {
   ${includeLine ? `<h3>What's included</h3><p>${includeLine}.</p>` : ""}
   ${course.player && course.player.version === 3 ? `<p><a class="btn btn-secondary" href="study-plan/">Printable study plan and checklist</a> A weekly pace with a box to tick for every part.</p>` : ""}
   ${course.projects && course.projects.projects && course.projects.projects.length ? `<p><a class="btn btn-secondary" href="projects/">${course.projects.projects.length} longer projects</a> Real jobs that use many lessons at once, with files and answers you can check.</p>` : ""}
-  ${(course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet"))) ? `<p><a href="cheat-sheet/">Print the course cheat sheet</a>. You can also save that page as a PDF from the print dialog.</p>` : ""}
+  ${(course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet"))) ? `<p><a href="cheat-sheet/">Print the course cheat sheet</a>. You can also save that page as a PDF from the print dialog.</p>` : ""}${course.tutorGuide ? `
+  <p class="tutor-guide-link"><a href="tutor-guide/">For tutors and facilitators</a>: a printable guide for scheduled sessions with this course.</p>` : ""}
   ${outcomes ? `<h3>Learning outcomes</h3><ul class="check">${outcomes}</ul>` : ""}
   ${course.player && course.player.syllabusMap && course.player.syllabusMap.length ? `<h3>How this course compares with ${esc((course.player && course.player.compareTitle) || "a typical Intro to Excel 365 syllabus")}</h3><div class="table-wrap"><table class="syllabus-map"><caption class="visually-hidden">Topic map</caption><thead><tr><th scope="col">Topic</th><th scope="col">Where it is here</th><th scope="col">Notes</th></tr></thead><tbody>${course.player.syllabusMap.map((row) => `<tr><td data-label="Topic">${md(row.topic || row.benchmark || "")}</td><td data-label="Where it is here">${md(row.learnhere)}</td><td data-label="Notes">${md(row.note)}</td></tr>`).join("")}</tbody></table></div>` : ""}
   ${course.player && course.player.screensNote ? `<p class="meta">${md(course.player.screensNote)}</p>` : ""}
@@ -491,6 +492,106 @@ ${lessonLists}
     canonical: "courses/" + course.slug + "/study-plan/",
     nav: lessonNav("../../../", "../", navLabel),
     courseId: course.slug,
+    main,
+  });
+}
+
+// Tutor guides (pilot, 2026-12-23). Optional course.tutorGuide object. A course without it builds
+// exactly as before. With it, the build adds courses/<slug>/tutor-guide/ (a printable
+// two-page guide for a scheduled tutor or facilitator session) and a quiet link on the course overview.
+function tutorLessonLabel(course, n) {
+  const lesson = course.lessons[n - 1];
+  if (!lesson) throw new Error(course.slug + " tutorGuide names lesson " + n + ", which does not exist");
+  return "Lesson " + n + " \u2014 " + esc(lesson.title);
+}
+
+function tutorLinkTargetExists(slug, href) {
+  const clean = href.split("#")[0];
+  const target = path.resolve(demoRoot, "courses", slug, "tutor-guide", clean);
+  const asFile = clean.endsWith("/") || !path.extname(target) ? path.join(target, "index.html") : target;
+  return fs.existsSync(asFile);
+}
+
+function validateTutorGuide(course) {
+  const tg = course.tutorGuide;
+  const seen = new Set();
+  (tg.sessions || []).forEach((s) => (s.lessons || []).forEach((n) => {
+    if (seen.has(n)) throw new Error(course.slug + " tutorGuide lists lesson " + n + " twice");
+    seen.add(n);
+    tutorLessonLabel(course, n);
+  }));
+  course.lessons.forEach((_, i) => {
+    if (!seen.has(i + 1)) throw new Error(course.slug + " tutorGuide leaves out lesson " + (i + 1));
+  });
+  if ((tg.prompts || []).length !== 3) throw new Error(course.slug + " tutorGuide needs exactly 3 discussion prompts");
+}
+
+function tutorStuckHtml(course, point) {
+  const links = (point.links || []).map(([href, label]) => {
+    if (!tutorLinkTargetExists(course.slug, href)) throw new Error(course.slug + " tutorGuide links to missing " + href);
+    return '<a href="' + esc(href) + '">' + esc(label) + "</a>";
+  });
+  return "<li>" + esc(point.text) + (links.length ? ' <span class="tg-where">See ' + links.join(", ") + ".</span>" : "") + "</li>";
+}
+
+function tutorReflectionHtml() {
+  const fields = readJson(path.join(demoRoot, "data", "report-fields.json")).fields;
+  const wanted = [
+    ["pulse_skills_used_in_daily_life", "Since we started, have you used this skill in daily life?"],
+    ["pulse_progress_toward_goal", "Have you made progress toward your learning goal?"],
+    ["pulse_program_relevant", "Was this program relevant to your needs and goals?"]
+  ];
+  const rows = wanted.map(([name, question]) => {
+    const field = fields.find((f) => f.name === name);
+    if (!field) throw new Error("report-fields.json is missing " + name);
+    const area = field.label.replace(/\s*\([^)]*\)\s*$/, "");
+    return '<tr><td class="tg-area">' + esc(area) + '</td><td>' + esc(question) + '</td><td class="tg-tick">\u2610 Yes</td><td class="tg-tick">\u2610 Partly</td><td class="tg-tick">\u2610 Not yet</td><td class="tg-words"></td></tr>';
+  }).join("\n");
+  return '<section class="tg-reflect"><h2>Learner reflection <span class="tg-sub">(for the council\u2019s CALP outcomes)</span></h2>' +
+    '<div class="table-wrap"><table class="tg-table tg-reflect-table"><thead><tr><th scope="col">Outcome area</th><th scope="col">Ask the learner</th><th scope="col" colspan="3">Learner\u2019s answer</th><th scope="col">Notes in the learner\u2019s words</th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
+    '<p class="tg-session-line"><span>Session date: ____________________</span><span>Tutor or facilitator time with the learner: __________ minutes</span></p>' +
+    '<div class="tg-notes"><p class="tg-notes-title">Tutor or facilitator notes for the next session</p><p class="tg-notes-line"></p><p class="tg-notes-line"></p><p class="tg-notes-line"></p></div>' +
+    '<p class="tg-privacy">Paper only. Do not write the learner\u2019s name, email or ID numbers on a copy you share online. This page stores nothing.</p></section>';
+}
+
+function tutorGuidePage(course, navLabel) {
+  const tg = course.tutorGuide;
+  validateTutorGuide(course);
+  const hasSheets = (course.lessons || []).some((lesson) => (lesson.sections || []).some((section) => (section.blocks || []).some((block) => block.type === "cheatSheet")));
+  const hasPlan = Boolean(course.player && course.player.version === 3);
+  const rows = tg.sessions.map((s, i) => {
+    const nums = s.lessons;
+    const list = nums.map((n) => "<li>" + tutorLessonLabel(course, n) + "</li>").join("");
+    return '<tr><th scope="row">Session ' + (i + 1) + "</th><td><ul class='tg-lessons'>" + list + "</ul></td><td>" + esc(s.together) + "</td><td>" + esc(s.solo) + "</td></tr>";
+  }).join("\n");
+  const main = '<article class="tutor-guide">' +
+    '<p class="crumbs"><a href="../../../">Home</a><a href="../../../courses/">Courses</a><a href="../">' + esc(course.title) + '</a><span class="crumb-here">Tutor guide</span></p>' +
+    '<header class="tg-head"><p class="tg-kicker">Tutor guide \u00b7 pilot</p>' +
+    "<h1>" + esc(course.title) + "</h1>" +
+    '<p class="tg-meta"><span class="tg-cat">CALP: ' + esc(tg.category) + '</span><span>Classroom instructional aid \u00b7 Companion for scheduled tutor or facilitator sessions</span></p>' +
+    (tg.note ? '<p class="tg-note">' + esc(tg.note) + "</p>" : "") +
+    "</header>" +
+    '<p class="actions no-print"><button type="button" class="btn" onclick="window.print()">Print or save as PDF</button> <a class="btn btn-secondary" href="../">Back to the course</a>' +
+    (hasPlan ? ' <a class="btn btn-secondary" href="../study-plan/">Study plan</a>' : "") +
+    (hasSheets ? ' <a class="btn btn-secondary" href="../cheat-sheet/">Cheat sheet</a>' : "") + "</p>" +
+    '<section><h2>5-minute prep and session split</h2>' +
+    '<p class="tg-prep">Before the session: open the lessons below, skim the cheat sheet, and have the practice files and answer files ready. The learner can use the same course on their own between visits.</p>' +
+    '<div class="table-wrap"><table class="tg-table tg-sessions"><thead><tr><th scope="col">Session</th><th scope="col">Lessons</th><th scope="col">Together in session (30\u201360 min)</th><th scope="col">Solo practice between visits</th></tr></thead><tbody>' + rows + "</tbody></table></div></section>" +
+    '<div class="tg-cols"><section><h2>Talk about it</h2><ol class="tg-prompts">' + tg.prompts.map((p) => "<li>" + esc(p) + "</li>").join("") + "</ol>" +
+    '<p class="tg-aloud"><strong>Practise aloud:</strong> ' + esc(tg.aloudTask) + "</p></section>" +
+    '<section><h2>Common stuck points</h2><ul class="tg-stuck">' + tg.stuck.map((p) => tutorStuckHtml(course, p)).join("") + "</ul></section></div>" +
+    tutorReflectionHtml() +
+    "</article>";
+  return page({
+    depth: 3,
+    title: branded("Tutor guide \u2014 " + course.title),
+    description: "A printable two-page guide for tutors and facilitators using " + course.title + " in scheduled sessions.",
+    canonical: "courses/" + course.slug + "/tutor-guide/",
+    nav: lessonNav("../../../", "../", navLabel),
+    courseId: course.slug,
+    wide: true,
+    bodyClass: "tutor-guide-page",
+    extraHead: '<link rel="stylesheet" href="../../../assets/tutor-guide.css">',
     main,
   });
 }
@@ -681,6 +782,7 @@ ${planScript}`;
       canonical: "courses/" + slug + "/",
       nav: mainNav("../../", "courses/"),
       courseId: slug,
+      ...(course.tutorGuide ? { extraHead: '<link rel="stylesheet" href="../../assets/tutor-guide.css">' } : {}),
       main: courseMain
     })
   );
@@ -813,6 +915,11 @@ ${planScript}`;
       main: finalMain
     })
   );
+
+  // Tutor guide is written last so its link check can see every lesson, study plan and cheat sheet page.
+  if (course.tutorGuide) {
+    write(path.join(dir, "tutor-guide", "index.html"), tutorGuidePage(course, navLabel));
+  }
 }
 
 // Wave 2 (Bookkeeping): stated hours follow the course's own "About N hours" label when present,

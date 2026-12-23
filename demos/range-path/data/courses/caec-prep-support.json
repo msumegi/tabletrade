@@ -7035,5 +7035,128 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a study planner, a pencil and a check list."
+ },
+ "tutorGuide": {
+  "category": "LFL · CAEC Preparation",
+  "note": "This is a support course. It has no official CAEC questions, it is not the CAEC test, and it is not connected to the CAEC program, its test provider or Alberta Education. Finishing it does not mean the learner will pass the CAEC. Check fees, ID and test dates on the official alberta.ca CAEC pages with the learner.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Ask why the learner wants the CAEC and who has asked them for it. Go over the five tests and what ID and registration need.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Look at a sample result together and turn it into a percent. Help the learner draft a weekly study plan that fits real life.",
+    "solo": "Lessons 4–6 workbooks. The learner fills in their own study plan."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Read one short passage aloud and name the question types. Plan one short persuasive response together.",
+    "solo": "Lessons 7–9 workbooks. Write one timed response on paper."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Work two or three maths problems side by side, one without a calculator. Read one chart or table together.",
+    "solo": "Lessons 10–12 workbooks. Try the Practice more tasks."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Talk about test nerves and plan test day. Start an error log and agree on next steps.",
+    "solo": "Lessons 13–14 workbooks and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Which of the five tests feels easiest to you right now, and which one worries you most?",
+   "When and where could you study each week? Who could help you keep to that plan?",
+   "What would passing the CAEC let you do next, such as a job, a trade or more school?"
+  ],
+  "aloudTask": "The learner reads a short practice question aloud, says in their own words what it asks, and talks through how they would start. The tutor listens and asks one follow-up question.",
+  "stuck": [
+   {
+    "text": "The learner mixes up the CAEC with a high school diploma or thinks this course is the test.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet, Lesson 1"
+     ]
+    ]
+   },
+   {
+    "text": "Fees, ID or registration rules feel confusing or have changed.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../../../practice/caec-prep-support/lesson-03-answers.xlsx",
+      "Lesson 3 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Scores and percents are hard to read, especially for a learner who is nervous about maths.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/caec-prep-support/lesson-04-answers.xlsx",
+      "Lesson 4 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Maths without a calculator brings back bad memories of school.",
+    "links": [
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ],
+     [
+      "../../../practice/caec-prep-support/lesson-10-more-practice.xlsx",
+      "Lesson 10 Practice more"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "links": [
+     [
+      "../study-plan/",
+      "study plan"
+     ],
+     [
+      "../../../practice/caec-prep-support/project-1-plan-practice.xlsx",
+      "Project 1 practice file"
+     ]
+    ]
+   }
+  ]
  }
 }
