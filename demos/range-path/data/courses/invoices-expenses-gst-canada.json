@@ -7045,5 +7045,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a Canadian invoice and a GST line."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course gives practical Canadian invoicing, expense-tracking and GST/HST basics. It is general information, not tax, accounting or legal advice. Check live CRA rules on canada.ca.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Compare a quote, an invoice and a receipt, check every required field on a Canadian sales invoice and read the CRA invoice-detail thresholds (under $30, $30–$149.99, $150+).",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Calculate 5% Alberta GST vs other provincial HST/GST rates on sample invoices and walk through the $30,000 small-supplier threshold rule.",
+    "solo": "Lessons 4–6 workbooks. Practise checking GST on two sample invoices."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Check how to verify a GST/HST number on the CRA Registry, confirm what paper supports an Input Tax Credit (ITC) and sort sample receipts into T2125-style categories.",
+    "solo": "Lessons 7–9 workbooks. Sort one batch of sample expense papers."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Walk through a simple vehicle kilometre log and mixed-use bill split, calculate a sample net-tax total and note the CRA record-keeping period.",
+    "solo": "Lessons 10–12 workbooks. Practise one net-tax calculation."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Spot common invoicing and GST mistakes on a sample file and set up a calm monthly paper-and-spreadsheet routine.",
+    "solo": "Lessons 13–14 workbooks and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "What kind of invoicing or expense tracking do you handle — self-employment, a trade, a farm/side business or a small office?",
+   "Which rule feels trickiest to remember — what must appear on an invoice, the $30,000 threshold or Input Tax Credits?",
+   "What simple monthly routine will keep receipts and kilometre logs from piling up?"
+  ],
+  "aloudTask": "The learner checks a sample $200 Canadian invoice aloud against the Lesson 2–3 checklist, naming any missing item before it could be sent or claimed for an ITC.",
+  "stuck": [
+   {
+    "text": "The learner is unsure whether they must charge GST or when to register.",
+    "action": "Walk through the $30,000 small-supplier test in Lesson 6 together, and remind them to verify their exact situation on canada.ca or with a tax preparer.",
+    "links": [
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ],
+     [
+      "../../../practice/invoices-expenses-gst-canada/lesson-06-answers.xlsx",
+      "Lesson 6 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner thinks a debit-machine slip alone is enough proof for an Input Tax Credit.",
+    "action": "Compare a debit slip against a full itemized receipt in Lesson 8, pointing out the vendor's GST/HST number and tax line.",
+    "links": [
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ],
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ]
+    ]
+   },
+   {
+    "text": "Mixed personal-and-business expenses (vehicle, home phone) feel confusing to split.",
+    "action": "Work one simple Lesson 10 kilometre-log percentage together on paper so the learner sees how business-use share is calculated.",
+    "links": [
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ],
+     [
+      "../../../practice/invoices-expenses-gst-canada/lesson-10-answers.xlsx",
+      "Lesson 10 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "GST/HST rates for out-of-province customers cause hesitation.",
+    "action": "Keep the Lesson 5 province table handy and check the place-of-supply examples together.",
+    "links": [
+     [
+      "../lesson-5/",
+      "Lesson 5"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, complete the sample invoice and expense tables on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

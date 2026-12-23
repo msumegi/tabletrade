@@ -7412,5 +7412,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of an Outlook envelope and a message window."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches workplace email, calendar and task habits in Microsoft Outlook. It is not a Microsoft certification or IT security consulting.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Walk through Outlook's main panes (Mail, Calendar, People, Tasks), draft one clear workplace email with a specific subject line, and review when to use Reply vs Reply All and CC vs BCC.",
+    "solo": "Lessons 1–3 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Compare attaching a file versus sharing a link, create two clean inbox folders, practise Search filters and test one simple inbox rule.",
+    "solo": "Lessons 4–6 practice files. Practise flagging two messages for follow-up."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Spot phishing clues in a sample workplace email, check time-zone labels in Calendar view and draft a clear meeting invite with an agenda.",
+    "solo": "Lessons 7–9 practice files. Check how Mountain Time appears on a sample invite."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Create a clean contact entry, turn an email into a To Do task with a due date, and draft a plain workplace signature and out-of-office reply.",
+    "solo": "Lessons 10–12 practice files. Draft a sample Automatic Reply on paper or in the practice file."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Walk through archiving old mail without deleting needed records and build a 10-minute Friday inbox wrap-up checklist.",
+    "solo": "Lessons 13–14 practice files and the three longer projects."
+   }
+  ],
+  "prompts": [
+   "What part of workplace email or calendars takes the most energy — a crowded inbox, Reply All mistakes, scheduling or finding old messages?",
+   "What makes a subject line clear enough that a busy coworker can act on it right away?",
+   "What 10-minute Friday habit would help you start Monday with a calmer inbox?"
+  ],
+  "aloudTask": "The learner reads a sample workplace email thread aloud, decides whether to Reply, Reply All or start a new message, and states the subject line and action they would write.",
+  "stuck": [
+   {
+    "text": "The learner worries about hitting Reply All by mistake or putting someone in BCC wrongly.",
+    "action": "Practise checking the To, CC and BCC lines last — right before Send — using the Lesson 3 checklist.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../../../practice/outlook-workplace-email/lesson-03-answers.docx",
+      "Lesson 3 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Important messages disappear in a crowded inbox or get lost between Focused and Other tabs.",
+    "action": "Practise two quick Search tricks (searching by sender name or attachment) and explain how Focused Inbox can be turned off if it gets in the way.",
+    "links": [
+     [
+      "../lesson-5/",
+      "Lesson 5"
+     ],
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ]
+    ]
+   },
+   {
+    "text": "Meeting invites across time zones or recurring meetings cause double-bookings.",
+    "action": "Check the date, time zone and attendee list together on a sample Lesson 8–9 invite before clicking Send.",
+    "links": [
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ],
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ]
+    ]
+   },
+   {
+    "text": "New Outlook, Classic Outlook and Outlook on the web put buttons in slightly different spots.",
+    "action": "Match the icon names (New mail, Reply, Calendar, Search) rather than exact screen positions, and use the cheat sheet as a quick map.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .docx or .csv practice files.",
+    "action": "Open them in Word/Excel, LibreOffice or Google Docs/Sheets. If no computer is handy, draft the sample emails and calendar checklists on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

@@ -6887,5 +6887,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a folder, a document, a spreadsheet and a calendar page on a desk."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches everyday file, document, spreadsheet, email and calendar skills in Google Workspace. It is not a Google certification.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Walk through the Google apps menu, check account security habits (strong password, 2-Step Verification, signing out on shared devices) and create a clean Drive folder.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Name and move two practice files cleanly in Drive, start a simple Google Doc with headings and check spelling and print layout.",
+    "solo": "Lessons 4–6 workbooks. Practise renaming and finding a file in Drive."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Build a small Google Sheet with a SUM formula and filter, then practise choosing exact Share permissions (Viewer vs Commenter vs Editor) instead of 'Anyone with the link'.",
+    "solo": "Lessons 7–9 workbooks. Review one sample sharing scenario carefully."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Leave a comment and suggest an edit on a shared document, practise writing a clear Gmail message with labels, and review safe email checks.",
+    "solo": "Lessons 10–12 workbooks. Practise spotting suspicious Gmail links."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Add a sample event and reminder to Google Calendar, then walk through a week of simple team collaboration using Drive, Docs, Sheets and Calendar.",
+    "solo": "Lessons 13–14 workbooks and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Which Google tool do you use or need most right now — Drive, Docs, Sheets, Gmail or Calendar?",
+   "When sharing a file with a coworker or volunteer group, how do you decide between Viewer, Commenter and Editor?",
+   "What simple naming rule would keep your Google Drive folders from getting cluttered?"
+  ],
+  "aloudTask": "The learner walks through a sharing scenario aloud: who should get access, which permission level to pick, and how to check whether a link is private or public.",
+  "stuck": [
+   {
+    "text": "The learner cannot find a file they just worked on in Google Drive.",
+    "action": "Show Recent, Search and My Drive vs Shared with me, and practise giving every file a date-first name.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ]
+    ]
+   },
+   {
+    "text": "The learner worries about accidentally sharing a private file with the whole internet.",
+    "action": "Check the Share box together: keep General Access set to Restricted and add only the specific person's email address.",
+    "links": [
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ],
+     [
+      "../../../practice/google-workspace-canada/lesson-09-answers.xlsx",
+      "Lesson 9 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Because Google saves automatically, the learner fears ruining a shared document.",
+    "action": "Show Version History and Suggesting mode in Lesson 10 so they see every earlier copy can be restored.",
+    "links": [
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "The learner stays signed in on a library, work or learning-council computer.",
+    "action": "Practise signing out cleanly and using a guest/private window on shared computers, as covered in Lesson 2.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../lesson-12/",
+      "Lesson 12"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "action": "Upload them to Google Drive to open in Google Sheets, or use Excel or LibreOffice Calc. Between visits, answers can be written on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

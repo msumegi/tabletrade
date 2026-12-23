@@ -7940,5 +7940,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a spreadsheet grid."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches foundational spreadsheet skills in Microsoft Excel (and compatible tools). It is not a Microsoft certification or accounting advice.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Open a practice workbook together, name rows, columns and cells (like B4), enter a few numbers, adjust column widths and save a copy cleanly.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Write one simple formula starting with =, test SUM and AVERAGE, and copy a formula down a column while locking one cell with $ (such as a 5% GST rate).",
+    "solo": "Lessons 4–6 workbooks. Practise locking one tax cell and copying down."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Format a messy table with Canadian currency and dates, sort and filter a list without scrambling rows, and link one total from a second sheet.",
+    "solo": "Lessons 7–9 workbooks. Practise sorting a table by date and amount."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Turn a small summary table into a clean bar chart, write one simple IF or SUMIF formula together and test a reusable template.",
+    "solo": "Lessons 10–12 workbooks. Try the Practice more tasks on IF and SUMIF."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Preview print layout so columns fit on one page, save a clean PDF, and walk through one lookup or loan-payment example together.",
+    "solo": "Lessons 13–14 workbooks and the three longer projects."
+   }
+  ],
+  "prompts": [
+   "What kind of list, budget or work sheet would you most like to build or fix in Excel?",
+   "Which part of spreadsheets feels most confusing right now — formulas, copying cells, sorting or printing?",
+   "How can you double-check that a formula total is actually right before sending a sheet to someone else?"
+  ],
+  "aloudTask": "The learner clicks on a cell with a formula, reads the formula aloud in plain English (what cells it uses and why), and explains what changes if one input number changes.",
+  "stuck": [
+   {
+    "text": "The learner forgets to type = first, so Excel treats the formula as plain text.",
+    "action": "Have the learner start every calculation by saying 'equals' aloud and clicking the cells instead of typing cell names from memory.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/excel-basics-canada/lesson-04-answers.xlsx",
+      "Lesson 4 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Copied formulas break or shift the tax-rate cell down the column.",
+    "action": "Show one example side by side without $ and with $B$2 so the learner sees why locking a fixed cell matters.",
+    "links": [
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ],
+     [
+      "../../../practice/excel-basics-canada/lesson-06-answers.xlsx",
+      "Lesson 6 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Sorting one column alone scrambles names and numbers across rows.",
+    "action": "Click inside the table without highlighting a single column, or turn the range into an Excel Table first, and remind the learner Undo (Ctrl+Z) fixes a bad sort.",
+    "links": [
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "IF, SUMIF and COUNTIF formulas show errors because of missing quotes or commas.",
+    "action": "Write the rule in plain words on paper first ('if total is over 100, show Yes, otherwise No'), then match each part to the formula.",
+    "links": [
+     [
+      "../lesson-11/",
+      "Lesson 11"
+     ],
+     [
+      "../../../practice/excel-basics-canada/lesson-11-answers.xlsx",
+      "Lesson 11 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner does not have Microsoft Excel on their home computer.",
+    "action": "Open the .xlsx files in LibreOffice Calc, Google Sheets or Excel for the web. If no computer is available between visits, sketch formulas and tables on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

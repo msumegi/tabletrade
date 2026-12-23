@@ -8098,5 +8098,131 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a ledger book and a stack of receipts."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches foundational Canadian bookkeeping concepts (double-entry, GST/HST, bank reconciliation and payroll basics). It is not CPA accounting, tax or legal advice.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Sort sample source documents (receipts, invoices, bank statements), walk through Assets = Liabilities + Equity on paper and read a simple Chart of Accounts.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Work two double-entry transactions on T-accounts together (checking debits equal credits), write the journal entries and post them to the general ledger.",
+    "solo": "Lessons 4–6 workbooks. Practise three journal entries slowly."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Check a sample trial balance, separate 5% Alberta GST collected vs ITCs paid, and walk through one month-end adjusting entry.",
+    "solo": "Lessons 7–9 workbooks. Review GST/HST lines carefully."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Read a simple income statement and balance sheet side by side, then complete one short bank reconciliation matching bank lines to book lines.",
+    "solo": "Lessons 10–12 workbooks. Try the Practice more bank reconciliation."
+   },
+   {
+    "lessons": [
+     13,
+     14,
+     15
+    ],
+    "together": "Review an accounts receivable aging list, walk through closing entries at year-end, and review the main Canadian payroll deductions (CPP, EI, income tax).",
+    "solo": "Lessons 13–15 workbooks and the three longer projects."
+   }
+  ],
+  "prompts": [
+   "Are you learning bookkeeping for a small business, a nonprofit/community board or an office job?",
+   "Which part of the bookkeeping cycle still feels fuzzy — debits and credits, GST/HST, bank reconciliations or financial statements?",
+   "What habit keeps source papers organized all month so year-end is not a scramble?"
+  ],
+  "aloudTask": "Given one sample business transaction (such as paying rent or making a cash sale with 5% GST), the learner talks through which accounts go up or down and which is debited vs credited.",
+  "stuck": [
+   {
+    "text": "Debits and credits feel backwards compared to a personal bank statement.",
+    "action": "Keep the Lesson 4 debit/credit quick table on paper beside the learner and test every entry against Assets = Liabilities + Equity.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ]
+    ]
+   },
+   {
+    "text": "A trial balance does not balance and the learner cannot spot the error.",
+    "action": "Find the exact difference together, check whether it divides evenly by 2 (a flipped debit/credit) or by 9 (transposed digits), and verify each posting.",
+    "links": [
+     [
+      "../lesson-7/",
+      "Lesson 7"
+     ],
+     [
+      "../../../practice/bookkeeping-fundamentals-canada/lesson-07-answers.xlsx",
+      "Lesson 7 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "GST collected and GST paid on purchases (ITCs) get mixed up.",
+    "action": "Draw two simple buckets on paper: tax collected from customers (owed to CRA) minus tax paid on business purchases (ITCs) equals net GST.",
+    "links": [
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ],
+     [
+      "../../../practice/bookkeeping-fundamentals-canada/lesson-08-answers.xlsx",
+      "Lesson 8 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Bank reconciliation feels tedious when bank and book balances do not match.",
+    "action": "Tick off matching lines one by one with a pencil, then list outstanding cheques, deposits in transit and bank fees separately.",
+    "links": [
+     [
+      "../lesson-12/",
+      "Lesson 12"
+     ],
+     [
+      "../../../practice/bookkeeping-fundamentals-canada/lesson-12-answers.xlsx",
+      "Lesson 12 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, draw T-accounts and journal tables on lined paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

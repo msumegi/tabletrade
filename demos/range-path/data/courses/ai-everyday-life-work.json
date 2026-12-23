@@ -6533,5 +6533,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a chat bubble, a magnifying glass and a check mark."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches safe, honest everyday use of AI chat tools in Canada (privacy rules, clear requests and fact-checking). It is not legal, privacy-compliance or IT security advice.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Explain in plain words how AI chat tools predict text (and why they can sound confident while wrong), then review the strict 'never paste' privacy list (SIN, health card, banking, client names).",
+    "solo": "Lessons 1–3 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Rewrite one vague request into a clear request with role, context and limits, check an AI output against a trusted source, and edit an AI-drafted work notice so it sounds human and accurate.",
+    "solo": "Lessons 4–6 practice files. Practise checking three facts in a sample AI reply."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Compare a short original document against an AI summary to catch dropped details, and check an AI math answer with a calculator or spreadsheet.",
+    "solo": "Lessons 7–9 practice files. Always check numbers independently."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Review signs of fake images, voices and videos, talk through honest workplace/school disclosure rules and spot bias or stereotypes in a sample output.",
+    "solo": "Lessons 10–12 practice files. Check your workplace or school's own AI rule."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Look at AI features built into everyday apps (email, docs, search) and draft a simple one-page personal or workplace AI use plan.",
+    "solo": "Lessons 13–14 practice files and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Where are you curious about using AI tools, and where do you prefer to keep doing the work yourself?",
+   "What private details about yourself, your family or your workplace should never be typed into a public AI chat?",
+   "How will you double-check an AI answer before you share it with a boss, customer or community group?"
+  ],
+  "aloudTask": "The tutor reads a sample vague prompt and an AI answer with one planted error; the learner rewrites the prompt aloud to be clearer and explains how they would verify the answer.",
+  "stuck": [
+   {
+    "text": "The learner trusts an AI answer because it reads smoothly and politely.",
+    "action": "Walk through one Lesson 2 & 5 example where an AI invents a rule, phone number or date, and practise checking official Canadian pages directly.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../lesson-5/",
+      "Lesson 5"
+     ]
+    ]
+   },
+   {
+    "text": "The learner pastes real names, addresses or workplace files into a chat box.",
+    "action": "Practise replacing real details with placeholders ('[Client A]', '[Town]', '[Amount]') on paper before typing anything into an AI tool.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../../../practice/ai-everyday-life-work/lesson-03-answers.xlsx",
+      "Lesson 3 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Vague prompts produce long, generic answers that are hard to use.",
+    "action": "Use the Lesson 4 four-part pattern together: goal, audience, plain-language tone, and length limit.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/ai-everyday-life-work/lesson-04-answers.docx",
+      "Lesson 4 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner is unsure when using AI at work or school is honest vs dishonest.",
+    "action": "Review Lesson 11 together: follow employer or instructor rules, never submit unverified AI work as checked facts, and be open about how drafts were made.",
+    "links": [
+     [
+      "../lesson-11/",
+      "Lesson 11"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .docx or .xlsx practice files.",
+    "action": "Open them in Word/Excel, LibreOffice or Google Docs/Sheets. If none is available, write sample prompts and checklists on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

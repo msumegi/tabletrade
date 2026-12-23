@@ -7091,5 +7091,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of an Excel sheet with a PivotTable and a slicer."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course covers intermediate spreadsheet tools (XLOOKUP, PivotTables, data cleanup and dynamic arrays). It is not a Microsoft certification.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Clean one messy export together (extra spaces, inconsistent dates), split a full-name column and calculate elapsed workdays between two dates.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Build one multi-condition formula (IFS or SUMIFS) and walk through one XLOOKUP step by step, checking what happens when a code is missing.",
+    "solo": "Lessons 4–6 workbooks. Practise writing one XLOOKUP with a fallback value."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Turn a raw table into a named Excel Table, apply one clear conditional-formatting rule and build a first PivotTable summarizing sales or hours by category.",
+    "solo": "Lessons 7–9 workbooks. Practice dragging fields in and out of a PivotTable."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Add a slicer to a PivotTable, test Refresh after changing one source number, and trace one broken formula using Error Checking.",
+    "solo": "Lessons 10–12 workbooks. Try FILTER and SORT on a sample table."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Check safe sharing and sheet protection, then walk through turning a raw export into a clean monthly summary report.",
+    "solo": "Lessons 13–14 workbooks and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "What messy data or recurring report takes you the longest to clean up by hand right now?",
+   "Between XLOOKUP and PivotTables, which tool would save you the most time at work?",
+   "How will you check that a PivotTable or lookup did not miss new rows at the bottom of a list?"
+  ],
+  "aloudTask": "The learner explains a PivotTable or XLOOKUP they built aloud — naming the source table, what is being matched or grouped, and how to refresh it next month.",
+  "stuck": [
+   {
+    "text": "XLOOKUP returns #N/A even though the matching value looks identical on screen.",
+    "action": "Check for trailing spaces (TRIM) or numbers stored as text, and compare the lookup column and return column lengths.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ]
+    ]
+   },
+   {
+    "text": "The learner forgets to refresh a PivotTable after updating the raw data.",
+    "action": "Change one obvious number in the source table together, watch the PivotTable stay unchanged, then click Refresh All so the habit sticks.",
+    "links": [
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ],
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ]
+    ]
+   },
+   {
+    "text": "FILTER, SORT or UNIQUE shows a #SPILL! error.",
+    "action": "Point to the dashed spill area and clear whatever text or stray space is blocking the cells below the formula.",
+    "links": [
+     [
+      "../lesson-11/",
+      "Lesson 11"
+     ],
+     [
+      "../../../practice/excel-level-2-canada/lesson-11-answers.xlsx",
+      "Lesson 11 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Formula errors (#VALUE!, #REF!, #NAME?) cause the learner to delete the whole sheet.",
+    "action": "Use the Lesson 12 troubleshooting checklist together to read what each error code actually means before changing anything.",
+    "links": [
+     [
+      "../lesson-12/",
+      "Lesson 12"
+     ],
+     [
+      "../../../practice/excel-level-2-canada/lesson-12-answers.xlsx",
+      "Lesson 12 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner uses an older Excel version or a free spreadsheet app that lacks XLOOKUP or FILTER.",
+    "action": "Check the overview notes for compatible tools (Excel for the web, LibreOffice Calc, Google Sheets) and sketch lookup logic on paper when needed.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

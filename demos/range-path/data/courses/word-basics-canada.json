@@ -7443,5 +7443,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a Word document page."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches everyday document formatting in Microsoft Word (and compatible word processors) using Canadian spelling and layouts. It is not a Microsoft certification.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "together": "Open a practice document, save it with a clear filename, use Find and Replace once and arrange two documents side by side.",
+    "solo": "Lessons 1–4 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     5,
+     6,
+     7
+    ],
+    "together": "Format one short notice using Heading styles instead of manual bolding, fix a bulleted list, and add page numbers in a header or footer.",
+    "solo": "Lessons 5–7 practice files. Practise changing margins and spacing cleanly."
+   },
+   {
+    "lessons": [
+     8,
+     9,
+     10
+    ],
+    "together": "Set proofing language to English (Canada), turn Track Changes on to leave one comment, and insert a picture with clean text wrapping and alt text.",
+    "solo": "Lessons 8–10 practice files. Check spelling on one sample letter."
+   },
+   {
+    "lessons": [
+     11,
+     12
+    ],
+    "together": "Insert a real Page Break instead of pressing Enter ten times, and build a clean 3-column table with a repeating header row.",
+    "solo": "Lessons 11–12 practice files. Practise adding and shading a table row."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Review a Canadian business letter or résumé layout together and check final print preview before saving as PDF.",
+    "solo": "Lessons 13–14 practice files and the three longer projects."
+   }
+  ],
+  "prompts": [
+   "What kind of document do you write or edit most often — letters, notices, résumés, minutes or reports?",
+   "Which Word quirk frustrates you most (jumping pictures, uneven lists, stubborn spacing or extra blank pages)?",
+   "How does using Styles and Page Breaks make editing a longer document faster later?"
+  ],
+  "aloudTask": "The learner opens a formatted sample letter or table, turns on Show/Hide formatting marks (¶), and points out what keeps the layout clean when printed.",
+  "stuck": [
+   {
+    "text": "Extra blank pages appear or text jumps unexpectedly when editing.",
+    "action": "Turn on Show/Hide (¶) together so hidden blank lines and Page Breaks become visible and easy to delete.",
+    "links": [
+     [
+      "../lesson-5/",
+      "Lesson 5"
+     ],
+     [
+      "../lesson-11/",
+      "Lesson 11"
+     ]
+    ]
+   },
+   {
+    "text": "Inserting a picture pushes text everywhere and breaks the layout.",
+    "action": "Click the Layout Options icon beside the picture and switch from In Line with Text to Square or Top and Bottom together.",
+    "links": [
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ],
+     [
+      "../../../practice/word-basics-canada/lesson-10-answers.docx",
+      "Lesson 10 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Spell-check marks Canadian words like colour, centre or cheque as errors.",
+    "action": "Walk through Lesson 8 to set the document proofing language to English (Canada).",
+    "links": [
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "Track Changes red lines look alarming and the learner cannot tell how to finish the document.",
+    "action": "Practise accepting or rejecting two sample changes and turning Track Changes off before saving a final PDF.",
+    "links": [
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ],
+     [
+      "../../../practice/word-basics-canada/lesson-09-answers.docx",
+      "Lesson 9 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner does not have Microsoft Word on their home computer.",
+    "action": "Open the .docx files in LibreOffice Writer, Google Docs or Word for the web. Between visits, the learner can draft outlines or letters on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

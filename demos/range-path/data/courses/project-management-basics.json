@@ -7292,5 +7292,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a project plan page with a timeline and a checklist."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches practical project planning tools (scope, WBS, schedules, budgets and risk logs) for work and community projects. It is not a PMP or professional certification.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Distinguish a real project from ongoing daily work, walk through the project life cycle and write a crisp one-paragraph scope with two 'out of scope' items.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Fill out a small RACI table for 4 tasks, break one project into a simple Work Breakdown Structure (WBS) and trace the critical path on a short task list.",
+    "solo": "Lessons 4–6 workbooks. Practise breaking one real or sample task into 5 steps."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Mark milestones on a simple Gantt schedule, check a sample CAD budget with a contingency line and write two entries in a risk register.",
+    "solo": "Lessons 7–9 workbooks. Check one sample budget for hidden costs."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Draft a 5-line status update, walk through handling a mid-project change request calmly and review a simple quality checklist.",
+    "solo": "Lessons 10–12 workbooks. Practise checking a sample vendor invoice against scope."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Close out a sample project with three honest lessons learned and compare when a simple task board works better than a Gantt chart.",
+    "solo": "Lessons 13–14 workbooks and the three longer projects."
+   }
+  ],
+  "prompts": [
+   "What workplace or community project (an event, a move, a renovation or a new service) are you picturing as you work through this course?",
+   "Where do projects usually slip in your experience — unclear scope, missed handoffs, surprise costs or unclear ownership?",
+   "Which one tool from this course (RACI, WBS, risk log or status update) will you try first?"
+  ],
+  "aloudTask": "The learner gives a 60-second project status update aloud using a sample project: what finished this week, what is next, one risk, and one decision needed.",
+  "stuck": [
+   {
+    "text": "Scope creep sneaks in because saying 'no' to small extra requests feels impolite.",
+    "action": "Practise the Lesson 3 & 11 wording: 'We can add that — let's check what it changes for the date or budget first.'",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../lesson-11/",
+      "Lesson 11"
+     ]
+    ]
+   },
+   {
+    "text": "RACI letters (Responsible, Accountable, Consulted, Informed) get mixed up.",
+    "action": "Explain one rule clearly: only one person is Accountable (the final owner) per row, even when several people help do the work.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/project-management-basics/lesson-04-answers.xlsx",
+      "Lesson 4 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Finding the critical path on a schedule feels like a math puzzle.",
+    "action": "Draw the two or three task paths on paper, add the days along each path, and highlight the longest path — that is the critical path.",
+    "links": [
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ],
+     [
+      "../../../practice/project-management-basics/lesson-06-answers.xlsx",
+      "Lesson 6 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Project budgets run short because small costs and contingency are left out.",
+    "action": "Review the Lesson 8 sample CAD budget together and add a clear 10% contingency line before finalizing totals.",
+    "links": [
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx or .docx practice files.",
+    "action": "Open them in Excel/Word, LibreOffice or Google Sheets/Docs. Between visits, WBS trees, RACI tables and budgets can be sketched on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }
