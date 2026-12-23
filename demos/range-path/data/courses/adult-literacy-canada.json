@@ -6819,5 +6819,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a notice, a filled-in form and a short note with a pencil."
+ },
+ "tutorGuide": {
+  "calpCategory": "lfl",
+  "category": "LFL · Literacy",
+  "note": "This course is everyday reading and writing practice for adults. It is not a literacy test, a school diploma or legal advice.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Ask what the learner reads most in daily life (bills, letters, school notes, signs). Read one short notice together and find the main idea and two key details.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Sound out and break down two unfamiliar words from a real label or notice. Practise scanning a sign or letter for dates, actions and contact numbers.",
+    "solo": "Lessons 4–6 workbooks. Bring one everyday letter or label (with personal details covered) to the next visit."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Walk through a sample bill and a weekly schedule together. Fill in one practice form side by side, checking date order and required boxes.",
+    "solo": "Lessons 7–9 workbooks. Practise filling out one sample form on paper or in the workbook."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Draft three clear sentences together, then turn them into a short note or email to a landlord, school or workplace. Focus on one clear point per message.",
+    "solo": "Lessons 10–12 workbooks. Write one short note and one short email."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Read the learner's draft aloud together to catch missing words, spelling slips and punctuation. Review what feels easier now and pick a next reading habit.",
+    "solo": "Lessons 13–14 workbooks and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Which everyday paper or message feels hardest to read right now — bills, forms, notices or emails?",
+   "When you hit a word you do not know, what do you usually do first?",
+   "What is one short message or form you would like to feel confident handling on your own?"
+  ],
+  "aloudTask": "The learner reads a short sample notice or bill aloud, states the main action and deadline in their own words, and dictates a two-sentence reply while the tutor listens.",
+  "stuck": [
+   {
+    "text": "Long notices or letters feel overwhelming, so the learner stops reading after the first line.",
+    "action": "Cover everything below the first paragraph with a blank sheet of paper and look only for the heading, date and action line.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ]
+    ]
+   },
+   {
+    "text": "Unfamiliar words break the learner's confidence and slow reading to a halt.",
+    "action": "Use the Lesson 4 clues together: look at the sentence around the word and break longer words into smaller parts.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/adult-literacy-canada/lesson-04-answers.xlsx",
+      "Lesson 4 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Dates, postal codes and check boxes on forms cause mistakes or hesitation.",
+    "action": "Fill in a practice form on paper first in pencil, checking the exact date format printed beside the box.",
+    "links": [
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ],
+     [
+      "../../../practice/adult-literacy-canada/lesson-09-answers.xlsx",
+      "Lesson 9 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner worries about spelling and stops writing before getting ideas down.",
+    "action": "Have the learner say the message aloud first, write it down without stopping to fix spelling, and check spelling only at the end.",
+    "links": [
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ],
+     [
+      "../lesson-13/",
+      "Lesson 13"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, the learner can write the answers on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

@@ -6561,5 +6561,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a phone, an envelope and a check mark."
+ },
+ "tutorGuide": {
+  "calpCategory": "lfl",
+  "category": "LFL · Basic Digital Skills",
+  "note": "This course teaches everyday email and online safety habits in Canada. It is not legal, financial, police or cybersecurity consulting advice.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Practise the 'pause before you click' habit on two sample emails. Inspect a real sender address and link preview, and review how Interac e-Transfer scams work.",
+    "solo": "Lessons 1–3 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Compare fake CRA, Service Canada, delivery-text and emergency 'grandparent' messages side by side. Name the pressure clues (urgency, gift cards, secrecy).",
+    "solo": "Lessons 4–6 practice files. Share one scam sign with a family member or friend."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Review fake bank fraud alerts and build one strong, memorable passphrase together (using a made-up example, never the learner's real password).",
+    "solo": "Lessons 7–9 practice files. Check whether any important account still uses a short or reused password."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Explain two-step sign-in (2FA), check how to spot risky attachments and review safe habits on public Wi-Fi and shared library or council computers.",
+    "solo": "Lessons 10–12 practice files. Turn on updates or review privacy settings on one device."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Walk through the calm step-by-step response if someone clicks a bad link or sends money, and fill out a simple paper household safety plan.",
+    "solo": "Lessons 13–14 practice files and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "What kinds of suspicious texts, emails or calls have you or someone you know received lately?",
+   "If you get an urgent message claiming to be from your bank or the CRA, what is your safe way to check it?",
+   "What is one simple safety habit from this course you want to put in place at home this week?"
+  ],
+  "aloudTask": "The tutor shows a sample suspicious email or text from the course; the learner reads the sender, link and pressure words aloud and states what they would do instead of clicking.",
+  "stuck": [
+   {
+    "text": "The learner trusts a message because the logo looks real or the sender name says 'CRA' or a bank.",
+    "action": "Show how to check the full email address behind the display name and explain that scammers copy logos easily.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ]
+    ]
+   },
+   {
+    "text": "Urgent bank or Interac e-Transfer alerts trigger panic and fast clicking.",
+    "action": "Practise closing the message and calling the number on the back of the learner's own bank card or typing the bank's address directly.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ]
+    ]
+   },
+   {
+    "text": "Passphrases and two-step sign-in (2FA) feel hard to remember or set up.",
+    "action": "Practise inventing a 4-word passphrase on paper using a made-up example, and explain that a paper notebook kept safely at home is better than reusing one weak password.",
+    "links": [
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ],
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ]
+    ]
+   },
+   {
+    "text": "The learner feels ashamed if they clicked a link or fell for a scam in the past.",
+    "action": "Reassure them calmly that scammers trick people every day, and walk through the practical Lesson 13 recovery checklist step by step.",
+    "links": [
+     [
+      "../lesson-13/",
+      "Lesson 13"
+     ],
+     [
+      "../../../practice/email-online-safety/lesson-13-answers.docx",
+      "Lesson 13 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .docx practice files.",
+    "action": "Use Word, LibreOffice Writer or Google Docs to open them. If none is available, the learner can write the answers on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

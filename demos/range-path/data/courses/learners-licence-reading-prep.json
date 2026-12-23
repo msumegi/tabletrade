@@ -6474,5 +6474,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of an open study book, a road and a check mark."
+ },
+ "tutorGuide": {
+  "calpCategory": "lfl",
+  "category": "LFL · Literacy",
+  "note": "This course builds reading skills and road vocabulary to study the official Alberta Driver's Guide. It is not the official Class 7 test, has no official exam questions, and is not connected to the Government of Alberta or registry agents. Check current rules and fees on alberta.ca. Borderline LFL/non-grant: your council decides whether to record this under LFL Literacy or general community learning.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Open the official Alberta Driver's Guide together (print copy or official PDF), practise finding topics in the table of contents, and set a realistic weekly study schedule.",
+    "solo": "Lessons 1–3 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Read six short rule sentences aloud and underline strict rule words (must, must not, may) and limit words (unless, except, at least, no more than), plus distances and speed numbers.",
+    "solo": "Lessons 4–6 practice files. Highlight rule and limit words in one section of the official guide."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Review road-place and road-action vocabulary aloud, then match road signs by shape and colour (stop, yield, warning, regulatory, school zone).",
+    "solo": "Lessons 7–9 practice files. Quiz yourself on sign shapes on paper."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Break down two sample multiple-choice questions step by step: spot tricky words like 'not' or 'except', cross out wrong choices and read a simple intersection diagram together.",
+    "solo": "Lessons 10–12 practice files. Practise reading two intersection diagrams carefully."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Review what ID and documents to check on alberta.ca before visiting a registry agent, start a paper error log for missed topics and plan final review.",
+    "solo": "Lessons 13–14 practice files and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Which part of the Alberta Driver's Guide feels hardest to read — long rule sentences, road signs, numbers or intersection pictures?",
+   "When a multiple-choice question uses a word like 'except' or 'must not', how can you make sure you do not misread it?",
+   "What would getting your learner's licence help you do in daily life or work?"
+  ],
+  "aloudTask": "The learner reads one sample rule sentence and one multiple-choice question aloud, underlines the key rule or limit word, and explains in plain words why one choice is right.",
+  "stuck": [
+   {
+    "text": "The learner thinks this course replaces the official Alberta Driver's Guide or contains real test questions.",
+    "action": "Explain plainly that this course teaches reading and study skills, and always keep the official Alberta Driver's Guide beside the learner as the source of rules.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ]
+    ]
+   },
+   {
+    "text": "Small words like 'must not', 'unless' and 'except' flip the meaning of a question.",
+    "action": "Have the learner read the question aloud slowly and circle every rule or limit word on paper before looking at the answer choices.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../lesson-5/",
+      "Lesson 5"
+     ]
+    ]
+   },
+   {
+    "text": "Distances, speeds and time numbers blur together when studying.",
+    "action": "Group related numbers on one small paper card (school zones, following distance, parking distances) and review five at a time.",
+    "links": [
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ],
+     [
+      "../../../practice/learners-licence-reading-prep/lesson-06-answers.xlsx",
+      "Lesson 6 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Intersection pictures and right-of-way diagrams are hard to follow.",
+    "action": "Use two pens or paper arrows on the table to trace each vehicle's path one at a time while checking the signs shown.",
+    "links": [
+     [
+      "../lesson-12/",
+      "Lesson 12"
+     ],
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the practice files.",
+    "action": "Use Word or Excel, LibreOffice, or Google Docs and Sheets to open them. If none is available, the learner can write the answers on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

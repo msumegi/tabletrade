@@ -559,5 +559,113 @@
   "player": {
     "estimatedMinutes": 41,
     "hoursLabel": "About 40 minutes in total: 5 short lessons of about 6 minutes each, plus the final quiz. Calculated from the word count (150 words a minute) and the activities. This is a short guide, not a full course."
+  },
+  "tutorGuide": {
+    "calpCategory": "lfl",
+    "category": "LFL · Skills for Learning",
+    "note": "This is a 5-lesson short guide on adult study habits and learning online. It is not a diploma, credential or guaranteed admission to another program.",
+    "sessions": [
+      {
+        "lessons": [
+          1
+        ],
+        "together": "Talk about what makes adult learning different from school and name two learning strengths the learner already uses in daily life.",
+        "solo": "Lesson 1 quiz. Jot down one thing you learned successfully as an adult."
+      },
+      {
+        "lessons": [
+          2
+        ],
+        "together": "Help the learner write one realistic 4-week learning goal and mark two short study blocks on a paper weekly calendar.",
+        "solo": "Lesson 2 quiz. Put the weekly study plan somewhere visible at home."
+      },
+      {
+        "lessons": [
+          3
+        ],
+        "together": "Identify the biggest distractions at home (work shifts, family, phone notifications) and pick two simple study habits to test this week.",
+        "solo": "Lesson 3 quiz. Try one 20-minute study block before the next visit."
+      },
+      {
+        "lessons": [
+          4
+        ],
+        "together": "Walk through safe online course habits on the learner's device: bookmarking a course page, keeping passwords safe and taking simple notes.",
+        "solo": "Lesson 4 quiz. Bookmark the LearnHere course page on the device used for study."
+      },
+      {
+        "lessons": [
+          5
+        ],
+        "together": "Review what to do when stuck (re-read, write a question down, ask a tutor or local learning council) and choose the learner's next course or goal.",
+        "solo": "Lesson 5 quiz and the short final quiz."
+      }
+    ],
+    "prompts": [
+      "What time of day and quiet spot works best for you to focus for 20 to 30 minutes?",
+      "What usually gets in the way of sticking to a plan, and what small backup habit could help?",
+      "Once you finish this short guide, what skill or course do you want to tackle next?"
+    ],
+    "aloudTask": "The learner reads their written 4-week study goal aloud, names the exact days and times they plan to study, and says who or where they will turn to if they get stuck.",
+    "stuck": [
+      {
+        "text": "The learner feels 'too old' or rusty to start learning again.",
+        "action": "Point to Lesson 1 and ask about a practical skill the learner picked up as an adult (a job task, driving, cooking, a phone app) to show they already know how to learn.",
+        "links": [
+          [
+            "../lesson-1/",
+            "Lesson 1"
+          ]
+        ]
+      },
+      {
+        "text": "The learner sets an ambitious daily goal and gives up after missing one day.",
+        "action": "Shrink the plan to two 20-minute blocks a week on paper and agree that missing one day means picking up at the next block, not quitting.",
+        "links": [
+          [
+            "../lesson-2/",
+            "Lesson 2"
+          ],
+          [
+            "../lesson-3/",
+            "Lesson 3"
+          ]
+        ]
+      },
+      {
+        "text": "Online tabs, sign-ins and notifications pull the learner off task.",
+        "action": "Practise closing extra tabs, silencing notifications for 20 minutes and saving one clean bookmark together on their device.",
+        "links": [
+          [
+            "../lesson-4/",
+            "Lesson 4"
+          ]
+        ]
+      },
+      {
+        "text": "The learner stops completely when a quiz question or screen looks unfamiliar.",
+        "action": "Practise a three-step habit from Lesson 5: pause, write down the exact question on paper, and bring it to the tutor or learning council.",
+        "links": [
+          [
+            "../lesson-5/",
+            "Lesson 5"
+          ]
+        ]
+      },
+      {
+        "text": "The learner is nervous about taking the final quiz.",
+        "action": "Explain that quizzes can be retaken and look at one lesson quiz together first to show how the questions work.",
+        "links": [
+          [
+            "../final/",
+            "Final quiz"
+          ],
+          [
+            "../lesson-5/",
+            "Lesson 5"
+          ]
+        ]
+      }
+    ]
   }
 }
