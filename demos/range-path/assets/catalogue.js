@@ -24769,6 +24769,423 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "caec-reading-writing-practice",
+      "title": "CAEC Reading and Writing Practice",
+      "shortTitle": "CAEC reading & writing",
+      "navLabel": "CAEC reading & writing",
+      "lessons": 12,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "This certificate is not the CAEC credential and is not connected to the CAEC program or its test provider. It is not a high school equivalency diploma, college credit, or licence. Passing this course does not guarantee passing the official CAEC.",
+      "plan": {
+        "id": "caec-reading-writing-practice",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 10,
+        "hoursLabel": "About 10 hours in total: 12 lessons of about 36 minutes each, 2 longer projects (about 120 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "How CAEC Reading and Writing work",
+            "sections": [
+              {
+                "id": "what-this-is",
+                "title": "Unofficial practice for two key CAEC tests",
+                "optional": false
+              },
+              {
+                "id": "two-tests",
+                "title": "What each test looks like",
+                "optional": false
+              },
+              {
+                "id": "calm-pace",
+                "title": "Pacing your 75 minutes calmly",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turning test rules into a simple clock plan",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Main idea and key details",
+            "sections": [
+              {
+                "id": "big-umbrella",
+                "title": "What the main idea really means",
+                "optional": false
+              },
+              {
+                "id": "sample-notice",
+                "title": "Reading a SAMPLE workplace notice",
+                "optional": false
+              },
+              {
+                "id": "skim-first",
+                "title": "A fast three-step scan for notices",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Separating main idea from detail",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Charts, schedules, signs, and instructions",
+            "sections": [
+              {
+                "id": "visual-texts",
+                "title": "Why tables and signs matter on Reading",
+                "optional": false
+              },
+              {
+                "id": "sample-table",
+                "title": "Reading a SAMPLE clinic sign",
+                "optional": false
+              },
+              {
+                "id": "order-words",
+                "title": "Following multi-step rules cleanly",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Counting open hours from a schedule",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Inference, tone, fact vs opinion, and purpose",
+            "sections": [
+              {
+                "id": "fact-vs-opinion",
+                "title": "Fact or opinion? Test it with proof",
+                "optional": false
+              },
+              {
+                "id": "inference",
+                "title": "Reading between the lines fairly",
+                "optional": false
+              },
+              {
+                "id": "tone-purpose",
+                "title": "Naming tone and writer goal",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spotting opinion words in a town column",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Short stories, personal essays, and theme",
+            "sections": [
+              {
+                "id": "literary-texts",
+                "title": "How stories differ from work notices",
+                "optional": false
+              },
+              {
+                "id": "sample-story",
+                "title": "Reading a SAMPLE short story",
+                "optional": false
+              },
+              {
+                "id": "figurative",
+                "title": "Plain meaning of word pictures",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Telling plot from theme",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Vocabulary in context and comparing two passages",
+            "sections": [
+              {
+                "id": "context-clues",
+                "title": "Solving hard words with clues nearby",
+                "optional": false
+              },
+              {
+                "id": "compare-two",
+                "title": "Comparing two short letters on one topic",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Testing a context guess",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Planning a persuasive response",
+            "sections": [
+              {
+                "id": "what-writing-asks",
+                "title": "What the CAEC Writing test asks",
+                "optional": false
+              },
+              {
+                "id": "ten-minute-plan",
+                "title": "Why 10 minutes of planning saves time",
+                "optional": false
+              },
+              {
+                "id": "strong-vs-weak",
+                "title": "Picking reasons that actually work",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Mapping a prompt on Sunday library hours",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Opening paragraph and clear thesis",
+            "sections": [
+              {
+                "id": "job-of-intro",
+                "title": "Three simple jobs of your opening",
+                "optional": false
+              },
+              {
+                "id": "no-fence",
+                "title": "Do not sit on the fence",
+                "optional": false
+              },
+              {
+                "id": "sample-intro",
+                "title": "Reading a complete SAMPLE opening",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turning a vague opener into a clear thesis",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Body paragraphs, examples, and transitions",
+            "sections": [
+              {
+                "id": "teel-pattern",
+                "title": "One clean pattern for both body parts",
+                "optional": false
+              },
+              {
+                "id": "sample-body",
+                "title": "Reading a SAMPLE body paragraph",
+                "optional": false
+              },
+              {
+                "id": "transitions",
+                "title": "Link words guide your reader smoothly",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Upgrading a thin two-line paragraph",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Counter-point and strong conclusion",
+            "sections": [
+              {
+                "id": "counter-point",
+                "title": "Why naming the other side helps you win",
+                "optional": false
+              },
+              {
+                "id": "conclusion",
+                "title": "Writing a calm three-line ending",
+                "optional": false
+              },
+              {
+                "id": "sample-close",
+                "title": "Reading a SAMPLE counter-point and ending",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turning a rude reply into a fair counter-point",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Editing sentences, punctuation, and Canadian spelling",
+            "sections": [
+              {
+                "id": "why-edit",
+                "title": "Why your final 15 minutes protect one-third of your mark",
+                "optional": false
+              },
+              {
+                "id": "top-three-fixes",
+                "title": "Three sentence slips that cost the most marks",
+                "optional": false
+              },
+              {
+                "id": "canadian-spelling",
+                "title": "Steady Canadian spelling habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Editing a rough 3-line draft",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Full timed mock practice and self-scoring rubric",
+            "sections": [
+              {
+                "id": "mock-overview",
+                "title": "Putting Reading and Writing together under the clock",
+                "optional": false
+              },
+              {
+                "id": "reading-mock",
+                "title": "New Timed Reading Mini-Set (6 Minutes)",
+                "optional": false
+              },
+              {
+                "id": "writing-mock",
+                "title": "New Timed Writing Prompt (75 Minutes)",
+                "optional": false
+              },
+              {
+                "id": "annotated-samples",
+                "title": "Weak Draft vs Strong Draft",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Scoring a mock essay with the 12-point rubric",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };
