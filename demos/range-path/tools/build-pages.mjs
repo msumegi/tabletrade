@@ -1328,6 +1328,7 @@ const CATALOG_CATEGORY = {
   "citizenship-test-reading-study-prep": "literacy",
   "forms-documents-canada": "literacy",
   "health-care-words-canada": "literacy",
+  "caec-reading-writing-practice": "literacy",
   "everyday-math-numeracy": "math",
   "caec-prep-support": "math",
   "caec-math-practice": "math",
