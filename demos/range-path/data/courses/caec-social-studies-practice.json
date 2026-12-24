@@ -1,0 +1,3780 @@
+{
+  "slug": "caec-social-studies-practice",
+  "title": "CAEC Social Studies Practice",
+  "summary": "Practise reading maps, timelines, charts, and Canadian civics, history, economics, and geography sources for the CAEC Social Studies test. Unofficial practice only — not the official CAEC test.",
+  "goals": "Practise reading maps, timelines, charts, and Canadian civics, history, economics, and geography sources for the CAEC Social Studies test. Unofficial practice only — not the official CAEC test.",
+  "certificateNote": "Finish all 12 lessons, pass the 30-question final review at 70% or higher, and print a Range Road Technologies completion certificate. This certificate is not the CAEC credential and is not connected to the CAEC program, its test provider, or Alberta Education. Passing this course does not mean you will pass the CAEC.",
+  "disclaimer": "Unofficial practice only. This course has no official CAEC test questions, is not the CAEC exam, and is not affiliated with Alberta Education or any CAEC test provider. Passing this course does not guarantee a passing score on the official CAEC Social Studies test. This course is neutral study practice and does not give legal, immigration, or voting advice. Always check current CAEC rules and fees on alberta.ca.",
+  "includes": [
+    "practiceFile",
+    "checks",
+    "assignment",
+    "cheatSheets",
+    "final",
+    "sampleCertificate"
+  ],
+  "badges": [
+    {
+      "id": "source-reader",
+      "label": "Finished Lessons 1 to 4 on sources, maps, and timelines",
+      "when": {
+        "type": "l4-tryit"
+      }
+    },
+    {
+      "id": "civics-econ",
+      "label": "Practised Canadian civics, history, economics, and geography",
+      "when": {
+        "type": "l11-tryit"
+      }
+    },
+    {
+      "id": "final-pass",
+      "label": "Passed the 30-question final review",
+      "when": {
+        "type": "final"
+      }
+    }
+  ],
+  "player": {
+    "version": 3,
+    "outcomes": [],
+    "youNeed": [
+      "A computer, tablet, or phone to read the lessons and do the quizzes.",
+      "Paper and a pen for short notes and timeline sketches.",
+      "Excel, LibreOffice Calc, or Google Sheets to fill in the downloadable .xlsx practice sheets on screen, or a printer to work on paper."
+    ],
+    "hoursLabel": "About 9.1 hours in total: 12 lessons of about 35 minutes each, 2 longer projects (about 75 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+    "estimatedMinutes": 543,
+    "minutesSplit": {
+      "lessons": 423,
+      "practiceMore": 0,
+      "projects": 75,
+      "exam": 45
+    },
+    "hoursRules": {
+      "wpm": 150,
+      "workedExampleMinutes": 5,
+      "selfCheckMinutes": 5,
+      "quizMinutesPerQuestion": 1,
+      "figureMinutes": 1,
+      "simulationMinutes": 2,
+      "checkMinutes": 1,
+      "finalExamMinutesPerQuestion": 1.5
+    },
+    "readAloud": true,
+    "syllabusMap": [],
+    "screensNote": ""
+  },
+  "finalExam": {
+    "passMark": 0.7,
+    "attemptLimit": 2,
+    "requireAllLessons": true,
+    "draw": 30,
+    "perLessonMin": 2,
+    "serverGraded": true
+  },
+  "lessons": [
+    {
+      "number": 1,
+      "title": "How the CAEC Social Studies Test Works and Reading Sources",
+      "minutes": 36,
+      "minutesBreakdown": {
+        "reading": 3.4,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 506,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Learn the official CAEC Social Studies test format (40 questions, 90 minutes, 55% pass mark) and use a three-step routine to read sources calmly.",
+      "sections": [
+        {
+          "id": "test-format",
+          "title": "Know the test format",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>This course is unofficial practice for adults in Canada. It is not the official CAEC test and has no official test items.</p><p>The official CAEC Social Studies test has <strong>40 questions</strong> in <strong>90 minutes</strong>. You take it on a computer. The pass mark is <strong>55%</strong> overall (at least 22 out of 40). Scores of 55% to 79% meet the standard, and 80% or higher exceed it. You may write the same subject test once per calendar month, up to 3 times per calendar year.</p><p>LearnHere's own practice certificate requires <strong>70%</strong> on the 30-question final review here. Passing LearnHere does not mean you will pass the official CAEC.</p><p>The official test covers four areas:</p><ul><li><strong>Citizenship and government:</strong> 30% to 40%</li><li><strong>Economics and economic systems:</strong> 15% to 25%</li><li><strong>Historical and contemporary Canada:</strong> 15% to 25%</li><li><strong>Geography and the environment:</strong> 15% to 25%</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l1-format-routine",
+              "src": "media/caec-social-studies-practice/l1-format-routine.svg",
+              "alt": "Two cards comparing the four official CAEC Social Studies domains (Citizenship 30-40%, Economics 15-25%, History 15-25%, Geography 15-25%) with the three-step routine: read title first, question second, evidence third.",
+              "caption": "Official CAEC Social Studies domains and the three-step source-reading routine.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — unofficial summary of Alberta.ca CAEC Social Studies format."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "source-routine",
+          "title": "Read the source, not your memory",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Most CAEC Social Studies questions show you a short source. It might be a map, a timeline, a table, a chart, or a short quote. You do not need to memorize long textbook pages. You need to read what is right in front of you.</p><p>Use this three-step routine on every question:</p><ol><li><strong>Read the title and source first.</strong> Look at the heading, date, labels, or author before you read the body text.</li><li><strong>Read the question second.</strong> Notice exact words like \"most likely\", \"according to the chart\", or \"which year\".</li><li><strong>Match your choice to real evidence.</strong> Point to the exact line or number in the source that proves your answer.</li></ol>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "calm-pacing",
+          "title": "Pace your 90 minutes",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Forty questions in 90 minutes gives you just over <strong>2 minutes per question</strong>. If you spend 2 minutes on each item, you finish in 80 minutes. That leaves <strong>10 minutes</strong> at the end to review flagged items. Never leave a question blank.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l1-c1",
+              "prompt": "How many questions and minutes are on the official CAEC Social Studies test?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "40 questions in 90 minutes"
+                },
+                {
+                  "id": "B",
+                  "text": "35 questions in 60 minutes"
+                },
+                {
+                  "id": "C",
+                  "text": "50 questions in 75 minutes"
+                },
+                {
+                  "id": "D",
+                  "text": "42 questions in 120 minutes"
+                }
+              ],
+              "answerHash": "b1a4c1f0def23200f32afe60",
+              "sealed": "23aa45420c4334363d168d51480853729f9b7bb1b455cd0d991474fd58f68fa282ba25172f1f894f97c63414638283d85fd7242c1fd61864976dd868a4c477456d1d6c86e3ac09520a2127e299a6ba5821644b663f500413ccef3af779cf3b0ef359c89de173193d38e8c236becad06e"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Use the three-step routine on a short table",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Use the three-step routine on a short table",
+              "problem": "A SAMPLE town report says: \"Library visits rose from 1,200 in 2022 to 1,650 in 2024. Saturday hours stayed the same.\" The question asks: \"What does the report prove?\"",
+              "steps": [
+                "Read the source carefully. It gives two visit counts and one fact about Saturday hours.",
+                "Read the question. It asks what the report actually proves, not why it happened.",
+                "Match the evidence. Visits grew by 450 between 2022 and 2024. The report does not say why they grew."
+              ],
+              "result": "Pick the choice that states visits rose by 450 from 2022 to 2024, and skip any choice that guesses the cause."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I know the official CAEC Social Studies test has 40 questions in 90 minutes and a 55% pass mark.</li><li>I know the difference between the 55% official CAEC pass mark and LearnHere's 70% practice certificate mark.</li><li>I can use the three-step routine (title first, question second, evidence third) on a source.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — Canadian Adult Education Credential",
+          "url": "https://www.alberta.ca/canadian-adult-education-credential"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l1-q1",
+          "prompt": "How much total time do test-takers get for the official CAEC Social Studies test?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "120 minutes"
+            },
+            {
+              "id": "B",
+              "text": "90 minutes"
+            },
+            {
+              "id": "C",
+              "text": "75 minutes"
+            },
+            {
+              "id": "D",
+              "text": "60 minutes"
+            }
+          ],
+          "answerHash": "0be0c8b65adbf233f9f9bc11",
+          "sealed": "61aa57ff9e10a475d159d37655c6041e0c437c3a8805962cf3c2878007265f44aff0c915f908f5934810aba047873331f799037754bd2d11f8a781dc70984ba1c1272f9fba207ca3e198a777176561"
+        },
+        {
+          "id": "l1-q2",
+          "prompt": "What is the minimum passing score on the official CAEC Social Studies test?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "70%"
+            },
+            {
+              "id": "B",
+              "text": "55%"
+            },
+            {
+              "id": "C",
+              "text": "65%"
+            },
+            {
+              "id": "D",
+              "text": "60%"
+            }
+          ],
+          "answerHash": "a1128ea2a240c9cbbbf4e057",
+          "sealed": "c0805f9ade48d135e25cc4ee24582c70dd63755ead068468415eb908bd0e7729e0704fe443a16fa157ef65562598a2dfd758bdf037aaf22b7aef050a5b5e0e8a86913b96fdb820079d2a1bbbb2960e931348ae00f2841329e593d0c5894bcb97e222bfb2d4cef6510662bb0fbee11aa330e966c8"
+        },
+        {
+          "id": "l1-q3",
+          "prompt": "Which official domain makes up the largest share (30% to 40%) of the CAEC Social Studies test?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Geography and the environment"
+            },
+            {
+              "id": "B",
+              "text": "Historical and contemporary Canada"
+            },
+            {
+              "id": "C",
+              "text": "Citizenship and government"
+            },
+            {
+              "id": "D",
+              "text": "Economics and economic systems"
+            }
+          ],
+          "answerHash": "b711c969d58f2fac1e9a72f7",
+          "sealed": "556ebb8e7fa89171470005993b1b6b6c0d5d9488e19cce8f48e16bd4e1a5f7a8278f0dd5f7642245d1d71b9d69bca8a65ceb1fd226fcdd7e466feefb0aca878e6b0672204426f4fc6564f136216e2f7f97cb4377e5b6787b65b3450ae2c34e2106b753230259e89bf92e91f281410cc9671e762ed31753433649c0f7b672ecc9c9f2f5ac2a40"
+        },
+        {
+          "id": "l1-q4",
+          "prompt": "According to the three-step source routine, what should you inspect first when a chart or passage appears?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The title and labels"
+            },
+            {
+              "id": "B",
+              "text": "The final sentence of the passage"
+            },
+            {
+              "id": "C",
+              "text": "The longest answer choice"
+            },
+            {
+              "id": "D",
+              "text": "Your own memory of the topic"
+            }
+          ],
+          "answerHash": "5c55d4921558f17e6d630d93",
+          "sealed": "063f8315ba345d860f66b56e4c10244f7d84766a35b1f40d7e2dde5bf771abd79ec9008b12e64d2e401bcb8be5da1b9d841202d61acdafb736af6d64ab7afd13a69aba87d5118babe8614d71584d797c9a54bec105ea173ee87381257f0222254bafe9721ae8ca4eef96cb35f9010786ec66"
+        },
+        {
+          "id": "l1-q5",
+          "prompt": "How does LearnHere's completion certificate differ from the official CAEC credential?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "LearnHere uses the same 40 official questions as a provincial test centre"
+            },
+            {
+              "id": "B",
+              "text": "LearnHere issues an official Alberta high school diploma automatically"
+            },
+            {
+              "id": "C",
+              "text": "LearnHere replaces the need to book a test on alberta.ca"
+            },
+            {
+              "id": "D",
+              "text": "LearnHere is unofficial practice requiring 70% here, not the official 55% CAEC test"
+            }
+          ],
+          "answerHash": "6bdb8a82d56365bb18446a03",
+          "sealed": "aea661b134cc545d3742eab80350af3ce348507c9f53b0b6898f8d71af923149c7e5ab862c747698e08e2089bd5bb81f08a7d3805d7f71b7f978146b6b59442353d62f3909e1a9ca7af319460d439f76bed8e843de29d7b015fb5e985670e383d6a1f2c29fcb9d524e8548240d070d4e031672006c90e092bd44cbeb265e38e7d69585c613b2bb043a4cfe3754096e6575891d6dde5522df83"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-01-practice.xlsx",
+          "name": "lesson-01-practice.xlsx",
+          "downloadName": "lesson-01-practice.xlsx",
+          "bytes": 5655,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-01-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-01-answers.xlsx",
+          "name": "lesson-01-answers.xlsx",
+          "downloadName": "lesson-01-answers.xlsx",
+          "bytes": 5694,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-01-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l1-tryit",
+        "title": "Try it: Check your test numbers and pacing",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-01-practice.xlsx</strong> (sheet <strong>Format</strong>) or print it on paper.</p><ol><li>Fill in the six official test and pacing numbers in column C.</li><li>Add your six numbers in cell C12 (or use <code>=SUM(C5:C10)</code>).</li><li>Compare your numbers and check sum against <strong>lesson-01-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 2,
+      "title": "Primary vs Secondary Sources, Bias, and Fact vs Opinion",
+      "minutes": 36,
+      "minutesBreakdown": {
+        "reading": 3.1,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 469,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Tell primary sources from secondary sources, separate facts from opinions, and spot bias or perspective in short passages and posters.",
+      "sections": [
+        {
+          "id": "primary-secondary",
+          "title": "Primary vs secondary sources",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>History and civics questions often ask what kind of source you are reading. Check <strong>when</strong> it was made and <strong>who</strong> made it.</p><ul><li>A <strong>primary source</strong> is made during the time of the event by someone who was there. Examples include a 1918 diary, an original treaty, a speech, a photo, or a census sheet.</li><li>A <strong>secondary source</strong> is written later by someone who studied the event. Examples include a textbook, an encyclopedia entry, or a modern news summary.</li></ul><p>Both types are useful. Primary sources show direct voices from the time. Secondary sources pull many facts together to show the bigger picture.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l2-sources-bias",
+              "src": "media/caec-social-studies-practice/l2-sources-bias.svg",
+              "alt": "Two cards contrasting primary sources created during an event with secondary sources written later, and contrasting verifiable facts with value-based opinions and bias.",
+              "caption": "Comparing primary and secondary sources alongside fact, opinion, and bias.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — primary vs secondary sources and fact vs opinion."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "fact-opinion",
+          "title": "Separate facts from opinions",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>A <strong>fact</strong> can be checked with a record, date, map, or count. For example: \"Alberta became a province in 1905.\" You can check that date in official records.</p><p>An <strong>opinion</strong> shares a judgement, feeling, or value. It cannot be proved true or false with one measurement. For example: \"Alberta is the best place to live in Canada.\" Words like <em>best</em>, <em>worst</em>, <em>unfair</em>, <em>clearly</em>, or <em>should</em> often signal an opinion.</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "bias-perspective",
+          "title": "Spot perspective and bias",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Every writer has a <strong>perspective</strong>, or point of view. A shop owner and a commuter may view a new parking rule in different ways.</p><p><strong>Bias</strong> happens when a source uses loaded words or leaves out key facts to push you toward one side. Simple posters or editorial cartoons also use exaggeration and symbols to send one clear message. When a test question shows a biased poster, do not argue with it. Ask: \"What message is the maker trying to send, and what evidence is missing?\"</p>"
+            },
+            {
+              "type": "check",
+              "id": "l2-c1",
+              "prompt": "Which item is a primary source from Canada's past?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "An encyclopedia entry about prairie farming written in 2022"
+                },
+                {
+                  "id": "B",
+                  "text": "A modern textbook chapter summarizing the 1930s"
+                },
+                {
+                  "id": "C",
+                  "text": "A 2025 podcast episode reviewing Great Depression books"
+                },
+                {
+                  "id": "D",
+                  "text": "A 1934 letter written by a Saskatchewan farmer"
+                }
+              ],
+              "answerHash": "b6dcb20c2b395400783f0fac",
+              "sealed": "0aa6c556245fc5439aff9f7a406d68d78e080eb67fb7cdc30ed77f2ca7ac484d0da348d1320fdd498ec2bb1b9b340dfdf946fb2a2e0d4b45994c84b50fd8a376f4520c1f5fd8570edb4faf48afa70b49bd7e61b6198a431ea103f2d8f7e2a82f7cb48796c4e2ccb78756b0dcbb598465cc5b78cb4ccb1389e92b7e73b8f4fa3d50195187f82d8b29e4fdf61eb0b3e0"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Test two sentences from a SAMPLE town letter",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Test two sentences from a SAMPLE town letter",
+              "problem": "A SAMPLE letter to the town paper says: (1) \"The arena roof was repaired in 2023 for $180,000.\" (2) \"Council wasted money on the wrong building.\" Which sentence is a fact and which is an opinion?",
+              "steps": [
+                "Check sentence 1. You can verify the year (2023) and the cost ($180,000) in town records. That makes it a <strong>fact</strong>.",
+                "Check sentence 2. Words like \"wasted\" and \"wrong\" show a value judgement. People can disagree on that. That makes it an <strong>opinion</strong>.",
+                "Notice the writer's perspective. The writer dislikes how the town spent the repair budget."
+              ],
+              "result": "Sentence 1 is a fact; sentence 2 is an opinion showing the writer's perspective."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can tell a primary source from a secondary source by checking when and why it was made.</li><li>I can separate a verifiable fact from a value-based opinion.</li><li>I can spot loaded words or one-sided perspective in a short passage or poster.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Statistics Canada — Official Data Portal",
+          "url": "https://www.statcan.gc.ca/en/start"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l2-q1",
+          "prompt": "Which example is a secondary source about Canadian railway history?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A 2023 history book chapter explaining how the CPR was built"
+            },
+            {
+              "id": "B",
+              "text": "A handwritten journal kept by a railway surveyor in 1883"
+            },
+            {
+              "id": "C",
+              "text": "An original 1881 contract signed by the federal government"
+            },
+            {
+              "id": "D",
+              "text": "An 1885 photograph of workers laying track in British Columbia"
+            }
+          ],
+          "answerHash": "2374779b94ea182d740c6a4f",
+          "sealed": "9dc41aa1b73d7db1acbe3b6e00d207c8b0800f5cddc7a36a9e6850cb68b009479b858e8c1771d4f49ae30ea003e420111489c39232d1bd2f5dc6936d1b0d0893d0376c0d9589878c7784c59b6eeebfa723579e5be3cab0f2d010b741d7fecfabc96127d482414a6943bb5f0ab574a5836a1dba74e74a222f61a7"
+        },
+        {
+          "id": "l2-q2",
+          "prompt": "Which sentence from a SAMPLE community newsletter is a verifiable fact?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The new bike path is the smartest investment our town has ever made"
+            },
+            {
+              "id": "B",
+              "text": "Most residents feel the summer festival was way too noisy"
+            },
+            {
+              "id": "C",
+              "text": "Council should spend twice as much on winter snow removal"
+            },
+            {
+              "id": "D",
+              "text": "The town opened a 3.5-kilometre paved trail in July 2024"
+            }
+          ],
+          "answerHash": "4a5da39f839b01da8a3d40d2",
+          "sealed": "21c7a914f7806fe7f586962eb83204e3c2d5a2a737b4b84686a947dc6c2081f4b4f2dc4723afd454aa8480d20d202fec9ccfeb47ce8f2957fc2daa49752a37165d20b6c75ff8bf5617dae70663f9f63842c7a04480e66c8c1c0b6644e00ea661926d31cdc4e711b7a1cc88f75e8bc7783caa5ee66bc11f2cb217f481411d07c16cfab0e237e3fc009880"
+        },
+        {
+          "id": "l2-q3",
+          "prompt": "A SAMPLE poster shows a giant padlock blocking a local clinic door with the caption \"Budget cuts lock out families!\" What technique is it using?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Neutral statistical sampling"
+            },
+            {
+              "id": "B",
+              "text": "Exaggeration and symbolism to promote one viewpoint"
+            },
+            {
+              "id": "C",
+              "text": "Direct quotation of a hospital audit table"
+            },
+            {
+              "id": "D",
+              "text": "Balanced reporting of both revenue and expenses"
+            }
+          ],
+          "answerHash": "3f2fe427da887c3d705f5770",
+          "sealed": "a3d57a77f5eb2c27af9a6e3fd9df427b0be55e5c8f8f67988bb86fd1dc84d3208d18ab35f331f998aa0f8088b1710e783df51077e6eba0896b1511dcad90963c065b8b92ea67fc4b41ffb22f2d6d99fbcb18563d95da90c9ef9e2861e67db0d1e2774a052bdbbcca"
+        },
+        {
+          "id": "l2-q4",
+          "prompt": "Why might a business owner and a nearby homeowner describe a proposed highway bypass differently?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "They have different perspectives based on how the change affects them"
+            },
+            {
+              "id": "B",
+              "text": "One of them is unable to read a road map"
+            },
+            {
+              "id": "C",
+              "text": "Only business owners have access to public town notices"
+            },
+            {
+              "id": "D",
+              "text": "Highway bylaws forbid residents from sharing opinions"
+            }
+          ],
+          "answerHash": "996ca5db46e5cbd303b4b67f",
+          "sealed": "c36238b7966fe9803edbc09804a57d3c17f043ccb44e9da85057b994b0f57fe4f59afbf8067d0d0e80126c5d5b8cf29711589f8cbea6f31ea4627a07ebb6f383116bd7cf9253f07cae5cf9da9abfc705ca327108e424e32eb5994d523031395167b2112d73da50525d475124"
+        },
+        {
+          "id": "l2-q5",
+          "prompt": "Which word in a short letter most strongly signals an opinion rather than a neutral fact?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Recorded"
+            },
+            {
+              "id": "B",
+              "text": "Reported"
+            },
+            {
+              "id": "C",
+              "text": "Disgraceful"
+            },
+            {
+              "id": "D",
+              "text": "Measured"
+            }
+          ],
+          "answerHash": "a52a1ba783495b71b0618e47",
+          "sealed": "9b4ac3db7cd0f887759cefabc01b392cbe12ada64ca6d9890360e3f335c7b05d57f37a067cb5ce84923231e933ee01cca7915b88c45a7cad8e45fa23d35070baa2d326a39ed43caa08caca7b54cd6a6ec5b10f015dfeefff3fc0da40"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-02-practice.xlsx",
+          "name": "lesson-02-practice.xlsx",
+          "downloadName": "lesson-02-practice.xlsx",
+          "bytes": 5635,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-02-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-02-answers.xlsx",
+          "name": "lesson-02-answers.xlsx",
+          "downloadName": "lesson-02-answers.xlsx",
+          "bytes": 5688,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-02-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l2-tryit",
+        "title": "Try it: Sort sources, facts, and opinions",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-02-practice.xlsx</strong> (sheet <strong>Sources</strong>) or print it on paper.</p><ol><li>Label the first three items as <strong>Primary</strong> or <strong>Secondary</strong> in column C.</li><li>Label the last three SAMPLE statements as <strong>Fact</strong> or <strong>Opinion</strong>.</li><li>Check cell C12 (count of Primary + Fact answers) against <strong>lesson-02-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 3,
+      "title": "Reading Maps, Legends, Scale, and Canadian Regions",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.9,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 436,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Read map titles, legends, compass roses, and scale bars, and locate Canada's major physical regions and provinces.",
+      "sections": [
+        {
+          "id": "map-tools",
+          "title": "Four tools on every map",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>A map packs a lot of information into one picture. Before you answer any map question, check four parts:</p><ul><li><strong>Title:</strong> Tells you the topic, place, and often the year.</li><li><strong>Legend (key):</strong> Explains what colours, lines, and symbols mean.</li><li><strong>Compass rose:</strong> Shows direction — North (N), East (E), South (S), and West (W).</li><li><strong>Scale bar:</strong> Turns map centimetres into real kilometres. For example, if <strong>1 cm = 500 km</strong>, then 3 cm on the map equals <strong>1,500 km</strong> on the ground.</li></ul><p>Maps also use invisible grid lines. <strong>Latitude</strong> lines run east-west and measure how far north or south a place sits from the Equator. <strong>Longitude</strong> lines run north-south and measure east or west.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l3-canada-map",
+              "src": "media/caec-social-studies-practice/l3-canada-map.svg",
+              "alt": "A schematic map showing Arctic Lands, Western Cordillera, Interior Plains, Canadian Shield, St. Lawrence Lowlands, and Appalachian Region with a 1 cm equals 500 km scale bar and N-E-S-W compass rose.",
+              "caption": "Schematic map of Canada's six major physical regions with a compass rose and scale bar.",
+              "steps": [],
+              "crops": [],
+              "label": "Schematic regional map — not drawn to exact scale."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "canada-regions",
+          "title": "Canada's major physical regions",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canada has <strong>10 provinces</strong> and <strong>3 territories</strong> stretching across six major physical regions:</p><ul><li><strong>Western Cordillera:</strong> Mountains and valleys along British Columbia and Yukon.</li><li><strong>Interior Plains:</strong> Flat and rolling farmland and energy lands across Alberta, Saskatchewan, and Manitoba.</li><li><strong>Canadian Shield:</strong> Rocky lakes, forests, and mineral-rich land wrapping around Hudson Bay.</li><li><strong>St. Lawrence Lowlands:</strong> Fertile, densely populated region in southern Ontario and Quebec.</li><li><strong>Appalachian Region:</strong> Rolling hills and rocky coasts in the Atlantic provinces.</li><li><strong>Arctic Lands:</strong> Northern tundra, islands, and sea ice across Nunavut and northern territories.</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "map-mistakes",
+          "title": "Avoid common map traps",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Never assume a bigger area on a map means more people. The Arctic Lands cover huge land area but have a small population. The St. Lawrence Lowlands look small on a national map yet hold over half of Canada's people. Always read the legend to see whether a map shows <strong>land area</strong>, <strong>population</strong>, or <strong>resources</strong>.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l3-c1",
+              "prompt": "On a map where 1 cm equals 500 km, how far apart are two cities that measure 2.6 cm apart?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "760 km"
+                },
+                {
+                  "id": "B",
+                  "text": "1,300 km"
+                },
+                {
+                  "id": "C",
+                  "text": "1,500 km"
+                },
+                {
+                  "id": "D",
+                  "text": "1,050 km"
+                }
+              ],
+              "answerHash": "bda10557be11c67c7c60b274",
+              "sealed": "eaee618e7a6f5d6cc5d456d250f860ab3361e6bf54d8cfc6bc4922c24637b912f6284be059648c47843c3647296bd6df1f5e82a49d596e86"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Use compass direction and scale together",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Use compass direction and scale together",
+              "problem": "On the schematic regional map, which direction do you travel from the Interior Plains to the Western Cordillera, and what is the real distance if two points measure 2.3 cm apart at 1 cm = 500 km?",
+              "steps": [
+                "Check the compass rose. West is to the left.",
+                "Locate the Interior Plains (Alberta/Saskatchewan) and look left toward British Columbia. That direction is <strong>west</strong>.",
+                "Multiply the map distance by the scale: 2.3 × 500 = <strong>1,150 km</strong>."
+              ],
+              "result": "You travel west, and 2.3 cm on the map equals 1,150 km."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can read a map title, legend, compass rose, and scale bar.</li><li>I can convert map centimetres into kilometres using a scale.</li><li>I can name Canada's six major physical regions and avoid mixing up land area with population.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Statistics Canada — Official Data Portal",
+          "url": "https://www.statcan.gc.ca/en/start"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l3-q1",
+          "prompt": "Which part of a map explains what colours, dashed lines, and tiny icons stand for?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The equator"
+            },
+            {
+              "id": "B",
+              "text": "The title"
+            },
+            {
+              "id": "C",
+              "text": "The compass rose"
+            },
+            {
+              "id": "D",
+              "text": "The legend"
+            }
+          ],
+          "answerHash": "dff79558461b13368a26916d",
+          "sealed": "d202f0c4546a60d96d2ba3a4390bf6ea5d45094f72e9fbc4922b83f9c9679ae85a381ae7f7345b4c2efcd771c69c863d4239f65a4bedf4992467c56b73884db46c4f141e713d7db9e848aa19c89e92d67ef081dbbb496ef394"
+        },
+        {
+          "id": "l3-q2",
+          "prompt": "On a map with a scale of 1 cm = 500 km, what real distance does a line of 3.2 cm represent?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "1,600 km"
+            },
+            {
+              "id": "B",
+              "text": "820 km"
+            },
+            {
+              "id": "C",
+              "text": "1,250 km"
+            },
+            {
+              "id": "D",
+              "text": "1,800 km"
+            }
+          ],
+          "answerHash": "ddb976e6cab80a1305a7b45a",
+          "sealed": "a4749640d5786a766c4537fbab56ad5954adb92b55f46699acae95f24c016b909326f7332d97e501ed252da8ac8eea7209620574"
+        },
+        {
+          "id": "l3-q3",
+          "prompt": "Which major physical region of Canada includes Alberta's broad farmland and energy-producing prairies?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Appalachian Region"
+            },
+            {
+              "id": "B",
+              "text": "Arctic Lands"
+            },
+            {
+              "id": "C",
+              "text": "Interior Plains"
+            },
+            {
+              "id": "D",
+              "text": "St. Lawrence Lowlands"
+            }
+          ],
+          "answerHash": "0010d50fa3aea2d8cec4eefb",
+          "sealed": "dd1f53635df0c078f703123033fce6e1d8a8c6fe736db5ec3536b073b8ab16366e70f30c6e039c234c58e9376806d2033407e711b5cc9df4d17ee60ed979e57f26123fec0909615c26c61392ff65284419620be209e3481222abd495b30f7e41fa7cc450c2b2fac4553523be5f414af647"
+        },
+        {
+          "id": "l3-q4",
+          "prompt": "What do latitude lines on a world or Canadian map measure?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Height of mountains above sea level"
+            },
+            {
+              "id": "B",
+              "text": "Distance north or south of the Equator"
+            },
+            {
+              "id": "C",
+              "text": "Population density per square kilometre"
+            },
+            {
+              "id": "D",
+              "text": "Distance east or west of Ottawa"
+            }
+          ],
+          "answerHash": "938ed1518dedccf7c4df4730",
+          "sealed": "57d07c46a742f9c599f2c259b5e1bfe481c5ddf5f8eb3b1e47a178a83295fcaa7b9e7656c177669621eaa1e53d9cab4c455f4b7185c060650bb135f482885c989b2ac81e215393fb10b6f82551d1d6781e4ce1893c35bf97781021f18df468947dd1fc7b"
+        },
+        {
+          "id": "l3-q5",
+          "prompt": "Why is it a mistake to assume the largest region on a map of Canada has the most people?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Scale bars only apply to coastal cities"
+            },
+            {
+              "id": "B",
+              "text": "Map makers always shrink populated provinces to fit the legend"
+            },
+            {
+              "id": "C",
+              "text": "Population maps never include Ontario or Quebec"
+            },
+            {
+              "id": "D",
+              "text": "Northern regions cover huge land areas with relatively small populations"
+            }
+          ],
+          "answerHash": "8f12ea7862c5856cde1897b5",
+          "sealed": "45235134aa9b11aa47669dd748a5121402fb2c0bff3141644e806104a7dabc25f760d16b84a0dbb24042089bb9b9d3e8a11a4ebb59f4f099b97dc6941d29fd46d7a2b926c9474695a678dccc8af8436ea789719d17609db5efcefb3ba996c314ada4703c1eb0bb6d20e26f00f132b36f1ca13f834b2b3767fb1de879670d76acc1b909b12a5a1ee13d9be03335224b17"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-03-practice.xlsx",
+          "name": "lesson-03-practice.xlsx",
+          "downloadName": "lesson-03-practice.xlsx",
+          "bytes": 5565,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-03-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-03-answers.xlsx",
+          "name": "lesson-03-answers.xlsx",
+          "downloadName": "lesson-03-answers.xlsx",
+          "bytes": 5608,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-03-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l3-tryit",
+        "title": "Try it: Convert map centimetres into kilometres",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-03-practice.xlsx</strong> (sheet <strong>MapScale</strong>) or print it on paper.</p><ol><li>Use the scale <strong>1 cm = 500 km</strong> to convert all six Canadian routes into kilometres.</li><li>Type each distance in column C.</li><li>Check your total in cell C12 against <strong>lesson-03-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 4,
+      "title": "Reading Timelines, Cause and Effect, and Change Over Time",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.6,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 395,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Read timelines accurately, calculate spans in years, and tell cause-and-effect apart from simple order in time.",
+      "sections": [
+        {
+          "id": "timeline-basics",
+          "title": "How timelines show order and spans",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>A <strong>timeline</strong> puts events in order from first to last. Flat lines read left to right. Up-and-down lines read top to bottom.</p><p>To find how many years passed, take the first year from the last year:</p><ul><li>Confederation (<strong>1867</strong>) to Alberta joining (<strong>1905</strong>): 1905 − 1867 = <strong>38 years</strong>.</li><li>The main rail line (<strong>1885</strong>) to the Charter (<strong>1982</strong>): 1982 − 1885 = <strong>97 years</strong>.</li></ul><p>Check the dates on the line, not just the gap you see. Some lines squeeze quiet years into a tiny space. Always read the real year numbers.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l4-timeline-cause",
+              "src": "media/caec-social-studies-practice/l4-timeline-cause.svg",
+              "alt": "A horizontal timeline from 1867 Confederation through Treaties 6, 7, 8, 1885 railway completion, 1905 Alberta creation, and 1982 Charter, above two cards contrasting cause-and-effect with sequence only.",
+              "caption": "A five-point Canadian timeline showing how to separate cause-and-effect from simple order.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice timeline — reading spans and cause-and-effect."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "cause-vs-sequence",
+          "title": "Cause and effect vs simple order",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Many test items mix up <strong>order</strong> and <strong>cause</strong>. Watch the difference:</p><ul><li><strong>Cause and effect:</strong> One event helps make the next event happen. For example, the new rail line in 1885 let farm towns ship grain fast. That helped new towns grow on the plains.</li><li><strong>Order only:</strong> Event B came after Event A, yet Event A did not make Event B happen. Look for proof in the text before you call one thing a cause.</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "continuity-change",
+          "title": "What changed and what stayed the same",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>History questions often ask two linked things:</p><ul><li><strong>Change:</strong> What is new now? Canada grew from 4 provinces in 1867 to 10 provinces and 3 territories.</li><li><strong>Continuity:</strong> What stayed the same? Canada kept a vote-based system and two official federal languages.</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l4-c1",
+              "prompt": "How many years passed between Canadian Confederation (1867) and the creation of Alberta (1905)?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "28 years in total"
+                },
+                {
+                  "id": "B",
+                  "text": "48 years in total"
+                },
+                {
+                  "id": "C",
+                  "text": "38 years between Confederation and 1905"
+                },
+                {
+                  "id": "D",
+                  "text": "32 years in total"
+                }
+              ],
+              "answerHash": "388135373f86bad540fd15a2",
+              "sealed": "de74f723e8192a0ed12c0b05e511b029b4864b2635a8adf84e3bfbff8cd24c0413e284dd044a2c7f08408b9b4cbb0c8202bd65d301ca3b1e69a1532825c3b982f20d357f05cdbc3a"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Spot cause-and-effect on a short timeline",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Spot cause-and-effect on a short timeline",
+              "problem": "A SAMPLE timeline shows: 1885 — Railway reaches the Pacific; 1896 — Federal government promotes western homesteads; 1905 — Alberta and Saskatchewan become provinces due to rapid population growth. What caused the creation of the two provinces in 1905?",
+              "steps": [
+                "Read all three entries in order from 1885 to 1905.",
+                "Look for words showing a direct link (\"due to rapid population growth\").",
+                "Connect the earlier steps: the railway and homestead push brought fast settlement, which led to provincehood in 1905."
+              ],
+              "result": "Rapid western population growth — supported by the railway and homestead policy — led to creating Alberta and Saskatchewan in 1905."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can read both horizontal and vertical timelines and calculate spans in years.</li><li>I can tell a proven cause-and-effect link apart from events that merely happened in order.</li><li>I can spot both continuity and change across a historical period.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l4-q1",
+          "prompt": "How many years passed between the completion of the Canadian Pacific Railway (1885) and the enactment of the Charter of Rights and Freedoms (1982)?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "77 years"
+            },
+            {
+              "id": "B",
+              "text": "103 years"
+            },
+            {
+              "id": "C",
+              "text": "97 years"
+            },
+            {
+              "id": "D",
+              "text": "87 years"
+            }
+          ],
+          "answerHash": "45d76886861e37ae6b315519",
+          "sealed": "a758017d637a4247adff8e8f6c34e078f8b0e82eaf8acbf795e4e925dcde60a0e0f507759f0031bd334de171417c0e65d4f9"
+        },
+        {
+          "id": "l4-q2",
+          "prompt": "On a standard horizontal timeline, where do the earliest events appear?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "On the right side"
+            },
+            {
+              "id": "B",
+              "text": "In the middle box"
+            },
+            {
+              "id": "C",
+              "text": "Beneath the legend"
+            },
+            {
+              "id": "D",
+              "text": "On the left side"
+            }
+          ],
+          "answerHash": "6b6ab44683242f4959d29c62",
+          "sealed": "d6c5276e6831a62801a1548c46d21e48214a21e0c00f735e616555e1e39691440364dfc3659b5df141d8899b8abb1433f9661227ff1abf31a647c978063e509acb5be587649364dfbc183f107e614a9461ac7f50f47a225e5f406838122602e37f287f1eb6b1c451f8f13da35a8fd1f1d7060a62"
+        },
+        {
+          "id": "l4-q3",
+          "prompt": "Which statement best describes a proven cause-and-effect link rather than sequence alone?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A rail line reached a prairie village, which let local farmers ship wheat to distant markets"
+            },
+            {
+              "id": "B",
+              "text": "Snow fell in January, and spring flowers bloomed in May"
+            },
+            {
+              "id": "C",
+              "text": "A school concert happened on Friday, and a hockey game happened on Saturday"
+            },
+            {
+              "id": "D",
+              "text": "A town built a grain elevator in 1910, and a movie theatre opened in 1912"
+            }
+          ],
+          "answerHash": "78671be6e8946a4e27973b6c",
+          "sealed": "6e1414a57a9b7470bb71a31c4f39293e2097150d4871b1d0ae21390d26cf51b923c13d1476e9e18d0b0ca7db65a388868bd06b800fa60957a0bab08fdb15ae1f2957b827e552ede1966c4dd8395533b7f714ef498f04af0779cb31dceef1d72f95a20ba0fabbc14068366f4699058b5c9e5d"
+        },
+        {
+          "id": "l4-q4",
+          "prompt": "Why should you read the exact years printed on a timeline instead of judging only by visual spacing?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Visual arrows only show geographic distance"
+            },
+            {
+              "id": "B",
+              "text": "Timelines always list years in random order"
+            },
+            {
+              "id": "C",
+              "text": "Some timelines compress quiet decades so visual gaps are not equal"
+            },
+            {
+              "id": "D",
+              "text": "Dates on timelines are rounded to the nearest century"
+            }
+          ],
+          "answerHash": "fbfdd5641bc32489142c9ac4",
+          "sealed": "803b3e6ccc0dd261fe666ecc2bd9b75cebcce809fceff862f0d122a317298a09eff7b6f66b66d0fddfe0cfe67c27674d286d68fc751e75e5e804a306d38ffe6a07bedf99076c64b6fab7d3a0b8ca94b05ac84c847aefe84a6a5ccc3fbfd344f370c95deecf3c0a4d4604a06756b0a1d375af3fd7de95eb26713e975201acc6"
+        },
+        {
+          "id": "l4-q5",
+          "prompt": "In history, what does \"continuity\" mean?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A sudden conflict between two countries"
+            },
+            {
+              "id": "B",
+              "text": "Patterns that stay steady over time"
+            },
+            {
+              "id": "C",
+              "text": "A list of dates sorted from newest to oldest"
+            },
+            {
+              "id": "D",
+              "text": "Everything in society changes every ten years"
+            }
+          ],
+          "answerHash": "36300caea225a8946a9a9e38",
+          "sealed": "b75c6dce5a1a19ac5e3ca2b388b9507bbd3c5cc96d0ae673199f07e4cd596ac38e5f52448f51ad21647eb7e15219ff9e1574e5dcdb125a6bf598ae805914d2199dd52d8be5c75f4e651ef2e12e38b1e3422471085d776b6d702021c896142c374d"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-04-practice.xlsx",
+          "name": "lesson-04-practice.xlsx",
+          "downloadName": "lesson-04-practice.xlsx",
+          "bytes": 5548,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-04-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-04-answers.xlsx",
+          "name": "lesson-04-answers.xlsx",
+          "downloadName": "lesson-04-answers.xlsx",
+          "bytes": 5592,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-04-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l4-tryit",
+        "title": "Try it: Calculate Canadian timeline spans",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-04-practice.xlsx</strong> (sheet <strong>Timelines</strong>) or print it on paper.</p><ol><li>Subtract the earlier year from the later year for all six Canadian history spans.</li><li>Enter each span in column C.</li><li>Compare your sum in cell C12 against <strong>lesson-04-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 5,
+      "title": "First Nations, Métis, and Inuit Peoples, Treaties, and Reconciliation",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.8,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 426,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Understand the distinct identities of First Nations, Métis, and Inuit peoples, numbered treaties in Alberta, collective rights, and reconciliation.",
+      "sections": [
+        {
+          "id": "three-groups",
+          "title": "Three distinct Indigenous peoples",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Indigenous peoples lived on this land for thousands of years before ships came from Europe. Canada's law names three groups in Section 35:</p><ul><li><strong>First Nations:</strong> Many nations across Canada, each with its own language, laws, and leaders.</li><li><strong>Métis:</strong> A distinct people with shared roots from the western fur trade, their own Michif language, and Métis Settlements in Alberta.</li><li><strong>Inuit:</strong> Peoples of the Arctic North (Inuit Nunangat), with deep ties to northern land, sea ice, and wildlife.</li></ul><p>Each group has its own ways and history. Do not treat all Indigenous groups as one culture.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l5-indigenous-treaties",
+              "src": "media/caec-social-studies-practice/l5-indigenous-treaties.svg",
+              "alt": "Two cards summarizing First Nations, Métis, and Inuit peoples, Treaties 6, 7, and 8 in Alberta, collective rights, residential schools legacy, and the 2015 TRC Calls to Action.",
+              "caption": "Key terms for First Nations, Métis, and Inuit peoples, numbered treaties, and reconciliation.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice summary — Indigenous peoples, treaties, and reconciliation."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "numbered-treaties",
+          "title": "Treaties and group rights",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>From 1871 to 1921, the Crown and First Nations signed eleven <strong>Numbered Treaties</strong> across the west and north. Most of Alberta sits on <strong>Treaty 6 (1876)</strong>, <strong>Treaty 7 (1877)</strong>, and <strong>Treaty 8 (1899)</strong>.</p><p>Treaties are nation-to-nation deals about sharing the land and care for the people. They set <strong>collective rights</strong> — rights held by a whole group, not just one person. Both sides often read parts of the deals in different ways. Spoken promises and written English pages did not always match.</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "reconciliation",
+          "title": "Residential schools and healing",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>From the late 1800s until 1996, church-run, state-funded <strong>residential schools</strong> took Indigenous children far from home. Kids lost ties to family, language, and ways of life. Many faced lasting harm.</p><p>In 2008, Canada gave a formal apology. In <strong>2015</strong>, the <strong>Truth and Reconciliation Commission (TRC)</strong> gave <strong>94 Calls to Action</strong> to guide repair and learning. Each year on September 30, people mark the National Day for Truth and Reconciliation.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l5-c1",
+              "prompt": "Which three numbered treaties cover most of the land in present-day Alberta?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Treaties 6, 7, and 8"
+                },
+                {
+                  "id": "B",
+                  "text": "Treaties 4, 5, and 9 in the north"
+                },
+                {
+                  "id": "C",
+                  "text": "Treaties 9, 10, and 11 in the Arctic"
+                },
+                {
+                  "id": "D",
+                  "text": "Treaties 1, 2, and 3 in the east"
+                }
+              ],
+              "answerHash": "9dbf7d6702de85935421623e",
+              "sealed": "1b3d06159626d6daa7c9618c366b2b2809ae7701415c5d9a05fbb1730620e98c8070bef8091958e06d10519a6911f31fbc1b7c08da131af2368f3ef65bff43331c612e8d96ea0137e2c0040acb78cc03d644102260ce3c0785e8f07b084f56c3f6ff0b82"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Compare two perspectives on a historical treaty",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Compare two perspectives on a historical treaty",
+              "problem": "A source says: \"Oral histories of First Nations elders describe treaties as lasting promises to share the land. Early federal reports described treaties mainly as land transfers.\" What skill does a CAEC question about this source test?",
+              "steps": [
+                "Notice that both groups signed the same treaty, yet understood its meaning differently.",
+                "Check for neutral evidence: oral history vs written government reports.",
+                "Avoid picking a choice that ignores either side's recorded account."
+              ],
+              "result": "The source shows that different perspectives and languages led to different understandings of the treaty terms."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can name the three distinct Indigenous groups recognized in Section 35 of the Constitution.</li><li>I know Treaties 6, 7, and 8 cover most of Alberta and establish collective rights.</li><li>I can explain the purpose of the 2015 TRC 94 Calls to Action in plain, respectful language.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Justice Canada — Canadian Charter of Rights and Freedoms",
+          "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l5-q1",
+          "prompt": "Which three distinct Indigenous groups are recognized under Section 35 of Canada's Constitution?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Prairie, Coastal, and Northern Nations"
+            },
+            {
+              "id": "B",
+              "text": "Acadians, Inuit, and Settlers"
+            },
+            {
+              "id": "C",
+              "text": "First Nations, Francophones, and Métis"
+            },
+            {
+              "id": "D",
+              "text": "First Nations, Métis, and Inuit"
+            }
+          ],
+          "answerHash": "d3454e83a7b789d94cb9923d",
+          "sealed": "8207fc270606a789d02dc5250592f6845c7ee74b1ce5ad731f8d48a6158b40671f14636d9b1cf3f233effceee0df9d786fe024e5ceaed298452c4bc6548ad478163cbbddf1e055705d70dd0afd615f1e76e966c0e54475043421f4d7a32147e09ec9ca05b7f2"
+        },
+        {
+          "id": "l5-q2",
+          "prompt": "What are \"collective rights\" in the Canadian context?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Individual driving privileges granted by a province"
+            },
+            {
+              "id": "B",
+              "text": "Temporary permits issued for a single municipal festival"
+            },
+            {
+              "id": "C",
+              "text": "Rules that apply only to private business contracts"
+            },
+            {
+              "id": "D",
+              "text": "Rights held by a recognized group as a whole, such as treaty or official-language rights"
+            }
+          ],
+          "answerHash": "42a75d8ec5775232ecae8259",
+          "sealed": "2b47614d4ddc89db4a6fa5466a36693fe4e00cc32c56a33638fabdee0f427c3731545089f24a849e5df1f6552bdb23ebe510c1ecc0cc2e50ae14a030f3362228223cc25008bcb758116b6187a970ee3d2db184b296d74cf8faaffc14d759adf9dfc2667552e22aeac1bb01961900ad"
+        },
+        {
+          "id": "l5-q3",
+          "prompt": "What was the main purpose of the 2015 Truth and Reconciliation Commission (TRC) 94 Calls to Action?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To redraw provincial borders across western Canada"
+            },
+            {
+              "id": "B",
+              "text": "To guide reconciliation after residential schools"
+            },
+            {
+              "id": "C",
+              "text": "To replace all municipal bylaws with federal rules"
+            },
+            {
+              "id": "D",
+              "text": "To set new federal income tax brackets for Alberta"
+            }
+          ],
+          "answerHash": "4dc5e47218cba2d89917b181",
+          "sealed": "df1564a5d1a9a3fe8fa04a79d7e9ee7d1106a13912d4c2efcfcc964592ecea17642ddf2ef43d436d99123056d00146f95178c42d63741a0c6a7f3ea2785de46ab8515f8b964dd27298df6c612b7a9596de5c0a654e475961490822609b6f183b83955e6b0e7cf10a500f7644edcfa25e391f35e61579965508603371431d97c1"
+        },
+        {
+          "id": "l5-q4",
+          "prompt": "Why did First Nations and Crown officials often interpret the Numbered Treaties differently?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Oral promises and cultural worldviews did not always match the written English text"
+            },
+            {
+              "id": "B",
+              "text": "Treaties only covered shipping rules on the Atlantic coast"
+            },
+            {
+              "id": "C",
+              "text": "None of the treaties were ever signed in western Canada"
+            },
+            {
+              "id": "D",
+              "text": "Neither side had any leaders present at treaty talks"
+            }
+          ],
+          "answerHash": "f330a51967ac99c6563e0de9",
+          "sealed": "2d083a5df16b2d3757c360fe0cd80b46211298829ab65c48a70da8a198e279acff742bc0b5447bd122f6fb8ace378fb82eafd55416354a78e5fab97e9debe55edf48bc0f07bcad1c4dd2bbd5af70dce861738f4629c20a713dd32fa50784b90779c81393ea45b37591a4a5078769eb389c04a58c24b7074bdb8ed8b8ea47"
+        },
+        {
+          "id": "l5-q5",
+          "prompt": "Which day each year marks the National Day for Truth and Reconciliation in Canada?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "July 1"
+            },
+            {
+              "id": "B",
+              "text": "May 24"
+            },
+            {
+              "id": "C",
+              "text": "September 30"
+            },
+            {
+              "id": "D",
+              "text": "November 11"
+            }
+          ],
+          "answerHash": "c04ce665a50fe3b46f3e3f87",
+          "sealed": "ba976b755eaf099c29abe0fb0261c1a44f2bb05f2f6e5bb6a60f96a70a160f1a659b32aacf4d1ededa3e945438f6be662f96b54c6f861eb57fef600825d8d64dcc2feab2b25609eaa6fd058f2e4e3e28b17bdb0f70767a51"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-05-practice.xlsx",
+          "name": "lesson-05-practice.xlsx",
+          "downloadName": "lesson-05-practice.xlsx",
+          "bytes": 5629,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-05-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-05-answers.xlsx",
+          "name": "lesson-05-answers.xlsx",
+          "downloadName": "lesson-05-answers.xlsx",
+          "bytes": 5669,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-05-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l5-tryit",
+        "title": "Try it: Verify key treaty and reconciliation dates",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-05-practice.xlsx</strong> (sheet <strong>Treaties</strong>) or print it on paper.</p><ol><li>Fill in the six verified numbers and years in column C.</li><li>Check cell C12 against <strong>lesson-05-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 6,
+      "title": "Confederation, Francophone Heritage, and Shaping Modern Canada",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.5,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 373,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Trace how Canada grew from 1867 Confederation, recognize Francophone and diverse community contributions, and review Canada's global roles.",
+      "sections": [
+        {
+          "id": "confederation",
+          "title": "From four provinces to ten and three",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>On July 1, <strong>1867</strong>, four places joined to form Canada. They were Ontario, Quebec, Nova Scotia, and New Brunswick. Leaders wanted trade, a rail line, and defence.</p><p>More places joined over time:</p><ul><li><strong>1905:</strong> Alberta and Saskatchewan joined.</li><li><strong>1949:</strong> Newfoundland became province ten.</li><li><strong>1999:</strong> Nunavut became a new north land.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l6-history-change",
+              "src": "media/caec-social-studies-practice/l6-history-change.svg",
+              "alt": "Four numbered cards highlighting 1867 Confederation, Francophone heritage and bilingualism, diverse immigrant communities, and Canada's global cooperation and conflicts.",
+              "caption": "Four major themes of continuity and change in Canadian history.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice summary — continuity and change in Canada."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "francophone-diversity",
+          "title": "French roots and many cultures",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canada has <strong>two main state languages</strong>: English and French. French speakers helped shape laws, schools, and arts from day one. They live in Quebec, Alberta, and every part of Canada.</p><p>People came here from Europe, Asia, Africa, and the Americas. They built farms, towns, and rail lines. In 1971, Canada set a rule to honour all cultures. People can share civic life and still keep their own roots.</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "cooperation-conflict",
+          "title": "Working with the world and fixing past wrongs",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canada took part in both world wars and peace work:</p><ul><li>Canadians served in World War I (Vimy Ridge) and World War II. That work gave Canada a clear voice in the world.</li><li>After 1945, Canada helped start the <strong>UN</strong> and led <strong>peace</strong> missions.</li><li>Canada also caused harm at home. Past laws set a Chinese Head Tax. During World War II, the state also held Japanese Canadians in camps. Later, leaders said sorry and made things right.</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l6-c1",
+              "prompt": "Which four provinces united at Canadian Confederation in 1867?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Ontario, Quebec, Alberta, and Manitoba"
+                },
+                {
+                  "id": "B",
+                  "text": "Quebec, Nova Scotia, Newfoundland, and Prince Edward Island"
+                },
+                {
+                  "id": "C",
+                  "text": "British Columbia, Ontario, Quebec, and New Brunswick"
+                },
+                {
+                  "id": "D",
+                  "text": "Ontario, Quebec, Nova Scotia, and New Brunswick"
+                }
+              ],
+              "answerHash": "b5abff3190e0fd4e2bb1bef4",
+              "sealed": "f7a5a6f5e13e34a0e73a8ca41c58ea68e95ddcd0449b4767dfd40263d3222c801fcfc19659dd9fefc263596942493963f0d9e40d17cf797020201e9bbde9eef274ee32d44ad85daf4a645d186420aeb8ce97bac0bb2a2bad30c2825120affaeed3a14dc97bba7922a556f55c12cc67784d307a6f37544e65d9057ece22d6"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Spot continuity and change in Canadian citizenship",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Spot continuity and change in Canadian citizenship",
+              "problem": "A source notes that in 1900, women and many minority groups could not vote in federal elections, whereas today all Canadian citizens aged 18 and older have the constitutional right to vote. What historical concept does this show?",
+              "steps": [
+                "Compare the earlier rule (limited voting) with the current rule (universal adult citizen voting).",
+                "Notice the direction of change: voting rights expanded over time.",
+                "Also note continuity: Canada remained an electoral democracy throughout."
+              ],
+              "result": "This shows long-term democratic change (expanding voting rights) alongside continuity (choosing leaders through elections)."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I know which four provinces united in 1867 and that Canada now has 10 provinces and 3 territories.</li><li>I recognize the contributions of Francophone communities and diverse newcomers to Canada.</li><li>I can give examples of both global cooperation and historical redress in Canadian history.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Justice Canada — Canadian Charter of Rights and Freedoms",
+          "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l6-q1",
+          "prompt": "What were two major reasons colonies united at Confederation in 1867?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Stronger trade, a shared railway, and common defence"
+            },
+            {
+              "id": "B",
+              "text": "Ending all trade with provinces in the east"
+            },
+            {
+              "id": "C",
+              "text": "Lower local snow-clearing fees and municipal parks"
+            },
+            {
+              "id": "D",
+              "text": "Replacing English and French with one single language"
+            }
+          ],
+          "answerHash": "de2e194b954d0fae31f5e6bd",
+          "sealed": "eb6c3d93b70ed1c7d3bb3096c879ab307f3a58c25c1610eae3e8cdf4678b89dcace81b7fbec0493a04cb40d51b261604ccab208e86300f023c475de6d3a3b909c820db76ac93ae01b2a82f47537e5bf3fa2d2f934892c85e4236960ef862"
+        },
+        {
+          "id": "l6-q2",
+          "prompt": "Which territory was created in 1999 to provide Inuit self-government in the eastern Arctic?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Labrador"
+            },
+            {
+              "id": "B",
+              "text": "Yukon"
+            },
+            {
+              "id": "C",
+              "text": "Nunavut"
+            },
+            {
+              "id": "D",
+              "text": "Northwest Territories"
+            }
+          ],
+          "answerHash": "18de18e4a0977482895bd555",
+          "sealed": "cf0ca2190490cf2e8c80f1497bcafe0336e9ef49298ba282ec01b5a6e3fcfba58ab6cd146ade0e68a84676850d1d82c944448235816e97015e"
+        },
+        {
+          "id": "l6-q3",
+          "prompt": "What does Canada's 1971 official policy of multiculturalism encourage?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Sharing civic life while keeping roots"
+            },
+            {
+              "id": "B",
+              "text": "Limiting immigration to a single continent"
+            },
+            {
+              "id": "C",
+              "text": "Removing French as an official federal language"
+            },
+            {
+              "id": "D",
+              "text": "Requiring newcomers to give up their family languages at home"
+            }
+          ],
+          "answerHash": "84f7f8f57dfcf0d2b0de8c76",
+          "sealed": "272772ca12f8c4c77ce4c4018ba772dc7b18fa1033c967ccd95b2e33a6aa11136c7c505c13f90497681753bff4d989f419f21fe03beae0c06b1be4a8faf7ac3b0b2f892230bfff869b15fa9d0fd357482ab78b64e3ecc60352fdf4084c2c1cada49a296882568b0a38866b8fd1786fbb26804d84b94aaa2d50873ef522c7f827ab8a868f3f76a6"
+        },
+        {
+          "id": "l6-q4",
+          "prompt": "Which two languages are Canada's official federal languages?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "French and German"
+            },
+            {
+              "id": "B",
+              "text": "English and Spanish"
+            },
+            {
+              "id": "C",
+              "text": "English and Latin"
+            },
+            {
+              "id": "D",
+              "text": "English and French"
+            }
+          ],
+          "answerHash": "cda0d60333df50a5f89e383b",
+          "sealed": "d64d47020255e286bd6ffc77cfbad91da6f7159d99a3bd0a114798a60387f9dcb566e476ea6bcdbcd1d3fbd9914f39cfeb259ef6535b73537c297645c57e072a2fcd1f007bb9d2b577f33799"
+        },
+        {
+          "id": "l6-q5",
+          "prompt": "What is an example of historical redress in Canada?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Building a new shopping mall near a provincial highway"
+            },
+            {
+              "id": "B",
+              "text": "Formal apologies and compensation for wartime Japanese Canadian internment"
+            },
+            {
+              "id": "C",
+              "text": "Printing a new road map every five years"
+            },
+            {
+              "id": "D",
+              "text": "Raising local parking meter fees in summer"
+            }
+          ],
+          "answerHash": "7f20980009c3c97452332f7b",
+          "sealed": "2107319c1a9f8b6ffa268f8d0863a35b4948b4da9b102293e9285f91025bdccddd2b509c2cb2c7a6cb81d8bf0fa550636a572efadb554b4d8d9c596dfc297e2115f24387956b98d32b6cf397763e9f4db2e28a9f171eb78c926e66cded0b003f3fe75842628757dad1dc89be79aca48854038859c85dae2b4b08ac4afd0c6e09e64e2fd2016966e25bdd859934661a4b97a190"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-06-practice.xlsx",
+          "name": "lesson-06-practice.xlsx",
+          "downloadName": "lesson-06-practice.xlsx",
+          "bytes": 5584,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-06-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-06-answers.xlsx",
+          "name": "lesson-06-answers.xlsx",
+          "downloadName": "lesson-06-answers.xlsx",
+          "bytes": 5627,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-06-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l6-tryit",
+        "title": "Try it: Complete the Confederation and modern Canada table",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-06-practice.xlsx</strong> (sheet <strong>History</strong>) or print it on paper.</p><ol><li>Fill in the six verified numbers and years in column C.</li><li>Check your verification sum in cell C12 against <strong>lesson-06-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 7,
+      "title": "Federal, Provincial, and Municipal Governments in Canada",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.2,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 332,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Match everyday public services to federal, provincial, or municipal governments, and explain the three branches of government.",
+      "sections": [
+        {
+          "id": "three-levels",
+          "title": "Three levels of government",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canada splits public jobs into three levels. Town jobs stay close to home. Big jobs stay linked across Canada:</p><ul><li><strong>Federal (Ottawa):</strong> Runs the army, passports, borders, cash, mail, crime laws, and world trade.</li><li><strong>Provincial (Alberta in Edmonton):</strong> Runs health care, schools, driver cards, main roads, and most land resources.</li><li><strong>Municipal (cities, towns, and counties):</strong> Runs town streets, snow plows, water pipes, trash, fire halls, parks, and local rules.</li></ul><p>First Nations and Métis councils also run local care and roads.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l7-levels-branches",
+              "src": "media/caec-social-studies-practice/l7-levels-branches.svg",
+              "alt": "Three side-by-side cards listing federal, provincial, and municipal responsibilities above a bar explaining the legislative, executive, and judicial branches.",
+              "caption": "Federal, provincial, and municipal services alongside Canada's three branches of government.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice chart — levels and branches of government in Canada."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "three-branches",
+          "title": "Three branches that share power",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Ottawa and the provinces split jobs into <strong>three parts</strong>. No one group holds all power:</p><ul><li><strong>Law-making branch (Legislative):</strong> Elected members talk over bills and pass laws.</li><li><strong>Executive branch:</strong> The Prime Minister, Premier, Cabinet, and staff run laws and plans.</li><li><strong>Court branch (Judicial):</strong> Judges and courts apply laws fairly. Leaders do not tell judges how to rule.</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "shared-areas",
+          "title": "Jobs that two levels share",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Some jobs — such as farms, newcomers, and clean air — are <strong>shared</strong> by Ottawa and the provinces. To sort a job fast, use three clues: street or park (<strong>town</strong>), school or clinic (<strong>province</strong>), border or army (<strong>federal</strong>).</p>"
+            },
+            {
+              "type": "check",
+              "id": "l7-c1",
+              "prompt": "Which level of government in Canada is mainly responsible for public hospitals and K–12 schools?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Federal Parliament in Ottawa"
+                },
+                {
+                  "id": "B",
+                  "text": "Municipal town councils and mayors"
+                },
+                {
+                  "id": "C",
+                  "text": "Provincial governments"
+                },
+                {
+                  "id": "D",
+                  "text": "International trade agencies"
+                }
+              ],
+              "answerHash": "e370e4773e56a6cf88b2fe52",
+              "sealed": "67b939ac9243902ff05e022a11cfe5c22ddc3f7a78306827e66213ed83c34aaaa8cd652a684c4cd43ce0bd613c7ca98865496e63443c1b796461bbce6e36f5f575cdbdb0d8c5702e6e2e4ef31e6e16e9ce8eb08c8e022650e273cb9044f00ad32788efcd365c1aa2fd3ea161135e"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Sort three everyday Alberta requests",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Sort three everyday Alberta requests",
+              "problem": "A resident in Castor, Alberta has three questions: (1) renewing a Canadian passport, (2) fixing a pothole on a town street, and (3) renewing an Alberta driver's licence. Which level of government handles each one?",
+              "steps": [
+                "Passports cross international borders → <strong>Federal government</strong>.",
+                "A local town street pothole → <strong>Municipal government</strong> (Town Council).",
+                "An Alberta driver's licence → <strong>Provincial government</strong> (Province of Alberta)."
+              ],
+              "result": "Passport = Federal; town street = Municipal; driver's licence = Provincial."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can match everyday public services to federal, provincial, or municipal governments.</li><li>I can explain the roles of the legislative, executive, and judicial branches.</li><li>I know that some areas, such as agriculture and the environment, are shared across levels.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Justice Canada — Canadian Charter of Rights and Freedoms",
+          "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l7-q1",
+          "prompt": "Which level of government in Canada is responsible for national defence, currency, and issuing passports?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Municipal government"
+            },
+            {
+              "id": "B",
+              "text": "Federal government"
+            },
+            {
+              "id": "C",
+              "text": "Provincial government"
+            },
+            {
+              "id": "D",
+              "text": "School board council"
+            }
+          ],
+          "answerHash": "03f1b457a61270126f1b7816",
+          "sealed": "1b6aa8cd32bb2257b650b2d2edeae2ffd54614f4c781beecc53d3caa33d33ee12d144222f04f78d1527f6384231876a9d4abdbf5ca0d143477ac5c347a2a3dbe23ac421bd9941b9c5b8d28aa19aeeb7d2d547948a7a453df4c40b13eeb8eaf57834ee6f94da4ad190e57741c97"
+        },
+        {
+          "id": "l7-q2",
+          "prompt": "Who handles local snow clearing, municipal water lines, and town zoning bylaws?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Federal Parliament"
+            },
+            {
+              "id": "B",
+              "text": "Provincial Ministry of Defence"
+            },
+            {
+              "id": "C",
+              "text": "Supreme Court of Canada"
+            },
+            {
+              "id": "D",
+              "text": "Municipal government"
+            }
+          ],
+          "answerHash": "65f23aea756dc05f7003f90e",
+          "sealed": "d49b31dfe521b708c2923b939176b1dab42f21d9c978fab76c73cf71469fc0133f4d11e617c7b1f2b7208e9c7f1479ad18b6814eeae637c1cc2dc74fd9c5bba8b70c973da6a158a0e98083880d3f052de7a91d34f746d6a1d6275fdc1cab71b1b5b44859015b07dc3fabbace8a5a779e18fc18551db78d773791bfec"
+        },
+        {
+          "id": "l7-q3",
+          "prompt": "What is the main role of the legislative branch of government in Canada?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To debate and pass laws"
+            },
+            {
+              "id": "B",
+              "text": "To print Canadian dollar bills"
+            },
+            {
+              "id": "C",
+              "text": "To decide criminal sentences in local courts"
+            },
+            {
+              "id": "D",
+              "text": "To issue driver's licences at registry offices"
+            }
+          ],
+          "answerHash": "c39c649620e59ca1b142ac46",
+          "sealed": "5fd3b6e909fe388ad24a5425f1709fc7ba0952000bf9d8157949eb6b5dd4fabbeccf71cadad9528d1850acc98587359b29db3df45a9bd779d9c4c3d5e2817dfdeb7a5c2efef0ac9fd0b8fbe047c17266a998a9e1c269ae8979e0fbae9579cdd43cd9675e0fd4433607"
+        },
+        {
+          "id": "l7-q4",
+          "prompt": "Why must the judicial branch (judges and courts) remain independent from elected politicians?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "So courts can pass new federal budgets each spring"
+            },
+            {
+              "id": "B",
+              "text": "So judges can collect municipal property taxes directly"
+            },
+            {
+              "id": "C",
+              "text": "So courts can interpret laws and protect rights fairly without political pressure"
+            },
+            {
+              "id": "D",
+              "text": "So judges can run in local riding elections"
+            }
+          ],
+          "answerHash": "c8598244d38b58dfbe730064",
+          "sealed": "333e3a88457e512ceb38757641686d0559408688c09e0c68b8af60ddfa2640f7938ae09ede80f814d3331bd66f7e6a8028ef42793e56dd69cca0ff4f4114c56537fe54a317ee1f4ac6fac4432a12342283d13b67d1e75c89ef2778fe8e00b023e3dafdab3f525a50"
+        },
+        {
+          "id": "l7-q5",
+          "prompt": "Which responsibility is shared between the federal and provincial governments in Canada?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Maintaining a town skating rink"
+            },
+            {
+              "id": "B",
+              "text": "Agriculture and immigration"
+            },
+            {
+              "id": "C",
+              "text": "Local garbage pickup"
+            },
+            {
+              "id": "D",
+              "text": "Printing Canadian postage stamps"
+            }
+          ],
+          "answerHash": "2b16f5a33470034bd21aa267",
+          "sealed": "9e351efcce68b7b7a21e7e0b5ea4447d64bd5b320893fc861701c46624a738d9764a84af359aea2db831c06f9dea1b69b2fd9755a79b470d3d7504bb57018ef314071cccd170f2841228129f64811e006893bbc0ee563eecdfadbbeab2520ad4e573df38b638095744a26e4359dadfdc08684b30da9fb94ce6ab97435a72b656dae7296b6e619044e94fc310357405ef3bd8b8"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-07-practice.xlsx",
+          "name": "lesson-07-practice.xlsx",
+          "downloadName": "lesson-07-practice.xlsx",
+          "bytes": 5585,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-07-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-07-answers.xlsx",
+          "name": "lesson-07-answers.xlsx",
+          "downloadName": "lesson-07-answers.xlsx",
+          "bytes": 5639,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-07-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l7-tryit",
+        "title": "Try it: Sort six public services by level",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-07-practice.xlsx</strong> (sheet <strong>GovLevels</strong>) or print it on paper.</p><ol><li>Label each of the six public services as <strong>Federal</strong>, <strong>Provincial</strong>, or <strong>Municipal</strong> in column C.</li><li>Check cell C12 (count of Federal + Provincial rows) against <strong>lesson-07-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 8,
+      "title": "Elections, Voting, Courts, and the Charter of Rights and Freedoms",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 3.0,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 449,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Understand how Canadian elections work, why the rule of law and courts matter, and how Charter rights balance with civic duties.",
+      "sections": [
+        {
+          "id": "elections",
+          "title": "How voting works in Canada",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>In a federal or provincial vote, Canadian citizens aged <strong>18 or older</strong> cast a <strong>secret ballot</strong> in their local riding. No one can see how you voted.</p><ul><li>In a federal vote, people pick a <strong>Member of Parliament (MP)</strong> for the House of Commons.</li><li>In an Alberta vote, people pick a <strong>Member of the Legislative Assembly (MLA)</strong>.</li><li>In most ridings, the person with the most votes wins the seat. The party with the most seats usually forms the government. Other elected members form the <strong>Opposition</strong> to question plans and offer other ideas.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l8-democracy-charter",
+              "src": "media/caec-social-studies-practice/l8-democracy-charter.svg",
+              "alt": "Two cards summarizing secret-ballot elections, rule of law, independent courts, Charter fundamental freedoms, equality rights, and Section 1 reasonable limits.",
+              "caption": "How elections, the rule of law, and the Canadian Charter of Rights and Freedoms fit together.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice summary — elections, courts, and the Charter."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "charter-rights",
+          "title": "The Charter of Rights and Freedoms",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Added to Canada's top law in <strong>1982</strong>, the <strong>Charter</strong> guards key rights from unfair state action:</p><ul><li><strong>Basic freedoms:</strong> Free speech, faith, peaceful meetings, and joining groups.</li><li><strong>Voting rights:</strong> Citizens can vote, run for office, and expect regular votes.</li><li><strong>Equal rights:</strong> Equal treatment under the law regardless of race, faith, sex, age, or disability.</li><li><strong>Legal rights:</strong> A fair trial and the right to know why you are held.</li></ul><p>Under <strong>Section 1</strong>, rights still have <strong>reasonable limits</strong>. A law may limit a right only if it is fair and needed in a free country (for example, laws against hate speech or blocking an ambulance).</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "civic-action",
+          "title": "Rule of law and taking part",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>The <strong>rule of law</strong> means every person — even top leaders and police — must obey the law. Free courts guard that rule.</p><p>Good citizenship is more than casting a ballot. People also go to town council meetings, write to an MP or MLA, help neighbours, serve on a jury, and check news from more than one source.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l8-c1",
+              "prompt": "Under Section 1 of the Canadian Charter of Rights and Freedoms, why can a government sometimes limit a Charter right?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Only during federal election campaigns"
+                },
+                {
+                  "id": "B",
+                  "text": "Only when a city mayor signs an emergency note"
+                },
+                {
+                  "id": "C",
+                  "text": "Whenever a political party wins a majority of seats"
+                },
+                {
+                  "id": "D",
+                  "text": "Only when the limit is reasonable and justified in a free and democratic society"
+                }
+              ],
+              "answerHash": "8420e629a2d3b67b6da64b27",
+              "sealed": "18cff17e579535660f2306b1af6ce0bbcac71fee833ff710d878376e2b8bf54056cc6be8595a345d1a00fdb2d4d35c2a21d819771885245613058019705e9bc9961f6b513e396b7c66c318ccf026c43755b63a63c317ccd03ac524d0fa7389646ee5947d9fa055a40ef6cd93bb962ff6373bc0357be8ba375d"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Read a SAMPLE voter turnout table",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Read a SAMPLE voter turnout table",
+              "problem": "A SAMPLE table lists four ridings: Riding A had 7,800 voters out of 12,000 eligible people (65%); Riding C had 5,600 voters out of 8,000 eligible people (70%). Which riding had the higher voter turnout rate, even though it had fewer total voters?",
+              "steps": [
+                "Check total voters: Riding A (7,800) had more total ballots cast than Riding C (5,600).",
+                "Check turnout <strong>rate</strong> (%): Riding C (70%) is higher than Riding A (65%).",
+                "Match the exact question word: it asked for the higher turnout <strong>rate</strong>, not total ballots."
+              ],
+              "result": "Riding C had the higher turnout rate (70% vs 65%)."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I know how secret-ballot elections work and the difference between an MP and an MLA.</li><li>I can name key Charter freedoms and explain why Section 1 allows reasonable limits.</li><li>I can read voter turnout percentages carefully without mixing up rates and raw totals.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Elections Canada — Official Website",
+          "url": "https://www.elections.ca/home.aspx"
+        },
+        {
+          "label": "Justice Canada — Canadian Charter of Rights and Freedoms",
+          "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l8-q1",
+          "prompt": "What is the minimum legal age for Canadian citizens to vote in a federal or provincial election?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "19 years old"
+            },
+            {
+              "id": "B",
+              "text": "16 years old"
+            },
+            {
+              "id": "C",
+              "text": "18 years old"
+            },
+            {
+              "id": "D",
+              "text": "21 years old"
+            }
+          ],
+          "answerHash": "a9029576046efb33bd61debb",
+          "sealed": "ac75fbceb6599b0d130162beb248487d7b278814080af7056e6d4fceed18a3a56fc2e32645467092d799d473cdd4cb65919531a3f1f235f799823bee9dbf72337fb054680876ef33057eb9cb305168cbe48bc49aee101d73f4e781b389c9a7102c3dd6c6e49e"
+        },
+        {
+          "id": "l8-q2",
+          "prompt": "In Canada, what is the role of the Official Opposition in Parliament or a provincial legislature?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To replace the municipal mayor after an election"
+            },
+            {
+              "id": "B",
+              "text": "To appoint Supreme Court judges privately"
+            },
+            {
+              "id": "C",
+              "text": "To print election ballots inside party offices"
+            },
+            {
+              "id": "D",
+              "text": "To question government plans, debate bills, and offer alternative ideas"
+            }
+          ],
+          "answerHash": "44541acf6efa367660c79cc2",
+          "sealed": "4a2846f707de7e7a38d0f06003cf8a32626f0ea381c07d0cbd17ae156b270b4f1ca6b47e3fdc672a5140230a1b01b79d5fbbfe923ca6e674acf102bf6f4d5e6ae7754ea8a95c1c064e53deef870e6cbabcabf82c99cc2b4556866985edb4558c4db80a31f83f7593c7cac8bb92334d69c372ea5c91"
+        },
+        {
+          "id": "l8-q3",
+          "prompt": "Why is the secret ballot an essential part of Canadian democracy?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It removes the need to count votes in each riding"
+            },
+            {
+              "id": "B",
+              "text": "It protects voter privacy"
+            },
+            {
+              "id": "C",
+              "text": "It allows non-citizens to vote in federal ridings"
+            },
+            {
+              "id": "D",
+              "text": "It speeds up how fast highway signs are painted"
+            }
+          ],
+          "answerHash": "1a7906e10bfdde26b46cdea7",
+          "sealed": "83e073341ad5916bc10d07d23e60415b910945d66dd2022c0294f26514afd190e47bde30ff39c97a8348f1fa4590cccf634dc9acc22b4125f02906e90c23e0b515017b94e07ca6f696db66ee9449bc68dec1e6e6ec04e2505dff1e1e303eaad439bac2385f84e7c794e2fb767a07e032"
+        },
+        {
+          "id": "l8-q4",
+          "prompt": "Which right is protected under the Canadian Charter of Rights and Freedoms (1982)?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Freedom of peaceful assembly and freedom of expression"
+            },
+            {
+              "id": "B",
+              "text": "The right to avoid paying any provincial or federal tax"
+            },
+            {
+              "id": "C",
+              "text": "Guaranteed free gasoline for every commuter"
+            },
+            {
+              "id": "D",
+              "text": "Exemption from obeying municipal traffic speed limits"
+            }
+          ],
+          "answerHash": "2a5764104ff27c9707cac4e2",
+          "sealed": "cc103d495c22016eba485590644c781b1e8630285e28edd310a52e6faf15bdc8361c7e509d805395368332f364a8c8805868c0ba849ff6b495b73b3a2f1e4ec580f03200b7a9c4837eb934e537270544e60e5159733d966fa5fec8385a22eb9dcc88052e1e"
+        },
+        {
+          "id": "l8-q5",
+          "prompt": "What does the \"rule of law\" mean in Canada?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Elected leaders are exempt from traffic and criminal laws"
+            },
+            {
+              "id": "B",
+              "text": "Laws change automatically without passing through Parliament"
+            },
+            {
+              "id": "C",
+              "text": "Every person and government leader must obey the law equally"
+            },
+            {
+              "id": "D",
+              "text": "Only judges are required to follow provincial statutes"
+            }
+          ],
+          "answerHash": "288efe21eb01e77732f0ffa8",
+          "sealed": "1674adadb73d8a46445378042a7e109d0f0b0ede436c7ae33e76ee09e6d4a01052587bebab51f9ba84d62b77d5e5b4bdb9410167e5f3a4700ef6530b32edecef11b65ccc4b7c4d19d7f3f4b00f06f0de56ee8a79ce034bdc2e9d94b16675a3e76698ad57d0c55ce6608e893340108705edb72c7bbc47731789c310"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-08-practice.xlsx",
+          "name": "lesson-08-practice.xlsx",
+          "downloadName": "lesson-08-practice.xlsx",
+          "bytes": 5645,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-08-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-08-answers.xlsx",
+          "name": "lesson-08-answers.xlsx",
+          "downloadName": "lesson-08-answers.xlsx",
+          "bytes": 5688,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-08-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l8-tryit",
+        "title": "Try it: Calculate voter turnout percentages",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-08-practice.xlsx</strong> (sheet <strong>Elections</strong>) or print it on paper.</p><ol><li>Calculate the turnout percentage for each of the four SAMPLE ridings and complete the two remaining checks.</li><li>Check the average turnout in cell C12 against <strong>lesson-08-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 9,
+      "title": "Needs, Wants, Supply, Demand, and Economic Systems",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.8,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 423,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Explain scarcity, needs vs wants, how supply and demand move prices, and how Canada's mixed economy compares with other systems.",
+      "sections": [
+        {
+          "id": "scarcity",
+          "title": "Scarcity, needs, and wants",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Money and goods start with one plain fact: <strong>scarcity</strong>. Wants never end, yet land, work, cash, and time are limited. Because of that, homes, shops, and leaders must pick what comes first.</p><ul><li><strong>Needs</strong> keep you safe and well, such as food, clean water, warm coats, and a home.</li><li><strong>Wants</strong> are nice extras, like a newer phone or eating out.</li><li><strong>Opportunity cost</strong> is the next-best thing you give up when you make a choice.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l9-supply-demand",
+              "src": "media/caec-social-studies-practice/l9-supply-demand.svg",
+              "alt": "A simple Price vs Quantity graph with upward Supply and downward Demand lines meeting at Market Price, next to a card explaining price shifts and Canada's mixed economy.",
+              "caption": "A supply-and-demand diagram beside how prices move in Canada's mixed economy.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — supply, demand, and economic systems."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "supply-demand",
+          "title": "How supply and demand move prices",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>In a market, <strong>supply</strong> is how much sellers offer. <strong>Demand</strong> is how much buyers want and can pay for:</p><ul><li>When <strong>demand goes up</strong> or <strong>supply goes down</strong> (like a snowstorm raising shovel demand, or frost cutting a berry crop), prices tend to go <strong>up</strong>.</li><li>When <strong>supply goes up</strong> or <strong>demand goes down</strong> (like a huge wheat crop or three new bakeries on one street), prices tend to go <strong>down</strong>.</li><li>More sellers on the same street often bring lower prices and more choice for buyers.</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "systems",
+          "title": "Types of economic systems",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Countries make buying and selling rules in different ways:</p><ul><li><strong>Market system:</strong> Private people and firms choose what to make and buy using prices and profit.</li><li><strong>Command system:</strong> Central leaders own big firms and set plans and prices.</li><li><strong>Mixed system (Canada):</strong> Private shops work beside public programs paid for by taxes (such as health care, roads, and schools) plus worker and buyer rules.</li><li><strong>Traditional or subsistence:</strong> Families and towns grow, hunt, or fish mainly for their own use, guided by custom and sharing.</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l9-c1",
+              "prompt": "A late spring frost cuts the local berry harvest in half while shoppers want the same amount of berries. What usually happens to the price?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "The price usually drops because berries are scarce"
+                },
+                {
+                  "id": "B",
+                  "text": "The price usually rises because supply fell"
+                },
+                {
+                  "id": "C",
+                  "text": "Demand disappears right away"
+                },
+                {
+                  "id": "D",
+                  "text": "The price stays frozen by weather rules"
+                }
+              ],
+              "answerHash": "f93de51185c80679015856b6",
+              "sealed": "0351355439f1b23a694e359417c5759ef2e6aef86f61ea77e0a4baadc92763b4e1bd37760893972cd78630e3488ba34090627b477ef45da0605d264ee31d4f71c07ad2e97c6922028f0f563a8033378b11475ba373dfe8e7a7af8c86da7aaf958157da662625e9c619dff11ef6a493106cbdf56c216a5af921"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Identify opportunity cost in a town budget",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Identify opportunity cost in a town budget",
+              "problem": "A SAMPLE town council has $90,000 left in its yearly repair fund. It can either repave Main Street or replace the pool heater, but not both this year. Council picks the pool heater. What is the opportunity cost?",
+              "steps": [
+                "Identify the two competing choices: repaving Main Street vs replacing the pool heater.",
+                "Identify the choice made: replacing the pool heater.",
+                "Name the next-best option given up: repaving Main Street this year."
+              ],
+              "result": "The opportunity cost is delaying the Main Street repaving project."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can explain scarcity, needs vs wants, and opportunity cost in everyday words.</li><li>I can predict how a change in supply or demand usually moves a price.</li><li>I can explain why Canada is a mixed economy and how it differs from command, pure market, and subsistence systems.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Statistics Canada — Official Data Portal",
+          "url": "https://www.statcan.gc.ca/en/start"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l9-q1",
+          "prompt": "In economics, what does \"scarcity\" mean?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Wants are unlimited while resources are limited"
+            },
+            {
+              "id": "B",
+              "text": "Every store in a town has run completely out of groceries"
+            },
+            {
+              "id": "C",
+              "text": "Governments never need to make budget choices"
+            },
+            {
+              "id": "D",
+              "text": "Only luxury cars cost money to produce"
+            }
+          ],
+          "answerHash": "69101f4ffbcd3d35425d9a04",
+          "sealed": "1fabde6910d00cc4a79e89c6aaf581942c49cfcd119829e80de8bedc74a3178488bf557780582e5025954ced9fb3b459f90c88dd25389b04c7dc4c471b5aade2bb376cb8856e2057f16443543cd8250b4709efb4ebebc48eba4023241d20e6b21e6dfa8f11e8ad4e13f9e0cc7f52ab5661493d55ee"
+        },
+        {
+          "id": "l9-q2",
+          "prompt": "A family has $400 left this month and chooses to buy winter boots instead of a weekend cabin trip. What is the opportunity cost?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The warmth of the new winter boots"
+            },
+            {
+              "id": "B",
+              "text": "The $400 they earned at work last week"
+            },
+            {
+              "id": "C",
+              "text": "The weekend cabin trip they gave up"
+            },
+            {
+              "id": "D",
+              "text": "The sales tax charged on food"
+            }
+          ],
+          "answerHash": "2b856b120dcf51a0e2704a26",
+          "sealed": "f1cf09ec771ff55438f445af00e667a50844767003a3fb2b7659287bcd9168332793f7cfddfd6927337a94675d46882b12ab7cd49fd18524286e7f4702f191371dedd8a1c24fcdbe0df7368946b3689a228d0b9dd51292921c"
+        },
+        {
+          "id": "l9-q3",
+          "prompt": "Three new coffee shops open on the same main street while the number of daily coffee buyers stays the same. What usually happens?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Prices immediately triple across all four shops"
+            },
+            {
+              "id": "B",
+              "text": "Higher supply pushes prices down"
+            },
+            {
+              "id": "C",
+              "text": "The town must switch to a command economy"
+            },
+            {
+              "id": "D",
+              "text": "Demand automatically doubles overnight"
+            }
+          ],
+          "answerHash": "d01371393f11350451bc8b55",
+          "sealed": "6a80257921b9d20cec787dafd8aff7378ae29026b326820dd9aec8020119f571b7ef1873d2823e2161a9217794f2253bdd3d31a249020820117488f057f3031fbaf3cb4d87385ff0cd0e3e29d39af3785241956bf0e8fd48c38639c3bdd88fb15d577f269e92008fcfb89bb223efd889db74e4c8"
+        },
+        {
+          "id": "l9-q4",
+          "prompt": "Why is Canada described as a \"mixed economy\"?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "No taxes or public hospitals exist anywhere in Canada"
+            },
+            {
+              "id": "B",
+              "text": "The central government owns every farm, bakery, and hardware store"
+            },
+            {
+              "id": "C",
+              "text": "All goods are traded strictly by barter without currency"
+            },
+            {
+              "id": "D",
+              "text": "Private businesses and consumer markets operate alongside government-funded public services and rules"
+            }
+          ],
+          "answerHash": "e4616e40a19dab32db71cb52",
+          "sealed": "596ced2b53e8055ca5bf4baff07e6dd330d0b44d4c89ba7b1614ec193a571d722ee7c6e59fef1cbed7c623df8bdae8c8e562887420bf09876b5ec4b02d4ca8732f394d4168cf276b6f0a46642637fb15c5a83d03f48336e011db51a5453c1e916b5649170b361b97d74f32f52424bda5c4fad2bb85dfb1a55b94a690cad2cb"
+        },
+        {
+          "id": "l9-q5",
+          "prompt": "Which example best represents traditional or subsistence economic activity?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A community harvesting food mainly for local use"
+            },
+            {
+              "id": "B",
+              "text": "A central planning office setting nationwide steel quotas"
+            },
+            {
+              "id": "C",
+              "text": "A multinational firm exporting smartphones to forty countries"
+            },
+            {
+              "id": "D",
+              "text": "A stock exchange trading shares online every second"
+            }
+          ],
+          "answerHash": "d6e8cd371226673b8746549f",
+          "sealed": "e04c06eb2529451c7c4ebe83b1a6b95de6f7222eaf46f1daa9a7e611d02fa5f04dd53d1707a8de109cf8f10fcfdeb2bc41bba938f469573909e5ecc42d477e2d681f257b1b32177b1ceacc23209b61095cdbfcaeca488ad8126f601e609dbb45ec98a5f34af4579327dca411370460a239f59fa40514d3596f4c8ccdb9cec47e92c6ae5f3413"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-09-practice.xlsx",
+          "name": "lesson-09-practice.xlsx",
+          "downloadName": "lesson-09-practice.xlsx",
+          "bytes": 5694,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-09-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-09-answers.xlsx",
+          "name": "lesson-09-answers.xlsx",
+          "downloadName": "lesson-09-answers.xlsx",
+          "bytes": 5741,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-09-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l9-tryit",
+        "title": "Try it: Predict price shifts and economic systems",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-09-practice.xlsx</strong> (sheet <strong>SupplyDemand</strong>) or print it on paper.</p><ol><li>Predict whether each scenario pushes prices <strong>Up</strong> or <strong>Down</strong>, and identify the two economic systems in rows 9 and 10.</li><li>Check cell C12 against <strong>lesson-09-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 10,
+      "title": "Budgets, Inflation, Trade, and Quality of Life",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.6,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 392,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Read budget surplus/deficit tables, understand inflation and trade interdependence, and compare measures of quality of life.",
+      "sections": [
+        {
+          "id": "budgets-inflation",
+          "title": "Budgets, banks, and rising prices",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Both homes and towns use <strong>budgets</strong> to match money coming in (<strong>revenue</strong>) with money going out (<strong>expenses</strong>):</p><ul><li>When money in is more than money out, the budget has a <strong>surplus</strong>.</li><li>When money out is more than money in, the budget has a <strong>deficit</strong>.</li><li><strong>Banks and credit unions</strong> hold savings, pay interest, and lend cash to homes and firms. Governments collect taxes (income tax, town property tax, and GST) to pay for roads, schools, and health care.</li></ul><p><strong>Inflation</strong> means typical store prices rise over time. If a food basket climbs from $200 to $210 in a year, that is a <strong>5%</strong> jump. When prices climb faster than pay, each dollar buys less.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l10-budgets-trade",
+              "src": "media/caec-social-studies-practice/l10-budgets-trade.svg",
+              "alt": "Two cards explaining budget balance, inflation, banks and taxes on the left, and exports, imports, interdependence, and quality of life on the right.",
+              "caption": "Comparing budget surplus and deficit, inflation, trade flows, and quality of life.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice summary — budgets, inflation, trade, and quality of life."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "trade-interdependence",
+          "title": "Trade across borders",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canada trades heavily with the world. Goods sold to other countries (like grain, oil, wood, and potash) are <strong>exports</strong>. Goods bought from abroad (like phones, oranges, and some tools) are <strong>imports</strong>.</p><p>Because countries buy and sell with each other, they are <strong>linked</strong>. A factory strike, drought, or new tax abroad can soon change prices and jobs in Alberta and across Canada.</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "quality-life",
+          "title": "Income gaps and quality of life",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Not every town or home has the same pay or services. <strong>Economic disparity</strong> means a gap in pay, wealth, or chance to get ahead.</p><p>When test tables compare <strong>quality of life</strong>, look past pay alone. Quality of life also includes health, clean water, safe homes, schools, and daily safety.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l10-c1",
+              "prompt": "A SAMPLE town collects $320,000 in revenue and spends $350,000 on local services in one year. What does its budget show?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A deficit of $30,000"
+                },
+                {
+                  "id": "B",
+                  "text": "A surplus of $30,000"
+                },
+                {
+                  "id": "C",
+                  "text": "A trade export of $30,000"
+                },
+                {
+                  "id": "D",
+                  "text": "A balanced budget of $0"
+                }
+              ],
+              "answerHash": "457ebd24aba0e4edb60a7a72",
+              "sealed": "cf8c2083c219d8a3b98a07b81e7f13ebba1732320df149e47b239db2feb8af5ef289f3f66f0c5bce3571bab6f9655432d6612f5d7da8be677f236ebffc2bc75e5409ac576e36c44530122fb0750f7466477954aaf213a6827cb4e93d26ce72"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Check purchasing power during inflation",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Check purchasing power during inflation",
+              "problem": "A SAMPLE worker receives a 2% wage raise in a year when average prices (inflation) rise by 5%. Does the worker's purchasing power rise or fall?",
+              "steps": [
+                "Compare the wage growth (+2%) with price growth (+5%).",
+                "Prices grew 3 percentage points faster than wages.",
+                "Even though the paycheque shows a slightly bigger dollar number, it buys less at the store."
+              ],
+              "result": "The worker's real purchasing power falls because inflation outpaced the wage raise."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can tell a budget surplus from a budget deficit by subtracting expenses from revenue.</li><li>I can explain how inflation affects purchasing power and what exports and imports mean.</li><li>I know quality of life includes health, education, and safety as well as income.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Statistics Canada — Official Data Portal",
+          "url": "https://www.statcan.gc.ca/en/start"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l10-q1",
+          "prompt": "A SAMPLE municipality brings in $610,000 in revenue and spends $575,000 in a year. What is its budget result?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A deficit of $1,185,000"
+            },
+            {
+              "id": "B",
+              "text": "A balanced budget of $0"
+            },
+            {
+              "id": "C",
+              "text": "A surplus of $35,000"
+            },
+            {
+              "id": "D",
+              "text": "A deficit of $35,000"
+            }
+          ],
+          "answerHash": "ad0c8e96f14d080328f013d0",
+          "sealed": "4f1c8b365bf9e856aa985ead27d37bca8be5e8de4135808947caba0b69a5015896d25f83c03fab6e9d729c6f2febd8400ccbc44202d2f661200d5452dd16d8b8d4b23114c59ad00f0351b574df27f0adfb22eb6027063aacc1666938761f931d2694c20088c69aba6ab5"
+        },
+        {
+          "id": "l10-q2",
+          "prompt": "How does inflation affect household purchasing power if wages stay flat?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Each dollar buys twice as many groceries"
+            },
+            {
+              "id": "B",
+              "text": "Rent and utility bills automatically drop to zero"
+            },
+            {
+              "id": "C",
+              "text": "Savings accounts double in value overnight"
+            },
+            {
+              "id": "D",
+              "text": "Each dollar buys less"
+            }
+          ],
+          "answerHash": "d829462eb1ac7c927dc4125c",
+          "sealed": "1dd91eae7237e551ce94827d5ffe2379ce008c94681689f0a9b7a337e477b46e43d8f575717cb2afa8b379d13442bd5e7a546d5fa5a2bcb7b9e628f8f4158dd5b240e92156cbad9d82e95a4c12715427813d95ce4a28357c61d9f083673981117f170d48531e93ff0d1c8698cac943a6"
+        },
+        {
+          "id": "l10-q3",
+          "prompt": "Alberta wheat and canola sold to buyers in Japan and Mexico are examples of Canadian:",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Exports"
+            },
+            {
+              "id": "B",
+              "text": "Property taxes"
+            },
+            {
+              "id": "C",
+              "text": "Deficits"
+            },
+            {
+              "id": "D",
+              "text": "Imports"
+            }
+          ],
+          "answerHash": "a0c805b5494021cf788bf299",
+          "sealed": "2f7860374b085bd3c059e0cc3263718a11ce0c966065214fdb9b24957bde818d09880c5b152c00ca6e388ac80bb56cfab53666d4f10d1f18b8e9e40c687ebdce4a95538313765de9d3645c"
+        },
+        {
+          "id": "l10-q4",
+          "prompt": "What role do financial institutions such as banks and credit unions play in the economy?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "They set provincial K–12 school curricula"
+            },
+            {
+              "id": "B",
+              "text": "They manage local snow removal on town streets"
+            },
+            {
+              "id": "C",
+              "text": "They hold savings and make loans"
+            },
+            {
+              "id": "D",
+              "text": "They pass criminal laws for Parliament"
+            }
+          ],
+          "answerHash": "2959e328d2dacf32eb16d78d",
+          "sealed": "b1c2303ef6a80c99fa8a1ccf42e98ef3b1b11aa3704d40ba9803ee666a8e08165efd7e4a06609b68e4d9d707562583c9c4d6dfebddb337003881f9f834f2f42d114bc13eb4e97b4dd4129bda5c0699a5351af1f63e78c9143f3f4e2e2df4cb0013ad1c5cb3105e64d286"
+        },
+        {
+          "id": "l10-q5",
+          "prompt": "Why do researchers look beyond average income when comparing quality of life across regions?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Quality of life depends only on average January temperature"
+            },
+            {
+              "id": "B",
+              "text": "Health, schools, housing, and safety also matter"
+            },
+            {
+              "id": "C",
+              "text": "Income numbers are never recorded in Canada"
+            },
+            {
+              "id": "D",
+              "text": "Only large cities have measurable incomes"
+            }
+          ],
+          "answerHash": "e36de186c3bc1c3be841a9a5",
+          "sealed": "b112c59b8f915a61b4ce9187133c8ebff6d279a36e29c71c7460e3d478c3be398a02d6a8c80b6c3d3e82dbdcc3de78ca5438ae59dff1ae9b7233eaf860f6bae7e9b4f9adca95d03b7c45a4e5046d05d40775a3c5e54ac9d4ec19ca7e3bf8110090d34cd183c991e474362d943edb"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-10-practice.xlsx",
+          "name": "lesson-10-practice.xlsx",
+          "downloadName": "lesson-10-practice.xlsx",
+          "bytes": 5676,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-10-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-10-answers.xlsx",
+          "name": "lesson-10-answers.xlsx",
+          "downloadName": "lesson-10-answers.xlsx",
+          "bytes": 5719,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-10-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l10-tryit",
+        "title": "Try it: Calculate budget balances and inflation",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-10-practice.xlsx</strong> (sheet <strong>Budgets</strong>) or print it on paper.</p><ol><li>Calculate the six SAMPLE budget, trade, inflation, and savings figures in column C.</li><li>Check cell C12 (sum of Town A and Town B balances) against <strong>lesson-10-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 11,
+      "title": "People, Land, Resources, and Environmental Stewardship",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.6,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 391,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Distinguish renewable from non-renewable resources, read Canadian demographic patterns, and weigh stewardship trade-offs neutrally.",
+      "sections": [
+        {
+          "id": "resources",
+          "title": "Two kinds of natural resources",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canada's jobs and trade rely on resources from the land and water:</p><ul><li><strong>Renewable resources</strong> can grow back or refill in a human life if cared for well. Examples are <strong>replanted forests</strong>, <strong>wind</strong>, <strong>sun</strong>, <strong>river power</strong>, and <strong>fish</strong>.</li><li><strong>Non-renewable resources</strong> come in set amounts and take millions of years to form. Examples are <strong>oil</strong>, <strong>natural gas</strong>, <strong>coal</strong>, <strong>potash</strong>, and <strong>metals</strong>. Once used, they do not refill soon.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l11-resources-stewardship",
+              "src": "media/caec-social-studies-practice/l11-resources-stewardship.svg",
+              "alt": "Two cards comparing renewable and non-renewable resources and urban-rural demographics with sustainability, community trade-offs, and sense of place.",
+              "caption": "Renewable vs non-renewable resources, demographics, and environmental stewardship.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice summary — resources, demographics, and stewardship."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "demographics",
+          "title": "Where people live and why they move",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p><strong>Demographics</strong> counts how many people live in a place, their ages, and where they move. Over 80% of people in Canada live in cities and towns near the south border. <strong>Rural</strong> towns play a huge role in farms, ranches, timber, energy, and local food.</p><p>People move <strong>to</strong> Canada or <strong>within</strong> Canada for jobs, school, family, safety, or lower rent. Alberta often grows fast when farm, energy, and building jobs open up.</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "stewardship",
+          "title": "Caring for land and weighing trade-offs",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p><strong>Sustainability</strong> means meeting our needs today while leaving clean land and water for future kids. <strong>Stewardship</strong> means taking wise care of soil, air, streams, and wildlife.</p><p>Land-use items often show <strong>trade-offs</strong>. A new mine, wind farm, pipe, or road can bring local jobs and tax cash. It can also affect grass, water, or local talks. Read both sides calmly and stick to the facts in the source.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l11-c1",
+              "prompt": "Which pair contains ONLY renewable natural resources?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Natural gas and potash"
+                },
+                {
+                  "id": "B",
+                  "text": "Wind energy and hydroelectric river power"
+                },
+                {
+                  "id": "C",
+                  "text": "Coal and solar energy"
+                },
+                {
+                  "id": "D",
+                  "text": "Crude oil and managed timber"
+                }
+              ],
+              "answerHash": "6e710c1b19ad25c49e13fb04",
+              "sealed": "04243d422277b005be6578d04995a850b7258160556d56c2a1d9f860f2263c8896253f76301a2949e15f0ca920b5d2c7bb5ad8a8eb00441b89af32951c82a9a06d785a33685f7ba021528c063afc64a8e9c4c8e711b2d45ba8ed5e9a2c91a0272cd6da298ce7fc"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Weigh a neutral community resource trade-off",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Weigh a neutral community resource trade-off",
+              "problem": "A SAMPLE town report states: \"A new solar and battery site near town would create 25 construction jobs and $80,000 a year in local property taxes, while taking 40 acres of pasture out of grazing.\" What does the report show?",
+              "steps": [
+                "List the economic benefit in the source: 25 construction jobs and $80,000/year in taxes.",
+                "List the land-use cost in the source: 40 acres removed from pasture grazing.",
+                "Keep your reading neutral: the report presents a real local trade-off, not a one-sided claim."
+              ],
+              "result": "The report shows both local economic gains and a land-use trade-off that council and residents must weigh."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can tell renewable resources apart from non-renewable resources.</li><li>I can describe urban vs rural population patterns and reasons people migrate within or to Canada.</li><li>I can read resource and sustainability trade-offs neutrally without taking a partisan side.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Statistics Canada — Official Data Portal",
+          "url": "https://www.statcan.gc.ca/en/start"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l11-q1",
+          "prompt": "Which resource is non-renewable because it takes millions of years to form and does not refill quickly?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Replanted timber forest"
+            },
+            {
+              "id": "B",
+              "text": "Wind energy"
+            },
+            {
+              "id": "C",
+              "text": "Hydroelectric river flow"
+            },
+            {
+              "id": "D",
+              "text": "Crude oil"
+            }
+          ],
+          "answerHash": "74a521da3f69ff70f382636c",
+          "sealed": "0b2bf24e1c543e7f915d57e5b612e6e761155f82c5c218f92a831735b6b423230b01c03dbb66d48b6fa293d57e368739a370bbb84757a10f0a328073838dad357dbfe52126eee0004cce8995000c6fe824d50e539279a73e090fabd6b1a6f243b26be36f5e6a50c6dc7afc953dbc75e8571d"
+        },
+        {
+          "id": "l11-q2",
+          "prompt": "Where do more than 80% of Canadians live today?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Equally spread across every square kilometre of land"
+            },
+            {
+              "id": "B",
+              "text": "In Arctic tundra communities north of the treeline"
+            },
+            {
+              "id": "C",
+              "text": "On offshore fishing islands in Hudson Bay"
+            },
+            {
+              "id": "D",
+              "text": "In urban areas near the south border"
+            }
+          ],
+          "answerHash": "f4a582cc07565b10de79c082",
+          "sealed": "86a434c46b8721010331f543a3fa8434d6b57210aee31ed8cbad2a083640612b63a187263938f29979770875321d38057b74aa1757fc116af6933f2dcf234aeaa85d4fc0b4610bcac65eb4d6691dafc6de26ed98cb0d9c3dd16f4c00ec7d601237247b8661334d523a1dd70659195d852b084b16a23b84af30b4b15835025fb8"
+        },
+        {
+          "id": "l11-q3",
+          "prompt": "What does \"sustainability\" mean in geography and environmental studies?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Using up every natural resource as fast as possible"
+            },
+            {
+              "id": "B",
+              "text": "Moving every rural town into one large city"
+            },
+            {
+              "id": "C",
+              "text": "Meeting today's needs without harming the future"
+            },
+            {
+              "id": "D",
+              "text": "Halting all farming, forestry, and construction permanently"
+            }
+          ],
+          "answerHash": "db501854ad2cd62dce5a717c",
+          "sealed": "c6cdedfe41dcd4c5cc52a0a467a7754e9f986707444d39a4279b832e5e45f6fec41aa082383f8272207c1026eac5d204b1b70da0ddc7a380e978817d8c85470a87788925e4c1f7caf3712321e16992eb24a37f10ef44c20d083f0ce155ed09276426178cfdf384f87ed469d43d7db03a16e0cd8b0cc8"
+        },
+        {
+          "id": "l11-q4",
+          "prompt": "Why do people commonly move within Canada (internal migration), such as moving to Alberta?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "For jobs, education, family ties, or housing affordability"
+            },
+            {
+              "id": "B",
+              "text": "Because federal passports are required to cross provincial borders"
+            },
+            {
+              "id": "C",
+              "text": "Only to escape winter weather"
+            },
+            {
+              "id": "D",
+              "text": "Because provinces forbid residents from staying more than five years"
+            }
+          ],
+          "answerHash": "a6ccb6850bf8ac4a69a1b859",
+          "sealed": "f3079281bebd97c2e2e038dfa03db5e098c1eda1aa22c9d24f20ad809da22115024f30faf581029fe3579fdadce3b6bf6d42282d8a4e532f46f634c403bc5d760b2a59d8c35b653f6b523f6f4caf9b6e5c4dd7295dc2640d150d3beef8308385e3d670d462491b3b611717faa5e7d3677b0e4db271"
+        },
+        {
+          "id": "l11-q5",
+          "prompt": "How should a Social Studies reader approach a source describing a proposed mine or wind farm?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Ignore the local community's perspective completely"
+            },
+            {
+              "id": "B",
+              "text": "Weigh both benefits and land-use trade-offs"
+            },
+            {
+              "id": "C",
+              "text": "Pick whichever side uses the loudest headline"
+            },
+            {
+              "id": "D",
+              "text": "Ignore all numbers and assume every project is either all good or all bad"
+            }
+          ],
+          "answerHash": "7b45f415bebca50bfd6debb4",
+          "sealed": "7deff0e6263fff453a95cafeefaf5daac4b9a70d45c27fa1db067d57f6666077490c6a4e9ded98b9c4e25408cd271346e67a88eb3368844fb7ff7829b675ae0127f5dea6954aaf75bce245641369ae870e32f17de3a2d1e573a2e0f342d986138f40a6cd55b830955f664c"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-11-practice.xlsx",
+          "name": "lesson-11-practice.xlsx",
+          "downloadName": "lesson-11-practice.xlsx",
+          "bytes": 5533,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-11-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-11-answers.xlsx",
+          "name": "lesson-11-answers.xlsx",
+          "downloadName": "lesson-11-answers.xlsx",
+          "bytes": 5579,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-11-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l11-tryit",
+        "title": "Try it: Classify renewable and non-renewable resources",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-11-practice.xlsx</strong> (sheet <strong>Resources</strong>) or print it on paper.</p><ol><li>Label each of the six resources as <strong>Renewable</strong> or <strong>Non-renewable</strong> in column C.</li><li>Check cell C12 (count of Renewable rows) against <strong>lesson-11-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 12,
+      "title": "Global Connections, Media Literacy, and Full Exam-Day Strategy",
+      "minutes": 36,
+      "minutesBreakdown": {
+        "reading": 3.3,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 498,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Evaluate media claims and global civic connections, apply elimination strategies, and plan a calm 90-minute CAEC Social Studies sitting.",
+      "sections": [
+        {
+          "id": "global-media",
+          "title": "Global connections and media literacy",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canada connects with the world through international trade, the <strong>United Nations (UN)</strong>, humanitarian aid, climate and environmental agreements, and global migration. Events far away — such as a shipping delay or global food shortage — can reach Canadian store shelves and local jobs.</p><p>In daily life and on the CAEC test, <strong>media literacy</strong> helps you judge whether a claim is solid:</p><ul><li><strong>Check who published it:</strong> Is it an official statistical agency, a news outlet naming its sources, or an anonymous social post?</li><li><strong>Check the evidence:</strong> Does it cite dates, records, or data tables, or rely on emotional headlines?</li><li><strong>Watch for extreme words:</strong> Statements using <em>always</em>, <em>never</em>, <em>every</em>, or <em>only</em> are easy to disprove with a single exception.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l12-global-pacing",
+              "src": "media/caec-social-studies-practice/l12-global-pacing.svg",
+              "alt": "Four numbered cards explaining how to check sources, watch for extreme words, pace at 2 minutes per question with 10 minutes left, and answer every question.",
+              "caption": "Media-check habits and a calm 90-minute pacing plan for the 40-question CAEC Social Studies test.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — CAEC Social Studies exam-day pacing plan."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "elimination",
+          "title": "How to handle tough source questions",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>When a CAEC question feels tricky, do not rush into a guess:</p><ol><li><strong>Re-read the exact question stem.</strong> Make sure you did not miss a word like <em>not</em>, <em>most</em>, or <em>according to the table</em>.</li><li><strong>Cross out two clear mismatches.</strong> Eliminate choices that contradict the source or bring in outside opinions not mentioned in the text.</li><li><strong>Compare the final two choices.</strong> Pick the one directly backed by a date, number, map label, or sentence in the source.</li><li><strong>Flag and move on</strong> if a single item takes more than 2.5 minutes. Come back with fresh eyes during your final 10 minutes.</li></ol>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "exam-day",
+          "title": "Know your pass marks and next steps",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Keep two numbers clear before test day:</p><ul><li><strong>Official CAEC Social Studies test:</strong> <strong>40 questions</strong>, <strong>90 minutes</strong>, <strong>55% minimum pass mark</strong> (at least 22 right out of 40). You may rewrite once per calendar month, up to 3 times per calendar year.</li><li><strong>LearnHere final practice review:</strong> <strong>30 questions</strong>, <strong>70% pass mark</strong> (at least 21 right out of 30) to print your Range Road Technologies practice certificate.</li></ul><p>Remember: this course is unofficial practice only. Always confirm booking steps, ID rules, and fees on <strong>alberta.ca</strong> before test day.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l12-c1",
+              "prompt": "On a 40-question official CAEC Social Studies test, what is the minimum number of correct answers needed to reach the 55% pass mark?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "20 correct answers"
+                },
+                {
+                  "id": "B",
+                  "text": "32 correct answers"
+                },
+                {
+                  "id": "C",
+                  "text": "22 correct answers"
+                },
+                {
+                  "id": "D",
+                  "text": "28 correct answers"
+                }
+              ],
+              "answerHash": "84e96cc071a16281d1f769c0",
+              "sealed": "8d53b81e030ad27849c3386d7fa248bf0f7ae22fbca540edfc3ccc2ab3c66516e376ef59634adbb59f51b2b2dbc4f766beb9477b01f92d8cdb9cad8651262e5edd7d7c0464d98d7f29b569a4ed6101b734bd54fc2450337d7595efbf8a41a969522545"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Eliminate extreme choices on a media claim",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Eliminate extreme choices on a media claim",
+              "problem": "A SAMPLE table shows that renewable electricity grew from 15% to 24% of a province's power mix over five years. Choice A says: \"All fossil fuels have been completely replaced.\" Choice B says: \"Renewable electricity increased its share by 9 percentage points.\" Which choice is supported?",
+              "steps": [
+                "Spot the extreme word in Choice A (\"All\" and \"completely\"). 24% is far below 100%, so Choice A is false.",
+                "Check Choice B with subtraction: 24% − 15% = 9 percentage points.",
+                "Confirm Choice B matches the table without adding outside claims."
+              ],
+              "result": "Choice B is directly supported by the table."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can check a media claim by looking at its source, evidence, and extreme wording.</li><li>I can eliminate unsupported choices and pace 40 questions calmly across 90 minutes.</li><li>I know the difference between the official 55% CAEC pass mark and LearnHere's 70% practice certificate mark.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — Canadian Adult Education Credential",
+          "url": "https://www.alberta.ca/canadian-adult-education-credential"
+        },
+        {
+          "label": "Alberta.ca — How to earn your CAEC",
+          "url": "https://www.alberta.ca/how-to-earn-your-caec"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        },
+        {
+          "label": "Alberta.ca — Supporting Diverse Learners",
+          "url": "https://www.alberta.ca/supporting-diverse-learners"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l12-q1",
+          "prompt": "Which habit best helps you check whether an online news post about Canadian taxes is reliable?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Read only the first three words of the caption"
+            },
+            {
+              "id": "B",
+              "text": "Check the publisher and cited data"
+            },
+            {
+              "id": "C",
+              "text": "Share it immediately if the headline sounds dramatic"
+            },
+            {
+              "id": "D",
+              "text": "Trust it automatically because it has many likes"
+            }
+          ],
+          "answerHash": "586669d3dfdf03c174e2ae4d",
+          "sealed": "939a257530fac1b8279dca810b0f75dd24a6d19076c818e88906932c71c6ad2a11b61aa593542fe977cc21ad6f21c3d7f6322238ebfff53ba532795570654589ef689d407e9e8a8f0f8707a722c7d8335b0ab783d2ad228789f5ee541ec55fb1309246a8ad23ab9a89c7ec28b7e2b05b3a84ec56159f63fd87e45e637da60f46a13fffba42"
+        },
+        {
+          "id": "l12-q2",
+          "prompt": "Why are answer choices containing extreme words like \"always\", \"never\", or \"completely\" often wrong on source questions?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "One exception disproves an extreme claim"
+            },
+            {
+              "id": "B",
+              "text": "Test makers only use extreme words for math formulas"
+            },
+            {
+              "id": "C",
+              "text": "Extreme words are banned in Canadian English spelling"
+            },
+            {
+              "id": "D",
+              "text": "Correct answers never contain verbs"
+            }
+          ],
+          "answerHash": "3fc62f50812f99ffd2415370",
+          "sealed": "d7f10086dfbda9079e6a8b3fe8761a21a4bcbd6d02cb661b55ea0a97bbd43bd10d0814511a5511d0125eef56b87beb3d979c85ac4a18c4e03c401ce8e2d5cf0eb1708e99178d0772343dbdc1cf059cc55aadb44fa962ab163aed8405eca7aee51ef5891fedc73634c9704aa1"
+        },
+        {
+          "id": "l12-q3",
+          "prompt": "On the 40-question official CAEC Social Studies test, how many correct answers reach the 80% Exceeds Minimum Standard band?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "36 correct answers"
+            },
+            {
+              "id": "B",
+              "text": "28 correct answers"
+            },
+            {
+              "id": "C",
+              "text": "32 correct answers"
+            },
+            {
+              "id": "D",
+              "text": "22 correct answers"
+            }
+          ],
+          "answerHash": "18f1b56dd71bc4906d542fff",
+          "sealed": "f60a1541bc2f229ec6c11a25a873401e1db05e5ac071614125ed73780f8075de6aecdccef19a3897eb5fcd22424fbb1580da0ddcd42cfd1bb3fc46c3ebb4034aad5c29b7d8b2813207b954db08f3aa3caa1eb43a77f3fda125c5d4b92fee"
+        },
+        {
+          "id": "l12-q4",
+          "prompt": "If you get stuck on a difficult source question for more than 2.5 minutes during the 90-minute test, what is the smartest move?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Switch to a different subject test right away"
+            },
+            {
+              "id": "B",
+              "text": "Pick a choice, flag it, and move on"
+            },
+            {
+              "id": "C",
+              "text": "Spend 15 minutes staring at it until every other question runs out of time"
+            },
+            {
+              "id": "D",
+              "text": "Leave it blank permanently and close the browser"
+            }
+          ],
+          "answerHash": "c2f3ad689eef390be0e1c02e",
+          "sealed": "a04922a4c08419d8165a40df3386e4ef6c954982fdbe7a880cc38d8ce999f7be7b89efefcb8d4ff5c445a75f8389e0df2d38df232def46e672c059f43182c4fdde5e8bfa6d21a9edfe4fa70272fd02d6df50172091f6c0046f6b08ff8992bfcb5e4bcdd9cb0ab164fb1d5bb2f70bbf19aadbcafb65b98f904109204517580dcdb2"
+        },
+        {
+          "id": "l12-q5",
+          "prompt": "How does Canada participate in global affairs beyond international trade?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "By running local school boards in other nations"
+            },
+            {
+              "id": "B",
+              "text": "By setting municipal parking bylaws in foreign cities"
+            },
+            {
+              "id": "C",
+              "text": "By printing foreign currencies for neighbouring countries"
+            },
+            {
+              "id": "D",
+              "text": "Through United Nations work, humanitarian aid, peacekeeping, and international agreements"
+            }
+          ],
+          "answerHash": "9e66b15de438423320384051",
+          "sealed": "88eab604b1be3642470182e1f5906b8c8bb3992889d5059f4fde8d3a00f07882c13bf6096a1c7f4a8c4bba67bcdfc79f8e4e04f81e52fcdc966603750d1f35d3534c25b9bec118358adc351e168ca831a534feaa0adf594b676ddc85c86ddf6a5c9ec49e5791a0a8c00ee37faee99fca57e85f2aa610b4a5c390db83e2193ff2ffce32b99492"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-12-practice.xlsx",
+          "name": "lesson-12-practice.xlsx",
+          "downloadName": "lesson-12-practice.xlsx",
+          "bytes": 5630,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-12-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-social-studies-practice/lesson-12-answers.xlsx",
+          "name": "lesson-12-answers.xlsx",
+          "downloadName": "lesson-12-answers.xlsx",
+          "bytes": 5669,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-12-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l12-tryit",
+        "title": "Try it: Verify your exam-day score and pacing targets",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-12-practice.xlsx</strong> (sheet <strong>ExamPlan</strong>) or print it on paper.</p><ol><li>Fill in the six score, pacing, and rewrite targets in column C.</li><li>Check your verification sum in cell C12 against <strong>lesson-12-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    }
+  ],
+  "projects": {
+    "title": "Projects",
+    "intro": "<p>These two projects bring together skills from across the course. They are extra practice and do not change your certificate. Each project includes a practice workbook (.xlsx), a matching answer workbook (.xlsx), and a printable Word sheet (.docx). Every town council notice, local letter, and data table in these projects is made up and marked SAMPLE.</p>",
+    "projects": [
+      {
+        "id": "p1-timeline-source-pack",
+        "title": "Historical Timeline and Source-Bias Analysis Pack",
+        "kind": "tryIt",
+        "extra": true,
+        "project": true,
+        "instructions": "<p>Practise reading short sources the way the CAEC Social Studies test asks you to. You will sort primary and secondary sources, tell fact from opinion in two SAMPLE town letters, read a 5-point Canadian timeline, and match causes to effects. Use skills from Lessons 1 to 6. This is unofficial practice only.</p><ol><li>Print the Word sheet (project-1-timeline-source-sheet.docx) or open project-1-timeline-source-practice.xlsx.</li><li>Complete the Source_Sort sheet by marking each source as Primary or Secondary and Fact or Opinion.</li><li>Complete the Timeline_Cause sheet by finding the span in years between events and matching each cause to its result.</li><li>Check your answers against project-1-timeline-source-answers.xlsx and review any lesson where you missed more than one row.</li></ol>",
+        "answers": [],
+        "minutes": 35,
+        "files": [
+          {
+            "href": "../../../practice/caec-social-studies-practice/project-1-timeline-source-practice.xlsx",
+            "name": "project-1-timeline-source-practice.xlsx",
+            "downloadName": "project-1-timeline-source-practice.xlsx",
+            "bytes": 6565,
+            "kind": "Excel workbook (.xlsx)",
+            "label": "Practice file: project-1-timeline-source-practice.xlsx",
+            "solved": false
+          },
+          {
+            "href": "../../../practice/caec-social-studies-practice/project-1-timeline-source-answers.xlsx",
+            "name": "project-1-timeline-source-answers.xlsx",
+            "downloadName": "project-1-timeline-source-answers.xlsx",
+            "bytes": 6654,
+            "kind": "Excel workbook (.xlsx) · answer file",
+            "label": "Answer file: project-1-timeline-source-answers.xlsx",
+            "solved": true
+          },
+          {
+            "href": "../../../practice/caec-social-studies-practice/project-1-timeline-source-sheet.docx",
+            "name": "project-1-timeline-source-sheet.docx",
+            "downloadName": "project-1-timeline-source-sheet.docx",
+            "bytes": 37451,
+            "kind": "Word document (.docx)",
+            "label": "Practice file: project-1-timeline-source-sheet.docx",
+            "solved": false
+          }
+        ]
+      },
+      {
+        "id": "p2-civics-economics-map-pack",
+        "title": "Canadian Civics, Economics, and Regional Comparison Pack",
+        "kind": "tryIt",
+        "extra": true,
+        "project": true,
+        "instructions": "<p>Bring together Canadian government, basic economics, and regional map reading for SAMPLE Alberta town council and household data. You will sort services by level of government, calculate a small town budget balance and inflation impact, and compare regional population and distance on a scale map. Use skills from Lessons 7 to 11.</p><ol><li>Open project-2-civics-economics-practice.xlsx or print project-2-civics-economics-sheet.docx.</li><li>Complete the Civics_Budget sheet by sorting federal, provincial, and municipal services and checking the SAMPLE town budget total.</li><li>Complete the Regions_Data sheet by converting map centimetres to kilometres using a 1 cm = 500 km scale and comparing regional figures.</li><li>Check your work against project-2-civics-economics-answers.xlsx before taking Lesson 12 and the final review.</li></ol>",
+        "answers": [],
+        "minutes": 40,
+        "files": [
+          {
+            "href": "../../../practice/caec-social-studies-practice/project-2-civics-economics-practice.xlsx",
+            "name": "project-2-civics-economics-practice.xlsx",
+            "downloadName": "project-2-civics-economics-practice.xlsx",
+            "bytes": 6482,
+            "kind": "Excel workbook (.xlsx)",
+            "label": "Practice file: project-2-civics-economics-practice.xlsx",
+            "solved": false
+          },
+          {
+            "href": "../../../practice/caec-social-studies-practice/project-2-civics-economics-answers.xlsx",
+            "name": "project-2-civics-economics-answers.xlsx",
+            "downloadName": "project-2-civics-economics-answers.xlsx",
+            "bytes": 6536,
+            "kind": "Excel workbook (.xlsx) · answer file",
+            "label": "Answer file: project-2-civics-economics-answers.xlsx",
+            "solved": true
+          },
+          {
+            "href": "../../../practice/caec-social-studies-practice/project-2-civics-economics-sheet.docx",
+            "name": "project-2-civics-economics-sheet.docx",
+            "downloadName": "project-2-civics-economics-sheet.docx",
+            "bytes": 37365,
+            "kind": "Word document (.docx)",
+            "label": "Practice file: project-2-civics-economics-sheet.docx",
+            "solved": false
+          }
+        ]
+      }
+    ],
+    "sources": []
+  },
+  "media": {
+    "frameClass": "frame frame-wide",
+    "src": "media/course-caec-social-studies.svg",
+    "srcset": "",
+    "sizes": "(max-width: 720px) 100vw, 40rem",
+    "width": 1280,
+    "height": 853,
+    "alt": "A clean graphic showing a stylized map of Canadian regions, a timeline bar, and a three-branch government chart on cream paper."
+  },
+  "tutorGuide": {
+    "calpCategory": "lfl",
+    "category": "LFL · CAEC Preparation",
+    "note": "Unofficial practice only. This course has no official CAEC questions, is not the CAEC test, and is not connected to the CAEC program, its test provider, or Alberta Education. Finishing it does not mean the learner will pass the CAEC. Content is strictly neutral study practice, not legal, immigration, or political advice. Confirm current test rules on alberta.ca.",
+    "sessions": [
+      {
+        "lessons": [
+          1,
+          2
+        ],
+        "together": "Review the CAEC Social Studies format (40 questions, 90 minutes, 55% pass mark). Read one short SAMPLE letter together and separate one clear fact from one opinion.",
+        "solo": "Lessons 1–2 practice workbooks and quizzes."
+      },
+      {
+        "lessons": [
+          3,
+          4
+        ],
+        "together": "Trace a map legend, compass rose, and 1 cm = 500 km scale bar together. Read one Canadian timeline and ask which event came first and what caused what.",
+        "solo": "Lessons 3–4 workbooks and lesson quizzes."
+      },
+      {
+        "lessons": [
+          5,
+          6
+        ],
+        "together": "Talk through Treaty 6, 7, and 8 context in Alberta and the 1867 Confederation timeline using neutral, respectful wording. Practice pointing to evidence inside the text.",
+        "solo": "Lessons 5–6 workbooks and Project 1 (Timeline and Source-Bias Analysis Pack)."
+      },
+      {
+        "lessons": [
+          7,
+          8,
+          9
+        ],
+        "together": "Sort five everyday services (snow clearing, schools, passports, parks, highways) into municipal, provincial, and federal levels. Then walk through one supply-and-demand price shift.",
+        "solo": "Lessons 7–9 workbooks and quizzes."
+      },
+      {
+        "lessons": [
+          10,
+          11,
+          12
+        ],
+        "together": "Read one SAMPLE budget and inflation table together, discuss one renewable vs non-renewable trade-off, and set a calm 90-minute pacing plan (about 2 minutes per question).",
+        "solo": "Lessons 10–12 workbooks, Project 2, and the 30-question final review."
+      }
+    ],
+    "prompts": [
+      "Which kind of source feels easiest to read now (maps, timelines, tables, or short passages), and which one still takes extra time?",
+      "How did using the three-step routine (title first, question second, evidence third) change the way you pick an answer?",
+      "What is your next real-life goal after earning your CAEC — a college program, a trade, or a new job?"
+    ],
+    "aloudTask": "The learner picks one short source or chart from today's lesson, reads the title and labels aloud, states what the question is asking in their own words, and points to the exact line or bar that proves their answer.",
+    "stuck": [
+      {
+        "text": "The learner guesses from memory instead of reading the source on screen.",
+        "links": [
+          [
+            "../lesson-1/",
+            "Lesson 1"
+          ],
+          [
+            "../../../practice/caec-social-studies-practice/lesson-01-practice.xlsx",
+            "Lesson 1 workbook"
+          ]
+        ],
+        "action": "Cover the four choices first. Ask the learner to name the source title and one key fact before looking at A, B, C, or D."
+      },
+      {
+        "text": "Fact vs opinion or bias questions feel confusing when a writer sounds confident.",
+        "links": [
+          [
+            "../lesson-2/",
+            "Lesson 2"
+          ],
+          [
+            "../../../practice/caec-social-studies-practice/lesson-02-answers.xlsx",
+            "Lesson 2 answers"
+          ]
+        ],
+        "action": "Test one sentence at a time: ask 'Can we check this with a record or number?' If yes, it is a fact; if it judges value, it is an opinion."
+      },
+      {
+        "text": "Map scales, compass directions, or Canadian regions get mixed up.",
+        "links": [
+          [
+            "../lesson-3/",
+            "Lesson 3"
+          ],
+          [
+            "../../../practice/caec-social-studies-practice/lesson-03-answers.xlsx",
+            "Lesson 3 answers"
+          ]
+        ],
+        "action": "Point to the compass rose (N-E-S-W) and trace the scale bar with a finger before multiplying centimetres by kilometres."
+      },
+      {
+        "text": "Federal, provincial, and municipal powers overlap in the learner's mind.",
+        "links": [
+          [
+            "../lesson-7/",
+            "Lesson 7"
+          ],
+          [
+            "../lesson-8/",
+            "Lesson 8"
+          ]
+        ],
+        "action": "Use three anchors: local street (municipal), province-wide schools and health (provincial), and whole-country border or defence (federal)."
+      },
+      {
+        "text": "Supply, demand, or inflation tables look like heavy math, or .xlsx files will not open.",
+        "links": [
+          [
+            "../lesson-9/",
+            "Lesson 9"
+          ],
+          [
+            "../lesson-10/",
+            "Lesson 10"
+          ],
+          [
+            "../#what-you-need",
+            "What you need"
+          ]
+        ],
+        "action": "Use everyday grocery or gas prices to show direction (up or down) first, and print the Word sheets if spreadsheets are not available."
+      }
+    ]
+  }
+}
