@@ -7535,5 +7535,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a job search, with a résumé, a posting and a checklist."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches Canadian job-search tools (résumés, cover letters, Job Bank and interviews). It does not guarantee employment and is not legal or immigration advice.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "List six practical skills from paid work, volunteering or family life, underline keywords in one real local job posting and outline a clean Canadian résumé.",
+    "solo": "Lessons 1–3 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Draft a short 3-paragraph cover letter tailored to one posting, walk through searching Job Bank safely and review how local networks and LinkedIn work in smaller communities.",
+    "solo": "Lessons 4–6 practice files. Save two real postings that fit your skills."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Prepare a clean reference sheet (confirming you ask permission first), and build two STAR interview stories (Situation, Task, Action, Result) aloud.",
+    "solo": "Lessons 7–9 practice files. Contact two people to ask if they can be references."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Role-play two tricky interview questions (such as an employment gap or weakness), draft a brief thank-you note and review what to check in a written job offer.",
+    "solo": "Lessons 10–12 practice files. Practise answering two interview questions aloud."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Outline a simple first-90-days checklist for a new job and build a realistic weekly search routine the learner can keep up without burning out.",
+    "solo": "Lessons 13–14 practice files and the three longer projects."
+   }
+  ],
+  "prompts": [
+   "What kind of local or remote work are you aiming for, and which skills from past jobs or volunteering carry over?",
+   "Which step of job searching feels hardest right now — writing the résumé, applying online or talking in an interview?",
+   "Who are two or three people in your community or past workplaces who know your work ethic well?"
+  ],
+  "aloudTask": "The tutor asks one behavioural interview question ('Tell me about a time you solved a problem at work'); the learner answers aloud in 60–90 seconds using the STAR pattern.",
+  "stuck": [
+   {
+    "text": "The learner feels they have 'nothing to put' on a résumé after time away from paid work.",
+    "action": "Use Lesson 1 to pull real transferable skills from caregiving, volunteering, farm or home work and seasonal jobs before opening a template.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ]
+    ]
+   },
+   {
+    "text": "The learner sends the exact same résumé to every posting without matching keywords.",
+    "action": "Print or view one job posting beside the résumé and highlight 5 words from the posting to reflect honestly in the summary and bullet points.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../../../practice/job-search-canada/lesson-02-answers.docx",
+      "Lesson 2 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Interview answers either run too short ('I'm a hard worker') or ramble off track.",
+    "action": "Write four short cue words on paper (S, T, A, R) from Lesson 9 and practise telling one story in four plain sentences.",
+    "links": [
+     [
+      "../lesson-9/",
+      "Lesson 9"
+     ],
+     [
+      "../lesson-10/",
+      "Lesson 10"
+     ]
+    ]
+   },
+   {
+    "text": "The learner includes personal details that do not belong on a Canadian résumé (photo, SIN, birth date).",
+    "action": "Review the Lesson 3 Canadian résumé checklist together and remove private details that could create privacy or bias risks.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .docx or .xlsx practice files.",
+    "action": "Open them in Word/Excel, LibreOffice or Google Docs/Sheets. Résumé outlines and STAR stories can also be drafted on paper first.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

@@ -7019,5 +7019,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a lease with a signature line, a small house and a key on a tag."
+ },
+ "tutorGuide": {
+  "calpCategory": "none",
+  "category": "Community learning · Tutor companion",
+  "note": "This course gives general legal information about Alberta's Residential Tenancies Act (agreements, deposits, inspections, repairs, notices and RTDRS). It is not legal advice and does not cover mobile-home pads. For your own situation, contact CPLEA, a legal clinic or a lawyer.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Check when Alberta's Residential Tenancies Act applies (and when sharing a kitchen/bath with the landlord falls outside it), and compare fixed-term vs periodic leases.",
+    "solo": "Lessons 1–3 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Review security deposit limits, interest and return rules, and walk through a move-in/move-out inspection report checklist together.",
+    "solo": "Lessons 4–6 workbooks. Note why dated photos and signed inspection reports matter."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Check Alberta rent-increase notice periods, minimum housing standards for repairs, and landlord entry notice and privacy rules.",
+    "solo": "Lessons 7–9 workbooks. Practise spotting proper vs improper entry notice."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Review roommate/subletting basics, proper written notice to end a periodic tenancy and what different eviction notices mean in Alberta.",
+    "solo": "Lessons 10–12 workbooks. Check notice-day counting on a sample calendar."
+   },
+   {
+    "lessons": [
+     13,
+     14
+    ],
+    "together": "Practise writing a calm, factual repair request letter on paper, and review how the RTDRS, CPLEA and Alberta legal clinics work if a problem is not solved.",
+    "solo": "Lessons 13–14 workbooks and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Which part of renting in Alberta has caused the most questions for you — leases, damage deposits, repairs, rent increases or notice dates?",
+   "Why is putting repair requests and inspection notes in writing (with dates) so helpful for both tenant and landlord?",
+   "Where would you check the current Alberta rule or get free legal information if a tenancy issue came up?"
+  ],
+  "aloudTask": "Using a sample scenario from Lesson 13 (such as a leaking tap or broken heater), the learner states the plain facts aloud — what is broken, when it started and what they are asking for — before writing a short polite note.",
+  "stuck": [
+   {
+    "text": "The learner asks the tutor to tell them what to do in an active dispute or eviction.",
+    "action": "Explain clearly that tutors cannot give legal advice; point directly to CPLEA (landlordandtenant.org), RTDRS and Alberta legal clinics in Lessons 13–14.",
+    "links": [
+     [
+      "../lesson-13/",
+      "Lesson 13"
+     ],
+     [
+      "../lesson-14/",
+      "Lesson 14"
+     ]
+    ]
+   },
+   {
+    "text": "The learner thinks the Residential Tenancies Act covers every rental, including renting a room in a landlord's own home.",
+    "action": "Review Lesson 1 together to check the main exclusions (shared kitchen/bath with the landlord, mobile-home sites) and confirm live pages on alberta.ca.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../../../practice/alberta-renting-tenant-rights/lesson-01-answers.xlsx",
+      "Lesson 1 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Counting notice days for ending a periodic tenancy or a rent increase causes confusion.",
+    "action": "Use a paper calendar together with Lesson 7 and Lesson 11 to count full tenancy months cleanly.",
+    "links": [
+     [
+      "../lesson-7/",
+      "Lesson 7"
+     ],
+     [
+      "../lesson-11/",
+      "Lesson 11"
+     ]
+    ]
+   },
+   {
+    "text": "Move-in inspection reports get skipped during a rushed move, leading to deposit disputes later.",
+    "action": "Walk through Lesson 5–6 together so the learner knows why completing both move-in and move-out inspection reports protects the deposit.",
+    "links": [
+     [
+      "../lesson-5/",
+      "Lesson 5"
+     ],
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, complete the inspection checklists and sample letters on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

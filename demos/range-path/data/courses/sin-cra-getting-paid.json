@@ -6882,5 +6882,130 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a SIN confirmation letter, a pay stub and a T4 slip."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course gives general Canadian information on SINs, first-day payroll forms (TD1/TD1AB), pay stubs, T4s, ROEs and CRA My Account. It is not tax, legal, payroll or immigration advice. Never enter a real SIN in any practice file. Borderline CCB/non-grant: your council coordinator decides placement.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "together": "Review when you must share a SIN (and when to say no), note 900-series temporary SIN rules and spot fake CRA or Service Canada scam messages together.",
+    "solo": "Lessons 1–4 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     5,
+     6,
+     7
+    ],
+    "together": "Walk through first-day payroll forms using sample data only (TD1 and TD1AB), and read a sample pay stub from gross pay down to net pay.",
+    "solo": "Lessons 5–7 workbooks. Never put a real SIN on a practice sheet."
+   },
+   {
+    "lessons": [
+     8,
+     9
+    ],
+    "together": "Identify CPP, CPP2, EI and income tax lines on a sample stub, compare direct deposit vs cheques and practise how to ask payroll politely about a pay error.",
+    "solo": "Lessons 8–9 workbooks. Practise checking one sample pay calculation."
+   },
+   {
+    "lessons": [
+     10,
+     11
+    ],
+    "together": "Read the key boxes on a sample T4 slip (noting the end-of-February employer deadline) and walk through what a Record of Employment (ROE) is used for.",
+    "solo": "Lessons 10–11 workbooks. Check what papers belong in a year-round tax folder."
+   },
+   {
+    "lessons": [
+     12,
+     13,
+     14
+    ],
+    "together": "Show the official canada.ca path to CRA My Account (never via search ads or text links), explain what a Notice of Assessment is and outline free local tax-clinic options.",
+    "solo": "Lessons 12–14 workbooks and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Which part of Canadian pay and tax paperwork feels most confusing — TD1 forms, pay-stub deductions, T4s or CRA My Account?",
+   "Who legitimately needs your Social Insurance Number, and how do you protect it?",
+   "What simple paper folder habit will keep your pay stubs, T4s and Notices of Assessment easy to find next spring?"
+  ],
+  "aloudTask": "Using a sample pay stub from Lesson 7 (never a personal stub), the learner reads gross pay, each deduction line and net pay aloud and explains what CPP and EI are for.",
+  "stuck": [
+   {
+    "text": "The learner tries to type their real SIN or bring personal tax filings for the tutor to file.",
+    "action": "Keep sessions strictly on the course's sample numbers; remind the learner never to type a real SIN into practice files and point to free CVITP community tax clinics for filing.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../lesson-13/",
+      "Lesson 13"
+     ]
+    ]
+   },
+   {
+    "text": "TD1 and TD1AB forms look intimidating on the first day of a new job.",
+    "action": "Walk through the Lesson 6 sample worksheet together line by line so the learner recognizes the basic personal amount and second-job checkbox.",
+    "links": [
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ],
+     [
+      "../../../practice/sin-cra-getting-paid/lesson-06-answers.xlsx",
+      "Lesson 6 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Gross pay vs net pay deductions (CPP, CPP2, EI, tax) cause surprise on the first paycheque.",
+    "action": "Trace one sample Lesson 7–8 pay stub with a pencil so the learner sees how each statutory deduction is calculated.",
+    "links": [
+     [
+      "../lesson-7/",
+      "Lesson 7"
+     ],
+     [
+      "../lesson-8/",
+      "Lesson 8"
+     ]
+    ]
+   },
+   {
+    "text": "Scam texts claiming 'CRA refund waiting' or 'SIN suspended' cause alarm.",
+    "action": "Review Lesson 4 & 12 together: close the text, never click the link, and type canada.ca directly into the browser to check official messages.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../lesson-12/",
+      "Lesson 12"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, check the sample pay-stub and T4 exercises on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }

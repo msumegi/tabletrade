@@ -552,5 +552,101 @@
   "player": {
     "estimatedMinutes": 41,
     "hoursLabel": "About 40 minutes in total: 5 short lessons of about 6 minutes each, plus the final quiz. Calculated from the word count (150 words a minute) and the activities. This is a short guide, not a full course."
+  },
+  "tutorGuide": {
+    "calpCategory": "none",
+    "category": "Community learning · Tutor companion",
+    "note": "This is a 5-lesson community safety short guide for rural Alberta winter travel. It is general safety information, not a driving school, licence program or emergency-response training.",
+    "sessions": [
+      {
+        "lessons": [
+          1,
+          2
+        ],
+        "together": "Check how to read 511 Alberta road reports and weather warnings before leaving town, and build a practical vehicle winter-kit checklist on paper.",
+        "solo": "Lessons 1–2 quizzes. Check what is currently in your vehicle trunk or cab."
+      },
+      {
+        "lessons": [
+          3,
+          4
+        ],
+        "together": "Talk through rural highway habits (stopping distance, drifting snow, black ice, fog and deer/moose at dusk) and when it is smarter to delay a trip.",
+        "solo": "Lessons 3–4 quizzes. Note one winter driving habit you want to tighten up."
+      },
+      {
+        "lessons": [
+          5
+        ],
+        "together": "Walk through the calm steps if stranded in a ditch or storm (staying with the vehicle, keeping the exhaust pipe clear, conserving fuel and calling for help).",
+        "solo": "Lesson 5 quiz and the short final quiz."
+      }
+    ],
+    "prompts": [
+      "What rural Alberta road conditions worry you most in winter — blowing snow, black ice, gravel roads or wildlife at dusk?",
+      "What three items are missing from your vehicle's winter emergency kit right now?",
+      "Who do you text or tell when you leave on a winter highway trip, and what is your rule for postponing a drive?"
+    ],
+    "aloudTask": "The learner walks through a 60-second pre-trip check aloud for a January highway drive in rural Alberta: weather check, 511 Alberta, fuel level, kit items and who knows their route.",
+    "stuck": [
+      {
+        "text": "The learner feels pressured to drive in poor visibility so they do not miss work or an appointment.",
+        "action": "Talk through Lesson 1 trip-planning habits: checking 511 Alberta early, leaving extra time and calling ahead before conditions worsen.",
+        "links": [
+          [
+            "../lesson-1/",
+            "Lesson 1"
+          ]
+        ]
+      },
+      {
+        "text": "Building a winter car kit sounds expensive.",
+        "action": "Use Lesson 2 to list low-cost household items first (warm blanket, extra mitts, flashlight, candle/matches, water, non-perishable snacks, shovel, sand or kitty litter).",
+        "links": [
+          [
+            "../lesson-2/",
+            "Lesson 2"
+          ]
+        ]
+      },
+      {
+        "text": "The learner is unsure how to handle black ice or sudden whiteouts without slamming the brakes.",
+        "action": "Review the calm Lesson 3–4 steps together: ease off the gas, steer smoothly where you want to go and leave far more following distance.",
+        "links": [
+          [
+            "../lesson-3/",
+            "Lesson 3"
+          ],
+          [
+            "../lesson-4/",
+            "Lesson 4"
+          ]
+        ]
+      },
+      {
+        "text": "If stranded in a rural storm, the learner's instinct is to walk to the nearest farm or town.",
+        "action": "Emphasize Lesson 5 strongly: stay with the vehicle (it is shelter and easier to spot), crack a window slightly and keep the tailpipe clear of snow.",
+        "links": [
+          [
+            "../lesson-5/",
+            "Lesson 5"
+          ]
+        ]
+      },
+      {
+        "text": "The learner wants to test their recall before winter weather hits.",
+        "action": "Review the five lesson takeaways together and take the short final quiz as a friendly check.",
+        "links": [
+          [
+            "../final/",
+            "Final quiz"
+          ],
+          [
+            "../lesson-5/",
+            "Lesson 5"
+          ]
+        ]
+      }
+    ]
   }
 }
