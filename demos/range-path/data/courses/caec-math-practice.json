@@ -1,0 +1,3788 @@
+{
+  "slug": "caec-math-practice",
+  "title": "CAEC Math Practice",
+  "summary": "Practise all five areas of the CAEC Mathematics test with plain-language steps, Canadian everyday word problems, downloadable worksheets, and timed mixed drills. Unofficial practice only — not the official CAEC test.",
+  "goals": "Practise all five areas of the CAEC Mathematics test with plain-language steps, Canadian everyday word problems, downloadable worksheets, and timed mixed drills. Unofficial practice only — not the official CAEC test.",
+  "certificateNote": "Finish all 12 lessons, pass the 30-question final review at 70% or higher, and print a Range Road Technologies completion certificate. This certificate is not the CAEC credential and is not connected to the CAEC program, its test provider, or Alberta Education. Passing this course does not mean you will pass the CAEC.",
+  "disclaimer": "Unofficial practice only. This course has no official CAEC test questions, is not the CAEC exam, and is not affiliated with Alberta Education or any CAEC test provider. Passing this course does not guarantee a passing score on the official CAEC Mathematics test. Always check current CAEC rules, fees, and approved calculators on alberta.ca.",
+  "includes": [
+    "practiceFile",
+    "checks",
+    "assignment",
+    "cheatSheets",
+    "final",
+    "sampleCertificate"
+  ],
+  "badges": [
+    {
+      "id": "part1-done",
+      "label": "Finished Part I no-calculator lessons",
+      "when": {
+        "type": "l4-tryit"
+      }
+    },
+    {
+      "id": "part2-done",
+      "label": "Practised all Part II domains",
+      "when": {
+        "type": "l11-tryit"
+      }
+    },
+    {
+      "id": "final-pass",
+      "label": "Passed the 30-question final review",
+      "when": {
+        "type": "final"
+      }
+    }
+  ],
+  "player": {
+    "version": 3,
+    "outcomes": [],
+    "youNeed": [
+      "Paper and a pencil for Part I practice (keep calculators out of reach in Lessons 1 to 4).",
+      "An approved basic scientific calculator for Lessons 5 to 12 (the official Alberta.ca Administration Guide lists models such as the TI-30XIIS, TI-30Xa, TI-30XS, Casio fx-260, and Casio fx-300MS Plus 2nd Edition; graphing calculators are not permitted).",
+      "Excel, LibreOffice Calc, or Google Sheets to fill in the downloadable .xlsx practice sheets on screen, or a printer to work on paper."
+    ],
+    "hoursLabel": "About 9.2 hours in total: 12 lessons of about 36 minutes each, 2 longer projects (about 80 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+    "estimatedMinutes": 554,
+    "minutesSplit": {
+      "lessons": 429,
+      "practiceMore": 0,
+      "projects": 80,
+      "exam": 45
+    },
+    "hoursRules": {
+      "wpm": 150,
+      "workedExampleMinutes": 5,
+      "selfCheckMinutes": 5,
+      "quizMinutesPerQuestion": 1,
+      "figureMinutes": 1,
+      "simulationMinutes": 2,
+      "checkMinutes": 1,
+      "finalExamMinutesPerQuestion": 1.5
+    },
+    "readAloud": true,
+    "syllabusMap": [],
+    "screensNote": ""
+  },
+  "finalExam": {
+    "passMark": 0.7,
+    "attemptLimit": 2,
+    "requireAllLessons": true,
+    "draw": 30,
+    "perLessonMin": 2,
+    "serverGraded": true
+  },
+  "lessons": [
+    {
+      "number": 1,
+      "title": "How the CAEC Math Test Works and Mental Math",
+      "minutes": 36,
+      "minutesBreakdown": {
+        "reading": 3.4,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 507,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Learn the two-part CAEC Math format, the 55% pass mark, approved calculators, and fast rounding and mental math for Part I.",
+      "sections": [
+        {
+          "id": "test-format",
+          "title": "Know the two parts",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>This course is unofficial practice for adults in Canada. It is not the official CAEC test and has no official test items.</p><p>The official CAEC Math test has 42 items in 120 minutes. It has two parts:</p><ul><li><strong>Part I (No Calculator):</strong> 12 items in 30 minutes. It counts for 25% of your score. You work on paper with no calculator.</li><li><strong>Part II (Calculator Allowed):</strong> 30 items in 90 minutes. It counts for 75% of your score. You may use an approved basic scientific calculator, such as a TI-30XIIS, TI-30Xa, TI-30XS, Casio fx-260, or Casio fx-300MS Plus 2nd Edition. Graphing calculators are not allowed.</li></ul><p>The pass mark on every CAEC test is <strong>55%</strong>. On Part II, an on-screen formula sheet shows key formulas for area, volume, interest, and right triangles.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l1-caec-format",
+              "src": "media/caec-math-practice/l1-caec-format.svg",
+              "alt": "Two side-by-side cards comparing CAEC Math Part I (12 questions, 30 minutes, no calculator) with Part II (30 questions, 90 minutes, approved scientific calculator and formula sheet).",
+              "caption": "Part I (no calculator) and Part II (calculator) structure of the CAEC Mathematics test.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — unofficial summary of Alberta.ca CAEC Math format."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "rounding-est",
+          "title": "Rounding and estimating on paper",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Part I tests calm paper math. Rounding helps you check if an answer makes sense before you pick a choice.</p><p>To round a whole number, look at the digit right beside your target place:</p><ul><li>If that digit is <strong>5 or more</strong>, round up by 1.</li><li>If that digit is <strong>4 or less</strong>, keep the target digit the same.</li><li>Turn all digits to the right into zeros.</li></ul><p>For example, to round <strong>4,682</strong> to the nearest hundred, look at the tens digit (<strong>8</strong>). Since 8 is 5 or more, 4,682 rounds up to <strong>4,700</strong>. To round <strong>3,429</strong> to the nearest hundred, look at <strong>2</strong>. Since 2 is less than 5, it stays at <strong>3,400</strong>.</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "mental-math",
+          "title": "Mental math tricks that save time",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Small tricks help you add and multiply fast without a calculator:</p><ul><li><strong>Make tens or hundreds first:</strong> To add 47 + 38 + 13, pair 47 + 13 = 60 first. Then add 60 + 38 = <strong>98</strong>.</li><li><strong>Split a factor:</strong> To find 25 × 12, split 12 into 4 × 3. First find 25 × 4 = 100. Then 100 × 3 = <strong>300</strong>.</li><li><strong>Estimate before you trust:</strong> For 198 + 304, round to 200 + 300 = <strong>500</strong>. The exact sum (502) sits right beside 500.</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l1-c1",
+              "prompt": "On the official CAEC Math test, how many items and minutes do you get for Part I (No Calculator)?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "20 items in 45 minutes"
+                },
+                {
+                  "id": "B",
+                  "text": "42 items in 60 minutes"
+                },
+                {
+                  "id": "C",
+                  "text": "30 items in 90 minutes"
+                },
+                {
+                  "id": "D",
+                  "text": "12 items in 30 minutes"
+                }
+              ],
+              "answerHash": "fa009d603c7362189efdb16e",
+              "sealed": "a8fa32bc5eedc7f8c38a40e2f9bccd4fb7d6e56e960a6680fdf9a5047e7ad04830ae3b6cfe44b4e4dd24e78f5fdfb3262e133f97b15ef0b833a33ac6b0d98072c9a70d3e46637d0b21c7e62d6e1de115c41f8ba2e17eef6fb8911b7db6cc8604280dcc7ccfaabb47b21e2f0cac5da3377bf195"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Estimate a grocery run without a calculator",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Estimate a grocery run without a calculator",
+              "problem": "Sam buys three items in Red Deer: bread for $4, milk for $6, and a roast for $19. Sam also wants to check 612 − 289 on paper.",
+              "steps": [
+                "Round 612 to the nearest hundred: <strong>600</strong>.",
+                "Round 289 to the nearest hundred: <strong>300</strong>.",
+                "Subtract the estimates: 600 − 300 = <strong>300</strong>.",
+                "Check the exact answer on paper: 612 − 289 = <strong>323</strong>, which is close to 300."
+              ],
+              "result": "Check the exact answer on paper: 612 − 289 = <strong>323</strong>, which is close to 300."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I know Part I has 12 no-calculator items in 30 minutes and Part II has 30 items in 90 minutes.</li><li>I know the CAEC pass mark is 55% and graphing calculators are not allowed.</li><li>I can round whole numbers and estimate sums and differences by hand.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — Canadian Adult Education Credential",
+          "url": "https://www.alberta.ca/canadian-adult-education-credential"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l1-q1",
+          "prompt": "What is the minimum passing score on the official CAEC Mathematics test?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "70%"
+            },
+            {
+              "id": "B",
+              "text": "50%"
+            },
+            {
+              "id": "C",
+              "text": "55%"
+            },
+            {
+              "id": "D",
+              "text": "60%"
+            }
+          ],
+          "answerHash": "584a3041affab1e7a610a89c",
+          "sealed": "678e288e05b1271a25650ccea11043f7e1db3b994984c0027203ceb1fcd03d569fcf99b4417082a15c93dee4487cb92fe88032d40e2a21a746befd0f13a13d4ab722a2e8c96bb954cda29a28f61cd64a5203825c6faac2fd8037f2048853be19ff947349a4"
+        },
+        {
+          "id": "l1-q2",
+          "prompt": "Which calculator type is NOT permitted on Part II of the CAEC Mathematics test?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A Casio fx-260 calculator"
+            },
+            {
+              "id": "B",
+              "text": "A TI-30XIIS calculator"
+            },
+            {
+              "id": "C",
+              "text": "A basic scientific model"
+            },
+            {
+              "id": "D",
+              "text": "A graphing calculator"
+            }
+          ],
+          "answerHash": "1abac7356bebfc0e7009540a",
+          "sealed": "58102412c03119e68911de052c5491ee1e65a4d0754fa98858f4b176689ee0b568f267875b7aa5bc4e7ed727b5c7fb64d6e75a169f670b9585665061ffda06ae7bb6595c69d83883acc38bfe35d80887edb725160f03b1bb0a8fae95dd04710817c03f67e257ad33e3f74910dec5"
+        },
+        {
+          "id": "l1-q3",
+          "prompt": "Round 7,849 to the nearest hundred on paper.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "7,800"
+            },
+            {
+              "id": "B",
+              "text": "8,000"
+            },
+            {
+              "id": "C",
+              "text": "7,850"
+            },
+            {
+              "id": "D",
+              "text": "7,900"
+            }
+          ],
+          "answerHash": "0e68d0343d93becd5ad5d5ed",
+          "sealed": "15584239f3a7bfbeb6794f2fb6c952beb85e1174811808b0b7bbcf01bdb1363d1c8fa2bf94d9a374188e5964c11a7cf105ce4d9c25fd73101c453073495dae66e2"
+        },
+        {
+          "id": "l1-q4",
+          "prompt": "Estimate 389 + 514 by rounding each addend to the nearest hundred first.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "890"
+            },
+            {
+              "id": "B",
+              "text": "900"
+            },
+            {
+              "id": "C",
+              "text": "1,000"
+            },
+            {
+              "id": "D",
+              "text": "800"
+            }
+          ],
+          "answerHash": "9effe98f77adf80d3ee60cc3",
+          "sealed": "8a654ffa5d63e3ad26aa5776fdbbd4f4cfb9ce39292dacad2886d13a1be656c5417e9075074d06494272585fd5a16ac179433891f9e13f1461"
+        },
+        {
+          "id": "l1-q5",
+          "prompt": "Use mental math to find 25 × 16 by splitting 16 into 4 × 4.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "350"
+            },
+            {
+              "id": "B",
+              "text": "300"
+            },
+            {
+              "id": "C",
+              "text": "400"
+            },
+            {
+              "id": "D",
+              "text": "425"
+            }
+          ],
+          "answerHash": "fd384ca89e6a494d62be56c8",
+          "sealed": "c4a48e917d3a82e54df7c4af6970778bacf3f1d07263773af78e55dc0243f6775f8e"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-01-practice.xlsx",
+          "name": "lesson-01-practice.xlsx",
+          "downloadName": "lesson-01-practice.xlsx",
+          "bytes": 5622,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-01-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-01-answers.xlsx",
+          "name": "lesson-01-answers.xlsx",
+          "downloadName": "lesson-01-answers.xlsx",
+          "bytes": 5660,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-01-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l1-tryit",
+        "title": "Try it: Round and add without a calculator",
+        "kind": "tryIt",
+        "instructions": "<p>Put your calculator away. Open <strong>lesson-01-practice.xlsx</strong> (sheet <strong>MentalMath</strong>) or print it on paper.</p><ol><li>Solve all six rounding, estimating, and mental math problems by hand.</li><li>Type your six numbers in column C.</li><li>Add them in cell C12 (or use <code>=SUM(C5:C10)</code>) and compare your check total with <strong>lesson-01-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 2,
+      "title": "Whole Numbers, Integers, Powers and Order of Operations",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.3,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 347,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Practise BEDMAS, positive and negative integers, squares, cubes, and square roots by hand for Part I.",
+      "sections": [
+        {
+          "id": "bedmas",
+          "title": "Follow BEDMAS one line at a time",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>When a math problem has more than one sign, do not just work left to right. Follow <strong>BEDMAS</strong> in order:</p><ul><li>**B**rackets first.</li><li>**E**xponents (powers and roots) next.</li><li>**D**ivision and **M**ultiplication from left to right.</li><li>**A**ddition and **S**ubtraction from left to right.</li></ul><p>Write one clean line per step on scratch paper. Never try to hold four steps in your head at once.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l2-bedmas-integers",
+              "src": "media/caec-math-practice/l2-bedmas-integers.svg",
+              "alt": "Two cards: top shows 6 + 4 times (5 - 2) squared simplified step by step to 42; bottom shows a number line jumping 7 steps right from -4 to +3.",
+              "caption": "Working BEDMAS one line at a time and adding integers on a number line.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — order of operations and integer number line."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "integers",
+          "title": "Adding and subtracting integers",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Integers include positive numbers, zero, and negative numbers, just like winter temperatures in Alberta.</p><ul><li>To <strong>add a positive number</strong>, move right on a number line: <strong>−12 + 19 = +7</strong>.</li><li>To <strong>subtract a positive number</strong>, move left: <strong>−8 − 7 = −15</strong>.</li><li><strong>Subtracting a negative</strong> turns into adding: <strong>5 − (−3) = 5 + 3 = 8</strong>.</li></ul><p>For multiplying or dividing two integers, check the signs:</p><ul><li><strong>Same signs give a positive answer:</strong> (−6) × (−5) = <strong>+30</strong>.</li><li><strong>Different signs give a negative answer:</strong> (−6) × 5 = <strong>−30</strong>.</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "powers-roots",
+          "title": "Powers and square roots",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>An exponent tells you how many times to multiply a base by itself.</p><ul><li><strong>4²</strong> means 4 × 4 = <strong>16</strong> (not 4 × 2!).</li><li><strong>3³</strong> means 3 × 3 × 3 = <strong>27</strong>.</li><li>A <strong>square root</strong> asks what number times itself gives the inside number: <strong>√49 = 7</strong> because 7 × 7 = 49, and <strong>√81 = 9</strong>.</li></ul><p>Combine powers with BEDMAS carefully: <strong>4² + √49 = 16 + 7 = 23</strong>.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l2-c1",
+              "prompt": "What is the value of 30 ÷ 5 + 3 × 4 using BEDMAS?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "18"
+                },
+                {
+                  "id": "B",
+                  "text": "36"
+                },
+                {
+                  "id": "C",
+                  "text": "24"
+                },
+                {
+                  "id": "D",
+                  "text": "14"
+                }
+              ],
+              "answerHash": "d2cee476a695b9a75feb4e7d",
+              "sealed": "f8fcaa54a0315c60c7e3532aed998f504b83bd5340ce26124345bc03fbf25ea5f51ae3e793fd3c6c90f05ad34adf5933ec180e4d9d40eba7b1cffaa4ea2f5a698c749aeb868558213e3318a243cf7ab892bc0dc194"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Simplify 6 + 4 × (5 − 2)²",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Simplify 6 + 4 × (5 − 2)²",
+              "problem": "Work through each step cleanly and verify your answer.",
+              "steps": [
+                "Brackets first: (5 − 2) = <strong>3</strong>. Now you have 6 + 4 × 3².",
+                "Exponents next: 3² = 3 × 3 = <strong>9</strong>. Now you have 6 + 4 × 9.",
+                "Multiply before adding: 4 × 9 = <strong>36</strong>.",
+                "Add last: 6 + 36 = <strong>42</strong>."
+              ],
+              "result": "Add last: 6 + 36 = <strong>42</strong>."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I do brackets and exponents before multiplying, dividing, adding, or subtracting.</li><li>I can add, subtract, and multiply negative integers without mixing up signs.</li><li>I know 4² means 4 × 4 and can find basic square roots like √49 and √81.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — Canadian Adult Education Credential",
+          "url": "https://www.alberta.ca/canadian-adult-education-credential"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l2-q1",
+          "prompt": "Evaluate 5 + 3 × (7 − 4)² using BEDMAS.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "23"
+            },
+            {
+              "id": "B",
+              "text": "14"
+            },
+            {
+              "id": "C",
+              "text": "72"
+            },
+            {
+              "id": "D",
+              "text": "32"
+            }
+          ],
+          "answerHash": "fbe8d86bb6b55b1ef3c1aa12",
+          "sealed": "484afbee6e76037b8055a7d7b6eff17a0a6bbac9adde1204c57f4d2b96400d168f21c61d81544a6dc7db66e3050d18e315001053d11f1dfc261fe4515218a35d063281bf0382e39d12a554f379d8c0bb5f617d3a1a0caf2b"
+        },
+        {
+          "id": "l2-q2",
+          "prompt": "What is the value of 24 ÷ 6 + 5 × 3?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "19"
+            },
+            {
+              "id": "B",
+              "text": "27"
+            },
+            {
+              "id": "C",
+              "text": "12"
+            },
+            {
+              "id": "D",
+              "text": "34"
+            }
+          ],
+          "answerHash": "30bfe555f409e2bf67d59488",
+          "sealed": "1c7be9b2f644ca215d14a3c2d1737cfa0e0ec4aea28581a280b8e4bcc85f32f957fa4010c8db1a9173564eb4f83ba7a99c07b3a74ac61eafe96c30e4cc47e1316f95b22d8f3ade5bb1f9ee"
+        },
+        {
+          "id": "l2-q3",
+          "prompt": "The temperature in Lethbridge is −9°C at dawn and rises by 14°C by noon. What is the noon reading?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "23°C above zero"
+            },
+            {
+              "id": "B",
+              "text": "5°C above zero"
+            },
+            {
+              "id": "C",
+              "text": "23°C below zero"
+            },
+            {
+              "id": "D",
+              "text": "5°C below zero"
+            }
+          ],
+          "answerHash": "44a20e13c1f2524c7990a237",
+          "sealed": "e1650ee0d7cd9e1d4159943e0c08d92ff4f2133ea3323b72d8ee839997c16309e4f4cc32419b76e7672e22d4df69c5b97ca4ca4122e6b32eb7"
+        },
+        {
+          "id": "l2-q4",
+          "prompt": "Multiply (−7) × (−4) on scratch paper.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "negative 28"
+            },
+            {
+              "id": "B",
+              "text": "negative 11"
+            },
+            {
+              "id": "C",
+              "text": "positive 28"
+            },
+            {
+              "id": "D",
+              "text": "positive 11"
+            }
+          ],
+          "answerHash": "fe4f822e7518bacee5f48dd9",
+          "sealed": "dcba144eb6887c3252fb91313e0c807ae38cc94fe4efb810c69144febebeb46851b778bfaf2a8cb18c3a824ce320ce8483d7b65f5daa51c1f8bc300e618f0960eee5aab02f29476296fab05dfef23b858b"
+        },
+        {
+          "id": "l2-q5",
+          "prompt": "What is 6² − √64?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "32"
+            },
+            {
+              "id": "B",
+              "text": "4"
+            },
+            {
+              "id": "C",
+              "text": "44"
+            },
+            {
+              "id": "D",
+              "text": "28"
+            }
+          ],
+          "answerHash": "8a39fdfe6aaf582b03973ea9",
+          "sealed": "436608261fb9e3f8ba18827e624dbdc9af77bb0ec90e4fa56da4ef1e61749a3ca2f8b4a4b33ac0a383"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-02-practice.xlsx",
+          "name": "lesson-02-practice.xlsx",
+          "downloadName": "lesson-02-practice.xlsx",
+          "bytes": 5657,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-02-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-02-answers.xlsx",
+          "name": "lesson-02-answers.xlsx",
+          "downloadName": "lesson-02-answers.xlsx",
+          "bytes": 5698,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-02-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l2-tryit",
+        "title": "Try it: Work six Part I expressions by hand",
+        "kind": "tryIt",
+        "instructions": "<p>Keep your calculator out of reach. Open <strong>lesson-02-practice.xlsx</strong> (sheet <strong>BEDMAS</strong>).</p><ol><li>Work all six BEDMAS, integer, and root problems on scratch paper, one line per step.</li><li>Enter your six answers in column C.</li><li>Check your sum in cell C12 against <strong>lesson-02-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 3,
+      "title": "Fractions and Mixed Numbers Without a Calculator",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.6,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 386,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Add, subtract, multiply, and divide fractions and mixed numbers by hand for Part I of CAEC Math.",
+      "sections": [
+        {
+          "id": "add-sub-frac",
+          "title": "Common denominators for adding and subtracting",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>The bottom number of a fraction (the <strong>denominator</strong>) tells you the size of each piece. You can only add or subtract pieces of the same size.</p><p>To add <strong>3/4 + 5/8</strong>:</p><ol><li>Find a shared bottom number: 8 works for both 4 and 8.</li><li>Change 3/4 into eighths by multiplying top and bottom by 2: <strong>3/4 = 6/8</strong>.</li><li>Add the top numbers and keep 8 on the bottom: <strong>6/8 + 5/8 = 11/8</strong>.</li><li>Turn 11/8 into a mixed number: 11 ÷ 8 = 1 with 3 left over, so <strong>1 3/8</strong>.</li></ol><p>Subtracting works the exact same way: <strong>5/6 − 1/3 = 5/6 − 2/6 = 3/6 = 1/2</strong>.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l3-fraction-bars",
+              "src": "media/caec-math-practice/l3-fraction-bars.svg",
+              "alt": "Two fraction bars divided into eighths showing 6/8 and 5/8 adding up to 11/8, or 1 and 3/8.",
+              "caption": "Visualizing common denominators to add 3/4 and 5/8 without a calculator.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — fraction bars for common denominators."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "mult-div-frac",
+          "title": "Multiplying and dividing fractions",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>You do <strong>not</strong> need a common denominator to multiply or divide fractions!</p><ul><li><strong>To multiply:</strong> Multiply top by top and bottom by bottom, then simplify.</li></ul><p>Example: <strong>2/3 × 9/10 = 18/30</strong>. Divide top and bottom by 6 to get <strong>3/5</strong>.</p><ul><li><strong>To divide:</strong> Keep the first fraction, flip the second fraction, and multiply.</li></ul><p>Example: <strong>3/4 ÷ 3/8 = 3/4 × 8/3 = 24/12 = 2</strong>.</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "mixed-numbers",
+          "title": "Mixed numbers made simple",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>A mixed number has a whole part and a fraction part, such as <strong>1 1/2</strong> cups of flour.</p><ul><li>To add <strong>1 1/2 + 2 1/4</strong>, add the whole parts (1 + 2 = 3) and the fractions (1/2 + 1/4 = 2/4 + 1/4 = 3/4) to get <strong>3 3/4</strong>.</li><li>To subtract <strong>4 − 1 3/4</strong>, rewrite 4 as <strong>3 4/4</strong>. Then subtract: (3 − 1) and (4/4 − 3/4) gives <strong>2 1/4</strong>.</li><li>To multiply or divide mixed numbers, change each mixed number into an improper fraction first (for example, 1 1/2 = 3/2).</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l3-c1",
+              "prompt": "What is 3/4 ÷ 3/8 without using a calculator?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "9/32"
+                },
+                {
+                  "id": "B",
+                  "text": "3/2"
+                },
+                {
+                  "id": "C",
+                  "text": "2"
+                },
+                {
+                  "id": "D",
+                  "text": "1/2"
+                }
+              ],
+              "answerHash": "13d2a2a685f54d034b384186",
+              "sealed": "914c46e24699f8f03cbefc0b4b7afbd4cbbf5adb1a49f59916d0fce40abb68a1e7c2089ca932cdf6dfcca3011286976c97a9fb57572a2ab9ee9089db774ada67e42725d1635bff917a"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Cut boards for a shelf",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Cut boards for a shelf",
+              "problem": "A carpenter has a board that is <strong>4</strong> metres long and cuts off <strong>1 3/4</strong> metres. How much board is left?",
+              "steps": [
+                "Rewrite 4 as <strong>3 4/4</strong> so both numbers have quarters.",
+                "Subtract the fractions: 4/4 − 3/4 = <strong>1/4</strong>.",
+                "Subtract the whole metres: 3 − 1 = <strong>2</strong>.",
+                "Board left: <strong>2 1/4 metres</strong> (2.25 m)."
+              ],
+              "result": "Board left: <strong>2 1/4 metres</strong> (2.25 m)."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can find a common denominator to add and subtract unlike fractions.</li><li>I can multiply fractions straight across and simplify the result.</li><li>I remember \"keep, flip, multiply\" to divide fractions by hand.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l3-q1",
+          "prompt": "Add 1/3 + 1/6 and write your answer in simplest form.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "1/2"
+            },
+            {
+              "id": "B",
+              "text": "1/9"
+            },
+            {
+              "id": "C",
+              "text": "2/3"
+            },
+            {
+              "id": "D",
+              "text": "2/9"
+            }
+          ],
+          "answerHash": "c16dcfeea4fb68aee5af4e3c",
+          "sealed": "004a2f1b103c3f2f2917bf47588113a2113f5b9670ace439e5f96f30fe4af15c54b40ac9441bedfbbbd010628d66d9b411cbaf"
+        },
+        {
+          "id": "l3-q2",
+          "prompt": "Subtract 7/8 − 1/4 on paper.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "3/8"
+            },
+            {
+              "id": "B",
+              "text": "5/8"
+            },
+            {
+              "id": "C",
+              "text": "6/4"
+            },
+            {
+              "id": "D",
+              "text": "3/4"
+            }
+          ],
+          "answerHash": "b0918e1bbc79755ede4ffdc8",
+          "sealed": "de8be1a0962f17180169298771e9feb30952bcb97449baf012866271cbac9276e7df2c35f4bff8a6a2810d4d2edfe0c9cb22b2070a"
+        },
+        {
+          "id": "l3-q3",
+          "prompt": "Multiply 3/5 × 5/9 and simplify to lowest terms.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "3/5"
+            },
+            {
+              "id": "B",
+              "text": "1/5"
+            },
+            {
+              "id": "C",
+              "text": "1/3"
+            },
+            {
+              "id": "D",
+              "text": "2/3"
+            }
+          ],
+          "answerHash": "b263b453f8c401e52c26caa5",
+          "sealed": "5b9114891fff5b100f655e6b6c54f7b581fefebde8c16c8bef2b469f25ce7aa7ada83bd3c079f75d4f5e2cecbd445444d6da6c11878c881398992f86a7725b44fb2eb8ce91ac0ab9b7"
+        },
+        {
+          "id": "l3-q4",
+          "prompt": "Divide 2/3 ÷ 4/9 and write the answer as a mixed number.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "2/3"
+            },
+            {
+              "id": "B",
+              "text": "8/27"
+            },
+            {
+              "id": "C",
+              "text": "2 1/4"
+            },
+            {
+              "id": "D",
+              "text": "1 1/2"
+            }
+          ],
+          "answerHash": "31412d21df252768354c756f",
+          "sealed": "aebcc28e895436a14adf56d08e30a7225d153e0aca6cbcca422c63dc0021283aaa65669fe764ae0a2484d55983a753dd894ec716a248f480a95e9ad6d6"
+        },
+        {
+          "id": "l3-q5",
+          "prompt": "Add 2 1/2 + 1 3/4 on paper.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "4 1/4"
+            },
+            {
+              "id": "B",
+              "text": "4 1/2"
+            },
+            {
+              "id": "C",
+              "text": "3 4/6"
+            },
+            {
+              "id": "D",
+              "text": "3 3/4"
+            }
+          ],
+          "answerHash": "eac23875a76fe0577d2914ed",
+          "sealed": "de08bf7855f2baa4912acb9fb768c4d3511f8447e59a58918db7fe52dfb31d6876b9321ff3ed83b2eb653fdaaf22a80fc86b5c864298b28605f2928b3bad9c07a2585680bcc150010f024974bc96172b1eab"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-03-practice.xlsx",
+          "name": "lesson-03-practice.xlsx",
+          "downloadName": "lesson-03-practice.xlsx",
+          "bytes": 5629,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-03-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-03-answers.xlsx",
+          "name": "lesson-03-answers.xlsx",
+          "downloadName": "lesson-03-answers.xlsx",
+          "bytes": 5674,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-03-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l3-tryit",
+        "title": "Try it: Practise six fraction problems by hand",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-03-practice.xlsx</strong> (sheet <strong>Fractions</strong>).</p><ol><li>Work all six fraction and mixed-number problems on paper first.</li><li>Write each exact decimal value in column C so Excel can verify your sum.</li><li>Check your answers and sum against <strong>lesson-03-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 4,
+      "title": "Decimals, Percents and Simple Equations Without a Calculator",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.6,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 385,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Line up decimals, use mental percent benchmarks, and solve x + a + b = c by hand for Part I.",
+      "sections": [
+        {
+          "id": "decimals-hand",
+          "title": "Decimals by hand",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>When you add or subtract decimals on paper, <strong>line up the decimal points</strong> first and add trailing zeros if needed.</p><ul><li>For <strong>14.6 − 6.85</strong>, write <strong>14.60 − 6.85</strong>. Subtract column by column to get <strong>7.75</strong>.</li></ul><p>When you multiply decimals, multiply as whole numbers first, then count the total decimal places in both factors.</p><ul><li>For <strong>2.4 × 0.5</strong>, compute 24 × 5 = 120. There are 2 decimal places in total (one in 2.4, one in 0.5), so place the point two spots from the right: <strong>1.20 = 1.2</strong>.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l4-benchmarks",
+              "src": "media/caec-math-practice/l4-benchmarks.svg",
+              "alt": "A reference table matching 1/4, 1/2, 3/4, 1/5, 1/10 and 1/100 to their decimal, percent and quick mental math example.",
+              "caption": "Key fraction, decimal and percent pairs to know without a calculator.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice reference table — Part I mental math benchmarks."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "mental-percents",
+          "title": "Quick mental percents",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Percent means \"out of 100.\" Part I often uses clean percents you can solve in seconds:</p><ul><li><strong>10%:</strong> Move the decimal point one spot left. 10% of 135 = <strong>13.5</strong>.</li><li><strong>25%:</strong> Divide by 4. 25% of 80 = 80 ÷ 4 = <strong>20</strong>.</li><li><strong>50%:</strong> Divide by 2. 50% of 64 = <strong>32</strong>.</li><li><strong>20%:</strong> Find 10%, then double it. 10% of 85 is 8.5, so 20% of 85 = <strong>17</strong>.</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "simple-equations",
+          "title": "Simple equations of the form x + a + b = c",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Official CAEC Part I Outcome 1.3 tests equations like <strong>x + a + b = c</strong> using integers or decimals. Two calm steps solve every one of them:</p><ol><li><strong>Combine the plain numbers on the left side first.</strong></li><li><strong>Use the opposite operation on both sides</strong> to get <strong>x</strong> alone.</li></ol><p>Example: Solve <strong>x + 12 − 5 = 20</strong>.</p><ul><li>Combine 12 − 5 = 7, so <strong>x + 7 = 20</strong>.</li><li>Subtract 7 from both sides: <strong>x = 20 − 7 = 13</strong>.</li><li>Check: 13 + 12 − 5 = 20. Correct!</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l4-c1",
+              "prompt": "Solve for x without a calculator: x − 3.5 + 8.5 = 19.",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "x = 24"
+                },
+                {
+                  "id": "B",
+                  "text": "x = 14"
+                },
+                {
+                  "id": "C",
+                  "text": "x = 12.5"
+                },
+                {
+                  "id": "D",
+                  "text": "x = 31"
+                }
+              ],
+              "answerHash": "6e75f61972747d3a55aff07f",
+              "sealed": "71362e7335d11804e744d2eba557ccd52aee6d9dcbde5ad9c695e7ce0f0800d647220f69349816a7fc060eb0539adef187f20fc103f72019e124c0cf500c073669598335dac5a004aec21a98fd9413307d3985c21729c434572eb2d85458a08c1435"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Check change and solve a decimal equation",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Check change and solve a decimal equation",
+              "problem": "You hand a cashier $20.00 for a $6.85 coffee-and-muffin order, and later solve <strong>x + 12 − 5 = 20</strong>.",
+              "steps": [
+                "Write $20.00 − $6.85 with decimal points stacked. Change is <strong>$13.15</strong> (check: 13.15 + 6.85 = 20.00).",
+                "For x + 12 − 5 = 20, combine 12 − 5 = 7 to get x + 7 = 20.",
+                "Subtract 7 from 20: <strong>x = 13</strong>."
+              ],
+              "result": "Subtract 7 from 20: <strong>x = 13</strong>."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I line up decimal points before adding or subtracting decimals on paper.</li><li>I can find 10%, 20%, 25%, and 50% mentally without a calculator.</li><li>I can combine terms and solve x + a + b = c cleanly on paper.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — Canadian Adult Education Credential",
+          "url": "https://www.alberta.ca/canadian-adult-education-credential"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l4-q1",
+          "prompt": "Subtract 12.4 − 4.75 by lining up the decimal points.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "7.75"
+            },
+            {
+              "id": "B",
+              "text": "7.65"
+            },
+            {
+              "id": "C",
+              "text": "8.65"
+            },
+            {
+              "id": "D",
+              "text": "8.35"
+            }
+          ],
+          "answerHash": "121a9386b6d1c6a5096602cc",
+          "sealed": "16bd9d58444dfd4f92edbaab7a1abe320e1b768c33b5310558fa20ad5c1d3281fd003a62303ce8331be2027f7910d01aa43f45e583b4448b4237401de2a6"
+        },
+        {
+          "id": "l4-q2",
+          "prompt": "Multiply 3.2 × 0.4 on paper.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "12.8"
+            },
+            {
+              "id": "B",
+              "text": "1.48"
+            },
+            {
+              "id": "C",
+              "text": "1.28"
+            },
+            {
+              "id": "D",
+              "text": "0.128"
+            }
+          ],
+          "answerHash": "a504c4b6e1bfb63555f1f098",
+          "sealed": "32f797de78cae3fd3e22c703ed5130f99db650d462e2fc356d60581c70bf358fc6e5f95117ba3ff3ca993229197e32ac000c21dfb1b8f70e92d7edea7af5cbdc029a4883ceee4dcbc8a5a8"
+        },
+        {
+          "id": "l4-q3",
+          "prompt": "Find 25% of $120 mentally.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$25"
+            },
+            {
+              "id": "B",
+              "text": "$24"
+            },
+            {
+              "id": "C",
+              "text": "$40"
+            },
+            {
+              "id": "D",
+              "text": "$30"
+            }
+          ],
+          "answerHash": "a6ad9b0b6cd74b50bd277fac",
+          "sealed": "c743a1be7016a3c554e9ae45c48d1375c3e5c187acffb111a4106376f99e02ca"
+        },
+        {
+          "id": "l4-q4",
+          "prompt": "Solve for x: x + 9 − 4 = 26.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "x = 21"
+            },
+            {
+              "id": "B",
+              "text": "x = 31"
+            },
+            {
+              "id": "C",
+              "text": "x = 13"
+            },
+            {
+              "id": "D",
+              "text": "x = 23"
+            }
+          ],
+          "answerHash": "a9cf5a63ef099ab19dcde694",
+          "sealed": "ebbfa0e9f1442e936f9a81a6a1dfdee3b00cf12bb13c56e1f807708b184bf19d9cff4735f8b47c4e6aa8c90b6de626fa49a2176bee3f0093d467b0e68e9938f6b44bdbd757c4e4c36854f884a4ecf6"
+        },
+        {
+          "id": "l4-q5",
+          "prompt": "Solve for x: x + 2.5 − 6.5 = 15.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "x = 18.5"
+            },
+            {
+              "id": "B",
+              "text": "x = 19"
+            },
+            {
+              "id": "C",
+              "text": "x = 24"
+            },
+            {
+              "id": "D",
+              "text": "x = 11"
+            }
+          ],
+          "answerHash": "30eadf6f6020abb12432357f",
+          "sealed": "829389db3c0764871e3fc603663f98ecdd6c0c031d8722c024f0e2cae83082402ea5929661c55e522b1777e1d8dae3add748a85e2b9c059364a8dfff5b6066034ea9408b46390b5c2d302e8de645f76957"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-04-practice.xlsx",
+          "name": "lesson-04-practice.xlsx",
+          "downloadName": "lesson-04-practice.xlsx",
+          "bytes": 5616,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-04-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-04-answers.xlsx",
+          "name": "lesson-04-answers.xlsx",
+          "downloadName": "lesson-04-answers.xlsx",
+          "bytes": 5657,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-04-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l4-tryit",
+        "title": "Try it: Finish Part I skills on paper",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-04-practice.xlsx</strong> (sheet <strong>Part1Mix</strong>).</p><ol><li>Work all six decimal, percent, and simple-equation items without a calculator.</li><li>Enter your answers in column C and verify your check sum against <strong>lesson-04-answers.xlsx</strong>.</li><li>Ready for a timed drill? Try <strong>Project 1</strong> (12 Part I questions in 30 minutes) right after this lesson!</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 5,
+      "title": "Percents, Discounts, Alberta GST, Tips and Simple Interest",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.5,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 372,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Use an approved scientific calculator for Part II financial problems: discounts, 5% Alberta GST, tips, commission, raises, and simple interest.",
+      "sections": [
+        {
+          "id": "discounts-gst",
+          "title": "Discounts and 5% Alberta GST",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Welcome to <strong>Part II</strong>! From Lesson 5 to Lesson 12, keep your approved scientific calculator beside you.</p><p>In Alberta, there is no provincial sales tax — only <strong>5% federal GST</strong> on taxable goods and services. When a store offers a discount, <strong>take the discount off first</strong>, then add 5% GST to the sale price.</p><p>Example: A <strong>$120</strong> winter jacket is <strong>25% off</strong>, plus 5% Alberta GST.</p><ol><li>Discount: 0.25 × $120 = <strong>$30.00</strong>.</li><li>Sale price: $120 − $30 = <strong>$90.00</strong> (fast way: $120 × 0.75 = $90.00).</li><li>5% GST: 0.05 × $90 = <strong>$4.50</strong>.</li><li>Final total: $90.00 + $4.50 = <strong>$94.50</strong> (fast way: $90 × 1.05 = $94.50).</li></ol>"
+            },
+            {
+              "type": "figure",
+              "id": "l5-alberta-gst",
+              "src": "media/caec-math-practice/l5-alberta-gst.svg",
+              "alt": "Four numbered cards showing how a $120 jacket at 25% off becomes $90, then adds $4.50 GST for a $94.50 total.",
+              "caption": "Four-step example showing a 25% discount followed by 5% Alberta GST.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — discount and 5% Alberta GST steps."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "tips-raises",
+          "title": "Tips, commission and pay raises",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Every percent problem turns the percent into a decimal by dividing by 100 (for example, 6% = 0.06, 15% = 0.15):</p><ul><li><strong>Tip:</strong> A 15% tip on a $60 pre-tax dinner bill is 0.15 × $60 = <strong>$9.00</strong>.</li><li><strong>Commission:</strong> A 6% sales commission on $4,500 in sales is 0.06 × $4,500 = <strong>$270.00</strong>.</li><li><strong>Pay raise:</strong> A 4% raise on a $25.00/hour wage adds 0.04 × $25 = $1.00, so the new wage is <strong>$26.00/hour</strong> (or $25 × 1.04 = $26.00).</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "simple-interest",
+          "title": "Simple interest on the CAEC formula sheet",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>The official CAEC Formula Sheet gives: <strong>Interest = principal × rate × time</strong> (<strong>I = P × r × t</strong>).</p><ul><li><strong>P</strong> is the starting amount in dollars.</li><li><strong>r</strong> is the yearly interest rate as a <strong>decimal</strong> (6% = 0.06).</li><li><strong>t</strong> is time in <strong>years</strong> (6 months = 0.5 years).</li></ul><p>Example: You borrow <strong>$2,000</strong> at <strong>6% per year</strong> for <strong>3 years</strong>. <strong>I = 2,000 × 0.06 × 3 = $360.00</strong> in interest. Total repaid = $2,000 + $360 = <strong>$2,360.00</strong>.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l5-c15",
+              "prompt": "A tool kit costs $80 before tax in Alberta. What is the total price after 5% GST?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "$88.00"
+                },
+                {
+                  "id": "B",
+                  "text": "$85.00"
+                },
+                {
+                  "id": "C",
+                  "text": "$84.00"
+                },
+                {
+                  "id": "D",
+                  "text": "$80.40"
+                }
+              ],
+              "answerHash": "b7199c80bbfa5c4eddb99238",
+              "sealed": "d44bc1711fd890fc7d8b4dd48d420ef286f8819efe46f9d0b34a6bb440703d886d1cde4e7ea9630a12ef600ce6beaa0f71ce868680317a927ea8ed335016d545a7aa51e9081aa6aa96bcf879801692e04b4ab200fbf8d07e53"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Find simple interest on a short loan",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Find simple interest on a short loan",
+              "problem": "A small business borrows <strong>$1,500</strong> at <strong>8% per year</strong> simple interest for <strong>6 months</strong>. How much interest is owed?",
+              "steps": [
+                "Convert 8% to a decimal: <strong>0.08</strong>.",
+                "Convert 6 months to years: 6 ÷ 12 = <strong>0.5 years</strong>.",
+                "Multiply: I = 1,500 × 0.08 × 0.5 = <strong>$60.00</strong>."
+              ],
+              "result": "Multiply: I = 1,500 × 0.08 × 0.5 = <strong>$60.00</strong>."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I apply discounts before adding 5% Alberta GST.</li><li>I convert percents to decimals (like 5% = 0.05) before multiplying.</li><li>I can use I = P × r × t with time measured in years.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Canada.ca — Charge and collect the tax (GST/HST rates)",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l5-q1",
+          "prompt": "A $200 work boot pair in Alberta is 20% off, plus 5% GST. What is the final cost?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$170.00"
+            },
+            {
+              "id": "B",
+              "text": "$160.00"
+            },
+            {
+              "id": "C",
+              "text": "$168.00"
+            },
+            {
+              "id": "D",
+              "text": "$152.00"
+            }
+          ],
+          "answerHash": "5273ee4a0fe28762f59c37da",
+          "sealed": "da28e2f58b503a270b06b44adfb09a75f69356cb625cca1f8fbd9cf05878bc90561df43b4cede6f8567b5f2d36d706b1e10081a7445959ad9a35c6f8d3d3dc55a8"
+        },
+        {
+          "id": "l5-q2",
+          "prompt": "How much 5% Alberta GST is charged on a $140 taxable hardware purchase?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$3.50"
+            },
+            {
+              "id": "B",
+              "text": "$14.00"
+            },
+            {
+              "id": "C",
+              "text": "$7.50"
+            },
+            {
+              "id": "D",
+              "text": "$7.00"
+            }
+          ],
+          "answerHash": "bde34480540c7df7dea0493f",
+          "sealed": "69da55e8bc075ff0a52c4cf457d4094729e05f69c9f4fb0ca3cf4a7f68c9d2b971dda6d9ac"
+        },
+        {
+          "id": "l5-q3",
+          "prompt": "A diner leaves a 15% tip on an $80 pre-tax meal. How much is the tip?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$12.00"
+            },
+            {
+              "id": "B",
+              "text": "$10.50"
+            },
+            {
+              "id": "C",
+              "text": "$8.00"
+            },
+            {
+              "id": "D",
+              "text": "$15.00"
+            }
+          ],
+          "answerHash": "60967310901d45888a9fc285",
+          "sealed": "0e035d95532662236eff8cbaab51b26a3ae3741f03"
+        },
+        {
+          "id": "l5-q4",
+          "prompt": "Using I = P × r × t, find the simple interest on $3,000 at 5% per year for 2 years.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$150.00"
+            },
+            {
+              "id": "B",
+              "text": "$300.00"
+            },
+            {
+              "id": "C",
+              "text": "$600.00"
+            },
+            {
+              "id": "D",
+              "text": "$3,300.00"
+            }
+          ],
+          "answerHash": "ea3b702dbc309a9f8dfdc4a5",
+          "sealed": "7faa91facbbee7a38bea9a42ece4303ae1d3679f492c42ed35c897411c5d567c4d"
+        },
+        {
+          "id": "l5-q5",
+          "prompt": "A worker earning $20.00/hour gets a 5% raise. What is the new hourly wage?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$21.50"
+            },
+            {
+              "id": "B",
+              "text": "$20.50"
+            },
+            {
+              "id": "C",
+              "text": "$21.00"
+            },
+            {
+              "id": "D",
+              "text": "$25.00"
+            }
+          ],
+          "answerHash": "f478fe848e20edeb6206bb38",
+          "sealed": "49d972e7f28bf9101c75817a06721e6a6bc074f21dca46410bfa4141411a4090fcf7040de028758a14192be07f997daddf78213e"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-05-practice.xlsx",
+          "name": "lesson-05-practice.xlsx",
+          "downloadName": "lesson-05-practice.xlsx",
+          "bytes": 5745,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-05-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-05-answers.xlsx",
+          "name": "lesson-05-answers.xlsx",
+          "downloadName": "lesson-05-answers.xlsx",
+          "bytes": 5786,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-05-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l5-tryit",
+        "title": "Try it: Solve six Canadian money problems",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-05-practice.xlsx</strong> (sheet <strong>PercentsGST</strong>).</p><ol><li>Use your scientific calculator to solve all six discount, GST, tip, commission, raise, and interest problems.</li><li>Round money answers to 2 decimal places and type them in column C.</li><li>Check your total in cell C12 against <strong>lesson-05-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 6,
+      "title": "Ratios, Rates, Unit Pricing and Proportions",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.3,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 349,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Compare grocery unit prices, solve speed-distance-time problems, and set up proportions for Part II.",
+      "sections": [
+        {
+          "id": "ratios-rates",
+          "title": "Ratios and unit rates",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>A <strong>ratio</strong> compares two amounts in order, such as 3 cups of water to 1 cup of rice (<strong>3 : 1</strong>). Simplify a ratio by dividing both sides by the same number: 12 : 16 divides by 4 to become <strong>3 : 4</strong>.</p><p>A <strong>unit rate</strong> compares an amount to <strong>1 unit</strong>, such as dollars per kilogram ($/kg) or kilometres per hour (km/h). To find a unit price, always divide <strong>price ÷ quantity</strong>:</p><ul><li>Box A: 500 g oats for $3.50 → $3.50 ÷ 5 = <strong>$0.70 per 100 g</strong>.</li><li>Box B: 800 g oats for $4.80 → $4.80 ÷ 8 = <strong>$0.60 per 100 g</strong> (better buy!).</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l6-rates-proportions",
+              "src": "media/caec-math-practice/l6-rates-proportions.svg",
+              "alt": "Two cards comparing 500 g oats at $3.50 ($0.70/100 g) against 800 g at $4.80 ($0.60/100 g), beside a truck speed proportion showing 80 km/h for 4.5 hours equals 360 km.",
+              "caption": "Comparing grocery unit prices per 100 g and solving a distance-rate-time proportion.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — unit pricing and proportions."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "distance-rate",
+          "title": "Distance, rate and time",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>The official CAEC Formula Sheet includes: <strong>Distance = rate × time</strong> (<strong>d = r × t</strong>).</p><ul><li>Driving at <strong>90 km/h</strong> for <strong>3.5 hours</strong>: d = 90 × 3.5 = <strong>315 km</strong>.</li><li>To find time, divide distance by speed: 420 km ÷ 105 km/h = <strong>4 hours</strong>.</li><li>Watch units! If time is in minutes, divide by 60 to turn it into hours (30 minutes = 0.5 hours).</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "proportions",
+          "title": "Solving proportions by cross-multiplying",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>A <strong>proportion</strong> says two ratios are equal, such as <strong>3/5 = x/35</strong>. Keep matching units in the same positions (both tops match, both bottoms match).</p><p>To solve <strong>3/5 = x/35</strong>:</p><ol><li>Cross-multiply the known diagonal: 3 × 35 = <strong>105</strong>.</li><li>Divide by the number across from x: 105 ÷ 5 = <strong>21</strong>.</li><li>Check: 3 ÷ 5 = 0.6 and 21 ÷ 35 = 0.6. Both match!</li></ol>"
+            },
+            {
+              "type": "check",
+              "id": "l6-c1",
+              "prompt": "A truck uses 8 L of fuel per 100 km. How many litres does it need to drive 450 km?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "56.25 L"
+                },
+                {
+                  "id": "B",
+                  "text": "36 L"
+                },
+                {
+                  "id": "C",
+                  "text": "40 L"
+                },
+                {
+                  "id": "D",
+                  "text": "32 L"
+                }
+              ],
+              "answerHash": "30dd9b990c27568217ddf964",
+              "sealed": "a829f8f20858710a1051d1d70cbb1b3cc2546ba70dc7b99d30eca422d4800a5f8f4c7469e6652725e98906ab32121810d02fa4d33f56f7b386a89e18d5959c97b1ea0c661f3d1183cc9187c4b50f76e6a2a280d1cc9aad4d719e5902d6"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Compare milk jug prices",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Compare milk jug prices",
+              "problem": "A 4 L jug of milk costs <strong>$5.60</strong> and a 2 L carton costs <strong>$3.10</strong>. Which has the lower unit price per litre?",
+              "steps": [
+                "4 L jug: $5.60 ÷ 4 = <strong>$1.40 per litre</strong>.",
+                "2 L carton: $3.10 ÷ 2 = <strong>$1.55 per litre</strong>.",
+                "The 4 L jug saves <strong>$0.15 per litre</strong>."
+              ],
+              "result": "The 4 L jug saves <strong>$0.15 per litre</strong>."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I divide price by quantity to find and compare unit prices.</li><li>I can use Distance = rate × time and convert minutes to hours when needed.</li><li>I can set up and solve proportions by cross-multiplying.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l6-q1",
+          "prompt": "Simplify the ratio 18 : 24 to lowest terms.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "2 : 3"
+            },
+            {
+              "id": "B",
+              "text": "4 : 3"
+            },
+            {
+              "id": "C",
+              "text": "9 : 12"
+            },
+            {
+              "id": "D",
+              "text": "3 : 4"
+            }
+          ],
+          "answerHash": "18c3e09b3426fef70e992dd8",
+          "sealed": "4638b0991f08f0a97e28417859bd8728719430e9cde2929e1c2d17824154f44b758d326965d633f4607dfc2d8c76b9a326e2282a"
+        },
+        {
+          "id": "l6-q2",
+          "prompt": "A 6 kg bag of flour costs $7.20. What is the unit price per kilogram?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$1.20/kg"
+            },
+            {
+              "id": "B",
+              "text": "$1.40/kg"
+            },
+            {
+              "id": "C",
+              "text": "$0.83/kg"
+            },
+            {
+              "id": "D",
+              "text": "$1.12/kg"
+            }
+          ],
+          "answerHash": "f1551eda1f4c28b182119a83",
+          "sealed": "2da00e308bc44f90c562d96f32cbea043e3f9bd796e5c5324cd009dc8596f3bc6db9d7e62841a05d4a85667c987345"
+        },
+        {
+          "id": "l6-q3",
+          "prompt": "A delivery van travels at an average speed of 85 km/h for 4 hours. How far does it go?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "360 km"
+            },
+            {
+              "id": "B",
+              "text": "340 km"
+            },
+            {
+              "id": "C",
+              "text": "21.25 km"
+            },
+            {
+              "id": "D",
+              "text": "320 km"
+            }
+          ],
+          "answerHash": "9a9ccc828d76ad87bedb3297",
+          "sealed": "ff5479655e2ea05d4e519b5f640d1781df4a19c11e440482d1fa8d147ce1ffc72c6e6bd7e649e94c1503de"
+        },
+        {
+          "id": "l6-q4",
+          "prompt": "Solve the proportion 4/5 = x/30.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "x = 20"
+            },
+            {
+              "id": "B",
+              "text": "x = 25"
+            },
+            {
+              "id": "C",
+              "text": "x = 24"
+            },
+            {
+              "id": "D",
+              "text": "x = 37.5"
+            }
+          ],
+          "answerHash": "48bfb253e568cbe326b570e7",
+          "sealed": "8bf8436f5f033dc1d3fb03599bb2342165266bb04644c8dba07be97805b9bc70a812cdbe4a1b6ad9a5d316240ad1655fbc7352"
+        },
+        {
+          "id": "l6-q5",
+          "prompt": "How many hours does it take to drive 390 km at an average speed of 78 km/h?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "6 hours"
+            },
+            {
+              "id": "B",
+              "text": "5.5 hours"
+            },
+            {
+              "id": "C",
+              "text": "4.5 hours"
+            },
+            {
+              "id": "D",
+              "text": "5 hours"
+            }
+          ],
+          "answerHash": "e3231c2fe7d4e28a494d88da",
+          "sealed": "6b7b9944f9f51fb6fda4d367bb3de3edcf72f9b0a6f3d51113e2b7142b6a2c363267434f72c9e6eaa38485fbec86"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-06-practice.xlsx",
+          "name": "lesson-06-practice.xlsx",
+          "downloadName": "lesson-06-practice.xlsx",
+          "bytes": 5623,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-06-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-06-answers.xlsx",
+          "name": "lesson-06-answers.xlsx",
+          "downloadName": "lesson-06-answers.xlsx",
+          "bytes": 5668,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-06-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l6-tryit",
+        "title": "Try it: Work six rate and proportion problems",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-06-practice.xlsx</strong> (sheet <strong>Rates</strong>).</p><ol><li>Solve all six unit-price, distance, speed, proportion, and fuel problems with your calculator.</li><li>Enter your answers in column C and verify cell C12 against <strong>lesson-06-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 7,
+      "title": "Patterns, Algebraic Expressions and Linear Equations",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.4,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 356,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Spot number patterns, plug values into expressions, and write and solve two-step linear equations for Part II.",
+      "sections": [
+        {
+          "id": "patterns",
+          "title": "Spotting and extending patterns",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>In CAEC Math Part II, <strong>Patterns and Relations</strong> covers 10% to 20% of the score. Always check how a list changes from one term to the next:</p><ul><li>In <strong>7, 13, 19, 25, ...</strong>, each term adds <strong>6</strong>. The next term is 25 + 6 = <strong>31</strong>.</li><li>In <strong>4, 12, 36, 108, ...</strong>, each term multiplies by <strong>3</strong>. The next term is 108 × 3 = <strong>324</strong>.</li></ul><p>You can also plug a number into an algebraic expression. Remember that <strong>3n</strong> means <strong>3 × n</strong>. When <strong>n = 9</strong>, <strong>3n − 4 = 3(9) − 4 = 27 − 4 = 23</strong>.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l7-two-step-equation",
+              "src": "media/caec-math-practice/l7-two-step-equation.svg",
+              "alt": "Four numbered step cards solving 50h + 65 = 265 by subtracting 65, dividing by 50 to get h = 4, and checking 50(4) + 65 = 265.",
+              "caption": "Solving a two-step linear equation (50h + 65 = 265) and checking the answer.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — solving a two-step linear equation."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "word-equations",
+          "title": "Writing linear equations from word problems",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Many everyday bills have a <strong>fixed fee</strong> plus a <strong>per-unit rate</strong>:</p><ul><li>Example: A plumber charges <strong>$65</strong> to visit plus <strong>$50 per hour</strong>. The total bill is <strong>$265</strong>.</li><li>Let <strong>h</strong> be the hours worked. Write: <strong>50h + 65 = 265</strong>.</li></ul><p>Circle the numbers, underline what you want to find, and name it with a clear letter like <strong>h</strong> (hours) or <strong>m</strong> (minutes).</p>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "solve-two-step",
+          "title": "Solving two-step equations and checking",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>To solve a two-step equation, undo operations in <strong>reverse BEDMAS order</strong>: undo addition or subtraction first, then undo multiplication or division.</p><ol><li>Start with <strong>50h + 65 = 265</strong>.</li><li>Subtract 65 from both sides: <strong>50h = 200</strong>.</li><li>Divide both sides by 50: <strong>h = 4</strong>.</li><li>Check by plugging 4 back in: 50(4) + 65 = 200 + 65 = <strong>265</strong>. It matches!</li></ol>"
+            },
+            {
+              "type": "check",
+              "id": "l7-c1",
+              "prompt": "Solve the two-step equation 4x − 11 = 29.",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "x = 18"
+                },
+                {
+                  "id": "B",
+                  "text": "x = 72"
+                },
+                {
+                  "id": "C",
+                  "text": "x = 4.5"
+                },
+                {
+                  "id": "D",
+                  "text": "x = 10"
+                }
+              ],
+              "answerHash": "d38843c58d5658d0ead79963",
+              "sealed": "80c437f40904dc196a55b5fd48f45a0047d8d1951780695f03575e02f0bc0a205ca69741af886f383fef9bf9eedef11d3766319d9f1bfaa703aa9eb824d638be62ca779cb6033c857dbe1baaa0f65abd976693a90d8bdd24dcf83107dadf2ff79abb3b2b93"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Find talk minutes on a phone plan",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Find talk minutes on a phone plan",
+              "problem": "A rural phone plan costs <strong>$35 per month</strong> plus <strong>$0.10 per minute</strong> for extra calls. This month's bill is <strong>$52</strong>. How many extra minutes were used?",
+              "steps": [
+                "Write the equation: <strong>0.10m + 35 = 52</strong>.",
+                "Subtract 35 from both sides: <strong>0.10m = 17</strong>.",
+                "Divide both sides by 0.10: <strong>m = 170 minutes</strong>.",
+                "Check: 0.10(170) + 35 = 17 + 35 = <strong>$52</strong>."
+              ],
+              "result": "Check: 0.10(170) + 35 = 17 + 35 = <strong>$52</strong>."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can spot whether a number pattern adds, subtracts, or multiplies each step.</li><li>I can turn a fixed-fee-plus-rate word problem into a linear equation.</li><li>I undo add/subtract before multiply/divide and plug my answer back in to check.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l7-q1",
+          "prompt": "What is the next number in the pattern 8, 15, 22, 29, ...?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "36"
+            },
+            {
+              "id": "B",
+              "text": "38"
+            },
+            {
+              "id": "C",
+              "text": "35"
+            },
+            {
+              "id": "D",
+              "text": "34"
+            }
+          ],
+          "answerHash": "27ea3b054ec18c16f33034c9",
+          "sealed": "d97bd7e2edbdb651acb2e2816d75f7618180ebaf84f759c407300ac83ca0fc883bc3321e3715a19b40"
+        },
+        {
+          "id": "l7-q2",
+          "prompt": "Evaluate the expression 5n − 9 when n = 6.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "19"
+            },
+            {
+              "id": "B",
+              "text": "21"
+            },
+            {
+              "id": "C",
+              "text": "39"
+            },
+            {
+              "id": "D",
+              "text": "24"
+            }
+          ],
+          "answerHash": "e09da265fa55c52e4cf8d363",
+          "sealed": "bd32a9db01658e646cc81134a446e634732396ade1d7bc06e847cdfe941a6529f17b5650973ab721abdec4ed2f"
+        },
+        {
+          "id": "l7-q3",
+          "prompt": "Solve for x: 6x + 7 = 43.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "x = 5"
+            },
+            {
+              "id": "B",
+              "text": "x = 7"
+            },
+            {
+              "id": "C",
+              "text": "x = 6"
+            },
+            {
+              "id": "D",
+              "text": "x = 8"
+            }
+          ],
+          "answerHash": "df39376cef0a4ec428ad5f7a",
+          "sealed": "2522f70a8aacf0dbc6663a842dc949af56948340eeed3439542ac93e266db96aecbe39ebdfa86ce8b5a70ee39ee27252fdf625"
+        },
+        {
+          "id": "l7-q4",
+          "prompt": "A snow-clearing service charges a $40 call-out fee plus $30 per hour. A bill is $190. How many hours were billed?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "7.5 hours"
+            },
+            {
+              "id": "B",
+              "text": "4 hours"
+            },
+            {
+              "id": "C",
+              "text": "6 hours"
+            },
+            {
+              "id": "D",
+              "text": "5 hours"
+            }
+          ],
+          "answerHash": "63e26828e63128514c31098c",
+          "sealed": "def5b2862273eef48f64b8c713959d295999dc5b8f4563bbf0a70e2b3ea7831bde0a68cab1de2b677a2a5c0c23deded42cef8a091965afe65811b6bd9c952e9d347718bec305dbe79fb65e8be45ca81918859b8c3f"
+        },
+        {
+          "id": "l7-q5",
+          "prompt": "Solve for k: (k ÷ 4) + 5 = 14.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "k = 36"
+            },
+            {
+              "id": "B",
+              "text": "k = 28"
+            },
+            {
+              "id": "C",
+              "text": "k = 2.25"
+            },
+            {
+              "id": "D",
+              "text": "k = 76"
+            }
+          ],
+          "answerHash": "40c569a6d4dbeca08513cc76",
+          "sealed": "0d51dffa79534fccb66386af64c3cc2c5824f15d10d124a790e5ade5b117eabef2f29f3bb24e0f80019074fd44d82dabe441f0773ee24928d1a5c42fbbe2d9"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-07-practice.xlsx",
+          "name": "lesson-07-practice.xlsx",
+          "downloadName": "lesson-07-practice.xlsx",
+          "bytes": 5647,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-07-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-07-answers.xlsx",
+          "name": "lesson-07-answers.xlsx",
+          "downloadName": "lesson-07-answers.xlsx",
+          "bytes": 5689,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-07-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l7-tryit",
+        "title": "Try it: Solve six pattern and equation problems",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-07-practice.xlsx</strong> (sheet <strong>Equations</strong>).</p><ol><li>Work all six pattern, expression, and two-step equation problems.</li><li>Check every equation answer by plugging it back into the original problem.</li><li>Compare column C and cell C12 with <strong>lesson-07-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 8,
+      "title": "Rearranging Formulas, Inequalities and Logical Reasoning",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.7,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 404,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Isolate a different variable in a given formula, read inequality rules, and test if an answer makes sense.",
+      "sections": [
+        {
+          "id": "rearrange-formulas",
+          "title": "Applying and rearranging formulas",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>CAEC Outcome 2.3 asks you to <strong>apply and manipulate a given equation or formula</strong>. You do not need to memorize rare formulas — you just plug in the known numbers and solve for the missing letter!</p><p>Example 1: Use <strong>P = 2L + 2W</strong> (rectangle perimeter). A garden has perimeter <strong>P = 46 m</strong> and length <strong>L = 14 m</strong>. Find width <strong>W</strong>:</p><ol><li>Plug in known numbers: <strong>46 = 2(14) + 2W</strong> → <strong>46 = 28 + 2W</strong>.</li><li>Subtract 28 from both sides: <strong>18 = 2W</strong>.</li><li>Divide by 2: <strong>W = 9 m</strong>.</li></ol><p>Example 2: Use <strong>I = P × r × t</strong>. If interest is <strong>$180</strong>, principal is <strong>$1,500</strong>, and time is <strong>2 years</strong>, find the yearly rate <strong>r</strong>:</p><ul><li><strong>180 = 1,500 × r × 2</strong> → <strong>180 = 3,000r</strong> → <strong>r = 180 ÷ 3,000 = 0.06</strong>, or <strong>6%</strong>.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l8-formulas-inequalities",
+              "src": "media/caec-math-practice/l8-formulas-inequalities.svg",
+              "alt": "Two cards showing how to isolate r or t in d = r times t beside the four inequality signs >=, <=, > and < with Canadian examples.",
+              "caption": "Rearranging d = r × t for rate or time, and reading everyday inequality signs.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — rearranging formulas and inequality symbols."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "inequalities",
+          "title": "Reading inequalities in real life",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>An <strong>inequality</strong> shows a limit rather than one exact value:</p><ul><li><strong>≥</strong> means \"at least\" (greater than or equal to). To pass CAEC, your score must be <strong>≥ 55%</strong>.</li><li><strong>≤</strong> means \"at most\" (less than or equal to). A carry-on bag must weigh <strong>≤ 10 kg</strong>.</li><li><strong>&gt;</strong> means strictly more than; <strong>&lt;</strong> means strictly less than.</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "logical-reasoning",
+          "title": "Rounding up vs rounding down with logical reasoning",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>In real-world problems, always check whether you must round <strong>up</strong> or <strong>down</strong> to a whole number:</p><ul><li><strong>Budget cap (round down):</strong> If boxes cost <strong>$12</strong> each and you have <strong>$100</strong>, solve 12b ≤ 100 → b ≤ 8.33. You can buy at most <strong>8 whole boxes</strong> (9 boxes would cost $108, which is over budget!).</li><li><strong>Minimum requirement (round up):</strong> To pass a 42-question test at 55%, compute 0.55 × 42 = 23.1. Since 23 out of 42 is only 54.8%, you need at least <strong>24 correct answers</strong>.</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l8-c1",
+              "prompt": "Using C = (F − 32) × 5/9, what is 68°F in degrees Celsius?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "55.6°C"
+                },
+                {
+                  "id": "B",
+                  "text": "10°C"
+                },
+                {
+                  "id": "C",
+                  "text": "20°C"
+                },
+                {
+                  "id": "D",
+                  "text": "36°C"
+                }
+              ],
+              "answerHash": "33e297ec5f183607dbdb488d",
+              "sealed": "848aa8e17acdefd6d3e2d5b57e0f1b044442c19f80c0d4e4754585d74fb4622ff413b55dfed254a3e8029e06970a8812d312dab39ba8807e3fac8f153a6eb293cf8f7a4a664204f679687dbbd76a51e6b9527a3961882a"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Find driving time from d = r × t",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Find driving time from d = r × t",
+              "problem": "You need to drive <strong>270 km</strong> from Calgary to Edmonton at an average speed of <strong>90 km/h</strong>. How long will the drive take?",
+              "steps": [
+                "Start with <strong>d = r × t</strong>.",
+                "Divide both sides by <strong>r</strong> to isolate <strong>t</strong>: <strong>t = d ÷ r</strong>.",
+                "Plug in the numbers: <strong>t = 270 ÷ 90 = 3 hours</strong>."
+              ],
+              "result": "Plug in the numbers: <strong>t = 270 ÷ 90 = 3 hours</strong>."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I can plug known values into any given formula and solve for the missing letter.</li><li>I know the difference between at least (≥) and at most (≤).</li><li>I check real-world limits so I know when to round up versus round down.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l8-q1",
+          "prompt": "Using P = 2L + 2W, find width W when perimeter P = 54 m and length L = 16 m.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "19 m"
+            },
+            {
+              "id": "B",
+              "text": "11 m"
+            },
+            {
+              "id": "C",
+              "text": "22 m"
+            },
+            {
+              "id": "D",
+              "text": "13 m"
+            }
+          ],
+          "answerHash": "b0f6d359f8ed7b11e27ab2ec",
+          "sealed": "399475da3aac041f650e6bf3e95c49e229eaa8d9ac7d11cb3ef6cc5c0a8dcc90f77b7cb5f02b"
+        },
+        {
+          "id": "l8-q2",
+          "prompt": "Using I = P × r × t, find the yearly rate r if I = $240, P = $2,000, and t = 3 years.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "12%"
+            },
+            {
+              "id": "B",
+              "text": "6%"
+            },
+            {
+              "id": "C",
+              "text": "4%"
+            },
+            {
+              "id": "D",
+              "text": "8%"
+            }
+          ],
+          "answerHash": "a7a91e3af353d8eb9455bf22",
+          "sealed": "87bc81be0ea2777fc0b793ac37801c2cc0ba930edafd5a1ae3b3a59da1b0782947581952b60b1de8ad5b6adad5c0bdf7bff6ae3d"
+        },
+        {
+          "id": "l8-q3",
+          "prompt": "Which inequality means a learner needs at least 55% to pass?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "score < 55% (under)"
+            },
+            {
+              "id": "B",
+              "text": "score ≤ 55% (at most)"
+            },
+            {
+              "id": "C",
+              "text": "score > 55% (strictly over)"
+            },
+            {
+              "id": "D",
+              "text": "score ≥ 55% (at least)"
+            }
+          ],
+          "answerHash": "0f9b4acca002ed280e2e65db",
+          "sealed": "867347d7a4d1306481b0264e7e6330bcc797cd7ee5083280bb6ed804bb5f83d259c63e2f16edd8b685a7c19cc0fdaec9d285b9f07b7c7b5cd8badf7160cb"
+        },
+        {
+          "id": "l8-q4",
+          "prompt": "Paint cans cost $14 each and you have $85 (14c ≤ 85). What is the maximum number of whole cans you can buy?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "6 cans"
+            },
+            {
+              "id": "B",
+              "text": "7 cans"
+            },
+            {
+              "id": "C",
+              "text": "5 cans"
+            },
+            {
+              "id": "D",
+              "text": "8 cans"
+            }
+          ],
+          "answerHash": "9f5318ad965da5d3833e3373",
+          "sealed": "1782b7eea981bec5021591c5a3a232da385223b25358e4000a2af745cfaec599c1e66c86113a9ac8d26d0763beab46feab64768a64c811389e26bf42934dad216ed007ac1d5bc32b0ac535"
+        },
+        {
+          "id": "l8-q5",
+          "prompt": "Using C = (F − 32) × 5/9, convert 86°F to degrees Celsius.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "35°C"
+            },
+            {
+              "id": "B",
+              "text": "30°C"
+            },
+            {
+              "id": "C",
+              "text": "54°C"
+            },
+            {
+              "id": "D",
+              "text": "25°C"
+            }
+          ],
+          "answerHash": "f43fb48e159327b2161f9fb0",
+          "sealed": "d47f9f7552120bdb6111dea80c080cce0fa3aac0161c3b22d255070e7a15230ff9c5126160"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-08-practice.xlsx",
+          "name": "lesson-08-practice.xlsx",
+          "downloadName": "lesson-08-practice.xlsx",
+          "bytes": 5755,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-08-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-08-answers.xlsx",
+          "name": "lesson-08-answers.xlsx",
+          "downloadName": "lesson-08-answers.xlsx",
+          "bytes": 5793,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-08-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l8-tryit",
+        "title": "Try it: Rearrange formulas and apply limits",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-08-practice.xlsx</strong> (sheet <strong>Formulas</strong>).</p><ol><li>Solve all six formula and inequality problems using your calculator.</li><li>Check whether each limit calls for rounding up or rounding down.</li><li>Verify your answers and sum against <strong>lesson-08-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 9,
+      "title": "Canadian Metric Units, Conversions and Scale Diagrams",
+      "minutes": 35,
+      "minutesBreakdown": {
+        "reading": 2.7,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 406,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Convert SI metric units without a chart, convert Imperial units when a rate is given, and solve scale-factor problems.",
+      "sections": [
+        {
+          "id": "metric-units",
+          "title": "SI metric conversions to know by heart",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p><strong>Geometry and Measurement</strong> is the biggest Part II domain on CAEC Math (<strong>25% to 35%</strong> of the test). The official Outcomes PDF states an important rule:</p><ul><li><strong>SI metric conversions are NOT given</strong> in the question — you must know them!</li><li><strong>Imperial and U.S. Customary conversion rates ARE given</strong> inside the question when needed.</li></ul><p>Memorize these five metric links:</p><ul><li><strong>1 cm = 10 mm</strong></li><li><strong>1 m = 100 cm</strong></li><li><strong>1 km = 1,000 m</strong></li><li><strong>1 kg = 1,000 g</strong></li><li><strong>1 L = 1,000 mL</strong></li></ul><p>Use one simple rule: <strong>big unit to small unit → multiply</strong> (more small pieces fit inside); <strong>small unit to big unit → divide</strong>.</p><ul><li>3.4 km to metres: 3.4 × 1,000 = <strong>3,400 m</strong>.</li><li>250 cm to metres: 250 ÷ 100 = <strong>2.5 m</strong>.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l9-metric-table",
+              "src": "media/caec-math-practice/l9-metric-table.svg",
+              "alt": "A table showing metric conversions for mm/cm, cm/m, m/km, g/kg and mL/L, plus an example Imperial conversion (1 inch = 2.54 cm).",
+              "caption": "Canadian SI metric conversion rules to memorize for CAEC Math.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice reference table — Canadian SI metric conversions."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "imperial-units",
+          "title": "Imperial conversions when a rate is given",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Canadian trades, lumber, and recipes still mix inches, feet, and pounds with metric units. When CAEC gives a rate like <strong>1 inch = 2.54 cm</strong> or <strong>1 foot = 0.3048 m</strong>:</p><ul><li><strong>10 inches to cm:</strong> 10 × 2.54 = <strong>25.4 cm</strong>.</li><li><strong>12 feet to metres:</strong> 12 × 0.3048 = <strong>3.6576 m</strong> (rounded to 2 decimal places: <strong>3.66 m</strong>).</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "scale-similar",
+          "title": "Scale diagrams and similar shapes",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>A <strong>map scale</strong> or <strong>blueprint scale</strong> works just like a proportion.</p><ul><li>If a map scale is <strong>1 cm = 25 km</strong>, then <strong>6.4 cm</strong> on the map stands for 6.4 × 25 = <strong>160 km</strong>.</li></ul><p><strong>Similar shapes</strong> have the exact same angles and proportional matching sides. If a small right triangle has sides <strong>4 cm</strong> and <strong>6 cm</strong>, and a similar larger triangle has matching short side <strong>10 cm</strong>, set up <strong>4/6 = 10/x</strong>. Cross-multiply: <strong>x = (6 × 10) ÷ 4 = 15 cm</strong>.</p>"
+            },
+            {
+              "type": "check",
+              "id": "l9-c1",
+              "prompt": "Without looking at a conversion chart, what is 1,750 mL written in litres?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "17.5 L"
+                },
+                {
+                  "id": "B",
+                  "text": "0.175 L"
+                },
+                {
+                  "id": "C",
+                  "text": "175 L"
+                },
+                {
+                  "id": "D",
+                  "text": "1.75 L"
+                }
+              ],
+              "answerHash": "744d6dc30ca8595f19685519",
+              "sealed": "a5061fb2fb3c63a4e3a0363766dea9a6d350d13d0b704dd89f0a5241d5bf4a0f1bc97334008b1528ff05dfa177c87dbb9d82f1a17c8883ff9f7ab0993ce04e959e9c6d8cbb91305df99886"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Find highway distance from an Alberta map",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Find highway distance from an Alberta map",
+              "problem": "On an Alberta road map, <strong>1 cm represents 25 km</strong>. The straight-line map distance between two towns is <strong>6.4 cm</strong>. What is the real distance?",
+              "steps": [
+                "Match the scale: 1 cm → 25 km.",
+                "Multiply 6.4 × 25 = <strong>160 km</strong>.",
+                "Sanity check: 6 × 25 = 150 km, so 160 km makes complete sense."
+              ],
+              "result": "Sanity check: 6 × 25 = 150 km, so 160 km makes complete sense."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I know 1 cm = 10 mm, 1 m = 100 cm, 1 km = 1,000 m, 1 kg = 1,000 g, and 1 L = 1,000 mL by heart.</li><li>I can apply any Imperial conversion rate given in a word problem.</li><li>I can use proportions to solve map scales and similar-triangle problems.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l9-q1",
+          "prompt": "Convert 4.7 km into metres without a chart.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "0.47 m"
+            },
+            {
+              "id": "B",
+              "text": "47,000 m"
+            },
+            {
+              "id": "C",
+              "text": "4,700 m"
+            },
+            {
+              "id": "D",
+              "text": "470 m"
+            }
+          ],
+          "answerHash": "a2aac216a6ad8ecc39fe1b98",
+          "sealed": "b2c8cb45801bee922021833d5b74e74daff99942677a6eda3660de4a81f3130b5b6d7872a69ea6ba5efdac8d6466af49ef3a58"
+        },
+        {
+          "id": "l9-q2",
+          "prompt": "Convert 3,250 g into kilograms without a chart.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "0.325 kg"
+            },
+            {
+              "id": "B",
+              "text": "325 kg"
+            },
+            {
+              "id": "C",
+              "text": "32.5 kg"
+            },
+            {
+              "id": "D",
+              "text": "3.25 kg"
+            }
+          ],
+          "answerHash": "1739c130e2b1cd49b7ce59cb",
+          "sealed": "a2ee88329820127ad102fcd91ceddbe2e17b655068301c1d5d24a2859b7fffb4ddca26ca4792e86a49b04fb2f1f0aae0202d85"
+        },
+        {
+          "id": "l9-q3",
+          "prompt": "Given 1 inch = 2.54 cm, convert 15 inches into centimetres.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "38.1 cm"
+            },
+            {
+              "id": "B",
+              "text": "40.6 cm"
+            },
+            {
+              "id": "C",
+              "text": "5.9 cm"
+            },
+            {
+              "id": "D",
+              "text": "35.4 cm"
+            }
+          ],
+          "answerHash": "b7f3da0569b4852bbc3b4be7",
+          "sealed": "a1c78221830bfb88fa807303968a7d6000cbf955beb63222a387b6ed1120"
+        },
+        {
+          "id": "l9-q4",
+          "prompt": "On an Alberta highway map, 1 cm equals 40 km. Two towns are 4.5 cm apart. What is the real distance?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "200 km"
+            },
+            {
+              "id": "B",
+              "text": "180 km"
+            },
+            {
+              "id": "C",
+              "text": "160 km"
+            },
+            {
+              "id": "D",
+              "text": "145 km"
+            }
+          ],
+          "answerHash": "8cb104c2653ee0884ff8e3b3",
+          "sealed": "81e99d1991818fceca857e940c9e0f33e97f8b39c6c081b3596c946a"
+        },
+        {
+          "id": "l9-q5",
+          "prompt": "Two similar triangles have matching sides in the ratio 6/9 = 12/x. Find x.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "8"
+            },
+            {
+              "id": "B",
+              "text": "15"
+            },
+            {
+              "id": "C",
+              "text": "18"
+            },
+            {
+              "id": "D",
+              "text": "24"
+            }
+          ],
+          "answerHash": "2999b5603b175edfdb8db778",
+          "sealed": "2fae4e07fbdff21cdea3b1c5ba5d18d01ee190314f0cfac557f4f4819bfd34f463028df430454ef9"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-09-practice.xlsx",
+          "name": "lesson-09-practice.xlsx",
+          "downloadName": "lesson-09-practice.xlsx",
+          "bytes": 5638,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-09-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-09-answers.xlsx",
+          "name": "lesson-09-answers.xlsx",
+          "downloadName": "lesson-09-answers.xlsx",
+          "bytes": 5683,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-09-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l9-tryit",
+        "title": "Try it: Convert metric, imperial and scale problems",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-09-practice.xlsx</strong> (sheet <strong>MetricScale</strong>).</p><ol><li>Complete all six conversion and scale-factor items with your calculator.</li><li>Double-check whether you are going big-to-small (multiply) or small-to-big (divide).</li><li>Verify your answers and sum against <strong>lesson-09-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 10,
+      "title": "Perimeter, Area, Pythagorean Theorem and Volume",
+      "minutes": 36,
+      "minutesBreakdown": {
+        "reading": 3,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 452,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Use the official CAEC Formula Sheet to find perimeter, area, composite shapes, right-triangle sides, surface area, and volume.",
+      "sections": [
+        {
+          "id": "perimeter-area",
+          "title": "Perimeter and area of 2D shapes",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>On Part II, the on-screen <strong>CAEC Mathematics Formula Sheet</strong> gives every geometry formula you need. Focus on picking the right formula and watching your units:</p><ul><li><strong>Perimeter</strong> is the distance <strong>around</strong> a shape (units like m or cm):</li></ul><p>Rectangle: <strong>P = 2L + 2W</strong>. For 12 m by 7 m: P = 2(12) + 2(7) = 24 + 14 = <strong>38 m</strong>.</p><ul><li><strong>Area</strong> is the flat space <strong>inside</strong> a shape (square units like m² or cm²):</li><li>Triangle: <strong>A = 1/2 × base × height</strong>. Base 14 cm, height 9 cm → 0.5 × 14 × 9 = <strong>63 cm²</strong>.</li><li>Trapezoid: <strong>A = 1/2 × (b₁ + b₂) × h</strong>. Bases 8 m and 12 m, height 5 m → 0.5 × 20 × 5 = <strong>50 m²</strong>.</li><li>Circle: <strong>A = π × r²</strong> (use <strong>radius</strong>, which is <strong>half the diameter</strong>!).</li><li><strong>Composite shapes:</strong> Split an L-shaped room into two simple rectangles, find each area, and add them together.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l10-geometry-formulas",
+              "src": "media/caec-math-practice/l10-geometry-formulas.svg",
+              "alt": "Two visual guides: a right triangle with legs 6 m and 8 m and hypotenuse 10 m, beside a cylinder with radius 3 m and height 5 m giving volume about 141.37 cubic metres.",
+              "caption": "Applying the Pythagorean theorem to a 6-8-10 right triangle and finding cylinder volume.",
+              "steps": [],
+              "crops": [],
+              "label": "Visual guide — not drawn to scale."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "pythagorean",
+          "title": "Pythagorean theorem for right triangles",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>For any right triangle (one 90° corner), the formula sheet gives: <strong>a² + b² = c²</strong>, where <strong>a</strong> and <strong>b</strong> are the two legs meeting at the right angle, and <strong>c</strong> is the longest side (<strong>hypotenuse</strong>) across from the right angle.</p><ul><li>Example: Legs <strong>6 m</strong> and <strong>8 m</strong>. Find hypotenuse <strong>c</strong>:</li></ul><p>6² + 8² = 36 + 64 = 100 → c = √100 = <strong>10 m</strong>.</p><ul><li>If you already know <strong>c</strong> and one leg, <strong>subtract</strong> squares: a² = c² − b².</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "volume-sa",
+          "title": "Surface area and volume of 3D objects",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p><strong>Volume</strong> measures how much a 3D object holds (cubic units like m³ or cm³):</p><ul><li><strong>Rectangular prism:</strong> V = length × width × height. For 5 m × 4 m × 3 m → <strong>60 m³</strong>.</li><li><strong>Cylinder:</strong> <strong>V = π × r² × h</strong>. For radius <strong>3 m</strong> and height <strong>5 m</strong>, square the radius first (3² = 9), then multiply: π × 9 × 5 ≈ <strong>141.37 m³</strong> (using your calculator's π key, rounded to 2 decimal places).</li><li><strong>Cone or pyramid:</strong> Always multiply the matching cylinder or prism volume by <strong>1/3</strong> (divide by 3).</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l10-c1",
+              "prompt": "A right triangle has legs of 5 m and 12 m. What is the length of the hypotenuse c?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "13 m"
+                },
+                {
+                  "id": "B",
+                  "text": "11.4 m"
+                },
+                {
+                  "id": "C",
+                  "text": "17 m"
+                },
+                {
+                  "id": "D",
+                  "text": "169 m"
+                }
+              ],
+              "answerHash": "f6474de6b8b25d9d6e03ccce",
+              "sealed": "bcd61df5fe497b62236fae74bd840227bb45b16bd4ec812fdbd4e96ab4a7f7cc5651ad47dc6eb17aa52d36ca05078840edc42d88475289db51b76f79d7d7fdc4546014cd8d34f9e97bf326780822028709ee783e6386"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Find the volume of a cylindrical water tank",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Find the volume of a cylindrical water tank",
+              "problem": "A farm water tank has a <strong>diameter of 6 m</strong> and a <strong>height of 5 m</strong>. Find its volume to 2 decimal places using π ≈ 3.14159.",
+              "steps": [
+                "Cut the diameter in half to get the radius: r = 6 ÷ 2 = <strong>3 m</strong>.",
+                "Square the radius: 3² = <strong>9</strong>.",
+                "Multiply: V = 3.14159 × 9 × 5 = 141.37155 → <strong>141.37 m³</strong>."
+              ],
+              "result": "Multiply: V = 3.14159 × 9 × 5 = 141.37155 → <strong>141.37 m³</strong>."
+            }
+          ],
+          "minutes": 5
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I know perimeter uses plain units (m), area uses square units (m²), and volume uses cubic units (m³).</li><li>I always divide diameter by 2 to get radius before squaring it in circle and cylinder formulas.</li><li>I can find a missing side of a right triangle using a² + b² = c².</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l10-q1",
+          "prompt": "Find the area of a triangle with base 16 cm and height 7 cm.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "23 cm²"
+            },
+            {
+              "id": "B",
+              "text": "112 cm²"
+            },
+            {
+              "id": "C",
+              "text": "46 cm²"
+            },
+            {
+              "id": "D",
+              "text": "56 cm²"
+            }
+          ],
+          "answerHash": "854b5490814140de631e2872",
+          "sealed": "9f1dab35db88384da58a97234ba5a55dec10341ba82ec60ca9ce1372747c3310"
+        },
+        {
+          "id": "l10-q2",
+          "prompt": "Find the area of a trapezoid with parallel bases 10 m and 14 m and height 6 m.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "72 m²"
+            },
+            {
+              "id": "B",
+              "text": "144 m²"
+            },
+            {
+              "id": "C",
+              "text": "84 m²"
+            },
+            {
+              "id": "D",
+              "text": "60 m²"
+            }
+          ],
+          "answerHash": "2a4fb22c188c74235b70de9e",
+          "sealed": "dc4d394604d09fd9cac490506687c58b6085d27a0cbfb8f870818bfd76347eb7e414084071f9"
+        },
+        {
+          "id": "l10-q3",
+          "prompt": "A right triangle has legs of 9 m and 12 m. Find the length of hypotenuse c.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "18 m"
+            },
+            {
+              "id": "B",
+              "text": "15 m"
+            },
+            {
+              "id": "C",
+              "text": "21 m"
+            },
+            {
+              "id": "D",
+              "text": "10.5 m"
+            }
+          ],
+          "answerHash": "0d814fef3bd55eb286918a43",
+          "sealed": "c48820e5ae41659742b713ca6566f612bc2d8f66fce5dd1ab9db20b2f5712d78dfd553e52a6aefd96ec8485699a9"
+        },
+        {
+          "id": "l10-q4",
+          "prompt": "A circular garden has a diameter of 8 m. Using π ≈ 3.14159, find its area to 2 decimal places.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "25.13 m²"
+            },
+            {
+              "id": "B",
+              "text": "64.00 m²"
+            },
+            {
+              "id": "C",
+              "text": "50.27 m²"
+            },
+            {
+              "id": "D",
+              "text": "201.06 m²"
+            }
+          ],
+          "answerHash": "6358fc69cffc3db115e9eaa1",
+          "sealed": "4b3f93c92915470c499a03807fb008324274dc2055e456c49fee1a88f71883a62664d30111c914e89f23af7230a75c62891690faaff18ed7ce71d934616ff5cccad6565b3e449a6910"
+        },
+        {
+          "id": "l10-q5",
+          "prompt": "Find the volume of a cone with radius 3 cm and height 10 cm (π ≈ 3.14159, round to 2 decimal places).",
+          "choices": [
+            {
+              "id": "A",
+              "text": "188.50 cm³"
+            },
+            {
+              "id": "B",
+              "text": "31.42 cm³"
+            },
+            {
+              "id": "C",
+              "text": "282.74 cm³"
+            },
+            {
+              "id": "D",
+              "text": "94.25 cm³"
+            }
+          ],
+          "answerHash": "9aeaec4a090d38c02268f39e",
+          "sealed": "d92f1c0f4b43ea6ea45d85eb6c5ed2d8c89e92d7d22d2586e503ba8cd600aa926b856d3620ed561a8d702590baa250"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-10-practice.xlsx",
+          "name": "lesson-10-practice.xlsx",
+          "downloadName": "lesson-10-practice.xlsx",
+          "bytes": 5697,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-10-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-10-answers.xlsx",
+          "name": "lesson-10-answers.xlsx",
+          "downloadName": "lesson-10-answers.xlsx",
+          "bytes": 5743,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-10-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l10-tryit",
+        "title": "Try it: Apply six geometry formulas",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-10-practice.xlsx</strong> (sheet <strong>Geometry</strong>).</p><ol><li>Match each question to the right formula and watch for diameter vs radius.</li><li>Round circle and cylinder answers to 2 decimal places as stated.</li><li>Compare column C and cell C12 with <strong>lesson-10-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 11,
+      "title": "Tables, Charts, Graphs, Averages and Probability",
+      "minutes": 36,
+      "minutesBreakdown": {
+        "reading": 3,
+        "workedExamples": 5,
+        "tryIt": 15,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 457,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Read tables and graphs, compute mean, median, mode, range, and outliers, and solve independent and mutually exclusive probability problems.",
+      "sections": [
+        {
+          "id": "reading-graphs",
+          "title": "Reading tables, bar graphs and circle graphs",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p><strong>Data Management and Probability</strong> makes up <strong>20% to 30%</strong> of CAEC Math Part II. Before reading any numbers on a chart, read three spots first:</p><ol><li>The <strong>title</strong> (what the data is about).</li><li>The <strong>axis labels and units</strong> (for example, dollars, thousands, or percents).</li><li>The <strong>legend or scale</strong> (how much each grid line jumps).</li></ol><p>On a <strong>circle graph (pie chart)</strong>, all slices add up to <strong>100%</strong>. If 35% of 200 surveyed adults picked evening classes, multiply 0.35 × 200 = <strong>70 people</strong>.</p>"
+            },
+            {
+              "type": "figure",
+              "id": "l11-data-probability",
+              "src": "media/caec-math-practice/l11-data-probability.svg",
+              "alt": "A bar chart of five monthly bills ($110, $120, $120, $130 and an outlier of $270) next to a summary card showing mean $150, median $120, mode $120, range $160 and probability formulas.",
+              "caption": "A sample monthly heating bill bar graph showing how an outlier pulls up the mean.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — bar chart, averages and probability."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "averages-outliers",
+          "title": "Mean, median, mode, range and outliers",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Suppose five monthly heating bills are <strong>$110, $120, $120, $130, and $270</strong> (sorted from least to greatest):</p><ul><li><strong>Mean (average):</strong> Add all values and divide by how many there are: 750 ÷ 5 = <strong>$150</strong>.</li><li><strong>Median (middle):</strong> The middle number in the sorted list: <strong>$120</strong>. (If there is an even count, average the two middle numbers.)</li><li><strong>Mode (most common):</strong> The value that shows up most often: <strong>$120</strong>.</li><li><strong>Range (spread):</strong> Highest minus lowest: $270 − $110 = <strong>$160</strong>.</li><li><strong>Outlier:</strong> <strong>$270</strong> is much higher than the other four bills. Notice how that one outlier pulled the <strong>mean</strong> up to $150, while the <strong>median</strong> stayed at <strong>$120</strong> — a much fairer picture of a typical month!</li></ul>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "probability",
+          "title": "Independent and mutually exclusive probability",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>The official CAEC Formula Sheet gives both probability rules:</p><ul><li><strong>Independent events (\"A AND B\" — multiply):</strong> One result does not affect the other.</li></ul><p><strong>P(A and B) = P(A) × P(B)</strong>. Example: Flipping Heads on a coin (1/2 = 0.5) <strong>and</strong> rolling a 6 on a die (1/6): 1/2 × 1/6 = <strong>1/12 ≈ 0.083</strong> (rounded to 3 decimal places).</p><ul><li><strong>Mutually exclusive events (\"A OR B\" — add):</strong> Two outcomes cannot happen at the same time on one pick.</li></ul><p><strong>P(A or B) = P(A) + P(B)</strong>. Example: Drawing a red ticket (0.30) <strong>or</strong> a blue ticket (0.25) from one bowl: 0.30 + 0.25 = <strong>0.55</strong> (55%).</p>"
+            },
+            {
+              "type": "check",
+              "id": "l11-c1",
+              "prompt": "A bag holds 10 marbles: 3 red, 2 blue, and 5 green. What is the probability of drawing a red OR a blue marble in one pick?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "0.06 (6%)"
+                },
+                {
+                  "id": "B",
+                  "text": "0.50 (50%)"
+                },
+                {
+                  "id": "C",
+                  "text": "0.60 (60%)"
+                },
+                {
+                  "id": "D",
+                  "text": "0.30 (30%)"
+                }
+              ],
+              "answerHash": "210ca7c479898ea950c5eb47",
+              "sealed": "d62b7cce17d6a0bea439c328ff40cfbeb887d9ea5ce81d24b5f1598d72c87722c0ab9623b47aa8e6dd3b1571fff3a19d3df46bcb34196b5621efbe47239222590cab8bf41d9791f8916bc0af3c60e39184aabc6a6ec1aa90ad4c8dab77230ffddc0005fba5197d90a50b2cc2d83c21dd4666e8"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Find mean vs median with an outlier",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Find mean vs median with an outlier",
+              "problem": "Five hourly tips at a diner are <strong>$10, $12, $12, $14, and $52</strong>. Find the mean and the median.",
+              "steps": [
+                "Add all five: 10 + 12 + 12 + 14 + 52 = <strong>100</strong>.",
+                "Mean: 100 ÷ 5 = <strong>$20</strong>.",
+                "Median (middle of the sorted list): <strong>$12</strong>.",
+                "Because $52 is a high outlier, the <strong>median ($12)</strong> shows a typical hour much better than the mean ($20)."
+              ],
+              "result": "Because $52 is a high outlier, the <strong>median ($12)</strong> shows a typical hour much better than the mean ($20)."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I read a chart's title, axis labels, and scale before picking numbers.</li><li>I can compute mean, median, mode, and range, and explain how an outlier affects the mean.</li><li>I multiply for independent \"AND\" events and add for mutually exclusive \"OR\" events.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l11-q1",
+          "prompt": "On a circle graph of 150 survey replies, 40% chose weekend classes. How many people chose weekend classes?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "60 people"
+            },
+            {
+              "id": "B",
+              "text": "75 people"
+            },
+            {
+              "id": "C",
+              "text": "45 people"
+            },
+            {
+              "id": "D",
+              "text": "40 people"
+            }
+          ],
+          "answerHash": "a436c07e4109532adcbcb29e",
+          "sealed": "d0e5cbde74c419c8c058382e7603f7b52ba91867bdeb973f"
+        },
+        {
+          "id": "l11-q2",
+          "prompt": "Find the mean of the five quiz scores: 14, 16, 18, 20, and 32.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "18"
+            },
+            {
+              "id": "B",
+              "text": "20"
+            },
+            {
+              "id": "C",
+              "text": "22"
+            },
+            {
+              "id": "D",
+              "text": "19"
+            }
+          ],
+          "answerHash": "b339c72ef71905f5bd542105",
+          "sealed": "1f17fc0de72b197b63d9173fb642a37e42bf2377f4d0dccdfe48fac9d2a8939f52a853837a2adbfb9cc637c1791939e61e08a91f39a471f547"
+        },
+        {
+          "id": "l11-q3",
+          "prompt": "What is the median of the sorted numbers 14, 16, 18, 20, and 32?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "19"
+            },
+            {
+              "id": "B",
+              "text": "20"
+            },
+            {
+              "id": "C",
+              "text": "18"
+            },
+            {
+              "id": "D",
+              "text": "16"
+            }
+          ],
+          "answerHash": "ed924e52ba1fa8e512407fb7",
+          "sealed": "670f13edc5ea39b3373fd7762c8e974ecbd537e59b30908bb8a9b8c0f2c2e279ddc5a5734566b03ccb3eb069511375a82ad3e9eb1d99069eaa89387a137f5b3300f8bde5c5"
+        },
+        {
+          "id": "l11-q4",
+          "prompt": "You flip a fair coin twice. What is the probability of getting Heads on both flips?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "0.75"
+            },
+            {
+              "id": "B",
+              "text": "0.50"
+            },
+            {
+              "id": "C",
+              "text": "0.125"
+            },
+            {
+              "id": "D",
+              "text": "0.25"
+            }
+          ],
+          "answerHash": "06ac0fa5bdeeb7059b89ad3b",
+          "sealed": "de0ec069968c793e22264e9949c9c35c9ceac2b309ffcb057a69db6891efe3f15937f8edb18b1cfb0c896441c2798f"
+        },
+        {
+          "id": "l11-q5",
+          "prompt": "In one prize draw, the chance of winning a hat is 0.35 and a mug is 0.20 (mutually exclusive). What is P(hat OR mug)?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "0.55"
+            },
+            {
+              "id": "B",
+              "text": "0.15"
+            },
+            {
+              "id": "C",
+              "text": "0.07"
+            },
+            {
+              "id": "D",
+              "text": "0.70"
+            }
+          ],
+          "answerHash": "c83c77e7f875946ee7d1896d",
+          "sealed": "2d6d3c20f660807f94d35985d6fc36afeb8195c5a189892d6510e041642e133bfa7ab2cab3793f70ecfc07bde49ca5066eac"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-11-practice.xlsx",
+          "name": "lesson-11-practice.xlsx",
+          "downloadName": "lesson-11-practice.xlsx",
+          "bytes": 5660,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-11-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-11-answers.xlsx",
+          "name": "lesson-11-answers.xlsx",
+          "downloadName": "lesson-11-answers.xlsx",
+          "bytes": 5701,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-11-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l11-tryit",
+        "title": "Try it: Work six data and probability items",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-11-practice.xlsx</strong> (sheet <strong>DataProb</strong>).</p><ol><li>Compute mean, median, range, circle-graph counts, and both probability formulas.</li><li>Round decimal answers as directed in column A.</li><li>Verify your answers and sum against <strong>lesson-11-answers.xlsx</strong>.</li></ol>",
+        "answers": []
+      }
+    },
+    {
+      "number": 12,
+      "title": "Full Mixed Practice: Part I, Part II and Exam-Day Plan",
+      "minutes": 41,
+      "minutesBreakdown": {
+        "reading": 3.2,
+        "workedExamples": 5,
+        "tryIt": 20,
+        "selfCheck": 5,
+        "quiz": 5,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1
+      },
+      "stats": {
+        "teachingWords": 477,
+        "examples": 1,
+        "figures": 1,
+        "simulations": 0,
+        "checks": 1,
+        "selfCheck": true,
+        "quizQuestions": 5
+      },
+      "topic": "Combine Part I no-calculator speed with Part II calculator accuracy, set a 120-minute pacing plan, and review test-day rules.",
+      "sections": [
+        {
+          "id": "pacing-plan",
+          "title": "Pacing your 120 minutes",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>You have practised every official domain of CAEC Math. Now put your plan together for test day:</p><ul><li><strong>Part I (30 minutes, 12 questions, no calculator):</strong> Spend about <strong>2 to 2.5 minutes</strong> per question. Write neat paper steps. If a question stalls you past 2 minutes, flag it and come back.</li><li><strong>Part II (90 minutes, 30 questions, calculator allowed):</strong> Spend about <strong>2.5 to 3 minutes</strong> per question. Save the last 10 minutes to revisit flagged questions and double-check units and rounding.</li><li><strong>Never leave a question blank.</strong> There is no penalty for guessing on CAEC Math. Eliminate two clearly wrong answers first, then make your best estimate.</li></ul>"
+            },
+            {
+              "type": "figure",
+              "id": "l12-exam-pacing",
+              "src": "media/caec-math-practice/l12-exam-pacing.svg",
+              "alt": "Four numbered cards outlining Part I pacing (30 minutes for 12 questions), Part II pacing (90 minutes for 30 questions), estimating to check calculator results, and a 10-minute final sweep.",
+              "caption": "A calm four-step pacing plan for the 120-minute CAEC Mathematics test.",
+              "steps": [],
+              "crops": [],
+              "label": "Practice diagram — CAEC Math exam-day pacing plan."
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "common-traps",
+          "title": "Catching the top five test-day traps",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>Before you click an answer, run this five-second check:</p><ol><li><strong>Did I answer what was asked?</strong> (Sale price vs discount amount; total repaid vs interest alone.)</li><li><strong>Did I use radius or diameter?</strong> (Cut diameter in half before squaring in circle and cylinder formulas.)</li><li><strong>Do my units match?</strong> (Convert minutes to hours or centimetres to metres before plugging into a formula.)</li><li><strong>Does my estimate match my calculator?</strong> (5% GST on $80 must be $4, never $40.)</li><li><strong>Did I check my rounding rule?</strong> (Whole items vs 2 decimal places for money.)</li></ol>"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "scores-retakes",
+          "title": "Official scores, retakes and next steps",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<p>According to the official Alberta.ca CAEC Administration Guide:</p><ul><li><strong>Minimum passing score:</strong> <strong>55%</strong> overall (55–79% is <em>Meets minimum standard</em>; 80–100% is <em>Exceeds minimum standard</em>). On a 42-question test, 55% is 23.1, so <strong>24 or more correct</strong> passes.</li><li><strong>Writing frequency:</strong> You may write any one CAEC subject <strong>once per calendar month</strong>, up to <strong>3 times per calendar year</strong>.</li><li><strong>Keep an error log:</strong> Write down every missed question from your practice sheets and Projects 1 and 2, note <em>why</em> you missed it (sign error, unit swap, or wrong formula), and re-work those 5–10 problems two days later.</li></ul>"
+            },
+            {
+              "type": "check",
+              "id": "l12-c1",
+              "prompt": "Under the official CAEC Administration Guide, how often can you write the CAEC Mathematics test if you need a retake?",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Once per calendar month, up to 3 times per calendar year"
+                },
+                {
+                  "id": "B",
+                  "text": "Only once in your lifetime"
+                },
+                {
+                  "id": "C",
+                  "text": "Once every two years after a six-month wait"
+                },
+                {
+                  "id": "D",
+                  "text": "Every single week with no yearly limit"
+                }
+              ],
+              "answerHash": "752fd1ebdb4a97b7c484308c",
+              "sealed": "08799e33dc0b2d1eafad2fc043258226bd81ef66a3a74aed464a0553faeedb2a439bdc3af11282683abbe2cb0963a17f674c1aa426f29d1a914b456d713f85811e6721263f09d8cecd8baf8a4ebdf0ce9f56f1ab728d8a968388a0ef0b988081a29690780d8cde1507d122e7dd4a3959a673"
+            }
+          ],
+          "minutes": 2
+        },
+        {
+          "id": "worked-example-1",
+          "title": "Worked example 1. Mixed two-part warm-up",
+          "blocks": [
+            {
+              "type": "workedExample",
+              "title": "Worked example 1. Mixed two-part warm-up",
+              "problem": "Try one Part I item (no calculator) and one Part II item (calculator): Brackets first: 8 − 3 = 5. Exponent next: 5² = 25. Multiply: 2 × 25 = 50. Add: 5 + 50 = <strong>55</strong>. Sale price: $150 × 0.80 = $120. Add 5% GST: $120 × 1.05 = <strong>$126.00</strong>.",
+              "steps": [
+                "<strong>Part I:</strong> Simplify <strong>5 + 2 × (8 − 3)²</strong>.",
+                "<strong>Part II:</strong> A <strong>$150</strong> jacket is <strong>20% off</strong>, plus <strong>5% Alberta GST</strong>."
+              ],
+              "result": "<strong>Part II:</strong> A <strong>$150</strong> jacket is <strong>20% off</strong>, plus <strong>5% Alberta GST</strong>."
+            }
+          ],
+          "minutes": 6
+        },
+        {
+          "id": "self-check",
+          "title": "Self-check",
+          "blocks": [
+            {
+              "type": "prose",
+              "html": "<ul><li>I have a calm pacing plan for 30 minutes (Part I) and 90 minutes (Part II).</li><li>I check units, radius vs diameter, and reasonable estimates before picking my answer.</li><li>I know the official CAEC pass mark (55%), calculator rules, and retake limits on alberta.ca.</li></ul>"
+            },
+            {
+              "type": "check",
+              "title": "Show a sample answer",
+              "prompt": "Answer in your own words first, then compare.",
+              "body": ""
+            }
+          ],
+          "minutes": 5
+        }
+      ],
+      "sources": [
+        {
+          "label": "Alberta.ca — Canadian Adult Education Credential",
+          "url": "https://www.alberta.ca/canadian-adult-education-credential"
+        },
+        {
+          "label": "Alberta.ca — How to earn your CAEC",
+          "url": "https://www.alberta.ca/how-to-earn-your-caec"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Administration Guide and Formula Sheet (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+        },
+        {
+          "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+          "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "l12-q1",
+          "prompt": "On Part I of CAEC Math (12 questions in 30 minutes), about how much time should you pace per question?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "About 5 minutes"
+            },
+            {
+              "id": "B",
+              "text": "About 2.5 minutes"
+            },
+            {
+              "id": "C",
+              "text": "About 10 minutes"
+            },
+            {
+              "id": "D",
+              "text": "About 1 minute"
+            }
+          ],
+          "answerHash": "9e7b06824a3185c44eebe79d",
+          "sealed": "9d1a43963d2e2bb3aea129f44c8c4ba14c5855256089258645028ef155c95e23e377901c8f1702b9d59c89b76e501e87f574465ffcc0d219821414962b58e4de31"
+        },
+        {
+          "id": "l12-q2",
+          "prompt": "Mixed no-calculator drill: evaluate 4 + 3 × (6 − 2)².",
+          "choices": [
+            {
+              "id": "A",
+              "text": "28"
+            },
+            {
+              "id": "B",
+              "text": "40"
+            },
+            {
+              "id": "C",
+              "text": "52"
+            },
+            {
+              "id": "D",
+              "text": "112"
+            }
+          ],
+          "answerHash": "77fd32db1eff84e989616b5e",
+          "sealed": "ba1dad061ab32459954628ee4cd76e40299f071e40e264f79e3239a25644a201247edba66be3cba14a0b74f4c6be6754cd"
+        },
+        {
+          "id": "l12-q3",
+          "prompt": "Mixed calculator drill: a $180 coat is 25% off in Alberta, then 5% GST is added. What is the final cost?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$135.00"
+            },
+            {
+              "id": "B",
+              "text": "$126.00"
+            },
+            {
+              "id": "C",
+              "text": "$144.00"
+            },
+            {
+              "id": "D",
+              "text": "$141.75"
+            }
+          ],
+          "answerHash": "34adaff1bfac3d46f12f2b29",
+          "sealed": "fc21192261057bdc9f60563ce510c15f57b293ab53b78e1d96b713986a46fedc49bb72fff9bb79ebf6d2766390a01a40e683759555e9e6246dd2be9114fd32e9c891f0d2"
+        },
+        {
+          "id": "l12-q4",
+          "prompt": "How many of the 42 CAEC Math questions must you answer right to reach the 55% pass mark?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "At least 24"
+            },
+            {
+              "id": "B",
+              "text": "At least 23"
+            },
+            {
+              "id": "C",
+              "text": "At least 21"
+            },
+            {
+              "id": "D",
+              "text": "At least 28"
+            }
+          ],
+          "answerHash": "57af78925dbf215f1094b4d4",
+          "sealed": "bf13927f59d2df3118cf384dfa01f88bebf6384e2eb38c0bb68b20a8b2a8868a352e59753d7f93dcf2d37b9bd96bd1363a65af602d29843668e320834f96ce1a86a4"
+        },
+        {
+          "id": "l12-q5",
+          "prompt": "What should you do if you are unsure on a CAEC Math multiple-choice question near the end of time?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Leave the question blank"
+            },
+            {
+              "id": "B",
+              "text": "Eliminate wrong choices and guess"
+            },
+            {
+              "id": "C",
+              "text": "Erase earlier answers"
+            },
+            {
+              "id": "D",
+              "text": "Close the test early"
+            }
+          ],
+          "answerHash": "0e0b16a3503f8077085ee6a8",
+          "sealed": "22fe3ffb7e6f273144f8e8027f23cd2ab6de1b6ef0f2b602552d052f4f9d69a722f4b7dfde297ed59b7846b5e38a8ae746d831ab738bfd8c1b8ab8debbd94907d4b819e3cd8527f4200f3ab5b02d225102298415ef041d944c0c889924"
+        }
+      ],
+      "files": [
+        {
+          "href": "../../../practice/caec-math-practice/lesson-12-practice.xlsx",
+          "name": "lesson-12-practice.xlsx",
+          "downloadName": "lesson-12-practice.xlsx",
+          "bytes": 5678,
+          "kind": "Excel workbook (.xlsx)",
+          "label": "Practice file: lesson-12-practice.xlsx",
+          "solved": false
+        },
+        {
+          "href": "../../../practice/caec-math-practice/lesson-12-answers.xlsx",
+          "name": "lesson-12-answers.xlsx",
+          "downloadName": "lesson-12-answers.xlsx",
+          "bytes": 5716,
+          "kind": "Excel workbook (.xlsx) · answer file",
+          "label": "Answer file: lesson-12-answers.xlsx",
+          "solved": true
+        }
+      ],
+      "assignment": {
+        "id": "l12-tryit",
+        "title": "Try it: Complete the mixed review and two projects",
+        "kind": "tryIt",
+        "instructions": "<p>Open <strong>lesson-12-practice.xlsx</strong> (sheet <strong>MixedReview</strong>).</p><ol><li>Solve the first two rows <strong>without</strong> a calculator, then the last four rows <strong>with</strong> your scientific calculator.</li><li>Check your answers against <strong>lesson-12-answers.xlsx</strong>.</li><li>Finish <strong>Project 1</strong> (30-minute Part I sprint) and <strong>Project 2</strong> (Alberta household budget and shed measurement set), then take the <strong>30-question final review</strong>!</li></ol>",
+        "answers": []
+      }
+    }
+  ],
+  "projects": {
+    "title": "Projects",
+    "intro": "<p>These two projects bring together skills from across the course. They are extra practice and do not change your certificate. Each project includes a practice workbook (.xlsx), a matching answer workbook (.xlsx), and a printable Word sheet (.docx). Every person, store, and bill in these projects is made up and marked SAMPLE.</p>",
+    "projects": [
+      {
+        "id": "p1-part1-sprint",
+        "title": "Part I Non-Calculator Timed Drill Pack",
+        "kind": "tryIt",
+        "extra": true,
+        "project": true,
+        "instructions": "<p>Put your calculator in another room and set a timer for 30 minutes — the exact time limit for Part I of the official CAEC Mathematics test. Complete 12 original non-calculator questions covering whole numbers, BEDMAS, integers, powers, fractions, mixed numbers, decimals, percents, and simple equations (x + a + b = c). Use skills from Lessons 1 to 4. This is unofficial practice only.</p><ol><li>Print the Word sheet (project-1-part1-sprint-sheet.docx) or open the Sprint sheet in project-1-part1-sprint-practice.xlsx.</li><li>Set a 30-minute timer and work all 12 questions by hand on scratch paper. Write each final answer in the shaded answer column.</li><li>If a question takes more than 2 minutes, circle it, move on, and come back at the end.</li><li>When your timer rings, open project-1-part1-sprint-answers.xlsx to check your work and count how many of the 12 you got right (aim for 9 or more out of 12).</li></ol>",
+        "answers": [],
+        "minutes": 35,
+        "files": [
+          {
+            "href": "../../../practice/caec-math-practice/project-1-part1-sprint-practice.xlsx",
+            "name": "project-1-part1-sprint-practice.xlsx",
+            "downloadName": "project-1-part1-sprint-practice.xlsx",
+            "bytes": 5686,
+            "kind": "Excel workbook (.xlsx)",
+            "label": "Practice file: project-1-part1-sprint-practice.xlsx",
+            "solved": false
+          },
+          {
+            "href": "../../../practice/caec-math-practice/project-1-part1-sprint-answers.xlsx",
+            "name": "project-1-part1-sprint-answers.xlsx",
+            "downloadName": "project-1-part1-sprint-answers.xlsx",
+            "bytes": 5747,
+            "kind": "Excel workbook (.xlsx) · answer file",
+            "label": "Answer file: project-1-part1-sprint-answers.xlsx",
+            "solved": true
+          },
+          {
+            "href": "../../../practice/caec-math-practice/project-1-part1-sprint-sheet.docx",
+            "name": "project-1-part1-sprint-sheet.docx",
+            "downloadName": "project-1-part1-sprint-sheet.docx",
+            "bytes": 37136,
+            "kind": "Word document (.docx)",
+            "label": "Practice file: project-1-part1-sprint-sheet.docx",
+            "solved": false
+          }
+        ]
+      },
+      {
+        "id": "p2-alberta-budget-build",
+        "title": "Part II Alberta Household Budget, GST and Shed Measurement Set",
+        "kind": "tryIt",
+        "extra": true,
+        "project": true,
+        "instructions": "<p>Use an approved scientific calculator and the CAEC formula list to solve a realistic Alberta household and backyard-shed problem set for SAMPLE homeowner Jordan Reyes in Camrose, Alberta. You will calculate discounts and 5% Alberta GST, compare grocery unit prices, solve a linear labour-cost equation, convert metric and imperial lumber lengths, find shed floor area and gravel volume, and compute mean and median utility bills. Use skills from Lessons 5 to 11.</p><ol><li>Open project-2-alberta-budget-build-practice.xlsx (or print project-2-alberta-budget-build-worksheet.docx).</li><li>Work through the Budget_GST sheet (5% Alberta GST, discount, unit price, and mean/median monthly power bills).</li><li>Work through the Shed_Build sheet (metric-to-imperial conversion, perimeter, floor area, Pythagorean diagonal brace, and cylindrical rain-barrel volume using pi = 3.14159, rounded to 2 decimal places).</li><li>Compare your answers against project-2-alberta-budget-build-answers.xlsx and review any missed formulas before Lesson 12.</li></ol>",
+        "answers": [],
+        "minutes": 45,
+        "files": [
+          {
+            "href": "../../../practice/caec-math-practice/project-2-alberta-budget-build-practice.xlsx",
+            "name": "project-2-alberta-budget-build-practice.xlsx",
+            "downloadName": "project-2-alberta-budget-build-practice.xlsx",
+            "bytes": 6678,
+            "kind": "Excel workbook (.xlsx)",
+            "label": "Practice file: project-2-alberta-budget-build-practice.xlsx",
+            "solved": false
+          },
+          {
+            "href": "../../../practice/caec-math-practice/project-2-alberta-budget-build-answers.xlsx",
+            "name": "project-2-alberta-budget-build-answers.xlsx",
+            "downloadName": "project-2-alberta-budget-build-answers.xlsx",
+            "bytes": 6765,
+            "kind": "Excel workbook (.xlsx) · answer file",
+            "label": "Answer file: project-2-alberta-budget-build-answers.xlsx",
+            "solved": true
+          },
+          {
+            "href": "../../../practice/caec-math-practice/project-2-alberta-budget-build-worksheet.docx",
+            "name": "project-2-alberta-budget-build-worksheet.docx",
+            "downloadName": "project-2-alberta-budget-build-worksheet.docx",
+            "bytes": 37377,
+            "kind": "Word document (.docx)",
+            "label": "Practice file: project-2-alberta-budget-build-worksheet.docx",
+            "solved": false
+          }
+        ]
+      }
+    ],
+    "sources": []
+  },
+  "media": {
+    "frameClass": "frame frame-wide",
+    "src": "media/course-caec-math.svg",
+    "srcset": "",
+    "sizes": "(max-width: 720px) 100vw, 40rem",
+    "width": 1280,
+    "height": 853,
+    "alt": "A clean graphic showing Part I non-calculator math steps, a right triangle, and a bar chart on cream paper."
+  },
+  "tutorGuide": {
+    "calpCategory": "lfl",
+    "category": "LFL · CAEC Preparation",
+    "note": "Unofficial practice only. This course has no official CAEC questions, is not the CAEC test, and is not connected to the CAEC program, its test provider, or Alberta Education. Finishing it does not mean the learner will pass the CAEC. Confirm current test rules, fees, and approved calculators on alberta.ca.",
+    "sessions": [
+      {
+        "lessons": [
+          1,
+          2
+        ],
+        "together": "Review the two-part CAEC Math format (12 no-calculator, 30 calculator) and the 55% pass mark. Work two BEDMAS and integer problems on paper without a calculator.",
+        "solo": "Lessons 1–2 practice workbooks and quizzes (keep calculators put away)."
+      },
+      {
+        "lessons": [
+          3,
+          4
+        ],
+        "together": "Practise adding two fractions with different denominators and solving one simple equation (x + a + b = c) step by step on paper.",
+        "solo": "Lessons 3–4 workbooks and Project 1 (Part I timed no-calculator sprint)."
+      },
+      {
+        "lessons": [
+          5,
+          6,
+          7
+        ],
+        "together": "Bring out an approved scientific calculator. Work one 5% Alberta GST discount problem, one grocery unit-price comparison, and one two-step word equation together.",
+        "solo": "Lessons 5–7 workbooks and lesson quizzes."
+      },
+      {
+        "lessons": [
+          8,
+          9,
+          10
+        ],
+        "together": "Open the CAEC formula list together. Convert one metric unit without a chart, find one missing triangle side with a² + b² = c², and check rounding rules.",
+        "solo": "Lessons 8–10 workbooks and Project 2 (Alberta budget and shed measurement set)."
+      },
+      {
+        "lessons": [
+          11,
+          12
+        ],
+        "together": "Read one chart together, calculate mean vs median with an outlier, and agree on a 30-minute / 90-minute pacing plan for test day.",
+        "solo": "Lessons 11–12 workbooks, error log review, and the 30-question final review."
+      }
+    ],
+    "prompts": [
+      "Which math topic feels steadiest right now, and which one slows you down most when you work on paper?",
+      "How did using paper steps without a calculator feel in Lessons 1 to 4 compared with using a scientific calculator in Lessons 5 to 12?",
+      "What is your next real-life step after passing CAEC Math — a trade, a college program, or a new job?"
+    ],
+    "aloudTask": "The learner picks one word problem from today's lesson, reads it aloud, names what the question is asking for and which units it uses, and explains their first step before touching a pencil or calculator.",
+    "stuck": [
+      {
+        "text": "The learner reaches for a calculator during Part I practice or freezes on mental math.",
+        "links": [
+          [
+            "../lesson-1/",
+            "Lesson 1"
+          ],
+          [
+            "../../../practice/caec-math-practice/lesson-01-practice.xlsx",
+            "Lesson 1 workbook"
+          ]
+        ],
+        "action": "Put the calculator out of sight, start with rounding and estimation, and praise clean paper steps over speed."
+      },
+      {
+        "text": "Order of operations (BEDMAS) or negative signs cause sign errors.",
+        "links": [
+          [
+            "../lesson-2/",
+            "Lesson 2"
+          ],
+          [
+            "../../../practice/caec-math-practice/lesson-02-answers.xlsx",
+            "Lesson 2 answers"
+          ]
+        ],
+        "action": "Underline one operation per line and draw a quick number line from -10 to +10 for negative jumps."
+      },
+      {
+        "text": "Fractions with unlike denominators feel overwhelming.",
+        "links": [
+          [
+            "../lesson-3/",
+            "Lesson 3"
+          ],
+          [
+            "../../../practice/caec-math-practice/lesson-03-answers.xlsx",
+            "Lesson 3 answers"
+          ]
+        ],
+        "action": "Link halves, quarters, and eighths to measuring cups or a tape measure before finding common denominators."
+      },
+      {
+        "text": "Word problems in algebra or percents look like a wall of words.",
+        "links": [
+          [
+            "../lesson-5/",
+            "Lesson 5"
+          ],
+          [
+            "../lesson-7/",
+            "Lesson 7"
+          ]
+        ],
+        "action": "Have the learner circle the numbers, underline the exact question, and write a one-line word equation first."
+      },
+      {
+        "text": "The learner is unsure which formula or unit conversion to pick, or cannot open .xlsx files.",
+        "links": [
+          [
+            "../lesson-10/",
+            "Lesson 10"
+          ],
+          [
+            "../#what-you-need",
+            "What you need"
+          ]
+        ],
+        "action": "Match the shape name directly to the formula sheet. If Excel is missing, use LibreOffice Calc, Google Sheets, or print on paper."
+      }
+    ]
+  }
+}

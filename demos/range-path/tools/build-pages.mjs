@@ -1330,6 +1330,7 @@ const CATALOG_CATEGORY = {
   "health-care-words-canada": "literacy",
   "everyday-math-numeracy": "math",
   "caec-prep-support": "math",
+  "caec-math-practice": "math",
   "learners-licence-reading-prep": "math",
   "everyday-computers-smartphones": "computers",
   "excel-basics-canada": "computers",

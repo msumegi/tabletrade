@@ -23300,55 +23300,45 @@ window.LEARNHERE = {
       }
     },
     {
-      "id": "microsoft-teams-online-meetings",
-      "title": "Microsoft Teams and Online Meetings",
-      "shortTitle": "Teams & online meetings",
-      "navLabel": "Teams & meetings",
+      "id": "caec-math-practice",
+      "title": "CAEC Math Practice",
+      "shortTitle": "CAEC Math Practice",
+      "navLabel": "CAEC Math Practice",
       "lessons": 12,
       "featured": false,
       "extra": false,
       "shortGuide": false,
-      "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft certification, or an IT support contract. It is not legal, privacy, or employment advice.",
+      "certificateNote": "Finish all 12 lessons, pass the 30-question final review at 70% or higher, and print a Range Road Technologies completion certificate. This certificate is not the CAEC credential and is not connected to the CAEC program, its test provider, or Alberta Education. Passing this course does not mean you will pass the CAEC.",
       "plan": {
-        "id": "microsoft-teams-online-meetings",
+        "id": "caec-math-practice",
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": 9.7,
-        "hoursLabel": "About 9.7 hours in total: 12 lessons of about 37 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "statedHours": 9.2,
+        "hoursLabel": "About 9.2 hours in total: 12 lessons of about 36 minutes each, 2 longer projects (about 80 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
-            "title": "What online meetings are, and Teams Free vs work or school",
+            "title": "How the CAEC Math Test Works and Mental Math",
             "sections": [
               {
-                "id": "why-online",
-                "title": "Why online meetings matter across Canada",
+                "id": "test-format",
+                "title": "Know the two parts",
                 "optional": false
               },
               {
-                "id": "guest-free",
-                "title": "You do not need to pay to join a call",
+                "id": "rounding-est",
+                "title": "Rounding and estimating on paper",
                 "optional": false
               },
               {
-                "id": "free-vs-work",
-                "title": "Teams Free vs Teams for Work or School",
-                "optional": false
-              },
-              {
-                "id": "ways-to-join",
-                "title": "Three ways to open Teams",
-                "optional": false
-              },
-              {
-                "id": "what-this-course-covers",
-                "title": "How this course fits with other LearnHere courses",
+                "id": "mental-math",
+                "title": "Mental math tricks that save time",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Pick the right account type",
+                "title": "Worked example 1. Estimate a grocery run without a calculator",
                 "optional": false
               },
               {
@@ -23362,31 +23352,26 @@ window.LEARNHERE = {
           },
           {
             "n": 2,
-            "title": "Join a meeting from a link or meeting ID",
+            "title": "Whole Numbers, Integers, Powers and Order of Operations",
             "sections": [
               {
-                "id": "check-first",
-                "title": "Check the sender before you click",
+                "id": "bedmas",
+                "title": "Follow BEDMAS one line at a time",
                 "optional": false
               },
               {
-                "id": "browser-or-app",
-                "title": "Browser vs app when you click the link",
+                "id": "integers",
+                "title": "Adding and subtracting integers",
                 "optional": false
               },
               {
-                "id": "pre-join",
-                "title": "The pre-join screen is your dressing room",
-                "optional": false
-              },
-              {
-                "id": "lobby-and-id",
-                "title": "Waiting in the lobby, or using a Meeting ID",
+                "id": "powers-roots",
+                "title": "Powers and square roots",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Join an interview on a borrowed laptop",
+                "title": "Worked example 1. Simplify 6 + 4 × (5 − 2)²",
                 "optional": false
               },
               {
@@ -23400,41 +23385,26 @@ window.LEARNHERE = {
           },
           {
             "n": 3,
-            "title": "Check your sound, microphone and camera before you join",
+            "title": "Fractions and Mixed Numbers Without a Calculator",
             "sections": [
               {
-                "id": "why-audio-first",
-                "title": "Clear sound matters more than fancy video",
+                "id": "add-sub-frac",
+                "title": "Common denominators for adding and subtracting",
                 "optional": false
               },
               {
-                "id": "headphones-echo",
-                "title": "Why headphones stop echo",
+                "id": "mult-div-frac",
+                "title": "Multiplying and dividing fractions",
                 "optional": false
               },
               {
-                "id": "device-settings",
-                "title": "Pick the right mic and speaker in Device Settings",
-                "optional": false
-              },
-              {
-                "id": "mute-habit",
-                "title": "The golden rule of muting",
-                "optional": false
-              },
-              {
-                "id": "camera-light",
-                "title": "Simple camera height and lighting",
-                "optional": false
-              },
-              {
-                "id": "phone-audio",
-                "title": "Checking sound on a phone or tablet",
+                "id": "mixed-numbers",
+                "title": "Mixed numbers made simple",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Fix a silent microphone in 20 seconds",
+                "title": "Worked example 1. Cut boards for a shelf",
                 "optional": false
               },
               {
@@ -23448,31 +23418,26 @@ window.LEARNHERE = {
           },
           {
             "n": 4,
-            "title": "Backgrounds, live captions and viewing options",
+            "title": "Decimals, Percents and Simple Equations Without a Calculator",
             "sections": [
               {
-                "id": "bg-blur",
-                "title": "Protect your home privacy with Background Blur",
+                "id": "decimals-hand",
+                "title": "Decimals by hand",
                 "optional": false
               },
               {
-                "id": "live-captions",
-                "title": "Read spoken words with Live Captions",
+                "id": "mental-percents",
+                "title": "Quick mental percents",
                 "optional": false
               },
               {
-                "id": "views-and-pin",
-                "title": "Gallery view, Speaker view and Pinning",
-                "optional": false
-              },
-              {
-                "id": "captions-speed",
-                "title": "Making captions easy to read",
+                "id": "simple-equations",
+                "title": "Simple equations of the form x + a + b = c",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Join a noisy workshop calmly",
+                "title": "Worked example 1. Check change and solve a decimal equation",
                 "optional": false
               },
               {
@@ -23486,41 +23451,26 @@ window.LEARNHERE = {
           },
           {
             "n": 5,
-            "title": "Chat, Raise Hand and live reactions",
+            "title": "Percents, Discounts, Alberta GST, Tips and Simple Interest",
             "sections": [
               {
-                "id": "why-turns",
-                "title": "Why taking turns matters on video calls",
+                "id": "discounts-gst",
+                "title": "Discounts and 5% Alberta GST",
                 "optional": false
               },
               {
-                "id": "raise-hand",
-                "title": "Use Raise Hand and remember to lower it",
+                "id": "tips-raises",
+                "title": "Tips, commission and pay raises",
                 "optional": false
               },
               {
-                "id": "meeting-chat",
-                "title": "Write short, clear notes in Meeting Chat",
-                "optional": false
-              },
-              {
-                "id": "reactions",
-                "title": "Say yes or thank you with Live Reactions",
-                "optional": false
-              },
-              {
-                "id": "short-chat-lines",
-                "title": "Good short lines you can type in chat",
-                "optional": false
-              },
-              {
-                "id": "reading-chat-calm",
-                "title": "Reading chat without losing the speaker",
+                "id": "simple-interest",
+                "title": "Simple interest on the CAEC formula sheet",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Join a 12-person community meeting smoothly",
+                "title": "Worked example 1. Find simple interest on a short loan",
                 "optional": false
               },
               {
@@ -23534,36 +23484,26 @@ window.LEARNHERE = {
           },
           {
             "n": 6,
-            "title": "Share your screen safely",
+            "title": "Ratios, Rates, Unit Pricing and Proportions",
             "sections": [
               {
-                "id": "before-share",
-                "title": "Clean up before you click Share",
+                "id": "ratios-rates",
+                "title": "Ratios and unit rates",
                 "optional": false
               },
               {
-                "id": "window-not-screen",
-                "title": "Share ONE Window, not your whole Screen",
+                "id": "distance-rate",
+                "title": "Distance, rate and time",
                 "optional": false
               },
               {
-                "id": "sound-and-border",
-                "title": "Computer sound, red border and Stop Sharing",
-                "optional": false
-              },
-              {
-                "id": "practise-before-call",
-                "title": "Test screen sharing before a big call",
-                "optional": false
-              },
-              {
-                "id": "when-someone-shares",
-                "title": "When another person shares their screen",
+                "id": "proportions",
+                "title": "Solving proportions by cross-multiplying",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Share a sample budget cleanly",
+                "title": "Worked example 1. Compare milk jug prices",
                 "optional": false
               },
               {
@@ -23577,36 +23517,26 @@ window.LEARNHERE = {
           },
           {
             "n": 7,
-            "title": "Schedule a meeting and handle Canadian time zones",
+            "title": "Patterns, Algebraic Expressions and Linear Equations",
             "sections": [
               {
-                "id": "create-invite",
-                "title": "Create a clear Teams meeting invite",
+                "id": "patterns",
+                "title": "Spotting and extending patterns",
                 "optional": false
               },
               {
-                "id": "canada-zones",
-                "title": "Canada's six time zones made simple",
+                "id": "word-equations",
+                "title": "Writing linear equations from word problems",
                 "optional": false
               },
               {
-                "id": "sask-note",
-                "title": "The Saskatchewan Daylight Saving rule",
-                "optional": false
-              },
-              {
-                "id": "copy-link",
-                "title": "Copying the link and checking reminders",
-                "optional": false
-              },
-              {
-                "id": "double-check-time",
-                "title": "A quick way to check any Canadian time",
+                "id": "solve-two-step",
+                "title": "Solving two-step equations and checking",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Schedule a call across three provinces",
+                "title": "Worked example 1. Find talk minutes on a phone plan",
                 "optional": false
               },
               {
@@ -23620,31 +23550,26 @@ window.LEARNHERE = {
           },
           {
             "n": 8,
-            "title": "Breakout Rooms, polls and working in small groups",
+            "title": "Rearranging Formulas, Inequalities and Logical Reasoning",
             "sections": [
               {
-                "id": "what-breakout",
-                "title": "What a Breakout Room is",
+                "id": "rearrange-formulas",
+                "title": "Applying and rearranging formulas",
                 "optional": false
               },
               {
-                "id": "joining-leaving",
-                "title": "Entering, talking and returning safely",
+                "id": "inequalities",
+                "title": "Reading inequalities in real life",
                 "optional": false
               },
               {
-                "id": "polls",
-                "title": "Answering quick polls without stress",
-                "optional": false
-              },
-              {
-                "id": "small-group-tips",
-                "title": "Easy habits for small-group rooms",
+                "id": "logical-reasoning",
+                "title": "Rounding up vs rounding down with logical reasoning",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Work cleanly in a 4-person Breakout Room",
+                "title": "Worked example 1. Find driving time from d = r × t",
                 "optional": false
               },
               {
@@ -23658,36 +23583,26 @@ window.LEARNHERE = {
           },
           {
             "n": 9,
-            "title": "Recording, privacy and polite meeting habits",
+            "title": "Canadian Metric Units, Conversions and Scale Diagrams",
             "sections": [
               {
-                "id": "recording-banner",
-                "title": "How you know a meeting is being recorded",
+                "id": "metric-units",
+                "title": "SI metric conversions to know by heart",
                 "optional": false
               },
               {
-                "id": "privacy-chat",
-                "title": "What stays behind after a call ends",
+                "id": "imperial-units",
+                "title": "Imperial conversions when a rate is given",
                 "optional": false
               },
               {
-                "id": "polite-habits",
-                "title": "Polite meeting habits Canadian employers notice",
-                "optional": false
-              },
-              {
-                "id": "shared-home",
-                "title": "Privacy when you call from home",
-                "optional": false
-              },
-              {
-                "id": "camera-breaks",
-                "title": "Taking a brief break politely",
+                "id": "scale-similar",
+                "title": "Scale diagrams and similar shapes",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Handle a recorded workshop calmly",
+                "title": "Worked example 1. Find highway distance from an Alberta map",
                 "optional": false
               },
               {
@@ -23701,36 +23616,26 @@ window.LEARNHERE = {
           },
           {
             "n": 10,
-            "title": "Teams, channels and files at work or school",
+            "title": "Perimeter, Area, Pythagorean Theorem and Volume",
             "sections": [
               {
-                "id": "big-picture",
-                "title": "How work and school Teams are set up",
+                "id": "perimeter-area",
+                "title": "Perimeter and area of 2D shapes",
                 "optional": false
               },
               {
-                "id": "reply-in-thread",
-                "title": "Reply inside the thread, not a new post",
+                "id": "pythagorean",
+                "title": "Pythagorean theorem for right triangles",
                 "optional": false
               },
               {
-                "id": "files-tab",
-                "title": "Open shared files without making five messy copies",
-                "optional": false
-              },
-              {
-                "id": "check-notices",
-                "title": "Keeping up with work messages calmly",
-                "optional": false
-              },
-              {
-                "id": "search-bar",
-                "title": "Finding old notes and files fast",
+                "id": "volume-sa",
+                "title": "Surface area and volume of 3D objects",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Keep a Front Desk Team tidy",
+                "title": "Worked example 1. Find the volume of a cylindrical water tank",
                 "optional": false
               },
               {
@@ -23744,36 +23649,26 @@ window.LEARNHERE = {
           },
           {
             "n": 11,
-            "title": "Transfer your skills to Zoom and Google Meet",
+            "title": "Tables, Charts, Graphs, Averages and Probability",
             "sections": [
               {
-                "id": "same-six-buttons",
-                "title": "One set of skills works on every meeting app",
+                "id": "reading-graphs",
+                "title": "Reading tables, bar graphs and circle graphs",
                 "optional": false
               },
               {
-                "id": "browser-join",
-                "title": "Joining Zoom and Google Meet without paying",
+                "id": "averages-outliers",
+                "title": "Mean, median, mode, range and outliers",
                 "optional": false
               },
               {
-                "id": "check-which-app",
-                "title": "Check which app a link uses the day before",
-                "optional": false
-              },
-              {
-                "id": "phone-apps",
-                "title": "Free apps if you join on a phone",
-                "optional": false
-              },
-              {
-                "id": "one-habit-sheet",
-                "title": "Your six-step habit for any meeting app",
+                "id": "probability",
+                "title": "Independent and mutually exclusive probability",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Switch from Teams to a Zoom workshop smoothly",
+                "title": "Worked example 1. Find mean vs median with an outlier",
                 "optional": false
               },
               {
@@ -23787,558 +23682,26 @@ window.LEARNHERE = {
           },
           {
             "n": 12,
-            "title": "Fix call problems and handle real-life meetings",
+            "title": "Full Mixed Practice: Part I, Part II and Exam-Day Plan",
             "sections": [
               {
-                "id": "stay-calm",
-                "title": "Every call glitches sometimes—stay calm",
+                "id": "pacing-plan",
+                "title": "Pacing your 120 minutes",
                 "optional": false
               },
               {
-                "id": "real-scenarios",
-                "title": "Three real-life Canadian meeting scenarios",
+                "id": "common-traps",
+                "title": "Catching the top five test-day traps",
                 "optional": false
               },
               {
-                "id": "phone-backup",
-                "title": "Keep a phone number handy as a backup",
+                "id": "scores-retakes",
+                "title": "Official scores, retakes and next steps",
                 "optional": false
               },
               {
                 "id": "worked-example-1",
-                "title": "Worked example 1. Save a dropped clinic call in 30 seconds",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l12-tryit",
-            "quiz": true
-          }
-        ]
-      }
-    },
-    {
-      "id": "listening-english-canada",
-      "title": "Listening to English in Daily Life (Canada)",
-      "shortTitle": "Listening in English",
-      "navLabel": "Listening in English",
-      "lessons": 12,
-      "featured": false,
-      "extra": false,
-      "shortGuide": false,
-      "certificateNote": "It is not a language test, CLB assessment, IELTS or CELPIP score, college credit, or immigration document.",
-      "plan": {
-        "id": "listening-english-canada",
-        "requireAllLessons": true,
-        "exam": true,
-        "attemptLimit": 2,
-        "statedHours": 9.7,
-        "hoursLabel": "About 9.7 hours in total: 12 lessons of about 37 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
-        "lessons": [
-          {
-            "n": 1,
-            "title": "Why listening is hard and how to practise",
-            "sections": [
-              {
-                "id": "why-hard",
-                "title": "Why real-life English sounds so fast",
-                "optional": false
-              },
-              {
-                "id": "browser-voice",
-                "title": "How to use the Listen button on this site",
-                "optional": false
-              },
-              {
-                "id": "routine",
-                "title": "The four-step listen-first routine",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: A quick store pickup message",
-                "optional": false
-              },
-              {
-                "id": "course-fit",
-                "title": "How this course works with Everyday English",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Catching key words in fast speech",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l1-tryit",
-            "quiz": true
-          },
-          {
-            "n": 2,
-            "title": "Listening for numbers, prices, postal codes, and times",
-            "sections": [
-              {
-                "id": "teens-tens",
-                "title": "Hearing the difference between teen and -ty",
-                "optional": false
-              },
-              {
-                "id": "prices-times",
-                "title": "Canadian prices, 12-hour vs 24-hour times, and dates",
-                "optional": false
-              },
-              {
-                "id": "postal-codes",
-                "title": "Catching Canadian postal code rhythm",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Store total and delivery postal code",
-                "optional": false
-              },
-              {
-                "id": "date-practice",
-                "title": "Listening for spoken dates and years",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Checking a fast price and time",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l2-tryit",
-            "quiz": true
-          },
-          {
-            "n": 3,
-            "title": "Listening for names, spelling, and email addresses",
-            "sections": [
-              {
-                "id": "letter-pairs",
-                "title": "Why certain letters get mixed up on the phone",
-                "optional": false
-              },
-              {
-                "id": "plain-words",
-                "title": "Plain example words and double letters",
-                "optional": false
-              },
-              {
-                "id": "email-symbols",
-                "title": "Listening for spoken email addresses",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Spelling a contact name and email",
-                "optional": false
-              },
-              {
-                "id": "practice-pairs",
-                "title": "How to practise spelling at home",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Catching a fast spelled email",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l3-tryit",
-            "quiz": true
-          },
-          {
-            "n": 4,
-            "title": "Phone menus and voicemail messages",
-            "sections": [
-              {
-                "id": "why-phones-hard",
-                "title": "Why phone calls feel harder than talking in person",
-                "optional": false
-              },
-              {
-                "id": "phone-menus",
-                "title": "How phone menus work",
-                "optional": false
-              },
-              {
-                "id": "voicemails",
-                "title": "Catching callback numbers and extensions",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Clinic phone menu and voicemail",
-                "optional": false
-              },
-              {
-                "id": "leaving-callback",
-                "title": "What to listen for when you call back",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Using a drugstore phone menu",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l4-tryit",
-            "quiz": true
-          },
-          {
-            "n": 5,
-            "title": "Everyday announcements (bus, store, clinic, and gate)",
-            "sections": [
-              {
-                "id": "noisy-places",
-                "title": "Why public announcements sound muffled",
-                "optional": false
-              },
-              {
-                "id": "four-places",
-                "title": "What to listen for in four Canadian public places",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Transit and clinic waiting room calls",
-                "optional": false
-              },
-              {
-                "id": "confirm-public",
-                "title": "Confirming when an announcement is unclear",
-                "optional": false
-              },
-              {
-                "id": "quiet-focus",
-                "title": "Stay calm when a speaker echoes",
-                "optional": false
-              },
-              {
-                "id": "repeat-calls",
-                "title": "Most public calls repeat twice",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Catching a bus stop announcement",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l5-tryit",
-            "quiz": true
-          },
-          {
-            "n": 6,
-            "title": "Following multi-step spoken instructions",
-            "sections": [
-              {
-                "id": "order-words",
-                "title": "Listening for order signal words",
-                "optional": false
-              },
-              {
-                "id": "warnings",
-                "title": "Catching \"Do not\" and stop warnings",
-                "optional": false
-              },
-              {
-                "id": "count-confirm",
-                "title": "Counting steps and checking the order",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Four-step service counter instructions",
-                "optional": false
-              },
-              {
-                "id": "daily-steps",
-                "title": "Where you hear multi-step instructions every week",
-                "optional": false
-              },
-              {
-                "id": "ask-step",
-                "title": "When you only miss one middle step",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Following spoken hallway directions",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l6-tryit",
-            "quiz": true
-          },
-          {
-            "n": 7,
-            "title": "Appointments and front desks (clinic, library, school, and counter)",
-            "sections": [
-              {
-                "id": "predict-questions",
-                "title": "Why thinking ahead makes front desks easier",
-                "optional": false
-              },
-              {
-                "id": "four-desks",
-                "title": "What to listen for at four Canadian desks",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Walk-in clinic check-in desk",
-                "optional": false
-              },
-              {
-                "id": "desk-docs",
-                "title": "Keep your common cards ready before you listen",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Checking in at a public library desk",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l7-tryit",
-            "quiz": true
-          },
-          {
-            "n": 8,
-            "title": "Workplace messages and short shift updates",
-            "sections": [
-              {
-                "id": "shift-updates",
-                "title": "Why short work updates matter",
-                "optional": false
-              },
-              {
-                "id": "handoff-habits",
-                "title": "Four habits for clear shift handoffs",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Short afternoon shift handoff",
-                "optional": false
-              },
-              {
-                "id": "shift-notes",
-                "title": "Keeping a small shift pad in your pocket",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Catching a busy shift change",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l8-tryit",
-            "quiz": true
-          },
-          {
-            "n": 9,
-            "title": "Asking someone to repeat, slow down, or spell it",
-            "sections": [
-              {
-                "id": "why-check",
-                "title": "Why asking again is smart, not rude",
-                "optional": false
-              },
-              {
-                "id": "four-phrases",
-                "title": "Four short check-back tools",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Catching a missed detail and checking back",
-                "optional": false
-              },
-              {
-                "id": "body-tone",
-                "title": "Keep your voice warm and calm",
-                "optional": false
-              },
-              {
-                "id": "phone-vs-desk",
-                "title": "Checking back on the phone vs at a desk",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Confirming a tricky day and time",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l9-tryit",
-            "quiz": true
-          },
-          {
-            "n": 10,
-            "title": "Listening for key words (who, what, when, where, how much)",
-            "sections": [
-              {
-                "id": "filler-words",
-                "title": "Ignoring filler words in real Canadian speech",
-                "optional": false
-              },
-              {
-                "id": "five-anchors",
-                "title": "The five listening anchors",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Filtering a casual community message",
-                "optional": false
-              },
-              {
-                "id": "self-fixes",
-                "title": "Catching when a speaker changes their mind",
-                "optional": false
-              },
-              {
-                "id": "real-talk",
-                "title": "Practising the five anchors with daily life",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Shrinking a rambling voicemail into five anchors",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l10-tryit",
-            "quiz": true
-          },
-          {
-            "n": 11,
-            "title": "Listening and writing short notes",
-            "sections": [
-              {
-                "id": "why-short",
-                "title": "Why full sentences fail while you listen",
-                "optional": false
-              },
-              {
-                "id": "short-forms",
-                "title": "Plain short forms and the blank-line trick",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Taking fast notes from a clinic call",
-                "optional": false
-              },
-              {
-                "id": "after-call",
-                "title": "Two minutes after the call: clean up your note",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Turning a fast call into one line of notes",
-                "optional": false
-              },
-              {
-                "id": "self-check",
-                "title": "Self-check",
-                "optional": false
-              }
-            ],
-            "assignment": "l11-tryit",
-            "quiz": true
-          },
-          {
-            "n": 12,
-            "title": "Your daily listening practice plan",
-            "sections": [
-              {
-                "id": "ten-minutes",
-                "title": "Why 10 minutes a day beats 2 hours once a month",
-                "optional": false
-              },
-              {
-                "id": "free-canadian",
-                "title": "Free Canadian listening sources you can use today",
-                "optional": false
-              },
-              {
-                "id": "error-log",
-                "title": "Keep a simple 3-line error log",
-                "optional": false
-              },
-              {
-                "id": "listen-clip",
-                "title": "Listening clip: Local library Conversation Cafe invite",
-                "optional": false
-              },
-              {
-                "id": "track-wins",
-                "title": "Notice your weekly listening wins",
-                "optional": false
-              },
-              {
-                "id": "worked-example-1",
-                "title": "Worked example 1. Setting up a calm weekly plan",
+                "title": "Worked example 1. Mixed two-part warm-up",
                 "optional": false
               },
               {

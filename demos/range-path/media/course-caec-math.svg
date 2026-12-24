@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 853" width="1280" height="853" role="img" aria-label="CAEC Math Practice cover graphic">
+  <rect width="1280" height="853" fill="#f4efe4"/>
+  <rect x="64" y="64" width="1152" height="725" rx="28" fill="#ffffff" stroke="#123c2e" stroke-width="5"/>
+  <rect x="64" y="64" width="1152" height="128" rx="28" fill="#123c2e"/>
+  <rect x="64" y="150" width="1152" height="42" fill="#123c2e"/>
+  <text x="118" y="144" fill="#f4efe4" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="48" font-weight="700">CAEC Math Practice</text>
+  <text x="890" y="142" fill="#e4c27a" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700">Part I + Part II</text>
+
+  <!-- Left card: Part I No Calculator -->
+  <rect x="118" y="242" width="490" height="492" rx="18" fill="#f7f4ee" stroke="#2c4f43" stroke-width="3"/>
+  <rect x="118" y="242" width="490" height="68" rx="18" fill="#fbf2dc" stroke="#2c4f43" stroke-width="3"/>
+  <text x="148" y="287" fill="#6e4e0a" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700">Part I: No Calculator</text>
+  <text x="150" y="366" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700">3/4 + 5/8 = 11/8</text>
+  <text x="150" y="432" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700">6 + 4 × (5 − 2)² = 42</text>
+  <text x="150" y="498" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700">x + 12 − 5 = 20  →  x = 13</text>
+  <line x1="150" y1="548" x2="574" y2="548" stroke="#b7c7bf" stroke-width="3"/>
+  <text x="150" y="606" fill="#4d5f58" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="26">12 questions · 30 minutes · 25%</text>
+  <text x="150" y="652" fill="#4d5f58" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="24">Paper steps, fractions, BEDMAS, integers</text>
+
+  <!-- Right card: Part II Calculator -->
+  <rect x="656" y="242" width="506" height="492" rx="18" fill="#f7f4ee" stroke="#2c4f43" stroke-width="3"/>
+  <rect x="656" y="242" width="506" height="68" rx="18" fill="#e3f0e8" stroke="#2c4f43" stroke-width="3"/>
+  <text x="686" y="287" fill="#1b5e3b" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700">Part II: Calculator + Formulas</text>
+
+  <!-- Right triangle diagram -->
+  <polygon points="706,522 706,368 890,522" fill="#e6f0ea" stroke="#123c2e" stroke-width="4"/>
+  <rect x="706" y="496" width="26" height="26" fill="none" stroke="#123c2e" stroke-width="3"/>
+  <text x="676" y="454" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700">6 m</text>
+  <text x="772" y="556" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700">8 m</text>
+  <text x="808" y="430" fill="#7a2e24" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700">c = 10 m</text>
+
+  <!-- Mini bar chart -->
+  <line x1="948" y1="522" x2="1126" y2="522" stroke="#123c2e" stroke-width="4"/>
+  <rect x="966" y="444" width="32" height="78" fill="#2c4f43" rx="4"/>
+  <rect x="1016" y="388" width="32" height="134" fill="#123c2e" rx="4"/>
+  <rect x="1066" y="416" width="32" height="106" fill="#c99a3c" rx="4"/>
+  <text x="954" y="366" fill="#4d5f58" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700">Data &amp; Graphs</text>
+
+  <line x1="688" y1="584" x2="1130" y2="584" stroke="#b7c7bf" stroke-width="3"/>
+  <text x="688" y="636" fill="#4d5f58" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="26">30 questions · 90 minutes · 75%</text>
+  <text x="688" y="682" fill="#4d5f58" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="24">GST, ratios, algebra, geometry, probability</text>
+</svg>
