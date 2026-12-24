@@ -1,0 +1,4278 @@
+{
+ "slug": "microsoft-teams-online-meetings",
+ "title": "Microsoft Teams and Online Meetings",
+ "summary": "Join, run and troubleshoot live video meetings in Microsoft Teams (and transfer those skills to Zoom and Google Meet) with calm, plain-language Canadian workplace habits.",
+ "goals": "Join, run and troubleshoot live video meetings in Microsoft Teams (and transfer those skills to Zoom and Google Meet) with calm, plain-language Canadian workplace habits.",
+ "certificateNote": "It is not a college diploma, degree, trade ticket, professional licence, Microsoft certification, or an IT support contract. It is not legal, privacy, or employment advice.",
+ "disclaimer": "Every sample name, meeting link, schedule and agenda in this course is made up and marked SAMPLE. Screens change when Microsoft, Zoom or Google update their apps; this course teaches the core habits and button names that stay consistent across updates (checked December 2026).",
+ "includes": [
+  "practiceFile",
+  "checks",
+  "assignment",
+  "cheatSheets",
+  "final",
+  "sampleCertificate"
+ ],
+ "badges": [
+  {
+   "id": "joined-a-call",
+   "label": "Checked mic, camera and join steps",
+   "when": {
+    "type": "l3-tryit"
+   }
+  },
+  {
+   "id": "shared-safely",
+   "label": "Practised safe screen sharing",
+   "when": {
+    "type": "l6-tryit"
+   }
+  },
+  {
+   "id": "final-pass",
+   "label": "Passed the final",
+   "when": {
+    "type": "final"
+   }
+  }
+ ],
+ "player": {
+  "version": 3,
+  "outcomes": [
+   "Tell the difference between Microsoft Teams Free and Teams for Work or School, and join a meeting from a link or Meeting ID without a paid licence.",
+   "Check your speaker, microphone and camera before a call, and use mute, Background Blur and Live Captions with confidence.",
+   "Use Raise Hand, Meeting Chat and live reactions politely without talking over other people.",
+   "Share one single window safely without showing private tabs, banking pages or pop-up alerts.",
+   "Schedule a meeting across Canadian time zones, work in Breakout Rooms, and follow recording and privacy manners.",
+   "Transfer your meeting habits to Zoom and Google Meet, fix common audio or Wi-Fi problems, and handle job interviews, clinic visits and school calls."
+  ],
+  "youNeed": [
+   "A computer, tablet or smartphone with a web browser (Chrome, Edge or Safari) to practise opening links and reading screens.",
+   "Headphones or earbuds with a built-in microphone are helpful for real calls, though you can complete all lessons and quizzes without making a live call.",
+   "Excel, LibreOffice Calc or Google Sheets to open the .xlsx practice checklists, and Word, LibreOffice Writer or Google Docs to open the .docx meeting planners (or write on paper).",
+   "No paid Microsoft 365 licence is needed. Every sample name, meeting link, schedule and agenda in this course is made up and marked SAMPLE."
+  ],
+  "hoursLabel": "About 9.7 hours in total: 12 lessons of about 37 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+  "estimatedMinutes": 579,
+  "minutesSplit": {
+   "lessons": 444,
+   "practiceMore": 0,
+   "projects": 90,
+   "exam": 45
+  },
+  "hoursRules": {
+   "wpm": 150,
+   "workedExampleMinutes": 5,
+   "selfCheckMinutes": 5,
+   "quizMinutesPerQuestion": 1,
+   "figureMinutes": 1,
+   "simulationMinutes": 2,
+   "checkMinutes": 1,
+   "finalExamMinutesPerQuestion": 1.5
+  },
+  "readAloud": true,
+  "syllabusMap": [
+   {
+    "topic": "Teams Free vs work or school",
+    "learnhere": "Lesson 1",
+    "note": "Plain guide to joining as a guest without paying, and what paid work accounts add."
+   },
+   {
+    "topic": "Join from a link or Meeting ID",
+    "learnhere": "Lesson 2",
+    "note": "Browser vs app, pre-join screen, lobby, and checking the sender first."
+   },
+   {
+    "topic": "Audio, mic, camera and mute",
+    "learnhere": "Lesson 3",
+    "note": "Device Settings, headphones to stop echo, lighting and mute habits."
+   },
+   {
+    "topic": "Backgrounds, captions and views",
+    "learnhere": "Lesson 4",
+    "note": "Background Blur for home privacy, Live Captions, Gallery vs Speaker view."
+   },
+   {
+    "topic": "Chat, Raise Hand and reactions",
+    "learnhere": "Lesson 5",
+    "note": "Taking turns cleanly, writing short chat notes, and knowing who sees chat."
+   },
+   {
+    "topic": "Safe screen sharing",
+    "learnhere": "Lesson 6",
+    "note": "Sharing one window, hiding private tabs and alerts, computer sound, Stop Sharing."
+   },
+   {
+    "topic": "Scheduling and Canadian time zones",
+    "learnhere": "Lesson 7",
+    "note": "Invites, agendas, and Canada's six time zones (including Saskatchewan CST)."
+   },
+   {
+    "topic": "Breakout Rooms and polls",
+    "learnhere": "Lesson 8",
+    "note": "Small-group side rooms, countdown timers, returning to main room and polls."
+   },
+   {
+    "topic": "Recording, privacy and manners",
+    "learnhere": "Lesson 9",
+    "note": "Recording banners, asking permission, chat history and polite call habits."
+   },
+   {
+    "topic": "Teams, channels and files",
+    "learnhere": "Lesson 10",
+    "note": "Team vs channel vs private chat, replying in threads and opening shared files."
+   },
+   {
+    "topic": "Zoom and Google Meet transfer",
+    "learnhere": "Lesson 11",
+    "note": "Matching the same core buttons across Teams, Zoom and Google Meet."
+   },
+   {
+    "topic": "Troubleshooting and real calls",
+    "learnhere": "Lesson 12",
+    "note": "Bad Wi-Fi, echo, dropped calls, plus job interviews, telehealth and school calls."
+   }
+  ],
+  "screensNote": "Meeting screens change when Microsoft, Zoom or Google update their apps. This course teaches the button names, habits and checks that stay the same across updates (checked December 2026).",
+  "compareTitle": "a typical workplace online-meetings syllabus"
+ },
+ "finalExam": {
+  "passMark": 0.7,
+  "attemptLimit": 2,
+  "requireAllLessons": true,
+  "draw": 30,
+  "perLessonMin": 2,
+  "serverGraded": true
+ },
+ "lessons": [
+  {
+   "number": 1,
+   "title": "What online meetings are, and Teams Free vs work or school",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.9,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 732,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Online meetings and Teams account types",
+   "sections": [
+    {
+     "id": "why-online",
+     "title": "Why online meetings matter across Canada",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>An online meeting is a live call on a screen. You can talk, listen, see each other, and share a page or file. In Canada, many places now use video calls every week.</p><p>Employers use them for job interviews and staff huddles. Clinics use them for follow-up health visits when winter roads are icy. Schools and adult learning centres use them for classes and parent talks. Community boards use them so people from small towns do not have to drive an hour each way.</p><p>Many adults feel nervous before their first video call. You may worry about clicking the wrong button or not being heard. That feeling is normal. Once you know six basic buttons and a calm check routine, video calls feel much easier.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "guest-free",
+     "title": "You do not need to pay to join a call",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>One of the biggest myths about Microsoft Teams is that you must buy a paid plan just to join a meeting. That is not true.</p><p>If an employer, clinic, teacher or group sends you a Teams link, you can join as a <strong>guest</strong> for free. You do not need a paid Microsoft 365 licence. In many cases, you do not even need to sign in or install an app. You can open the link in Chrome or Edge and type your name.</p><p>You only need a Microsoft account if you want to host your own calls or sign in to a work or school group.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "free-vs-work",
+     "title": "Teams Free vs Teams for Work or School",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Microsoft offers two main kinds of Teams. Knowing which one you have saves confusion when a button looks missing.</p><ul><li><strong>Microsoft Teams Free (personal account).</strong> Anyone can use this with a free personal Microsoft account. You can chat, share your screen, and host group video calls up to <strong>60 minutes</strong> long. It works well for family calls, small volunteer groups, and practising for an interview.</li><li><strong>Teams for Work or School.</strong> An employer, college, school or council pays for this through Microsoft 365. It adds longer group calls (up to 30 hours), shared <strong>Teams</strong> and <strong>Channels</strong>, cloud recording, and <strong>Breakout Rooms</strong>.</li></ul><p>If you see a feature in a class that is not in your free home app—such as cloud recording or Breakout Rooms—nothing is broken. That feature belongs to a paid work or school account.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l1-free-vs-work",
+       "src": "media/microsoft-teams-online-meetings/l1-free-vs-work.svg",
+       "alt": "Two side-by-side cards comparing Microsoft Teams Free with Teams for Work or School.",
+       "caption": "Teams Free (personal) compared with Teams for Work or School.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l1-check-free",
+       "prompt": "An employer emails you a Microsoft Teams link for a 30-minute job interview. What do you need to buy first?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "A special webcam licence sold for Teams calls."
+        },
+        {
+         "id": "B",
+         "text": "A yearly Microsoft 365 business plan for your household."
+        },
+        {
+         "id": "C",
+         "text": "A paid add-on that unlocks Breakout Rooms."
+        },
+        {
+         "id": "D",
+         "text": "Nothing. Guests join free."
+        }
+       ],
+       "answerHash": "cf0c7a3c3bcf9d8940f0287d",
+       "sealed": "1fb38de9cd92abbfe9a2b82131f1bd80482232a7e8179c6518c136aaa755d217ca32b4edfbff60527dca87fbf2ae926d46e6b00e87276f80f998286777b50632f101b4caf54f6cab8f67d6c43ae349dc46a2f24ed709aae7d06e60b2a81f455993c309d9b5f72f"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "ways-to-join",
+     "title": "Three ways to open Teams",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>You can use Microsoft Teams on almost any device you already own.</p><ol><li><strong>Web browser (computer).</strong> Open the link in Microsoft Edge or Google Chrome. No download is needed. This is the fastest way on a library computer or borrowed laptop.</li><li><strong>Desktop app (Windows or Mac).</strong> The free Teams app gives smooth sound and full background tools. Work computers often have it installed already.</li><li><strong>Phone or tablet app (Android or iPhone).</strong> Good when you are away from a desk. Prop your phone against a mug or stand so the camera does not shake.</li></ol><p>You do not need the newest computer. A steady internet link and simple earbuds matter far more than an expensive laptop.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "what-this-course-covers",
+     "title": "How this course fits with other LearnHere courses",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>This course focuses tightly on live online meetings. You will practise joining calls, checking sound and video, using chat and Raise Hand, sharing one window safely, handling Canadian time zones, and fixing call problems.</p><p>If you want to learn email folders or Outlook rules, see <strong>Microsoft Outlook for the Workplace (Canada)</strong>. If you want basic mouse, keyboard or Wi-Fi steps, see <strong>Everyday Computers and Smartphones (Canada)</strong>. Here, every lesson helps you feel calm on a live call.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Pick the right account type",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Pick the right account type",
+       "problem": "Samira (SAMPLE) wants to host a 45-minute call with three cousins in Manitoba, and next week she has a job interview on Teams with a town office.",
+       "steps": [
+        "For her cousins, 45 minutes is under the 60-minute limit. Teams Free works fine.",
+        "For the town office interview, the employer is the host. Samira joins as a guest for free in her browser."
+       ],
+       "result": "Samira pays zero dollars for both calls."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know that joining someone else's Teams meeting link is free.</li><li>I can tell the difference between Teams Free and Teams for Work or School.</li><li>I know I can join on a computer browser, desktop app or phone.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Get help with Teams",
+     "url": "https://support.microsoft.com/en-us/teams"
+    },
+    {
+     "label": "Microsoft Support — Join a meeting without an account in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/join-a-meeting-without-an-account-in-microsoft-teams-c6efc38f-4e03-4e79-b28f-e65a4c039508"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l1-q1",
+     "prompt": "You receive a Microsoft Teams invite from a local employer for a 30-minute interview. What must you pay to join?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A one-time guest pass fee charged by your browser."
+      },
+      {
+       "id": "B",
+       "text": "Nothing at all."
+      },
+      {
+       "id": "C",
+       "text": "A monthly fee for a business Microsoft 365 licence."
+      },
+      {
+       "id": "D",
+       "text": "A yearly webcam subscription for online calls."
+      }
+     ],
+     "answerHash": "b41379383ff668d3cd3a9ef5",
+     "sealed": "380a57e1992f06498bccae9e8e250fd2e8388e33964e6649f81d33a0ef1e28830f96dcd2bb4a14ca243f9113d9ea234b90a5cae79fcd973380d29f6b2c46068f1daeee768bbbb2c0d0f30c1885ed5c75e81e03fbd2"
+    },
+    {
+     "id": "l1-q2",
+     "prompt": "How long can a group video call run on Microsoft Teams Free with a personal account?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Up to 30 hours with cloud recording included."
+      },
+      {
+       "id": "B",
+       "text": "Up to 60 minutes per group call."
+      },
+      {
+       "id": "C",
+       "text": "Up to 15 minutes."
+      },
+      {
+       "id": "D",
+       "text": "Only 5 minutes unless you buy a licence."
+      }
+     ],
+     "answerHash": "bf236baf8aadc2a4025b2a69",
+     "sealed": "0d949739ca98bbd85c49fd25b0ffe2c6d990b24c89440b5eb50323dc776596bb411fb9feaf4b16900dcae2341fed4fd95724d2ec03bbece849eadb9569086f2396e10abd543e7e2bf273e5e2bafde651"
+    },
+    {
+     "id": "l1-q3",
+     "prompt": "Which feature belongs to Teams for Work or School rather than Teams Free?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Typing a short hello in meeting chat."
+      },
+      {
+       "id": "B",
+       "text": "Opening a meeting link in Google Chrome on a borrowed computer, as long as you sign in with a work account first."
+      },
+      {
+       "id": "C",
+       "text": "Turning off your own microphone."
+      },
+      {
+       "id": "D",
+       "text": "Shared department channels, Breakout Rooms, and cloud recording paid by an employer or school."
+      }
+     ],
+     "answerHash": "e3e1508248a00a5b3a7997ac",
+     "sealed": "20dcf86335a8d203faaed30ccca7dcb94e7b530e5306fdc997fb558f6eb7f8dfed5f90c9a323bc862177cc0e69005cd455c95df55e7785d398d28c62432bb9ac332c2bb36ddb9a3213402dee710200ecb012a16303e504fdd18ac58441b7bea8"
+    },
+    {
+     "id": "l1-q4",
+     "prompt": "You are using a borrowed library laptop and cannot install new apps. How can you still open a Teams call?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Buy a brand-new tablet from an electronics store and install the Teams desktop app on it before the interview."
+      },
+      {
+       "id": "B",
+       "text": "Mail a paper copy of your notes to the host."
+      },
+      {
+       "id": "C",
+       "text": "Open the meeting link in Microsoft Edge or Google Chrome without downloading the app."
+      },
+      {
+       "id": "D",
+       "text": "Ask the library to install a paid server licence."
+      }
+     ],
+     "answerHash": "297f5daa8f7d684299c9ffa0",
+     "sealed": "2671da615d53ec9d9259616be5d73cd4f29008195ba94337876c662dce36ed17e63ac3a0299dafab6911c29058383e30c22c78e9bda73075efb0b14fb3f618aabd69e7c1ff21d67a86df020d2873c095e164673ec850"
+    },
+    {
+     "id": "l1-q5",
+     "prompt": "What matters most for a smooth online meeting on a home device?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A steady internet link and simple earbuds."
+      },
+      {
+       "id": "B",
+       "text": "Buying the newest gaming laptop on the market."
+      },
+      {
+       "id": "C",
+       "text": "Paying for extra custom emoji packs first."
+      },
+      {
+       "id": "D",
+       "text": "Having three separate monitors on your desk."
+      }
+     ],
+     "answerHash": "21a84186a86920d1c3b61b71",
+     "sealed": "5f2a2d939ecd104c2843f8d48bd4dad686a910f82f9d103a6d4d80396f100c45b23ffe19e76319e3168062d3d889a750b97747d2541ae36fe4f10713176fc1345feae5d59a61cb2f828d659536661dc596dde32280897e"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-01-practice.xlsx",
+     "name": "lesson-01-practice.xlsx",
+     "downloadName": "lesson-01-practice.xlsx",
+     "bytes": 5586,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-01-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-01-answers.xlsx",
+     "name": "lesson-01-answers.xlsx",
+     "downloadName": "lesson-01-answers.xlsx",
+     "bytes": 5627,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-01-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l1-tryit",
+    "title": "Try it: Sort Teams Free and Work items",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Plans sheet. Read each SAMPLE need in column A.</li><li>Type <strong>Free</strong> or <strong>Work</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13 to count Free and Work items.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l1-tryit-1",
+      "label": "Count of Free items",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "88b09e7ed6197adb5b412a0a"
+     },
+     {
+      "id": "l1-tryit-2",
+      "label": "Count of Work items",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "eaec6a3cc58fdf8608ab36c8"
+     }
+    ]
+   }
+  },
+  {
+   "number": 2,
+   "title": "Join a meeting from a link or meeting ID",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.5,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 674,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Joining a Teams meeting safely",
+   "sections": [
+    {
+     "id": "check-first",
+     "title": "Check the sender before you click",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Most online meetings start with a link in an email, text or calendar invite. Before you click any link, take two seconds to check who sent it.</p><p>Ask yourself: Was I expecting a call from this person, clinic, school or employer? Does the email address look right? If a surprise message sends a meeting link and asks for money, a password or a bank PIN, do not click it. Delete it or call the office using a number you trust.</p><p>When the invite is real, open it five to ten minutes before the start time. That gives you calm room if a screen asks for a camera check.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "browser-or-app",
+     "title": "Browser vs app when you click the link",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When you click <strong>Join the meeting now</strong>, your web browser opens a choice page. You usually see two or three buttons:</p><ul><li><strong>Continue on this browser.</strong> Click this if you do not have the Teams app, or if you are on a shared library or family computer. Microsoft Edge and Google Chrome work best.</li><li><strong>Open your Teams app</strong> (or <strong>Download the Windows/Mac app</strong>). Pick this if you already have Teams installed on your own computer.</li></ul><p>On a smartphone, tapping a Teams link normally asks you to open the free Teams mobile app. If you plan to use your phone for an interview or clinic call, install the free app the day before so you are not rushing.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "pre-join",
+     "title": "The pre-join screen is your dressing room",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Clicking the link does <strong>not</strong> throw you straight into the live room. First, Teams opens the <strong>pre-join screen</strong>. Nobody in the meeting can see or hear you yet.</p><p>Take a slow breath and check four things on this screen:</p><ol><li><strong>Your name.</strong> If you join as a guest, type your real first and last name (like <em>Priya Nair</em>, not <em>User123</em>).</li><li><strong>Your camera switch.</strong> You can see a small preview of yourself. Adjust your chair or turn the camera off if you want.</li><li><strong>Your microphone switch.</strong> Turn the mic <strong>off (muted)</strong> before you click Join now. You can unmute once people say hello.</li><li><strong>Browser permission pop-up.</strong> The first time you join in a browser, Chrome or Edge asks: <em>\"Allow Teams to use your microphone and camera?\"</em> Click <strong>Allow</strong>. If you click Block by mistake, nobody will hear you.</li></ol>"
+      },
+      {
+       "type": "figure",
+       "id": "l2-join-steps",
+       "src": "media/microsoft-teams-online-meetings/l2-join-steps.svg",
+       "alt": "Four numbered step cards: check the sender, pick browser or app, check the pre-join screen, and wait in the lobby.",
+       "caption": "Four calm steps to join a Microsoft Teams meeting from a link.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l2-check-prejoin",
+       "prompt": "You click a real Teams meeting link and land on the pre-join screen. Who can see or hear you right now?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Nobody yet. You join only after Join now."
+        },
+        {
+         "id": "B",
+         "text": "Everyone already in the meeting can see and hear you."
+        },
+        {
+         "id": "C",
+         "text": "The call is already recording your voice."
+        },
+        {
+         "id": "D",
+         "text": "Only the person who sent you the email invitation."
+        }
+       ],
+       "answerHash": "b743197679867ebcab21f3d9",
+       "sealed": "ef508fa024ca7c842e8b94cb521ed6a7e0b822c4c3f3f04f011ffe8774b14ec652a045c4d2caaa12beeff2982c4ac8e16b8372853d176e3fd3900a39fac2c90c0b59ef78144ef3341bbec2d3d9db1db3541d3896d53f45f95b574308c70c19394049804fd5b63e"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "lobby-and-id",
+     "title": "Waiting in the lobby, or using a Meeting ID",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>After you click <strong>Join now</strong>, you may see a message: <em>\"Someone in the meeting should let you in soon.\"</em> That is the <strong>lobby</strong>. It is just like a clinic waiting room. Do not panic and do not close the tab. Wait calmly for the host to admit you.</p><p>Sometimes an email link will not open, or you are typing on a different computer. Look in the invite for two numbers:</p><ul><li><strong>Meeting ID</strong> (a string of numbers, like 245 819 304 112)</li><li><strong>Passcode</strong> (a short mix of letters and numbers)</li></ul><p>Go to the Teams join page or click <strong>Join with an ID</strong> in the Teams app, type the Meeting ID and Passcode, and you will reach the same pre-join screen.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Join an interview on a borrowed laptop",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Join an interview on a borrowed laptop",
+       "problem": "Mateo (SAMPLE) borrowed his sister's Windows laptop for a 2:00 PM clinic call. Teams is not installed.",
+       "steps": [
+        "At 1:50 PM, Mateo opens the clinic's email and checks the sender address.",
+        "He clicks the Teams link and picks <strong>Continue on this browser</strong>.",
+        "When Edge asks to allow the microphone and camera, he clicks <strong>Allow</strong>.",
+        "He types <em>Mateo Silva</em>, turns his mic to muted, and clicks <strong>Join now</strong>.",
+        "He waits calmly in the lobby until the nurse lets him in."
+       ],
+       "result": "Mateo joins on time with zero downloads."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I check who sent a meeting link before I click it.</li><li>I know how to pick \"Continue on this browser\" without installing an app.</li><li>I know how to use the pre-join screen, the lobby, and a Meeting ID.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Join a meeting in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/join-a-meeting-in-microsoft-teams-1613bb53-f3fa-431e-85a9-d6a91e3468c9"
+    },
+    {
+     "label": "Microsoft Support — Join a meeting without an account in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/join-a-meeting-without-an-account-in-microsoft-teams-c6efc38f-4e03-4e79-b28f-e65a4c039508"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l2-q1",
+     "prompt": "Before clicking a meeting link in an unexpected email, what should you check first?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "What font size the email subject uses."
+      },
+      {
+       "id": "B",
+       "text": "Whether your printer has enough white paper."
+      },
+      {
+       "id": "C",
+       "text": "Who sent it."
+      },
+      {
+       "id": "D",
+       "text": "How many colours appear in the footer logo."
+      }
+     ],
+     "answerHash": "d5ae3acfd6368c0294d742d1",
+     "sealed": "83f29b396f926c3fbdc8501d86a10d87217dfbb6810370ee8d0f7956bc16a5d82bf7a504063c6d3b5a2e041d1da3c7a6d87ea1fba156ef2594b7569071bc9d2ca914f4846c195eee6b31becd4e9ecbce83a9d4d84c04"
+    },
+    {
+     "id": "l2-q2",
+     "prompt": "On a shared computer without the Teams app installed, which button should you click after opening a meeting link?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Delete all saved browser bookmarks first."
+      },
+      {
+       "id": "B",
+       "text": "Continue on this browser."
+      },
+      {
+       "id": "C",
+       "text": "Download the paid server package immediately."
+      },
+      {
+       "id": "D",
+       "text": "Restart the computer."
+      }
+     ],
+     "answerHash": "33320e99ea2a9655c1769f87",
+     "sealed": "8495f95d6276f58b37eea6f41d388bdaecf7c887809b3e12d45251abead5026f4171ca78a49abd11be877f62875cbe68c9af2b9731b42784fc7d8a3015f734a62be21b932d56578efd9ea9bd80ee823cdcb9cfa216c1775d1b2e18213d00adf9fc84a475f872cd79"
+    },
+    {
+     "id": "l2-q3",
+     "prompt": "What happens when Chrome or Edge asks permission to use your microphone and camera on the pre-join screen?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "You should click Allow so your microphone and camera can actually work during the live meeting."
+      },
+      {
+       "id": "B",
+       "text": "You should unplug your router right away."
+      },
+      {
+       "id": "C",
+       "text": "You should click Block, because the browser keeps your microphone and camera private until the host turns them on for you."
+      },
+      {
+       "id": "D",
+       "text": "You should close the whole browser tab."
+      }
+     ],
+     "answerHash": "f963892e03b1fb4c56848ff5",
+     "sealed": "5975e62b52073ace20436925003f1a4057e83b0503ef9aa3f71589a37cda0749ff5b24da7c73a0a0497cf75127c6ffcac5f757c5aa2f27377463619b4f8f07bc3b7aaad7ce03829b1ef2f3f7ae6416c62de16ea0de3aaae013e1f24ec721acb7290f50ecddaa8b848af966"
+    },
+    {
+     "id": "l2-q4",
+     "prompt": "After clicking Join now, you see a message saying someone in the meeting should let you in soon. What should you do?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Reinstall your web browser from scratch."
+      },
+      {
+       "id": "B",
+       "text": "Send ten urgent emails asking for a new link."
+      },
+      {
+       "id": "C",
+       "text": "Wait calmly in the lobby until the host clicks Admit."
+      },
+      {
+       "id": "D",
+       "text": "Close the tab right away, because the meeting link has stopped working."
+      }
+     ],
+     "answerHash": "046f32b06132f119573c4f70",
+     "sealed": "283ee49705c627e37cb19d4dbbf30209021e9f8180f7e76b7700231ab049c0772cd2e9bb8356de980f5e3b74e1973b08b85ccfa562f26de6b5d0a32e33e5f4cec9b24f45fd6cb456d17a6e5fb6da2dc9"
+    },
+    {
+     "id": "l2-q5",
+     "prompt": "A clickable link will not open on your computer, yet the invite lists a Meeting ID and Passcode. How can you join?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Paste the numbers into your computer calculator app."
+      },
+      {
+       "id": "B",
+       "text": "Mail the numbers to Microsoft by post."
+      },
+      {
+       "id": "C",
+       "text": "Change your Wi-Fi password to match the code."
+      },
+      {
+       "id": "D",
+       "text": "Type those numbers into Join with an ID."
+      }
+     ],
+     "answerHash": "f81734b1443ddb0b36f08d9b",
+     "sealed": "d1d083f09d078985c1f4509c000056a12924ef1b8160908441dc9491e2e058841d8dc441b7df589cd78406ee5640616a4dcbb5859486bd3355cec6ca57e9f272c3a8461a125e7cbf871821544925f50c9dd60644232ef3cb4bd41cf4efe3319805ece12218"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-02-practice.xlsx",
+     "name": "lesson-02-practice.xlsx",
+     "downloadName": "lesson-02-practice.xlsx",
+     "bytes": 5637,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-02-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-02-answers.xlsx",
+     "name": "lesson-02-answers.xlsx",
+     "downloadName": "lesson-02-answers.xlsx",
+     "bytes": 5675,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-02-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l2-tryit",
+    "title": "Try it: Check safe join decisions",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the JoinCheck sheet. Read each SAMPLE situation in column A.</li><li>Type <strong>Safe</strong> or <strong>CheckFirst</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l2-tryit-1",
+      "label": "Count of Safe items",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "d96413710e4cd2e96c0d4213"
+     },
+     {
+      "id": "l2-tryit-2",
+      "label": "Count of CheckFirst items",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "3e34771e08fb30e637136e9f"
+     }
+    ]
+   }
+  },
+  {
+   "number": 3,
+   "title": "Check your sound, microphone and camera before you join",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.8,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 714,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Audio, microphone, camera and mute habits",
+   "sections": [
+    {
+     "id": "why-audio-first",
+     "title": "Clear sound matters more than fancy video",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>In an online meeting, people forgive a slightly blurry camera. They have a hard time with loud echo, static, or a voice that cuts out. Good sound is the number-one habit for calm calls.</p><p>Before you speak, check two things: what you hear through (<strong>Speaker</strong>) and what picks up your voice (<strong>Microphone</strong>). Laptops often have more than one option, such as built-in speakers, plugged-in earbuds, or Bluetooth headphones.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "headphones-echo",
+     "title": "Why headphones stop echo",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Have you ever joined a call and heard your own voice bounce back a second later? That is <strong>echo</strong>. It happens when sound comes out of someone's speakers and goes straight back into their open microphone.</p><p>The easiest fix in the world is wearing <strong>headphones or earbuds</strong> with a built-in mic. Even simple wired earbuds keep the other people's voices inside your ears, so your mic hears only you.</p><p>If two people sit in the same room on two laptops in the same call, mute <strong>both</strong> the microphone and the speakers on the second laptop. Otherwise the two devices will squeal with loud feedback.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "device-settings",
+     "title": "Pick the right mic and speaker in Device Settings",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Sometimes your earbuds are plugged in, yet sound still comes out of the laptop, or nobody hears you. Open <strong>Device Settings</strong> (on the pre-join screen click the gear icon, or during a call click <strong>More (...)</strong> and then <strong>Settings -&gt; Device settings</strong>).</p><p>Check two drop-down lists:</p><ul><li><strong>Speaker:</strong> Pick your headphones or earbuds.</li><li><strong>Microphone:</strong> Pick the same headset mic (or your laptop mic if your headphones have no mic).</li></ul><p>Speak one test sentence and watch the little volume bar move. If it moves, Teams hears you.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l3-audio-camera",
+       "src": "media/microsoft-teams-online-meetings/l3-audio-camera.svg",
+       "alt": "Two columns comparing audio and lighting problems with fixes such as wearing headphones and facing the light.",
+       "caption": "Common sound and camera problems beside simple fixes that work.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l3-check-echo",
+       "prompt": "Everyone in your meeting hears a loud echo whenever they speak, and you are using your laptop speakers without headphones. What is the fastest fix?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Turn your camera brightness all the way up so the echo fades."
+        },
+        {
+         "id": "B",
+         "text": "Plug in headphones or earbuds."
+        },
+        {
+         "id": "C",
+         "text": "Type your answers in a brand-new email to the host instead."
+        },
+        {
+         "id": "D",
+         "text": "Leave the meeting and ask the host to call you by phone."
+        }
+       ],
+       "answerHash": "9e2d9d2a8111bc7828e605f9",
+       "sealed": "211d08988ec721196aeae185438b6498d62ea8c67b5a203f5e97d4e9aaa60ba95aec1da06cfe4f52e3c39973effcf4a500848ca84ae6f90fa2471b0cd9d7556fd05c438f47066ccc6e0bee8171c90fb0b59b20149f2fe8b9cf25fc33ec75016d1733"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "mute-habit",
+     "title": "The golden rule of muting",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When you are not speaking, keep your microphone <strong>muted</strong>. Look for the microphone icon on the meeting bar. A slash through the icon means you are muted.</p><p>Why mute? A laptop microphone picks up typing, a kettle boiling, a dog barking, or a furnace kicking on. Muting keeps the room quiet for the speaker.</p><p>When it is your turn to talk, click the mic icon once to unmute (or press <strong>Ctrl+Shift+M</strong> on Windows, <strong>Cmd+Shift+M</strong> on Mac). Pause one beat, speak clearly, and mute again when you finish. If someone forgets to unmute and their lips are moving, a friendly line in chat—\"Hi, you're on mute!\"—helps them right away.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "camera-light",
+     "title": "Simple camera height and lighting",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>You do not need a studio light to look neat on video. Two free tricks make a huge difference:</p><ol><li><strong>Face the light.</strong> Sit facing a window or desk lamp. Never sit with a bright sunny window right behind your head, or your face will look dark like a shadow.</li><li><strong>Raise the camera to eye level.</strong> Put your laptop on two thick books or a sturdy box so people see your face straight on, not up at the ceiling.</li></ol><p>If your internet slows down, or you need to step away for a moment, click the <strong>Camera</strong> icon to turn video off. Your voice still works fine with video off.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "phone-audio",
+     "title": "Checking sound on a phone or tablet",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>On a phone or tablet, the same sound rules apply. Plug in earbuds or pair Bluetooth buds before you open the call. Place your phone on a desk stand or prop it on a cup. Hold it still so your face stays steady.</p><p>If you are in a noisy home, step into a quiet room and close the door. Tell your family when your call starts. A short sticky note on the door stops surprise noise during an interview or clinic call.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Fix a silent microphone in 20 seconds",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Fix a silent microphone in 20 seconds",
+       "problem": "Jonah (SAMPLE) joins a class call and says hello, but nobody reacts.",
+       "steps": [
+        "Jonah looks at the mic icon. It is not muted.",
+        "He clicks <strong>More (...)</strong> -&gt; <strong>Settings</strong> -&gt; <strong>Device settings</strong>.",
+        "Under <strong>Microphone</strong>, Teams picked an old unplugged Bluetooth speaker.",
+        "Jonah switches Microphone to <strong>USB Headset</strong> and sees the bar jump when he talks."
+       ],
+       "result": "The class hears Jonah clearly right away."
+      }
+     ],
+     "minutes": 5
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know how headphones stop meeting echo.</li><li>I can open Device Settings to pick my Speaker and Microphone.</li><li>I know how to mute, unmute, face the light, and place my camera near eye level.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Manage audio settings in Microsoft Teams meetings",
+     "url": "https://support.microsoft.com/en-us/office/manage-audio-settings-in-microsoft-teams-meetings-6ea36f9a-827b-47d6-b22e-ec94d5f0f5e4"
+    },
+    {
+     "label": "Microsoft Support — My microphone isn't working in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l3-q1",
+     "prompt": "Why do headphones or earbuds stop loud echo during an online call?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "They keep speaker sound out of your mic."
+      },
+      {
+       "id": "B",
+       "text": "They double the brightness of your laptop screen."
+      },
+      {
+       "id": "C",
+       "text": "They speed up Wi-Fi."
+      },
+      {
+       "id": "D",
+       "text": "They hide your video tile from the meeting host."
+      }
+     ],
+     "answerHash": "7d1c1188f9f6f8fa7f7c8ca2",
+     "sealed": "de8e07a2580b62462d4d8834f19ba53534f3792ab6bd162819c2efca485135f72f2822579b1def3345d910ecd0274b30bc632ff4e1611b30605882af4dbda8e37accf6c0eedd2466507aa1bde93d48ad9a0500aa62a377"
+    },
+    {
+     "id": "l3-q2",
+     "prompt": "You plugged in earbuds, yet nobody hears you speak even though you are unmuted. Where should you check first?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Device Settings to pick your headset for Microphone."
+      },
+      {
+       "id": "B",
+       "text": "Your printer paper tray settings."
+      },
+      {
+       "id": "C",
+       "text": "Your computer's desktop wallpaper colour."
+      },
+      {
+       "id": "D",
+       "text": "Your browser's saved bookmark folder list, to see whether the headset was saved there."
+      }
+     ],
+     "answerHash": "5cf51dd3f09b690ea89c84bf",
+     "sealed": "e63133d14a3c7e7a10d8514645fa1bd753378c5f04d4e942f3bf5f4106e0556847462eb10a17d3777927e01ce44b189988ed57652862ee3785ddc1fed628295bd85268d717022abe152b22ae766763bb16bc10cbb5c3465d736d1a9ca51c1c7f7217c1"
+    },
+    {
+     "id": "l3-q3",
+     "prompt": "Two coworkers sit at the same table on two laptops in the same Teams call. How do they stop loud squealing feedback?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Turn both laptop speakers up to maximum volume."
+      },
+      {
+       "id": "B",
+       "text": "Mute both the microphone and the speakers on the second laptop so the two devices do not loop sound."
+      },
+      {
+       "id": "C",
+       "text": "Change the desktop background colour on both laptops to a darker picture so the sound card stops looping."
+      },
+      {
+       "id": "D",
+       "text": "Sit even closer together while unmuted."
+      }
+     ],
+     "answerHash": "66b77fb9690c83b2d324b858",
+     "sealed": "05644d0ac7f1c4a4fd43c614ba9792ace2a87508f0ceb61b90ae264d042de467afc0fdd5c08b5411d4396543c6abaf752c5c8181c03a5357471e8ab7791ddaa67aa4bcaddb1a7332e862f92c0eae397e301004bb2febc2f0902270255fb17f6ffa6891f8abd8eb94"
+    },
+    {
+     "id": "l3-q4",
+     "prompt": "Where should the main room light or window be when you sit for a video call?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Directly behind your head so your face is in shadow."
+      },
+      {
+       "id": "B",
+       "text": "Pointed straight at the ceiling behind your chair."
+      },
+      {
+       "id": "C",
+       "text": "Turned completely off in a pitch-black room."
+      },
+      {
+       "id": "D",
+       "text": "In front of your face so people can see you clearly."
+      }
+     ],
+     "answerHash": "fd6a467ae9aaade4b91dd749",
+     "sealed": "9b82ff7d67ba6c78f0f9689afd6e524826b20d5862ac9cee1eb08d4c28640526a8185f72f4412f19262b0b968bc9d6d7ec93551a0651c96fa41008fed512e7e23a3aa3ca62bed95662b8b7886e811452929f9683da436948ca7a50ad0037"
+    },
+    {
+     "id": "l3-q5",
+     "prompt": "What does a diagonal slash through the microphone icon on the Teams bar tell you?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Your camera lens is covered with dust."
+      },
+      {
+       "id": "B",
+       "text": "The meeting host has ended the entire call."
+      },
+      {
+       "id": "C",
+       "text": "Your mic is muted."
+      },
+      {
+       "id": "D",
+       "text": "Your laptop battery is completely dead."
+      }
+     ],
+     "answerHash": "390c957f7d3ed6a12bf1d852",
+     "sealed": "948349aae67ea0ee85959abb3bfdbe721738a6f87b132659ec257b3c77fb0f64704a58fa648820e5ec3f96c05a87aacd3f2fc359f77687be5356fad2d36d276a80b88d611f67"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-03-practice.xlsx",
+     "name": "lesson-03-practice.xlsx",
+     "downloadName": "lesson-03-practice.xlsx",
+     "bytes": 5575,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-03-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-03-answers.xlsx",
+     "name": "lesson-03-answers.xlsx",
+     "downloadName": "lesson-03-answers.xlsx",
+     "bytes": 5615,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-03-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l3-tryit",
+    "title": "Try it: Audit sound and camera setups",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the AudioCam sheet. Read each SAMPLE setup item in column A.</li><li>Type <strong>Good</strong> or <strong>Fix</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l3-tryit-1",
+      "label": "Count of Good items",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "fe1248b44c2c9421f45ce54e"
+     },
+     {
+      "id": "l3-tryit-2",
+      "label": "Count of Fix items",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "dec251684e7760e40737dfa6"
+     }
+    ]
+   }
+  },
+  {
+   "number": 4,
+   "title": "Backgrounds, live captions and viewing options",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.5,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 680,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Background blur, live captions and screen views",
+   "sections": [
+    {
+     "id": "bg-blur",
+     "title": "Protect your home privacy with Background Blur",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Many Canadians join video calls from a kitchen table, a living room, or a shared bedroom. You may have laundry, family photos, or kids walking behind you. You do not need to clean the whole house before every call.</p><p>Microsoft Teams has a built-in tool called <strong>Background Blur</strong>. It keeps your face sharp and softens everything behind you. You can also pick a calm plain office picture if you prefer.</p><p>How to turn it on:</p><ul><li><strong>Before joining:</strong> On the pre-join screen, click <strong>Effects and avatars</strong> (or <strong>Background filters</strong>) and pick <strong>Blur</strong>.</li><li><strong>During a call:</strong> Click <strong>More (...)</strong> -&gt; <strong>Video effects and settings</strong> -&gt; <strong>Blur</strong>, then click <strong>Apply</strong>.</li></ul><p>Note: Background Blur works in the desktop app, mobile app, and modern Chrome or Edge browsers. Older computers may run a bit slower with Blur on; if your video lags, turn Blur off and sit with a plain wall behind you.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "live-captions",
+     "title": "Read spoken words with Live Captions",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p><strong>Live Captions</strong> put spoken words on the bottom of your screen in real time, just like TV subtitles. They help almost everyone:</p><ul><li>Learners who are still building English listening speed</li><li>People in a busy room or using quiet speakers</li><li>Anyone with hearing loss or a fast-talking presenter</li></ul><p>How to turn them on in Teams: click <strong>More (...)</strong> -&gt; <strong>Captions</strong> -&gt; <strong>Turn on live captions</strong>. In some versions, <strong>Captions</strong> sits under <strong>Language and speech</strong>.</p><p>Two important facts about Live Captions:</p><ol><li><strong>Only you see them.</strong> Turning on captions on your screen does not turn them on for other people.</li><li><strong>They are not saved as a file.</strong> Live Captions disappear when the call ends unless the host separately turns on a saved transcript. Also, auto-captions can misspell local town names (like <em>Castor</em> or <em>Wetaskiwin</em>), so always double-check important numbers or spellings in chat.</li></ol>"
+      },
+      {
+       "type": "figure",
+       "id": "l4-blur-captions",
+       "src": "media/microsoft-teams-online-meetings/l4-blur-captions.svg",
+       "alt": "Four numbered step cards explaining Background Blur, Live Captions, Gallery vs Speaker view, and Pinning a speaker.",
+       "caption": "Using Background Blur, Live Captions, views and Pin for me.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l4-check-captions",
+       "prompt": "You turn on Live Captions during a workshop so you can read what the teacher says. Who else sees those captions?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Everyone in the meeting, because captions are shared."
+        },
+        {
+         "id": "B",
+         "text": "Only you."
+        },
+        {
+         "id": "C",
+         "text": "Only the meeting host, who controls the captions."
+        },
+        {
+         "id": "D",
+         "text": "Everyone who gets the captions emailed after the call."
+        }
+       ],
+       "answerHash": "dc39fce96f06b14f0867abd3",
+       "sealed": "eed521667ab2c50973601c693974e96a50f3e99ae5fd976294fa7f6911a943c13e8fff379f1bd3e9097fea609db83117ee90dc0e3fb664b075b766658703ab2412ab8e4df92525d630a4e98e344ea70058ed41f384acb485cf4262958d0e"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "views-and-pin",
+     "title": "Gallery view, Speaker view and Pinning",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When ten people are on a call, small video boxes can feel crowded. Click <strong>View</strong> on the top bar to pick the layout that feels easiest on your eyes:</p><ul><li><strong>Gallery:</strong> Shows several people in equal boxes. Great for small group chats.</li><li><strong>Speaker:</strong> Makes the person talking right now fill most of the screen. Great for workshops and talks.</li><li><strong>Focus on content:</strong> Hides video tiles when someone shares a detailed spreadsheet or form so you can read the text clearly.</li></ul><p>Sometimes you want one person to stay large even when someone else coughs or speaks—such as a teacher showing a paper form, or a sign-language interpreter. Hover over that person's box, click <strong>More (...)</strong>, and choose <strong>Pin for me</strong>. Pinning changes only your own screen.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "captions-speed",
+     "title": "Making captions easy to read",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Live Captions sit along the bottom edge of your call. They scroll as each person speaks. You can still watch the speaker's face and slides at the same time.</p><p>If a speaker talks fast, stay calm. Read the words as they pop up. If you miss a date, price, or name, type a short note in chat: <em>\"Could you please type that date in chat?\"</em> Most hosts are glad to help.</p><p>You can turn captions off at any time. Click <strong>More (...)</strong>, then <strong>Captions</strong>, and pick <strong>Turn off live captions</strong> (or look under <strong>Language and speech</strong>). Your choice affects only your own screen.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Join a noisy workshop calmly",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Join a noisy workshop calmly",
+       "problem": "Farida (SAMPLE) joins an online parent workshop from her kitchen while dinner is cooking behind her.",
+       "steps": [
+        "On the pre-join screen, she turns on <strong>Background Blur</strong> so the stove and dishes stay soft and private.",
+        "Once in the call, she clicks <strong>More (...) -&gt; Captions -&gt; Turn on live captions</strong>.",
+        "She clicks <strong>More (...)</strong> on the teacher's tile and picks <strong>Pin for me</strong>."
+       ],
+       "result": "Farida follows every word calmly without worrying about her kitchen behind her."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can turn on Background Blur before or during a call.</li><li>I can turn on Live Captions for my own screen.</li><li>I know how to switch between Gallery and Speaker view and Pin one speaker.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Change your background in Microsoft Teams meetings",
+     "url": "https://support.microsoft.com/en-us/office/change-your-background-in-microsoft-teams-meetings-f77a2381-443a-499d-825e-509a140f4780"
+    },
+    {
+     "label": "Microsoft Support — Use live captions in Microsoft Teams meetings",
+     "url": "https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l4-q1",
+     "prompt": "You join a job interview from your kitchen table and want to hide dishes behind you. Which tool helps most?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Zooming your web browser out to 25 percent."
+      },
+      {
+       "id": "B",
+       "text": "Turning off your laptop speakers completely."
+      },
+      {
+       "id": "C",
+       "text": "Deleting your recent browser download history."
+      },
+      {
+       "id": "D",
+       "text": "Background Blur."
+      }
+     ],
+     "answerHash": "21e49a348b631461a0835afd",
+     "sealed": "f9f5d3ebf3a43290e88b685cc119977716061fd515ec604ee91a4b7fc2bb5c667f55f971a834a7c910118ab6d1a108bf7db740aded5802a357d80efa826d52e3e3183b34cf9bfcd6b3e6262a5563"
+    },
+    {
+     "id": "l4-q2",
+     "prompt": "Who sees Live Captions when you turn them on in Microsoft Teams?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Every single person invited to the meeting."
+      },
+      {
+       "id": "B",
+       "text": "Only you on your own screen."
+      },
+      {
+       "id": "C",
+       "text": "Only the meeting host."
+      },
+      {
+       "id": "D",
+       "text": "Everyone who receives the calendar invite email."
+      }
+     ],
+     "answerHash": "d6403f2bc6840d39a86c6e2f",
+     "sealed": "1f697e7d59f4186f72b3c1f2dcf2ab8f510cb7a1da62f308e4d7034cede441a2af792ac466892cd67dc4b4d6e379979bda1779779a69f71b0120e063008d25362b73f61dbfec19d9a916a404d7a7"
+    },
+    {
+     "id": "l4-q3",
+     "prompt": "How do you keep a sign-language interpreter or teacher large on your screen even when other people speak?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Turn off your own camera and speakers."
+      },
+      {
+       "id": "B",
+       "text": "Ask every other person to close their laptop."
+      },
+      {
+       "id": "C",
+       "text": "Click Leave, then rejoin the same meeting from a second browser window so that person's tile moves to the top."
+      },
+      {
+       "id": "D",
+       "text": "Hover over that person's video tile, click More (...), and choose Pin for me so they stay large."
+      }
+     ],
+     "answerHash": "137c367c403ebff41ef61e7c",
+     "sealed": "d35edb8e7367461fa7655ad2d1f1184b799be00ce5f02d99a635545586e89e9b06685135e22463226f78cd23ba282991ed990c7d1197098c4dc77736477429487828593befee199d41534d65bd2cfe242cc6833b9a3d53ae9b73d881be741de41ada549b"
+    },
+    {
+     "id": "l4-q4",
+     "prompt": "Why should you still double-check exact town names, dates, or postal codes even when Live Captions are turned on?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Captions turn off your microphone while active."
+      },
+      {
+       "id": "B",
+       "text": "Captions erase every number typed into Meeting Chat."
+      },
+      {
+       "id": "C",
+       "text": "Auto-captions can misspell local names or numbers."
+      },
+      {
+       "id": "D",
+       "text": "Live Captions only display words in French."
+      }
+     ],
+     "answerHash": "c7ba83153acc09812000ea8f",
+     "sealed": "0c2f4aa1b7ec7f78be934ddb350cb3ff4c1462e9ef630bede0b5ae17d588d43022c3e0b358c8cb1beddf6575f4879fd1343a328899c6453b53125951b96da5c87bff51e14905ba56e91c0ac85c64cf8ed9f4e3febb38216549f996436c3b3ef3cc1c81e66b0141b0d00a991031f576dd"
+    },
+    {
+     "id": "l4-q5",
+     "prompt": "Someone shares a detailed spreadsheet and the numbers look too small beside twelve video boxes. Which View choice helps?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Focus on content."
+      },
+      {
+       "id": "B",
+       "text": "Turning on five animated reaction icons at once."
+      },
+      {
+       "id": "C",
+       "text": "Switching your laptop to airplane mode right away."
+      },
+      {
+       "id": "D",
+       "text": "Opening a second copy of Microsoft Teams simultaneously."
+      }
+     ],
+     "answerHash": "0e6bcc329cbee392d451e3dc",
+     "sealed": "94689486b3c0164e85264a39f1f0a1d77415aef35d98b9a266a0aea90e93c41c9376469ce565d3645a68123855f058b8e3e195891e34901c98787915555c7d9be7579c68f77553cc87e229af44a380d6710cf3b863504609b7fa"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-04-practice.xlsx",
+     "name": "lesson-04-practice.xlsx",
+     "downloadName": "lesson-04-practice.xlsx",
+     "bytes": 5566,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-04-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-04-answers.xlsx",
+     "name": "lesson-04-answers.xlsx",
+     "downloadName": "lesson-04-answers.xlsx",
+     "bytes": 5611,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-04-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l4-tryit",
+    "title": "Try it: Pick the right view tool",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the ViewTools sheet. Read each SAMPLE learner need in column A.</li><li>Type <strong>Blur</strong>, <strong>Captions</strong> or <strong>Pin</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l4-tryit-1",
+      "label": "Count of Blur",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "bb19576279eee9ddc015e410"
+     },
+     {
+      "id": "l4-tryit-2",
+      "label": "Count of Captions",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "2098ae4d9862d002f07fe672"
+     }
+    ]
+   }
+  },
+  {
+   "number": 5,
+   "title": "Chat, Raise Hand and live reactions",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.6,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 695,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Turn-taking, chat and live reactions",
+   "sections": [
+    {
+     "id": "why-turns",
+     "title": "Why taking turns matters on video calls",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>In a real room, you can see when a person is about to speak. On a video call, sound has a short delay. If two people talk at once, both voices cut out. Then nobody hears either one.</p><p>Microsoft Teams gives you three simple tools so everyone gets heard without talking over each other: <strong>Raise Hand</strong>, <strong>Meeting Chat</strong>, and <strong>Live Reactions</strong>.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "raise-hand",
+     "title": "Use Raise Hand and remember to lower it",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When you have a question or want to share an idea while someone else is talking, click the <strong>Raise</strong> (hand) button on the meeting bar.</p><p>A gold hand icon shows up by your name. Teams lists raised hands in order so the host knows who asked first. Wait for your name, unmute, and speak. Then click <strong>Raise</strong> again to put your hand down.</p><p>Forgetting to lower your hand is one of the funniest and most common habits on video calls—five minutes later the host asks, <em>\"Did you have another question?\"</em> Lowering your hand right after you speak keeps the list clean.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "meeting-chat",
+     "title": "Write short, clear notes in Meeting Chat",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Click the <strong>Chat</strong> speech-bubble button to open the side panel. Meeting Chat is great for:</p><ul><li>Sharing exact spelling of a name, address, phone number or web link</li><li>Asking a short question while a speaker finishes their slide</li><li>Saying <em>\"My mic is having trouble—I can hear you fine\"</em> if your sound glitches</li></ul><p>Keep chat lines short and polite. Keep one rule in mind. Everyone in the call can read Meeting Chat. In many work or school calls, that chat stays saved after the call ends. Never write private gossip, passwords, or bank details in Meeting Chat.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l5-turn-taking",
+       "src": "media/microsoft-teams-online-meetings/l5-turn-taking.svg",
+       "alt": "A table matching Raise Hand, Meeting Chat, Live Reactions and Lower Hand with when to use them and who sees them.",
+       "caption": "When to use Raise Hand, Meeting Chat, Live Reactions and Lower Hand.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l5-check-chat",
+       "prompt": "Who can normally read a message you type in the Meeting Chat panel during a group call?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Nobody, because chat messages vanish after five seconds."
+        },
+        {
+         "id": "B",
+         "text": "Only the people who raised their hand before you typed."
+        },
+        {
+         "id": "C",
+         "text": "Everyone in the meeting, and it often stays saved later."
+        },
+        {
+         "id": "D",
+         "text": "Only the host of the meeting and the person you mention."
+        }
+       ],
+       "answerHash": "dd341d290cd653356ed9eb4d",
+       "sealed": "4b70ff5b6e0e241d9a71013a3c972dcd6a164f7d3a632e93e721b64f79d31e16e6d5f6885404e3510b3fa8dec0072a1958cb6580f549a7bbe3fd01598259b9ac0b3a8cbe2f9c5a05d8a3d34da34077"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "reactions",
+     "title": "Say yes or thank you with Live Reactions",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Sometimes you just want to agree, say thank you, or clap for a coworker without unmuting twenty microphones at once.</p><p>Click <strong>React</strong> on the meeting bar and pick an icon:</p><ul><li><strong>Thumbs up:</strong> \"Yes, I agree\" or \"I hear you.\"</li><li><strong>Heart or Clap:</strong> \"Great job!\" or \"Thank you.\"</li><li><strong>Laugh or Surprised:</strong> Friendly reactions during casual moments.</li></ul><p>The icon floats up on your video tile for a few seconds and then fades away on its own. Live reactions keep the room warm and friendly while keeping the audio quiet.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "short-chat-lines",
+     "title": "Good short lines you can type in chat",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>You do not need to write long notes in Meeting Chat. Short, plain lines work best. Here are four lines you can use in almost any call:</p><ul><li><em>\"Hi everyone! Glad to be here.\"</em></li><li><em>\"I can hear you well. My mic is muted for now.\"</em></li><li><em>\"Could you please share that link in chat?\"</em></li><li><em>\"Thanks for your time today. Have a great afternoon!\"</em></li></ul><p>Type your line, check it once, and press <strong>Enter</strong> to send it. Keep chat kind, clear, and on topic.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "reading-chat-calm",
+     "title": "Reading chat without losing the speaker",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>In a busy class or board call, chat notes can pop up fast. You do not need to read every note the second it lands. Keep your eyes on the speaker first. Glance at the Chat panel during a pause or when the host says, <em>\"I just put the link in chat.\"</em></p><p>If you miss a link in chat during the call, scroll up slowly in the Chat panel. Copy the link or write down the phone number before you click Leave.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Join a 12-person community meeting smoothly",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Join a 12-person community meeting smoothly",
+       "problem": "Clara (SAMPLE) wants to share a link to a town recreation schedule and ask one question during a busy call.",
+       "steps": [
+        "While the chair speaks, Clara pastes the town link into <strong>Meeting Chat</strong> with a short label: <em>\"Town skating hours link:\"</em>.",
+        "When she wants to ask about Saturday hours, she clicks <strong>Raise</strong>.",
+        "The chair calls her name. Clara unmutes, asks her question, mutes again, and clicks <strong>Raise</strong> to lower her hand.",
+        "When another member finishes a great report, Clara clicks <strong>React -&gt; Clap</strong>."
+       ],
+       "result": "Clara takes part clearly without interrupting anyone."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know how to raise and lower my hand.</li><li>I know what belongs in Meeting Chat and who can read it.</li><li>I can use Live Reactions to agree or clap without unmuting.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Raise your hand in Microsoft Teams meetings",
+     "url": "https://support.microsoft.com/en-us/office/raise-your-hand-in-microsoft-teams-meetings-bb2dd8e1-e6bd-43a6-85cf-30822667b372"
+    },
+    {
+     "label": "Microsoft Support — Express yourself in Microsoft Teams meetings with live reactions",
+     "url": "https://support.microsoft.com/en-us/office/express-yourself-in-microsoft-teams-meetings-with-live-reactions-a8323a40-3d07-4129-934b-305370a36e21"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l5-q1",
+     "prompt": "Why do people talk over each other more easily on video calls than in a real room?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Computers mute everyone automatically every thirty seconds."
+      },
+      {
+       "id": "B",
+       "text": "Video calls turn off speakers whenever two people smile."
+      },
+      {
+       "id": "C",
+       "text": "Sound has a tiny delay."
+      },
+      {
+       "id": "D",
+       "text": "Microphones cannot carry voices longer than five seconds."
+      }
+     ],
+     "answerHash": "c8cf1fdc8e378419efe48ab3",
+     "sealed": "8bbec9d5af8d64f60ff1f3b1fa1489563cca077bccb3fba755c1a5dfe607f042aa3dee27142003f009e49dbc0838687b176e0709c5ba463f5e6afca0b169a8f9724388ecaedd76237412183f3992ef7b2587bfe68a84420263210d853c336b7f9d"
+    },
+    {
+     "id": "l5-q2",
+     "prompt": "After the host calls your name and you finish asking your question, what should you do with Raise Hand?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Close your browser so the icon resets."
+      },
+      {
+       "id": "B",
+       "text": "Click Raise again to lower your hand."
+      },
+      {
+       "id": "C",
+       "text": "Type five exclamation marks into Meeting Chat."
+      },
+      {
+       "id": "D",
+       "text": "Leave it up for the rest of the hour."
+      }
+     ],
+     "answerHash": "6f174a85ddda31d7fc3cc563",
+     "sealed": "5107dfc87aacebd40df64cfd6c5448fc51066238ee8b1ca929c9d38fe8ece02e3cf61e4b7b904dc7baa49a2a76b9eee5858662e2ea71d6f275faeedc5ebb77d86ead6edfa986171588b8613c6bcb25b0441ba255641261"
+    },
+    {
+     "id": "l5-q3",
+     "prompt": "When is a Live Reaction (such as a thumbs up or clap) better than unmuting your microphone?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "When you need to spell a long street address."
+      },
+      {
+       "id": "B",
+       "text": "When you need to tell the host that your Wi-Fi connection dropped and you missed the last few minutes of the talk."
+      },
+      {
+       "id": "C",
+       "text": "When you have a complex question about a form."
+      },
+      {
+       "id": "D",
+       "text": "When you simply want to agree, thank someone, or clap in a busy group without adding background noise."
+      }
+     ],
+     "answerHash": "cebcd237d4b42c3ccc40f32a",
+     "sealed": "3dea292cbc9961cc45a3d438843ea05c550ed891ce5e328215b13005c05e3849691e78352d19b295f7ac7024dfe63ce6ed965ba57f3d0066f645de4a63770de8842ef04a57e490aebe8a5e3091fa3f17fcdb93a0"
+    },
+    {
+     "id": "l5-q4",
+     "prompt": "Who can normally see what you type inside Meeting Chat during a group Teams call?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Everyone in the meeting."
+      },
+      {
+       "id": "B",
+       "text": "Only lobby guests."
+      },
+      {
+       "id": "C",
+       "text": "Nobody until the host approves each sentence by email."
+      },
+      {
+       "id": "D",
+       "text": "Only the single person whose video tile you clicked last."
+      }
+     ],
+     "answerHash": "c35b1e1a36d4fd6b7a5ca16e",
+     "sealed": "dfd9c7245bd1318b19e84d2d42268837704e7a4491fbe733a7201ec65d5d1558258f25c02290c879e5f4b6597924fa1d3cab4b0a3801a7e55d83a8ea690014922c96f920ebfcefa44e6733326800b24c2e866c64cd9230c7af"
+    },
+    {
+     "id": "l5-q5",
+     "prompt": "What kind of information works especially well in Meeting Chat?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A photo of your credit card front and back."
+      },
+      {
+       "id": "B",
+       "text": "Your online banking password and PIN number."
+      },
+      {
+       "id": "C",
+       "text": "Exact spelling of a name, date, or web link."
+      },
+      {
+       "id": "D",
+       "text": "Private gossip about another coworker on the call."
+      }
+     ],
+     "answerHash": "c473db34d65c470472cc02f0",
+     "sealed": "534e7ffd0928de535beb7ce11899025af409839bcfef117157d958314e642f2fbcab11229b4849e0f4d55a631748bde30f607e7fba73335a17f67aeea93590aaa441d4a01cf2de4eee53f73a171afb98803ec26f9b8b2f260d05400533abe30481fdda17"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-05-practice.xlsx",
+     "name": "lesson-05-practice.xlsx",
+     "downloadName": "lesson-05-practice.xlsx",
+     "bytes": 5578,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-05-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-05-answers.xlsx",
+     "name": "lesson-05-answers.xlsx",
+     "downloadName": "lesson-05-answers.xlsx",
+     "bytes": 5625,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-05-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l5-tryit",
+    "title": "Try it: Pick Hand, Chat or Reaction",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the TurnTaking sheet. Read each SAMPLE meeting moment in column A.</li><li>Type <strong>Hand</strong>, <strong>Chat</strong> or <strong>Reaction</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l5-tryit-1",
+      "label": "Count of Hand",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "3fb49dbe81fa73a7e6a3f32b"
+     },
+     {
+      "id": "l5-tryit-2",
+      "label": "Count of Chat",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "d91cdc3aab8318a6eee92b26"
+     }
+    ]
+   }
+  },
+  {
+   "number": 6,
+   "title": "Share your screen safely",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.6,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 687,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Safe screen sharing and privacy",
+   "sections": [
+    {
+     "id": "before-share",
+     "title": "Clean up before you click Share",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Screen sharing lets everyone in the call see a file or page on your screen. It is very handy for work and class. It is also easy to show a private page by mistake if you rush.</p><p>Before you ever click <strong>Share</strong>, run a 15-second safety sweep:</p><ol><li><strong>Close private browser tabs.</strong> Close online banking, personal email, medical portals, and shopping sites.</li><li><strong>Silence pop-up alerts.</strong> On Windows turn on <strong>Do Not Disturb</strong>; on Mac turn on <strong>Focus</strong>. That stops personal text messages or emails from popping into the corner of your screen.</li><li><strong>Open the one file you want to show.</strong> Have your resume, slide deck, or budget sheet open and ready before the call starts.</li></ol>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "window-not-screen",
+     "title": "Share ONE Window, not your whole Screen",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When you click <strong>Share</strong> (the box with an upward arrow) on the Teams bar, you see two main choices:</p><ul><li><strong>Screen (whole desktop):</strong> Shows everything on your screen. People see every open tab, desktop file, and pop-up note.</li><li><strong>Window:</strong> Shows only the one app or file you pick. For example, people see just your Word page or just one web window.</li></ul><p>Whenever you can, choose <strong>Window</strong>. If you switch away to check notes in another window, the meeting still sees only the single window you chose.</p><p>If you need to show a web page, drag that one tab out into its own separate browser window first, then share that single window.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l6-safe-share",
+       "src": "media/microsoft-teams-online-meetings/l6-safe-share.svg",
+       "alt": "Two cards contrasting risky whole-screen sharing with safer single-window sharing.",
+       "caption": "Why sharing one Window is safer than sharing your entire Screen.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l6-check-window",
+       "prompt": "You need to show a single PDF resume during an online job interview, while your personal email is open in another window. Which Share option is safest?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Leave all notifications on so you do not miss any text messages."
+        },
+        {
+         "id": "B",
+         "text": "Email a screenshot of your whole desktop to the interviewer."
+        },
+        {
+         "id": "C",
+         "text": "Share your entire Screen so the interviewer can see your desktop and taskbar."
+        },
+        {
+         "id": "D",
+         "text": "Close private tabs first, then choose Window and share only the resume PDF window with them."
+        }
+       ],
+       "answerHash": "69a5af0714d013e6b39ffff4",
+       "sealed": "319dfcae296931e9e81e2785b6935c839e292718b07155884a3e89c3cf648de7edc4370b19eba36ca3bb41bd6d6219bbd70658dd0e9454fe88fa7779c7b97b51b31e32aa91eb13d1e0475af6a5292e0c67"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "sound-and-border",
+     "title": "Computer sound, red border and Stop Sharing",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Three small details make screen sharing smooth:</p><ol><li><strong>Include sound.</strong> Want to play a short video clip? Turn <strong>Include sound</strong> ON in the Share box before you pick your window. If you skip this step, people see the clip with no sound.</li><li><strong>Check the red border.</strong> Teams draws a thin red line around the exact window everyone can see. Ask once: <em>\"Can you see my resume clearly?\"</em></li><li><strong>Click Stop Sharing right away.</strong> As soon as you finish showing your file, click <strong>Stop sharing</strong> on the small floating bar (or click the Share button again). Never leave screen sharing running while you go check messages.</li></ol>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "practise-before-call",
+     "title": "Test screen sharing before a big call",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Do not wait for a live job interview to click Share for the first time. You can test it alone in five minutes.</p><p>Open your resume or sample slide in its own window. Close all other tabs. Look at your desktop to check that no private file names sit in plain sight. Next, open a quick test call in Teams Free with a friend or family member. Click <strong>Share</strong>, pick <strong>Window</strong>, check the red line around the edge, and click <strong>Stop sharing</strong>. After one calm test run, the real call feels easy.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "when-someone-shares",
+     "title": "When another person shares their screen",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>You will also watch other people share slides, forms, or town maps. If the text looks tiny on your laptop, click <strong>View</strong> at the top and choose <strong>Focus on content</strong>. That hides extra video tiles so the shared page fills your screen.</p><p>You can also zoom in on a shared page in Teams by holding <strong>Ctrl</strong> and pressing the <strong>+</strong> key (or pinching open on a phone screen). Only your own view zooms in, so you will not change anyone else's screen.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Share a sample budget cleanly",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Share a sample budget cleanly",
+       "problem": "Tariq (SAMPLE) needs to show a community hall budget spreadsheet during a board call.",
+       "steps": [
+        "Before the call, Tariq closes his webmail and turns on Do Not Disturb.",
+        "He opens the budget file in Excel.",
+        "During the call, he clicks <strong>Share -&gt; Window -&gt; Hall-Budget.xlsx</strong>.",
+        "He sees the red border around Excel and asks, <em>\"Can everyone see the totals?\"</em>",
+        "After two minutes of questions, he clicks <strong>Stop sharing</strong> right away."
+       ],
+       "result": "The board sees the budget clearly, and zero private tabs or texts appear."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I close private tabs and silence alerts before sharing my screen.</li><li>I choose Window instead of entire Screen whenever I show one file.</li><li>I know how to include computer sound and click Stop Sharing right away.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Present content in Microsoft Teams meetings",
+     "url": "https://support.microsoft.com/en-us/office/present-content-in-microsoft-teams-meetings-fcc2bf59-aecd-4481-8f99-ce55dd836ce8"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l6-q1",
+     "prompt": "What should you do right before clicking Share in an online meeting?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Close private tabs and silence alerts."
+      },
+      {
+       "id": "B",
+       "text": "Invite three extra friends."
+      },
+      {
+       "id": "C",
+       "text": "Turn off your headphones so everyone hears your desktop chimes."
+      },
+      {
+       "id": "D",
+       "text": "Open your online banking page so you can check balances later."
+      }
+     ],
+     "answerHash": "8afe369a38acc359c58930ec",
+     "sealed": "58d65bda352e621dd5918a75ec672127f81d4f807a887b5dfd2e2614f58974b5525bef32ee2e6a319bafd81e255b62db9081bfef45f5d3a3f72e1100d62d6756b7c43321e838c22943752e2edf95ec70f22919c6985559b67c10636a89766544eb8d750405f7501f"
+    },
+    {
+     "id": "l6-q2",
+     "prompt": "Why is sharing a single Window safer than sharing your entire Screen?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "It automatically fixes spelling errors inside your Word document."
+      },
+      {
+       "id": "B",
+       "text": "It hides your other open tabs, desktop files, and apps."
+      },
+      {
+       "id": "C",
+       "text": "It prevents anyone in the meeting from using Meeting Chat."
+      },
+      {
+       "id": "D",
+       "text": "It makes your internet speed ten times faster."
+      }
+     ],
+     "answerHash": "460f21963b4f049155654b5c",
+     "sealed": "7ca4e3b40c16e5b8b4055dc80539aff3ed5c98b2ff56cc31cf6f86c78ea32761ed1d8dab8294dcc341f1c1e6e13b4285643209e5e557644d7359b9e96db5ba05461a710d93aa1fabf9"
+    },
+    {
+     "id": "l6-q3",
+     "prompt": "You plan to play a short training video while sharing your screen in Teams. What must you switch on so others hear the clip?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Background Blur inside Video Effects, which also sends your computer's sound to the other people in the meeting."
+      },
+      {
+       "id": "B",
+       "text": "Raise Hand on the top meeting bar."
+      },
+      {
+       "id": "C",
+       "text": "Turn on Include sound in the Share panel before you pick the window, so the video audio plays clearly."
+      },
+      {
+       "id": "D",
+       "text": "Airplane mode on your Windows taskbar."
+      }
+     ],
+     "answerHash": "1fb1fb37f2edbfb34096bb45",
+     "sealed": "0afc0fdbd128141e176d513f6ddbb80141cb06d38d97ff9e5461037c2c5879f3ee7c149a39f9f0405240da22fb6e94df18d8accd46f763a551d860adc23d768056ca0014361323f1"
+    },
+    {
+     "id": "l6-q4",
+     "prompt": "How can you tell which exact window Microsoft Teams is currently showing to the meeting?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A red border outlines that window."
+      },
+      {
+       "id": "B",
+       "text": "Your mouse pointer disappears completely until you stop."
+      },
+      {
+       "id": "C",
+       "text": "Your keyboard keys light up while you are sharing."
+      },
+      {
+       "id": "D",
+       "text": "The window shrinks down to one tiny corner icon."
+      }
+     ],
+     "answerHash": "d4d7b22a45a97712623b1af6",
+     "sealed": "e2b3e5190f66fb04fa0c24a95992a93b8486dfa005753f3758a6891d26ebb21a6937f88cbb128dc4b9075d399f184a6ffbb6393539ce6808a61c4f3ba03d616cd3c16e7dc51cd8"
+    },
+    {
+     "id": "l6-q5",
+     "prompt": "When should you click Stop Sharing after showing your document or slide?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Never—the host must always restart the meeting instead."
+      },
+      {
+       "id": "B",
+       "text": "Only after you open your personal email inbox first."
+      },
+      {
+       "id": "C",
+       "text": "Half an hour later."
+      },
+      {
+       "id": "D",
+       "text": "Right away as soon as your part finishes."
+      }
+     ],
+     "answerHash": "81c8a20ae727e70f312cd5b3",
+     "sealed": "73b99b60a0d3a9d7c2d21b2fae1bbcc06c86cd88973250779f8f4b7242b964a2f2a73a3fb41705072f995bfdba551f88e2068c3f89c7548668292f22117fb6e225ee210187361b84c2"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-06-practice.xlsx",
+     "name": "lesson-06-practice.xlsx",
+     "downloadName": "lesson-06-practice.xlsx",
+     "bytes": 5587,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-06-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-06-answers.xlsx",
+     "name": "lesson-06-answers.xlsx",
+     "downloadName": "lesson-06-answers.xlsx",
+     "bytes": 5629,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-06-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l6-tryit",
+    "title": "Try it: Audit safe vs risky screen sharing",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the ScreenShare sheet. Read each SAMPLE action in column A.</li><li>Type <strong>Safe</strong> or <strong>Risky</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l6-tryit-1",
+      "label": "Count of Safe actions",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "4405589c1916996a6048e8b0"
+     },
+     {
+      "id": "l6-tryit-2",
+      "label": "Count of Risky actions",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "e8767976206394c82fa00f0d"
+     }
+    ]
+   }
+  },
+  {
+   "number": 7,
+   "title": "Schedule a meeting and handle Canadian time zones",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.8,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 719,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Scheduling Teams meetings and Canadian time zones",
+   "sections": [
+    {
+     "id": "create-invite",
+     "title": "Create a clear Teams meeting invite",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Sometimes you are not just joining a call. You need to set one up for coworkers, volunteers, or a study group.</p><p>In Microsoft Teams, open <strong>Calendar</strong> on the left side and click <strong>New meeting</strong> (or click <strong>Meet</strong> in Teams Free to make a shareable link). Fill in four clear parts:</p><ol><li><strong>A plain title.</strong> Write <em>\"Volunteer Event Check-In — May 14\"</em> instead of <em>\"Meeting\"</em>.</li><li><strong>Date, start time, and end time.</strong> Keep most calls to 30 or 45 minutes so people stay fresh.</li><li><strong>Who is invited.</strong> Add email addresses in <strong>Required attendees</strong>, or save the invite and copy the join link to paste into an email or text.</li><li><strong>A two-line agenda.</strong> Tell people what you will talk about and if they should bring a file.</li></ol><p>When you click <strong>Save</strong> or <strong>Send</strong>, Teams builds the join link and adds a Meeting ID and Passcode for you.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "canada-zones",
+     "title": "Canada's six time zones made simple",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Canada spans <strong>six time zones</strong> from coast to coast. Say a boss in Toronto writes <em>\"Let's meet at 2:00 PM\"</em> to a worker in Calgary. Without a time zone, one person could be two hours early or late.</p><p>Moving from west to east, each step adds one hour (except Newfoundland, which adds 30 minutes):</p><ul><li><strong>Pacific Time (PT — Vancouver, Victoria):</strong> 1 hour behind Mountain.</li><li><strong>Mountain Time (MT — Edmonton, Calgary, Red Deer):</strong> Our base example.</li><li><strong>Central Time (CT — Winnipeg, Regina, Saskatoon):</strong> 1 hour ahead of Mountain.</li><li><strong>Eastern Time (ET — Toronto, Ottawa, Montreal):</strong> 2 hours ahead of Mountain.</li><li><strong>Atlantic Time (AT — Halifax, Moncton):</strong> 3 hours ahead of Mountain.</li><li><strong>Newfoundland Time (NT — St. John's):</strong> 3 hours and 30 minutes ahead of Mountain.</li></ul>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "sask-note",
+     "title": "The Saskatchewan Daylight Saving rule",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Here is a classic Canadian catch. Most of <strong>Saskatchewan</strong> stays on Central Standard Time (<strong>CST</strong>) all year and does not spring forward or fall back.</p><ul><li><strong>In winter (November to March):</strong> Alberta uses MST and Saskatchewan uses CST. Regina is <strong>1 hour ahead</strong> of Edmonton.</li><li><strong>In summer (March to November):</strong> Alberta shifts forward to MDT while Regina stays on CST. Edmonton and Regina show the <strong>exact same clock time</strong>.</li></ul><p>Because clocks shift twice a year, always write the time zone letters right beside the hour—such as <strong>10:00 AM MST</strong> or <strong>10:00 AM MDT</strong>. That way nobody has to guess.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l7-canada-zones",
+       "src": "media/microsoft-teams-online-meetings/l7-canada-zones.svg",
+       "alt": "A table listing Pacific, Mountain, Central, Eastern, Atlantic and Newfoundland times for a 1:00 PM MST winter call.",
+       "caption": "Canada's six time zones shown for a 1:00 PM MST winter meeting.",
+       "steps": [],
+       "crops": [],
+       "label": "A labelled diagram of Canada's time zones."
+      },
+      {
+       "type": "check",
+       "id": "l7-check-zones",
+       "prompt": "It is January. A coordinator in Edmonton sets a Teams call for 10:00 AM MST. What time does a teammate in Halifax (Atlantic Standard Time) join?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "10:00 AM AST."
+        },
+        {
+         "id": "B",
+         "text": "11:30 AM AST."
+        },
+        {
+         "id": "C",
+         "text": "1:00 PM AST."
+        },
+        {
+         "id": "D",
+         "text": "8:00 AM AST."
+        }
+       ],
+       "answerHash": "d46174d15330771a425d2be0",
+       "sealed": "8b7aeeb3103f7000aa7ae5adde12fedda6ac0ce5b0be76cd4e15424c8a70b002301287b3ab86e210f9123cb68e7e82ced58f31571584dd6bf12b2970d26883a4c2d6dba338ca838d8307ef47b8fc1b493bfc0a00b6db996e3a9003"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "copy-link",
+     "title": "Copying the link and checking reminders",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>What if someone misses the invite? Open the event in Teams Calendar. Click <strong>Share</strong>, then <strong>Copy join link</strong>. Paste that link into a short email or text with the date, time, and time zone.</p><p>If you already use Microsoft Outlook at work, <strong>Microsoft Outlook for the Workplace (Canada)</strong> Lesson 9 shows how to send Teams invites right from Outlook Calendar. Here, you can set up calls straight inside Teams itself.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "double-check-time",
+     "title": "A quick way to check any Canadian time",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Before you send a cross-Canada invite, write out the start time for each city in one short line. For example: <em>\"10:00 AM MST (Edmonton) / 11:00 AM CST (Regina) / 12:00 PM EST (Toronto).\"</em></p><p>When you receive an invite from another province, check the time zone letters right away. Add the call to your own phone or wall calendar in your local time. Set a 15-minute alarm so you have time to plug in earbuds and check your sound.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Schedule a call across three provinces",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Schedule a call across three provinces",
+       "problem": "Devon (SAMPLE) in Edmonton wants a 30-minute call in January with Maria in Vancouver and Ben in Toronto, starting at 1:00 PM Edmonton time.",
+       "steps": [
+        "Devon opens Teams Calendar and clicks <strong>New meeting</strong>.",
+        "He types the title <em>\"Winter Food Drive Planning\"</em> and sets 1:00 PM to 1:30 PM MST.",
+        "In the note box, he writes: <em>\"12:00 PM PST (Vancouver) / 1:00 PM MST (Edmonton) / 3:00 PM EST (Toronto).\"</em>",
+        "He adds Maria and Ben and clicks <strong>Send</strong>."
+       ],
+       "result": "Everyone joins at the exact same moment with zero mix-up."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can create a Teams meeting with a clear title, time and short agenda.</li><li>I know Canada's six time zones and why writing the time zone letters matters.</li><li>I know that most of Saskatchewan stays on CST all year.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Schedule a meeting in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/schedule-a-meeting-in-microsoft-teams-943507a9-8583-4c58-b5d2-8ec8265e04e5"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l7-q1",
+     "prompt": "How many time zones stretch across Canada from British Columbia to Newfoundland?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Two time zones split strictly at the Manitoba border."
+      },
+      {
+       "id": "B",
+       "text": "Six time zones."
+      },
+      {
+       "id": "C",
+       "text": "One single standard clock used from Vancouver to Halifax."
+      },
+      {
+       "id": "D",
+       "text": "Twelve time zones matching every single province and territory."
+      }
+     ],
+     "answerHash": "2cbb790b789d78e1b9762e91",
+     "sealed": "6f933e56c8bf5ae6cf1eba3e8fccdf46b592bf1762718047a08bcc58b092ed71ae05c1ab55592e7a343e561465bd158290d9832be7b0c50eeca2432775fadb089d2106f7d32f1bc604b335add2ebed7f0be0fe2e98c4942a61386c8dd4"
+    },
+    {
+     "id": "l7-q2",
+     "prompt": "What makes most of Saskatchewan different from Alberta during summer Daylight Saving Time?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Saskatchewan stays on Central Standard Time (CST) all year."
+      },
+      {
+       "id": "B",
+       "text": "Saskatchewan changes clocks every single Friday evening."
+      },
+      {
+       "id": "C",
+       "text": "Saskatchewan uses Pacific Time between April and October."
+      },
+      {
+       "id": "D",
+       "text": "Saskatchewan moves forward two full hours in July."
+      }
+     ],
+     "answerHash": "4e61103a5f52daaf305d6c73",
+     "sealed": "72e56d37aac17355625a18f0f74e88d0dfdec804bac5c788a107170e5f79a688d267009bdc846bea0d48a8737c7facef4f0a4adab859e9d44bcd1d5a59c5958e771c828bd0d69a38371f119eab42a948d67142595520f98cc582e1804983b2"
+    },
+    {
+     "id": "l7-q3",
+     "prompt": "What four items make a Microsoft Teams calendar invite clear and helpful for guests?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Only a link with zero date or agenda."
+      },
+      {
+       "id": "B",
+       "text": "A blank title and no start time."
+      },
+      {
+       "id": "C",
+       "text": "A plain title, exact date and time with time zone, guest list or link, and a short two-line agenda."
+      },
+      {
+       "id": "D",
+       "text": "A 20-page PDF attachment with no meeting link."
+      }
+     ],
+     "answerHash": "0166e2f42c85bf4b6e116c4e",
+     "sealed": "7c4f3bf3d692313bb29f5ec868fe3b835ac059d7125b155bd00281963f65af2adb12f1690470f673295258996d5539818d4c433f47024819f6cf72503317c05665e2d73bfeceb37b7bfdd74dfdf5c2c2bf7f4b62b67eff0dbc6fcf9e05840e"
+    },
+    {
+     "id": "l7-q4",
+     "prompt": "It is January. A meeting starts at 1:00 PM MST in Edmonton. What local time is that in Vancouver (PST)?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "4:30 PM PST later that evening."
+      },
+      {
+       "id": "B",
+       "text": "12:00 PM PST."
+      },
+      {
+       "id": "C",
+       "text": "3:00 PM PST on the same afternoon."
+      },
+      {
+       "id": "D",
+       "text": "1:00 PM PST at the exact same clock hour."
+      }
+     ],
+     "answerHash": "e255414a4b6dc21236e3fe73",
+     "sealed": "e355325ffef9dd081f1603d7420a04f4d8413a147ff3adee726e1b933324f64f03546f37e51e8b1805e9bf724740071de606a90c6493b563dc55cbc8487364123ce3b6e2c28375d70d20b637a0883fec15d7a2bbc703888f5e"
+    },
+    {
+     "id": "l7-q5",
+     "prompt": "Someone emails saying they lost your Teams calendar invite. What is the fastest way to resend access?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Delete the event and pick a new month."
+      },
+      {
+       "id": "B",
+       "text": "Ask them to create a paid company account first."
+      },
+      {
+       "id": "C",
+       "text": "Mail them a printed screenshot of your calendar grid."
+      },
+      {
+       "id": "D",
+       "text": "Open the event in Teams Calendar and use Share, then Copy join link."
+      }
+     ],
+     "answerHash": "fb4fc8e24c1808713ea65699",
+     "sealed": "ade06f1b3ca6f4d9a7539e996f97565436137159867b8e96ff5147a74f9bf1f6016e50072f162b437641df6899a13405dc5bd167aa460670e5b79967f033e7bd3d5e97b83e242a37e227a85b94b0bf762948651a83775ae0"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-07-practice.xlsx",
+     "name": "lesson-07-practice.xlsx",
+     "downloadName": "lesson-07-practice.xlsx",
+     "bytes": 5539,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-07-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-07-answers.xlsx",
+     "name": "lesson-07-answers.xlsx",
+     "downloadName": "lesson-07-answers.xlsx",
+     "bytes": 5594,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-07-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l7-tryit",
+    "title": "Try it: Convert Canadian meeting times",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the TimeZones sheet. The call starts at 10:00 AM MST in January.</li><li>Fill in the matching local time in column C for all six cities (for example, <strong>9:00 AM PST</strong>).</li><li>Write a COUNTIF formula in C12 to count how many cities are in the afternoon (PM).</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l7-tryit-1",
+      "label": "Halifax local time",
+      "numeric": false,
+      "tolerance": 0,
+      "hash": "f34393ef3f5dfbbfd1eed884"
+     },
+     {
+      "id": "l7-tryit-2",
+      "label": "Cities in afternoon (PM)",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "8b46b23d76ef7840cd428d76"
+     }
+    ]
+   }
+  },
+  {
+   "number": 8,
+   "title": "Breakout Rooms, polls and working in small groups",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.6,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 685,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Breakout rooms and meeting polls",
+   "sections": [
+    {
+     "id": "what-breakout",
+     "title": "What a Breakout Room is",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>In a large online class or workshop of twenty people, it is hard for everyone to get a turn to talk. Hosts solve this with <strong>Breakout Rooms</strong>.</p><p>A Breakout Room is a small side call inside the main meeting. Think of it like a teacher saying, <em>\"Pull four chairs into a circle for ten minutes, then we will come back together.\"</em></p><p>Only the host needs a paid work or school plan to create Breakout Rooms. As a learner or guest, you can join a Breakout Room for free from your browser, desktop app, or phone.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "joining-leaving",
+     "title": "Entering, talking and returning safely",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When the host opens Breakout Rooms, one of two things happens:</p><ul><li><strong>Auto move:</strong> Your screen pauses for two seconds, says <em>\"Moving you to Room 2...\"</em>, and opens your small group room.</li><li><strong>Manual prompt:</strong> A small banner pops up asking you to click <strong>Join room</strong>.</li></ul><p>Inside your Breakout Room:</p><ul><li>Only the 3 to 6 people in your room hear you, see your video, or read that room's chat.</li><li>Your mute, camera, Raise Hand and Share buttons work the exact same way as in the main call.</li><li>The host can pop in to check on your group, or send a short note across the top of your screen (like <em>\"Two minutes left!\"</em>).</li></ul><p>When time is up, you see a <strong>countdown warning</strong> (often 10 seconds). Teams then pulls everyone back to the main room on its own.</p><p><strong>One big rule:</strong> Do <strong>not</strong> click the red <strong>Leave</strong> button to exit a Breakout Room unless you see a separate <strong>Return</strong> button. Clicking Leave Meeting can drop you from the whole class. If you ever leave by mistake, just click the same meeting link to rejoin.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l8-breakout-rooms",
+       "src": "media/microsoft-teams-online-meetings/l8-breakout-rooms.svg",
+       "alt": "Four numbered step cards showing how a host opens Breakout Rooms, how small groups talk, the countdown timer, and returning automatically.",
+       "caption": "How Breakout Rooms open, run and return you to the main meeting.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l8-check-return",
+       "prompt": "Your 10-minute Breakout Room is ending and a banner says \"Room will close in 10 seconds.\" What should you do?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Wait calmly. Teams will return you to the main meeting room."
+        },
+        {
+         "id": "B",
+         "text": "Click Leave Meeting and wait for the host to email a new link."
+        },
+        {
+         "id": "C",
+         "text": "Uninstall the Teams app and reinstall it before the room closes."
+        },
+        {
+         "id": "D",
+         "text": "Close your whole web browser right away so the room ends."
+        }
+       ],
+       "answerHash": "53947cac1bb2407596f763ba",
+       "sealed": "00378a9a7d01fc0164750e35965ec2033345c3b9fe15d938def9c56ce110a1b58efebbe5ae0a318e1909dd9e39d0a19d9b16bd28e1715b500ff448a5b3bfbeef7a4137fa2b0f78b2472db03e974b93648477f098912474cbc5d6509b73d365"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "polls",
+     "title": "Answering quick polls without stress",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Many teachers and group chairs use <strong>polls</strong> to take a quick vote or check how everyone feels—for example, <em>\"Which evening works best for next week's class?\"</em></p><p>When a poll launches:</p><ol><li>A small card pops up in the middle of your screen (and also shows inside <strong>Meeting Chat</strong>).</li><li>Click the circle next to your choice and click <strong>Submit</strong>.</li><li>Wait a few seconds to see the group totals.</li></ol><p>Some polls hide names so votes stay private, while others show who picked what. The poll card normally tells you at the bottom whether votes are private.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "small-group-tips",
+     "title": "Easy habits for small-group rooms",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Breakout Rooms often last just five to fifteen minutes. That time goes fast. Three quick habits help your small group finish on time:</p><ol><li><strong>Say hello fast.</strong> Unmute, say your name, and wave.</li><li><strong>Pick one note-taker.</strong> Ask one person to write down two short points to share back in the main room.</li><li><strong>Share the floor.</strong> Keep each turn short so every person in the room gets a chance to speak.</li></ol><p>If your group gets stuck on the task, look for the <strong>Ask for help</strong> button (or send a quick line in chat if available). The host can drop in for a minute to guide you.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Work cleanly in a 4-person Breakout Room",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Work cleanly in a 4-person Breakout Room",
+       "problem": "Keiko (SAMPLE) is in an online class of 16 learners. The teacher starts a 10-minute Breakout Room task.",
+       "steps": [
+        "Keiko sees <em>\"Moving you to Room 3\"</em> and waits two seconds without closing her tab.",
+        "She unmutes to say hello to her three teammates and helps pick one person to share their notes.",
+        "At minute 9, a banner reads <em>\"1 minute left\"</em>. The group wraps up their last point.",
+        "The 10-second timer finishes and Teams moves Keiko straight back to the main class."
+       ],
+       "result": "Keiko speaks comfortably in a small group and returns without dropping the call."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know what a Breakout Room is and that joining one as a guest is free.</li><li>I know to wait for the countdown or Return button instead of clicking Leave Meeting.</li><li>I know how to pick an option and click Submit on a meeting poll.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Manage breakout rooms in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/use-breakout-rooms-in-microsoft-teams-meetings-7de1f48a-da07-466c-a5ab-4ebace28e461"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l8-q1",
+     "prompt": "What is a Breakout Room inside a Microsoft Teams workshop or class?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "An error message meaning your Wi-Fi has disconnected."
+      },
+      {
+       "id": "B",
+       "text": "A separate paid app you must buy before class starts."
+      },
+      {
+       "id": "C",
+       "text": "A public web forum."
+      },
+      {
+       "id": "D",
+       "text": "A small side call inside one main meeting."
+      }
+     ],
+     "answerHash": "092f27e08de8da90a9224bba",
+     "sealed": "bec27451f526388d6d309136cda98c6f5d16cf6225a2c0ce94af0197fe0626dd2be9a11a2e90af4b96b983a19daf42cea1427b2e32035e5b4825b3685ec6f559a5b8232e4fd33cb332b48ce6aaf7a9c67267a4e3edd3a28b1c6122c0de6957b88a4e"
+    },
+    {
+     "id": "l8-q2",
+     "prompt": "Do learners need a paid Microsoft 365 licence to join a Breakout Room created by their instructor?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Only if they join from a Windows desktop computer."
+      },
+      {
+       "id": "B",
+       "text": "Yes, guests must pay."
+      },
+      {
+       "id": "C",
+       "text": "No, guests join Breakout Rooms for free."
+      },
+      {
+       "id": "D",
+       "text": "Yes, unless the meeting lasts under five minutes."
+      }
+     ],
+     "answerHash": "25ea9c8d400b5b3e1daf9de4",
+     "sealed": "8d80bcebd212a78c9fba57c4bad55f1ab30d5eadff175218d3014930245ae43e4d614142be943d58bcc78cae69793c88460b75778a22b93cc8091d7075e6b5f54c7876c2861afa53586ed9e84619c7eefb8e5ee9f23267ae8c"
+    },
+    {
+     "id": "l8-q3",
+     "prompt": "When a Breakout Room timer finishes, what happens if you click the red Leave Meeting button instead of waiting?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Your camera switches to Gallery view immediately."
+      },
+      {
+       "id": "B",
+       "text": "You can disconnect yourself from the entire class instead of returning cleanly to the main meeting room."
+      },
+      {
+       "id": "C",
+       "text": "Teams automatically awards you bonus points."
+      },
+      {
+       "id": "D",
+       "text": "Your microphone stays permanently muted all week."
+      }
+     ],
+     "answerHash": "ddd04a59ff248162ae2ef459",
+     "sealed": "c067958e892714b36fa049f91eb4f1d1740531d083ae574f716606ddf3af1bf6706310c55105c30f8819ab2e52aeecfc717812c3e4d43a9e1fe4700e58088700cebbacffc327190f3bc3e8f2c209c3"
+    },
+    {
+     "id": "l8-q4",
+     "prompt": "Inside a 4-person Breakout Room, who can hear your voice and read your room chat?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Nobody until the room closes ten minutes later."
+      },
+      {
+       "id": "B",
+       "text": "Every single person across all five other Breakout Rooms."
+      },
+      {
+       "id": "C",
+       "text": "Everyone who has your personal email address saved."
+      },
+      {
+       "id": "D",
+       "text": "Only the people in your room (plus the host if visiting)."
+      }
+     ],
+     "answerHash": "01afb1238aee3165f3d1cdb2",
+     "sealed": "e8ecf3d9507a56f597063913f74e10aa844dafc3af494f2785e55639756ede4c4f9d465ab385916ca24c8a47e0c5f12c352386593a5d357f0a2c0371d83af326a2e234deb62377d28c10"
+    },
+    {
+     "id": "l8-q5",
+     "prompt": "After clicking a circle next to your choice on a meeting poll card, what final step sends your vote?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Clicking Submit on the poll card."
+      },
+      {
+       "id": "B",
+       "text": "Closing your browser."
+      },
+      {
+       "id": "C",
+       "text": "Turning off your laptop camera for ten seconds."
+      },
+      {
+       "id": "D",
+       "text": "Raising and lowering your hand three times."
+      }
+     ],
+     "answerHash": "a69244ec45a9e6458fd09da7",
+     "sealed": "0e9a503c958555aed31f6ae3098ad5f81bdd6529d86530a80b53cd289244f2658f7efc1eeb4d34bd20de3e3d98a0af954455548c7194c7dcc80c29d2ce7e73d3e3272dd820"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-08-practice.xlsx",
+     "name": "lesson-08-practice.xlsx",
+     "downloadName": "lesson-08-practice.xlsx",
+     "bytes": 5565,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-08-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-08-answers.xlsx",
+     "name": "lesson-08-answers.xlsx",
+     "downloadName": "lesson-08-answers.xlsx",
+     "bytes": 5603,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-08-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l8-tryit",
+    "title": "Try it: Check Breakout Room and poll facts",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Breakouts sheet. Read each SAMPLE statement in column A.</li><li>Type <strong>True</strong> or <strong>False</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l8-tryit-1",
+      "label": "Count of True",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "080d993ada9e5ad22f21b940"
+     },
+     {
+      "id": "l8-tryit-2",
+      "label": "Count of False",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "67bcb8a038da836c51087ec2"
+     }
+    ]
+   }
+  },
+  {
+   "number": 9,
+   "title": "Recording, privacy and polite meeting habits",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.5,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 682,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Recording notice, privacy and meeting etiquette",
+   "sections": [
+    {
+     "id": "recording-banner",
+     "title": "How you know a meeting is being recorded",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>In Microsoft Teams, nobody can turn on built-in cloud recording in secret. Whenever the host starts recording:</p><ul><li>A <strong>banner</strong> shows across the top of everyone's screen saying <em>\"Recording has started.\"</em></li><li>A <strong>red dot</strong> glows near the meeting timer.</li></ul><p>What if you do not want your face or voice on a recording? Turn your camera off, stay muted, and type in chat. You can also let the host know before they press Record.</p><p><strong>Never record a meeting or take screenshots of people's faces without asking first.</strong> In workplaces, clinics, and schools, recording someone without asking can break privacy rules and hurt trust.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "privacy-chat",
+     "title": "What stays behind after a call ends",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>A live call feels like a spoken chat, yet parts of it leave a written trail:</p><ul><li><strong>Meeting Chat</strong> often stays saved in the host's and members' Teams app after the call ends.</li><li><strong>Recordings and saved notes</strong> stay in the host's cloud folder. People invited to the call can often watch them later.</li></ul><p>Follow one clear rule. Never type passwords, SINs, health card numbers, or bank card numbers in Meeting Chat. If a clinic or employer needs private papers, ask for their official secure portal or bring them in person.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l9-privacy-manners",
+       "src": "media/microsoft-teams-online-meetings/l9-privacy-manners.svg",
+       "alt": "Two cards listing recording and privacy rules beside polite meeting habits.",
+       "caption": "Recording notices, chat privacy and polite meeting habits.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l9-check-record",
+       "prompt": "During a community workshop on Microsoft Teams, a top banner appears saying \"Recording has started.\" What does that mean?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Only your own microphone is being recorded, and only for you."
+        },
+        {
+         "id": "B",
+         "text": "The host turned on recording, and Teams is showing everyone in the call a notice about it."
+        },
+        {
+         "id": "C",
+         "text": "Meeting Chat has been deleted permanently for everyone here."
+        },
+        {
+         "id": "D",
+         "text": "Your computer has a virus and must restart before the workshop goes on."
+        }
+       ],
+       "answerHash": "5ecf165a1ff9b50a4d78ecd3",
+       "sealed": "2e2b69eee91b3053edb0f3692a7d018c16e1d1d643958d1d56c3c6fe4f6f8178c25b1808af66a4e5e279ea8528b583fe1bca9073f1f94ffc9df1185fd15ad4cd309b9d161c5d61d394ccd5995f0249b5d0b8293edc6f22936d28d9f7e2751d94e0ec8aec3874"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "polite-habits",
+     "title": "Polite meeting habits Canadian employers notice",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Online manners are simple, warm and practical. Five small habits make a strong impression in job interviews, classes and work calls:</p><ol><li><strong>Arrive 5 minutes early.</strong> Test your mic and camera so you feel calm when the clock hits the hour.</li><li><strong>Stay muted while listening.</strong> Unmute only when you speak.</li><li><strong>Dress and sit neatly.</strong> Wear what you would wear to an office visit, and sit upright at a table or desk instead of lying on a bed.</li><li><strong>Look toward the camera when greeting people.</strong> Glancing at the tiny camera lens at the top of your screen feels like warm eye contact.</li><li><strong>Say goodbye before clicking Leave.</strong> A quick wave or <em>\"Thanks everyone, goodbye!\"</em> ends the call politely instead of vanishing mid-sentence.</li></ol>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "shared-home",
+     "title": "Privacy when you call from home",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Many people take calls from a kitchen table or shared room. That is fine. You can still keep your home life private with three small steps:</p><ul><li>Turn on <strong>Background Blur</strong> so people do not see mail, keys, or family photos behind you.</li><li>Wear <strong>headphones</strong> so nobody in your home overhears private work or clinic talk.</li><li>Close your room door or put a short note on the door so kids or guests know you are on a live call.</li></ul><p>These small steps protect both your family and the people on the other end of the screen.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "camera-breaks",
+     "title": "Taking a brief break politely",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Long workshops can run for an hour or two. If you need to stand up, stretch, or answer the door for one minute, you do not have to leave the whole meeting.</p><p>Mute your mic first, click <strong>Camera</strong> to turn video off, and type a quick line in chat if it is a small group: <em>\"Stepping away for 2 minutes, right back.\"</em> When you return, sit back down and turn your camera back on when you feel ready.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Handle a recorded workshop calmly",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Handle a recorded workshop calmly",
+       "problem": "Andre (SAMPLE) joins an online job-skills class. The teacher asks, <em>\"I would like to record the first 20 minutes so absent learners can watch later. Is everyone okay with that?\"</em>",
+       "steps": [
+        "Andre sees the top banner <em>\"Recording has started\"</em> and the red dot.",
+        "Andre prefers not to show his living room on a saved video, so he turns on Background Blur and stays muted during the talk.",
+        "When he has a private question about his own resume, he waits until the teacher stops the recording."
+       ],
+       "result": "Andre learns smoothly while keeping his personal details private."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can spot the Teams recording banner and red dot.</li><li>I know to ask before recording or taking screenshots, and never put private IDs in chat.</li><li>I practise joining early, muting when listening, and saying goodbye before clicking Leave.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Start, stop, and find meeting recordings in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l9-q1",
+     "prompt": "How does Microsoft Teams let everyone know when built-in cloud recording has started?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Your computer speakers play a loud siren for one minute."
+      },
+      {
+       "id": "B",
+       "text": "Everyone's video camera turns upside down immediately."
+      },
+      {
+       "id": "C",
+       "text": "A top banner and red dot appear."
+      },
+      {
+       "id": "D",
+       "text": "Teams mails a letter."
+      }
+     ],
+     "answerHash": "6cd392c086783778de6406d0",
+     "sealed": "ce0776107bea7fd6a371245e4c309f0ddb12f3b9f3d298676b250437fe42da5216ba8f83cfc5ef6b9ba4793c3878ad41eb0a64777147c6123072aa876a0cf66353fae93c452b9d4e1f7d76089d1c006832"
+    },
+    {
+     "id": "l9-q2",
+     "prompt": "Which detail should you NEVER type into a group Meeting Chat?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A friendly hello when joining the call."
+      },
+      {
+       "id": "B",
+       "text": "The date of next Tuesday's volunteer shift."
+      },
+      {
+       "id": "C",
+       "text": "Passwords, SINs, health card numbers, or bank card numbers."
+      },
+      {
+       "id": "D",
+       "text": "The spelling of a public community centre street name."
+      }
+     ],
+     "answerHash": "9eaf38aaf7c3e71624f6b891",
+     "sealed": "094ee7a1c1c840744366cc81051f345ca09f44ad4c4f76c76a5c00801ca02886f611052435fbbf6f4a1a6ce721c6b4f9c5076ae71e1e52c74699f81c91e8843f8988443388addd50339690e823cc660ede349a935602a2d01c11c1c7a5c26bb0a90dd22b4c9e32"
+    },
+    {
+     "id": "l9-q3",
+     "prompt": "You are attending a recorded public workshop and do not want your face or home on the saved video. What is a polite option?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Turn your camera off, stay muted, and type any questions in chat, or let the host know beforehand."
+      },
+      {
+       "id": "B",
+       "text": "Unplug your keyboard while leaving your mic open."
+      },
+      {
+       "id": "C",
+       "text": "Record the host secretly on your phone in return."
+      },
+      {
+       "id": "D",
+       "text": "Demand that the host cancel the workshop for everyone."
+      }
+     ],
+     "answerHash": "f352b0548b553d13a9a016f1",
+     "sealed": "de26d144ddf096cfa88453ff1573d5519f579f812b0e6fe6fe266da5c098ae23e5cc0be21010f6f5b87aff5adbfdc74db10667a300de30abd01849cbbe121c8e668e39c701e379ca4c0f9d0b63c590932a0b25c78bb2c8da57b5ad641df7f5378bb94cb937cd9a838b"
+    },
+    {
+     "id": "l9-q4",
+     "prompt": "Why is it polite to wave or say goodbye before clicking the red Leave button?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Microsoft Teams charges a fee if you leave silently."
+      },
+      {
+       "id": "B",
+       "text": "It ends the call warmly."
+      },
+      {
+       "id": "C",
+       "text": "Your mic stays open."
+      },
+      {
+       "id": "D",
+       "text": "Leaving without waving deletes your saved calendar events."
+      }
+     ],
+     "answerHash": "f3dead8ba1655c18f4b7233f",
+     "sealed": "03bd03b5e2d112f754085dcab605f74f658de5c54b7c62d9c26f62efc7ab60d229f984739848ca828e0a501c49e78733fd6284542be91e368aee10be3af8ed37e5b51d5563880bf3c2bfb082c40909fd1ab8b85474f390"
+    },
+    {
+     "id": "l9-q5",
+     "prompt": "What should you do before taking a screenshot of classmates' faces or recording a call on your own phone?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Post the screenshot online before telling anyone."
+      },
+      {
+       "id": "B",
+       "text": "Wait until everyone is muted so they do not notice."
+      },
+      {
+       "id": "C",
+       "text": "Hide your phone behind your coffee mug quietly."
+      },
+      {
+       "id": "D",
+       "text": "Ask everyone's permission first."
+      }
+     ],
+     "answerHash": "85d70c012c20e45092e054d1",
+     "sealed": "1ca3715e18d8de18faf5e74dee07dedbae701298461cf4ee83f3e9e8b535b9b1f3f62c2aeb81bfdbb217557e4bbb7c31c7a778519b049a33c5148798c3e2272c81f718da5d2c88e47c8fffa88e4cecf47ab1f0a18f7f1695"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-09-practice.xlsx",
+     "name": "lesson-09-practice.xlsx",
+     "downloadName": "lesson-09-practice.xlsx",
+     "bytes": 5584,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-09-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-09-answers.xlsx",
+     "name": "lesson-09-answers.xlsx",
+     "downloadName": "lesson-09-answers.xlsx",
+     "bytes": 5623,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-09-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l9-tryit",
+    "title": "Try it: Rate recording and privacy habits",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Privacy sheet. Read each SAMPLE habit in column A.</li><li>Type <strong>Good</strong> or <strong>Avoid</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l9-tryit-1",
+      "label": "Count of Good",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "6ca87dc86a6352b3ef4820b2"
+     },
+     {
+      "id": "l9-tryit-2",
+      "label": "Count of Avoid",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "1b2e23cb30f763cb4ff65564"
+     }
+    ]
+   }
+  },
+  {
+   "number": 10,
+   "title": "Teams, channels and files at work or school",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.6,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 691,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Work and school Teams, channels and shared files",
+   "sections": [
+    {
+     "id": "big-picture",
+     "title": "How work and school Teams are set up",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>At a job or school that uses Microsoft 365, Teams holds more than video calls. Look along the left side. You will see <strong>Chat</strong>, <strong>Teams</strong>, <strong>Channels</strong>, and <strong>Files</strong>.</p><p>Think of it like a workplace building:</p><ul><li><strong>Chat</strong> is a quiet hallway talk with one or two coworkers. Only the people in that chat can see it.</li><li>A <strong>Team</strong> is a whole department, class or group—for example, <em>Front Desk Staff</em> or <em>Fall Literacy Class</em>.</li><li><strong>Channels</strong> are topic rooms inside that Team—for example, <em>General</em>, <em>Shift Schedule</em>, or <em>Safety Notes</em>. Everyone in the Team can read a standard Channel.</li></ul>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "reply-in-thread",
+     "title": "Reply inside the thread, not a new post",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Inside a Channel, messages show up under the <strong>Posts</strong> tab. Each topic sits in its own card with a <strong>Reply</strong> button at the bottom.</p><p>One habit makes you look like a pro on day one: <strong>click Reply under the matching message</strong> instead of clicking <strong>Start a post</strong> at the bottom.</p><p>Why does this matter? Say your boss posts <em>\"Who can work Saturday 9 to 1?\"</em> Click <strong>Reply</strong> right under that post. Your note stays linked to the question. If you click Start a post, your reply floats away on its own and people get lost.</p><p>Also use <strong>@mentions</strong> with care: typing <strong>@Sam</strong> alerts Sam alone, while typing <strong>@General</strong> alerts the whole team. Save group alerts for true team-wide news.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l10-teams-channels",
+       "src": "media/microsoft-teams-online-meetings/l10-teams-channels.svg",
+       "alt": "A table explaining what Chat, Team, Channel and the Files tab hold and who can see each one.",
+       "caption": "Where private Chat, Teams, Channels and Files live in work or school Teams.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l10-check-reply",
+       "prompt": "Your supervisor posts a shift question in the General channel of your Front Desk Team. How should you answer so the conversation stays tidy?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Create a brand-new Team just for your answer to the question."
+        },
+        {
+         "id": "B",
+         "text": "Click Start a new post at the bottom of the channel instead."
+        },
+        {
+         "id": "C",
+         "text": "Delete your supervisor's post and write a new one with your answer."
+        },
+        {
+         "id": "D",
+         "text": "Click Reply right under your supervisor's shift question post, so your answer stays in that thread."
+        }
+       ],
+       "answerHash": "937e9cc91a32e22d4ea67100",
+       "sealed": "ea5eefaecca5448b9b919213cef0bf6a8c80f53799e4e7932b8558f0711a0054ea489b2b8c44f4bd4f17417e73503537c4f32ddfd35af69dd542c731a3f5894689e5b89be5207f60163623664de51e68a57ddc349119300f208fbe1634940d940e8c0d"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "files-tab",
+     "title": "Open shared files without making five messy copies",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Every Channel has a <strong>Files</strong> tab at the top. That tab holds shared Word files, Excel sheets, and PDFs saved in the group's shared cloud folder.</p><p>Why use the <strong>Files</strong> tab instead of emailing files back and forth?</p><ul><li>Everyone opens the <strong>one latest version</strong> (no more <em>Schedule_v2_FINAL_reallyfinal.xlsx</em>).</li><li>Two coworkers can view or edit a shared list at the same time, and changes save on their own.</li><li>Need to share a file from the Files tab? Click the three dots (<strong>...</strong>) by the file and pick <strong>Copy link</strong>. Do not upload a second copy.</li></ul><p>Be careful with shared files: never delete a file in a Channel unless your boss asks you to, because deleting it removes it for the whole Team.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "check-notices",
+     "title": "Keeping up with work messages calmly",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>A busy work Team can have many posts each day. You do not need to read every line every five minutes. Check the <strong>Activity</strong> bell at the top left a few times a day. It shows replies to your posts and times someone tagged your name.</p><p>When a channel gets busy, you can click the three dots (<strong>...</strong>) next to a channel name and pick <strong>Channel notifications</strong>. Set it so only key posts ping your phone. That keeps your focus sharp while you work.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "search-bar",
+     "title": "Finding old notes and files fast",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>After a few weeks at a new job, a Team can hold dozens of posts and files. Do not scroll for ten minutes to find one shift sheet.</p><p>Click the <strong>Search</strong> box at the very top of Microsoft Teams. Type one plain word—like <em>schedule</em>, <em>holiday</em>, or a coworker's first name—and press <strong>Enter</strong>. Teams shows matching <strong>Messages</strong>, <strong>People</strong>, and <strong>Files</strong> in clean tabs so you can jump straight to what you need.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Keep a Front Desk Team tidy",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Keep a Front Desk Team tidy",
+       "problem": "Tessa (SAMPLE) starts a desk job at a town centre. She needs to ask one coworker about swapping lunch, reply to a holiday-hours post, and check the latest phone list.",
+       "steps": [
+        "To ask her coworker about lunch, Tessa opens <strong>Chat</strong> and sends a private 1-on-1 note.",
+        "For holiday hours, she opens <strong>Front Desk Team -&gt; General -&gt; Posts</strong> and clicks <strong>Reply</strong> under her boss's post.",
+        "For the phone list, she clicks the <strong>Files</strong> tab at the top of the General channel and opens the single shared list."
+       ],
+       "result": "Every note and file stays in the exact right place."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know the difference between private Chat, a Team, and a Channel.</li><li>I click Reply inside an existing post thread instead of starting a stray new post.</li><li>I know how to open the latest shared file in the Files tab.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — Overview of teams and channels in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/overview-of-teams-and-channels-in-microsoft-teams-c3d63c10-77d5-4204-a566-53ddcf723b46"
+    },
+    {
+     "label": "Microsoft Support — Get help with Teams",
+     "url": "https://support.microsoft.com/en-us/teams"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l10-q1",
+     "prompt": "In a work or school Teams account, who can see messages posted inside a standard Team Channel?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Everyone in that Team."
+      },
+      {
+       "id": "B",
+       "text": "Nobody except the IT help desk once a year."
+      },
+      {
+       "id": "C",
+       "text": "Only the single person you spoke to yesterday afternoon."
+      },
+      {
+       "id": "D",
+       "text": "Only people who do not work at your organization."
+      }
+     ],
+     "answerHash": "95a7717d24e34ef03a0f6799",
+     "sealed": "c1f240988742bfc710c6e9c06fe368800f0536a51e576ceeee5a8542dd0004a65cb44b859be56abdfb149444715378455ea44774705077919531cd1a08e5a752280e61121a48d661f900df718caa91"
+    },
+    {
+     "id": "l10-q2",
+     "prompt": "Your boss posts a shift question in the General channel. Why should you click Reply under that post instead of Start a post?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Start a post only works on Saturday mornings."
+      },
+      {
+       "id": "B",
+       "text": "Clicking Reply automatically emails every customer in Canada."
+      },
+      {
+       "id": "C",
+       "text": "Clicking Start a post deletes your Teams account."
+      },
+      {
+       "id": "D",
+       "text": "Clicking Reply keeps your answer linked to the original question."
+      }
+     ],
+     "answerHash": "40028174f783fb035082d75e",
+     "sealed": "04944d046992e890fb3f32a1b0537fe79f28e6ee1654e56c1889cbce725c570854603e56f28664e79e99c9a93fed224c2b38224b3e31ec0530aa2c76e72db2eeddb558105e395c748a6435d5be6a5f9f5cb3399a45305c950790"
+    },
+    {
+     "id": "l10-q3",
+     "prompt": "Why is opening a schedule inside a Channel's Files tab better than emailing attachments back and forth?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Everyone views and edits one single latest version instead of juggling five conflicting copies with confusing names."
+      },
+      {
+       "id": "B",
+       "text": "Email cannot carry Excel files under any condition."
+      },
+      {
+       "id": "C",
+       "text": "Files tab documents delete themselves every evening."
+      },
+      {
+       "id": "D",
+       "text": "Files tab documents automatically print at the front desk."
+      }
+     ],
+     "answerHash": "aad04ac7efc1c7f727182b25",
+     "sealed": "013e9f52c85a087b6b3a89a768ec03c7e258c6c26f1debc9d46b69bc9bee13c3fad34464eb751151f78390d507ee1e67557959f5594d51b85711e442fd511d898e67d759963775a0"
+    },
+    {
+     "id": "l10-q4",
+     "prompt": "You want to ask one coworker privately whether they can trade lunch breaks. Which area of Teams should you use?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Uploading a brand-new Word file to the public Files tab."
+      },
+      {
+       "id": "B",
+       "text": "A loud @General alert inside the all-staff channel."
+      },
+      {
+       "id": "C",
+       "text": "Private 1-on-1 Chat."
+      },
+      {
+       "id": "D",
+       "text": "Scheduling a mandatory 20-person recorded video meeting."
+      }
+     ],
+     "answerHash": "d5623e9e05a21fa3fc98257c",
+     "sealed": "c65e7f2e4e62a10ddf5117c5f6b032f922fbb3a33419b1435a16ea8ff85c35f32156795ee13711174792c80fc8901216727d19cb3a9f1d2b9de32f3143943ceb9a"
+    },
+    {
+     "id": "l10-q5",
+     "prompt": "How do you find a shift note or file from three weeks ago inside a busy work Team without scrolling forever?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Create a brand-new Team for each week of the year."
+      },
+      {
+       "id": "B",
+       "text": "Type one key word into the top Search box in Teams."
+      },
+      {
+       "id": "C",
+       "text": "Ask every coworker to resend all their old posts."
+      },
+      {
+       "id": "D",
+       "text": "Re-upload every document from your USB stick."
+      }
+     ],
+     "answerHash": "394b6a9b81cad110f53c3fa7",
+     "sealed": "b72074b025b1a8d1f3b5c732944ba19fb7127340ebeabed09384a0af01142f49fc6e6e9e89ca5a4b074ef6c8cc7d1587f98ae9071f32dd3e45bd83bcf892d7d2fb17"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-10-practice.xlsx",
+     "name": "lesson-10-practice.xlsx",
+     "downloadName": "lesson-10-practice.xlsx",
+     "bytes": 5603,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-10-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-10-answers.xlsx",
+     "name": "lesson-10-answers.xlsx",
+     "downloadName": "lesson-10-answers.xlsx",
+     "bytes": 5648,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-10-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l10-tryit",
+    "title": "Try it: Pick Chat, Channel or Files",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Channels sheet. Read each SAMPLE workplace task in column A.</li><li>Type <strong>Chat</strong>, <strong>Channel</strong> or <strong>Files</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l10-tryit-1",
+      "label": "Count of Channel",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "081591b39fbc58ed323eb992"
+     },
+     {
+      "id": "l10-tryit-2",
+      "label": "Count of Files",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "b95c9fc7609f6112cc60bf8d"
+     }
+    ]
+   }
+  },
+  {
+   "number": 11,
+   "title": "Transfer your skills to Zoom and Google Meet",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.4,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 667,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Using Zoom and Google Meet with the same core habits",
+   "sections": [
+    {
+     "id": "same-six-buttons",
+     "title": "One set of skills works on every meeting app",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>In Canada, many jobs and schools use Microsoft Teams. You will also see links for <strong>Zoom</strong> and <strong>Google Meet</strong>. Clinics, clubs, and classes use Zoom a lot. Schools and small shops using Gmail often use Google Meet.</p><p>Here is the good news: <strong>you do not need three separate courses.</strong> All three apps use the exact same six core buttons. The icons just sit on the top bar or bottom bar in a slightly new spot:</p><ol><li><strong>Microphone (Mute / Unmute):</strong> A small mic icon with a slash when muted.</li><li><strong>Camera (Start / Stop Video):</strong> A small video camera icon.</li><li><strong>Raise Hand:</strong> A hand icon (sometimes inside <strong>Reactions</strong> in Zoom).</li><li><strong>Chat:</strong> A speech-bubble icon.</li><li><strong>Share Screen / Present now:</strong> A box with an arrow pointing up.</li><li><strong>Live Captions (CC):</strong> A <strong>CC</strong> icon or <strong>More (...) -&gt; Captions</strong>.</li></ol><p>And in all three apps, the <strong>Leave</strong> button is marked in red at the end of the bar.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "browser-join",
+     "title": "Joining Zoom and Google Meet without paying",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Just like Microsoft Teams, you <strong>never</strong> need to pay to join someone else's Zoom or Google Meet link:</p><ul><li><strong>Google Meet:</strong> Opens right in Chrome, Edge, or Safari on a computer. No app download is needed. Check your mic and camera on the preview screen, then click <strong>Join now</strong> or <strong>Ask to join</strong>.</li><li><strong>Zoom:</strong> A Zoom link offers to open the free Zoom app. On a shared or library computer, click <strong>Join from Your Browser</strong> near the bottom instead.</li></ul>"
+      },
+      {
+       "type": "figure",
+       "id": "l11-app-transfer",
+       "src": "media/microsoft-teams-online-meetings/l11-app-transfer.svg",
+       "alt": "A comparison table matching Mute, Camera, Raise Hand, Chat, Share Screen and Captions across Teams, Zoom and Google Meet.",
+       "caption": "Matching the same six core meeting buttons across Teams, Zoom and Google Meet.",
+       "steps": [],
+       "crops": [],
+       "label": "A labelled comparison of Teams, Zoom and Google Meet."
+      },
+      {
+       "type": "check",
+       "id": "l11-check-transfer",
+       "prompt": "A local clinic emails you a Google Meet link, and you have only practised in Microsoft Teams. What should you expect?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Google Meet does not allow headphones or muting."
+        },
+        {
+         "id": "B",
+         "text": "You cannot join Google Meet from a Windows computer at all."
+        },
+        {
+         "id": "C",
+         "text": "The same core buttons work in your browser for free."
+        },
+        {
+         "id": "D",
+         "text": "You must buy a paid Google business plan before you click the link."
+        }
+       ],
+       "answerHash": "6d0b034c5dbdfdfc003f9c7f",
+       "sealed": "40c0baea415a48e12f800be0a88ff061d01fee340b2e1f27b05191dd7a1eea16fcc4a7f346db59cc2eb5610765b4a5a6feb45d05f2b8115563ebcd076528694439597b235a67e0798220563b87ce6ce1aee8b59f83d3f9bbbc2f639d26dc029ec8689634941fdc8f88299fa646c5f65336"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "check-which-app",
+     "title": "Check which app a link uses the day before",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Look at the web address in the email before your call:</p><ul><li><strong>teams.microsoft.com</strong> or <strong>teams.live.com</strong> -&gt; Microsoft Teams</li><li><strong>zoom.us</strong> -&gt; Zoom</li><li><strong>meet.google.com</strong> -&gt; Google Meet</li></ul><p>Checking the day before takes ten seconds and saves last-minute stress. On a smartphone, Teams, Zoom and Google Meet each use their own free mobile app. Checking early lets you install the right free app over home Wi-Fi before the call starts.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "phone-apps",
+     "title": "Free apps if you join on a phone",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>On a laptop, a web browser handles Teams, Zoom, and Google Meet well. On a phone, each tool works best in its own free app from the Google Play Store or Apple App Store.</p><p>You do not need to install all three today. Just check your email the day before a call. Spot the web name (<strong>teams</strong>, <strong>zoom.us</strong>, or <strong>meet.google.com</strong>), install that one free app on home Wi-Fi, and test your earbuds. That takes five minutes and prevents stress on call day.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "one-habit-sheet",
+     "title": "Your six-step habit for any meeting app",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>No matter whether your invite says Microsoft Teams, Zoom, or Google Meet, follow the same six calm steps every time:</p><ol><li>Check the web link the day before.</li><li>Plug in headphones and sit facing the light.</li><li>Close private tabs before you join.</li><li>Enter 5 minutes early on mute.</li><li>Use Raise Hand, Chat, or Captions when you need them.</li><li>Wave goodbye before clicking the red Leave button.</li></ol><p>These six habits work on every video call app in Canada.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Switch from Teams to a Zoom workshop smoothly",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Switch from Teams to a Zoom workshop smoothly",
+       "problem": "Owen (SAMPLE) practised Microsoft Teams for work, and then his local adult learning council sends a <strong>zoom.us</strong> link for a Saturday workshop.",
+       "steps": [
+        "On Friday evening, Owen spots <strong>zoom.us</strong> in the email and clicks <strong>Join from Your Browser</strong> (or installs the free Zoom app).",
+        "On Saturday at 9:55 AM, he joins with his mic muted and earbuds plugged in.",
+        "He spots the <strong>Mute</strong>, <strong>Stop Video</strong>, <strong>Chat</strong>, <strong>Reactions -&gt; Raise Hand</strong>, and <strong>Show Captions</strong> buttons along the bottom bar."
+       ],
+       "result": "Owen feels right at home in two minutes because every habit transfers cleanly."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can find the six core buttons in Microsoft Teams, Zoom and Google Meet.</li><li>I know how to tell which app a meeting link uses by reading the web address.</li><li>I know joining Zoom or Google Meet as an invited guest is free.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Google Meet Help — Join a meeting (Computer)",
+     "url": "https://support.google.com/meet/answer/9303069"
+    },
+    {
+     "label": "Zoom Support — Joining a Zoom meeting",
+     "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060732"
+    },
+    {
+     "label": "Microsoft Support — Join a meeting in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/join-a-meeting-in-microsoft-teams-1613bb53-f3fa-431e-85a9-d6a91e3468c9"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l11-q1",
+     "prompt": "You see a web address starting with meet.google.com in a clinic email. Which meeting app will it open?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A paid Microsoft Teams business channel."
+      },
+      {
+       "id": "B",
+       "text": "Google Meet."
+      },
+      {
+       "id": "C",
+       "text": "An offline PDF reader with no audio support."
+      },
+      {
+       "id": "D",
+       "text": "A local library book reservation form."
+      }
+     ],
+     "answerHash": "0a3330f744ce173821ea3ba7",
+     "sealed": "ea02c4c63e7468afe23eae3cda963dd0808e437de01d1154f24876340ca4f47b9f882de7eacc32523b6c0a3f13ccf20231d0fdd0f31bf9aaebc7b70ea5a447f19924fb1e181d63392dce5258662fd08980"
+    },
+    {
+     "id": "l11-q2",
+     "prompt": "Do you need a paid Zoom or Google account to join someone else's invited meeting link?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Yes, unless you join strictly on a Sunday afternoon."
+      },
+      {
+       "id": "B",
+       "text": "Only Zoom is free; Google Meet always charges per minute."
+      },
+      {
+       "id": "C",
+       "text": "No, joining an invited meeting link is free on all three apps."
+      },
+      {
+       "id": "D",
+       "text": "Yes, both require a monthly business subscription first."
+      }
+     ],
+     "answerHash": "971ce0eaa6713d40e917d5b2",
+     "sealed": "5d63a3f17fd2a4836322e7d6764e94e214ec83b636e3c2610fd874297fc2623fa9564f1defc8c210e8e07f71da203537e46dd1b53bfb7638340d9a106d3eb88a673fc4a0513c61c02953ceb67b86754f"
+    },
+    {
+     "id": "l11-q3",
+     "prompt": "You are used to Microsoft Teams, and now you join a Zoom call on a laptop. Where will you likely find Raise Hand and Captions?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Along the bottom control bar—Raise Hand is often inside Reactions, and Show Captions sits right on the bar."
+      },
+      {
+       "id": "B",
+       "text": "Only by emailing Zoom support during the meeting."
+      },
+      {
+       "id": "C",
+       "text": "Hidden inside your computer's printer settings menu."
+      },
+      {
+       "id": "D",
+       "text": "Zoom does not include Raise Hand or captions at all."
+      }
+     ],
+     "answerHash": "7fd3736a2022c8c0e9f67b6b",
+     "sealed": "94decf33b0fa1291af4c9ad6831bff5fe9fac78413578085384ed6462b16dd6444540d1ebf1007cf61e4d5a19976cea21a8f5fb7fc8167edbcc7f3e5905fd0d9294cbbecee367e01243f87d6f5220ed7b98406"
+    },
+    {
+     "id": "l11-q4",
+     "prompt": "What button label does Google Meet use when you want to share one window from your screen?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Print screen layout to default paper tray."
+      },
+      {
+       "id": "B",
+       "text": "Broadcast entire hard drive to all contacts."
+      },
+      {
+       "id": "C",
+       "text": "Upload private desktop archive immediately."
+      },
+      {
+       "id": "D",
+       "text": "Present now."
+      }
+     ],
+     "answerHash": "686e624617b453e4bac1d818",
+     "sealed": "a7ccf923eecf90152f0bab9068022352a9e299dd639291fd3d55542ae5f1c72b3acea94e0d7705847cf9e5411093d9fe60341ecd9c1aa5db18126488e40208501b91d5c33bc166a3fa76d51ad33533b0bb7c896841b2c794"
+    },
+    {
+     "id": "l11-q5",
+     "prompt": "Why is it helpful to glance at a meeting link's web address the day before an appointment?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Clicking a link a day early skips the waiting room forever."
+      },
+      {
+       "id": "B",
+       "text": "You know which app it uses and can install the free phone app over Wi-Fi if needed."
+      },
+      {
+       "id": "C",
+       "text": "Links expire if you do not read them twice."
+      },
+      {
+       "id": "D",
+       "text": "It doubles your microphone volume on call day."
+      }
+     ],
+     "answerHash": "60a4c553706a72951295c075",
+     "sealed": "33616da08af3b21f720186b2e15770df1e1941f4011707eca621d0ec21b6121504e92da87a1648e7f286f8a6a236ee4d941e793baf5ca1fa25de68524871f674f06b66d78423facca3fe48dcaef12e5f710cfe661d832e6528"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-11-practice.xlsx",
+     "name": "lesson-11-practice.xlsx",
+     "downloadName": "lesson-11-practice.xlsx",
+     "bytes": 5488,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-11-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-11-answers.xlsx",
+     "name": "lesson-11-answers.xlsx",
+     "downloadName": "lesson-11-answers.xlsx",
+     "bytes": 5537,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-11-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l11-tryit",
+    "title": "Try it: Match buttons across Zoom and Google Meet",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Transfer sheet. Read each SAMPLE Zoom or Google Meet button in column A.</li><li>Type <strong>Mute</strong>, <strong>Share</strong>, <strong>Captions</strong> or <strong>Hand</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l11-tryit-1",
+      "label": "Count of Share",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "17c8882cae90188c311db34b"
+     },
+     {
+      "id": "l11-tryit-2",
+      "label": "Count of Captions",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "3642791aadeb9321fbc6ba45"
+     }
+    ]
+   }
+  },
+  {
+   "number": 12,
+   "title": "Fix call problems and handle real-life meetings",
+   "minutes": 37,
+   "minutesBreakdown": {
+    "reading": 4.7,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 705,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Troubleshooting video calls and real Canadian scenarios",
+   "sections": [
+    {
+     "id": "stay-calm",
+     "title": "Every call glitches sometimes—stay calm",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Even hosts with fast office internet hit a frozen screen or quiet mic now and then. When something goes wrong on a live call, take one slow breath and use the <strong>four fast fixes</strong>:</p><ol><li><strong>Choppy sound or frozen video (slow Wi-Fi):</strong> Click <strong>Camera</strong> to turn video off. Video uses lots of Wi-Fi speed. Voice alone uses very little. Close extra video tabs and move closer to your router.</li><li><strong>Loud echo:</strong> Plug in headphones or earbuds. If someone else in the same room is on the same call, mute both the mic and speakers on the second device.</li><li><strong>Nobody can hear you:</strong> Check the Mic icon first. Is there a slash through it? Next, open <strong>More (...) -&gt; Settings -&gt; Device settings</strong> and pick the right mic. In a browser, click the lock icon by the web bar and set Mic to <strong>Allow</strong>.</li><li><strong>The call drops or freezes:</strong> Close the stuck browser tab (or app window) and click the <strong>exact same meeting link</strong> again to rejoin. Your host will let you right back in.</li></ol>"
+      },
+      {
+       "type": "figure",
+       "id": "l12-fast-fixes",
+       "src": "media/microsoft-teams-online-meetings/l12-fast-fixes.svg",
+       "alt": "Four numbered cards showing fast fixes for choppy Wi-Fi, echo, silent microphone and a dropped call.",
+       "caption": "Four fast fixes for slow Wi-Fi, echo, silent mic or a dropped call.",
+       "steps": [],
+       "crops": [],
+       "label": "Drawn to match Microsoft Teams."
+      },
+      {
+       "type": "check",
+       "id": "l12-check-wifi",
+       "prompt": "You are on a rural Wi-Fi connection during an online workshop and people say your voice sounds choppy and robotic. What is the best first fix?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Turn off your camera so only your voice uses the connection."
+        },
+        {
+         "id": "B",
+         "text": "Turn on Background Blur and open five new browser tabs while you talk."
+        },
+        {
+         "id": "C",
+         "text": "Delete your Microsoft account."
+        },
+        {
+         "id": "D",
+         "text": "Speak twice as loud into the laptop microphone."
+        }
+       ],
+       "answerHash": "5030e504a27ddf034f464d46",
+       "sealed": "0e467ee9a883f05664ed20eb864e8bd10590650ab7b2eec272440b5e7719ba7f3c21fbee8bd1737d2647e82583dfe59b948d9c5c3c14afec27c789f3e13f4ffd83c8c9a0db450e0b23ceb350ee196f22f51ea4484e9226240db0ef5003b422478dd253"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "real-scenarios",
+     "title": "Three real-life Canadian meeting scenarios",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Let us put all twelve lessons together for the three most common real calls in Canada:</p><p>### 1. Online job interview</p><ul><li><strong>The night before:</strong> Test the link, charge your laptop, and open your resume in its own clean window in case they ask to see it.</li><li><strong>15 minutes before:</strong> Close private tabs, silence pop-up alerts, sit facing a window or lamp, turn on Background Blur if needed, and keep a glass of water and a notepad beside you.</li><li><strong>During the call:</strong> Join 5 minutes early on mute. Greet people warmly and glance at the camera lens. If Wi-Fi dips, stay calm. Say, <em>\"My Wi-Fi slowed down. I will turn my video off so you can hear me well.\"</em> Bosses respect calm fixes.</li></ul><p>### 2. Telehealth or clinic video visit</p><ul><li>Pick a quiet, private room where nobody else can hear health details. Wear headphones so the doctor or nurse's voice stays private too.</li><li>Keep your <strong>Alberta Health Care card</strong> (or provincial health card), medicine list, and a pen right beside your keyboard.</li><li>Turn on <strong>Live Captions</strong> if medical words are fast or new, and ask the nurse or doctor to repeat or spell any medicine name.</li></ul><p>### 3. Parent-teacher or adult-learning session</p><ul><li>Write down two short questions before the call starts so you do not forget them once the talk moves fast.</li><li>Use <strong>Raise Hand</strong> in group parent nights, and use <strong>Meeting Chat</strong> to jot down dates, class codes or homework links.</li><li>At the end, confirm the next step and wave goodbye before clicking <strong>Leave</strong>.</li></ul>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "phone-backup",
+     "title": "Keep a phone number handy as a backup",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Before an important job interview or clinic call, write down the office's regular phone number on a sticky note beside your screen. If the power blinks out or your home Wi-Fi goes down, you can call the front desk right away.</p><p>Saying <em>\"Hi, my home internet dropped—can we finish by phone or rejoin in two minutes?\"</em> shows care and poise. Having a simple backup plan turns a stressful glitch into a small bump.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Save a dropped clinic call in 30 seconds",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Save a dropped clinic call in 30 seconds",
+       "problem": "Harpreet (SAMPLE) is on a winter clinic video visit on Teams when his rural Wi-Fi freezes and drops the call.",
+       "steps": [
+        "Harpreet stays calm, closes the frozen browser tab, and opens his clinic email.",
+        "He clicks the exact same Teams link and picks <strong>Continue on this browser</strong>.",
+        "On the pre-join screen, he turns his camera <strong>off</strong> to save Wi-Fi speed and clicks <strong>Join now</strong>.",
+        "The nurse lets him in from the lobby, and he finishes his visit with clear sound."
+       ],
+       "result": "Harpreet finishes his visit without missing medical advice."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know how to fix slow Wi-Fi, loud echo, a silent microphone, and a dropped call.</li><li>I feel ready to prepare for an online job interview, a clinic video visit, or a school call.</li><li>I know the calm pre-call routine that works on Teams, Zoom and Google Meet.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Support — My microphone isn't working in Microsoft Teams",
+     "url": "https://support.microsoft.com/en-us/office/my-microphone-isn-t-working-in-microsoft-teams-666d1123-9dd0-4a31-ad2e-a758b204f33a"
+    },
+    {
+     "label": "Microsoft Support — Manage audio settings in Microsoft Teams meetings",
+     "url": "https://support.microsoft.com/en-us/office/manage-audio-settings-in-microsoft-teams-meetings-6ea36f9a-827b-47d6-b22e-ec94d5f0f5e4"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l12-q1",
+     "prompt": "Your rural Wi-Fi slows down during a workshop and voices sound choppy. What is the fastest first fix?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Open four YouTube videos in extra browser tabs."
+      },
+      {
+       "id": "B",
+       "text": "Turn your speaker volume up to maximum distortion."
+      },
+      {
+       "id": "C",
+       "text": "Delete your browser history while staying on video."
+      },
+      {
+       "id": "D",
+       "text": "Turn off your camera."
+      }
+     ],
+     "answerHash": "fcc55122ac1be07a04fe74cf",
+     "sealed": "78f16cc6f95f50ec630891df776bf3de3c68cfae4bee0715d3d387932d00abc4632898dbf6219d92805a150b48028d6a86387fdc2d5e092c735e4b2cba472f3497358837c11ae4c4d6e28150e8001110a29497a5106126df647787"
+    },
+    {
+     "id": "l12-q2",
+     "prompt": "Your browser tab freezes and drops you from a live Teams meeting. How do you rejoin calmly?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Create a brand-new Microsoft account with a new password."
+      },
+      {
+       "id": "B",
+       "text": "Close the stuck tab and click the exact same meeting link again."
+      },
+      {
+       "id": "C",
+       "text": "Wait until the next day and send an apology letter."
+      },
+      {
+       "id": "D",
+       "text": "Reset your laptop back to factory settings right away."
+      }
+     ],
+     "answerHash": "b1f469a77a6c2b7449d805f7",
+     "sealed": "a17ccb046c6270276432d1a953021dc1a42ed8764c7cc2fd0e61726ab499faabcba0d277bbd93a0212d4a4ebd2e8eec912b54dff02b8a1b30a0751498f585b538e29744db3dc4586b69c890d165e8ca2454b0f1700c2c6799c2f8485647c81c4ae"
+    },
+    {
+     "id": "l12-q3",
+     "prompt": "What should you keep beside your keyboard before a telehealth or clinic video visit in Alberta?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Your Alberta Health Care card, current medicine list, a pen, and headphones in a quiet private room."
+      },
+      {
+       "id": "B",
+       "text": "A second unmuted laptop logged into the same call."
+      },
+      {
+       "id": "C",
+       "text": "Five open shopping tabs and loud music playing."
+      },
+      {
+       "id": "D",
+       "text": "Your bank PIN written in large marker on the wall."
+      }
+     ],
+     "answerHash": "67342b6dfedc72e50b54416c",
+     "sealed": "769e7c3b8679211aaae21ac63104cc56184d3011905041586b89705b64bcb0915cdbdbd5838938d4e51e2b13456902a34f6f21ce3e626df27f004bf24ecc3a3d40da6028c2761c7d70291e7f28802d20f0f70740b21fc0d44564f57d7bef494acbc9e9dfdd7dfa6f"
+    },
+    {
+     "id": "l12-q4",
+     "prompt": "Why is writing the office's regular phone number on a sticky note smart before an online job interview?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Microsoft Teams requires a landline number to unlock audio."
+      },
+      {
+       "id": "B",
+       "text": "It prevents your laptop battery from draining during video."
+      },
+      {
+       "id": "C",
+       "text": "It gives you a quick backup if Wi-Fi fails."
+      },
+      {
+       "id": "D",
+       "text": "You must read the phone number aloud during the lobby check."
+      }
+     ],
+     "answerHash": "4b18ed60c84435bf2bba681d",
+     "sealed": "ccec48a70e663f156aa1e2f5b7062803b587e11850794634976eae67e24e4a730c9b6f811b9ca6bab37ea480fe37f4d56d60469b1e59afdfdf3263c1efaf792185c6ee6425f65a69a7ec9084b292185689c74e4d50"
+    },
+    {
+     "id": "l12-q5",
+     "prompt": "Your microphone is unmuted in Chrome, yet nobody can hear you even after picking the right mic in Device Settings. Where else can you check?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "The brightness slider on your laptop keyboard."
+      },
+      {
+       "id": "B",
+       "text": "Your email spam folder for a missing audio ticket."
+      },
+      {
+       "id": "C",
+       "text": "Your desktop wallpaper photo folder."
+      },
+      {
+       "id": "D",
+       "text": "The lock icon beside the browser address bar to make sure Microphone is set to Allow."
+      }
+     ],
+     "answerHash": "2a729aec2eefda1aa1af0ed4",
+     "sealed": "b227c3ac7f5b451f08a99b9e578298326a13709373292fb713019a91855e9b6e5d34e6556b308b5e99e0ed90e52cd820a35ab71dcdc932bf2d20f5d077810395acca3b59f83c5aba880e442edde138494a8637fc7314bd8d826f"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-12-practice.xlsx",
+     "name": "lesson-12-practice.xlsx",
+     "downloadName": "lesson-12-practice.xlsx",
+     "bytes": 5586,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-12-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/microsoft-teams-online-meetings/lesson-12-answers.xlsx",
+     "name": "lesson-12-answers.xlsx",
+     "downloadName": "lesson-12-answers.xlsx",
+     "bytes": 5642,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-12-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l12-tryit",
+    "title": "Try it: Pick the fastest fix for each call problem",
+    "kind": "tryIt",
+    "instructions": "<p>Open the practice file.</p><ol><li>Open the Troubleshoot sheet. Read each SAMPLE problem in column A.</li><li>Type <strong>VideoOff</strong>, <strong>Headphones</strong>, <strong>DeviceSettings</strong> or <strong>Rejoin</strong> in column B.</li><li>Write the two COUNTIF formulas in B12 and B13.</li><li>Open the answer file after you try and compare your work.</li></ol>",
+    "answers": [
+     {
+      "id": "l12-tryit-1",
+      "label": "Count of VideoOff",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "0efacdc1b689ac7ca1907bd7"
+     },
+     {
+      "id": "l12-tryit-2",
+      "label": "Count of DeviceSettings",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "cb1d8cf947f51afadcd1b914"
+     }
+    ]
+   }
+  }
+ ],
+ "projects": {
+  "title": "Projects",
+  "intro": "<p>These two projects use skills from many lessons at once. They are extra practice and do not change your certificate. Each project has a practice spreadsheet, an answer spreadsheet, and a printable Word planner (.docx). The answer file shows after you tick \"I tried this\" or get every answer right. Every name, meeting link, time and agenda is made up and marked SAMPLE.</p>",
+  "projects": [
+   {
+    "id": "p1-interview",
+    "title": "Priya's online job interview setup",
+    "kind": "tryIt",
+    "extra": true,
+    "project": true,
+    "instructions": "<p>Priya Nair (a made-up SAMPLE learner in Red Deer, Alberta) has a 30-minute Microsoft Teams job interview on Thursday at 10:00 AM Mountain Time. She will join from her kitchen table on a borrowed laptop. Your job is to complete her pre-call checklist, pick the safest screen-sharing choice for her resume, and write a short backup plan if her Wi-Fi drops. Use skills from Lessons 2, 3, 4, 6, 9 and 12. This is a sample only.</p><ol><li>Open the Checklist sheet in the practice workbook. Read each SAMPLE setup item in column A and type <strong>Ready</strong> or <strong>Fix</strong> in column B.</li><li>At the bottom of the Checklist sheet, write COUNTIF formulas to count how many items are Ready and how many need a Fix.</li><li>Open the Backup sheet. Fill in Priya's short backup steps for echo, bad Wi-Fi, and a dropped call.</li><li>Open the Word checklist (project-1-interview-checklist.docx) and review how you can print or keep a one-page sheet beside your screen before any real interview.</li><li>Open the answer file after you try. It shows model answers. Compare your entries and formulas with the models.</li></ol><p>The boxes below are optional. If you want, type the model values from the answer file to check your work.</p>",
+    "answers": [
+     {
+      "id": "p1-interview-1",
+      "label": "Count of Ready items on Checklist sheet",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "c133c86a107bbe12b6d85982"
+     },
+     {
+      "id": "p1-interview-2",
+      "label": "Count of Fix items on Checklist sheet",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "1947c3bfbc191f57913dbd57"
+     }
+    ],
+    "minutes": 45,
+    "files": [
+     {
+      "href": "../../../practice/microsoft-teams-online-meetings/project-1-interview-practice.xlsx",
+      "name": "project-1-interview-practice.xlsx",
+      "downloadName": "project-1-interview-practice.xlsx",
+      "bytes": 6371,
+      "kind": "Excel workbook (.xlsx)",
+      "label": "Practice file: project-1-interview-practice.xlsx",
+      "solved": false
+     },
+     {
+      "href": "../../../practice/microsoft-teams-online-meetings/project-1-interview-answers.xlsx",
+      "name": "project-1-interview-answers.xlsx",
+      "downloadName": "project-1-interview-answers.xlsx",
+      "bytes": 6506,
+      "kind": "Excel workbook (.xlsx) · answer file",
+      "label": "Answer file: project-1-interview-answers.xlsx",
+      "solved": true
+     },
+     {
+      "href": "../../../practice/microsoft-teams-online-meetings/project-1-interview-checklist.docx",
+      "name": "project-1-interview-checklist.docx",
+      "downloadName": "project-1-interview-checklist.docx",
+      "bytes": 37430,
+      "kind": "Word document (.docx)",
+      "label": "Practice file: project-1-interview-checklist.docx",
+      "solved": false
+     }
+    ]
+   },
+   {
+    "id": "p2-meeting-plan",
+    "title": "Devon's cross-Canada team meeting plan",
+    "kind": "tryIt",
+    "extra": true,
+    "project": true,
+    "instructions": "<p>Devon Tremblay (a made-up SAMPLE coordinator in Edmonton, Alberta) is hosting a 45-minute online planning call with volunteers in Vancouver (Pacific), Regina (Central Standard), and Halifax (Atlantic). Your job is to convert the meeting start time for each city, assign polite meeting roles, and check the recording and Breakout Room steps. Use skills from Lessons 5, 7, 8, 9 and 11. This is a sample only.</p><ol><li>Open the TimeZones sheet in the practice workbook. Devon sets the call for 1:00 PM Mountain Standard Time (MST) in January. Type the matching local hour for each city in column C.</li><li>Open the Roles sheet. Match each meeting task in column A with the right Teams feature in column B (such as Raise Hand, Breakout Rooms, Live Captions, or Meeting Chat).</li><li>Write the COUNTIF formula at the bottom of the Roles sheet to count how many tasks use Meeting Chat.</li><li>Open the Word agenda template (project-2-meeting-agenda.docx) to see a clean one-page meeting agenda you can adapt for work or community groups.</li><li>Open the answer file after you try. It shows model answers. Compare your times, matches and formulas with the models.</li></ol><p>The boxes below are optional. If you want, type the model values from the answer file to check your work.</p>",
+    "answers": [
+     {
+      "id": "p2-meeting-plan-1",
+      "label": "Halifax local start time on TimeZones sheet",
+      "numeric": false,
+      "tolerance": 0,
+      "hash": "71b734ade27ff33d22ec9225"
+     },
+     {
+      "id": "p2-meeting-plan-2",
+      "label": "Count of Meeting Chat tasks on Roles sheet",
+      "numeric": true,
+      "tolerance": 0,
+      "hash": "d42c2b09c01fd7517c7d04be"
+     }
+    ],
+    "minutes": 45,
+    "files": [
+     {
+      "href": "../../../practice/microsoft-teams-online-meetings/project-2-meeting-plan-practice.xlsx",
+      "name": "project-2-meeting-plan-practice.xlsx",
+      "downloadName": "project-2-meeting-plan-practice.xlsx",
+      "bytes": 6325,
+      "kind": "Excel workbook (.xlsx)",
+      "label": "Practice file: project-2-meeting-plan-practice.xlsx",
+      "solved": false
+     },
+     {
+      "href": "../../../practice/microsoft-teams-online-meetings/project-2-meeting-plan-answers.xlsx",
+      "name": "project-2-meeting-plan-answers.xlsx",
+      "downloadName": "project-2-meeting-plan-answers.xlsx",
+      "bytes": 6408,
+      "kind": "Excel workbook (.xlsx) · answer file",
+      "label": "Answer file: project-2-meeting-plan-answers.xlsx",
+      "solved": true
+     },
+     {
+      "href": "../../../practice/microsoft-teams-online-meetings/project-2-meeting-agenda.docx",
+      "name": "project-2-meeting-agenda.docx",
+      "downloadName": "project-2-meeting-agenda.docx",
+      "bytes": 37289,
+      "kind": "Word document (.docx)",
+      "label": "Practice file: project-2-meeting-agenda.docx",
+      "solved": false
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "label": "Microsoft Support — Join a meeting in Microsoft Teams",
+    "url": "https://support.microsoft.com/en-us/office/join-a-meeting-in-microsoft-teams-1613bb53-f3fa-431e-85a9-d6a91e3468c9"
+   },
+   {
+    "label": "Microsoft Support — Schedule a meeting in Microsoft Teams",
+    "url": "https://support.microsoft.com/en-us/office/schedule-a-meeting-in-microsoft-teams-943507a9-8583-4c58-b5d2-8ec8265e04e5"
+   },
+   {
+    "label": "Microsoft Support — Present content in Microsoft Teams meetings",
+    "url": "https://support.microsoft.com/en-us/office/present-content-in-microsoft-teams-meetings-fcc2bf59-aecd-4481-8f99-ce55dd836ce8"
+   }
+  ]
+ },
+ "media": {
+  "frameClass": "frame frame-wide",
+  "src": "media/course-microsoft-teams.svg",
+  "srcset": "",
+  "sizes": "(max-width: 720px) 100vw, 40rem",
+  "width": 1280,
+  "height": 853,
+  "alt": "A simple drawing of a laptop screen showing four people in an online meeting, with microphone, camera and chat buttons along the bottom."
+ },
+ "tutorGuide": {
+  "calpCategory": "ccb",
+  "category": "CCB · Workplace and software skills (learner fees may apply)",
+  "note": "This course teaches live online meeting habits in Microsoft Teams, plus transferring those skills to Zoom and Google Meet. It is not a Microsoft certification or IT support service.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Compare Teams Free and work/school accounts, open a sample meeting link in a browser, walk through the pre-join screen, and practise muting and checking the microphone.",
+    "solo": "Lessons 1–3 practice checklists and lesson quizzes."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Turn on Background Blur and Live Captions, practise Raise Hand and short chat replies, and walk through sharing one window instead of the whole screen.",
+    "solo": "Lessons 4–6 practice files. Practise closing private tabs before sharing."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Draft one sample meeting invite with a Canadian time zone label, talk through joining a Breakout Room, and review recording banners and polite call habits.",
+    "solo": "Lessons 7–9 practice files and lesson quizzes."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Look at how a work Team holds channels and files, match the same buttons in Zoom and Google Meet, and rehearse a short job-interview or clinic video call.",
+    "solo": "Lessons 10–12 practice files and the two longer projects."
+   }
+  ],
+  "prompts": [
+   "Where do online meetings show up in your week—job interviews, work, school, clinic visits or family calls?",
+   "What part of a video call feels most stressful right now: joining on time, sound and echo, or sharing your screen?",
+   "Which meeting app have people sent you links for lately: Teams, Zoom or Google Meet?"
+  ],
+  "aloudTask": "Run a five-minute mock video call in the same room (or across two tables). The learner joins on mute, waves or raises a hand, unmutes to say hello, types one short line in chat, and leaves politely.",
+  "stuck": [
+   {
+    "text": "The learner clicks a Teams link and thinks they must buy Microsoft 365.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1, Teams Free vs work"
+     ],
+     [
+      "../lesson-2/",
+      "Lesson 2, join in browser"
+     ]
+    ],
+    "action": "Show the 'Continue on this browser' choice and explain that joining a meeting as a guest is free."
+   },
+   {
+    "text": "Loud echo or feedback starts during a practice call in the learning centre.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3, audio check"
+     ],
+     [
+      "../lesson-12/",
+      "Lesson 12, fix call problems"
+     ]
+    ],
+    "action": "Have both people put on headphones, or mute the speaker and mic on the second device in the same room."
+   },
+   {
+    "text": "The learner shares their whole desktop and shows private email or tabs.",
+    "links": [
+     [
+      "../lesson-6/",
+      "Lesson 6, safe screen sharing"
+     ],
+     [
+      "../../../practice/microsoft-teams-online-meetings/project-1-interview-checklist.docx",
+      "Project 1 Word checklist"
+     ]
+    ],
+    "action": "Practise picking 'Window' instead of 'Screen', and close extra tabs before clicking Share."
+   },
+   {
+    "text": "Meetings across provinces start an hour early or late because of time zones.",
+    "links": [
+     [
+      "../lesson-7/",
+      "Lesson 7, Canadian time zones"
+     ],
+     [
+      "../../../practice/microsoft-teams-online-meetings/project-2-meeting-plan-answers.xlsx",
+      "Project 2 answer file"
+     ]
+    ],
+    "action": "Write the time zone letters (like MST, CST or EST) next to every meeting time, and remember Saskatchewan stays on CST all year."
+   },
+   {
+    "text": "The learner cannot open the .xlsx or .docx practice files.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ],
+    "action": "Open them in Excel, Word, LibreOffice or Google Docs/Sheets, or print the checklist and fill it out on paper."
+   }
+  ]
+ }
+}

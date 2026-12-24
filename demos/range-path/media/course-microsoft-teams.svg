@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 853" width="1280" height="853" role="img" aria-label="A simple drawing of a laptop screen showing four people in an online meeting, with microphone, camera and chat buttons along the bottom.">
+  <title>A simple drawing of a laptop screen showing four people in an online meeting, with microphone, camera and chat buttons along the bottom.</title>
+  <rect width="1280" height="853" fill="#e7f0eb"/>
+  <rect x="0" y="700" width="1280" height="153" fill="#d7ebe0"/>
+  <!-- Laptop lid -->
+  <rect x="210" y="100" width="860" height="545" rx="28" fill="#123c2e" stroke="#123c2e" stroke-width="6"/>
+  <rect x="242" y="132" width="796" height="480" rx="14" fill="#fffdf8"/>
+  <!-- Laptop base -->
+  <path d="M130 645 L1150 645 L1110 698 L170 698 Z" fill="#7fb39a" stroke="#123c2e" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="555" y="658" width="170" height="16" rx="8" fill="#123c2e"/>
+  <!-- 2x2 video grid -->
+  <!-- Tile 1 (top-left, active speaker highlight) -->
+  <rect x="268" y="156" width="358" height="184" rx="14" fill="#e6f0ea" stroke="#123c2e" stroke-width="5"/>
+  <circle cx="447" cy="224" r="34" fill="#e4c27a" stroke="#123c2e" stroke-width="5"/>
+  <path d="M385 336 Q447 262 509 336 Z" fill="#123c2e"/>
+  <!-- Tile 2 (top-right) -->
+  <rect x="654" y="156" width="358" height="184" rx="14" fill="#f7f4ee" stroke="#2c4f43" stroke-width="4"/>
+  <circle cx="833" cy="224" r="34" fill="#e4c27a" stroke="#123c2e" stroke-width="5"/>
+  <path d="M771 336 Q833 262 895 336 Z" fill="#7fb39a" stroke="#123c2e" stroke-width="4"/>
+  <!-- Tile 3 (bottom-left) -->
+  <rect x="268" y="360" width="358" height="184" rx="14" fill="#f7f4ee" stroke="#2c4f43" stroke-width="4"/>
+  <circle cx="447" cy="428" r="34" fill="#e4c27a" stroke="#123c2e" stroke-width="5"/>
+  <path d="M385 540 Q447 466 509 540 Z" fill="#7fb39a" stroke="#123c2e" stroke-width="4"/>
+  <!-- Tile 4 (bottom-right, raised hand badge) -->
+  <rect x="654" y="360" width="358" height="184" rx="14" fill="#e6f0ea" stroke="#2c4f43" stroke-width="4"/>
+  <circle cx="833" cy="428" r="34" fill="#e4c27a" stroke="#123c2e" stroke-width="5"/>
+  <path d="M771 540 Q833 466 895 540 Z" fill="#123c2e"/>
+  <circle cx="972" cy="396" r="20" fill="#e4c27a" stroke="#123c2e" stroke-width="4"/>
+  <text x="972" y="404" font-family="Lato, Arial, sans-serif" font-size="22" font-weight="700" fill="#123c2e" text-anchor="middle">!</text>
+  <!-- Bottom meeting control bar -->
+  <rect x="340" y="556" width="600" height="44" rx="22" fill="#123c2e"/>
+  <!-- Mic button -->
+  <circle cx="420" cy="578" r="14" fill="#fffdf8"/>
+  <rect x="415" y="569" width="10" height="13" rx="5" fill="#123c2e"/>
+  <!-- Camera button -->
+  <circle cx="515" cy="578" r="14" fill="#fffdf8"/>
+  <rect x="506" y="572" width="13" height="12" rx="2" fill="#123c2e"/>
+  <polygon points="520,578 526,573 526,583" fill="#123c2e"/>
+  <!-- Share button -->
+  <circle cx="610" cy="578" r="14" fill="#e4c27a"/>
+  <polygon points="610,569 603,579 617,579" fill="#123c2e"/>
+  <rect x="607" y="578" width="6" height="8" fill="#123c2e"/>
+  <!-- Chat button -->
+  <circle cx="705" cy="578" r="14" fill="#fffdf8"/>
+  <rect x="697" y="571" width="16" height="11" rx="3" fill="#123c2e"/>
+  <!-- Leave button (red pill) -->
+  <rect x="786" y="564" width="110" height="28" rx="14" fill="#b44335"/>
+  <text x="841" y="584" font-family="Lato, Arial, sans-serif" font-size="16" font-weight="700" fill="#fffdf8" text-anchor="middle">Leave</text>
+</svg>

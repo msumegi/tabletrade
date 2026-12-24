@@ -1342,6 +1342,7 @@ const CATALOG_CATEGORY = {
   "email-online-safety": "computers",
   "ai-everyday-life-work": "computers",
   "how-to-learn-online": "computers",
+  "microsoft-teams-online-meetings": "computers",
   "job-search-canada": "work",
   "customer-service-teamwork-canada": "work",
   "project-management-basics": "work",

@@ -402,6 +402,87 @@ def shuffle_q(q, seed, target=None):
     return q
 
 
+def _has_bad_run(seq, n_choices):
+    """True if seq ends with a 3-in-a-row streak or a 4-step modular cycle (+1 or -1 mod n)."""
+    m = len(seq)
+    if m >= 3 and seq[-1] == seq[-2] == seq[-3]:
+        return True
+    if m >= 4 and n_choices >= 3:
+        a, b, c, d = seq[-4], seq[-3], seq[-2], seq[-1]
+        if (a + 1) % n_choices == b and (b + 1) % n_choices == c and (c + 1) % n_choices == d:
+            return True
+        if (a - 1) % n_choices == b and (b - 1) % n_choices == c and (c - 1) % n_choices == d:
+            return True
+    return False
+
+
+def balanced_targets(seed, count, n_choices=4, prev=(), counts=None):
+    """Deterministic seeded answer-index sequence (0..n_choices-1) that:
+    - balances letters within +/-1 (respecting running `counts` across lessons if given),
+    - avoids any 3-in-a-row streak (including across `prev`),
+    - avoids any 4-step cyclic run such as ABCD / CDABCD or DCBA (including across `prev`)."""
+    import random
+    if count <= 0:
+        return []
+    rng = random.Random(int(hashlib.sha256(str(seed).encode("utf-8")).hexdigest(), 16))
+    base = count // n_choices
+    rem = count % n_choices
+    pool = []
+    for idx in range(n_choices):
+        pool.extend([idx] * base)
+    if rem:
+        if counts is not None and len(counts) >= n_choices:
+            order = list(range(n_choices))
+            rng.shuffle(order)
+            order.sort(key=lambda idx: counts[idx])
+            pool.extend(order[:rem])
+        else:
+            extra = list(range(n_choices))
+            rng.shuffle(extra)
+            pool.extend(extra[:rem])
+
+    hist_prefix = list(prev)[-3:]
+    # Try deterministic randomized greedy + backtracking search
+    for strict in (True, False):
+        for _attempt in range(250):
+            rem_counts = [0] * n_choices
+            for x in pool:
+                rem_counts[x] += 1
+            seq = list(hist_prefix)
+            out = []
+            ok = True
+            for _step in range(count):
+                cands = [i for i in range(n_choices) if rem_counts[i] > 0]
+                rng.shuffle(cands)
+                # Prefer candidates with higher remaining count to avoid end-of-sequence traps
+                cands.sort(key=lambda i: -rem_counts[i])
+                picked = None
+                for c in cands:
+                    seq.append(c)
+                    bad = _has_bad_run(seq, n_choices) if strict else (len(seq) >= 3 and seq[-1] == seq[-2] == seq[-3])
+                    seq.pop()
+                    if not bad:
+                        picked = c
+                        break
+                if picked is None:
+                    ok = False
+                    break
+                seq.append(picked)
+                out.append(picked)
+                rem_counts[picked] -= 1
+            if ok:
+                if counts is not None and len(counts) >= n_choices:
+                    for x in out:
+                        counts[x] += 1
+                return out
+
+    rng.shuffle(pool)
+    if counts is not None and len(counts) >= n_choices:
+        for x in pool:
+            counts[x] += 1
+    return pool
+
+
 def parse_mc(lines):
     """Q:/A) ... */Explain:/Section: blocks -> list of dicts."""
     qs, cur = [], None
@@ -440,6 +521,10 @@ class Ctx:
         self.legacy = legacy
         self.stats = None
         self.figure_phone = ""
+        self.quiz_history = []
+        self.quiz_counts = [0, 0, 0, 0]
+        self.check_history = []
+        self.check_counts = [0, 0, 0, 0]
 
 
 def body_blocks(body, ctx, lesson_no):
@@ -484,7 +569,10 @@ def body_blocks(body, ctx, lesson_no):
                     else "Drawn for Canadian invoices, expenses and GST/HST records." if "invoices-expenses-gst" in ctx.slug
                     else "Drawn to match Windows 11 and modern browsers." if "computer" in ctx.slug or "smartphone" in ctx.slug
                     else "A labelled drawing." if "english" in ctx.slug
-                    else "Drawn to match Excel for Microsoft 365."),
+                    else "Drawn to match Excel for Microsoft 365." if "excel" in ctx.slug
+                    else "Drawn to match PowerPoint for Microsoft 365 on Windows." if "powerpoint" in ctx.slug
+                    else "Drawn to match Microsoft Teams." if "teams" in ctx.slug
+                    else "A labelled drawing."),
             }
             # Course metadata may ask for a full-figure phone scroller instead of tight crops (Safety).
             if getattr(ctx, "figure_phone", "") == "scroll":
@@ -507,7 +595,16 @@ def body_blocks(body, ctx, lesson_no):
             chunk = []
             while j < len(lines) and lines[j].strip() != "!end":
                 chunk.append(lines[j]); j += 1
-            q = shuffle_q(parse_mc(chunk)[0], ctx.slug + cid)
+            q0 = parse_mc(chunk)[0]
+            nc = len(q0["choices"])
+            plan = getattr(ctx, "check_plan", None)
+            if plan is not None and nc == 4 and ctx.check_plan_i < len(plan):
+                ctarget = plan[ctx.check_plan_i]
+                ctx.check_plan_i += 1
+            else:
+                ctarget = balanced_targets(f"{ctx.slug}:check:{cid}", 1, nc, prev=ctx.check_history, counts=ctx.check_counts if nc == 4 else None)[0]
+            ctx.check_history.append(ctarget)
+            q = shuffle_q(q0, ctx.slug + cid, target=ctarget)
             choices = [{"id": c["id"], "text": c["text"]} for c in q["choices"]]
             blocks.append({
                 "type": "check", "id": cid, "prompt": q["prompt"], "choices": choices,
@@ -742,6 +839,36 @@ def slug_id(title):
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48]
 
 
+def plan_course_checks(slug, src, lesson_files):
+    """Plan every in-lesson !check answer slot across the whole course in one go.
+
+    Checks are usually one per lesson. Placing them one at a time with count=1 locks each
+    lesson to a single-letter pool, and when that letter would close a 4-step cycle the
+    relaxed pass lets the cycle through. Planning the full sequence once avoids that.
+    Returns None (old per-check behaviour) unless every check in the course has 4 choices."""
+    ncs = []
+    for f in lesson_files:
+        lines = re.sub(r"<!--.*?-->", "", open(os.path.join(src, f), encoding="utf8").read(), flags=re.S).splitlines()
+        in_section = False
+        i = 0
+        while i < len(lines):
+            s = lines[i].strip()
+            if s.startswith("## "):
+                in_section = s[3:].strip().startswith("Section:")
+            elif s.startswith("!check") and in_section:
+                j = i + 1
+                chunk = []
+                while j < len(lines) and lines[j].strip() != "!end":
+                    chunk.append(lines[j]); j += 1
+                qs = parse_mc(chunk)
+                ncs.append(len(qs[0]["choices"]) if qs else 4)
+                i = j
+            i += 1
+    if not ncs or any(nc != 4 for nc in ncs):
+        return None
+    return balanced_targets(f"{slug}:checks", len(ncs), 4)
+
+
 def parse_lesson(path, ctx, quiz):
     text = re.sub(r"<!--.*?-->", "", open(path, encoding="utf8").read(), flags=re.S)
     meta, text = front_matter(text)
@@ -798,9 +925,19 @@ def parse_lesson(path, ctx, quiz):
     for s in sections:
         s["minutes"] = max(2, round(s.get("words", 0) / HOURS_RULES["wpm"] + (HOURS_RULES["workedExampleMinutes"] if s.get("example") else 0) + (HOURS_RULES["selfCheckMinutes"] if s["id"] == "self-check" else 0)))
     quiz_out = []
+    quiz_n_choices = len(qlist[0]["choices"]) if qlist else 4
+    quiz_targets = balanced_targets(
+        f"{ctx.slug}:quiz:l{n}",
+        len(qlist),
+        quiz_n_choices,
+        prev=ctx.quiz_history,
+        counts=ctx.quiz_counts if quiz_n_choices == 4 else None,
+    )
     for qi, q in enumerate(qlist, 1):
         qid = f"l{n}-q{qi}"
-        q = dict(q) if ctx.slug == "forms-documents-canada" else shuffle_q(dict(q), ctx.slug + qid, target=(qi + n) )
+        t_idx = quiz_targets[qi - 1]
+        q = dict(q) if ctx.slug == "forms-documents-canada" else shuffle_q(dict(q), ctx.slug + qid, target=t_idx)
+        ctx.quiz_history.append("ABCDEF".index(q["answer"]))
         quiz_out.append({
             "id": qid, "prompt": q["prompt"], "choices": q["choices"],
             "answerHash": answer_hash(ctx.slug, qid, norm_choice(q["answer"])),
@@ -993,15 +1130,21 @@ def build(slug, private, with_bank=False):
     ctx.figure_phone = course_meta.get("figure-phone", "")
     lesson_files = sorted(f for f in os.listdir(src) if re.match(r"lesson-\d+\.md$", f))
     CELL_CHECKS.clear()
+    ctx.check_plan = plan_course_checks(slug, src, lesson_files)
+    ctx.check_plan_i = 0
     lessons = [parse_lesson(os.path.join(src, f), ctx, quiz) for f in lesson_files]
+    if ctx.check_plan is not None and ctx.check_plan_i != len(ctx.check_plan):
+        print(f"coursekit: warning: planned {len(ctx.check_plan)} checks but placed {ctx.check_plan_i}", file=sys.stderr)
     projects = parse_projects(os.path.join(src, "projects.md"), ctx)
     n_cells = check_cells(expected) if pmod else 0
     # exam bank
     sec_ids = {l["number"]: {s["id"]: s["title"] for s in l["sections"]} for l in lessons}
     bank = []
+    exam_n_choices = len(exam[0]["choices"]) if exam else 4
+    exam_targets = balanced_targets(f"{slug}:exam", len(exam), exam_n_choices)
     for i, q in enumerate(exam, 1):
         qid = f"x{i}"
-        q = dict(q) if slug == "forms-documents-canada" else shuffle_q(dict(q), slug + qid, target=i * 3 + 1)
+        q = dict(q) if slug == "forms-documents-canada" else shuffle_q(dict(q), slug + qid, target=exam_targets[i - 1])
         n = q["lesson"]
         sid = q.get("section") or ""
         if sid and sid not in sec_ids[n]:
