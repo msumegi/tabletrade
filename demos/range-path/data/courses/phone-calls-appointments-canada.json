@@ -179,15 +179,15 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "Try to memorize three different dates without a pen nearby."
+                  "text": "Write down your reason and two open times, and find your health card during the call."
                 },
                 {
                   "id": "B",
-                  "text": "Wait until the clerk asks for your address before looking for your wallet."
+                  "text": "Look up the clinic's phone number and wait to see what the clerk asks for."
                 },
                 {
                   "id": "C",
-                  "text": "Stand near a busy street with speakerphone turned all the way up."
+                  "text": "Call from a quiet room, and ask the clerk to repeat each date slowly."
                 },
                 {
                   "id": "D",
@@ -253,19 +253,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Your key facts and open times are right in front of you so you stay calm."
+              "text": "Your key facts and open times are in front of you."
             },
             {
               "id": "B",
-              "text": "It lets you skip saying your name when the office answers."
+              "text": "It lets you skip saying your name when the front desk answers the phone."
             },
             {
               "id": "C",
-              "text": "It makes your phone battery last three extra days."
+              "text": "It means the office will call you back before you have to dial."
             },
             {
               "id": "D",
-              "text": "It stops the other person from asking any questions."
+              "text": "It stops the other person from asking you any follow-up questions."
             }
           ],
           "answerHash": "a4468637c9185fd4ac4f2803",
@@ -277,7 +277,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Three old restaurant menus."
+              "text": "A pen and paper, even if your health card is still in another room."
             },
             {
               "id": "B",
@@ -285,7 +285,7 @@
             },
             {
               "id": "C",
-              "text": "Your neighbour's shopping list from last month."
+              "text": "Your calendar and your health card, but you can look up the phone number later."
             },
             {
               "id": "D",
@@ -301,19 +301,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Speakerphone does not work anywhere in Canada."
+              "text": "Speakerphone makes your voice louder, so the office can hear you from farther away."
             },
             {
               "id": "B",
-              "text": "Earbuds change the clinic's phone number automatically."
+              "text": "Earbuds let you keep the call private, but they make it harder to write notes."
             },
             {
               "id": "C",
-              "text": "Both hands stay free to write notes and private details stay harder for others to hear."
+              "text": "Your hands stay free and private details are harder to overhear."
             },
             {
               "id": "D",
-              "text": "Earbuds automatically book appointments for you without talking."
+              "text": "Earbuds connect the call faster, which helps when the office line is busy."
             }
           ],
           "answerHash": "6c65d08d72893e4bd7fe1ec0",
@@ -329,7 +329,7 @@
             },
             {
               "id": "B",
-              "text": "While sitting on a busy public bus."
+              "text": "While sitting on a busy public bus on your way to the clinic."
             },
             {
               "id": "C",
@@ -337,7 +337,7 @@
             },
             {
               "id": "D",
-              "text": "While standing in a crowded grocery store line."
+              "text": "While standing in a crowded grocery store line after work."
             }
           ],
           "answerHash": "92afb3b7a3812ee7023d50ac",
@@ -349,15 +349,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Only the word \"Hello\" with nothing else."
+              "text": "Only the word \"Hello\" and then wait for the dentist to ask."
             },
             {
               "id": "B",
-              "text": "Your banking PIN and Social Insurance Number."
+              "text": "Your full dental history, starting with your first visit as a child."
             },
             {
               "id": "C",
-              "text": "A three-page life story starting from childhood."
+              "text": "A long story about how your tooth started hurting last month."
             },
             {
               "id": "D",
@@ -373,7 +373,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Right beside a loud washing machine on spin cycle."
+              "text": "Right beside a loud washing machine so you can finish the laundry."
             },
             {
               "id": "B",
@@ -381,11 +381,11 @@
             },
             {
               "id": "C",
-              "text": "In a crowded food court during lunch rush."
+              "text": "In a crowded food court, where you can sit down while you wait on hold."
             },
             {
               "id": "D",
-              "text": "Next to a busy highway so you can get fresh air."
+              "text": "Outside next to a busy road, so the call does not disturb anyone at home."
             }
           ],
           "answerHash": "66aa1d6a6a09098df45ad89a",
@@ -605,7 +605,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "When you have a mild cold and want a nurse's advice at night."
+              "text": "When you have a mild cold or cough and want advice from a nurse late at night, before a clinic opens in the morning."
             },
             {
               "id": "B",
@@ -613,11 +613,11 @@
             },
             {
               "id": "C",
-              "text": "When you want to ask about local library hours."
+              "text": "When you want to ask a nurse whether a cough needs a clinic visit."
             },
             {
               "id": "D",
-              "text": "When a streetlight is burned out in a city park."
+              "text": "When you need to find a food bank, housing help, or a community program nearby."
             }
           ],
           "answerHash": "c8b573529313dd329ba16151",
@@ -629,11 +629,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Emergency fire trucks for house fires."
+              "text": "Emergency fire crews and ambulances for urgent situations."
             },
             {
               "id": "B",
-              "text": "City garbage pickup and snow-clearing requests."
+              "text": "City services such as pothole repairs and missed garbage pickup."
             },
             {
               "id": "C",
@@ -641,7 +641,7 @@
             },
             {
               "id": "D",
-              "text": "Free taxi rides to the airport."
+              "text": "Community referrals to food banks, housing help, and local programs."
             }
           ],
           "answerHash": "9a58b602d6fb62a1d2c2f0e2",
@@ -681,15 +681,15 @@
             },
             {
               "id": "B",
-              "text": "Talking to a hospital nurse about a fever."
+              "text": "Talking to a registered nurse about a fever, a cough, or another health worry in the evening."
             },
             {
               "id": "C",
-              "text": "Reporting a house fire in progress."
+              "text": "Reporting a house fire or another emergency that is happening now."
             },
             {
               "id": "D",
-              "text": "Filing federal income taxes with the CRA."
+              "text": "Finding community programs such as food banks and newcomer support."
             }
           ],
           "answerHash": "49bd5d77c5cf4b2a0ba877ce",
@@ -701,11 +701,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "A long story about what happened last week before mentioning the address."
+              "text": "A long story about what happened last week, before you mention the address."
             },
             {
               "id": "B",
-              "text": "Your postal code spelled backward."
+              "text": "Your full name, your date of birth, and your Alberta Health Care number, so the operator can find your records."
             },
             {
               "id": "C",
@@ -713,7 +713,7 @@
             },
             {
               "id": "D",
-              "text": "Your favourite hobby and how long you have lived in Canada."
+              "text": "The names of the people with you and how long you have lived in the town."
             }
           ],
           "answerHash": "7ded16f15dbf0862ae987ab3",
@@ -737,7 +737,7 @@
             },
             {
               "id": "D",
-              "text": "Say \"Interpreter, please\" and state your language clearly."
+              "text": "Say \"Interpreter, please\" and name your language."
             }
           ],
           "answerHash": "fcf386a42f820c89827b1e27",
@@ -893,11 +893,11 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "\"Tell me right now about all the shoes you sell.\""
+                  "text": "\"Hello, I was wondering, if you have a minute, whether you might have winter boots.\""
                 },
                 {
                   "id": "B",
-                  "text": "\"Winter boots. Do you have them?\""
+                  "text": "\"Hi, do you have winter boots? I need them before the snow comes.\""
                 },
                 {
                   "id": "C",
@@ -905,7 +905,7 @@
                 },
                 {
                   "id": "D",
-                  "text": "\"Sorry to bother you for ten minutes, I hope your day is fine, maybe I need boots.\""
+                  "text": "\"Sorry to bother you, I hope your day is fine, maybe I need boots.\""
                 }
               ],
               "answerHash": "1919e9da0d21979a3c8857e8",
@@ -967,11 +967,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Shouting, hanging up, and texting later."
+              "text": "Greeting, a long explanation of your background, and hanging up."
             },
             {
               "id": "B",
-              "text": "Asking ten unrelated questions before saying hello."
+              "text": "Greeting, several unrelated questions, and then your reason."
             },
             {
               "id": "C",
@@ -979,7 +979,7 @@
             },
             {
               "id": "D",
-              "text": "Reading a long essay, skipping your name, and staying silent."
+              "text": "Saying your reason first, greeting the clerk, and staying on the line."
             }
           ],
           "answerHash": "8da738deae428666502f5a87",
@@ -991,19 +991,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "It gives the clerk a moment to open your file or screen before asking the next question."
+              "text": "It gives the clerk a moment to open your file."
             },
             {
               "id": "B",
-              "text": "It turns off the automated phone recorder."
+              "text": "It gives the automated phone menu time to repeat the choices."
             },
             {
               "id": "C",
-              "text": "It forces the clerk to transfer you to another building."
+              "text": "It lets the clerk transfer you to the right department first."
             },
             {
               "id": "D",
-              "text": "It makes the clerk think the phone line has disconnected."
+              "text": "It shows the clerk that you have finished the call and want to hang up."
             }
           ],
           "answerHash": "d564989c6da68389aad89ffc",
@@ -1015,15 +1015,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Hanging up immediately the second you hear the time."
+              "text": "Hanging up right after you hear the time, without saying goodbye."
             },
             {
               "id": "B",
-              "text": "\"Okay, stop talking now.\""
+              "text": "\"Okay, thanks. I will call again if I forget the time.\""
             },
             {
               "id": "C",
-              "text": "\"I am done with you.\""
+              "text": "\"That is everything. You can hang up now.\""
             },
             {
               "id": "D",
@@ -1043,7 +1043,7 @@
             },
             {
               "id": "B",
-              "text": "\"Closing time. Tell me now.\""
+              "text": "\"Closing time. Tell me now, please, I am in a hurry.\""
             },
             {
               "id": "C",
@@ -1051,7 +1051,7 @@
             },
             {
               "id": "D",
-              "text": "Staying completely silent until the librarian hangs up."
+              "text": "Staying silent for a moment after the librarian answers, then asking the librarian to guess your question."
             }
           ],
           "answerHash": "1153b5d6acb5084acd2f75a4",
@@ -1063,19 +1063,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Guess silently without checking whether you heard correctly."
+              "text": "Write down the time quickly without checking whether you heard it correctly."
             },
             {
               "id": "B",
-              "text": "Ask them to mail you a handwritten letter instead."
+              "text": "Ask them to send you a text message with the time so you can check it later."
             },
             {
               "id": "C",
-              "text": "Repeat the key detail back briefly (\"Seven o'clock tonight, right?\") to confirm."
+              "text": "Repeat the key detail back briefly to confirm it."
             },
             {
               "id": "D",
-              "text": "Dial 911 to double-check the store hours."
+              "text": "Ask them to repeat your name and phone number before you say goodbye."
             }
           ],
           "answerHash": "4b911f5b1bddf6ed9b378d35",
@@ -1087,7 +1087,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "It makes your phone microphone louder by 50 decibels."
+              "text": "It makes your voice louder, so the other person can hear you more clearly."
             },
             {
               "id": "B",
@@ -1095,11 +1095,11 @@
             },
             {
               "id": "C",
-              "text": "It changes your phone number on caller ID."
+              "text": "It slows down your speech, which can make you sound unsure of yourself."
             },
             {
               "id": "D",
-              "text": "It stops automated phone trees from playing."
+              "text": "It makes no difference, because the listener cannot see your face."
             }
           ],
           "answerHash": "e30093ec1704fe685e4940ed",
@@ -1208,7 +1208,7 @@
           "blocks": [
             {
               "type": "prose",
-              "html": "<p>Canadian postal codes always follow one pattern: <strong>Letter-Number-Letter</strong>, short pause, <strong>Number-Letter-Number</strong> (for example, <strong>T0C 0X0</strong>). Always pause in the middle and say <strong>\"zero\"</strong> (not the letter \"O\") for the number 0.</p><p>For email addresses, speak each sign by its plain name:</p><ul><li><strong>@</strong> = <strong>\"at\"</strong></li><li><strong>.</strong> = <strong>\"dot\"</strong></li><li><strong>-</strong> = <strong>\"dash\"</strong></li><li><strong>_</strong> = <strong>\"underscore\"</strong></li></ul><p>Say <strong>\"all small letters\"</strong> or <strong>\"all lowercase\"</strong> at the start if there are no capitals.</p>"
+              "html": "<p>Canadian postal codes always follow one pattern: <strong>Letter-Number-Letter</strong>, short pause, <strong>Number-Letter-Number</strong> (for example, <strong>T0C 0X0</strong>). Always pause in the middle and say <strong>\"zero\"</strong> (not the letter \"O\") for the number 0.</p><p>For email addresses, speak each sign by its plain name:</p><ul><li>Say <strong>\"at\"</strong> for <strong>@</strong>.</li><li>Say <strong>\"dot\"</strong> for the dot (<strong>.</strong>).</li><li>Say <strong>\"dash\"</strong> for <strong>-</strong>.</li><li>Say <strong>\"underscore\"</strong> for <strong>_</strong>.</li></ul><p>Say <strong>\"all small letters\"</strong> or <strong>\"all lowercase\"</strong> at the start if there are no capitals.</p>"
             }
           ],
           "minutes": 2
@@ -1243,15 +1243,15 @@
                 },
                 {
                   "id": "B",
-                  "text": "Say \"M as in Maple\" or \"M as in Mary.\""
+                  "text": "Say \"M as in Maple\" or \"M as in Mary\" so the clerk hears the difference."
                 },
                 {
                   "id": "C",
-                  "text": "Skip spelling your name and tell the clerk to guess."
+                  "text": "Say the letter \"M\" again, louder and slower, without adding an example word."
                 },
                 {
                   "id": "D",
-                  "text": "Spell your entire first and last name twice as fast."
+                  "text": "Spell your first name first, then spell your last name again slowly and clearly."
                 }
               ],
               "answerHash": "f715bf66ea60f07bc0c232ea",
@@ -1313,19 +1313,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "People in Canada use a completely different alphabet on the phone."
+              "text": "People often say those letters too quickly when they spell on the phone."
             },
             {
               "id": "B",
-              "text": "Those letters are not used in Alberta names."
+              "text": "Those letters are used less often in names, so clerks do not expect them."
             },
             {
               "id": "C",
-              "text": "Canadian phones delete every second letter you say."
+              "text": "Phone lines drop quiet letters, so clerks fill in the gaps by guessing."
             },
             {
               "id": "D",
-              "text": "Phone audio cuts off some sharp sounds, making those letters sound very similar."
+              "text": "Phone audio cuts off some sharp sounds, so those letters sound alike."
             }
           ],
           "answerHash": "c9d01587f141706d28ca3988",
@@ -1341,15 +1341,15 @@
             },
             {
               "id": "B",
-              "text": "Say \"B as in Boy\" or \"B as in Book.\""
+              "text": "Say \"B as in Boy\" or \"B as in Book\" so the clerk hears the right letter."
             },
             {
               "id": "C",
-              "text": "Skip the letter and hope the clerk guesses it."
+              "text": "Say the letter \"B\" two or three times slowly, without adding a word."
             },
             {
               "id": "D",
-              "text": "Repeat \"B-P-D-V\" quickly five times."
+              "text": "Spell your whole name again from the start, saying each letter once."
             }
           ],
           "answerHash": "41abb3dd4c8cd2ec7c90d500",
@@ -1361,19 +1361,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Only the first two characters, leaving the rest blank."
+              "text": "Letter by letter with no pause, and say \"oh\" for each number 0."
             },
             {
               "id": "B",
-              "text": "All six characters rushed together in one fast breath, saying \"oh\" for 0."
+              "text": "In two groups of three, but say the second group first so the clerk checks it."
             },
             {
               "id": "C",
-              "text": "Backward from right to left."
+              "text": "One character at a time, spelling out the word \"zero\" for each 0."
             },
             {
               "id": "D",
-              "text": "In two groups of three with a short pause in the middle, saying \"zero\" for the number 0."
+              "text": "In two groups of three with a short pause, saying \"zero\" for 0."
             }
           ],
           "answerHash": "07fec26e490d77022abb4dd5",
@@ -1385,7 +1385,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Say \"circle-A\" for @ and \"period-mark-space\" for ."
+              "text": "Say \"at sign\" for @, \"period\" for ., and \"hyphen\" for -."
             },
             {
               "id": "B",
@@ -1393,11 +1393,11 @@
             },
             {
               "id": "C",
-              "text": "Spell out the word \"symbol\" for every mark."
+              "text": "Spell out the word \"symbol\" before each mark in the address."
             },
             {
               "id": "D",
-              "text": "Leave out all symbols so the clerk types one long word."
+              "text": "Skip the symbols, because the clerk can guess where they go."
             }
           ],
           "answerHash": "0c58dfeaa29a538bd1b907df",
@@ -1409,7 +1409,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "\"M as in Maple, I, double L, E, R.\""
+              "text": "\"M as in Maple, I, double L, E, R,\" saying \"double L\" for the two L's."
             },
             {
               "id": "B",
@@ -1417,11 +1417,11 @@
             },
             {
               "id": "C",
-              "text": "\"M-I-L-E-R\" and hope they add a second L."
+              "text": "\"M-I-L-E-R,\" and then add that the name has one more letter."
             },
             {
               "id": "D",
-              "text": "Spell only the first letter and stop."
+              "text": "\"M as in Maple, I, L, E, R,\" said slowly so the clerk can catch it."
             }
           ],
           "answerHash": "8e3e20490886da080a5376e3",
@@ -1433,7 +1433,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Because lowercase letters cost less to send."
+              "text": "Because lowercase letters are easier for the clerk to type on a keyboard."
             },
             {
               "id": "B",
@@ -1441,11 +1441,11 @@
             },
             {
               "id": "C",
-              "text": "So the listener knows not to waste time asking which letters are capital."
+              "text": "So the listener knows there are no capital letters to ask about."
             },
             {
               "id": "D",
-              "text": "Because capital letters break Canadian phone lines."
+              "text": "Because the clerk needs to know whether your email uses numbers."
             }
           ],
           "answerHash": "68ffe16e166dd78f11743daf",
@@ -1578,7 +1578,7 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "Say \"Okay, thanks\" and try to look up the street later by guessing."
+                  "text": "Say \"Okay, thanks\" and look up the street number on the clinic website later."
                 },
                 {
                   "id": "B",
@@ -1586,11 +1586,11 @@
                 },
                 {
                   "id": "C",
-                  "text": "Stay silent for twenty seconds until they hang up."
+                  "text": "Ask the clerk to repeat the whole appointment time and address from the start."
                 },
                 {
                   "id": "D",
-                  "text": "Hang up and call back an hour later hoping someone slower answers."
+                  "text": "Write down the street name and ask for the street number when you arrive at the clinic."
                 }
               ],
               "answerHash": "995663451b550f939be75cdc",
@@ -1652,19 +1652,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Pretend you understood and show up on a random day."
+              "text": "Pretend you understood, then call back later to ask for the details."
             },
             {
               "id": "B",
-              "text": "Hang up immediately without saying goodbye."
+              "text": "Hang up and call again, hoping the next clerk speaks more slowly."
             },
             {
               "id": "C",
-              "text": "Say \"Okay, thanks\" and guess the room number later."
+              "text": "Say \"Okay, thanks\" and write down the date and room number from memory."
             },
             {
               "id": "D",
-              "text": "Ask politely: \"Sorry, could you speak a bit slower, please? I am writing it down.\""
+              "text": "Ask politely: \"Sorry, could you speak a bit slower, please?\""
             }
           ],
           "answerHash": "449a692f561a48fd31c77d9b",
@@ -1680,15 +1680,15 @@
             },
             {
               "id": "B",
-              "text": "Saying \"What?\" disconnects most Canadian cell phones."
+              "text": "Saying \"What?\" can sound impatient, so the clerk may repeat the message from the start."
             },
             {
               "id": "C",
-              "text": "It makes the phone call last ten minutes longer."
+              "text": "It makes the call shorter, because the clerk repeats less information."
             },
             {
               "id": "D",
-              "text": "Clerks are only allowed to repeat street numbers, never times."
+              "text": "Clerks can repeat street numbers more easily than dates or times."
             }
           ],
           "answerHash": "65b6e35f9e7d9edadfcc3f0d",
@@ -1700,15 +1700,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Guess 50 because it is a bigger number."
+              "text": "Guess 50, because people usually say the bigger number more clearly."
             },
             {
               "id": "B",
-              "text": "Ask them to mail you a map of the whole city."
+              "text": "Ask them to repeat the whole address slowly from the beginning."
             },
             {
               "id": "C",
-              "text": "Say nothing and knock on both doors later."
+              "text": "Write down both numbers and check which one is right when you arrive."
             },
             {
               "id": "D",
@@ -1728,15 +1728,15 @@
             },
             {
               "id": "B",
-              "text": "\"I hope you wrote the right day down.\""
+              "text": "\"I hope you wrote the right day down for me.\""
             },
             {
               "id": "C",
-              "text": "\"Tell me again from the very beginning.\""
+              "text": "\"Tell me the time again from the very beginning.\""
             },
             {
               "id": "D",
-              "text": "\"I will guess the time tomorrow.\""
+              "text": "\"Okay, I will check the time on your website later.\""
             }
           ],
           "answerHash": "ca247954b97ceadb3e929a01",
@@ -1748,19 +1748,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "It asks the clerk to stop talking completely for five minutes."
+              "text": "It asks the clerk to stop talking until you have found a pen and paper."
             },
             {
               "id": "B",
-              "text": "It tells the clerk to switch to an automated phone menu."
+              "text": "It tells the clerk that you would like them to repeat everything twice."
             },
             {
               "id": "C",
-              "text": "It explains why you need a slower pace, so almost everyone naturally slows down for you."
+              "text": "It explains why you need a slower pace, so most people slow down."
             },
             {
               "id": "D",
-              "text": "It signals that you want to end the call right away."
+              "text": "It signals that you are ready to end the call as soon as they finish."
             }
           ],
           "answerHash": "c0137be578528d0c38e7f17a",
@@ -1772,19 +1772,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Only if you call before noon."
+              "text": "Yes, if you ask before noon, when offices are busiest."
             },
             {
               "id": "B",
-              "text": "No — it is completely normal and respected because it prevents mistakes."
+              "text": "No, it is normal and polite because it prevents mistakes."
             },
             {
               "id": "C",
-              "text": "Yes — Canadians never ask anyone to repeat anything on the phone."
+              "text": "Yes, because repeating a detail makes the clerk think you were not listening."
             },
             {
               "id": "D",
-              "text": "Only if you use a landline phone."
+              "text": "Only if you ask more than once during the same call."
             }
           ],
           "answerHash": "8a60b047c544c4dc9ac8eb16",
@@ -1917,11 +1917,11 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "Hang up and never call back."
+                  "text": "Stay on hold for 40 minutes, so you do not lose your place in line."
                 },
                 {
                   "id": "B",
-                  "text": "Press random buttons until the line drops."
+                  "text": "Hang up and call back later in the day, when the wait may be shorter."
                 },
                 {
                   "id": "C",
@@ -1929,7 +1929,7 @@
                 },
                 {
                   "id": "D",
-                  "text": "Leave your phone on mute in another room after asking for a callback."
+                  "text": "Press 1 for the callback, then turn your ringer off so calls do not interrupt you."
                 }
               ],
               "answerHash": "4d4bfaf85d08265482cde006",
@@ -1991,11 +1991,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Your camera app so you can take photos of the wall."
+              "text": "Your contacts list, so you can check that you dialled the right office before the menu starts."
             },
             {
               "id": "B",
-              "text": "A video game with loud sound effects."
+              "text": "Your calendar app, so you can see which day you want to book."
             },
             {
               "id": "C",
@@ -2003,7 +2003,7 @@
             },
             {
               "id": "D",
-              "text": "Airplane mode turned on."
+              "text": "Your notes app, so you can write down the menu choices as you hear them."
             }
           ],
           "answerHash": "aca9383700e61b16f9f4ba0e",
@@ -2015,19 +2015,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Hang up and throw away your appointment card."
+              "text": "Hang up and call back later, when it is quieter outside."
             },
             {
               "id": "B",
-              "text": "Stay on the line and wait for the menu to repeat (or press the repeat number like 9)."
+              "text": "Stay on the line and wait for the menu to repeat."
             },
             {
               "id": "C",
-              "text": "Press 1, 2, 3, and 4 all at once."
+              "text": "Press the number you think you heard and explain the mistake later."
             },
             {
               "id": "D",
-              "text": "Shout loudly into the microphone until the truck leaves."
+              "text": "Press 0 right away to reach a person, even if the menu has not finished."
             }
           ],
           "answerHash": "2cb635abe453ff0bd4e7f988",
@@ -2039,7 +2039,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Pressing the red hang-up button five times."
+              "text": "Staying silent until the recording ends and the call goes to voicemail."
             },
             {
               "id": "B",
@@ -2047,11 +2047,11 @@
             },
             {
               "id": "C",
-              "text": "Typing your postal code into the keypad randomly."
+              "text": "Pressing the repeat number, such as 9, until a person answers."
             },
             {
               "id": "D",
-              "text": "Turning your phone volume all the way down to zero."
+              "text": "Pressing the star key to go back to the start of the menu."
             }
           ],
           "answerHash": "2a7714ce136396d3784936d5",
@@ -2063,15 +2063,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Call back five more times from the same phone right away."
+              "text": "Keep your phone nearby, but turn the ringer off so the callback is not missed."
             },
             {
               "id": "B",
-              "text": "Put your phone on silent in another room for two hours."
+              "text": "Put your phone on silent in another room and check for missed calls later."
             },
             {
               "id": "C",
-              "text": "Stay on the line shouting \"Hello?\" for 35 minutes anyway."
+              "text": "Stay on the line in case the callback offer does not work."
             },
             {
               "id": "D",
@@ -2087,11 +2087,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Because pressing a number early turns off your phone."
+              "text": "Because pressing a number early can send you back to the start of the menu or to the wrong department."
             },
             {
               "id": "B",
-              "text": "Because option 1 is always a wrong trap."
+              "text": "Because the first option is usually for a different department than yours."
             },
             {
               "id": "C",
@@ -2099,7 +2099,7 @@
             },
             {
               "id": "D",
-              "text": "Because phone trees charge a fee if you press a button too soon."
+              "text": "Because the menu may offer a callback after it lists the choices."
             }
           ],
           "answerHash": "06cef580b9e2b5ef2f5e38bb",
@@ -2115,15 +2115,15 @@
             },
             {
               "id": "B",
-              "text": "You accidentally called a radio station."
+              "text": "You pressed the wrong number and the call is being sent to voicemail."
             },
             {
               "id": "C",
-              "text": "The office is permanently closed forever."
+              "text": "The office is closed, and the recording will tell you the opening hours."
             },
             {
               "id": "D",
-              "text": "Your call failed and you must hang up immediately."
+              "text": "The menu is about to repeat, so listen again for your choice."
             }
           ],
           "answerHash": "7855abb32ba5dfbf0c4f45bb",
@@ -2204,7 +2204,7 @@
           "blocks": [
             {
               "type": "prose",
-              "html": "<p>Before you call a doctor's office, dentist, or drug store in Alberta, put three items on the table: your <strong>Alberta Health Care card</strong>, your <strong>calendar</strong>, and any <strong>pill bottle</strong> you need to refill.</p><p>Keep your reason short and clear. You do not need to tell the front desk your whole health story. Simple lines like <strong>\"I would like to book a check-up,\" \"I have a toothache,\"</strong> or <strong>\"I need a refill for my prescription\"</strong> are enough for them to find the right time slot.</p>"
+              "html": "<p>Before you call a doctor's office, dentist, or drug store in Alberta, get three items ready. Put these on the table: your <strong>Alberta Health Care card</strong>, your <strong>calendar</strong>, and any <strong>pill bottle</strong> you need to refill.</p><p>Keep your reason short and clear. Do not tell your whole health story. Simple lines are enough. For example: <strong>\"I would like to book a check-up.\"</strong> <strong>\"I have a toothache.\"</strong> <strong>\"I need a refill for my prescription.\"</strong> These help them find the right time slot.</p>"
             },
             {
               "type": "figure",
@@ -2225,7 +2225,7 @@
           "blocks": [
             {
               "type": "prose",
-              "html": "<p>If you feel more safe talking about health in your home language, you can ask for help! Alberta Health Services clinics and Health Link 811 offer free phone interpreters in many languages.</p><p>Say clearly: <strong>\"May I have a free phone interpreter in [your language], please?\"</strong> Give them a moment to connect the interpreter on the line. It is your right to understand your own health care clearly.</p><p><em>Note: This lesson is plain English practice, not medical advice. For urgent health symptoms, call Health Link 811, or call 911 in an emergency.</em></p>"
+              "html": "<p>If you feel safer talking about health in your home language, you can ask for help! Alberta Health Services clinics and Health Link 811 offer free phone interpreters in many languages.</p><p>Say clearly: <strong>\"May I have a free phone interpreter in [your language], please?\"</strong> Give them a moment to connect the interpreter on the line. It is your right to understand your own health care clearly.</p><p><em>Note: This lesson is plain English practice, not medical advice. For urgent health symptoms, call Health Link 811, or call 911 in an emergency.</em></p>"
             }
           ],
           "minutes": 2
@@ -2260,15 +2260,15 @@
                 },
                 {
                   "id": "B",
-                  "text": "The colour of the plastic cap."
+                  "text": "The pharmacy's phone number and address printed on the label."
                 },
                 {
                   "id": "C",
-                  "text": "The day of the week you bought the bottle."
+                  "text": "The date the prescription was filled, printed on the label."
                 },
                 {
                   "id": "D",
-                  "text": "The name of the street where you used to live five years ago."
+                  "text": "The doctor's name and the name of the medicine on the label."
                 }
               ],
               "answerHash": "1e3f17a559cd0843b106d229",
@@ -2334,15 +2334,15 @@
             },
             {
               "id": "B",
-              "text": "A grocery receipt, a bus ticket, and a cookbook."
+              "text": "Your Alberta Health Care card, a pen, and a list of questions for the doctor."
             },
             {
               "id": "C",
-              "text": "Three different television remotes."
+              "text": "Your calendar, your pharmacy receipt, and your list of allergies."
             },
             {
               "id": "D",
-              "text": "Your passport photo from ten years ago and a flashlight."
+              "text": "Your Alberta Health Care card and your calendar, but leave pill bottles at home."
             }
           ],
           "answerHash": "745a6adcc95735b6e1e791da",
@@ -2354,15 +2354,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "A 15-minute lecture about your neighbour's illness."
+              "text": "A full explanation of when the problem started and what you have tried."
             },
             {
               "id": "B",
-              "text": "Every single symptom you have ever had since childhood."
+              "text": "Every symptom you have had, so the clerk can choose the right doctor."
             },
             {
               "id": "C",
-              "text": "None at all — refuse to say why you are calling."
+              "text": "None at all, because the clerk will ask the doctor to call you back."
             },
             {
               "id": "D",
@@ -2378,15 +2378,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Hang up and avoid seeing a doctor completely."
+              "text": "Ask a family member to join the call and translate for you."
             },
             {
               "id": "B",
-              "text": "Whisper in another language until the clerk guesses."
+              "text": "Ask the clerk to speak more slowly and repeat each detail twice."
             },
             {
               "id": "C",
-              "text": "Pay a stranger on the street to make the call for you."
+              "text": "Book the visit online so you do not need to talk on the phone."
             },
             {
               "id": "D",
@@ -2406,15 +2406,15 @@
             },
             {
               "id": "B",
-              "text": "The barcode on your grocery bag."
+              "text": "The pharmacy's phone number printed on the bottle label."
             },
             {
               "id": "C",
-              "text": "The clinic's street postal code."
+              "text": "The expiry date printed near the bottom of the label."
             },
             {
               "id": "D",
-              "text": "The number of pills left inside the cap."
+              "text": "The name of the doctor who wrote the prescription."
             }
           ],
           "answerHash": "52b3d5cf21aec4dfa99740dc",
@@ -2426,11 +2426,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Because Canadian clocks do not have morning hours."
+              "text": "Because clinics book morning and afternoon visits with different doctors."
             },
             {
               "id": "B",
-              "text": "Because dentists never accept morning appointments."
+              "text": "Because the clerk may have said the time in a different time zone."
             },
             {
               "id": "C",
@@ -2438,7 +2438,7 @@
             },
             {
               "id": "D",
-              "text": "Because clinics are only open at midnight."
+              "text": "Because the clinic needs to know when you can pick up a prescription."
             }
           ],
           "answerHash": "c6da14e1267fd49b5211f5a9",
@@ -2450,7 +2450,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Only the day of the week without the time."
+              "text": "The day of the week, the time, and the name of the clerk who booked you."
             },
             {
               "id": "B",
@@ -2458,11 +2458,11 @@
             },
             {
               "id": "C",
-              "text": "The colour of the waiting room chairs, the clerk's birthday, the weather, and the Wi-Fi password."
+              "text": "The date, the time, the clinic's phone number, and the parking instructions."
             },
             {
               "id": "D",
-              "text": "Nothing — just hang up right after saying hello."
+              "text": "The doctor's name, the clinic address, and the cost of the visit."
             }
           ],
           "answerHash": "3f92e3d14ada29c5c8ce1b86",
@@ -2595,15 +2595,15 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "Simply skip the visit and hope the dentist forgets."
+                  "text": "Wait until the day before the visit, then call to see if the schedule changed again."
                 },
                 {
                   "id": "B",
-                  "text": "Wait until two hours after the missed time to call and apologize."
+                  "text": "Call the dentist office after the appointment time to explain and rebook."
                 },
                 {
                   "id": "C",
-                  "text": "Send a friend in your place without telling the clinic."
+                  "text": "Send a message through a friend who is also a patient at the clinic."
                 },
                 {
                   "id": "D",
@@ -2669,7 +2669,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "5 minutes after the appointment has already passed."
+              "text": "At least one week ahead, so the office can fill the spot."
             },
             {
               "id": "B",
@@ -2677,11 +2677,11 @@
             },
             {
               "id": "C",
-              "text": "No notice is ever needed in Canada."
+              "text": "No notice is needed, as long as you call before the visit starts."
             },
             {
               "id": "D",
-              "text": "3 weeks after you skipped the visit."
+              "text": "On the same day, but only before the office opens in the morning."
             }
           ],
           "answerHash": "88e8854de71f840365125cc6",
@@ -2693,11 +2693,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "A bus pass for riding to the clinic."
+              "text": "A fee you pay when you book an appointment by phone."
             },
             {
               "id": "B",
-              "text": "A discount on your next dental cleaning."
+              "text": "A small charge added to your bill when you reschedule a visit about a week ahead of time."
             },
             {
               "id": "C",
@@ -2705,7 +2705,7 @@
             },
             {
               "id": "D",
-              "text": "A free gift given to patients who arrive early."
+              "text": "A deposit you pay at the first visit and get back later."
             }
           ],
           "answerHash": "8eecb404a5cda288a0da16a2",
@@ -2717,7 +2717,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Say nothing and simply skip Thursday."
+              "text": "\"Hello, this is Mateo. I am not able to come on Thursday at 2:00 p.m. because my work shift changed. Can someone call me back later to rebook?\""
             },
             {
               "id": "B",
@@ -2725,11 +2725,11 @@
             },
             {
               "id": "C",
-              "text": "Call on Friday morning to say you skipped Thursday."
+              "text": "\"Hello, my name is Mateo. I have to cancel Thursday. Thank you.\""
             },
             {
               "id": "D",
-              "text": "\"I am not coming Thursday. Figure it out yourself.\""
+              "text": "\"Hi, my work shift changed, so I need a different day sometime.\""
             }
           ],
           "answerHash": "29067a2a83331bdce572eb10",
@@ -2745,15 +2745,15 @@
             },
             {
               "id": "B",
-              "text": "Send a postcard in the mail a week later."
+              "text": "Wait until 8:30 a.m. and call then, even if you might reach voicemail."
             },
             {
               "id": "C",
-              "text": "Do nothing because it is already less than 24 hours away."
+              "text": "Call at 9:00 a.m., when your appointment starts, and explain that you are sick."
             },
             {
               "id": "D",
-              "text": "Wait until next Tuesday to mention that you missed it."
+              "text": "Send a text to a friend who goes to the same clinic and ask them to tell the office that you are sick today."
             }
           ],
           "answerHash": "7a81004a96e66d4943e1cbe6",
@@ -2765,11 +2765,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Forget the new time and call back five times that afternoon."
+              "text": "Write down the new date, but keep the old date in case the office changes it."
             },
             {
               "id": "B",
-              "text": "Leave both dates unmarked so you can guess later."
+              "text": "Leave both dates unmarked and check with the office again the day before."
             },
             {
               "id": "C",
@@ -2777,7 +2777,7 @@
             },
             {
               "id": "D",
-              "text": "Throw your calendar away so you do not see the old time."
+              "text": "Wait until the evening, then write the new date from memory."
             }
           ],
           "answerHash": "e592c6ed8d65d2b8cc05518a",
@@ -2789,15 +2789,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Yes — you must send a signed letter from three neighbours."
+              "text": "Yes, the office needs a full explanation before it can cancel the visit."
             },
             {
               "id": "B",
-              "text": "No — you should refuse to even give your name."
+              "text": "No, but you should give your date of birth and health card number instead."
             },
             {
               "id": "C",
-              "text": "Yes — you must explain every detail of your personal life for ten minutes."
+              "text": "Yes, you should explain every detail so the office can decide if it is urgent."
             },
             {
               "id": "D",
@@ -2934,11 +2934,11 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "Say nothing and hope your supervisor does not notice you arriving at 8:15."
+                  "text": "Wait until you arrive at work at 8:15 a.m., then explain the snow and bus delay to your supervisor in person."
                 },
                 {
                   "id": "B",
-                  "text": "Stay home for the whole day without calling anyone."
+                  "text": "Send your supervisor a text at 8:05 a.m., after your shift has started."
                 },
                 {
                   "id": "C",
@@ -2946,7 +2946,7 @@
                 },
                 {
                   "id": "D",
-                  "text": "Wait until your lunch break to mention the bus delay."
+                  "text": "Ask a coworker to tell your supervisor that you will be late."
                 }
               ],
               "answerHash": "e78f737e30c352ed9ec44827",
@@ -3020,7 +3020,7 @@
             },
             {
               "id": "D",
-              "text": "As early as possible — ALWAYS before your shift starts."
+              "text": "As early as you can, and before your shift starts."
             }
           ],
           "answerHash": "921ad1392397506ac5b8099b",
@@ -3032,7 +3032,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "\"I will be there in two minutes\" even though that is impossible."
+              "text": "\"I will be there in a few minutes,\" even though the car will not start."
             },
             {
               "id": "B",
@@ -3040,11 +3040,11 @@
             },
             {
               "id": "C",
-              "text": "Refuse to say when you will arrive."
+              "text": "\"I will be late,\" without saying what time you expect to arrive."
             },
             {
               "id": "D",
-              "text": "Say \"Maybe sometime before noon.\""
+              "text": "\"I will be there sometime before noon,\" to be safe."
             }
           ],
           "answerHash": "7b492bf979077d2135158306",
@@ -3056,19 +3056,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Make up a fake story about winning the lottery."
+              "text": "A full explanation of your symptoms, so your supervisor understands."
             },
             {
               "id": "B",
-              "text": "Hang up without saying your name."
+              "text": "None, just say you cannot come in, without giving your name."
             },
             {
               "id": "C",
-              "text": "Describe every single stomach symptom in graphic detail for ten minutes."
+              "text": "Every symptom, plus when you think you will feel better."
             },
             {
               "id": "D",
-              "text": "Keep it short and clear (\"I am unwell today and cannot work my shift\") — no long medical story needed."
+              "text": "A short, clear line, such as \"I am unwell today and cannot work my shift.\""
             }
           ],
           "answerHash": "91112522f1fa41461ff47329",
@@ -3080,7 +3080,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "At 2:00 a.m. on Saturday night."
+              "text": "Late on Friday night, after he has checked the schedule on his phone."
             },
             {
               "id": "B",
@@ -3088,11 +3088,11 @@
             },
             {
               "id": "C",
-              "text": "Never check — just guess 7:00 a.m. and risk being 30 minutes late."
+              "text": "On Saturday morning, just before the shift starts, so the answer is fresh."
             },
             {
               "id": "D",
-              "text": "At 6:55 a.m. on Saturday morning while still in bed."
+              "text": "On Saturday at 6:45 a.m., if he has not heard from his supervisor."
             }
           ],
           "answerHash": "3c7fd2f5dbc9c469f5f56265",
@@ -3108,15 +3108,15 @@
             },
             {
               "id": "B",
-              "text": "Guess that every workplace in Canada uses the exact same app."
+              "text": "Ask a coworker which method they use for calling in sick, and follow the same method at your workplace."
             },
             {
               "id": "C",
-              "text": "Tell a friend who does not work there and hope they pass it along."
+              "text": "Send a text message, because it is the fastest way to reach a supervisor."
             },
             {
               "id": "D",
-              "text": "Send a letter by regular mail two days later."
+              "text": "Leave a voicemail, because supervisors check voicemail before texts."
             }
           ],
           "answerHash": "54945a9c6670ee30969683ae",
@@ -3128,19 +3128,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Hang up without letting your supervisor reply."
+              "text": "Thank your supervisor and hang up as soon as you have said you are sick."
             },
             {
               "id": "B",
-              "text": "Tell your supervisor to never schedule you again."
+              "text": "Ask your supervisor to call you later if they need more information."
             },
             {
               "id": "C",
-              "text": "Say when you will update your supervisor about tomorrow's shift (for example, \"I will call you by 4:00 p.m.\")."
+              "text": "Say when you will update your supervisor about tomorrow's shift."
             },
             {
               "id": "D",
-              "text": "Turn off your phone for the next four days so no one can reach you."
+              "text": "Promise to come in tomorrow, even if you are not sure you will be well."
             }
           ],
           "answerHash": "d65c6a83c1e4be981ac2e318",
@@ -3277,15 +3277,15 @@
                 },
                 {
                   "id": "B",
-                  "text": "Nothing — schools prefer parents not to call when a child stays home."
+                  "text": "Your child's first name, the date, and a short reason for the absence, without the grade or teacher."
                 },
                 {
                   "id": "C",
-                  "text": "Only your own first name without naming your child."
+                  "text": "Your own name, your phone number, and the time your child will return."
                 },
                 {
                   "id": "D",
-                  "text": "A ten-minute story about what your child ate for dinner last week."
+                  "text": "Your child's full name and grade, and a request for the teacher to call you."
                 }
               ],
               "answerHash": "282fd5c595075ccc126cb3be",
@@ -3351,15 +3351,15 @@
             },
             {
               "id": "B",
-              "text": "Never — schools do not track morning attendance."
+              "text": "As soon as the school office opens, even if that is after the bell."
             },
             {
               "id": "C",
-              "text": "Next Monday when your child returns."
+              "text": "Before lunch, so the teacher knows before afternoon attendance."
             },
             {
               "id": "D",
-              "text": "Right after school ends at 3:30 p.m."
+              "text": "Right after school ends at 3:30 p.m., so the office can update the attendance list before the next day."
             }
           ],
           "answerHash": "6d84123581d0a9e625192ebd",
@@ -3371,11 +3371,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "A long story about last weekend's weather."
+              "text": "Your child's first name, the reason, and the name of the person calling."
             },
             {
               "id": "B",
-              "text": "Your utility account number and postal code."
+              "text": "Your child's full name, your phone number, and the date they will return."
             },
             {
               "id": "C",
@@ -3383,7 +3383,7 @@
             },
             {
               "id": "D",
-              "text": "Only your child's first name without a grade or teacher."
+              "text": "Your child's full name and grade, but not the teacher's name."
             }
           ],
           "answerHash": "7c3d55ea110ec01d52c151cf",
@@ -3395,19 +3395,19 @@
           "choices": [
             {
               "id": "A",
-              "text": "Try to fix the main building pipes herself without telling the manager."
+              "text": "Call the manager, describe the leak, and ask them to come whenever they can."
             },
             {
               "id": "B",
-              "text": "Yell angrily without saying which apartment she lives in."
+              "text": "Call the manager and ask for a repair, without giving her unit number."
             },
             {
               "id": "C",
-              "text": "Wait three weeks until the floor is flooded before mentioning it."
+              "text": "Wait a few days to see if the leak gets worse, then call the manager."
             },
             {
               "id": "D",
-              "text": "Call right away, give her unit number, describe the leak calmly and factually, and offer good times for a repair visit."
+              "text": "Call right away, give her unit number, describe the leak, and offer repair times."
             }
           ],
           "answerHash": "2555864104a9e8573588714a",
@@ -3419,7 +3419,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Your child's school supply list."
+              "text": "Your most recent bill and a list of the dates you paid."
             },
             {
               "id": "B",
@@ -3427,11 +3427,11 @@
             },
             {
               "id": "C",
-              "text": "Your Alberta Health Care card only."
+              "text": "Your account number, which you can read from memory."
             },
             {
               "id": "D",
-              "text": "Nothing — ask the agent to guess your account number."
+              "text": "Your address and phone number written down, so the agent can look up your account for you."
             }
           ],
           "answerHash": "68a54af916bc4bc0ee1aeec0",
@@ -3447,15 +3447,15 @@
             },
             {
               "id": "B",
-              "text": "Calling a grocery store bakery desk."
+              "text": "The town office, which handles complaints about utility bills."
             },
             {
               "id": "C",
-              "text": "Calling a dentist office."
+              "text": "Health Link 811, which can refer you to a billing helper."
             },
             {
               "id": "D",
-              "text": "Calling 911 emergency dispatch."
+              "text": "211 Alberta, which gives advice about utility bills."
             }
           ],
           "answerHash": "5058ae15fd07869eb18241fc",
@@ -3467,11 +3467,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Because texting automatically pays your monthly rent."
+              "text": "It lets the landlord reply in writing, which is faster than a phone call."
             },
             {
               "id": "B",
-              "text": "Because Canadian landlords are not allowed to answer phones."
+              "text": "It proves that you called, in case the landlord says you did not."
             },
             {
               "id": "C",
@@ -3479,7 +3479,7 @@
             },
             {
               "id": "D",
-              "text": "Because phone calls never work for plumbing repairs."
+              "text": "It reminds the landlord to call you back to confirm the repair."
             }
           ],
           "answerHash": "54f79f7fa9cca30a6053f9c1",
@@ -3619,15 +3619,15 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "To avoid stating your name or reason for calling."
+                  "text": "So the office knows the call is important and calls you back sooner."
                 },
                 {
                   "id": "B",
-                  "text": "Because Canadian phone machines delete the first ten seconds of every recording."
+                  "text": "Because voicemail recordings sometimes cut off the end of the message."
                 },
                 {
                   "id": "C",
-                  "text": "To make the voicemail last at least three full minutes."
+                  "text": "So you do not need to say your name or the reason for your call."
                 },
                 {
                   "id": "D",
@@ -3693,7 +3693,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Whispering your number once quickly at the very end without saying your name."
+              "text": "Your name, your callback number said once quickly, and a short reason."
             },
             {
               "id": "B",
@@ -3701,11 +3701,11 @@
             },
             {
               "id": "C",
-              "text": "A three-minute life story, no phone number, and hanging up mid-sentence."
+              "text": "Your name, a long explanation of the problem, your callback number said once, and the best time to reach you."
             },
             {
               "id": "D",
-              "text": "Only saying \"Call me back!\" and hanging up."
+              "text": "Your callback number, your reason, and your name at the very end."
             }
           ],
           "answerHash": "b5a14ad6331a4fb06781e0ef",
@@ -3717,15 +3717,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Because voicemail machines erase the first phone number automatically."
+              "text": "Because voicemail recordings often cut off the first few seconds."
             },
             {
               "id": "B",
-              "text": "Because Canadian phone numbers have 20 digits."
+              "text": "Because the listener can compare the two readings of the number and catch a wrong digit before they call back."
             },
             {
               "id": "C",
-              "text": "Because repeating it twice makes the voicemail free."
+              "text": "Because the office needs the number twice to call you back."
             },
             {
               "id": "D",
@@ -3741,7 +3741,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Skip the area code and middle digits completely."
+              "text": "Say the area code slowly, then say the rest of the number at normal speed."
             },
             {
               "id": "B",
@@ -3749,11 +3749,11 @@
             },
             {
               "id": "C",
-              "text": "Spell the digits backward from last to first."
+              "text": "Say the digits in pairs, quickly, so the message stays short."
             },
             {
               "id": "D",
-              "text": "Say all seven digits in half a second with zero pauses."
+              "text": "Say the whole number twice quickly, without pauses between groups."
             }
           ],
           "answerHash": "c4c7fa0a90b3836f283110af",
@@ -3769,15 +3769,15 @@
             },
             {
               "id": "B",
-              "text": "Hanging up at the beep deletes your appointment automatically."
+              "text": "The office sees a missed call and calls back, but does not know why you called."
             },
             {
               "id": "C",
-              "text": "Voicemail boxes charge $10 every time you speak."
+              "text": "The office may think it was a wrong number and not call back."
             },
             {
               "id": "D",
-              "text": "Offices prefer getting ten missed calls with no messages."
+              "text": "The office calls back, but you may miss the call if you are busy."
             }
           ],
           "answerHash": "04df2c207abba64ca1b72c68",
@@ -3789,11 +3789,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "So the office knows when you eat breakfast."
+              "text": "So the office knows when you will be at home to answer the phone."
             },
             {
               "id": "B",
-              "text": "So they never call you back at all."
+              "text": "So the office can call you back right away, before the end of the day."
             },
             {
               "id": "C",
@@ -3801,7 +3801,7 @@
             },
             {
               "id": "D",
-              "text": "Because voicemails cannot save without a clock time."
+              "text": "So the office knows when to leave a voicemail for you."
             }
           ],
           "answerHash": "6194ded670dbcb14dc10a130",
@@ -3813,15 +3813,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "As long as the machine lets you talk until it cuts you off."
+              "text": "As long as you need to explain the whole problem in detail."
             },
             {
               "id": "B",
-              "text": "At least 4 to 5 full minutes."
+              "text": "About one minute, so you have time to repeat your number three times."
             },
             {
               "id": "C",
-              "text": "Under 2 seconds with only your first name."
+              "text": "Under 10 seconds, with your name and number but no reason."
             },
             {
               "id": "D",
@@ -3958,7 +3958,7 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "Stay on the line for 20 minutes to argue with them."
+                  "text": "Stay on the line and ask the caller to prove they work for the bank."
                 },
                 {
                   "id": "B",
@@ -3966,11 +3966,11 @@
                 },
                 {
                   "id": "C",
-                  "text": "Read the 6-digit code right away because caller ID shows the bank's name."
+                  "text": "Read the code, because the caller ID shows your bank's real number."
                 },
                 {
                   "id": "D",
-                  "text": "Give them your PIN and SIN as well so they can check faster."
+                  "text": "Ask the caller to send the code again, then read it back to them."
                 }
               ],
               "answerHash": "db0e80b9a2f4e25143048aaf",
@@ -4051,15 +4051,15 @@
             },
             {
               "id": "B",
-              "text": "A free government prize contest."
+              "text": "A real CRA call, but you can ask them to call back another day."
             },
             {
               "id": "C",
-              "text": "A normal Canadian tax rule you must obey right away."
+              "text": "A real CRA call that you must deal with before the end of the day."
             },
             {
               "id": "D",
-              "text": "A routine call from Health Link 811."
+              "text": "A CRA reminder that you should check by calling the number they give you."
             }
           ],
           "answerHash": "0edc872a74b5513d59ebdca6",
@@ -4071,11 +4071,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Read the 6-digit code immediately because caller ID proved it is your bank."
+              "text": "Read the code, because the caller ID shows your bank's real number."
             },
             {
               "id": "B",
-              "text": "Stay on the line and ask them which gift cards they prefer."
+              "text": "Stay on the line and ask the caller to confirm your account details first, then decide whether to share the code."
             },
             {
               "id": "C",
@@ -4083,7 +4083,7 @@
             },
             {
               "id": "D",
-              "text": "Also share your bank PIN and SIN so they can verify you faster."
+              "text": "Read the code only if the caller also knows your full name and address."
             }
           ],
           "answerHash": "f7353bcf873bf7849cc1f12e",
@@ -4095,11 +4095,11 @@
           "choices": [
             {
               "id": "A",
-              "text": "Because phone calls in Canada cannot last longer than 30 seconds."
+              "text": "Because staying polite and listening longer gives the caller more time to ask for your personal and banking details."
             },
             {
               "id": "B",
-              "text": "Because hanging up automatically blocks every scammer on earth."
+              "text": "Because hanging up tells the caller that you are not interested in offers."
             },
             {
               "id": "C",
@@ -4107,7 +4107,7 @@
             },
             {
               "id": "D",
-              "text": "Because polite callers always get charged extra fees."
+              "text": "Because a polite goodbye is needed before you can report the call."
             }
           ],
           "answerHash": "c0cff944d91bf08718970745",
@@ -4119,7 +4119,7 @@
           "choices": [
             {
               "id": "A",
-              "text": "Call back the exact phone number the scary caller just read to you."
+              "text": "Call back the phone number the caller gave you and ask the company if your utility bill is really unpaid or overdue."
             },
             {
               "id": "B",
@@ -4127,11 +4127,11 @@
             },
             {
               "id": "C",
-              "text": "Send the e-Transfer first and check your paper bill next month."
+              "text": "Check your online account, then send the e-Transfer if the bill looks unpaid."
             },
             {
               "id": "D",
-              "text": "Give them your credit card number to prove your identity."
+              "text": "Ask the caller for their employee number and call the company to check it."
             }
           ],
           "answerHash": "327846a4940cac14b243a968",
@@ -4143,15 +4143,15 @@
           "choices": [
             {
               "id": "A",
-              "text": "Your local public library book-drop line."
+              "text": "Your local police non-emergency line, which takes reports of phone scams."
             },
             {
               "id": "B",
-              "text": "311 city pothole repair."
+              "text": "211 Alberta, which gives referrals for people who lost money to fraud."
             },
             {
               "id": "C",
-              "text": "Health Link 811."
+              "text": "The Alberta Utilities Consumer Advocate, which handles fraud complaints."
             },
             {
               "id": "D",
@@ -4171,15 +4171,15 @@
             },
             {
               "id": "B",
-              "text": "The phrase \"I will call the official number myself.\""
+              "text": "Your full name, your home address, your date of birth, your email address, and your phone number."
             },
             {
               "id": "C",
-              "text": "Your first name when calling your own clinic."
+              "text": "Your phone number, postal code, and the name of your bank."
             },
             {
               "id": "D",
-              "text": "Your preferred Tuesday morning appointment time."
+              "text": "Your bank's phone number, your account type, and your appointment time."
             }
           ],
           "answerHash": "1e15d60dd1fb7908eeab7f62",
