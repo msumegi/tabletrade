@@ -159,3 +159,24 @@
 @media print {
   .tg-ccb-note { margin: 0.03in 0 0.05in; padding: 0.03in 0.07in; font-size: 8.1pt; border-left-width: 3px; background: #f6f6f6; }
 }
+
+@media print {
+  body.tutor-guide-page { font-size: 8.7pt; line-height: 1.24; }
+  .tutor-guide h1 { font-size: 15pt; margin: 0 0 0.05in; }
+  .tg-meta { margin: 0 0 0.04in; font-size: 8.6pt; }
+  .tg-ccb-note { margin: 0.02in 0 0.04in; padding: 0.025in 0.07in; font-size: 7.9pt; }
+  .tg-note { margin: 0.02in 0 0.04in; padding: 0.03in 0.07in; font-size: 7.9pt; }
+  .tutor-guide h2 { font-size: 10.5pt; margin: 0.07in 0 0.025in; }
+  .tg-prep { margin: 0 0 0.03in; font-size: 8.3pt; }
+  .tg-table { font-size: 8pt; }
+  .tg-table th, .tg-table td { padding: 0.025in 0.05in; }
+  .tg-log { margin-top: 0.1in; }
+  .tg-log-table tbody td, .tg-log-table tbody th { height: 0.34in; }
+  body.tutor-guide-page .tg-cols { font-size: 8.6pt; line-height: 1.22; }
+  .tg-cols h2 { margin-top: 0.02in; }
+  .tg-prompts li, .tg-stuck li { margin: 0.018in 0; }
+  .tg-reflect { margin-top: 0.1in; padding: 0.03in 0.09in 0.05in; }
+  .tg-words { height: 0.33in; }
+  .tg-notes { margin-top: 0.1in; }
+  .tg-notes-line { height: 0.30in; }
+}
