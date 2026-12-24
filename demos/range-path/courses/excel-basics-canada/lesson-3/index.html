@@ -54,7 +54,7 @@
     <ol><li><a href="#section-insert-delete" data-section-link="1">Insert and delete rows and columns</a> <span class="meta">2 min</span></li><li><a href="#section-widths" data-section-link="2">Make columns fit</a> <span class="meta">2 min</span></li><li><a href="#section-hide-and-freeze" data-section-link="3">Hide columns and freeze the top row</a> <span class="meta">2 min</span></li><li><a href="#section-plan-a-list" data-section-link="4">Plan a list before you build it</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="5">Worked example 1. Add an Email column to a member list</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="6">Worked example 2. Freeze the header on a long attendance list</a> <span class="meta">6 min</span></li><li><a href="#section-self-check" data-section-link="7">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-insert-delete">
   <h2>Insert and delete rows and columns</h2>
   <p class="meta">About 2 minutes.</p>
@@ -67,7 +67,7 @@
 <div class="block" data-block="prose"><p>Be careful with Delete. It removes the whole row, including cells you cannot see on screen. If you delete the wrong thing, press <kbd>Ctrl</kbd>+<kbd>Z</kbd> right away to undo.</p></div>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="insert-delete" data-lesson="3">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="insert-delete" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-widths" data-read-section="insert-delete" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:3:insert-delete">Not read yet.</p>
@@ -78,8 +78,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>When text is too long for its cell, it spills into the next cell or gets cut off. When a number or date is too long, Excel shows ##### instead. Both are signs that the column is too narrow.</p><p>The fastest fix is <strong>AutoFit</strong>. Point at the line between two column letters at the top, such as the line between B and C. The pointer turns into a line with two arrows. Double-click. Column B becomes just wide enough for its longest entry.</p><p>You can also drag that line left or right to set the width yourself. Or go to <strong>Home &gt; Format</strong> in the Cells group and choose <strong>Column Width</strong>. Type a number and click OK. Row height works the same way with the lines between row numbers.</p><p>To fit many columns at once, click the first column letter, then drag across the letters to the last one. Double-click any line between them.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-insert-delete">Previous section</a>
-    <button type="button" class="btn" data-read-section="widths" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-insert-delete">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="widths" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-hide-and-freeze" data-read-section="widths" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:3:widths">Not read yet.</p>
@@ -100,8 +100,8 @@
   <script type="application/json" class="check-key">{"hash":"13d4bc06258491a8afe518e9","sealed":"a8e03291839ef6294a7b8c72b7a1a714526353fc7401ea136e93e76c76eb96e179890b82c12c07c514ac8896319b782880842b6e7387ea36bb6dd1e680b2ef20c1fe4c8457f304f7","course":"excel-basics-canada","qid":"l3-check-insert"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-widths">Previous section</a>
-    <button type="button" class="btn" data-read-section="hide-and-freeze" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-widths">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="hide-and-freeze" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-plan-a-list" data-read-section="hide-and-freeze" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:3:hide-and-freeze">Not read yet.</p>
@@ -112,8 +112,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>A few minutes of planning saves a lot of fixing later. Excel works best when a list follows three simple rules.</p><p><strong>One row for each thing.</strong> Each row is one person, one booking or one receipt. Do not put two people in one row.</p><p><strong>One column for each fact.</strong> Put first name and last name in their own columns. Put the town in its own column. If two facts share a cell, such as "Ann Abbott, Mapleford", you cannot sort by town later.</p><p><strong>One header row at the top.</strong> Row 1 holds a short name for each column, such as Last name, Phone and Paid. Keep the names short and clear.</p><p>Here is what to avoid:</p><ul><li><strong>Blank rows in the middle.</strong> Excel may think the list ends at the blank row. Then a sort or a filter only works on part of it.</li><li><strong>Merged cells.</strong> Merging joins cells into one big cell. It looks neat, but it breaks sorting and copying. If you want a title in the middle, use <strong>Center Across Selection</strong> instead. It is in <strong>Format Cells &gt; Alignment</strong>.</li><li><strong>Notes in random cells.</strong> If you need a note, give it its own column, called Notes.</li><li><strong>Totals inside the list.</strong> Put a total below the list, with one blank row between, or on its own sheet.</li></ul><p>Think about the curling club roster from the examples. A good layout has columns for Last name, First name, Phone, Team and Paid. Each member has one row. Now you can sort by team, filter to see who has not paid, and count the members. Lessons 5 and 8 show you how.</p><p>Before you start a new sheet, write the column names on paper first. Ask: what will I want to find or add up later? If you will want to know who paid, you need a Paid column. If you will want to know when they joined, you need a date column.</p><p>If you are given a messy sheet, fix the layout first. Insert columns to split facts apart, delete blank rows, and add a header row. Then do the maths. A clean list makes every later step easier.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-hide-and-freeze">Previous section</a>
-    <button type="button" class="btn" data-read-section="plan-a-list" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-hide-and-freeze">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="plan-a-list" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="plan-a-list" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:3:plan-a-list">Not read yet.</p>
@@ -128,8 +128,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">The list now reads Last name, First name, Phone, Email, Team. No data was retyped.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-plan-a-list">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-plan-a-list">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:3:worked-example-1">Not read yet.</p>
@@ -144,8 +144,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">The header row stays in view, so every number still has its label. This is the first thing to do on any long list.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:3:worked-example-2">Not read yet.</p>
@@ -164,8 +164,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l3-cheat"><h2>Change the layout of a sheet</h2><ul><li>Click a row number or column letter to pick the whole row or column.</li><li>Home &gt; Insert adds a row above or a column to the left.</li><li>Home &gt; Delete removes the whole row or column. Ctrl+Z undoes.</li><li>Double-click the line between column letters to AutoFit.</li><li>View &gt; Freeze Panes &gt; Freeze Top Row keeps headers in view.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="3">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-basics-canada:3:self-check">Not read yet.</p>
@@ -244,6 +244,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>

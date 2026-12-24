@@ -1638,3 +1638,90 @@ body.cheat-sheet-branded .cheat-print-brand { display: none; }
   }
   body.cheat-sheet-branded .cheat-print-brand svg { width: 30px; height: 30px; }
 }
+
+/* ==== LearnHere UX quick wins (2026-12-23) ==== */
+
+/* Catalogue: search and topic chips (shown only when JavaScript runs) */
+.catalog-tools { margin: 1rem 0 1.25rem; padding: 1rem; background: #fffdf8; border: 1px solid #dcd4c3; border-radius: 12px; }
+.catalog-tools[hidden] { display: none; }
+.catalog-tools-title { margin: 0 0 0.5rem; font-size: 1.2rem; }
+.catalog-search-label { display: block; font-weight: 700; margin-bottom: 0.25rem; }
+.catalog-search { display: block; width: 100%; max-width: 32rem; min-height: 48px; padding: 0.5rem 0.75rem; font: inherit; border: 2px solid #6b6254; border-radius: 8px; background: #fff; color: #1f1b16; }
+.catalog-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.chip { min-height: 44px; padding: 0.4rem 0.9rem; font: inherit; font-weight: 600; color: #123c2e; background: #fff; border: 2px solid #123c2e; border-radius: 999px; cursor: pointer; }
+.chip[aria-pressed="true"] { background: #123c2e; color: #fffdf8; }
+.chip:focus-visible, .catalog-search:focus-visible { outline: 3px solid #b8741a; outline-offset: 2px; }
+.catalog-count { margin: 0.6rem 0 0; font-size: 0.95rem; color: #4c463c; }
+.catalog-card[hidden], .catalog-group-hidden { display: none !important; }
+.catalog-card .catalog-blurb { margin: 0.35rem 0; }
+.catalog-card h3 { margin-bottom: 0.25rem; }
+@media (max-width: 640px) {
+  .catalog-card { padding: 0.9rem 1rem; }
+  .catalog-card .btn { margin-top: 0.25rem; }
+}
+
+/* Home: two ways to learn */
+.two-ways-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 0.75rem 0 1rem; }
+.two-ways-card { background: #fffdf8; border: 2px solid #123c2e; border-radius: 12px; padding: 1rem 1.1rem; }
+.two-ways-card h3 { margin-top: 0; }
+.two-ways-card p:last-child { margin-bottom: 0; }
+
+/* Home comparison table: stacked cards on phones, no sideways scroll */
+@media (max-width: 700px) {
+  .p1-table-wrap:has(> table.p1-compare) { overflow-x: visible; }
+  table.p1-compare, table.p1-compare tbody, table.p1-compare tr, table.p1-compare td { display: block; width: 100%; }
+  table.p1-compare { border: 0; background: transparent; margin: 0.5rem 0 1rem; }
+  table.p1-compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  table.p1-compare tr { border: 1px solid #dcd4c3; border-radius: 10px; background: #fffdf8; margin: 0 0 0.75rem; overflow: hidden; }
+  table.p1-compare td, table.p1-compare td:nth-child(2) { white-space: normal; border-bottom: 1px solid #e7e0d2; padding: 0.6rem 0.85rem; background: transparent; }
+  table.p1-compare td:last-child { border-bottom: 0; }
+  table.p1-compare td[data-label]::before { content: attr(data-label); display: block; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: #4c463c; margin-bottom: 0.15rem; }
+  table.p1-compare td:first-child { background: #123c2e; color: #fffdf8; font-weight: 700; }
+  table.p1-compare td:first-child[data-label]::before { color: #f4efe4; }
+  table.p1-compare td:nth-child(2) { background: #f1f7f3; font-weight: 600; }
+}
+
+/* Course syllabus: collapsed lesson sections */
+details.lesson-sections > summary { display: block; position: relative; gap: 0 0.35rem; min-height: 44px; cursor: pointer; padding: 0.15rem 0 0.15rem 1.4rem; list-style-position: outside; }
+details.lesson-sections > summary::-webkit-details-marker { display: none; }
+details.lesson-sections > summary::before { content: ""; position: absolute; left: 0.15rem; top: 1.05rem; border-left: 0.5rem solid #123c2e; border-top: 0.35rem solid transparent; border-bottom: 0.35rem solid transparent; }
+details.lesson-sections[open] > summary::before { transform: rotate(90deg); left: 0.05rem; }
+details.lesson-sections .lesson-summary-title { display: inline; font-weight: 700; color: #123c2e; }
+.lesson-open { margin: 0.4rem 0 0.2rem; }
+.lesson-open a { display: inline-flex; }
+details.lesson-sections > summary .meta { margin-left: 0.25rem; }
+details.lesson-sections .lesson-summary-title a { display: inline; min-height: 44px; padding: 0.5rem 0; }
+details.lesson-sections > ul { margin: 0.25rem 0 0.5rem 1.25rem; }
+.syllabus-tools { margin: 0.25rem 0 0.75rem; }
+.syllabus-tools button { min-height: 44px; }
+
+/* Lesson sections: one clean Next per section */
+html.js .lesson-section .section-prev { display: none; }
+html.js .lesson-section .section-mark-mid { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; border: 0; margin: -1px; }
+.lesson-section > .actions { align-items: center; }
+.lesson-top-prev { font-size: 0.95rem; }
+
+/* Lesson-end and course progress summary */
+.lh-lesson-end, .lh-course-progress { margin: 1.25rem 0; padding: 1rem 1.1rem; border: 2px solid #123c2e; border-radius: 12px; background: #f5faf7; }
+.lh-lesson-end h2, .lh-course-progress h2 { margin-top: 0; }
+.lh-progress-note { font-size: 0.95rem; color: #3f3a32; }
+.lh-lesson-table { width: 100%; border-collapse: collapse; margin: 0.5rem 0; }
+.lh-lesson-table th, .lh-lesson-table td { text-align: left; padding: 0.35rem 0.4rem; border-bottom: 1px solid #dcd4c3; vertical-align: top; }
+.lh-print-sheet { display: none; }
+
+/* Phone drawings: stacked close-up parts replace the sideways scroller when the parts are real crops */
+.figure-phone-parts { display: none; }
+@media (max-width: 640px) {
+  figure.figure-split-phone > .figure-scroll--pan, figure.figure-split-phone > .figure-pan-hint { display: none; }
+  figure.figure-split-phone > .figure-phone-parts { display: block; }
+  .figure-phone-parts img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto 0.6rem; }
+}
+@media print {
+  figure.figure-split-phone > .figure-scroll--pan { display: block !important; }
+  figure.figure-split-phone > .figure-phone-parts { display: none !important; }
+  body.lh-printing-progress main, body.lh-printing-progress > header, body.lh-printing-progress > footer, body.lh-printing-progress .skip { display: none !important; }
+  body.lh-printing-progress .lh-print-sheet { display: block !important; }
+  .lh-print-sheet h1 { font-size: 20pt; }
+}
+
+.lh-dup-actions { display: none; }

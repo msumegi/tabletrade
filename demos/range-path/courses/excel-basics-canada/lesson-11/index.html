@@ -54,7 +54,7 @@
     <ol><li><a href="#section-if" data-section-link="1">IF: one answer or another</a> <span class="meta">2 min</span></li><li><a href="#section-round" data-section-link="2">ROUND: real rounding for money</a> <span class="meta">2 min</span></li><li><a href="#section-countif-sumif" data-section-link="3">COUNTIF and SUMIF: count and add with a rule</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="4">Common IF and COUNTIF mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-plan-a-rule" data-section-link="5">Plan the rule before you type it</a> <span class="meta">3 min</span></li><li><a href="#section-worked-example-1" data-section-link="6">Worked example 1. Round the GST on a receipt</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="7">Worked example 2. Bake sale totals by table</a> <span class="meta">6 min</span></li><li><a href="#section-review" data-section-link="8">Spaced review: lessons 8 to 10</a> <span class="meta">2 min</span></li><li><a href="#section-self-check" data-section-link="9">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-if">
   <h2>IF: one answer or another</h2>
   <p class="meta">About 2 minutes.</p>
@@ -66,7 +66,7 @@
 </figure>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="if" data-lesson="11">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="if" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-round" data-read-section="if" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:if">Not read yet.</p>
@@ -77,8 +77,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>In Lesson 7 you learned that fewer decimals only changes the look. The cell can still hold 2.9985 while it shows 3.00. When you add up many of these, the total can be off by a cent or two. On an invoice, that looks careless.</p><p><strong>ROUND</strong> really rounds the number. <code>=ROUND(number, 2)</code> rounds to 2 decimal places, which is cents. So <code>=ROUND(2.9985,2)</code> gives 3. You can put a formula inside it: <code>=ROUND(D2*0.05,2)</code> works out 5% GST and rounds it to the cent.</p><p>The rule is the usual school rule. 5 or more rounds up. Less than 5 rounds down. So 1.234 becomes 1.23, and 1.235 becomes 1.24.</p><p>Round each tax amount on an invoice before you add the total. Then the numbers on the page add up for the reader.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-if">Previous section</a>
-    <button type="button" class="btn" data-read-section="round" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-if">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="round" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-countif-sumif" data-read-section="round" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:round">Not read yet.</p>
@@ -100,8 +100,8 @@
   <script type="application/json" class="check-key">{"hash":"8d8133305223598120d1f396","sealed":"a5f0e8672fd83f3743c2af4add3d7914b705bc8c9d3058fa39ae1814b98bac5cb373b2f6af5709c90007382afae7df4cc1b7735f30e76cddb2d9289785db6122599d4ed6a846ccd908985deedcc6e9802ab035ec2133baa38e96ec1d8c6633","course":"excel-basics-canada","qid":"l11-check-if"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-round">Previous section</a>
-    <button type="button" class="btn" data-read-section="countif-sumif" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-round">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="countif-sumif" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-mistakes" data-read-section="countif-sumif" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:countif-sumif">Not read yet.</p>
@@ -112,8 +112,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li><strong>#NAME? shows in an IF formula.</strong> A word is missing its double quotes. Write "Paid", not Paid.</li><li><strong>Everyone shows Owing.</strong> The test is the wrong way round. Check if you need &gt;= or &lt;=.</li><li><strong>COUNTIF gives 0.</strong> The word does not match. Owing and owing match, but Owing and Owed do not. A space at the end also stops a match.</li><li><strong>SUMIF adds the wrong rows.</strong> The two ranges are not the same size. Use A2:A7 with C2:C7, not C2:C8.</li></ul><p>Test a formula on one row where you already know the answer. If it is right there, fill it down.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-countif-sumif">Previous section</a>
-    <button type="button" class="btn" data-read-section="mistakes" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-countif-sumif">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="mistakes" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-plan-a-rule" data-read-section="mistakes" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:mistakes">Not read yet.</p>
@@ -124,8 +124,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>IF, COUNTIF and SUMIF all follow a rule. Most mistakes come from a rule that is not quite right. So plan the rule first, in plain words.</p><p><strong>Say it as a sentence.</strong> For example: "If the fee is 100 or more, give a 10% discount. Otherwise, no discount." Now turn each part into Excel:</p><ul><li>The test: <code>B2&gt;=100</code></li><li>The answer if true: <code>B2*0.1</code></li><li>The answer if false: <code>0</code></li></ul><p>So the formula is <code>=IF(B2&gt;=100,B2*0.1,0)</code>.</p><p><strong>Test the edge.</strong> The edge is the number right on the line. Here it is 100. Type 100 in B2. Does it get the discount? It should, because the rule says 100 or more. Now type 99. It should not. If 100 gets no discount, you used <code>&gt;</code> when you meant <code>&gt;=</code>.</p><p><strong>Put words in quotes.</strong> Text in a formula must be in quotation marks. <code>=IF(C2="Paid","Done","Chase up")</code> works. Without quotes, Excel shows the #NAME? error. Capital letters do not matter: paid and Paid match.</p><p><strong>Put the rule in a cell.</strong> Say B1 holds the number 100. To count fees over that number, use <code>=COUNTIF(B3:B20,"&gt;"&amp;B1)</code>. The &amp; joins the sign to the number. Now you can change B1 and the count updates. This is handy when a board asks, "What about over 150?"</p><p><strong>Keep IF simple.</strong> You can put an IF inside another IF. But three or more get hard to read and easy to break. If you need many steps, a lookup table from lesson 14 is often easier.</p><p><strong>ROUND, not just format.</strong> If an IF works out money, such as a discount, wrap it in ROUND: <code>=ROUND(IF(B2&gt;=100,B2*0.1,0),2)</code>. Then the cents in the cell match the cents you see.</p><p><strong>Line up the two ranges in SUMIF.</strong> SUMIF has three parts: where to look, what to look for, and what to add up. In <code>=SUMIF(B2:B9,"U13",C2:C9)</code>, Excel looks down column B for U13 and adds the fee beside each one in column C. Both ranges must be the same size and start on the same row. If one starts at B2 and the other at C3, each fee is matched to the wrong player. Excel gives no warning, so the total is just quietly wrong.</p><p><strong>Check with a filter.</strong> After you write a COUNTIF or SUMIF, filter the list by the same rule. The count or sum in the status bar should match your formula. If it does not, look at the rule again.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
-    <button type="button" class="btn" data-read-section="plan-a-rule" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="plan-a-rule" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="plan-a-rule" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:plan-a-rule">Not read yet.</p>
@@ -140,8 +140,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">D3 holds 3, shown as CA$3.00, and D4 shows CA$62.97. Without ROUND, the total would hold 62.9685, which is not a real amount of money.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-plan-a-rule">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-plan-a-rule">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:worked-example-1">Not read yet.</p>
@@ -156,8 +156,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">Table 1 sold CA$171.50, table 2 sold CA$84.50 and table 3 sold CA$52.00. Together they make CA$308.00, the same as the whole sales list.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-review" data-read-section="worked-example-2" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:worked-example-2">Not read yet.</p>
@@ -204,8 +204,8 @@
   <script type="application/json" class="check-key">{"hash":"29f71b0b9643de4657184da5","sealed":"683fb3fd6eb48ec54578388da5fdbc8487c2e9556d331be0636324222e52b77cc952cfd4d252d13f1435c7e16e2af9c4982caa99113c563faa000c900a53c287967c3129206db473fd98f7108e085fff689036aa16064914c0b783e23f688be17884e248","course":"excel-basics-canada","qid":"r11-6"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="review" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="review" data-lesson="11">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="review" data-lesson="11">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:review">Not read yet.</p>
@@ -224,8 +224,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l11-cheat"><h2>Let Excel decide and round with IF, ROUND, COUNTIF and SUMIF</h2><ul><li>=IF(test, if true, if false). Words in &quot;quotes&quot;.</li><li>Tests: = &gt; &lt; &gt;= &lt;= &lt;&gt;</li><li>=ROUND(value, 2) rounds to the cent.</li><li>=COUNTIF(range,&quot;Owing&quot;) counts matches.</li><li>=SUMIF(where to look, what to find, what to add).</li><li>Lock SUMIF ranges with $ before you fill down.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-review">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="11">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-review">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="11">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-basics-canada:11:self-check">Not read yet.</p>
@@ -305,6 +305,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>

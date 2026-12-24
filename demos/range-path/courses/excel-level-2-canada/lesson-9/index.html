@@ -54,7 +54,7 @@
     <ol><li><a href="#section-why-pivot" data-section-link="1">A summary in a few clicks</a> <span class="meta">2 min</span></li><li><a href="#section-pivot-data" data-section-link="2">Get the data ready</a> <span class="meta">2 min</span></li><li><a href="#section-build-pivot" data-section-link="3">Build your first PivotTable</a> <span class="meta">2 min</span></li><li><a href="#section-sum-count" data-section-link="4">Sum, count and average</a> <span class="meta">2 min</span></li><li><a href="#section-group-dates" data-section-link="5">Group by month</a> <span class="meta">2 min</span></li><li><a href="#section-tidy-pivot" data-section-link="6">Tidy and read the result</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="8">Worked example 1. Orders by town and item</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="9">Worked example 2. Visits per month</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-why-pivot">
   <h2>A summary in a few clicks</h2>
   <p class="meta">About 2 minutes.</p>
@@ -62,7 +62,7 @@
   <div class="block" data-block="prose"><p>In Lesson 5 you built a summary grid with SUMIFS. It worked, but it took a formula and careful dollar signs. A <strong>PivotTable</strong> builds the same kind of summary by dragging field names into boxes. You can change it in seconds: swap towns for items, add a month, or count instead of sum.</p><p>PivotTables do not change your data. They read it and show a summary on a separate sheet. If you make a mess, delete the PivotTable sheet and start again.</p><p>Use a PivotTable when you need to explore: "Which town sold the most? Which month was slow? How many orders per item?" Use SUMIFS when you need a fixed report layout that must not move. Many people use both: a PivotTable to find the story, then a few SUMIFS cells to report it in the same place every month.</p></div>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="why-pivot" data-lesson="9">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="why-pivot" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-pivot-data" data-read-section="why-pivot" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:why-pivot">Not read yet.</p>
@@ -73,8 +73,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>PivotTables need clean, simple data:</p><ul><li>One header row, with a name in every column.</li><li>One row per record, such as one sale.</li><li>No blank rows or columns in the middle.</li><li>No subtotal rows mixed in with the data.</li><li>Dates as real dates and amounts as real numbers.</li></ul><p>Lessons 1 to 3 covered most of these fixes. The best start is an Excel table from Lesson 8. When the table grows, the PivotTable can pick up the new rows with a refresh.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-why-pivot">Previous section</a>
-    <button type="button" class="btn" data-read-section="pivot-data" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-why-pivot">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="pivot-data" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-build-pivot" data-read-section="pivot-data" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:pivot-data">Not read yet.</p>
@@ -90,8 +90,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Drag fields into the four areas. The PivotTable rebuilds as you drop each one.</p><ol class="callouts"><li><span>The PivotTable Fields pane. It shows when a PivotTable cell is selected.</span></li><li><span>Rows: Town down the side.</span></li><li><span>Columns: Item across the top.</span></li><li><span>Values: Sum of Amount.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l9-fields.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-pivot-data">Previous section</a>
-    <button type="button" class="btn" data-read-section="build-pivot" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-pivot-data">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="build-pivot" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-sum-count" data-read-section="build-pivot" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:build-pivot">Not read yet.</p>
@@ -108,8 +108,8 @@
   <script type="application/json" class="check-key">{"hash":"fd12219e3bc3dbe1a92fa78a","sealed":"021d8383da37911bb7e3630cdb328dca7441877657d12f587d92a643f8e04db1ced0e3abfea6195fa4777b3350d10cc51b6e9d704de2e04e00ea17115ddbdbfe9e219271c84057a5d57dac5a723d96bb5e8e42eb3d58453a213d14f8f1b0e1a9325bb037d07fe42d7709079774b013025c35dff82a","course":"excel-level-2-canada","qid":"l9-check-count"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-build-pivot">Previous section</a>
-    <button type="button" class="btn" data-read-section="sum-count" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-build-pivot">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="sum-count" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-group-dates" data-read-section="sum-count" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:sum-count">Not read yet.</p>
@@ -120,8 +120,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>If you drag a date column into Rows, Excel often groups it by month, quarter and year for you. If it shows every single date instead:</p><ol><li>Right-click any date in the PivotTable.</li><li>Click <strong>Group</strong>.</li><li>Pick <strong>Months</strong>, and also <strong>Years</strong> if your data covers more than one year.</li><li>Click <strong>OK</strong>.</li></ol><p>If Group is greyed out or gives an error, at least one cell in the date column is text or blank. Go back to the data, find it, and fix it. Sorting the date column is a quick way to find text dates, because they sort apart from the real ones.</p><p><strong>On the web:</strong> Excel for the web may not have the Group command for dates. Microsoft's help page for grouping covers the Windows and Mac apps only (checked December 2026). If you do not see Group in your browser, open the file in the Excel app, or add a Month column to the data and put it in Rows.</p><p>To remove the grouping, right-click a date and click <strong>Ungroup</strong>.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-sum-count">Previous section</a>
-    <button type="button" class="btn" data-read-section="group-dates" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-sum-count">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="group-dates" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-tidy-pivot" data-read-section="group-dates" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:group-dates">Not read yet.</p>
@@ -137,8 +137,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">Right-click a date in the PivotTable, click Group, and pick Months.</p><ol class="callouts"><li><span>Right-click a date, then Group (or PivotTable Analyze &gt; Group Selection).</span></li><li><span>Tick Months. Add Years if the data spans more than one year.</span></li><li><span>One row per month.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l9-group.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-group-dates">Previous section</a>
-    <button type="button" class="btn" data-read-section="tidy-pivot" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-group-dates">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="tidy-pivot" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-mistakes" data-read-section="tidy-pivot" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:tidy-pivot">Not read yet.</p>
@@ -149,8 +149,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li><strong>Count instead of Sum.</strong> Blanks or text in the number column. Fix the data or change the setting.</li><li><strong>Cannot group dates.</strong> A date cell is text or blank.</li><li><strong>New data does not show.</strong> Right-click the PivotTable and click <strong>Refresh</strong>. Lesson 10 covers this in more detail.</li><li><strong>A town shows twice.</strong> One spelling has an extra space. Clean the data with TRIM.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-tidy-pivot">Previous section</a>
-    <button type="button" class="btn" data-read-section="mistakes" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-tidy-pivot">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="mistakes" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:mistakes">Not read yet.</p>
@@ -165,8 +165,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">Willowbend is at the top. Mapleford leads for muffins, and Willowbend leads for coffee.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:worked-example-1">Not read yet.</p>
@@ -181,8 +181,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">The table shows the number of visits in each month, ready to copy into the report.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="9">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="9">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:worked-example-2">Not read yet.</p>
@@ -201,8 +201,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l9-cheat"><h2>Summarize data with PivotTables</h2><ul><li>Clean data first: one header row, no blanks, no subtotals.</li><li>Insert &gt; PivotTable &gt; New Worksheet. Drag fields to Rows, Columns, Values, Filters.</li><li>Value Field Settings: Sum, Count, Average. Number Format there.</li><li>Right-click a date &gt; Group &gt; Months, Years.</li><li>Double-click a number to see its rows. Right-click &gt; Refresh for new data.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="9">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="9">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:9:self-check">Not read yet.</p>
@@ -281,6 +281,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>

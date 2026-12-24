@@ -54,7 +54,7 @@
     <ol><li><a href="#section-why-ifs-functions" data-section-link="1">One condition is not enough</a> <span class="meta">2 min</span></li><li><a href="#section-countifs" data-section-link="2">COUNTIFS</a> <span class="meta">2 min</span></li><li><a href="#section-sumifs" data-section-link="3">SUMIFS</a> <span class="meta">2 min</span></li><li><a href="#section-averageifs-maxifs" data-section-link="4">AVERAGEIFS, MAXIFS and MINIFS</a> <span class="meta">2 min</span></li><li><a href="#section-summary-grid" data-section-link="5">Build a small summary grid</a> <span class="meta">2 min</span></li><li><a href="#section-or-conditions" data-section-link="6">When you need OR, not AND</a> <span class="meta">2 min</span></li><li><a href="#section-wildcards" data-section-link="7">Wildcards and dates as conditions</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="8">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="9">Worked example 1. Food bank visits by month</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="10">Worked example 2. Biggest order per town</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="11">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-why-ifs-functions">
   <h2>One condition is not enough</h2>
   <p class="meta">About 2 minutes.</p>
@@ -62,7 +62,7 @@
   <div class="block" data-block="prose"><p>In Excel Basics you used COUNTIF and SUMIF with one condition, such as "count the rows for Willowbend". Real questions usually have more than one: "How much coffee did we sell in Willowbend?" or "How many orders over $30 came from Mapleford?"</p><p>The functions in this lesson end in <strong>IFS</strong>, with an S. They take as many conditions as you need:</p><ul><li><strong>COUNTIFS</strong> counts rows that meet every condition.</li><li><strong>SUMIFS</strong> adds the numbers in rows that meet every condition.</li><li><strong>AVERAGEIFS</strong> finds the average.</li><li><strong>MAXIFS</strong> and <strong>MINIFS</strong> find the biggest and smallest.</li></ul><p>All the conditions must be true for a row to count. They work like AND from Lesson 4.</p><p>These formulas answer most everyday report questions without a PivotTable. They also update the moment new rows are added, if the ranges cover them. Lesson 8 shows how a table makes that automatic.</p></div>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="why-ifs-functions" data-lesson="5">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="why-ifs-functions" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-countifs" data-read-section="why-ifs-functions" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:why-ifs-functions">Not read yet.</p>
@@ -78,8 +78,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">COUNTIFS counts the rows where every condition is true.</p><ol class="callouts"><li><span>Range and condition pairs: Town is Willowbend, Item is Coffee.</span></li><li><span>Row 5 matches both.</span></li><li><span>Row 9 matches both.</span></li><li><span>The count: 2.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l5-countifs.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-why-ifs-functions">Previous section</a>
-    <button type="button" class="btn" data-read-section="countifs" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-why-ifs-functions">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="countifs" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-sumifs" data-read-section="countifs" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:countifs">Not read yet.</p>
@@ -96,8 +96,8 @@
   <script type="application/json" class="check-key">{"hash":"0a1a56926c5afe4cb5b7e364","sealed":"981a6f70a831703dc2709864e159389137831b3bb753101b56e2b89cbe76ac83398e824e06368f775c307b391d103d022346529092d2cc8993674cb82a334d73b62f861c0e6c1e5a8d1d91b964c325890cf45d7f9e298a71f935d163b18a2322f64176009806708f","course":"excel-level-2-canada","qid":"l5-check-sumifs"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-countifs">Previous section</a>
-    <button type="button" class="btn" data-read-section="sumifs" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-countifs">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="sumifs" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-averageifs-maxifs" data-read-section="sumifs" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:sumifs">Not read yet.</p>
@@ -108,8 +108,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>These follow the same order as SUMIFS: the numbers first, then the pairs.</p><ul><li>=AVERAGEIFS(E5:E12, D5:D12, "Coffee") gives the average coffee sale.</li><li>=MAXIFS(E5:E12, D5:D12, "Muffins") gives the biggest muffin sale.</li><li>=MINIFS(E5:E12, C5:C12, "Quillbrook") gives the smallest Quillbrook sale.</li></ul><p>If no row matches, AVERAGEIFS gives #DIV/0! because it has nothing to average. MAXIFS and MINIFS give 0. A 0 can look like a real answer, so check your conditions if you see one.</p><p>MAXIFS and MINIFS need Excel 2019 or later. This was checked on Microsoft Support in December 2026.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-sumifs">Previous section</a>
-    <button type="button" class="btn" data-read-section="averageifs-maxifs" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-sumifs">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="averageifs-maxifs" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-summary-grid" data-read-section="averageifs-maxifs" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:averageifs-maxifs">Not read yet.</p>
@@ -125,8 +125,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">One formula with mixed dollar signs fills the whole grid.</p><ol class="callouts"><li><span>Data ranges are fully fixed with $.</span></li><li><span>$G5: the town always comes from column G.</span></li><li><span>H$4: the item always comes from row 4.</span></li><li><span>Drag the fill handle right, then down.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l5-grid.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-averageifs-maxifs">Previous section</a>
-    <button type="button" class="btn" data-read-section="summary-grid" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-averageifs-maxifs">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="summary-grid" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-or-conditions" data-read-section="summary-grid" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:summary-grid">Not read yet.</p>
@@ -137,8 +137,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>COUNTIFS and SUMIFS only count rows where every condition is true. Sometimes the question is "this or that", such as "How many sales came from Quillbrook or Mapleford?"</p><p>The simple fix is to add two formulas together:</p><p>=COUNTIFS(C5:C12, "Quillbrook") + COUNTIFS(C5:C12, "Mapleford")</p><p>Each part counts one town, and the + joins them. This works because a row cannot be in both towns at once.</p><p>Be careful when the two parts can overlap. "Coffee sales or sales over $30" would count a $40 coffee sale twice, once in each part. For overlapping questions, add a helper column with IF and OR from Lesson 4, then count the helper column. A helper column also makes your logic easy for someone else to check.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-summary-grid">Previous section</a>
-    <button type="button" class="btn" data-read-section="or-conditions" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-summary-grid">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="or-conditions" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-wildcards" data-read-section="or-conditions" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:or-conditions">Not read yet.</p>
@@ -149,8 +149,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>A condition can match part of the text.</p><ul><li>"*" stands for any number of characters. "<em>coffee</em>" matches "Coffee", "Iced coffee" and "Coffee beans".</li><li>"?" stands for one character.</li></ul><p>Dates work with signs too. To add sales on or after February 1, 2027: =SUMIFS(E5:E12, B5:B12, "&gt;="&amp;DATE(2027,2,1)). For one month, use two conditions on the same column: "&gt;="&amp;DATE(2027,2,1) and "&lt;"&amp;DATE(2027,3,1).</p><p>Conditions do not care about capital letters. "willowbend" and "Willowbend" count as the same.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-or-conditions">Previous section</a>
-    <button type="button" class="btn" data-read-section="wildcards" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-or-conditions">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="wildcards" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-mistakes" data-read-section="wildcards" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:wildcards">Not read yet.</p>
@@ -161,8 +161,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li><strong>SUMIFS gives 0 or the wrong total.</strong> The range to add must come first.</li><li><strong>#VALUE! error.</strong> The ranges are different sizes.</li><li><strong>A town is missing from the count.</strong> Check for extra spaces or typos in the data.</li><li><strong>The condition with a sign does not work.</strong> Put the sign in quote marks, and join a cell with &amp;: "&gt;="&amp;H3.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-wildcards">Previous section</a>
-    <button type="button" class="btn" data-read-section="mistakes" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-wildcards">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="mistakes" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:mistakes">Not read yet.</p>
@@ -177,8 +177,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">G5 shows the visits in January. Changing the dates gives any other month.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:worked-example-1">Not read yet.</p>
@@ -193,8 +193,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">Each town shows its biggest order. A town with no orders shows 0, so the bakery checks those by hand.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="5">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="5">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:worked-example-2">Not read yet.</p>
@@ -213,8 +213,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l5-cheat"><h2>Count and add with more than one condition</h2><ul><li>=COUNTIFS(range1, cond1, range2, cond2): all conditions true.</li><li>=SUMIFS(add_range, range1, cond1, ...): add range first. Same for AVERAGEIFS, MAXIFS, MINIFS.</li><li>Signs in quotes: &quot;&gt;=30&quot;, &quot;&lt;&gt;Coffee&quot;. With a cell: &quot;&gt;=&quot;&amp;H3.</li><li>Wildcards: &quot;coffee&quot;. One month: &quot;&gt;=&quot;&amp;DATE(...) and &quot;&lt;&quot;&amp;DATE(...).</li><li>Grid formula: $ on data ranges, $G5 and H$4 for labels.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="5">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="5">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:5:self-check">Not read yet.</p>
@@ -296,6 +296,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>

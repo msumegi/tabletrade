@@ -54,7 +54,7 @@
     <ol><li><a href="#section-dates-are-numbers" data-section-link="1">Dates are numbers</a> <span class="meta">2 min</span></li><li><a href="#section-date-maths" data-section-link="2">Days between and days ahead</a> <span class="meta">2 min</span></li><li><a href="#section-edate" data-section-link="3">Months ahead with EDATE</a> <span class="meta">2 min</span></li><li><a href="#section-networkdays" data-section-link="4">Count workdays with NETWORKDAYS</a> <span class="meta">2 min</span></li><li><a href="#section-day-names" data-section-link="5">Day names and parts of a date</a> <span class="meta">2 min</span></li><li><a href="#section-times" data-section-link="6">A quick word on times</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="8">Worked example 1. When does a membership renew?</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="9">Worked example 2. Workdays for a hall project</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-dates-are-numbers">
   <h2>Dates are numbers</h2>
   <p class="meta">About 2 minutes.</p>
@@ -62,7 +62,7 @@
   <div class="block" data-block="prose"><p>Excel stores every date as a number. Day 1 is January 1, 1900, and each day after adds 1. January 4, 2027 is stored as 46391. The cell shows a date because of its number format.</p><p>This is why date maths works. Subtract one date from another and you get the number of days between them. Add 30 to a date and you get the date 30 days later.</p><p>If you ever see a number like 46391 where a date should be, the cell lost its date format. Select it and pick <strong>Short Date</strong> or <strong>Long Date</strong> from the number format box on the <strong>Home</strong> tab.</p><p>If a "date" sits on the left of the cell and will not sort properly, it is probably text. Lesson 1 showed how to convert text to numbers, and the same steps work for dates. Check the format of dates in exports. Some systems use month first and some use day first, so 03/04/2027 could be March 4 or April 3.</p></div>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="dates-are-numbers" data-lesson="3">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="dates-are-numbers" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-date-maths" data-read-section="dates-are-numbers" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:dates-are-numbers">Not read yet.</p>
@@ -73,8 +73,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>To count the days between two dates, subtract: =C5-B5. If B5 is January 4, 2027 and C5 is March 15, 2027, the answer is 70. If the answer shows as a date, change the cell format to <strong>General</strong> or <strong>Number</strong>.</p><p>To find a date some days ahead, add: =B5+30.</p><p>Two functions help with today's date:</p><ul><li><strong>TODAY()</strong> gives today's date. It updates each time the workbook opens or recalculates.</li><li><strong>NOW()</strong> gives today's date and the time.</li></ul><p>Use TODAY for things like "days until the event" or "days overdue": =C5-TODAY(). Because TODAY changes, the answer changes every day. That is what you want for a reminder, but not for a record. For a fixed date, type it, or press <kbd>Ctrl</kbd>+<kbd>;</kbd> to enter today's date as a fixed value.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-dates-are-numbers">Previous section</a>
-    <button type="button" class="btn" data-read-section="date-maths" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-dates-are-numbers">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="date-maths" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-edate" data-read-section="date-maths" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:date-maths">Not read yet.</p>
@@ -90,8 +90,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">EDATE moves a date by whole months. A negative number goes back.</p><ol class="callouts"><li><span>Date functions live under Formulas &gt; Date &amp; Time.</span></li><li><span>=EDATE(B5, 3) adds 3 months to the date in B5.</span></li><li><span>The result. If it shows a number, format the cell as a date.</span></li><li><span>=EDATE(B5, -1) gives one month earlier.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l3-edate.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-date-maths">Previous section</a>
-    <button type="button" class="btn" data-read-section="edate" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-date-maths">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="edate" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-networkdays" data-read-section="edate" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:edate">Not read yet.</p>
@@ -108,8 +108,8 @@
   <script type="application/json" class="check-key">{"hash":"938d97813a838b41d1a3b279","sealed":"308ed55e1b80be0a49bbc96e26a717d9ae87b3d93c5505fe80f5b5b24c8123e5cadc06f4718c600195adfd71d30a9d9db38ed219d84e0ead86436c74d43191e4a17e00288d707f536c5a262de0597d793b30b1087c368e5a8f0bf7e3bb5be4ee8b96ee17a94e5510c8f085a7b0d71f384cf179946adfb5a93ffaef4b97a3a36d14887533e9bbb0fcf12c6f4aa7","course":"excel-level-2-canada","qid":"l3-check-networkdays"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-edate">Previous section</a>
-    <button type="button" class="btn" data-read-section="networkdays" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-edate">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="networkdays" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-day-names" data-read-section="networkdays" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:networkdays">Not read yet.</p>
@@ -125,8 +125,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">A custom format changes how the date looks. The cell still holds the same date.</p><ol class="callouts"><li><span>The formula bar shows the real date.</span></li><li><span>Press Ctrl+1 and pick Custom.</span></li><li><span>Type dddd, mmmm d, yyyy.</span></li><li><span>The cell now shows the day name and the long date.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l3-formats.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-networkdays">Previous section</a>
-    <button type="button" class="btn" data-read-section="day-names" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-networkdays">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="day-names" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-times" data-read-section="day-names" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:day-names">Not read yet.</p>
@@ -137,8 +137,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>Excel stores times as parts of a day. Noon is 0.5. Six hours is 0.25.</p><p>To work out hours worked, subtract the start time from the end time: =C5-B5. Format the result as time, h:mm. If a shift goes past midnight, use =MOD(C5-B5, 1) so the answer is not negative.</p><p>To turn a time into hours as a number, multiply by 24: =(C5-B5)*24. A shift from 8:30 to 4:45 gives 8.25 hours. That number can then be multiplied by an hourly wage.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-day-names">Previous section</a>
-    <button type="button" class="btn" data-read-section="times" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-day-names">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="times" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-mistakes" data-read-section="times" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:times">Not read yet.</p>
@@ -149,8 +149,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li><strong>A date shows as a big number.</strong> Change the format to a date.</li><li><strong>Days between shows as a date.</strong> Change the format to General.</li><li><strong>Month and day are swapped.</strong> The export used a different date order. Fix the source or rebuild the date with DATE.</li><li><strong>The answer changes every day.</strong> You used TODAY. Type the date, or use <kbd>Ctrl</kbd>+<kbd>;</kbd>, for a fixed record.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-times">Previous section</a>
-    <button type="button" class="btn" data-read-section="mistakes" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-times">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="mistakes" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:mistakes">Not read yet.</p>
@@ -165,8 +165,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">Column D shows each renewal date. Column E shows how many days are left today, and updates each day.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:worked-example-1">Not read yet.</p>
@@ -181,8 +181,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">The finish date is March 2, 2027. Without the holiday, it would be one workday earlier.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="3">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="3">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:worked-example-2">Not read yet.</p>
@@ -201,8 +201,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l3-cheat"><h2>Work with dates and workdays</h2><ul><li>Dates are numbers. =C5-B5 gives days between. =B5+30 gives 30 days later.</li><li>=TODAY() updates daily. Ctrl+; types today's date as a fixed value.</li><li>=EDATE(B5, 3) adds 3 months. =NETWORKDAYS(B5, C5, H5:H10) counts workdays without holidays. =WORKDAY(B5, 10) gives a date.</li><li>=TEXT(B5, &quot;dddd&quot;) gives the day name. YEAR, MONTH, DAY, DATE.</li><li>Hours worked: =(C5-B5)*24.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="3">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="3">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:3:self-check">Not read yet.</p>
@@ -285,6 +285,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>

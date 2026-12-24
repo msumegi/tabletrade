@@ -54,7 +54,7 @@
     <ol><li><a href="#section-why-format" data-section-link="1">Format for the reader</a> <span class="meta">2 min</span></li><li><a href="#section-number-formats" data-section-link="2">Dollars, percentages and dates</a> <span class="meta">2 min</span></li><li><a href="#section-borders-wrap-rules" data-section-link="3">Borders, wrap text and highlight rules</a> <span class="meta">2 min</span></li><li><a href="#section-look-not-value" data-section-link="4">Formatting changes the look, not the number</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="5">Worked example 1. Make a bake-sale price list clear</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="6">Worked example 2. Fit a long note in one column</a> <span class="meta">6 min</span></li><li><a href="#section-self-check" data-section-link="7">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-why-format">
   <h2>Format for the reader</h2>
   <p class="meta">About 2 minutes.</p>
@@ -66,7 +66,7 @@
 </figure>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="why-format" data-lesson="7">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="why-format" data-lesson="7">Mark this section as read</button>
     <a class="btn" href="#section-number-formats" data-read-section="why-format" data-lesson="7">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:7:why-format">Not read yet.</p>
@@ -77,8 +77,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>Click the <strong>Number Format</strong> box in the Number group. It usually says General. Open it to pick a format.</p><ul><li><strong>Currency</strong> shows a dollar sign and two decimals, such as $1,450.00. On a computer set up for Canada, the sign is the Canadian dollar.</li><li><strong>Accounting</strong> also shows dollars, but lines up the $ signs at the left edge of the cell. Many bookkeepers like it for long money columns.</li><li><strong>Percentage</strong> shows 0.05 as 5%. It multiplies by 100 for display only. The cell still holds 0.05.</li><li><strong>Short Date</strong> and <strong>Long Date</strong> change how a date looks, such as 2026-12-05 or Saturday, December 5, 2026.</li></ul><p>The buttons <strong>Increase Decimal</strong> and <strong>Decrease Decimal</strong> add or remove decimal places. Fewer decimals only changes the look. The cell still keeps the full value. If you need to really round a number, use the ROUND function in Lesson 11.</p><p>Excel for Mac and the web have the same Number Format box on the Home tab.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-why-format">Previous section</a>
-    <button type="button" class="btn" data-read-section="number-formats" data-lesson="7">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-why-format">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="number-formats" data-lesson="7">Mark this section as read</button>
     <a class="btn" href="#section-borders-wrap-rules" data-read-section="number-formats" data-lesson="7">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:7:number-formats">Not read yet.</p>
@@ -100,8 +100,8 @@
   <script type="application/json" class="check-key">{"hash":"5d4d92c811a4dd42eb3a463c","sealed":"835317496158c603fa04195c3b6a4fd4bd957fba867de37a458ede88a5bf52f51ae6b02b78796642dcb07832e702b2ff8467f0f111256ef8584d29df4fa29c6e435acb4cb1e4338c772b6632eefddc14cf52d034","course":"excel-basics-canada","qid":"l7-check-format"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-number-formats">Previous section</a>
-    <button type="button" class="btn" data-read-section="borders-wrap-rules" data-lesson="7">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-number-formats">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="borders-wrap-rules" data-lesson="7">Mark this section as read</button>
     <a class="btn" href="#section-look-not-value" data-read-section="borders-wrap-rules" data-lesson="7">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:7:borders-wrap-rules">Not read yet.</p>
@@ -112,8 +112,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>This is one of the most important ideas in Excel. <strong>Formatting only changes how a number looks. It does not change the number.</strong></p><p>Say a cell holds 12.345. Format it to show two decimal places, and it shows 12.35. But click it and read the formula bar. It still holds 12.345. If you add that cell to others, Excel uses 12.345.</p><p>Most of the time this does not matter. But with money it can. A column of prices that each show two decimals can add up to a total that looks one cent off. To make Excel really use cents, round the number with ROUND. Lesson 11 shows how.</p><p>Dates work the same way. Inside Excel, a date is a number. Formatting decides whether it shows as 2026-11-30 or as 30 November 2026. You can change the look any time, and the date stays the same.</p><p><strong>Copy a look with Format Painter.</strong> Click a cell that looks the way you want. Click <strong>Home &gt; Format Painter</strong>. It looks like a paintbrush. Then click the cell you want to change. To paint many cells, double-click the brush, click each cell, and press <kbd>Esc</kbd> when you are done.</p><p><strong>Use colour with care.</strong></p><ul><li>Use one or two colours, not five. Too much colour makes a sheet hard to read.</li><li>Do not use colour as the only sign. About 1 in 12 men cannot easily tell red from green. Add a word too, such as Paid or Not paid.</li><li>Keep text dark on a light fill, so it is easy to read and prints well.</li></ul><p><strong>Make it print-friendly.</strong> Bright fills use a lot of ink and may print grey. Light fills and borders print clearly.</p><p><strong>Clear formatting.</strong> If a sheet gets messy, select the cells and click <strong>Home &gt; Clear &gt; Clear Formats</strong>. The numbers stay. Only the look goes.</p><p>Good formatting helps the reader find the answer fast. Ask: what does the person reading this need to see first? Make that part stand out, and keep the rest plain.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-borders-wrap-rules">Previous section</a>
-    <button type="button" class="btn" data-read-section="look-not-value" data-lesson="7">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-borders-wrap-rules">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="look-not-value" data-lesson="7">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="look-not-value" data-lesson="7">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:7:look-not-value">Not read yet.</p>
@@ -128,8 +128,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">The prices now show $4.00, $6.50 and $12.00, lined up by the decimal point. The header stands out. The cells still hold 4, 6.5 and 12.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-look-not-value">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="7">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-look-not-value">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="7">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="7">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:7:worked-example-1">Not read yet.</p>
@@ -144,8 +144,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">The whole note shows inside column A on two or three lines. Nothing is cut off and B12 is free to use.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="7">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="7">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="7">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:7:worked-example-2">Not read yet.</p>
@@ -164,8 +164,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l7-cheat"><h2>Format cells so a sheet is easy to read</h2><ul><li>Formatting changes the look, not the value.</li><li>Number Format box: Currency, Accounting, Percentage, Short Date.</li><li>Ctrl+B bold. Borders &gt; All Borders. Fill Color for a pale header.</li><li>Wrap Text for long labels.</li><li>Conditional Formatting &gt; Highlight Cells Rules &gt; Greater Than.</li><li>Format Painter copies a look.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="7">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="7">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-basics-canada:7:self-check">Not read yet.</p>
@@ -245,6 +245,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>
