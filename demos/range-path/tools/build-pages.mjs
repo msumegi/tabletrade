@@ -1357,6 +1357,7 @@ const CATALOG_CATEGORY = {
   "how-to-learn-online": "computers",
   "microsoft-teams-online-meetings": "computers",
   "listening-english-canada": "literacy",
+  "phone-calls-appointments-canada": "literacy",
   "job-search-canada": "work",
   "customer-service-teamwork-canada": "work",
   "project-management-basics": "work",

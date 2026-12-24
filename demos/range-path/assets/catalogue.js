@@ -24354,6 +24354,493 @@ window.LEARNHERE = {
       }
     },
     {
+      "id": "phone-calls-appointments-canada",
+      "title": "Phone Calls & Appointments in Canada",
+      "shortTitle": "Phone Calls & Appointments",
+      "navLabel": "Phone Calls",
+      "lessons": 12,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a language test, CLB assessment, IELTS or CELPIP score, college credit, or medical, legal, or immigration advice.",
+      "plan": {
+        "id": "phone-calls-appointments-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 9.6,
+        "hoursLabel": "About 9.6 hours in total: 12 lessons of about 37 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Preparing before you dial",
+            "sections": [
+              {
+                "id": "why-prep",
+                "title": "Why 60 seconds of prep changes the whole call",
+                "optional": false
+              },
+              {
+                "id": "prep-card",
+                "title": "What to write down before you call",
+                "optional": false
+              },
+              {
+                "id": "quiet-spot",
+                "title": "Picking a quiet spot and headset",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: A calm, prepared clinic call",
+                "optional": false
+              },
+              {
+                "id": "check-prep",
+                "title": "Check your call prep",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Getting ready for a dentist call",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Numbers that help in Alberta: 911, 811, 211, and 311",
+            "sections": [
+              {
+                "id": "four-numbers",
+                "title": "Four easy three-digit numbers in Alberta",
+                "optional": false
+              },
+              {
+                "id": "calling-911",
+                "title": "Calm, short sentences if you ever call 911",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Calling Health Link 811",
+                "optional": false
+              },
+              {
+                "id": "check-numbers",
+                "title": "Check which Alberta number fits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Choosing between 211 and 311",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Greeting, saying why you are calling, and ending politely",
+            "sections": [
+              {
+                "id": "canadian-tone",
+                "title": "Friendly, direct Canadian phone tone",
+                "optional": false
+              },
+              {
+                "id": "openings-closings",
+                "title": "Ready-to-use openings and closings",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Calling a town library desk",
+                "optional": false
+              },
+              {
+                "id": "check-structure",
+                "title": "Check the three-part call order",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Asking for office hours politely",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Spelling names, streets, emails, and postal codes clearly",
+            "sections": [
+              {
+                "id": "sound-alikes",
+                "title": "Why letters get mixed up on the phone",
+                "optional": false
+              },
+              {
+                "id": "postal-email",
+                "title": "Canadian postal codes and email addresses",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Spelling a name, email, and postal code",
+                "optional": false
+              },
+              {
+                "id": "check-spelling",
+                "title": "Check your phone spelling habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spelling an email address cleanly",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Asking people to slow down, repeat, or spell",
+            "sections": [
+              {
+                "id": "never-guess",
+                "title": "Why asking to repeat is smart, not weak",
+                "optional": false
+              },
+              {
+                "id": "four-phrases",
+                "title": "Four polite repair phrases to keep beside your phone",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Slowing down a fast clerk",
+                "optional": false
+              },
+              {
+                "id": "check-repair",
+                "title": "Check how to ask politely",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking a teen vs -ty number",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Navigating automated phone trees",
+            "sections": [
+              {
+                "id": "how-menus-work",
+                "title": "How Canadian phone menus work",
+                "optional": false
+              },
+              {
+                "id": "smart-menu-moves",
+                "title": "Four smart moves for phone menus and wait times",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Listening to a clinic phone tree",
+                "optional": false
+              },
+              {
+                "id": "check-menu",
+                "title": "Check your phone menu choice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Reaching the right desk on a busy line",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Booking a doctor, dentist, or pharmacy appointment",
+            "sections": [
+              {
+                "id": "health-prep",
+                "title": "Getting ready for a health call",
+                "optional": false
+              },
+              {
+                "id": "interpreter",
+                "title": "Asking for a free phone interpreter",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Booking a clinic visit and pharmacy refill",
+                "optional": false
+              },
+              {
+                "id": "check-health",
+                "title": "Check your health booking habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Calling a pharmacy for a refill",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Changing or cancelling an appointment",
+            "sections": [
+              {
+                "id": "early-notice",
+                "title": "Why early notice matters in Canada",
+                "optional": false
+              },
+              {
+                "id": "reschedule-lines",
+                "title": "Polite scripts for cancelling or moving a visit",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Rescheduling a dentist visit politely",
+                "optional": false
+              },
+              {
+                "id": "check-cancel",
+                "title": "Check your rescheduling steps",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Cancelling when winter roads close",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Calling work: running late, calling in sick, or shift questions",
+            "sections": [
+              {
+                "id": "work-rules",
+                "title": "Why calling work early builds trust",
+                "optional": false
+              },
+              {
+                "id": "three-scripts",
+                "title": "Three short workplace scripts",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Calling your supervisor before a shift",
+                "optional": false
+              },
+              {
+                "id": "check-work",
+                "title": "Check your workplace call habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking a confusing shift time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Calling schools, landlords, and utilities",
+            "sections": [
+              {
+                "id": "daily-lines",
+                "title": "Everyday calls for home and family",
+                "optional": false
+              },
+              {
+                "id": "three-home-calls",
+                "title": "What to say on each call",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Reporting a home repair calmly",
+                "optional": false
+              },
+              {
+                "id": "check-community",
+                "title": "Check your home and school call facts",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Asking about a high winter gas bill",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Leaving a clear, short voicemail",
+            "sections": [
+              {
+                "id": "voicemail-fear",
+                "title": "Why voicemails feel tricky — and the 20-second fix",
+                "optional": false
+              },
+              {
+                "id": "say-twice",
+                "title": "Why you should say your phone number TWICE slowly",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: A model 20-second voicemail",
+                "optional": false
+              },
+              {
+                "id": "check-voicemail",
+                "title": "Check your voicemail habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Practising a voicemail before you dial",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Handling unwanted calls and phone scams",
+            "sections": [
+              {
+                "id": "scam-signs",
+                "title": "How to spot phone scams in Canada",
+                "optional": false
+              },
+              {
+                "id": "three-safe-steps",
+                "title": "Three safe steps — hanging up is ALWAYS okay",
+                "optional": false
+              },
+              {
+                "id": "call-script",
+                "title": "Practice call: Hanging up cleanly on a fake scam call",
+                "optional": false
+              },
+              {
+                "id": "check-scam",
+                "title": "Check your scam safety skills",
+                "optional": false
+              },
+              {
+                "id": "capstone-kit",
+                "title": "Your capstone Call-Prep Kit",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking a scary power shut-off call",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          }
+        ]
+      }
+    },
+    {
       "id": "caec-math-practice",
       "title": "CAEC Math Practice",
       "shortTitle": "CAEC Math Practice",
