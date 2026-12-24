@@ -6390,5 +6390,126 @@
     "width": 1280,
     "height": 853,
     "alt": "A simple drawing of an open Canadian study book, a maple leaf emblem, and a check mark."
+  },
+  "tutorGuide": {
+    "calpCategory": "lfl",
+    "category": "LFL · Literacy",
+    "note": "This course builds reading skills, civics vocabulary and study habits for studying the free official Discover Canada guide. It is not the official test, not IRCC material, and gives no immigration or legal advice. Borderline LFL placement: your council decides between LFL Literacy, LFL English Language Learning and LFL Skills for Learning.",
+    "sessions": [
+      {
+        "lessons": [
+          1,
+          2,
+          3
+        ],
+        "together": "Read the Lesson 1 test facts together and say what this course is and is not. Open the official Discover Canada guide, find a chapter in the table of contents, and write a short weekly study plan.",
+        "solo": "Lessons 1–3 practice files and quizzes. Read one Discover Canada chapter in print, Large Print or audio."
+      },
+      {
+        "lessons": [
+          4,
+          5,
+          6
+        ],
+        "together": "Read one short passage aloud and sum up its main idea in one sentence. Sort statements into rights and responsibilities, and match three services to the three levels of government.",
+        "solo": "Lessons 4–6 practice files. Add five new civics words to a word notebook."
+      },
+      {
+        "lessons": [
+          7,
+          8,
+          9
+        ],
+        "together": "Review election and voting words aloud. Put three history events in time order, turn one century word into years, and name the three groups of Indigenous peoples.",
+        "solo": "Lessons 7–9 practice files. Draw a simple timeline with five dates."
+      },
+      {
+        "lessons": [
+          10,
+          11,
+          12
+        ],
+        "together": "Place provinces, territories and capitals in the five regions on paper. Match symbols to national days, then sort three jobs into Canada's three main industries.",
+        "solo": "Lessons 10–12 practice files. Quiz yourself on capitals and regions."
+      },
+      {
+        "lessons": [
+          13,
+          14
+        ],
+        "together": "Take apart two sample questions, circling flip words such as NOT and EXCEPT. Check the official test-day checklist on canada.ca and start a reading-versus-knowledge error log.",
+        "solo": "Lessons 13–14 practice files and the two longer projects."
+      }
+    ],
+    "prompts": [
+      "Which part of studying Discover Canada feels hardest right now: long passages, civics words, dates and timelines, or multiple-choice questions?",
+      "When a question uses a word like NOT or EXCEPT, what can you do before you pick an answer?",
+      "How will you keep a steady study habit during a busy week?"
+    ],
+    "aloudTask": "The learner reads one sample multiple-choice or true-or-false question aloud, circles any flip word such as NOT or EXCEPT, and explains in plain words why one answer is right.",
+    "stuck": [
+      {
+        "text": "The learner thinks this course is the official test or official IRCC material.",
+        "action": "Explain plainly that this course teaches reading and study skills, and keep the free official Discover Canada guide beside the learner as the study source.",
+        "links": [
+          [
+            "../lesson-1/",
+            "Lesson 1"
+          ],
+          [
+            "../lesson-2/",
+            "Lesson 2"
+          ]
+        ]
+      },
+      {
+        "text": "The learner asks about eligibility, residency days, applications or fees.",
+        "action": "Do not give immigration or legal advice. Point to canada.ca or an authorized legal or settlement advisor, and return to the reading practice.",
+        "links": [
+          [
+            "../lesson-1/",
+            "Lesson 1"
+          ]
+        ]
+      },
+      {
+        "text": "Long civics or history passages are hard to follow, and the main idea gets lost.",
+        "action": "Use the three-step drill: read the first and last sentences, circle clue words, and say the main idea in one sentence.",
+        "links": [
+          [
+            "../lesson-4/",
+            "Lesson 4"
+          ],
+          [
+            "../../../practice/citizenship-test-reading-study-prep/lesson-04-answers.xlsx",
+            "Lesson 4 answer file"
+          ]
+        ]
+      },
+      {
+        "text": "Century words and dates blur together when reading history.",
+        "action": "Practise turning century words into years on paper, then place three events on a simple timeline.",
+        "links": [
+          [
+            "../lesson-8/",
+            "Lesson 8"
+          ],
+          [
+            "../../../practice/citizenship-test-reading-study-prep/lesson-08-answers.xlsx",
+            "Lesson 8 answer file"
+          ]
+        ]
+      },
+      {
+        "text": "The learner cannot open the .xlsx practice files.",
+        "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, the learner can write the answers on paper.",
+        "links": [
+          [
+            "../#what-you-need",
+            "course overview, What you need"
+          ]
+        ]
+      }
+    ]
   }
 }

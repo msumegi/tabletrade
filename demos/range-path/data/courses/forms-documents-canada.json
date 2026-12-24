@@ -5956,5 +5956,122 @@
   "width": 1280,
   "height": 853,
   "alt": "A simple drawing of a clean sample form with check boxes, a calendar deadline, and a paperwork folder."
+ },
+ "tutorGuide": {
+  "calpCategory": "lfl",
+  "category": "LFL · Literacy",
+  "note": "This course is everyday reading and writing practice with forms, letters and document requests. Every sample form is made up. It is not legal, tax or immigration advice; check the official list for any document a program asks for. Councils running it with newcomers building English may record it under LFL English Language Learning.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2,
+     3
+    ],
+    "together": "Ask what paperwork the learner handles in a normal month. Read the labels on one sample form together (surname, given name, date of birth, postal code, signature, N/A), then read its instructions aloud and list five things to look for before writing.",
+    "solo": "Lessons 1–3 practice files and lesson quizzes. Bring one blank form or letter from home, with personal details covered, to the next visit."
+   },
+   {
+    "lessons": [
+     4,
+     5,
+     6
+    ],
+    "together": "Fill in a sample personal-details section on paper in pencil, checking the Canadian address, phone number and YYYY-MM-DD date format. Answer one 'check all that apply' and one 'choose one' question, then compare an original, a plain copy and a certified copy.",
+    "solo": "Lessons 4–6 practice files. Make a personal details cheat card for home, using made-up details if preferred."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Pull the four facts from a sample notice (sender, what it is about, action needed, deadline). Walk through saving and naming a fillable PDF or saving a confirmation, then read the words above a signature line before signing.",
+    "solo": "Lessons 7–9 practice files. Find one letter at home and mark the action and the deadline."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Decide together which details a sample form really needs and when to ask why a SIN is requested. Plan a simple four-tab paperwork folder and a submission log, then practise asking for help and run the 6-point before-you-submit checklist on one sample form.",
+    "solo": "Lessons 10–12 practice files and the two longer projects: the form packet and the notice, deadline and paperwork folder."
+   }
+  ],
+  "prompts": [
+   "Which kind of paperwork feels hardest right now: forms, letters and notices, online forms, or keeping copies?",
+   "What do you do first when an official-looking envelope arrives?",
+   "Where could you go for help with a form if you needed it?"
+  ],
+  "aloudTask": "The learner reads a sample letter or notice aloud, says who sent it, what action it asks for and the deadline, and explains what they would do next.",
+  "stuck": [
+   {
+    "text": "The learner starts writing before reading the instructions, then makes mistakes.",
+    "action": "Have the learner read the instructions aloud first and circle rules such as ink, printing, required fields and where to send the form.",
+    "links": [
+     [
+      "../lesson-3/",
+      "Lesson 3"
+     ],
+     [
+      "../../../practice/forms-documents-canada/lesson-03-answers.xlsx",
+      "Lesson 3 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "Form labels such as surname, given name and N/A are confusing.",
+    "action": "Match each label on a sample form to a plain meaning, and check that the name is written the same way as on the learner's ID.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ]
+    ]
+   },
+   {
+    "text": "Dates, postal codes and phone numbers are written in the wrong format.",
+    "action": "Write the details on a rough copy first and check the format printed beside each box before copying them onto the form.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/forms-documents-canada/lesson-04-answers.xlsx",
+      "Lesson 4 answer file"
+     ]
+    ]
+   },
+   {
+    "text": "A letter or notice causes worry, and the learner misses the deadline.",
+    "action": "Find the four facts together (sender, topic, action, deadline), write the deadline on a calendar, and check that the notice is real before replying.",
+    "links": [
+     [
+      "../lesson-7/",
+      "Lesson 7"
+     ],
+     [
+      "../cheat-sheet/",
+      "cheat sheet"
+     ]
+    ]
+   },
+   {
+    "text": "The learner cannot open the .xlsx practice files.",
+    "action": "Use Excel, LibreOffice Calc or Google Sheets to open them. If none is available, the learner can write the answers on paper.",
+    "links": [
+     [
+      "../#what-you-need",
+      "course overview, What you need"
+     ]
+    ]
+   }
+  ]
  }
 }
