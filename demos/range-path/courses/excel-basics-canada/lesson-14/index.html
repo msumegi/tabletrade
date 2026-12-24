@@ -54,7 +54,7 @@
     <ol><li><a href="#section-pmt" data-section-link="1">Work out a loan payment with PMT</a> <span class="meta">2 min</span></li><li><a href="#section-total-cost" data-section-link="2">See what a loan really costs</a> <span class="meta">2 min</span></li><li><a href="#section-xlookup" data-section-link="3">Look up a price with XLOOKUP</a> <span class="meta">2 min</span></li><li><a href="#section-vlookup" data-section-link="4">VLOOKUP for older Excel</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="5">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-before-you-sign" data-section-link="6">Use PMT wisely before you sign a loan</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="7">Worked example 1. Compare a 4-year and a 5-year truck loan</a> <span class="meta">6 min</span></li><li><a href="#section-worked-example-2" data-section-link="8">Worked example 2. Price a hall booking from the list</a> <span class="meta">5 min</span></li><li><a href="#section-review" data-section-link="9">Spaced review: the whole course</a> <span class="meta">2 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-pmt">
   <h2>Work out a loan payment with PMT</h2>
   <p class="meta">About 2 minutes.</p>
@@ -73,7 +73,7 @@
 </form>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="pmt" data-lesson="14">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="pmt" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-total-cost" data-read-section="pmt" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:pmt">Not read yet.</p>
@@ -84,8 +84,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>The payment is only part of the story. To see the full cost, multiply the payment by the number of payments. Then take away the amount you borrowed. What is left is the interest.</p><p>For the truck, type <code>=B5*B4</code> in B7. It shows about CA$28,445.84. That is everything you pay back. In B8, type <code>=B7-B2</code>. It shows about CA$4,445.84 of interest.</p><p>A shorter loan has a bigger payment but costs less in total. On the Compare sheet, the same truck loan is set up for 4 years and 5 years side by side. Change only the number of payments and watch the payment and the interest change. This is a fair way to compare two offers: keep everything the same except one thing.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-pmt">Previous section</a>
-    <button type="button" class="btn" data-read-section="total-cost" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-pmt">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="total-cost" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-xlookup" data-read-section="total-cost" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:total-cost">Not read yet.</p>
@@ -101,8 +101,8 @@
 </figure>
 <div class="block" data-block="prose"><p>Change E2 to Stage and F2 changes to CA$60.00. You never have to scroll the list.</p><p>If Excel cannot find the item, it shows <code>#N/A</code>. You can add a fourth part to show a friendlier message: <code>=XLOOKUP(E2,A2:A7,B2:B7,"Not on list")</code>.</p><p>XLOOKUP works in Excel for Microsoft 365, Excel 2021 and later, and Excel for the web. Older copies of Excel do not have it.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-total-cost">Previous section</a>
-    <button type="button" class="btn" data-read-section="xlookup" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-total-cost">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="xlookup" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-vlookup" data-read-section="xlookup" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:xlookup">Not read yet.</p>
@@ -113,8 +113,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>If your copy of Excel says it does not know XLOOKUP, use <strong>VLOOKUP</strong>. It does the same job in a slightly older way. Type <code>=VLOOKUP(E2,A2:B7,2,FALSE)</code>.</p><ul><li>E2 is what to find.</li><li>A2:B7 is the whole table. The item you search for must be in its first column.</li><li>2 means bring back the value from the second column of that table.</li><li>FALSE means find an exact match. Always type FALSE. Without it, VLOOKUP may give a close match, which is often the wrong price.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-xlookup">Previous section</a>
-    <button type="button" class="btn" data-read-section="vlookup" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-xlookup">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="vlookup" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-mistakes" data-read-section="vlookup" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:vlookup">Not read yet.</p>
@@ -125,8 +125,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li><strong>The payment is huge.</strong> You forgot to divide the yearly rate by 12. Check the formula has B3/12.</li><li><strong>The payment is tiny.</strong> You typed years, such as 5, instead of months, such as 60.</li><li><strong>The payment shows in red or with a minus sign.</strong> Put a minus sign before the amount borrowed: -B2.</li><li><strong>The lookup shows #N/A.</strong> Check the spelling. An extra space at the end of a word also stops a match.</li><li><strong>VLOOKUP gives the wrong price.</strong> Add FALSE at the end, so it only takes an exact match.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-vlookup">Previous section</a>
-    <button type="button" class="btn" data-read-section="mistakes" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-vlookup">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="mistakes" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-before-you-sign" data-read-section="mistakes" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:mistakes">Not read yet.</p>
@@ -137,8 +137,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>PMT is a great way to compare loans. But it gives an estimate, not a promise. Here is how to use it well.</p><p><strong>Check how often you pay.</strong> PMT in this lesson works out a monthly payment. Some lenders offer payments every two weeks. To compare fairly, ask each lender for the payment and the number of payments, or work out the yearly total for each offer: a monthly payment times 12, or a two-week payment times 26.</p><p><strong>Ask about fees.</strong> A loan can have fees on top of the interest, such as a set-up fee. Add those fees to the total cost in your sheet. Then compare the real totals, not just the payments.</p><p><strong>Look at the total, not only the payment.</strong> A longer loan has a lower payment. That looks good. But you pay interest for more months, so the total cost is higher. Your sheet from this lesson shows both. Always look at both.</p><p><strong>Try a few what-ifs.</strong> Put the rate, the years and the amount in their own cells. Then change them one at a time. What if the rate is 1% higher? What if you put down CA$2,000 more? Your sheet answers in a second.</p><p><strong>Use the official calculators too.</strong> The Financial Consumer Agency of Canada has free calculators, such as its mortgage calculator. It is listed in the sources. Use them to check your sheet. If the two answers are far apart, look for a mistake in your formula.</p><p><strong>Lookups: check which one you have.</strong> XLOOKUP works in Microsoft 365 and Excel 2021 or newer. It does not work in Excel 2019 or older. If someone with older Excel opens your file, they see an error. If you share files with people who have older Excel, use VLOOKUP instead.</p><p><strong>Keep lookup lists tidy.</strong> XLOOKUP, and VLOOKUP with FALSE at the end as this lesson shows, only find an exact match. A price list with "Hall " (with a space at the end) will not match "Hall". Keep one row per item, check the spelling, and avoid extra spaces.</p><p>These skills are a good next step. With PMT and a lookup, you can build sheets that answer real questions for your family or your group.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
-    <button type="button" class="btn" data-read-section="before-you-sign" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="before-you-sign" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="before-you-sign" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:before-you-sign">Not read yet.</p>
@@ -153,8 +153,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">The 4-year payment is about CA$573.60 a month with about CA$3,532.66 interest. The 5-year payment is about CA$474.10 with about CA$4,445.84 interest. The 4-year loan costs about CA$913 less in total, but each payment is about CA$100 higher.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-before-you-sign">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-before-you-sign">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:worked-example-1">Not read yet.</p>
@@ -169,8 +169,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">Both F2 and F3 show CA$15.00. If you change E2 to Chair, both change to CA$1.50.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-review" data-read-section="worked-example-2" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:worked-example-2">Not read yet.</p>
@@ -217,8 +217,8 @@
   <script type="application/json" class="check-key">{"hash":"b84b00f6d8ee4c98857edcd7","sealed":"2e5c0c459d481f857179314d331ba4d7b1b9b02dcc2acc4a38f6e67730d0a10ffdd4aa90009a13","course":"excel-basics-canada","qid":"r14-6"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="review" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="review" data-lesson="14">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="review" data-lesson="14">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:review">Not read yet.</p>
@@ -237,8 +237,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l14-cheat"><h2>Next steps: loan payments and lookups</h2><ul><li>Monthly payment: =PMT(yearly rate/12, number of months, -amount).</li><li>Total paid: payment times number of payments. Interest: total paid minus amount borrowed.</li><li>Compare loans by changing one thing at a time.</li><li>=XLOOKUP(what, where to look, what to bring back).</li><li>=VLOOKUP(what, table, column number, FALSE). The search column must be first.</li><li>#N/A means no match. Check spelling and extra spaces.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-review">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="14">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-review">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="14">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-basics-canada:14:self-check">Not read yet.</p>
@@ -321,6 +321,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>

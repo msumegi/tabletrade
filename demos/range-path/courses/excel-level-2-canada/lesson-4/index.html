@@ -54,7 +54,7 @@
     <ol><li><a href="#section-if-recap" data-section-link="1">Where IF stops being enough</a> <span class="meta">2 min</span></li><li><a href="#section-ifs" data-section-link="2">Several levels with IFS</a> <span class="meta">2 min</span></li><li><a href="#section-and-or" data-section-link="3">Two conditions with AND and OR</a> <span class="meta">2 min</span></li><li><a href="#section-operators" data-section-link="4">Comparison signs and mixed tests</a> <span class="meta">2 min</span></li><li><a href="#section-test-logic" data-section-link="5">Test the edges</a> <span class="meta">2 min</span></li><li><a href="#section-nested-if" data-section-link="6">Nested IF in older files</a> <span class="meta">2 min</span></li><li><a href="#section-iferror" data-section-link="7">Clean errors with IFERROR</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="8">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-review" data-section-link="9">Spaced review: lessons 1 to 3</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="10">Worked example 1. Volunteer hours badge</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="11">Worked example 2. Cost per item without errors</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="12">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-if-recap">
   <h2>Where IF stops being enough</h2>
   <p class="meta">About 2 minutes.</p>
@@ -62,7 +62,7 @@
   <div class="block" data-block="prose"><p>In Excel Basics you used IF to pick between two results: =IF(B5&gt;=50, "Pass", "Try again"). That works well for one test with two answers.</p><p>Real rules often have more parts. Shipping might be free over $100, $5 from $50 to $99.99, and $12 under $50. A discount might need two things to be true at once. A formula might hit an error when a cell is empty.</p><p>This lesson adds four tools:</p><ul><li><strong>IFS</strong> for several levels in order.</li><li><strong>AND</strong> and <strong>OR</strong> for tests with more than one condition.</li><li><strong>Nested IF</strong> for older files and simple two-step rules.</li><li><strong>IFERROR</strong> to show a clean message instead of an error.</li></ul><p>Before you write a formula with several rules, write the rules down in plain words. Most mistakes in these formulas come from rules that were never clear in the first place.</p></div>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="if-recap" data-lesson="4">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="if-recap" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-ifs" data-read-section="if-recap" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:if-recap">Not read yet.</p>
@@ -78,8 +78,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">IFS checks the tests in order and stops at the first one that is true.</p><ol class="callouts"><li><span>Pairs of test and result. TRUE, 12 at the end catches everything else.</span></li><li><span>$120 passes the first test: free shipping.</span></li><li><span>$75 fails the first test and passes the second: $5.</span></li><li><span>$30 fails both, so the catch-all gives $12.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l4-ifs.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-if-recap">Previous section</a>
-    <button type="button" class="btn" data-read-section="ifs" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-if-recap">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="ifs" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-and-or" data-read-section="ifs" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:ifs">Not read yet.</p>
@@ -96,8 +96,8 @@
   <script type="application/json" class="check-key">{"hash":"71b7eb62d2a169d70356c425","sealed":"67c6887a28cff697b5f06c89d457c28dd3a7da7c64a59cd029c4911f51806dac3da06ae2a615239fbf648c4a2ed0a46d4429b42ad3607e502aa818bd689276305b85ab3fd7a2b6db1fe6cb87bb52a6e096db5cba750c1e62e33d516aad4c0ee31b6346c4cf42fe6fdfcc362aae8785739f5f5fc45d7d329143dcf7a288a30d84ca681b9cd994a9bb42e87e96dc11786eb1bb4c2b9284eae87a8196bf21ba59820e1d839d7d0d7f47a0444b397a36e95b1d063516f0eb9ef7fc897a55","course":"excel-level-2-canada","qid":"l4-check-and"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-ifs">Previous section</a>
-    <button type="button" class="btn" data-read-section="and-or" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-ifs">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="and-or" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-operators" data-read-section="and-or" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:and-or">Not read yet.</p>
@@ -108,8 +108,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>Every test uses a comparison sign:</p><ul><li>= equal to, and &lt;&gt; not equal to.</li><li>&gt; more than, and &lt; less than.</li><li>&gt;= more than or equal to, and &lt;= less than or equal to.</li></ul><p>Words like "or more" and "at least" mean &gt;=. "Over" and "more than" mean &gt;. "Up to" means &lt;=. Read the rule carefully, because 50 is "50 or more" but it is not "over 50".</p><p>You can put AND or OR inside IFS. A bike shop might sort repair jobs like this:</p><p>=IFS(AND(B5="Y", C5&gt;=200), "Call first", C5&gt;=200, "Big job", TRUE, "Standard")</p><p>Rush jobs of $200 or more get a phone call first. Other jobs of $200 or more are marked as big. Everything else is standard.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-and-or">Previous section</a>
-    <button type="button" class="btn" data-read-section="operators" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-and-or">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="operators" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-test-logic" data-read-section="operators" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:operators">Not read yet.</p>
@@ -120,8 +120,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>A formula can look right and still be wrong at the edges. Test it with values right on each line, and one on each side.</p><p>For the shipping rule, try 100, 99.99, 50, 49.99 and 0. You should see 0, 5, 5, 12 and 12. If 100 gives 5, the test probably says &gt;100 instead of &gt;=100. If 0 gives an error, check what happens with an empty cell.</p><p>Put your test values in a few spare rows, check the results, then delete the rows. It takes two minutes and catches most logic mistakes before anyone else sees the sheet.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-operators">Previous section</a>
-    <button type="button" class="btn" data-read-section="test-logic" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-operators">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="test-logic" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-nested-if" data-read-section="test-logic" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:test-logic">Not read yet.</p>
@@ -132,8 +132,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>Before IFS, people put one IF inside another. You will still see this in older workbooks.</p><p>=IF(B5&gt;=100, 0, IF(B5&gt;=50, 5, 12))</p><p>The second IF sits in the "if false" part of the first one. Each IF needs its own closing bracket at the end. Excel colours each pair of brackets so you can match them.</p><p>Nested IF is fine for two or three levels. Beyond that it gets hard to read. If your Excel has IFS, use it instead. If it does not, write each level on paper first and count your brackets.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-test-logic">Previous section</a>
-    <button type="button" class="btn" data-read-section="nested-if" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-test-logic">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="nested-if" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-iferror" data-read-section="nested-if" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:nested-if">Not read yet.</p>
@@ -149,8 +149,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">IFERROR shows your message instead of an error. Use a message that says what to check.</p><ol class="callouts"><li><span>The formula to try, then what to show if it fails.</span></li><li><span>Qty is 0, so B6/C6 would be #DIV/0!.</span></li><li><span>The message shows instead.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l4-iferror.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-nested-if">Previous section</a>
-    <button type="button" class="btn" data-read-section="iferror" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-nested-if">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="iferror" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-mistakes" data-read-section="iferror" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:iferror">Not read yet.</p>
@@ -161,8 +161,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li><strong>The wrong level comes up in IFS.</strong> Put the strictest test first.</li><li><strong>#N/A from IFS.</strong> Add TRUE and a catch-all result at the end.</li><li><strong>AND when you meant OR.</strong> Say the rule out loud with "and" or "or".</li><li><strong>Text test does not work.</strong> Put the text in quote marks.</li><li><strong>IFERROR hides a real mistake.</strong> Test the formula first, then add IFERROR.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-iferror">Previous section</a>
-    <button type="button" class="btn" data-read-section="mistakes" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-iferror">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="mistakes" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-review" data-read-section="mistakes" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:mistakes">Not read yet.</p>
@@ -173,8 +173,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li>Clean before you analyse: TRIM extra spaces, PROPER for names, Find and Replace, Remove Duplicates on a copy, and fix numbers stored as text.</li><li>Split with Text to Columns or Flash Fill (<kbd>Ctrl</kbd>+<kbd>E</kbd>) for one-time jobs. Use LEFT, RIGHT, MID, LEN, &amp; and TEXTJOIN when the data will change.</li><li>Dates are numbers. =C5-B5 gives days. EDATE adds months. NETWORKDAYS counts workdays and can leave out holidays.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
-    <button type="button" class="btn" data-read-section="review" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="review" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="review" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:review">Not read yet.</p>
@@ -189,8 +189,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">40 gives Gold, 39 and 20 give Silver, and 5 gives Bronze.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-review">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-review">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:worked-example-1">Not read yet.</p>
@@ -205,8 +205,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">Full rows show the cost per item. Rows with no count say "Add count" instead of #DIV/0!.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="4">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="4">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:worked-example-2">Not read yet.</p>
@@ -225,8 +225,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l4-cheat"><h2>Make decisions with IFS, AND, OR and IFERROR</h2><ul><li>=IFS(test1, result1, test2, result2, TRUE, catch-all). Strictest first. Excel 2019 or later.</li><li>=IF(AND(a, b), yes, no): both true. =IF(OR(a, b), yes, no): at least one true.</li><li>Nested IF: =IF(B5&gt;=100, 0, IF(B5&gt;=50, 5, 12)). Count brackets.</li><li>=IFERROR(formula, &quot;message&quot;). Test first, then wrap.</li><li>Text in tests needs quote marks.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="4">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="4">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:4:self-check">Not read yet.</p>
@@ -308,6 +308,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>

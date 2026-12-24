@@ -19,8 +19,8 @@ const MARK =
   '<svg class="mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#123c2e"/><path d="M6.5 23.5c4-8 7.2-8.4 10-3.6 2.2 3.8 4.6 3.2 9.2-8.4" fill="none" stroke="#f4efe4" stroke-width="2.4" stroke-linecap="round"/><circle cx="25.2" cy="11.2" r="2.1" fill="#e4c27a"/></svg>';
 
 // Static-site copy (B1/B5). Shown when window.LH_BACKEND is "static" (see assets/backend-config.js).
-const STATIC_EXAM_MSG = "Final exams and certificates open when your council enrols — launching soon";
-const STATIC_COURSE_LINE = "All lessons are free to preview. The server-graded final exam and verifiable certificate open when your council enrols — launching soon.";
+const STATIC_EXAM_MSG = "Final exams and certificates are launching soon, for learning on your own or through an adult learning council";
+const STATIC_COURSE_LINE = "All lessons are free to preview. The graded final exam and certificate are launching soon, for learning on your own or through an adult learning council.";
 
 function esc(value) {
   return String(value)
@@ -146,6 +146,7 @@ ${main}
   <script src="${root}assets/catalogue.js"></script>
   <script src="${root}assets/player-blocks.js"></script>
   <script src="${root}assets/site.js"></script>
+  <script src="${root}assets/ux-quickwins.js"></script>
   <script src="${root}assets/phase1-app.js"></script>
 </body>
 </html>
@@ -363,8 +364,8 @@ function sectionedLesson(course, lesson, number) {
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   ${rendered.html}
   <p class="actions">
-    ${prev ? `<a class="btn btn-secondary" href="#section-${esc(prev.id)}">Previous section</a>` : ""}
-    <button type="button" class="btn" data-read-section="${esc(section.id)}" data-lesson="${number}">Mark this section as read</button>
+    ${prev ? `<a class="btn btn-secondary section-prev" href="#section-${esc(prev.id)}">Previous section</a>` : ""}
+    <button type="button" class="btn section-mark${next ? " section-mark-mid" : ""}" data-read-section="${esc(section.id)}" data-lesson="${number}">Mark this section as read</button>
     ${next ? `<a class="btn" href="#section-${esc(next.id)}" data-read-section="${esc(section.id)}" data-lesson="${number}">Next section</a>` : ""}
   </p>
   <p class="meta" data-section-status="${esc(course.slug)}:${number}:${esc(section.id)}">Not read yet.</p>
@@ -375,7 +376,7 @@ function sectionedLesson(course, lesson, number) {
     ? renderBlocks([Object.assign({ type: "assignment" }, lesson.assignment)], { lessonNumber: number, slug: course.slug }).html
     : "";
   return `${sectionNav(timed)}
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 ${sections}
 ${filesBlock(lesson.files, course)}
 ${assignment}
@@ -403,7 +404,7 @@ function syllabusExtras(course, passLabel) {
     assignment: "a practice task in every lesson",
     cheatSheets: "a cheat sheet you can print",
     final: "a " + passLabel + " final exam with " + attempts + " attempts",
-    sampleCertificate: '<span data-static-only>a certificate (open with council enrolment, launching soon)</span><span data-backend-only>a verifiable certificate</span>'
+    sampleCertificate: '<span data-static-only>a certificate (launching soon)</span><span data-backend-only>a verifiable certificate</span>'
   };
   const includeLine = (course.includes || []).map((key) => key === "sampleCertificate" ? included[key] : esc(included[key] || key)).join(", ");
   return `<section class="syllabus">
@@ -422,7 +423,7 @@ function syllabusExtras(course, passLabel) {
   <h3>${course.shortGuide ? "Final quiz" : "Final exam and certificate"}</h3>
   <p>${course.shortGuide
     ? `The final quiz covers all ${course.lessons.length} lessons. The pass mark is ${passLabel}. You can try it as many times as you like. Your score is saved on this device only. There is no timer. Free short guides do not issue certificates.`
-    : `The final exam ${course.examScopeText || `covers all ${course.lessons.length} lessons`}. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. <span data-static-only>The graded final exam and certificate come with council enrolment (CA$189), launching soon. All lessons are free to preview now.</span><span data-backend-only>The exam is graded on LearnHere's server, which also counts your ${attempts} attempts. Resetting your lesson progress does not give attempts back.</span> There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It is issued only after you pass, and it is not an accredited credential.${course.finalExam && course.finalExam.bank ? " For now it is a demo certificate: the exam is marked on this device, not on a server." : ""}`}</p>
+    : `The final exam ${course.examScopeText || `covers all ${course.lessons.length} lessons`}. The pass mark is ${passLabel}. You have ${attempts} attempt${attempts === 1 ? "" : "s"}. <span data-static-only>The graded final exam and certificate (CA$189) are launching soon, for learning on your own or through an adult learning council. All lessons are free to preview now.</span><span data-backend-only>The exam is graded on LearnHere's server, which also counts your ${attempts} attempts. Resetting your lesson progress does not give attempts back.</span> There is no timer. The certificate means you passed the knowledge exam. It does not mean a tutor watched you do the task. It is issued only after you pass, and it is not an accredited credential.${course.finalExam && course.finalExam.bank ? " For now it is a demo certificate: the exam is marked on this device, not on a server." : ""}`}</p>
   <p class="actions"><button type="button" class="btn btn-secondary" data-reset-course="${esc(course.slug)}" aria-expanded="false" aria-controls="reset-confirm">Reset my progress for this course</button></p>
   <div id="reset-confirm" class="reset-confirm" hidden>
     <p><strong>Clear your lesson progress on this device?</strong> This clears the sections you marked as read, your quiz scores and your practice ticks for this course.${course.shortGuide ? " Your final quiz score stays." : ""}</p>
@@ -888,8 +889,8 @@ function buildCoursePages(course, entry, passMark) {
   const navLabel = entry.navLabel || entry.shortTitle || course.title;
   const summary = course.summary || course.goals || "";
   const intro = course.introHtml
-    ? course.introHtml
-    : `<p class="lede">${esc(summary)}</p>${course.player && course.player.outcomes && course.player.outcomes.length ? "" : course.goals && course.goals !== summary ? "\n<p>" + esc(course.goals) + "</p>" : ""}`;
+    ? selfPacedWording(course.introHtml)
+    : `<p class="lede">${esc(selfPacedWording(summary))}</p>${course.player && course.player.outcomes && course.player.outcomes.length ? "" : course.goals && course.goals !== summary ? "\n<p>" + esc(course.goals) + "</p>" : ""}`;
 
   const isServerGraded = Boolean(course.finalExam && course.finalExam.serverGraded);
   const hasBank = Boolean(course.finalExam && course.finalExam.bank && course.finalExam.bank.length);
@@ -906,7 +907,14 @@ function buildCoursePages(course, entry, passMark) {
             `<li><a href="lesson-${number}/#section-${esc(section.id)}">${esc(section.title)}</a> <span data-section-status="${esc(slug)}:${number}:${esc(section.id)}">Not read yet</span></li>`
         )
         .join("");
-      return `<li><a href="lesson-${number}/">Lesson ${number} — ${esc(lesson.title)}</a><span class="meta">${minutes}</span><p class="status" data-status="${esc(slug)}:${number}">Not started</p>${sectionList ? `<ul>${sectionList}</ul>` : ""}</li>`;
+      // UX quick wins 2026-12-23: each lesson's section list sits in a native <details> so the
+      // course page is a short, scannable syllabus. Works with no JavaScript; keyboard accessible.
+      const lessonLink = `<a href="lesson-${number}/">Lesson ${number} — ${esc(lesson.title)}</a>`;
+      const sectionCount = (lesson.sections || []).length;
+      const head = sectionList
+        ? `<details class="lesson-sections"><summary><span class="lesson-summary-title">Lesson ${number} — ${esc(lesson.title)}</span><span class="meta">${minutes} · ${sectionCount} section${sectionCount === 1 ? "" : "s"}</span></summary><p class="lesson-open"><a class="btn btn-secondary" href="lesson-${number}/">Open lesson ${number}</a></p><ul>${sectionList}</ul></details>`
+        : `${lessonLink}<span class="meta">${minutes}</span>`;
+      return `<li>${head}<p class="status" data-status="${esc(slug)}:${number}">Not started</p></li>`;
     })
     .join("\n");
   const plan = coursePlan(course);
@@ -946,7 +954,7 @@ ${planScript}`;
     page({
       depth: 2,
       title: branded(course.title),
-      description: summary,
+      description: selfPacedWording(summary),
       canonical: "courses/" + slug + "/",
       nav: mainNav("../../", "courses/"),
       courseId: slug,
@@ -1298,13 +1306,64 @@ function lessonMeta(course) {
 
 function homeCard(course) {
   const isFlagship = !course.shortGuide;
+  // UX quick wins 2026-12-23: short first-sentence blurb on the home cards, like the catalogue cards.
+  const short = shortBlurb(course);
   return `<article class="card">
       ${isFlagship ? '' : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>'}
       <h3><a href="courses/${esc(course.slug)}/">${esc(course.title)}</a></h3>
-      <p>${esc(course.summary || course.goals || "")}</p>
+      <p>${esc(short)}</p>
       <p class="meta">${lessonMeta(course)}</p>
       <a class="btn" data-continue="${esc(course.slug)}" data-resume="progress" data-base="courses/${esc(course.slug)}/" href="courses/${esc(course.slug)}/">View course</a>
     </article>`;
+}
+
+
+// UX quick wins 2026-12-23: catalogue filter categories (one per course, all 31 listed).
+const CATALOG_CATEGORY = {
+  "adult-literacy-canada": "literacy",
+  "everyday-english-daily-life-canada": "literacy",
+  "everyday-work-english": "literacy",
+  "workplace-writing-grammar-canada": "literacy",
+  "health-care-words-canada": "literacy",
+  "everyday-math-numeracy": "math",
+  "caec-prep-support": "math",
+  "learners-licence-reading-prep": "math",
+  "everyday-computers-smartphones": "computers",
+  "excel-basics-canada": "computers",
+  "excel-level-2-canada": "computers",
+  "word-basics-canada": "computers",
+  "outlook-workplace-email": "computers",
+  "powerpoint-basics-canada": "computers",
+  "google-workspace-canada": "computers",
+  "keyboarding-typing-practice": "computers",
+  "email-online-safety": "computers",
+  "ai-everyday-life-work": "computers",
+  "how-to-learn-online": "computers",
+  "job-search-canada": "work",
+  "customer-service-teamwork-canada": "work",
+  "project-management-basics": "work",
+  "money-basics-canada": "work",
+  "bookkeeping-fundamentals-canada": "work",
+  "invoices-expenses-gst-canada": "work",
+  "sin-cra-getting-paid": "work",
+  "alberta-workplace-rights": "work",
+  "writing-simple-grant-application-canada": "work",
+  "alberta-renting-tenant-rights": "alberta",
+  "alberta-health-care-basics": "alberta",
+  "winter-safety-rural-alberta": "alberta"
+};
+
+// Self-paced learners can use these courses too, so the intro does not imply a tutor is required.
+function selfPacedWording(text) {
+  return String(text || "").split("with a tutor or an adult learning council beside you").join("on your own, or with a tutor or adult learning council");
+}
+function shortBlurb(course) {
+  const blurb = selfPacedWording(course.summary || course.goals || "").trim();
+  const sentences = blurb.match(/[^.!?]+[.!?]+(\s|$)/g) || [blurb];
+  let short = (sentences[0] || blurb).trim();
+  if (short.length < 40 && sentences[1]) short = (short + " " + sentences[1].trim()).trim();
+  if (short.length > 150) short = short.slice(0, 147).replace(/\s+\S*$/, "") + "…";
+  return short;
 }
 
 function catalogueCard(course) {
@@ -1312,11 +1371,12 @@ function catalogueCard(course) {
   const priceTag = !course.shortGuide
     ? ''
     : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>';
-  return `<article class="card">
-  ${image}
+  const cat = CATALOG_CATEGORY[course.slug] || "";
+  const short = shortBlurb(course);
+  return `<article class="card catalog-card"${cat ? ` data-category="${esc(cat)}"` : ""}>
   ${priceTag}
   <h3><a href="${esc(course.slug)}/">${esc(course.title)}</a></h3>
-  <p>${esc(course.summary || course.goals || "")}</p>
+  <p class="catalog-blurb">${esc(short)}</p>
   <p class="meta">${lessonMeta(course)}</p>
   <p class="progress-line"><span>Your progress</span><span data-pct="${esc(course.slug)}">0% done</span></p><div class="bar" data-bar="${esc(course.slug)}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Course progress"><span style="width:0%"></span></div>
   <a class="btn" href="${esc(course.slug)}/">Open course</a>

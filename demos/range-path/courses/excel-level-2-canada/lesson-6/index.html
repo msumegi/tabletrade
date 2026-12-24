@@ -54,7 +54,7 @@
     <ol><li><a href="#section-lookup-recap" data-section-link="1">Beyond the basic lookup</a> <span class="meta">2 min</span></li><li><a href="#section-not-found" data-section-link="2">Handle codes that are not found</a> <span class="meta">2 min</span></li><li><a href="#section-tiers" data-section-link="3">Find a tier with match_mode</a> <span class="meta">2 min</span></li><li><a href="#section-two-columns" data-section-link="4">Return two columns at once</a> <span class="meta">2 min</span></li><li><a href="#section-vlookup" data-section-link="5">Read VLOOKUP in older files</a> <span class="meta">2 min</span></li><li><a href="#section-lookup-sheet" data-section-link="6">Look up from another sheet</a> <span class="meta">2 min</span></li><li><a href="#section-mistakes" data-section-link="7">Common mistakes and fixes</a> <span class="meta">2 min</span></li><li><a href="#section-worked-example-1" data-section-link="8">Worked example 1. Volunteer phone list</a> <span class="meta">5 min</span></li><li><a href="#section-worked-example-2" data-section-link="9">Worked example 2. Commission by sales level</a> <span class="meta">5 min</span></li><li><a href="#section-self-check" data-section-link="10">Self-check</a> <span class="meta">5 min</span></li></ol>
   </details>
 </div>
-<p>This lesson is split into short sections. Read a section, mark it as read, then go to the next one. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
 <section class="lesson-section longform reading" id="section-lookup-recap">
   <h2>Beyond the basic lookup</h2>
   <p class="meta">About 2 minutes.</p>
@@ -62,7 +62,7 @@
   <div class="block" data-block="prose"><p>In Excel Basics you used XLOOKUP to find one value: type a product code, get its price. This lesson goes further. You will:</p><ul><li>Show a clear message when a code is not found.</li><li>Find the right tier in a rate table, such as a discount level for a spend amount.</li><li>Return two columns at once.</li><li>Read and fix VLOOKUP in older files.</li></ul><p>A quick recap of the parts:</p><p>=XLOOKUP(lookup_value, lookup_array, return_array)</p><p>The lookup value is what you have, such as a code in G5. The lookup array is the column to search, such as B5:B20. The return array is the column with the answer, such as D5:D20. Both arrays must have the same number of rows.</p><p>XLOOKUP needs Excel 2021 or Microsoft 365. This was checked on Microsoft Support in December 2026. If someone opens your file in Excel 2016, they will see errors, so ask which version people use before you share.</p></div>
   <p class="actions">
     
-    <button type="button" class="btn" data-read-section="lookup-recap" data-lesson="6">Mark this section as read</button>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="lookup-recap" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-not-found" data-read-section="lookup-recap" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:lookup-recap">Not read yet.</p>
@@ -78,8 +78,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">The fourth part of XLOOKUP is what to show when the code is not in the list.</p><ol class="callouts"><li><span>Look up G5 in the codes and return the item. The last part is the message.</span></li><li><span>The code has a letter O instead of a zero, so it is not in the list.</span></li><li><span>The message shows instead of #N/A.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l6-not-found.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-lookup-recap">Previous section</a>
-    <button type="button" class="btn" data-read-section="not-found" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-lookup-recap">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="not-found" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-tiers" data-read-section="not-found" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:not-found">Not read yet.</p>
@@ -96,8 +96,8 @@
   <script type="application/json" class="check-key">{"hash":"3257464404c8275b8e3f7875","sealed":"f5b1c0bf50ce2b0292b26d01e165523c8d94a24c2ea282710d9ea759a87b603e97b0dd33df57598736f6da7ebf589c0347ba5e4423fbffe704e0255c19a19bde93243e7587f3a409e3ebe50c1e29e6ae4e15ea92ebd294c074fce907993fc1b62cfe4e7baca010ea3fee42d6b3a593817cc40ee6db68fc29e059c6c4d3a468a5e1af5db90349d20c2f079dd085f46e0db76ef560314c78a68eb722e1030789be","course":"excel-level-2-canada","qid":"l6-check-tier"}</script>
 </form>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-not-found">Previous section</a>
-    <button type="button" class="btn" data-read-section="tiers" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-not-found">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="tiers" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-two-columns" data-read-section="tiers" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:tiers">Not read yet.</p>
@@ -108,8 +108,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>XLOOKUP can return more than one column. Make the return array cover them all:</p><p>=XLOOKUP(G5, B5:B20, C5:D20)</p><p>This puts the name in H5 and the price in I5. The second answer "spills" into the next cell. Lesson 11 explains spills in more detail.</p><p>Make sure the cells to the right are empty. If something is in the way, you will see #SPILL!. Clear the cell and the answer appears.</p><p>This saves writing two formulas, and if the codes change, both answers update together.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-tiers">Previous section</a>
-    <button type="button" class="btn" data-read-section="two-columns" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-tiers">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="two-columns" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-vlookup" data-read-section="two-columns" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:two-columns">Not read yet.</p>
@@ -125,8 +125,8 @@
   <figcaption><p class="figure-label">Drawn to match Excel for Microsoft 365.</p><p class="caption">VLOOKUP counts columns by number. Insert a column and it returns the wrong one.</p><ol class="callouts"><li><span>No FALSE at the end, and a fixed column number 3.</span></li><li><span>A new column was inserted here, so the price is now column 4.</span></li><li><span>The wrong answer. Swap to XLOOKUP, or change 3 to 4 and add FALSE.</span></li></ol><p class="meta"><a class="zoom-link" href="../../../media/excel-level-2-canada/l6-vlookup.svg" target="_blank" rel="noopener">Open a larger copy to zoom <span class="visually-hidden">(opens in a new tab)</span></a></p></figcaption>
 </figure>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-two-columns">Previous section</a>
-    <button type="button" class="btn" data-read-section="vlookup" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-two-columns">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="vlookup" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-lookup-sheet" data-read-section="vlookup" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:vlookup">Not read yet.</p>
@@ -137,8 +137,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><p>Most lookup tables live on their own sheet, often called Lists or Prices. The formula is the same, with the sheet name in front:</p><p>=XLOOKUP(G5, Prices!B5:B20, Prices!D5:D20, "Not found")</p><p>You do not have to type the sheet name. Start the formula, click the Prices tab and select the range. Excel adds the name for you.</p><p>If you plan to fill the formula down, press F4 on each range to add dollar signs, so the ranges stay fixed: Prices!$B$5:$B$20.</p></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-vlookup">Previous section</a>
-    <button type="button" class="btn" data-read-section="lookup-sheet" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-vlookup">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="lookup-sheet" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-mistakes" data-read-section="lookup-sheet" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:lookup-sheet">Not read yet.</p>
@@ -149,8 +149,8 @@
   <p class="actions no-print"><button type="button" class="btn btn-secondary" data-listen hidden>Listen to this section</button></p>
   <div class="block" data-block="prose"><ul><li><strong>#N/A for a code you can see.</strong> Check for extra spaces, letter O for zero, or text versus number.</li><li><strong>The wrong tier comes back.</strong> Use match mode -1 for "next smaller" tables, and check the table is in order from smallest to largest.</li><li><strong>#SPILL! with two columns.</strong> Clear the cells to the right.</li><li><strong>VLOOKUP returns a strange value.</strong> Add FALSE as the fourth part, and check the column number.</li></ul></div>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-lookup-sheet">Previous section</a>
-    <button type="button" class="btn" data-read-section="mistakes" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-lookup-sheet">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="mistakes" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-1" data-read-section="mistakes" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:mistakes">Not read yet.</p>
@@ -165,8 +165,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">Each shift shows the volunteer's phone number, such as 780-555-0148. Two rows say "Not on list", and the organiser adds those people to Contacts.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-mistakes">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-1" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-mistakes">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-1" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-worked-example-2" data-read-section="worked-example-1" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:worked-example-1">Not read yet.</p>
@@ -181,8 +181,8 @@
       <p class="block-label">Result</p><div class="block-body"><p class="result-line">A seller with $7,200 in sales gets 3%, which is $216.</p></div>
     </aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-1">Previous section</a>
-    <button type="button" class="btn" data-read-section="worked-example-2" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-1">Previous section</a>
+    <button type="button" class="btn section-mark section-mark-mid" data-read-section="worked-example-2" data-lesson="6">Mark this section as read</button>
     <a class="btn" href="#section-self-check" data-read-section="worked-example-2" data-lesson="6">Next section</a>
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:worked-example-2">Not read yet.</p>
@@ -201,8 +201,8 @@
 </aside>
 <aside class="cheat-sheet block" data-block="cheatSheet" id="l6-cheat"><h2>Look up values with XLOOKUP</h2><ul><li>=XLOOKUP(value, look_in, return, &quot;Not found&quot;, -1). Excel 2021 or Microsoft 365.</li><li>Match mode: 0 exact, -1 exact or next smaller, 1 exact or next larger.</li><li>Return two columns: make the return range wide. Clear cells to the right.</li><li>VLOOKUP: =VLOOKUP(value, table, col_num, FALSE). Always FALSE for codes.</li><li>Other sheet: click the tab while writing. F4 adds dollar signs.</li></ul><p class="actions no-print"><button type="button" class="btn btn-secondary" data-print-cheat>Print this cheat sheet</button></p></aside>
   <p class="actions">
-    <a class="btn btn-secondary" href="#section-worked-example-2">Previous section</a>
-    <button type="button" class="btn" data-read-section="self-check" data-lesson="6">Mark this section as read</button>
+    <a class="btn btn-secondary section-prev" href="#section-worked-example-2">Previous section</a>
+    <button type="button" class="btn section-mark" data-read-section="self-check" data-lesson="6">Mark this section as read</button>
     
   </p>
   <p class="meta" data-section-status="excel-level-2-canada:6:self-check">Not read yet.</p>
@@ -280,6 +280,7 @@
   <script src="../../../assets/catalogue.js"></script>
   <script src="../../../assets/player-blocks.js"></script>
   <script src="../../../assets/site.js"></script>
+  <script src="../../../assets/ux-quickwins.js"></script>
   <script src="../../../assets/phase1-app.js"></script>
 </body>
 </html>
