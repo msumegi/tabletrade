@@ -1,0 +1,3755 @@
+{
+ "slug": "caec-science-practice",
+ "title": "CAEC Science Practice",
+ "summary": "Practise all three official domains of the CAEC Science test with plain-language steps, Alberta and Canadian everyday science scenarios, data tables, lab safety, and downloadable practice sheets. Unofficial practice only — not the official CAEC test.",
+ "goals": "Practise all three official domains of the CAEC Science test with plain-language steps, Alberta and Canadian everyday science scenarios, data tables, lab safety, and downloadable practice sheets. Unofficial practice only — not the official CAEC test.",
+ "certificateNote": "Finish all 12 lessons, pass the 30-question final review at 70% or higher, and print a Range Road Technologies completion certificate. Note that LearnHere sets a 70% mark for this completion certificate, while the official CAEC pass mark is 55%. This certificate is not the CAEC credential and is not connected to the CAEC program, its test provider, or Alberta Education. Passing this course does not mean you will pass the CAEC.",
+ "disclaimer": "Unofficial practice only. This course has no official CAEC test questions, is not the CAEC exam, and is not affiliated with Alberta Education or any CAEC test provider. Passing this course does not guarantee a passing score on the official CAEC Science test. Health and nutrition examples are for science data reading only and are not medical advice. Always check current CAEC rules and fees on alberta.ca.",
+ "includes": [
+  "practiceFile",
+  "checks",
+  "assignment",
+  "cheatSheets",
+  "final",
+  "sampleCertificate"
+ ],
+ "badges": [
+  {
+   "id": "inquiry-core",
+   "label": "Finished core inquiry and safety lessons",
+   "when": {
+    "type": "l6-tryit"
+   }
+  },
+  {
+   "id": "domains-done",
+   "label": "Practised all science contexts and STSE",
+   "when": {
+    "type": "l11-tryit"
+   }
+  },
+  {
+   "id": "final-pass",
+   "label": "Passed the 30-question final review",
+   "when": {
+    "type": "final"
+   }
+  }
+ ],
+ "player": {
+  "version": 3,
+  "outcomes": [],
+  "youNeed": [
+   "Paper and a pencil for jotting down variables, units, and quick mental checks (the official CAEC Science test does not allow a calculator).",
+   "Excel, LibreOffice Calc, or Google Sheets to fill in the downloadable .xlsx practice sheets on screen, or a printer to work on paper.",
+   "About 30 to 40 minutes per lesson, at your own pace or with a tutor."
+  ],
+  "hoursLabel": "About 9.2 hours in total: 12 lessons of about 36 minutes each, 2 longer projects (about 80 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+  "estimatedMinutes": 555,
+  "minutesSplit": {
+   "lessons": 430,
+   "practiceMore": 0,
+   "projects": 80,
+   "exam": 45
+  },
+  "hoursRules": {
+   "wpm": 150,
+   "workedExampleMinutes": 5,
+   "selfCheckMinutes": 5,
+   "quizMinutesPerQuestion": 1,
+   "figureMinutes": 1,
+   "simulationMinutes": 2,
+   "checkMinutes": 1,
+   "finalExamMinutesPerQuestion": 1.5
+  },
+  "readAloud": true,
+  "syllabusMap": [],
+  "screensNote": ""
+ },
+ "finalExam": {
+  "passMark": 0.7,
+  "attemptLimit": 2,
+  "requireAllLessons": true,
+  "draw": 30,
+  "perLessonMin": 2,
+  "serverGraded": true
+ },
+ "lessons": [
+  {
+   "number": 1,
+   "title": "How the CAEC Science Test Works and Observations vs. Inferences",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.8,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 576,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Learn the CAEC Science test format (35 items, 90 minutes, no calculator, 55% pass mark) and tell observations from inferences and testable questions.",
+   "sections": [
+    {
+     "id": "test-format",
+     "title": "Know the CAEC Science test",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>This course is unofficial practice for adults in Canada. It is not the official CAEC test and has no official test items.</p><p>The official CAEC Science test has <strong>35 questions</strong> in <strong>90 minutes</strong>. You do not use a calculator on the Science test. Under official CAEC rules, a calculator is allowed only on Part II of the Math test.</p><p>Every CAEC subject has a <strong>55% pass mark</strong>. Note that LearnHere asks for <strong>70%</strong> on the final review in this course to print a completion certificate. You may write the official CAEC Science test once per calendar month, up to three times per calendar year.</p><p>Most of the test checks how you think and read data, not memorized facts:</p><ul><li><strong>Scientific Inquiry Skills (60% to 85%):</strong> Reading tables and graphs, spotting variables, lab safety, tools, and fair tests.</li><li><strong>Nature of Science (10% to 25%):</strong> How science grows with new evidence, observations vs. inferences, and spotting bias.</li><li><strong>Science, Technology, Society and Environment (5% to 15%):</strong> Weighing risks, benefits, and side effects of new tools.</li></ul>"
+      },
+      {
+       "type": "figure",
+       "id": "l1-caec-science-format",
+       "src": "media/caec-science-practice/l1-caec-science-format.svg",
+       "alt": "Two cards comparing CAEC Science test rules (35 questions, 90 minutes, no calculator, 55% pass mark) with the three official domains: Scientific Inquiry Skills 60 to 85 percent, Nature of Science 10 to 25 percent, and STSE 5 to 15 percent.",
+       "caption": "Official CAEC Science format (35 questions, 90 minutes, no calculator) and three content domains.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — unofficial summary of Alberta.ca CAEC Science format."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "obs-infer",
+     "title": "Observations vs. inferences",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Science starts with what we can observe in the real world.</p><ul><li>An <strong>observation</strong> is a fact you gather directly with your senses or a tool. Example: \"The rain gauge holds 14 mm of water.\"</li><li>An <strong>inference</strong> is a guess or conclusion you make based on what you saw. Example: \"It rained hard last night.\"</li></ul><p>You can check an observation right away. An inference might be right, or another cause might explain the same clue. Maybe a lawn sprinkler filled the rain gauge instead of rain.</p><p>Scientific ideas change when new evidence arrives. When new data does not fit an old idea, scientists test again and update the idea.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "testable-q",
+     "title": "Testable vs. non-scientific questions",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Science can only answer <strong>testable questions</strong> that you can measure or check with data.</p><ul><li><strong>Testable:</strong> \"Does rock salt melt ice faster than sand at −5 °C?\" You can time both and measure the result.</li><li><strong>Not testable by science:</strong> \"Is winter prettier than summer?\" or \"Should our town ban leaf blowers?\" Questions about beauty, taste, morals, or the supernatural cannot be settled by a lab test alone.</li></ul>"
+      },
+      {
+       "type": "check",
+       "id": "l1-c1",
+       "prompt": "Which statement is a direct observation rather than an inference?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Winter arrived two weeks earlier than usual in Castor this year."
+        },
+        {
+         "id": "B",
+         "text": "The driver forgot to plug in the block heater before bed."
+        },
+        {
+         "id": "C",
+         "text": "The truck battery died because the night was too cold."
+        },
+        {
+         "id": "D",
+         "text": "Frost coats the glass and the thermometer reads −12 °C."
+        }
+       ],
+       "answerHash": "edff7223d0c65d574acad225",
+       "sealed": "8cb6f9830884f2286f6d0f1a168cc2301a8b3c8c2e1f438649f1a6f74afefc186726faae1909d50a307e048ecc0653b71226da420fbe24d6de8b4787b9184c8fd9de69311e24337c6072759471f3d3460234ca10b6bf19a669ef6998acd270aad56241c74379505f8931eb93c2d5df3d1ec7872ccddccc1dc59a99d9464d3859b4"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Sort clues on an Alberta farm",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Sort clues on an Alberta farm",
+       "problem": "Maya walks out to her garden near Lacombe. She sees brown spots on tomato leaves, wet soil around the plants, and a reading of 8 °C on the outdoor thermometer. She says, \"A cold snap damaged these leaves.\" Which parts are observations, and which part is an inference?",
+       "steps": [
+        "List what Maya saw or measured directly: brown leaf spots, wet soil, and 8 °C. Those are <strong>observations</strong>.",
+        "Look at her explanation: \"A cold snap damaged these leaves.\" She did not see the damage happen. That is an <strong>inference</strong>.",
+        "Ask what else could cause brown spots, such as a plant fungus or too much water."
+       ],
+       "result": "Brown spots, wet soil, and 8 °C are observations; blaming a cold snap is an inference."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know the CAEC Science test has 35 questions in 90 minutes, no calculator, and a 55% pass mark.</li><li>I can tell a direct observation from an inference.</li><li>I can tell a testable science question from a question of opinion or value.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — Canadian Adult Education Credential",
+     "url": "https://www.alberta.ca/canadian-adult-education-credential"
+    },
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    },
+    {
+     "label": "Alberta.ca — CAEC Test Administration Guide (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l1-q1",
+     "prompt": "How many questions and minutes are on the official CAEC Science test?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "50 questions in 75 minutes"
+      },
+      {
+       "id": "B",
+       "text": "42 questions in 120 minutes"
+      },
+      {
+       "id": "C",
+       "text": "35 questions in 90 minutes"
+      },
+      {
+       "id": "D",
+       "text": "40 questions in 90 minutes"
+      }
+     ],
+     "answerHash": "bec5ee02ffa1fa2fc35e6bd9",
+     "sealed": "aabc60eb314e31a96424ef9d4e41bf465f099ea1cd9895edb83ed07991fdc983bad3424d6e7eebb4f6f6d702b529ebaffce9950cb4da496afeca453a23b97246395c18f4412dec7b3e212c19c73026e07e6ec0fc444f9a1b989fd7"
+    },
+    {
+     "id": "l1-q2",
+     "prompt": "Which statement about calculators on the official CAEC Science test is correct?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Any graphing calculator is allowed for all science items."
+      },
+      {
+       "id": "B",
+       "text": "A basic calculator is allowed only on the final ten items."
+      },
+      {
+       "id": "C",
+       "text": "No calculator is allowed."
+      },
+      {
+       "id": "D",
+       "text": "Calculators are handed out at the desk for metric conversions."
+      }
+     ],
+     "answerHash": "b5edd303132b178d770d5afc",
+     "sealed": "1dbdc3374381d5ce0bf92f218ded9c9aea130d5ec9d2b075f365bd988d47fb656b5905993f972434197b7388c8f3a3c0c43f81bcea43583b7ef7756043abe9d497df6b215dc9cba1ba3cec7585d08cb3347c46fc6d44467858ec56e858dd4d6745ad223380f2debfd07b77e482fa922395"
+    },
+    {
+     "id": "l1-q3",
+     "prompt": "Which of the three official CAEC Science domains carries the largest share of the test (60% to 85%)?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Science, Technology, Society and Environment"
+      },
+      {
+       "id": "B",
+       "text": "Nature of Science"
+      },
+      {
+       "id": "C",
+       "text": "Memorized periodic-table facts"
+      },
+      {
+       "id": "D",
+       "text": "Scientific Inquiry Skills"
+      }
+     ],
+     "answerHash": "def783fad038f1f6447ef5c2",
+     "sealed": "19028f2e545521d72b45402bd8ebfe58b85675f6dea1d969955990224cdcd660f9ac0ae4a3c75d2ae9731c7896dad7b3d50d521da246af8565ca4ae1ea148dadbdf2666aaf1baae81c36bc52cc9c9b83ccdd4a9dcfdacd32f801a76f437359ef9e642e5a6639a240a24d0dd87cf2bc308fdba072e1f0f49e161c6c90ad437362f1ad49"
+    },
+    {
+     "id": "l1-q4",
+     "prompt": "A farmhand checks a rain gauge in Ponoka and reads 18 mm of water. Which sentence is an inference rather than an observation?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "The gauge cylinder is made of clear plastic."
+      },
+      {
+       "id": "B",
+       "text": "A thunderstorm passed over the yard."
+      },
+      {
+       "id": "C",
+       "text": "The water level reaches the 18 mm mark."
+      },
+      {
+       "id": "D",
+       "text": "Small grass clippings float on the water surface."
+      }
+     ],
+     "answerHash": "70e5aea07cd8c0c04a4f4315",
+     "sealed": "48596c062c1568596b2a105cbcedcc2d78e7e61658fe88e4c7e7276e8107c2f3fe516b9f21c806b16fc3ba00deba0820f493d5cbe27ed00a0f23b4b26862c95906b7776fbba647600dd3b9ad26426cb1bfde5f2c08342ac1c370c59ad38d6e25127c5c81195c451d1d9e0552728273eaf475e893a26295df"
+    },
+    {
+     "id": "l1-q5",
+     "prompt": "Which question can be investigated through scientific inquiry?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Does warm water dissolve salt faster?"
+      },
+      {
+       "id": "B",
+       "text": "Which local hockey team deserves the most fans?"
+      },
+      {
+       "id": "C",
+       "text": "Should towns ban gas lawnmowers on Sunday mornings?"
+      },
+      {
+       "id": "D",
+       "text": "Is an Alberta prairie sunset more beautiful than a mountain peak?"
+      }
+     ],
+     "answerHash": "7de3d3e8bf413f74de400518",
+     "sealed": "0516a96a0c3c2a97442d87874355b4d9e10c4fd912142af832d31f7ec8288445ab87365d652f468ec602a7eebdfeed60a1e9037bab8f87ba75f39da4304fd95a8a83587d3ce2f8faeaee6b96ae16a6c6cbe64bfaa96c86478c7fbf8640e63dc81d8a187adcacd50e026404377815f9f729"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-01-practice.xlsx",
+     "name": "lesson-01-practice.xlsx",
+     "downloadName": "lesson-01-practice.xlsx",
+     "bytes": 5648,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-01-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-01-answers.xlsx",
+     "name": "lesson-01-answers.xlsx",
+     "downloadName": "lesson-01-answers.xlsx",
+     "bytes": 5685,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-01-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l1-tryit",
+    "title": "Try it: Sort observations, inferences and testable questions",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-01-practice.xlsx</strong> (sheet <strong>NatureOfScience</strong>) or print it on paper.</p><ol><li>Score each of the six items using the code shown on the sheet (1 for Observation/Testable, 2 for Inference/Not testable).</li><li>Type your six numbers in column C.</li><li>Check the total in cell C12 against <strong>lesson-01-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 2,
+   "title": "Scientific Method, Testable Questions, Hypotheses and Variables",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.2,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 482,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Write a testable question and hypothesis, and name independent, dependent, and controlled variables plus the control group in a fair test.",
+   "sections": [
+    {
+     "id": "hypotheses",
+     "title": "Questions and hypotheses",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>A <strong>testable question</strong> asks how one change affects something you can measure. For example: \"How does water temperature affect how fast sugar dissolves?\"</p><p>A <strong>hypothesis</strong> is a clear, testable prediction based on what you already know or noticed. People often write it in an <strong>If … then …</strong> form:</p><ul><li>\"If water is warmer, then a spoon of sugar will dissolve in fewer seconds.\"</li></ul><p>A good hypothesis can be proven right or wrong by data. If the data shows your guess was wrong, the test still worked because you learned something real.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "variables",
+     "title": "Independent, dependent and controlled variables",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>In a <strong>fair test</strong>, you change only <strong>one</strong> thing at a time so you know what caused the result. Every fair test has three kinds of variables:</p><ul><li><strong>Independent variable (what I change):</strong> The one factor you purposely test, such as the amount of compost in each pot.</li><li><strong>Dependent variable (what I measure):</strong> The result you measure at the end, such as plant height in centimetres.</li><li><strong>Controlled variables (what I keep the same):</strong> Everything else that stays equal across all pots, such as seed type, pot size, sunlight, and daily water.</li></ul><p>If you change two things at once—say, both compost and sunlight—you cannot tell which one made the plants taller.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l2-fair-test-variables",
+       "src": "media/caec-science-practice/l2-fair-test-variables.svg",
+       "alt": "Four numbered cards defining independent variable (compost amount), dependent variable (seedling height), controlled variables (seed, pot, water, light), and control group (plain soil baseline).",
+       "caption": "Four design parts of a fair prairie seedling test: independent, dependent, controlled variables, and control group.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — fair-test variables and control group."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "control-group",
+     "title": "Why a control group matters",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>A <strong>control group</strong> gets the normal treatment with no special change. It gives you a baseline to compare against.</p><p>Suppose a grower near Wetaskiwin tests a new liquid plant food on 20 barley pots. If all 20 pots get the plant food and grow 30 cm tall, did the plant food help? You cannot tell without a control group of 20 matching pots given plain water.</p>"
+      },
+      {
+       "type": "check",
+       "id": "l2-c1",
+       "prompt": "A gardener tests whether mulch colour changes soil warmth. She covers three plots with black mulch, straw, or no mulch, and checks soil temperature at noon. What is the dependent variable?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "The time of day when she checks the thermometer"
+        },
+        {
+         "id": "B",
+         "text": "The soil temperature measured at noon"
+        },
+        {
+         "id": "C",
+         "text": "The plot left with no mulch as a baseline"
+        },
+        {
+         "id": "D",
+         "text": "The colour and type of mulch placed on each plot"
+        }
+       ],
+       "answerHash": "84d2ff5a3dd6109408ac6d81",
+       "sealed": "cffb29baac33dd42362cea66b3454d57255cc68e151ceb1725036c68898e5baa653a8c6cbfb2d6ce601e37c2b9144ce26e74d0a067a0b9ff6e406daa45a98e90ea5247ca4116560da0a9de328004a0b466803875bc20ab4450faa6de269d7fa572f03bdcb6dfb47b1f586609a0fff046080c5e4f5e255d574668c35b18c3fb90827832997b458ec20fa693cce7be124b5140297f31d8b9143809f45eb7d3bab7811cd03c869bd708"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Design a fair road-deicer test",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Design a fair road-deicer test",
+       "problem": "A town crew in Stettler wants to test whether beet-juice brine melts sidewalk ice faster than plain rock salt.",
+       "steps": [
+        "<strong>Testable question:</strong> Which melts a 200 g ice block faster at −4 °C, 30 mL of beet brine or 30 g of rock salt?",
+        "<strong>Independent variable:</strong> The type of deicer (beet brine, rock salt, or none).",
+        "<strong>Dependent variable:</strong> Time in minutes until each ice block melts completely.",
+        "<strong>Controlled variables:</strong> Same ice mass (200 g), same freezer temperature (−4 °C), same tray size.",
+        "<strong>Control group:</strong> One matching 200 g ice block with no deicer added."
+       ],
+       "result": "Changing only the deicer type while keeping temperature, mass, and tray equal makes the test fair."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can write a clear, testable hypothesis in \"If … then …\" form.</li><li>I can name the independent, dependent, and controlled variables in a lab setup.</li><li>I can explain why a fair test needs a control group.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l2-q1",
+     "prompt": "Which sentence is written as a clear, testable hypothesis?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Greenhouses are nicer to work in than open fields."
+      },
+      {
+       "id": "B",
+       "text": "Why do some gardens look greener in June?"
+      },
+      {
+       "id": "C",
+       "text": "Plants need care and respect to thrive in spring."
+      },
+      {
+       "id": "D",
+       "text": "If soil gets more compost, radish roots grow heavier."
+      }
+     ],
+     "answerHash": "f89c6bf2f07530ee43fe801c",
+     "sealed": "26e04c2e847497d4df76325eb2642befad839992d3d8db3079d90354896a12b34355eb34e5c291a496006dbc556869f2eaf3bd34f4fd6eca2eba13861c801ec802c7935d6fb2752f07259281f281a49c7a3f07aded3b169b39612ea1c56c8be46d061f231c4a3132a7e0c40f9d71ec076d"
+    },
+    {
+     "id": "l2-q2",
+     "prompt": "A student tests how water depth affects how fast ice cubes melt. She places identical ice cubes in 100 mL, 200 mL, and 300 mL of 20 °C water and times each melt. What is the independent variable?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "The volume of water in each cup"
+      },
+      {
+       "id": "B",
+       "text": "The time in seconds until each cube melts"
+      },
+      {
+       "id": "C",
+       "text": "The starting temperature of the water"
+      },
+      {
+       "id": "D",
+       "text": "The size and shape of each ice cube"
+      }
+     ],
+     "answerHash": "639fc652a4be64c728621aea",
+     "sealed": "cfa23783f8986b8143d8d671a762e62ae86f08d97f3e306424987438d90ba204a57ef254335a89c0490c6db53fa60e2aaad2a4d08584554c879e78b0716025b86bcb817ec9d3a191159faf0683efd39e58d8054ed5e8e86a666a7b807d46ddd1aa65305df96aeea2"
+    },
+    {
+     "id": "l2-q3",
+     "prompt": "In that same ice-melting experiment, what is the dependent variable?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "The brand of plastic cup holding the water"
+      },
+      {
+       "id": "B",
+       "text": "The room air temperature during the test"
+      },
+      {
+       "id": "C",
+       "text": "The time until each ice cube melts completely"
+      },
+      {
+       "id": "D",
+       "text": "The volume of water poured into each cup"
+      }
+     ],
+     "answerHash": "7182b836f999199ac7972c8a",
+     "sealed": "2c018f7dbd019278b3fcef4f73991b11a011a97761dd32e78677d167d602664444c9953a70cee4eccc51e8ac1d42ab4e9a3716e67bfd4377ec8d5e7af8703f34534188d4b0ece70768f83c2402362f2d07402d9f1e24708dd8d785e56caba636"
+    },
+    {
+     "id": "l2-q4",
+     "prompt": "Why must a fair test keep controlled variables the same across every trial?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "To finish the lab faster with fewer supplies"
+      },
+      {
+       "id": "B",
+       "text": "So only the independent variable explains the results"
+      },
+      {
+       "id": "C",
+       "text": "So the control group can be skipped safely"
+      },
+      {
+       "id": "D",
+       "text": "To guarantee the hypothesis turns out true"
+      }
+     ],
+     "answerHash": "73d4997ed364f13b2f90678e",
+     "sealed": "606bbfe27601d9f9357773bdd808f79ed38bf5d2847beecc6cc5fe3fd4d822cc1a86b9451d57095eb9f462994429b9d333152d4109bdf02379df28c656ec98fcf9283a4ce4a1d9394ed482713fd5e56bdbf69548e69011c8aca844c751af83b60344d326722028793978c7192ee71657007cda6019c00a4db20db7f31d4d0a486133f9e12c6c"
+    },
+    {
+     "id": "l2-q5",
+     "prompt": "A farmer tests a new seed coating on 50 canola rows. What should the control group be?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Fifty rows of wheat planted in a neighbour's field"
+      },
+      {
+       "id": "B",
+       "text": "Five canola rows sprayed with both coating and extra fertilizer"
+      },
+      {
+       "id": "C",
+       "text": "Ten canola rows watered twice as often as the rest"
+      },
+      {
+       "id": "D",
+       "text": "Fifty matching uncoated canola rows"
+      }
+     ],
+     "answerHash": "8e3c4f2d5deb22e67e7ec5d5",
+     "sealed": "29c611932d1cacaa15af63f743401650acfbb060524bb9a8cb12fc829070de6aacf4197119a87f5bfeea24d51ffc456f6abc2a97c39029920cd15ae7fd9b84ef4edb50cab742f2a9f3426b249c42325d6a3362a4ff1ff9e3bd23bd2740aa344c406800c1500ae376b40fbc129f2652cebb7e0a8777"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-02-practice.xlsx",
+     "name": "lesson-02-practice.xlsx",
+     "downloadName": "lesson-02-practice.xlsx",
+     "bytes": 5696,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-02-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-02-answers.xlsx",
+     "name": "lesson-02-answers.xlsx",
+     "downloadName": "lesson-02-answers.xlsx",
+     "bytes": 5733,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-02-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l2-tryit",
+    "title": "Try it: Identify variables and calculate test results",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-02-practice.xlsx</strong> (sheet <strong>FairTests</strong>) or print it on paper.</p><ol><li>Read the six short lab setups and data rows from an Alberta seedling test.</li><li>Fill in the six missing numbers in column C (variable counts, control averages, and growth gains).</li><li>Check the sum in cell C12 against <strong>lesson-02-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 3,
+   "title": "Reliability, Validity, Bias and Fair Studies",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.5,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 528,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Explain placebos, double-blind trials, random sampling, sample size, peer review, replication, and how to spot study bias.",
+   "sections": [
+    {
+     "id": "reliability-validity",
+     "title": "What makes a study trustworthy",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>On the CAEC Science test, you will often judge whether a study's results are strong or weak. Four ideas help you check:</p><ul><li><strong>Large sample size:</strong> Testing 400 people gives steadier results than testing 4 people. One unusual person can skew a tiny group.</li><li><strong>Random sampling:</strong> Picking people or plots at random makes the sample match the wider group better than picking only volunteers or friends.</li><li><strong>Replication:</strong> Repeating the same test—or having another lab repeat it—shows the result was not a fluke.</li><li><strong>Peer review:</strong> Independent experts check the methods and data before a study is published.</li></ul><p>A <strong>valid</strong> test truly measures what it claims to measure. A <strong>reliable</strong> test gives steady, repeatable numbers when run again.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "placebo-blind",
+     "title": "Placebos and double-blind studies",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When studies test a product on people—such as a sleep tea or a new shoe insole—expectations can change how people report feeling.</p><ul><li>A <strong>placebo</strong> is a look-alike fake treatment (such as a sugar pill or plain water) given to the control group so both groups think they got the real item.</li><li>In a <strong>double-blind study</strong>, neither the volunteers nor the staff handing out the samples know who got the real item and who got the placebo until the study ends. This stops hints or wishful thinking from twisting the results.</li></ul><p><em>(Note: Health examples in this course are for science study-design practice only and are not medical advice.)</em></p>"
+      },
+      {
+       "type": "figure",
+       "id": "l3-fair-study-checks",
+       "src": "media/caec-science-practice/l3-fair-study-checks.svg",
+       "alt": "Two cards contrasting a weak study (8 staff volunteers, no placebo, selective reporting) against a strong study (400 random participants, double-blind placebo, full data, peer review).",
+       "caption": "Comparing a weak, biased product study with a strong, peer-reviewed double-blind study.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — study credibility and bias checklist."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "spotting-bias",
+     "title": "How bias creeps into science",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p><strong>Bias</strong> is anything that unfairly tilts a study toward one outcome:</p><ul><li><strong>Funding bias:</strong> A company pays for a study on its own product and only shares good results.</li><li><strong>Selective reporting:</strong> A group tests ten winter gloves, throws out the six weak scores, and prints only the four best scores.</li><li><strong>Researcher preconceptions:</strong> A tester expects Brand A to win and accidentally reads Brand A's gauge more generously.</li></ul><p>Good procedures limit bias by using clear written steps, calibrated tools, random groups, and sharing all data—even results that did not match the guess.</p>"
+      },
+      {
+       "type": "check",
+       "id": "l3-c1",
+       "prompt": "A vitamin company tests its new drink on 12 of its own employees, with no control group, and publishes only the 8 positive surveys. Which is the biggest weakness?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "The study ran for two weeks instead of one single afternoon."
+        },
+        {
+         "id": "B",
+         "text": "The company used metric units to measure the drink servings."
+        },
+        {
+         "id": "C",
+         "text": "Small staff sample, no control group, and hidden scores add bias."
+        },
+        {
+         "id": "D",
+         "text": "Employees drank the sample in the morning rather than at night."
+        }
+       ],
+       "answerHash": "8a96caca52c2e2ba2e4bd4bc",
+       "sealed": "c177014737a3fa5b733c84fb6d9ab2e43f9bea3ac8511ab44fb2c7ca52d0bd92b27f85692a26650453bd73282b69969957f890dfc2f8ac6aa558cda5eb09e6eb7181eee3e17f792a6de849cb2e91cbe092dd7edd18830291d968bc86b549de5583ae49d66d03b5141647d3efc62902cb0cb8d9882e36a281c086817c95c9e3e6"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Judge two winter-boot grip studies",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Judge two winter-boot grip studies",
+       "problem": "Study A tests 2 pairs of boots once on a dry hallway floor; the boot maker pays for the test. Study B tests 40 pairs of boots randomly across icy ramps, repeats each trial 5 times, and is checked by an independent lab. Which study is more credible?",
+       "steps": [
+        "Check <strong>validity</strong>: Study A uses a dry floor to test winter ice grip, so it does not measure the right thing.",
+        "Check <strong>sample size and replication</strong>: Study B uses 40 pairs and 5 repeats; Study A uses only 2 pairs once.",
+        "Check <strong>bias</strong>: Study A is paid for by the maker; Study B uses an independent lab."
+       ],
+       "result": "Study B is far more valid, reliable, and credible than Study A."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can explain why large random samples, replication, and peer review make a study stronger.</li><li>I can tell what a placebo and a double-blind design do.</li><li>I can spot funding bias, selective reporting, and researcher preconceptions.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l3-q1",
+     "prompt": "Why does testing 500 randomly chosen adults give more trustworthy results than testing 8 volunteers from one club?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A large random sample reduces skew from unusual cases."
+      },
+      {
+       "id": "B",
+       "text": "Smaller groups always take longer to measure."
+      },
+      {
+       "id": "C",
+       "text": "Club volunteers never answer surveys honestly."
+      },
+      {
+       "id": "D",
+       "text": "Large samples remove the need for a control group."
+      }
+     ],
+     "answerHash": "e59b112fd60c59e8e67bb867",
+     "sealed": "8e04334703950000b710b88e606a2679ec7ca09f6d1648319a3f2e70016db5a372ee3a176d67acda1e3572c262bc3e76ab65b86dcb190b50e613fd7a96caf7e4180ba332501a3728bf08d8d96c99fdf19e972d68383b103bceb2f6334147920b3d60bb0492c1f0f4ce78eccf13"
+    },
+    {
+     "id": "l3-q2",
+     "prompt": "What is the main purpose of giving a placebo to the control group in a product study?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "To separate real effects from expectations"
+      },
+      {
+       "id": "B",
+       "text": "To avoid having to measure any dependent variable"
+      },
+      {
+       "id": "C",
+       "text": "To double the dose received by the treatment group"
+      },
+      {
+       "id": "D",
+       "text": "To cut the cost of buying lab equipment"
+      }
+     ],
+     "answerHash": "4fd112a876ce04bf499c9be4",
+     "sealed": "fbe76a193d90b293b5a9d20fcc269ad44d28a5b743c483259bdeb7fe3296adacdc97339534b34e7b9016d45407d51b18f10962db59648ea9a0f20eb4bcb1aac3e96ea9996e3fde14e17d5fd089c692717d8c8aeaf702993f9b08396499bba3ed54054d1c18d556e21d321246c09110e3ce049092186372"
+    },
+    {
+     "id": "l3-q3",
+     "prompt": "In a double-blind study, who knows which volunteers received the real treatment and which received the placebo during the trial?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Both the volunteers and the lab staff"
+      },
+      {
+       "id": "B",
+       "text": "Everyone except the independent peer reviewers"
+      },
+      {
+       "id": "C",
+       "text": "Neither the volunteers nor the staff handing out samples"
+      },
+      {
+       "id": "D",
+       "text": "Only the volunteers taking the samples"
+      }
+     ],
+     "answerHash": "42e46a3502b33fa711740856",
+     "sealed": "1abd90c083d541963341d308816e1f95ebc2c0379378b805bb5b7ce0a08fad56c1ba80a3fa5a23b77877f9a450abcb0d3b5ac8ddff97a72e62ccf7bfb4e3c247da11848915961028abdc4b0cab8f55d2f81d70a751a40e40d6733f89ba054261c250702ce12c705ab818958a863e4ab7ce5783968772"
+    },
+    {
+     "id": "l3-q4",
+     "prompt": "A tire company tests its winter tires on six tracks, discards the two slippery results, and advertises only the four best stopping distances. What kind of bias is this?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Calibration error"
+      },
+      {
+       "id": "B",
+       "text": "Selective reporting"
+      },
+      {
+       "id": "C",
+       "text": "Peer replication"
+      },
+      {
+       "id": "D",
+       "text": "Double-blind sampling"
+      }
+     ],
+     "answerHash": "7d0c1e1431e5610e8471456c",
+     "sealed": "7a2e4151c20227135b9f3c0c2ba14fc481fc503ef053c8d0e5a2708511f6e34f77a9a98a8424fd3f779ff184d14db7e5b2330499716f76d7edc099c810a012bfca8d89717e7b7b59599033793bf465fde55a3fc039b7b2f9025c8572f04782"
+    },
+    {
+     "id": "l3-q5",
+     "prompt": "What does peer review do before a scientific study is published in a journal?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Paid advertisers rewrite the study to sound more exciting."
+      },
+      {
+       "id": "B",
+       "text": "All negative measurements are removed to keep tables tidy."
+      },
+      {
+       "id": "C",
+       "text": "The author votes on whether the findings feel popular."
+      },
+      {
+       "id": "D",
+       "text": "Independent experts check the methods and data for flaws."
+      }
+     ],
+     "answerHash": "13a72b5ee4ee7a82df6813c1",
+     "sealed": "feee746f1d419976273eb989b662f8d8c551f0374df264c869b032a0097c1493d85b7cd28eb4c9a31f788f9fac892cf3a1169cd68faad551b6ef7b71829912ce42a10c64355d7c048b402df623f163a9295d8bb94ccab16742c7a51d8473820a7c518fa46c5a699cedbaa5"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-03-practice.xlsx",
+     "name": "lesson-03-practice.xlsx",
+     "downloadName": "lesson-03-practice.xlsx",
+     "bytes": 5718,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-03-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-03-answers.xlsx",
+     "name": "lesson-03-answers.xlsx",
+     "downloadName": "lesson-03-answers.xlsx",
+     "bytes": 5762,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-03-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l3-tryit",
+    "title": "Try it: Score sample size, averages and selective reporting",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-03-practice.xlsx</strong> (sheet <strong>StudyBias</strong>) or print it on paper.</p><ol><li>Compare the full 6-trial dataset against a \"cherry-picked\" subset to see how selective reporting twists an average.</li><li>Fill in the six missing numbers in column C.</li><li>Compare cell C12 with <strong>lesson-03-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 4,
+   "title": "Lab Safety, WHMIS 2015 and Consumer Hazard Symbols",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.1,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 469,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Read WHMIS 2015 pictograms and Canadian home hazard symbols, and pick safe storage, handling, and disposal steps.",
+   "sections": [
+    {
+     "id": "whmis-2015",
+     "title": "WHMIS 2015 workplace signs",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Workplaces and labs in Canada use <strong>WHMIS 2015</strong> labels. Each sign sits inside a red diamond so you spot risk fast:</p><ul><li><strong>Flame:</strong> Catches fire easily. Keep away from heat and sparks.</li><li><strong>Flame over circle:</strong> Feeds a fire and makes it burn hotter. Store away from fuel.</li><li><strong>Corrosion:</strong> Strong acid or cleaner that burns skin, eyes, or metal. Wear gloves and goggles.</li><li><strong>Skull and crossbones:</strong> Strong poison. Can cause severe harm fast if swallowed or breathed in.</li><li><strong>Health hazard (person with star):</strong> Long-term health risk, such as lung harm.</li><li><strong>Exclamation mark:</strong> Milder harm, such as red skin or sore eyes.</li><li><strong>Gas cylinder:</strong> Gas under pressure. It can burst if heated or dropped. Chain it upright.</li></ul><p>Every workplace chemical also has a <strong>Safety Data Sheet (SDS)</strong>. Check the SDS for storage, spill, first-aid, and disposal rules.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l4-whmis-consumer-symbols",
+       "src": "media/caec-science-practice/l4-whmis-consumer-symbols.svg",
+       "alt": "A reference table listing WHMIS 2015 flame, corrosion, and skull pictograms alongside Canadian household borders: octagon for Danger, diamond for Warning, and triangle for Caution.",
+       "caption": "Key WHMIS 2015 workplace pictograms and Canadian household hazard border shapes.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice reference table — WHMIS 2015 and Canadian consumer symbols."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "consumer-symbols",
+     "title": "Canadian home hazard borders",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Home sprays, paints, and cleaners use Canadian home hazard signs. Check <strong>two</strong> clues: the <strong>picture</strong> inside and the <strong>border</strong> outside.</p><ul><li><strong>Four pictures:</strong> Flame (burns), bone hand in liquid (corrosive), skull (poison), bursting ball (explosive or under pressure).</li><li><strong>Three border shapes (from high to low risk):</strong></li><li><strong>Octagon (8 sides, stop sign):</strong> <strong>DANGER</strong> — top risk.</li><li><strong>Diamond (4 sides):</strong> <strong>WARNING</strong> — medium risk.</li><li><strong>Triangle (3 sides):</strong> <strong>CAUTION</strong> — lowest risk.</li></ul>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "safe-disposal",
+     "title": "Safe storage, use and disposal",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Use these plain habits at home and in labs:</p><ul><li><strong>Never mix bleach and ammonia</strong> (or bleach and vinegar). The mix makes toxic gas that hurts your lungs.</li><li>Keep all cleaners in their <strong>original labelled jugs</strong>, shut tight, away from food and kids.</li><li>Never pour old paint, motor oil, or batteries down a sink or storm drain. Take them to a local <strong>eco-station</strong> or town round-up. In a lab or shop, follow the SDS.</li></ul>"
+      },
+      {
+       "type": "check",
+       "id": "l4-c1",
+       "prompt": "On a Canadian home cleaner, what does an octagon (stop-sign) border tell you?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Danger — highest risk level"
+        },
+        {
+         "id": "B",
+         "text": "Safe for a kitchen sink drain"
+        },
+        {
+         "id": "C",
+         "text": "Warning — medium risk level"
+        },
+        {
+         "id": "D",
+         "text": "Caution — lowest risk level"
+        }
+       ],
+       "answerHash": "c802c3745ade0f8accd49e70",
+       "sealed": "f4023abdfb0613cba931c6b76676c82e497c718e0f7e7c3aaac7f2446bf3b7b16b41f8aac803cc79141c8de1f3137399d0dd97313d80cda0df09750c505d4e0e4f7bc2e1315807872edd6a02e11db935d06c68e9d0ebe1b549301d38176e8b52e8150ff70877ccdbc9fd15c47b0c8d4094aa983d7dbaf4b165"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Handle a leaking cleaner jug in a shop",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Handle a leaking cleaner jug in a shop",
+       "problem": "A worker in Lethbridge spots a leaking jug of acid tile cleaner with a <strong>Corrosion</strong> WHMIS sign. What should they do first?",
+       "steps": [
+        "Put on thick gloves and splash goggles before touching the jug.",
+        "Read the product <strong>Safety Data Sheet (SDS)</strong> for spill and disposal steps.",
+        "Set the jug in a labelled plastic tray. Never pour it into an empty pop bottle or down a floor drain without checking the SDS."
+       ],
+       "result": "Wear gloves and goggles, read the SDS, trap the leak, and dispose of it by the SDS rules."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can name key WHMIS 2015 signs (flame, corrosion, skull, gas cylinder, health hazard, exclamation mark).</li><li>I know home borders rank from triangle (Caution) to diamond (Warning) to octagon (Danger).</li><li>I know never to mix bleach with ammonia and to use SDS or local eco-stations for disposal.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "CCOHS — WHMIS 2015 Pictograms",
+     "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/pictograms.html"
+    },
+    {
+     "label": "Health Canada — Household Chemical Safety",
+     "url": "https://www.canada.ca/en/health-canada/services/home-safety/household-chemical-safety.html"
+    },
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l4-q1",
+     "prompt": "What does the WHMIS 2015 **Flame** pictogram warn about?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A mild soap that only irritates dry hands"
+      },
+      {
+       "id": "B",
+       "text": "A material that catches fire easily near sparks"
+      },
+      {
+       "id": "C",
+       "text": "A safe cleaning agent approved for food counters"
+      },
+      {
+       "id": "D",
+       "text": "A compressed gas cylinder that could freeze skin"
+      }
+     ],
+     "answerHash": "94da8280d516cfe3a8ce4f2c",
+     "sealed": "6aa8aaf38a8d944520ba32029ae2ac23d314bf93439af227d9ce6adc3111a2b95aacc0160bf9e0ba38ffe103dcbd2451a0c3d6921e374ef2db2a3c43957e2b58b431357c1a74fda91b93907f08e85498a05d2f332e44d5ed75842890fca67b7584c29d96192f"
+    },
+    {
+     "id": "l4-q2",
+     "prompt": "Which WHMIS 2015 pictogram warns of strong acids or cleaners that can burn skin, damage eyes, or eat through metal?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Exclamation mark"
+      },
+      {
+       "id": "B",
+       "text": "Corrosion"
+      },
+      {
+       "id": "C",
+       "text": "Gas cylinder"
+      },
+      {
+       "id": "D",
+       "text": "Flame over circle"
+      }
+     ],
+     "answerHash": "96658c17d806044916dde4df",
+     "sealed": "014651d1e0b10bb569befa9cee3791ae34c9fe37308121015b8727b5ec072d4624a1d6bde9b9b21aa7f29b1c70b78d62fc78bf204113afcaf349ebfb55b4f72de5941506b4b16a5f0fbc64db3795a00da0a1dbc6859696956a539938b1f08f9cf6828765f82ef7e8da8f30d7c9d8ca9ed987e51288a522d1e2f31390da"
+    },
+    {
+     "id": "l4-q3",
+     "prompt": "On Canadian household chemical labels, which border shape signals the LOWEST hazard level (**CAUTION**)?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Octagon"
+      },
+      {
+       "id": "B",
+       "text": "Circle"
+      },
+      {
+       "id": "C",
+       "text": "Diamond"
+      },
+      {
+       "id": "D",
+       "text": "Triangle"
+      }
+     ],
+     "answerHash": "63d9038df005b5eb88662503",
+     "sealed": "bd55f7e05ae93a8552f18b02255d409a616455d1d8758d401bbb832884ab957229f6649e8b030bbd80f7a1d71ca057fc09cc61774ba282150fcafbbf08505cb2ee7c12a49c8095b4658a7174cc45ea5a833c5908519da377106c871e51b9ba9d452d0e9339d6b29a6637f7780142a13ec1cb"
+    },
+    {
+     "id": "l4-q4",
+     "prompt": "Why should you NEVER mix chlorine bleach with ammonia cleaner in a bathroom?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "The mixture turns clear water into harmless salt."
+      },
+      {
+       "id": "B",
+       "text": "Mixing them makes the bottle too heavy to lift."
+      },
+      {
+       "id": "C",
+       "text": "The mix releases toxic gas."
+      },
+      {
+       "id": "D",
+       "text": "The mix freezes quickly in cold tap water."
+      }
+     ],
+     "answerHash": "adad74ce17259c311cbf6619",
+     "sealed": "e604c420b60f9b4d86e96d818397bdff90f2dfd25bd9a0f40c39029c6784af2a60ab7180ac6dbe29b4b6dec826222c1ed05b53f4de0d4953aa67328c98662c23593df7fede50108e736a038b6965204b03729abc60b8b438f60fc4fd252e1f4a7bc8"
+    },
+    {
+     "id": "l4-q5",
+     "prompt": "What is the safest way to dispose of half a can of old oil-based paint and dead car batteries in Alberta?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Take both to a local eco-station or hazardous round-up."
+      },
+      {
+       "id": "B",
+       "text": "Pour the paint down a storm drain and bin the batteries."
+      },
+      {
+       "id": "C",
+       "text": "Burn the paint outdoors in a backyard fire pit."
+      },
+      {
+       "id": "D",
+       "text": "Mix them with cat litter and bury them near a creek."
+      }
+     ],
+     "answerHash": "a2ccbb8ba3ab769d5a2e0bca",
+     "sealed": "2005ff5517e9bb349794ec74c0f776f1e9f2e127f72386d326b355c53c46582b0dd0ce0a8596ae3cc779fc3a0361bdf1dd91f30f7963859c0d7482ad8165c8850bc1d5a5d4cd691413a6f6978c7ddc2376e9b7c23672d30829ccdb19c5bbcde908ed3fb8752daa77c0411035a2770dc8915632592adbe82e1ee9fe"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-04-practice.xlsx",
+     "name": "lesson-04-practice.xlsx",
+     "downloadName": "lesson-04-practice.xlsx",
+     "bytes": 5646,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-04-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-04-answers.xlsx",
+     "name": "lesson-04-answers.xlsx",
+     "downloadName": "lesson-04-answers.xlsx",
+     "bytes": 5679,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-04-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l4-tryit",
+    "title": "Try it: Match hazard signs and safety counts",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-04-practice.xlsx</strong> (sheet <strong>LabSafety</strong>) or print it on paper.</p><ol><li>Match each of the six work and home safety items to its number on the sheet.</li><li>Type your six numbers in column C.</li><li>Check cell C12 against <strong>lesson-04-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 5,
+   "title": "Scientific Tools and Canadian SI Metric Measurement",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.2,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 478,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Pick the right lab tool, read a thermometer and graduated cylinder meniscus accurately, and convert within SI metric units.",
+   "sections": [
+    {
+     "id": "lab-tools",
+     "title": "Choosing and reading scientific tools",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Using the right tool—and reading it carefully—keeps your data accurate:</p><ul><li><strong>Graduated cylinder:</strong> Measures liquid <strong>volume</strong> in millilitres (mL). Water curves up slightly at the glass edges, forming a <strong>meniscus</strong>. Always bend down to eye level and read the <strong>bottom</strong> of the curve.</li><li><strong>Thermometer:</strong> Measures <strong>temperature</strong> in degrees Celsius (°C). Check whether each small tick mark stands for 1 °C or 2 °C before reading.</li><li><strong>Ruler or metre stick:</strong> Measures <strong>length</strong> in millimetres (mm), centimetres (cm), or metres (m). Line up the object at the <strong>0 mark</strong>, not the worn wooden edge.</li><li><strong>Protractor:</strong> Measures <strong>angles</strong> in degrees (°), useful for light rays or ramp slopes.</li><li><strong>Balance or digital scale:</strong> Measures <strong>mass</strong> in grams (g) or kilograms (kg). Press <strong>tare</strong> (zero) with an empty cup first so you weigh only the sample.</li></ul>"
+      },
+      {
+       "type": "figure",
+       "id": "l5-tools-si-metric",
+       "src": "media/caec-science-practice/l5-tools-si-metric.svg",
+       "alt": "Left card shows a graduated cylinder with water curving down to 50 mL at the bottom of the meniscus; right card lists SI metric length, mass, and volume conversions.",
+       "caption": "Reading the bottom of a graduated cylinder meniscus at eye level and converting Canadian SI metric units.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — graduated cylinder meniscus and SI metric ladder."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "si-units",
+     "title": "Canadian SI metric units and prefixes",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Science across Canada uses <strong>SI (Système International d'unités)</strong> because every step multiplies or divides by <strong>10, 100, or 1,000</strong>:</p><ul><li><strong>kilo- (k)</strong> = 1,000 base units: <strong>1 km = 1,000 m</strong>, <strong>1 kg = 1,000 g</strong></li><li><strong>centi- (c)</strong> = 1/100 of a base unit: <strong>1 m = 100 cm</strong></li><li><strong>milli- (m)</strong> = 1/1,000 of a base unit: <strong>1 m = 1,000 mm</strong>, <strong>1 L = 1,000 mL</strong>, <strong>1 g = 1,000 mg</strong></li></ul><p>Quick rule without a calculator:</p><ul><li><strong>Bigger unit to smaller unit → multiply</strong> (for example, 2.5 L × 1,000 = 2,500 mL).</li><li><strong>Smaller unit to bigger unit → divide</strong> (for example, 450 cm ÷ 100 = 4.5 m).</li></ul>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "scale-checks",
+     "title": "Picking sensible units and checking scale",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Always match the unit to the size of the object:</p><ul><li>A seed's length: <strong>millimetres (mm)</strong>, not kilometres.</li><li>A water bottle's volume: <strong>millilitres (mL)</strong> or <strong>litres (L)</strong>.</li><li>Distance between Red Deer and Edmonton: <strong>kilometres (km)</strong>.</li></ul><p>Checking the scale prevents careless mistakes. If a cylinder goes from 40 mL to 50 mL in 5 equal spaces, each tick mark equals 10 ÷ 5 = <strong>2 mL</strong>, not 1 mL.</p>"
+      },
+      {
+       "type": "check",
+       "id": "l5-c1",
+       "prompt": "When measuring water in a glass graduated cylinder, how should you read the volume?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Look down from above and read the top edge of the liquid curve."
+        },
+        {
+         "id": "B",
+         "text": "Subtract 5 mL from the top edge to allow for glass thickness."
+        },
+        {
+         "id": "C",
+         "text": "Read the bottom of the meniscus at eye level."
+        },
+        {
+         "id": "D",
+         "text": "Tilt the cylinder gently until the water touches the nearest line."
+        }
+       ],
+       "answerHash": "179027991d93b94f95c00875",
+       "sealed": "7600a5d6ce81f6d0e06fa958615590bb1ad882cca78b1ebeec6018f4a3d17094ccf550f49e0377870e99f3b485f2955195e710e46d25061ee8b2a9d11df019ff421c4ba0b3c67892adc4f4450d74c08453003dbb9eb5061eda14aaccb746664e2343921bfbc716b37d705007e5200ccbd52362a065ebd0da8e15624308cda3895c"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Convert water samples for a creek test",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Convert water samples for a creek test",
+       "problem": "A water tech near Medicine Hat collects three creek samples: <strong>750 mL</strong>, <strong>1.25 L</strong>, and <strong>500 mL</strong>. What is the total volume in <strong>litres (L)</strong>?",
+       "steps": [
+        "Convert millilitres to litres by dividing by 1,000: 750 mL = 0.75 L and 500 mL = 0.50 L.",
+        "Add all three values in litres: 0.75 + 1.25 + 0.50 = <strong>2.50 L</strong>.",
+        "Check without a calculator: 750 + 500 = 1,250 mL = 1.25 L, plus 1.25 L = 2.50 L."
+       ],
+       "result": "The total water volume is <strong>2.5 L</strong> (or 2,500 mL)."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know which tool measures volume, mass, length, angle, and temperature.</li><li>I know to read the bottom of the meniscus at eye level on a graduated cylinder.</li><li>I can convert between mm, cm, m, km, g, kg, mL, and L by multiplying or dividing by 10, 100, or 1,000.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l5-q1",
+     "prompt": "Which scientific tool is best for measuring 45 mL of creek water accurately?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A graduated cylinder"
+      },
+      {
+       "id": "B",
+       "text": "A plastic protractor"
+      },
+      {
+       "id": "C",
+       "text": "A wooden metre stick"
+      },
+      {
+       "id": "D",
+       "text": "A digital kitchen timer"
+      }
+     ],
+     "answerHash": "e0fab1058d09204e9f3b57ee",
+     "sealed": "508022a9ed0167e3f18ef8853101576db0e53f77854757d347f8dc4e6bfc03e8a208d420508f54850d09b977f25ecbdd2d82b06d1a11be05c26dd213fd3d071e4bb0fc1e8eed049e6fe7e8"
+    },
+    {
+     "id": "l5-q2",
+     "prompt": "Convert 3.4 kilograms (kg) of grain into grams (g).",
+     "choices": [
+      {
+       "id": "A",
+       "text": "0.0034 g"
+      },
+      {
+       "id": "B",
+       "text": "340 g"
+      },
+      {
+       "id": "C",
+       "text": "34 g"
+      },
+      {
+       "id": "D",
+       "text": "3,400 g"
+      }
+     ],
+     "answerHash": "b720379c6d46cf4544b5998d",
+     "sealed": "794cf40de5d749129b0a398090d191fd2c9e38410adefba6a74e65afb0577a1fe38982917fd5fd34a9c7c1b7947ac7cc71cabff36a1843a0"
+    },
+    {
+     "id": "l5-q3",
+     "prompt": "Convert 650 centimetres (cm) of garden hose into metres (m).",
+     "choices": [
+      {
+       "id": "A",
+       "text": "0.65 m"
+      },
+      {
+       "id": "B",
+       "text": "65 m"
+      },
+      {
+       "id": "C",
+       "text": "6.5 m"
+      },
+      {
+       "id": "D",
+       "text": "65,000 m"
+      }
+     ],
+     "answerHash": "e60409df52d9caf27d345a76",
+     "sealed": "cdad634332bf8af280705aad3f6f24c8065230399f908ff085cf0dd85bab0f80a8214accbaa1b630607c54c5cdda6a7d"
+    },
+    {
+     "id": "l5-q4",
+     "prompt": "Before weighing soil inside a plastic cup on a digital balance, why should you place the empty cup on the pan and press **tare** (zero)?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "To weigh only the soil"
+      },
+      {
+       "id": "B",
+       "text": "To lock the balance so numbers stop changing"
+      },
+      {
+       "id": "C",
+       "text": "To convert grams directly into millilitres"
+      },
+      {
+       "id": "D",
+       "text": "To warm up the metal pan before adding dirt"
+      }
+     ],
+     "answerHash": "3c52273b30c8ca35673d157a",
+     "sealed": "c04fc2805f9eb1ec3f625f85157f7d605d3fb4842fc6d20da382f92c627fcb6abe927211ba2fbbafba129b5d9fc15a8d9c5e4ee223df1465cb6ca99bf2472663e121c2a6f3b9ce80a1be878d8ca551dfb0c28ff3cdaee24337e7ee8e378f1fbc8718c685"
+    },
+    {
+     "id": "l5-q5",
+     "prompt": "A thermometer shows labelled marks at 20 °C and 30 °C with 5 equal spaces between them. What temperature does each small tick mark represent?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "1 °C"
+      },
+      {
+       "id": "B",
+       "text": "2 °C"
+      },
+      {
+       "id": "C",
+       "text": "5 °C"
+      },
+      {
+       "id": "D",
+       "text": "0.5 °C"
+      }
+     ],
+     "answerHash": "4ba31f07be9d2dbce938ebea",
+     "sealed": "c3e2360e7fdaa41ad2f6dd37c5ec88f94226338a439bd8f0729d13f5fcaae8fd299294f9972490d987a50ca300708b4d878aa96c2b3caab08a37ea833f2062a151319ee61325cebcdf3e"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-05-practice.xlsx",
+     "name": "lesson-05-practice.xlsx",
+     "downloadName": "lesson-05-practice.xlsx",
+     "bytes": 5665,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-05-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-05-answers.xlsx",
+     "name": "lesson-05-answers.xlsx",
+     "downloadName": "lesson-05-answers.xlsx",
+     "bytes": 5707,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-05-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l5-tryit",
+    "title": "Try it: Convert SI metric units and read tool scales",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-05-practice.xlsx</strong> (sheet <strong>MetricTools</strong>) or print it on paper.</p><ol><li>Solve the six SI metric conversion and lab-tool reading items without a calculator.</li><li>Enter your six answers in column C.</li><li>Compare cell C12 with <strong>lesson-05-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 6,
+   "title": "Reading Science Tables, Charts, Graphs and Spreadsheets",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.5,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 519,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Pick the right graph type, read axes and trends, and estimate missing values from tables, graphs, and spreadsheets.",
+   "sections": [
+    {
+     "id": "graph-types",
+     "title": "Choosing the right graph",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Graphs turn rows of numbers into a clear picture. Each chart fits a different job:</p><ul><li><strong>Bar graph:</strong> Compares separate categories (such as average snowfall in Calgary, Edmonton, and Grande Prairie).</li><li><strong>Line graph:</strong> Shows how one quantity changes smoothly over time or across a steady range (such as outdoor temperature from 6 a.m. to 6 p.m.).</li><li><strong>Circle (pie) chart:</strong> Shows parts of one whole adding up to 100% (such as how a home's yearly energy bill splits across heating, water, and lights).</li><li><strong>Scatter plot:</strong> Checks whether two measured numbers move together (such as daily temperature vs. natural gas use).</li></ul><p>Before you answer any graph question, read <strong>three things first</strong>: the <strong>title</strong>, the <strong>horizontal (x) axis with units</strong>, and the <strong>vertical (y) axis with units</strong>.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "reading-trends",
+     "title": "Spotting patterns and relationships",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Data usually shows one of three patterns:</p><ul><li><strong>Positive trend (direct relationship):</strong> As x goes up, y goes up (warmer soil leads to faster seed sprouting up to an ideal point).</li><li><strong>Negative trend (inverse relationship):</strong> As x goes up, y goes down (warmer outdoor air leads to less furnace natural gas used).</li><li><strong>No clear trend:</strong> Points scatter randomly with no steady slope.</li></ul><p>Watch the y-axis scale! A graph whose y-axis starts at 90 instead of 0 can make a tiny 2-unit bump look huge.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l6-trends-interpolation",
+       "src": "media/caec-science-practice/l6-trends-interpolation.svg",
+       "alt": "A line graph plotting water temperature from 10 to 70 degrees Celsius over 3 minutes with an interpolated point at 2.5 minutes (60 degrees) and a dashed line levelling off at 100 degrees boiling.",
+       "caption": "A kettle heating curve showing safe interpolation at 2.5 minutes and why extrapolation stops at 100 °C boiling.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — line graph interpolation and extrapolation."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "estimating-data",
+     "title": "Interpolation and extrapolation",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>CAEC Science questions often ask you to estimate a number that is not printed in the table:</p><ul><li><strong>Interpolation</strong> estimates a value <strong>between</strong> two known data points. If a plant is 10 cm tall on Day 4 and 18 cm tall on Day 8, a steady estimate for Day 6 is halfway: <strong>14 cm</strong>.</li><li><strong>Extrapolation</strong> extends a steady pattern <strong>beyond</strong> the last data point. Extrapolation is riskier because real-life trends can level off or turn around (for instance, a seedling will not keep growing taller forever).</li></ul>"
+      },
+      {
+       "type": "check",
+       "id": "l6-c1",
+       "prompt": "A homeowner tracks monthly natural gas use (GJ) against mean outdoor temperature (°C). As temperature rises from −15 °C to +15 °C, gas use drops steadily from 22 GJ to 4 GJ. What kind of trend is this?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "No clear relationship between temperature and heating fuel"
+        },
+        {
+         "id": "B",
+         "text": "A negative trend as gas use drops with warmer weather"
+        },
+        {
+         "id": "C",
+         "text": "A positive trend showing gas use rises with warmer weather"
+        },
+        {
+         "id": "D",
+         "text": "A circle-chart relationship because gas is part of 100%"
+        }
+       ],
+       "answerHash": "83d26dbad196717eea3de9ef",
+       "sealed": "ce535dd6aae2cb57c4baf79ceeabcff2a292b8270c02b194f14daef2d4f71d9fc2d1e34703e6c07604aeb107877e2fc61b051a50feedd0196bc14c85215aa913393037a6adab5bd1f412a075882cc97415a4200499fd27dedabd58dd6a44312f9bdfaed50ac8ca7cb09d"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Estimate water heating time from a table",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Estimate water heating time from a table",
+       "problem": "A kettle heats 1 L of tap water starting at 10 °C. The table records: 0 min → 10 °C, 1 min → 30 °C, 2 min → 50 °C, 3 min → 70 °C. Estimate the water temperature at <strong>2.5 minutes</strong>, and explain why extrapolating to <strong>6 minutes</strong> is risky.",
+       "steps": [
+        "Notice the steady rate: temperature rises by <strong>20 °C every minute</strong>.",
+        "<strong>Interpolate</strong> at 2.5 minutes (halfway between 2 and 3 min): halfway between 50 °C and 70 °C is <strong>60 °C</strong>.",
+        "Check <strong>extrapolation</strong> at 6 minutes: 10 + 6 × 20 = 130 °C, which is impossible for open liquid water because water boils at <strong>100 °C</strong> and stays at 100 °C while boiling!"
+       ],
+       "result": "The interpolated estimate at 2.5 minutes is <strong>60 °C</strong>; extrapolating past 100 °C fails because water boils."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I know when to use a bar graph, line graph, circle chart, or scatter plot.</li><li>I read the title, axes, and units before choosing an answer.</li><li>I can spot positive vs. negative trends and interpolate between two points.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l6-q1",
+     "prompt": "Which graph type is best for showing how a town's outdoor air temperature changes hour by hour from 6 a.m. to 6 p.m.?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A circle (pie) chart"
+      },
+      {
+       "id": "B",
+       "text": "A single tally table"
+      },
+      {
+       "id": "C",
+       "text": "A bar graph with no axis labels"
+      },
+      {
+       "id": "D",
+       "text": "A line graph"
+      }
+     ],
+     "answerHash": "7323571ccd6b09dd07b1fe1a",
+     "sealed": "fb28d7e26d5580c414564a1b4e667def848f498b14c1583e32abd00a2052654685558b6f77efdb9fc248dd7063690f8c2d1b16704b"
+    },
+    {
+     "id": "l6-q2",
+     "prompt": "Which graph type best shows how a household's yearly power bill splits into percentages that add up to 100%?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A scatter plot"
+      },
+      {
+       "id": "B",
+       "text": "A circle (pie) chart"
+      },
+      {
+       "id": "C",
+       "text": "A line graph"
+      },
+      {
+       "id": "D",
+       "text": "A thermometer scale"
+      }
+     ],
+     "answerHash": "b6792e37fdeb13a91fd7c6cc",
+     "sealed": "65fa01a8b6ac00c3cd9a6612f4ca902ed88a8a1188c6572252123f0bd71662cd978a8916856698e2fb340ca14ba63470428b92cac6b785f1b1e40ad069f7"
+    },
+    {
+     "id": "l6-q3",
+     "prompt": "A table shows a seedling's height: Day 2 = 4 cm, Day 6 = 12 cm, Day 10 = 20 cm. Using interpolation, what is the best estimate for Day 4?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "2 cm"
+      },
+      {
+       "id": "B",
+       "text": "16 cm"
+      },
+      {
+       "id": "C",
+       "text": "24 cm"
+      },
+      {
+       "id": "D",
+       "text": "8 cm"
+      }
+     ],
+     "answerHash": "87d8e083e44286fb2587ef82",
+     "sealed": "6a192dff7fe1d100d026cef575d3e0065f2f2e2d83037e55a8342da46b47891821204ac0e54eaff0e48cd9d02aa93814f8ed17e951c95f71f280ca75796c21de025bc7151e97d780568988ba95a281f37cc70c53dbbce55e64dc"
+    },
+    {
+     "id": "l6-q4",
+     "prompt": "A graph shows that as wind speed rises from 10 km/h to 40 km/h, a wind turbine's power output rises steadily from 100 kW to 700 kW. What relationship is this?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A constant flat line"
+      },
+      {
+       "id": "B",
+       "text": "A negative trend"
+      },
+      {
+       "id": "C",
+       "text": "A positive trend"
+      },
+      {
+       "id": "D",
+       "text": "No correlation"
+      }
+     ],
+     "answerHash": "88c18859d5cddd426c74349f",
+     "sealed": "a86dc94d1233ab12f489ae648e62896bfac3c2f566206345d6f33a07cb3e739393076063cf95b1e4cfe3868424078da63378f4215b05c75f672a54a020a8b69f18ffbc580e6a4dd8608fcf7461"
+    },
+    {
+     "id": "l6-q5",
+     "prompt": "Why can starting a bar graph's vertical (y) axis at 95 instead of 0 mislead a reader?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "It exaggerates a small difference so it looks dramatic."
+      },
+      {
+       "id": "B",
+       "text": "It hides the units printed on the horizontal axis."
+      },
+      {
+       "id": "C",
+       "text": "It turns a bar graph into a circle chart."
+      },
+      {
+       "id": "D",
+       "text": "It prevents anyone from plotting whole numbers."
+      }
+     ],
+     "answerHash": "1ce67959bf59af38d0f5e36f",
+     "sealed": "6a5c87c940ee609b5cad93b49feb73edf137967b91e5f7a08051cd7836e30923fa5daecacb8c262356651419aba1182cd752898d51dc4af855023845af1d2c07a2eac91892d1f90ea635c14238d3b0e5f5d2066456d57552f3be140d13abad76940ee39402021879d753fde4a3c8a6a0"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-06-practice.xlsx",
+     "name": "lesson-06-practice.xlsx",
+     "downloadName": "lesson-06-practice.xlsx",
+     "bytes": 5724,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-06-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-06-answers.xlsx",
+     "name": "lesson-06-answers.xlsx",
+     "downloadName": "lesson-06-answers.xlsx",
+     "bytes": 5767,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-06-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l6-tryit",
+    "title": "Try it: Read tables and estimate trends",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-06-practice.xlsx</strong> (sheet <strong>DataGraphs</strong>) or print it on paper.</p><ol><li>Read the Alberta greenhouse temperature and seedling-growth table.</li><li>Solve all six data-reading, range, average, and interpolation items in column C.</li><li>Compare cell C12 with <strong>lesson-06-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 7,
+   "title": "Life Science — Cells, Body Systems and Everyday Health Studies",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.2,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 486,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Apply inquiry skills to basic cell functions, human body systems, and everyday pulse and nutrition data tables.",
+   "sections": [
+    {
+     "id": "cells-basics",
+     "title": "Cells are the building blocks of life",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Every living thing—from a prairie blade of grass to a human being—is made of tiny <strong>cells</strong>. Cells take in nutrients, release energy, and remove waste.</p><ul><li><strong>Cell membrane:</strong> Controls what enters and leaves the cell.</li><li><strong>Nucleus:</strong> Holds the cell's instructions (DNA) and guides cell activity.</li><li><strong>Mitochondria:</strong> Break down sugars to release usable energy.</li><li><strong>Plant cells only:</strong> Also have a rigid <strong>cell wall</strong> for support and green <strong>chloroplasts</strong> that use sunlight, water, and carbon dioxide to make sugar (<strong>photosynthesis</strong>).</li></ul>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "body-systems",
+     "title": "How body systems work together",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Human body systems never work alone. Think about climbing two flights of stairs:</p><ul><li>The <strong>respiratory system</strong> (lungs) pulls in oxygen and breathes out carbon dioxide.</li><li>The <strong>circulatory system</strong> (heart and blood vessels) pumps oxygen and food energy to working muscles.</li><li>The <strong>digestive system</strong> breaks food into small nutrients that enter the blood.</li><li>The <strong>nervous system</strong> (brain and nerves) senses higher activity and signals your heart to beat faster.</li></ul><p><em>(Note: All pulse and nutrition examples in this course are for science data reading only and are not medical advice.)</em></p>"
+      },
+      {
+       "type": "figure",
+       "id": "l7-body-systems-data",
+       "src": "media/caec-science-practice/l7-body-systems-data.svg",
+       "alt": "Two cards listing cell parts (membrane, nucleus, mitochondria, plant cell wall and chloroplasts) beside four body systems (respiratory, circulatory, digestive, nervous) working together while climbing stairs.",
+       "caption": "Key cell parts and how four human body systems cooperate during everyday movement.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — cells and human body systems (data reading only)."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "health-data",
+     "title": "Reading pulse and nutrition data",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>CAEC Science passages often show a small table of heart rates or food labels and ask you to read the pattern or spot a flaw.</p><p>Suppose four walkers record resting pulse rates, then walk briskly for 10 minutes:</p><ul><li>Resting pulses: 68, 72, 70, 74 beats per minute (bpm). Mean = <strong>71 bpm</strong>.</li><li>After walking: 102, 108, 104, 110 bpm. Mean = <strong>106 bpm</strong>.</li></ul><p>Notice the <strong>evidence</strong>: every walker's pulse rose by about 35 bpm because muscles needed more oxygen. If one walker drank two strong coffees right before the test while others drank water, that would be an <strong>uncontrolled variable</strong> and a source of error.</p>"
+      },
+      {
+       "type": "check",
+       "id": "l7-c1",
+       "prompt": "Which two parts are found in plant cells for structure and making food from sunlight, but not in animal cells?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Lungs and digestive tract"
+        },
+        {
+         "id": "B",
+         "text": "Mitochondria and blood vessels"
+        },
+        {
+         "id": "C",
+         "text": "Nucleus and cell membrane"
+        },
+        {
+         "id": "D",
+         "text": "Cell wall and chloroplasts"
+        }
+       ],
+       "answerHash": "0b637dd15b0f483c7f754737",
+       "sealed": "10045e1b79722bdd63e50f17929b9b0315299ad2a5129b949b286c31173ff6ab0d35654c516c4df3478e695401b31ae79c52dcd6e65efaa8e17be6cecce41ce9242727f5de91d30d0ddeb3819e192972aeba23736537f9ae477b3de075a70934d917587fc993451fc91896e3e6b4"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Spot an error in a pulse-rate test",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Spot an error in a pulse-rate test",
+       "problem": "A class tests whether cold air changes walking pulse rate. Group A walks 500 m indoors at 20 °C at a slow pace. Group B runs 500 m outdoors at −5 °C. Group B has a much higher pulse rate. Can the class conclude that cold air raised the pulse?",
+       "steps": [
+        "Check what changed between the two groups: <strong>temperature</strong> (20 °C vs. −5 °C) AND <strong>speed</strong> (walking vs. running).",
+        "Two variables changed at the same time, so the test is <strong>not fair</strong>.",
+        "To fix the test, both groups must move at the exact same speed for 500 m while only air temperature changes."
+       ],
+       "result": "No—because Group B ran while Group A walked, speed is an uncontrolled variable that spoils the conclusion."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can name the basic roles of the cell membrane, nucleus, mitochondria, cell wall, and chloroplasts.</li><li>I can explain how the respiratory, circulatory, digestive, and nervous systems work together.</li><li>I can spot uncontrolled variables in a human-activity data table.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l7-q1",
+     "prompt": "What is the main job of the **cell membrane** in both plant and animal cells?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Storing sunlight inside green pigments"
+      },
+      {
+       "id": "B",
+       "text": "Pumping oxygen through arteries and veins"
+      },
+      {
+       "id": "C",
+       "text": "Controlling what substances enter and leave the cell"
+      },
+      {
+       "id": "D",
+       "text": "Grinding solid food inside the stomach"
+      }
+     ],
+     "answerHash": "daf3cda860209ac48455f6a0",
+     "sealed": "753dc8bffc8f5d1a9a36b3ec556f814ce0ba3b20a326d51781c5f818c4d57dced2bf36b397bfb4caa972faa90849492059cc657924b9971f070fd99b63473fb845a8de479e8af5a89f4bd6604cd2692f643d778653df9593cd5dad3384bf"
+    },
+    {
+     "id": "l7-q2",
+     "prompt": "Which organelle inside a living cell breaks down sugars to release usable energy?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Chloroplast"
+      },
+      {
+       "id": "B",
+       "text": "Mitochondria"
+      },
+      {
+       "id": "C",
+       "text": "Nucleus"
+      },
+      {
+       "id": "D",
+       "text": "Cell wall"
+      }
+     ],
+     "answerHash": "cf2bdff2b31c26da422bb1f2",
+     "sealed": "8ce689640618a215ba12ae4ca41a9972a1680f590cdcb29dd9eb39017179d1f34b21857bf4b4ce1505525eeee2a396191077a84b09995e89889db3f3e2c5b4345f805092a7d07bc1def62a130e294e83419ec52ed7"
+    },
+    {
+     "id": "l7-q3",
+     "prompt": "When a runner climbs a steep hill, which two body systems work together most directly to bring in oxygen and deliver it to leg muscles?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Nervous and hair systems"
+      },
+      {
+       "id": "B",
+       "text": "Digestive and skin systems"
+      },
+      {
+       "id": "C",
+       "text": "Digestive and skeletal systems"
+      },
+      {
+       "id": "D",
+       "text": "Respiratory and circulatory systems"
+      }
+     ],
+     "answerHash": "4cb6e76af60a6cbc138945c7",
+     "sealed": "0f9a3e8381c011bb4d8e425d25701f497ba2119730f4e59ede5c0da4a33ffee002f96d605795da812fe6269ec574016eb40ac1f06a3df5fcc8c135727d5294bdff1b9180d98fbbf07d92cdb8773b0e6439a8298c5144786021ea14db7057f4492487cb22bb602345602b3b4f984e1520b78a870127e291f7f134f539aac6484dbc60448e"
+    },
+    {
+     "id": "l7-q4",
+     "prompt": "Four adults record resting pulses of 64, 68, 72, and 76 bpm. What is the mean resting pulse?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "70 bpm"
+      },
+      {
+       "id": "B",
+       "text": "74 bpm"
+      },
+      {
+       "id": "C",
+       "text": "68 bpm"
+      },
+      {
+       "id": "D",
+       "text": "72 bpm"
+      }
+     ],
+     "answerHash": "561bd8a74105c108f18b5de7",
+     "sealed": "326f3ab997f338ba52c33885c3290ba8362222f3942ee134c0840fde9cf719f7666c4b270498e92a6c38cc49fc6e274e55e920870f51dd4f60018b004e81dd3234c7374834ce732bbd0fdcb98a67"
+    },
+    {
+     "id": "l7-q5",
+     "prompt": "A class tests whether stretching lowers walking heart rate. Group A stretches and walks on a flat track; Group B does not stretch and jogs uphill. Why can the class NOT trust the result?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Group A should have walked twice as far as Group B."
+      },
+      {
+       "id": "B",
+       "text": "Heart rate cannot be counted per minute."
+      },
+      {
+       "id": "C",
+       "text": "Slope and speed changed too."
+      },
+      {
+       "id": "D",
+       "text": "Stretching only works outdoors in summer."
+      }
+     ],
+     "answerHash": "626542c2cd880f494852a198",
+     "sealed": "270d7a91c38b7e180887f1c9cc3f2c3daeba51c40a479ae778de9eb1a592eec9b8da8a7c4e57f1b8b25c675da36731b4a2ec183c49a88a1abb884121809337dedfc24834acdfbf11c2f58c23e77a914fc937f09b90c973b9b3ad41c8d6d5844ab3316647cea5737c9529128cdab2a3bb452e95f2eecd410a26b8"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-07-practice.xlsx",
+     "name": "lesson-07-practice.xlsx",
+     "downloadName": "lesson-07-practice.xlsx",
+     "bytes": 5676,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-07-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-07-answers.xlsx",
+     "name": "lesson-07-answers.xlsx",
+     "downloadName": "lesson-07-answers.xlsx",
+     "bytes": 5717,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-07-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l7-tryit",
+    "title": "Try it: Analyse a sample pulse and nutrition table",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-07-practice.xlsx</strong> (sheet <strong>LifeScience</strong>) or print it on paper.</p><ol><li>Read the sample resting-vs-walking pulse table and food-label data.</li><li>Calculate the six requested averages, differences, and totals in column C.</li><li>Compare cell C12 against <strong>lesson-07-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 8,
+   "title": "Canadian Ecosystems, Food Webs, Biodiversity and Adaptation",
+   "minutes": 35,
+   "minutesBreakdown": {
+    "reading": 2.9,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 436,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Trace energy flow in Canadian food webs, predict shifts in numbers, and link inherited traits to adaptation.",
+   "sections": [
+    {
+     "id": "food-webs",
+     "title": "Energy flow in Canadian food webs",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>An <strong>ecosystem</strong> holds living things (plants, animals, fungi) and non-living parts (sun, water, soil, air). Energy starts at the Sun and moves one way through food webs:</p><ul><li><strong>Producers</strong> (grass, spruce trees, pond algae) use sunlight to make food.</li><li><strong>Primary consumers</strong> (snowshoe hares, deer, grasshoppers) eat plants.</li><li><strong>Secondary consumers</strong> (Canada lynx, coyotes, hawks) eat other animals.</li><li><strong>Decomposers</strong> (fungi and soil bacteria) break down dead matter and feed the soil.</li></ul><p>Arrows in a food web point <strong>to the eater</strong>. They show where energy goes: <strong>willow bark → snowshoe hare → Canada lynx</strong>.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l8-boreal-food-web",
+       "src": "media/caec-science-practice/l8-boreal-food-web.svg",
+       "alt": "A three-step boreal food chain with arrows pointing from Producer (willow and grass) to Primary Consumer (snowshoe hare) to Secondary Consumer (Canada lynx), above a summary card on decomposers and 10-year cycles.",
+       "caption": "Energy flowing from willow and grass to snowshoe hares and Canada lynx, with decomposers recycling nutrients.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — Alberta boreal forest food chain."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "population-shifts",
+     "title": "Shifts in numbers and invasive species",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>When one species grows or drops, the whole web shifts. In Alberta's northern woods, <strong>snowshoe hares</strong> and <strong>Canada lynx</strong> rise and fall in 10-year waves:</p><ul><li>When hares grow in number, lynx have more food, so lynx numbers rise a year or two later.</li><li>When too many lynx eat the hares, hare numbers crash. Soon after, lynx numbers fall too.</li></ul><p>An <strong>invasive species</strong> is a plant or animal brought in from far away, like zebra mussels on boats or purple loosestrife in ponds. It often has no local hunters. It crowds out native life and cuts <strong>biodiversity</strong> (the mix of living species in one place).</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "adaptation",
+     "title": "Inherited traits and adaptation",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Parents pass <strong>inherited traits</strong> (fur colour, beak shape, dry-soil roots) to their young through genes.</p><p>Over many years, traits that help animals live and raise young become more common. For example, snowshoe hares grow <strong>white fur in winter</strong> to hide in snow and <strong>brown fur in summer</strong> to match soil and bark. One hare does not choose to change its genes. Instead, the whole group <strong>adapts</strong> slowly as helpful traits survive.</p>"
+      },
+      {
+       "type": "check",
+       "id": "l8-c1",
+       "prompt": "In the food chain \"clover → meadow vole → red fox\", what do the arrows show?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Energy flowing from food to eater"
+        },
+        {
+         "id": "B",
+         "text": "Which animal runs faster across a field"
+        },
+        {
+         "id": "C",
+         "text": "When each animal wakes up in spring"
+        },
+        {
+         "id": "D",
+         "text": "Rainwater draining down a prairie hill"
+        }
+       ],
+       "answerHash": "089c06f285433e6a8787ed41",
+       "sealed": "44862ad2b7106fd5729cc35f8958eed222292ec1518e6d7169a887c32985c2fc8d43557cda86543e99b360a25ca1f81ab58a190738d019caba238211e3155e62281a01f97e951015f3e9da50749bd96846029b521458b1aa4cd778"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Predict a pond food-web change",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Predict a pond food-web change",
+       "problem": "A farm dugout near Camrose has a short food chain: <strong>algae → minnows → northern pike</strong>. A spill kills most of the pike, while algae and minnows live. What happens to minnow numbers next?",
+       "steps": [
+        "Find what eats minnows: <strong>northern pike</strong>.",
+        "With far fewer pike hunting them, more minnows live and breed.",
+        "Short-term result: minnow numbers <strong>go up</strong>. Later, more minnows may eat more algae."
+       ],
+       "result": "Minnow numbers will likely rise soon after because their main hunter dropped sharply."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can name producers, consumers, and decomposers and read food-web arrows.</li><li>I can predict how a drop or rise in one group affects prey and hunters.</li><li>I can explain how invasive species hurt biodiversity and how groups adapt over time.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l8-q1",
+     "prompt": "In a boreal forest food web, what role do **fungi and soil bacteria** play?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Top predators hunting snowshoe hares"
+      },
+      {
+       "id": "B",
+       "text": "Decomposers recycling nutrients"
+      },
+      {
+       "id": "C",
+       "text": "Primary producers making sugar from sun"
+      },
+      {
+       "id": "D",
+       "text": "Herbivores grazing on fresh willow bark"
+      }
+     ],
+     "answerHash": "5b268b5980697febf88b0a4e",
+     "sealed": "2693675035f7ced3be310e03f8f26aabc6d722e59512e5f30e7125d7b6f71dcd010eb8678e4e106502af3414f6df04c1b3d0d6bd3a10a73a12963efc8e87fde5e6fc998db5e0bab4997c038e2d8d4e192614baa61d60964b07f550ec9d2961d37c6f3168b00ffcc89bf69b"
+    },
+    {
+     "id": "l8-q2",
+     "prompt": "In the prairie food chain \"wheatgrass → grasshopper → meadowlark → prairie falcon\", which organism is a **producer**?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Prairie falcon"
+      },
+      {
+       "id": "B",
+       "text": "Wheatgrass"
+      },
+      {
+       "id": "C",
+       "text": "Meadowlark"
+      },
+      {
+       "id": "D",
+       "text": "Grasshopper"
+      }
+     ],
+     "answerHash": "be1c09b16a910d281e9c727f",
+     "sealed": "7956e794589ff082a15307c4f4f4addd7d039b78da9ced641f955678d4e116872f3ffb994d54d18bc119373b198946f3e2b49c9609b95fb307ef92239a58b60fd0e12c661d41393eec44fb70fa67de9e439f2a2c5d951bf9e29bd1040eafeb1e690d7754aa1ad987b5"
+    },
+    {
+     "id": "l8-q3",
+     "prompt": "In Alberta's boreal forest, snowshoe hare numbers peak first, and Canada lynx numbers peak one to two years later. Why does the lynx peak lag behind?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Hares eat lynx during cold January storms."
+      },
+      {
+       "id": "B",
+       "text": "Lynx hibernate for two full winters."
+      },
+      {
+       "id": "C",
+       "text": "Lynx migrate south whenever hare numbers rise."
+      },
+      {
+       "id": "D",
+       "text": "Lynx numbers rise after abundant hares provide more food."
+      }
+     ],
+     "answerHash": "bd801998296735aedde52ccd",
+     "sealed": "ce9830d576f719ef22c0e483318ce56218a84c5529560f92547a9cf93897f5b78ad94f89605dbf8ed824a3047ec7a6aec805ec1d60b9ce78062779d54f907b05a1bffb05f5a2c107bbb622ead52d15a7d5452ce944bad426f115765e0b5c6cdde2da9d45417a4dd8d881c345d27b46adfc0dec40e30fb7c3"
+    },
+    {
+     "id": "l8-q4",
+     "prompt": "Why do **invasive species** such as zebra mussels or purple loosestrife often spread rapidly in new Canadian waterways?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Invasive species only survive for one week before vanishing."
+      },
+      {
+       "id": "B",
+       "text": "They need twice as much winter frost as native plants."
+      },
+      {
+       "id": "C",
+       "text": "Few local predators limit them."
+      },
+      {
+       "id": "D",
+       "text": "Native animals immediately stop drinking water."
+      }
+     ],
+     "answerHash": "c3e3c66231aabb8f947b93e0",
+     "sealed": "986d7cc3dff4bd9a14f0e4760c7910258ed84bbaa4936a4a04ebfefb688550535bc4e28be2a32b8af104e2fbefb7e4f4846ad8795e8ca289a699c275b02b1772cf259dab6c559fb524e10269b71b14954174a529d2b46d33001a7d8f2d44adb65f924c7e37c2b8d07363084fc2ddc98753e3419079524d7279e5df390e"
+    },
+    {
+     "id": "l8-q5",
+     "prompt": "How does white winter fur help a snowshoe hare population survive in northern Alberta?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Hares with winter camouflage survive more and pass on genes."
+      },
+      {
+       "id": "B",
+       "text": "Individual hares choose to invent new genes overnight when snow falls."
+      },
+      {
+       "id": "C",
+       "text": "White fur stops hares from needing food during January."
+      },
+      {
+       "id": "D",
+       "text": "It absorbs extra sunlight to melt snow around burrows."
+      }
+     ],
+     "answerHash": "58e83d8d23924782472e2780",
+     "sealed": "427c31cf6e5d7345a67c4d62775447524de8b8fea9b7de974cfddbb8e114bcf199a6ff17b4a818f98b02bb0b9e07cb2762cfa89f32c68028f3de8dc7b74aa86ae49cfeeaaa007b3bd3189e07e0c0e5e3f2ae0dd62664aeac0c7552014e1b81220b65b202b3f604475776a28c21046468ba24"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-08-practice.xlsx",
+     "name": "lesson-08-practice.xlsx",
+     "downloadName": "lesson-08-practice.xlsx",
+     "bytes": 5756,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-08-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-08-answers.xlsx",
+     "name": "lesson-08-answers.xlsx",
+     "downloadName": "lesson-08-answers.xlsx",
+     "bytes": 5795,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-08-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l8-tryit",
+    "title": "Try it: Track a 10-year boreal hare and lynx table",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-08-practice.xlsx</strong> (sheet <strong>Ecosystems</strong>) or print it on paper.</p><ol><li>Read the sample hare-and-lynx table.</li><li>Compute the six ranges, peaks, ratios, and percent drops in column C.</li><li>Check cell C12 with <strong>lesson-08-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 9,
+   "title": "Matter, States, Mixtures and Chemical Changes",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.4,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 506,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Distinguish physical from chemical changes, read pH values, and apply conservation of mass and solubility patterns.",
+   "sections": [
+    {
+     "id": "states-mixtures",
+     "title": "States of matter and mixtures",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Matter takes up space and has mass. On Earth, we see three common states:</p><ul><li><strong>Solid:</strong> Fixed shape and fixed volume (ice, iron). Particles pack tightly and vibrate in place.</li><li><strong>Liquid:</strong> Takes the shape of its container, fixed volume (water, canola oil). Particles slide past each other.</li><li><strong>Gas:</strong> Fills its whole container (air, steam). Particles move fast and far apart.</li></ul><p>Adding heat melts solids into liquids (<strong>melting</strong>) and turns liquids into gas (<strong>evaporation</strong>). Cooling turns gas back into liquid (<strong>condensation</strong>, like water drops on a cold pop can) and liquid into solid (<strong>freezing</strong>).</p><p>A <strong>solution</strong> is a well-mixed liquid where a <strong>solute</strong> (like salt or sugar) dissolves evenly in a <strong>solvent</strong> (like water). For most solids, warmer water dissolves more solute faster.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "phys-chem",
+     "title": "Physical vs. chemical changes",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Knowing physical from chemical changes is a classic CAEC Science skill:</p><ul><li><strong>Physical change:</strong> Changes shape, size, or state, but <strong>no new substance</strong> forms. Examples: melting snow, chopping firewood, dissolving salt in water.</li><li><strong>Chemical change:</strong> Forms one or more <strong>new substances</strong> with different properties. Clues include gas bubbles (not boiling), an unexpected colour change, heat or light given off, a new odour, or a solid forming from two clear liquids. Examples: rusting iron, baking bread, burning wood, mixing baking soda with vinegar.</li></ul><p>In a <strong>closed container</strong>, total mass stays the same before and after a change (<strong>conservation of mass</strong>). If a sealed jar holding 50 g of baking soda and vinegar reacts and makes gas, the sealed jar still weighs <strong>50 g</strong>.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l9-changes-ph-scale",
+       "src": "media/caec-science-practice/l9-changes-ph-scale.svg",
+       "alt": "Top cards contrast physical and chemical changes and show 20 g baking soda plus 80 g vinegar staying 100 g in a sealed bottle; bottom bar shows the pH scale from 0-6.9 acid, 7 neutral, to 7.1-14 base.",
+       "caption": "Physical vs. chemical changes, conservation of mass in a sealed bottle, and the 0 to 14 pH scale.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — changes of matter, mass conservation, and pH scale."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "acids-bases",
+     "title": "Acids, bases and the pH scale",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>The <strong>pH scale</strong> runs from <strong>0 to 14</strong> and measures how acidic or basic a water solution is:</p><ul><li><strong>pH 0 to 6.9 = Acid</strong> (sour taste in foods, turns blue litmus red): lemon juice (~pH 2), vinegar (~pH 3), rainwater (~pH 5.6).</li><li><strong>pH 7 = Neutral:</strong> pure distilled water.</li><li><strong>pH 7.1 to 14 = Base (alkaline)</strong> (slippery feel, turns red litmus blue): baking soda solution (~pH 8.3), household ammonia (~pH 11), drain cleaner (~pH 13).</li></ul><p>Mixing an acid and a base in balanced amounts moves the pH closer to <strong>7</strong> (<strong>neutralization</strong>).</p>"
+      },
+      {
+       "type": "check",
+       "id": "l9-c1",
+       "prompt": "A student mixes 20 g of baking soda and 80 g of vinegar inside a tightly sealed plastic bottle. Bubbles form and the bottle feels cool. What is the mass of the contents inside the sealed bottle after the bubbles stop?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "80 g because the gas has no mass at all"
+        },
+        {
+         "id": "B",
+         "text": "120 g because gas bubbles add extra mass"
+        },
+        {
+         "id": "C",
+         "text": "60 g because the vinegar used up the baking soda"
+        },
+        {
+         "id": "D",
+         "text": "100 g (no gas escaped the sealed bottle)"
+        }
+       ],
+       "answerHash": "6be94a4a944b71dda3ca7891",
+       "sealed": "cf62f930533c8a4004edafe1ef93da534b0a92dcb675ee63b010e89192c96a50a6541ced7993eb67ce4d16847b2f9034c3920beea162a1b3226aa835d34a97bfaa79abcb889b711801aa1a74c4b3e70c16f225502cd3bd7b8824409d69a27c9b477c1f7750a2a0717ae7c50bff5b301e645a75a8fe0951df977f33276d57cf1469791bd8c36c1c6c3514d7d8753ab62b94c3fd6043f2b3b1a20737447bd3"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Test soil pH for a prairie garden",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Test soil pH for a prairie garden",
+       "problem": "A gardener near Olds tests four soil samples with pH strips: Plot A = 5.2, Plot B = 6.8, Plot C = 7.0, Plot D = 8.4. Which plot is neutral, which is most acidic, and which is basic?",
+       "steps": [
+        "Remember the pH scale: below 7 is acidic, 7 is neutral, above 7 is basic.",
+        "<strong>Neutral:</strong> Plot C (pH 7.0).",
+        "<strong>Most acidic (lowest pH):</strong> Plot A (pH 5.2).",
+        "<strong>Basic (above 7):</strong> Plot D (pH 8.4)."
+       ],
+       "result": "Plot C is neutral, Plot A is most acidic, and Plot D is basic."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can tell melting, freezing, evaporation, and condensation apart.</li><li>I can spot clues of a chemical change vs. a physical change.</li><li>I can read the 0–14 pH scale and apply conservation of mass in a closed container.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l9-q1",
+     "prompt": "Water droplets forming on the outside of a cold pop can on a humid July afternoon are an example of which phase change?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Evaporation"
+      },
+      {
+       "id": "B",
+       "text": "Melting"
+      },
+      {
+       "id": "C",
+       "text": "Freezing"
+      },
+      {
+       "id": "D",
+       "text": "Condensation"
+      }
+     ],
+     "answerHash": "88d5a316bb6ef43f97f5a7c0",
+     "sealed": "04da6d5beded6b7d4707c8ca54e8a919770dbf256f6d8541c7024a431dfb6297083f932bafccc9d2e65d681916871bd5f62d3b06bac933e6c15e326c3ea24e6a248bc5aea81d4de7408a70cd4ed30b636e597eadad076097e28cbc7e834c3bfc0a601f0fa1ee70f134a3cfcd06502ef8a70e75225989f062"
+    },
+    {
+     "id": "l9-q2",
+     "prompt": "Which everyday event is a **chemical change** rather than a physical change?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Melting winter icicles on a sunny roof"
+      },
+      {
+       "id": "B",
+       "text": "Dissolving table salt in warm water"
+      },
+      {
+       "id": "C",
+       "text": "Sawing a pine board into two shorter pieces"
+      },
+      {
+       "id": "D",
+       "text": "An iron shovel rusting outdoors"
+      }
+     ],
+     "answerHash": "537f4665f81cda51dda472d2",
+     "sealed": "fb3e0d69dbc321ca0e6fd8b2ae43eda869b768a82f4734e291a47dc6e8c10a0879111338eef4d2023444c07520bb40513f7ed1e55db9b69048e2fb268f729dea98a414a7a05fa3a86d384c9ac821531a85084e63e8434a87d58e7102ee69bc9b36f6f99026b07ee8cd9c4e9eb5f67ae4c9933499ff4b68b3c283c46e6e00368cc2"
+    },
+    {
+     "id": "l9-q3",
+     "prompt": "When you stir sugar into hot tea until it disappears evenly, what is the **solute**?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "The sugar"
+      },
+      {
+       "id": "B",
+       "text": "The hot water"
+      },
+      {
+       "id": "C",
+       "text": "The ceramic mug"
+      },
+      {
+       "id": "D",
+       "text": "The metal spoon"
+      }
+     ],
+     "answerHash": "c1fce58ab7e3b35deff3e434",
+     "sealed": "85a8a2640887531dab6eefadff0844b3493155785816f77efaae39210e8afdb71201d5ed7b9e90a15580b7b871f5063a43fc6096e69deafd6c2ee5feb799b8aa24b9ac5acc84f587b00883182df79e6475b6b2396c370f58c5dcced0ee8e4a602c42358fbedfc3db44d781690d6729bada"
+    },
+    {
+     "id": "l9-q4",
+     "prompt": "A soil sample tests at **pH 4.5** and a baking-soda solution tests at **pH 8.5**. How are these two liquids classified?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Both are strong bases."
+      },
+      {
+       "id": "B",
+       "text": "Soil pH 4.5 is basic; baking-soda solution pH 8.5 is acidic."
+      },
+      {
+       "id": "C",
+       "text": "pH 4.5 is acidic; pH 8.5 is basic."
+      },
+      {
+       "id": "D",
+       "text": "Both are neutral."
+      }
+     ],
+     "answerHash": "30014daec534fae00148701b",
+     "sealed": "ddd24b86b8ccf0b5f2d9d0f80fb92ce78d10dd2d08a5312489dce363d1848e7a1da0f30247b4cd7bee3199d5820c3f31d0e1cccc6ea8a5802062185c90b4695b760b1350f8c770b9e564a593f5b73c3b995c95c2b84135220099d64dc544668db77fc9a861306cab10"
+    },
+    {
+     "id": "l9-q5",
+     "prompt": "In a sealed glass jar, 15 g of vinegar and 5 g of chalk react to produce bubbles. If the jar stays sealed tight, what is the total mass of the contents afterward?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "25 g"
+      },
+      {
+       "id": "B",
+       "text": "20 g"
+      },
+      {
+       "id": "C",
+       "text": "10 g"
+      },
+      {
+       "id": "D",
+       "text": "15 g"
+      }
+     ],
+     "answerHash": "5394c9ace9451cf93d49a772",
+     "sealed": "d8737aeee8de24b162d46132df9da547549b20307ef6ce421dd8eecc531de03e1348142c57af0153a52d97c5e792a0f339d0ff098b0c1f171726d4563d5ae3751aa312401fc3c5c8ec0e13b5524bb90fac38789e235a128121b7fc64e6bd6790d5"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-09-practice.xlsx",
+     "name": "lesson-09-practice.xlsx",
+     "downloadName": "lesson-09-practice.xlsx",
+     "bytes": 5743,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-09-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-09-answers.xlsx",
+     "name": "lesson-09-answers.xlsx",
+     "downloadName": "lesson-09-answers.xlsx",
+     "bytes": 5783,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-09-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l9-tryit",
+    "title": "Try it: Calculate mass, solubility and pH values",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-09-practice.xlsx</strong> (sheet <strong>MatterChem</strong>) or print it on paper.</p><ol><li>Solve the six conservation-of-mass, solubility, and pH-scale problems in column C.</li><li>Compare cell C12 with <strong>lesson-09-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 10,
+   "title": "Heat, Energy Transfer, Electricity and Forces at Home",
+   "minutes": 35,
+   "minutesBreakdown": {
+    "reading": 2.8,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 419,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Spot conduction, convection, radiation, forces, simple machines, and home electric circuits in Canadian examples.",
+   "sections": [
+    {
+     "id": "heat-transfer",
+     "title": "How heat moves in an Alberta home",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Heat always flows from <strong>warm places to cool places</strong>. It moves in three ways:</p><ul><li><strong>Conduction:</strong> Heat moves through direct touch (a metal spoon getting hot in soup, or heat leaking through cold window glass).</li><li><strong>Convection:</strong> Warm air or water rises while cool air sinks (warm furnace air rising from floor vents).</li><li><strong>Radiation:</strong> Heat moves as waves through empty space (winter sun warming a south porch, or heat from a wood stove).</li></ul><p><strong>Insulators</strong> (attic wool, fibreglass batts, trapped air in triple-pane glass) slow heat loss. <strong>Conductors</strong> (copper, steel) let heat and power move fast.</p>"
+      },
+      {
+       "type": "figure",
+       "id": "l10-heat-circuits",
+       "src": "media/caec-science-practice/l10-heat-circuits.svg",
+       "alt": "Two cards summarizing conduction, convection, radiation, and insulators beside series vs. parallel circuits, the kWh formula, and simple machines.",
+       "caption": "Three modes of heat transfer in Canadian homes alongside series vs. parallel electric circuits.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — heat transfer, circuits, and simple machines."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "forces-machines",
+     "title": "Forces, friction and simple machines",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>A <strong>force</strong> is a push or pull measured in <strong>newtons (N)</strong>:</p><ul><li><strong>Gravity</strong> pulls things down toward Earth.</li><li><strong>Friction</strong> slows things that rub or slide (good on winter tires; bad inside a dry bike chain).</li><li><strong>Balanced forces</strong> keep an object still or at a steady speed. <strong>Unbalanced forces</strong> make it speed up, slow down, or turn.</li></ul><p><strong>Simple machines</strong> (ramps, levers, pulleys, wedges) make hard jobs easier. They trade <strong>less push</strong> for <strong>more distance</strong>. Pushing a snowblower up a long ramp takes less force than lifting it straight up into a truck bed.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "circuits-power",
+     "title": "Series vs. parallel circuits and home kWh",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Electric power needs a full closed loop to flow:</p><ul><li><strong>Series circuit:</strong> One single loop. If one bulb burns out, the path breaks and <strong>all bulbs go dark</strong>.</li><li><strong>Parallel circuit:</strong> Split branches. If one bulb burns out, <strong>other bulbs stay on</strong>. Homes use parallel wiring so switching off a lamp does not turn off the fridge.</li></ul><p>Power bills count energy in <strong>kilowatt-hours (kWh)</strong>: <strong>energy (kWh) = power (kW) × hours</strong>. A 1.5 kW space heater running for 4 hours uses <strong>1.5 × 4 = 6 kWh</strong>.</p>"
+      },
+      {
+       "type": "check",
+       "id": "l10-c1",
+       "prompt": "Why are home room lights wired in parallel rather than in one long series loop?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Series loops only work outdoors during warm months."
+        },
+        {
+         "id": "B",
+         "text": "Parallel wiring removes the need for a breaker box."
+        },
+        {
+         "id": "C",
+         "text": "Each light has its own path, so others stay on if one fails."
+        },
+        {
+         "id": "D",
+         "text": "Parallel wires block power from moving through copper."
+        }
+       ],
+       "answerHash": "76012a769c75e07dbf2ec846",
+       "sealed": "1fca5d4bbd92c9004ddf7360e6a80d8f4d38f8c519caf8810509197913a25e2ad5cae05c50c465826fc27a4099321ae6dfcd1ffc61a859df7ea7e0fdc56a2d62b798524c5859966a500adbbfda12e11121b2f36f23ef3ec3171b656d5c57779d6267b02bbc118f8c112ccff50d"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Check an attic insulation upgrade",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Check an attic insulation upgrade",
+       "problem": "A home in Drumheller loses 18 GJ of heat in January. New attic insulation cuts that heat loss by 25%. How much heat loss is left in January?",
+       "steps": [
+        "Find 25% (one quarter) of 18 GJ: 18 ÷ 4 = <strong>4.5 GJ</strong> saved.",
+        "Subtract the savings from 18 GJ: 18 − 4.5 = <strong>13.5 GJ</strong> left.",
+        "Note why it works: trapped air in the batts slows <strong>conduction</strong> and <strong>convection</strong>."
+       ],
+       "result": "January heat loss drops by 4.5 GJ to <strong>13.5 GJ</strong>."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can tell conduction, convection, and radiation apart at home.</li><li>I know how friction, gravity, and ramps work.</li><li>I know series vs. parallel circuits and how to find kWh.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l10-q1",
+     "prompt": "Warm air from a basement furnace vent rises toward the ceiling while cooler air sinks back down to the floor return. Which type of heat transfer is this?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Conduction"
+      },
+      {
+       "id": "B",
+       "text": "Convection"
+      },
+      {
+       "id": "C",
+       "text": "Insulation"
+      },
+      {
+       "id": "D",
+       "text": "Radiation"
+      }
+     ],
+     "answerHash": "3d1ea2ea444d8d2c4866b2b9",
+     "sealed": "500d34b36e36160bf9999571aee3ff234bc218bf7ffbbece6246dcdb05c6f7ea050bd219cddcad9cb588f527381c46e397ae9e040c095fb3952f7ca54dcac98965c03158b6daab6e5b9121015f6f5add93bb8d00da7ad88b00e3a7e2870c5554ff71a7ca00445a505b2880ebeaf8"
+    },
+    {
+     "id": "l10-q2",
+     "prompt": "Winter sunshine passes through space and warms a south-facing porch step without warming the empty space in between. Which heat transfer method is this?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Radiation"
+      },
+      {
+       "id": "B",
+       "text": "Conduction"
+      },
+      {
+       "id": "C",
+       "text": "Friction"
+      },
+      {
+       "id": "D",
+       "text": "Convection"
+      }
+     ],
+     "answerHash": "4b86c350e8e8a6b65910528c",
+     "sealed": "454ec321b8172e6eff384c7707578e4f8ba6dc14cca48f1fcefc6e771d694e0e5bc31e2e18eb3d9f64831c649b6fd01ac71562b8d0da66754448cdeee28fa587af3e7a63587fe51ddcb228d8c20dcd57b920bdbb5b3bdaac4782a443a1e1861c8d19443b8b8102f027797e"
+    },
+    {
+     "id": "l10-q3",
+     "prompt": "Why do fibreglass attic batts and triple-pane windows reduce winter heating bills in Alberta?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Glass and fibreglass generate their own electric heat."
+      },
+      {
+       "id": "B",
+       "text": "They turn natural gas directly into kilowatt-hours."
+      },
+      {
+       "id": "C",
+       "text": "They speed up conduction from the furnace to the roof."
+      },
+      {
+       "id": "D",
+       "text": "Trapped pockets of air act as insulators to slow heat loss."
+      }
+     ],
+     "answerHash": "b4e16184aadded00b9c9d44c",
+     "sealed": "7c42d89948267db0832565800cb621d39ac0faa6994f18a3b9e3980ed03f66f7004dfa026c3b2987cc35d07d510275937c1f1e35ba85b65c3c3eaab0079a6e9eba7debd692eae85895edc9c794164a4eb7f6dcd048d5611928fa77a66fa0797cd0aef90af8fedcf17249abe674dc94"
+    },
+    {
+     "id": "l10-q4",
+     "prompt": "Pushing a heavy wheelbarrow up a 4-metre wooden ramp into a trailer takes less push than lifting it straight up 1 metre. How does the ramp help?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "It reduces the wheelbarrow's mass by half."
+      },
+      {
+       "id": "B",
+       "text": "Less force over a longer distance."
+      },
+      {
+       "id": "C",
+       "text": "It eliminates Earth's gravity on the wheelbarrow."
+      },
+      {
+       "id": "D",
+       "text": "It turns sliding friction into electrical energy."
+      }
+     ],
+     "answerHash": "9574dc52ebe3e0f084d28f88",
+     "sealed": "7f3008b602da60ee602f0acda965522a2830cbc38ced4cf07e7a26d40080733286158c9f2fd56583f94e8dd57fb8ca711535853b8f9afdb385001ba5c160cfc20f8baaf413b91f258d9593a91dafc6189bb18dc8816c1d160490c5346af1f29467435650fa009f0aa79f3aecb1aefde7abbabf6a"
+    },
+    {
+     "id": "l10-q5",
+     "prompt": "A 2.0 kW electric kettle runs for a total of 3 hours over a week. How many kilowatt-hours (kWh) of electrical energy did it use?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "1.5 kWh"
+      },
+      {
+       "id": "B",
+       "text": "5.0 kWh"
+      },
+      {
+       "id": "C",
+       "text": "6.0 kWh"
+      },
+      {
+       "id": "D",
+       "text": "0.67 kWh"
+      }
+     ],
+     "answerHash": "f8a6fbd38d21e02a8754eadc",
+     "sealed": "e867533e0186352b344db1720a469cc2c43e61d9e87ea8a6da9c6bb30032f5e0e071e2b2237beb10da127758328fa99bee1f2dde5f89451c00b56f479022af"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-10-practice.xlsx",
+     "name": "lesson-10-practice.xlsx",
+     "downloadName": "lesson-10-practice.xlsx",
+     "bytes": 5739,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-10-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-10-answers.xlsx",
+     "name": "lesson-10-answers.xlsx",
+     "downloadName": "lesson-10-answers.xlsx",
+     "bytes": 5782,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-10-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l10-tryit",
+    "title": "Try it: Calculate home energy, forces and heat transfer",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-10-practice.xlsx</strong> (sheet <strong>EnergyForces</strong>) or print it on paper.</p><ol><li>Solve the six home power (kWh), heat-loss, and force items in column C.</li><li>Check cell C12 with <strong>lesson-10-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 11,
+   "title": "Earth Systems, Alberta Weather, Climate, Space and STSE",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 453,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Tell weather from climate, explain the water cycle and seasons, and weigh STSE risks, benefits, and side effects.",
+   "sections": [
+    {
+     "id": "weather-water",
+     "title": "Weather, climate and the water cycle",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>People often mix up <strong>weather</strong> and <strong>climate</strong>:</p><ul><li><strong>Weather</strong> is what the air is doing <strong>today or this week</strong> (a −28 °C cold snap or a warm Chinook wind in Lethbridge).</li><li><strong>Climate</strong> is the <strong>long-term average</strong> over 30 years or more (Alberta's cold, dry winters and warm summers).</li></ul><p>Water moves round and round in the <strong>water cycle</strong>:</p><ol><li><strong>Evaporation:</strong> Sun's heat turns lake and soil water into vapour in the air.</li><li><strong>Condensation:</strong> Rising vapour cools high up and forms tiny cloud drops.</li><li><strong>Precipitation:</strong> Heavy drops fall as rain, snow, or hail.</li><li><strong>Runoff:</strong> Meltwater flows into creeks, rivers, dugouts, and deep ground.</li></ol>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "seasons-resources",
+     "title": "Why Canada has seasons and resources",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Canada has cold winters and warm summers because <strong>Earth tilts at 23.5°</strong>. It is NOT because Earth moves closer to the Sun! In June, our half of Earth tilts <strong>toward</strong> the Sun, bringing long days and direct rays. In December, it tilts <strong>away</strong>, bringing short days and low sun.</p><p>Earth's resources fall into two groups:</p><ul><li><strong>Renewable:</strong> Refill naturally in a human lifetime (wind, sun, hydro water, replanted trees).</li><li><strong>Non-renewable:</strong> Take millions of years to form and run out when burned or mined (oil, natural gas, coal, ores).</li></ul>"
+      },
+      {
+       "type": "figure",
+       "id": "l11-earth-stse",
+       "src": "media/caec-science-practice/l11-earth-stse.svg",
+       "alt": "Two cards comparing weather, water cycle, axial tilt, and resources on the left with intended benefits, unintended effects, and risk-benefit trade-offs on the right.",
+       "caption": "Weather vs. climate, Earth's 23.5-degree seasonal tilt, and the STSE risk-benefit checklist.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — Earth systems and STSE checklist."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "stse-decisions",
+     "title": "Science, tech, society and nature (STSE)",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>About 5% to 15% of the CAEC Science test asks <strong>STSE</strong> questions. They ask how science and new tools affect people, budgets, and nature:</p><ul><li><strong>Good goals vs. side effects:</strong> Road salt melts ice and cuts winter crashes (the goal). Yet spring runoff can rust bridges and hurt roadside spruce trees (side effects).</li><li><strong>Risks and benefits:</strong> Wind farms make clean power and pay land rent to farms. Yet wind drops on calm days, so towns still need backup power.</li><li><strong>What guides research:</strong> Budgets, safety laws, and local needs all shape which projects get funded.</li></ul>"
+      },
+      {
+       "type": "check",
+       "id": "l11-c1",
+       "prompt": "Why does Alberta get warmer, longer days in July than in January?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Our half of Earth tilts toward the Sun in July."
+        },
+        {
+         "id": "B",
+         "text": "Warm Chinook winds blow all summer long."
+        },
+        {
+         "id": "C",
+         "text": "Earth moves much closer to the Sun in July."
+        },
+        {
+         "id": "D",
+         "text": "The Sun burns hotter in summer than in winter."
+        }
+       ],
+       "answerHash": "5954f42222e08ae080346963",
+       "sealed": "bee7c33b5c54baf99e3fcaa8666e7215f9a9642dbaf257f1a5fec4d35c5dc7bb9e6f9fc9a59a58f9bc7108b7891b386e935c3bf7c76b929b620aa9c2c02d2d76dfd4faf2defb82d419961ef5cb8bb358ad7b5cdf2346b9c6dbb284d7d51b0cbacbdab9625599286730f0351b1189b35272fde9d899"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Weigh pros and cons of a town solar lot",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Weigh pros and cons of a town solar lot",
+       "problem": "A small Alberta town plans to put solar panels over a parking lot. Name one main benefit, one real limit, and one budget factor.",
+       "steps": [
+        "<strong>Main benefit:</strong> Cuts daytime town power bills, shades cars, and makes clean power.",
+        "<strong>Real limit:</strong> Snow on panels and short winter days cut December output, so grid power stays needed.",
+        "<strong>Budget factor:</strong> Upfront build cost and how many years it takes to pay back."
+       ],
+       "result": "Strong STSE answers weigh real benefits, real limits, and town budgets side by side."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can tell short-term weather from 30-year climate.</li><li>I know Earth's 23.5° tilt causes our seasons.</li><li>I can spot goals, side effects, and trade-offs in STSE questions.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Environment and Climate Change Canada — Weather",
+     "url": "https://weather.gc.ca/"
+    },
+    {
+     "label": "Alberta.ca — CAEC Test Outcomes and Evaluation Plan (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-outcomes-and-evaluation-plan-by-subject.pdf"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l11-q1",
+     "prompt": "Which statement describes **climate** rather than **weather**?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A sudden hailstorm hit Red Deer at 4 p.m. today."
+      },
+      {
+       "id": "B",
+       "text": "A warm Chinook wind melted snow in Lethbridge this morning."
+      },
+      {
+       "id": "C",
+       "text": "Alberta's 30-year winter average."
+      },
+      {
+       "id": "D",
+       "text": "Tomorrow's forecast calls for −22 °C with light flurries."
+      }
+     ],
+     "answerHash": "eea815db4abd6e1441564197",
+     "sealed": "861fc329d78ab9b04316a816eaf325ef5bdb3723b14a2b70d3681d89b6c4b6cdf5324da91c42cf51ef3d579ce3252b0357073e15e1210dc0c9fad1390690b905094bb1c19d5aa17325ea83e16e0258852caf3393d37beb1d5f2d300cfa2e1a3925db1cddbb8ad29ca5d8e6e7625eaf"
+    },
+    {
+     "id": "l11-q2",
+     "prompt": "In the water cycle, what happens during **evaporation**?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Water vapour cools high in the sky to form clouds."
+      },
+      {
+       "id": "B",
+       "text": "Snowmelt runs downhill into creeks and rivers."
+      },
+      {
+       "id": "C",
+       "text": "Clouds drop rain and hail onto farmland."
+      },
+      {
+       "id": "D",
+       "text": "Liquid water warms into vapour."
+      }
+     ],
+     "answerHash": "19c7afb215603d852bf3a7d8",
+     "sealed": "b1f12ed3f26b2bf4ce6342a0c66760a1c7ea5204cdc597272e40744450af1afb4d2adaebf551e340a4693a60130b54b857ebbcf355c8286b000e9a69ef5921937e540ac5db0d90024fb63565617830fc2c6147fc6ebd10eb6b7634674bac2d2e43f9fecbaf31d4df12"
+    },
+    {
+     "id": "l11-q3",
+     "prompt": "Which energy source is classified as **non-renewable** because it takes millions of years to form?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Natural gas"
+      },
+      {
+       "id": "B",
+       "text": "Wind power"
+      },
+      {
+       "id": "C",
+       "text": "Solar panels"
+      },
+      {
+       "id": "D",
+       "text": "Hydroelectricity"
+      }
+     ],
+     "answerHash": "e11454b9416b07c9bd0a606b",
+     "sealed": "9d717aa4708c1bc8598818957f47c9a8b8a1f4bfc7048e0c130c717e5ca34b718430e268dc35ecf79d02ee8e5e9ae4969fbfe50e79d5ccdf1555f0596f70ee2545f1c5b2cbcf4a66e7cf8112cc6096fbc35129004ffd2e4e19914edfd4413ed2540299a1042c03011f5f0b19cd8e17704fdf7c53f1f9"
+    },
+    {
+     "id": "l11-q4",
+     "prompt": "Applying road salt to icy Alberta highways reduces winter collisions, yet spring runoff can rust bridges and damage roadside spruce trees. In STSE terms, what is the bridge rust and tree damage?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "A control group"
+      },
+      {
+       "id": "B",
+       "text": "An SI unit conversion"
+      },
+      {
+       "id": "C",
+       "text": "An unintended consequence"
+      },
+      {
+       "id": "D",
+       "text": "A double-blind placebo"
+      }
+     ],
+     "answerHash": "69a594552d7d0d0ad5434098",
+     "sealed": "eeb35fe355a27fd893da69e90e0c503040d78d8d093dc8153080867fb351fad272ddbb75df36249917420db7e766c2c4b5bfd3fbd114830667c37cfe3bde8c8636a29e1f7b6997f2851f09fcf57a9e2af2e289175b05c10daeae434bb166eb002c191567b4f500dadb71ef4f6889b9bf62dd4c029e"
+    },
+    {
+     "id": "l11-q5",
+     "prompt": "What is the main reason a rural town weighs upfront cost, snow cover, and electricity savings together before installing solar panels?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Science experiments forbid looking at budgets."
+      },
+      {
+       "id": "B",
+       "text": "STSE balances scientific data with practical trade-offs."
+      },
+      {
+       "id": "C",
+       "text": "Solar panels never work north of the equator."
+      },
+      {
+       "id": "D",
+       "text": "Solar panels are a non-renewable fossil fuel."
+      }
+     ],
+     "answerHash": "562ccbea1cd4ca63f53a53d9",
+     "sealed": "ab8356c5616cb53adcb7ebf239788c90862ba756850cf4d79bcd2d3e95b366f5c932413fcd0f443ff2cafcab5eddc10dccebda0126272e29fa2a2f31c073dd318afdd45575f4fee9318c1ec67cee88292270b9582e4cb1f7867799bb1e04d7f7bd"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-11-practice.xlsx",
+     "name": "lesson-11-practice.xlsx",
+     "downloadName": "lesson-11-practice.xlsx",
+     "bytes": 5758,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-11-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-11-answers.xlsx",
+     "name": "lesson-11-answers.xlsx",
+     "downloadName": "lesson-11-answers.xlsx",
+     "bytes": 5802,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-11-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l11-tryit",
+    "title": "Try it: Read Alberta weather and STSE data",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-11-practice.xlsx</strong> (sheet <strong>EarthSTSE</strong>) or print it on paper.</p><ol><li>Read the sample Alberta daylight, rain, and solar payback numbers.</li><li>Compute the six differences, totals, and ratios in column C.</li><li>Check cell C12 with <strong>lesson-11-answers.xlsx</strong>.</li></ol>",
+    "answers": []
+   }
+  },
+  {
+   "number": 12,
+   "title": "Evaluating Error, Transferring Conclusions and Exam Strategy",
+   "minutes": 36,
+   "minutesBreakdown": {
+    "reading": 3.9,
+    "workedExamples": 5,
+    "tryIt": 15,
+    "selfCheck": 5,
+    "quiz": 5,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1
+   },
+   "stats": {
+    "teachingWords": 590,
+    "examples": 1,
+    "figures": 1,
+    "simulations": 0,
+    "checks": 1,
+    "selfCheck": true,
+    "quizQuestions": 5
+   },
+   "topic": "Spot sources of experimental error, transfer conclusions safely to daily life, and pace all 35 CAEC Science questions in 90 minutes.",
+   "sections": [
+    {
+     "id": "sources-error",
+     "title": "Spotting sources of error in investigations",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Even careful experiments can go sideways. On the CAEC Science test, look for these four common <strong>sources of error</strong>:</p><ul><li><strong>Uncontrolled variable:</strong> Changing two things at once (such as testing fertilizer while giving one pot more sun).</li><li><strong>Poor calibration or tool error:</strong> Forgetting to zero (tare) a scale or reading the top of the meniscus instead of the bottom.</li><li><strong>Too few trials or small sample:</strong> Measuring only 1 plant or 3 people instead of repeating trials across a larger group.</li><li><strong>Missing control group:</strong> Having no baseline group to prove the treatment caused the change.</li></ul><p>When a question asks \"How could the researcher improve this test?\", pick the choice that fixes the biggest design flaw—such as keeping all other variables equal, adding a control group, or increasing the sample size.</p>"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "transfer-conclusions",
+     "title": "Transferring conclusions to everyday life",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Good science helps you make smart everyday choices—as long as you do not stretch a conclusion too far:</p><ul><li><strong>Safe transfer:</strong> If a fair lab test shows darker roofs absorb more heat in July sun, choosing lighter shingles can help keep an attic cooler in summer.</li><li><strong>Overstretching:</strong> If a study tests one brand of oat cereal on 50 adults in Winnipeg, you cannot claim every grain cures heart disease. Always check whether the real-life situation matches the study's group and conditions.</li></ul>"
+      },
+      {
+       "type": "figure",
+       "id": "l12-caec-science-pacing",
+       "src": "media/caec-science-practice/l12-caec-science-pacing.svg",
+       "alt": "Four numbered cards explaining 2.5-minute pacing, reading the question stem first, eliminating two wrong choices, and flagging without leaving blanks.",
+       "caption": "A calm four-step pacing plan for the 35-question, 90-minute CAEC Science test.",
+       "steps": [],
+       "crops": [],
+       "label": "Practice diagram — CAEC Science exam-day pacing plan."
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "exam-strategy",
+     "title": "Your 90-minute CAEC Science pacing plan",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<p>Remember: this course is <strong>unofficial practice</strong>, not the official CAEC test. On the official CAEC Science test, you have <strong>35 questions in 90 minutes</strong> with <strong>no calculator</strong>, and you need <strong>55%</strong> to pass (this LearnHere course asks for <strong>70%</strong> on the final review for a completion certificate).</p><p>Follow a calm four-step rhythm:</p><ol><li><strong>Budget 2.5 minutes per question:</strong> 35 × 2.5 = 87.5 minutes. Check the clock at Question 18 (about 45 minutes in).</li><li><strong>Read the question stem first:</strong> Before reading a long passage, see what the question asks, then scan the table or graph for the exact numbers.</li><li><strong>Eliminate two wrong choices:</strong> Cross out choices that contradict the table, swap variables, or ignore units.</li><li><strong>Flag and move on—never leave a blank:</strong> There is no penalty for guessing. Use the last 5 to 10 minutes to revisit flagged items and confirm every question has an answer.</li></ol>"
+      },
+      {
+       "type": "check",
+       "id": "l12-c1",
+       "prompt": "A student tests how fast three paper towel brands soak up water, but uses 50 mL of cold water for Brand A and 50 mL of hot water for Brands B and C. Which change best fixes this source of error?",
+       "choices": [
+        {
+         "id": "A",
+         "text": "Stop timing Brand A ten seconds earlier than Brand B."
+        },
+        {
+         "id": "B",
+         "text": "Use the same water temperature for all three."
+        },
+        {
+         "id": "C",
+         "text": "Ask friends which paper towel brand looks nicest."
+        },
+        {
+         "id": "D",
+         "text": "Use a bigger beaker only for Brand C."
+        }
+       ],
+       "answerHash": "e2207950f0991d02fc0594aa",
+       "sealed": "4765b1d93e08491901732e9ed4cbbf744a6a3cca74db0b23eb3092438daa78fd1fd383b4ee7cd35f18f1f6395046b2f98c9bed5698e20de52a783fac208d70a8a4c95e47498b30388dfcfc51746cc5696ed4298f87537cd4145cc765f58fbdf9527590ce3c23d2acb9a6ae85205e2534b3b2ef4ba82bf1fba26726f8662e429beb7e5995a5df20cb6470"
+      }
+     ],
+     "minutes": 2
+    },
+    {
+     "id": "worked-example-1",
+     "title": "Worked example 1. Walk through a mixed CAEC-style science item",
+     "blocks": [
+      {
+       "type": "workedExample",
+       "title": "Worked example 1. Walk through a mixed CAEC-style science item",
+       "problem": "A town tests two storm-drain screens during four rainstorms. Screen X catches 82%, 85%, 80%, and 85% of leaves. Screen Y catches 60%, 64%, 62%, and 62%. A salesperson claims Screen Y is \"just as good\" because it costs less. What does the data show?",
+       "steps": [
+        "Find the mean for Screen X: (82 + 85 + 80 + 85) ÷ 4 = 332 ÷ 4 = <strong>83%</strong>.",
+        "Find the mean for Screen Y: (60 + 64 + 62 + 62) ÷ 4 = 248 ÷ 4 = <strong>62%</strong>.",
+        "Separate science data from budget trade-offs: Screen X clearly catches <strong>21 percentage points</strong> more leaves; cost is a separate STSE economic factor council may weigh, not proof of equal performance."
+       ],
+       "result": "Screen X performs better (83% vs. 62% average); lower price does not make Screen Y equal at catching leaves."
+      }
+     ],
+     "minutes": 6
+    },
+    {
+     "id": "self-check",
+     "title": "Self-check",
+     "blocks": [
+      {
+       "type": "prose",
+       "html": "<ul><li>I can spot uncontrolled variables, tool errors, small samples, and missing control groups.</li><li>I know how to transfer a study's conclusion safely without overstretching the evidence.</li><li>I have a calm 90-minute pacing plan for 35 questions without a calculator.</li></ul>"
+      },
+      {
+       "type": "check",
+       "title": "Show a sample answer",
+       "prompt": "Answer in your own words first, then compare.",
+       "body": ""
+      }
+     ],
+     "minutes": 5
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alberta.ca — Canadian Adult Education Credential",
+     "url": "https://www.alberta.ca/canadian-adult-education-credential"
+    },
+    {
+     "label": "Alberta.ca — How to earn your CAEC",
+     "url": "https://www.alberta.ca/how-to-earn-your-caec"
+    },
+    {
+     "label": "Alberta.ca — CAEC Test Administration Guide (PDF)",
+     "url": "https://www.alberta.ca/system/files/caec-test-administration-guide.pdf"
+    },
+    {
+     "label": "Alberta.ca — Supporting Diverse Learners",
+     "url": "https://www.alberta.ca/supporting-diverse-learners"
+    }
+   ],
+   "quiz": [
+    {
+     "id": "l12-q1",
+     "prompt": "A student weighs dry sand in a metal cup without pressing **tare** (zero) first, so every reading includes the 40 g cup. What kind of error is this?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Tool calibration or measurement error"
+      },
+      {
+       "id": "B",
+       "text": "Safe conclusion transfer"
+      },
+      {
+       "id": "C",
+       "text": "A valid control group"
+      },
+      {
+       "id": "D",
+       "text": "Funding bias"
+      }
+     ],
+     "answerHash": "9a168bb9a91d59535a52bf0f",
+     "sealed": "d026bff77aaa4c9345127b084d38362676f89541342d86ec128bc2fdeca808e2c0f7121f84393ae97f372b93a11419d8348091eccd58d78fbd00291358fdd6f4966520afd93723"
+    },
+    {
+     "id": "l12-q2",
+     "prompt": "A test of two bicycle lubricants uses only ONE trial per brand on two different bikes. What is the best way to improve this investigation?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Paint both bicycles the same colour after the test."
+      },
+      {
+       "id": "B",
+       "text": "Use one bike and repeat trials."
+      },
+      {
+       "id": "C",
+       "text": "Throw away the slower lubricant's score before making a chart."
+      },
+      {
+       "id": "D",
+       "text": "Estimate the results without riding either bike."
+      }
+     ],
+     "answerHash": "bf46f7ef55e3e74f552af4c4",
+     "sealed": "295dcce422036d83ede2aca7859bcaa1015daaf1c410e5ea5501739afd688b5478fc3759a7c84765ce39f9054fc349b2c0d8d32778e7c97caf6efcf2657f3548fe702d6316323900aef61a68b65081fe5d45d68244110ba36b93d8fc9cea6b1989d51ae5d99fcf05f2d452a1e759a65816dc"
+    },
+    {
+     "id": "l12-q3",
+     "prompt": "A careful test shows light-coloured metal roofs stay 12 °C cooler than dark roofs under July sun. Which everyday conclusion transfers this finding safely?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Metal roofs never rust in rainy climates."
+      },
+      {
+       "id": "B",
+       "text": "Light roofs eliminate the need for winter furnaces in January."
+      },
+      {
+       "id": "C",
+       "text": "Lighter roofs cut summer barn heat."
+      },
+      {
+       "id": "D",
+       "text": "All dark paint should be outlawed across Canada."
+      }
+     ],
+     "answerHash": "c5c9bb4f0555e65353fe7d49",
+     "sealed": "5487506fb13e338225e729c92576ad4c693c527f431c4d26b8ae0b3522f3df916013aead0a53f755b4faa652378ecb3c3634b43d7814c85afdb0caca2a5c3088e1f8efc780ce25d1442657d2fbd21ea8160c9235ac6da99ac8f02c4e89fe8560b01ac22bfb6baabd0c5036557919641566e3c64f00b2"
+    },
+    {
+     "id": "l12-q4",
+     "prompt": "You are taking the 35-question, 90-minute CAEC Science test. Around what time should you aim to reach Question 18 to stay comfortably on pace?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "About 45 minutes in"
+      },
+      {
+       "id": "B",
+       "text": "About 75 minutes in"
+      },
+      {
+       "id": "C",
+       "text": "About 88 minutes in"
+      },
+      {
+       "id": "D",
+       "text": "About 15 minutes in"
+      }
+     ],
+     "answerHash": "ae79074a5769b20304ce6617",
+     "sealed": "a0ade6614d636721918d7439a82b0eac201f3ada10ecf7c552182faf880368526b6ecfcddb1b959afe81129f293ff06450e0a5c90a60a5f0f7cbf45c5d47e0a6ce621bdcf33b23bb52518b572342387bf3482e2af7fac6d44b3637d9fa4ffe3c572a360b310ab5c30d84cd1f"
+    },
+    {
+     "id": "l12-q5",
+     "prompt": "What should you do if one dense science graph question takes more than 3 minutes and still feels unclear?",
+     "choices": [
+      {
+       "id": "A",
+       "text": "Close the exam early and leave the rest blank."
+      },
+      {
+       "id": "B",
+       "text": "Leave it completely blank so you avoid a penalty."
+      },
+      {
+       "id": "C",
+       "text": "Spend 15 minutes on it until you are 100% certain."
+      },
+      {
+       "id": "D",
+       "text": "Flag it, guess, move on, and check later."
+      }
+     ],
+     "answerHash": "01829ae1a259a972abf31115",
+     "sealed": "20caca587ba4593aa7f31f0150a008606a3e5d8cf9097659800738b517eaae8436d3c7450437c0316c08fa22928a4cf452ddec232ca03b8d018982820c13c31f9bef62e94794a0102507015cae6803713831b083cbc0e0b94a023d24c61ca2eb31fd68c298bec779e3dca0384e66"
+    }
+   ],
+   "files": [
+    {
+     "href": "../../../practice/caec-science-practice/lesson-12-practice.xlsx",
+     "name": "lesson-12-practice.xlsx",
+     "downloadName": "lesson-12-practice.xlsx",
+     "bytes": 5642,
+     "kind": "Excel workbook (.xlsx)",
+     "label": "Practice file: lesson-12-practice.xlsx",
+     "solved": false
+    },
+    {
+     "href": "../../../practice/caec-science-practice/lesson-12-answers.xlsx",
+     "name": "lesson-12-answers.xlsx",
+     "downloadName": "lesson-12-answers.xlsx",
+     "bytes": 5688,
+     "kind": "Excel workbook (.xlsx) · answer file",
+     "label": "Answer file: lesson-12-answers.xlsx",
+     "solved": true
+    }
+   ],
+   "assignment": {
+    "id": "l12-tryit",
+    "title": "Try it: Full mixed review across all three CAEC domains",
+    "kind": "tryIt",
+    "instructions": "<p>Open <strong>lesson-12-practice.xlsx</strong> (sheet <strong>MixedReview</strong>) or print it on paper.</p><ol><li>Solve all six mixed items covering SI conversions, data averages, error spotting, and pacing math without a calculator.</li><li>Enter your six answers in column C.</li><li>Compare cell C12 with <strong>lesson-12-answers.xlsx</strong>, then take the 30-question final review when you feel ready.</li></ol>",
+    "answers": []
+   }
+  }
+ ],
+ "projects": {
+  "title": "Projects",
+  "intro": "<p>These two projects bring together skills from across the course. They are extra practice and do not change your certificate. Each project includes a practice workbook (.xlsx), a matching answer workbook (.xlsx), and a printable Word sheet (.docx). Every person, household, and study in these projects is made up and marked SAMPLE.</p>",
+  "projects": [
+   {
+    "id": "p1-alberta-weather-energy",
+    "title": "Alberta Weather and Home Energy Dataset Analysis (SAMPLE)",
+    "kind": "tryIt",
+    "extra": true,
+    "project": true,
+    "instructions": "<p>Analyse a 12-month SAMPLE dataset for a Castor, Alberta bungalow tracking monthly mean outdoor temperature (°C), natural gas heating use (GJ), and household electricity use (kWh). Practise SI metric conversions, temperature range, winter vs. summer averages, trend reading, interpolation, and weighing risks and benefits of an attic insulation upgrade. Uses skills from Lessons 5, 6, 10, and 11. Unofficial practice only.</p><ol><li>Open project-1-alberta-weather-energy-practice.xlsx (or print project-1-alberta-weather-energy-sheet.docx).</li><li>Review the 12-month temperature, gas, and power table on the Weather_Energy sheet.</li><li>Solve all six data-reading, conversion, and estimation items in the shaded answer column without a calculator, or use spreadsheet formulas to check your math.</li><li>Compare your answers against project-1-alberta-weather-energy-answers.xlsx and review any missed steps.</li></ol>",
+    "answers": [],
+    "minutes": 35,
+    "files": [
+     {
+      "href": "../../../practice/caec-science-practice/project-1-alberta-weather-energy-practice.xlsx",
+      "name": "project-1-alberta-weather-energy-practice.xlsx",
+      "downloadName": "project-1-alberta-weather-energy-practice.xlsx",
+      "bytes": 5758,
+      "kind": "Excel workbook (.xlsx)",
+      "label": "Practice file: project-1-alberta-weather-energy-practice.xlsx",
+      "solved": false
+     },
+     {
+      "href": "../../../practice/caec-science-practice/project-1-alberta-weather-energy-answers.xlsx",
+      "name": "project-1-alberta-weather-energy-answers.xlsx",
+      "downloadName": "project-1-alberta-weather-energy-answers.xlsx",
+      "bytes": 5802,
+      "kind": "Excel workbook (.xlsx) · answer file",
+      "label": "Answer file: project-1-alberta-weather-energy-answers.xlsx",
+      "solved": true
+     },
+     {
+      "href": "../../../practice/caec-science-practice/project-1-alberta-weather-energy-sheet.docx",
+      "name": "project-1-alberta-weather-energy-sheet.docx",
+      "downloadName": "project-1-alberta-weather-energy-sheet.docx",
+      "bytes": 37640,
+      "kind": "Word document (.docx)",
+      "label": "Practice file: project-1-alberta-weather-energy-sheet.docx",
+      "solved": false
+     }
+    ]
+   },
+   {
+    "id": "p2-fair-test-eval",
+    "title": "Fair-Test Lab Design and Study Credibility Pack (SAMPLE)",
+    "kind": "tryIt",
+    "extra": true,
+    "project": true,
+    "instructions": "<p>Evaluate two SAMPLE Canadian science scenarios: a prairie highway road-salt germination test on white spruce seedlings, and a small study testing a new herbal drink for office alertness (data reading only, not medical advice). Identify variables, control groups, WHMIS/safety steps, sources of error, funding bias, and whether each conclusion can be transferred to everyday life. Uses skills from Lessons 1 to 4, 8, 9, and 12.</p><ol><li>Print project-2-fair-test-eval-worksheet.docx or open project-2-fair-test-eval-practice.xlsx.</li><li>Complete the Fair_Test sheet (variables, control group, germination rate calculations, and safety checks).</li><li>Complete the Credibility sheet (sample size, placebo/blinding check, bias spotting, and error evaluation).</li><li>Compare your answers with project-2-fair-test-eval-answers.xlsx before taking Lesson 12 and the final review.</li></ol>",
+    "answers": [],
+    "minutes": 45,
+    "files": [
+     {
+      "href": "../../../practice/caec-science-practice/project-2-fair-test-eval-practice.xlsx",
+      "name": "project-2-fair-test-eval-practice.xlsx",
+      "downloadName": "project-2-fair-test-eval-practice.xlsx",
+      "bytes": 6599,
+      "kind": "Excel workbook (.xlsx)",
+      "label": "Practice file: project-2-fair-test-eval-practice.xlsx",
+      "solved": false
+     },
+     {
+      "href": "../../../practice/caec-science-practice/project-2-fair-test-eval-answers.xlsx",
+      "name": "project-2-fair-test-eval-answers.xlsx",
+      "downloadName": "project-2-fair-test-eval-answers.xlsx",
+      "bytes": 6668,
+      "kind": "Excel workbook (.xlsx) · answer file",
+      "label": "Answer file: project-2-fair-test-eval-answers.xlsx",
+      "solved": true
+     },
+     {
+      "href": "../../../practice/caec-science-practice/project-2-fair-test-eval-worksheet.docx",
+      "name": "project-2-fair-test-eval-worksheet.docx",
+      "downloadName": "project-2-fair-test-eval-worksheet.docx",
+      "bytes": 37446,
+      "kind": "Word document (.docx)",
+      "label": "Practice file: project-2-fair-test-eval-worksheet.docx",
+      "solved": false
+     }
+    ]
+   }
+  ],
+  "sources": []
+ },
+ "media": {
+  "frameClass": "frame frame-wide",
+  "src": "media/course-caec-science.svg",
+  "srcset": "",
+  "sizes": "(max-width: 720px) 100vw, 40rem",
+  "width": 1280,
+  "height": 853,
+  "alt": "A clean graphic showing a graduated cylinder, a trend line chart, and a fair-test checklist on cream paper."
+ },
+ "tutorGuide": {
+  "calpCategory": "lfl",
+  "category": "LFL · CAEC Preparation",
+  "note": "Unofficial practice only. This course has no official CAEC questions, is not the CAEC test, and is not connected to the CAEC program, its test provider, or Alberta Education. Finishing it does not mean the learner will pass the CAEC. Health examples are for data reading only, not medical advice. Confirm current CAEC rules and fees on alberta.ca.",
+  "sessions": [
+   {
+    "lessons": [
+     1,
+     2
+    ],
+    "together": "Review the CAEC Science format (35 questions, 90 minutes, no calculator, 55% pass mark). Sort five everyday statements into observations vs. inferences, then name the independent, dependent, and controlled variables in one prairie garden test.",
+    "solo": "Lessons 1–2 practice workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     3,
+     4
+    ],
+    "together": "Look at one sample product study together to spot funding bias and missing control groups. Match four WHMIS 2015 and household hazard symbols to safe storage and disposal steps.",
+    "solo": "Lessons 3–4 workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     5,
+     6
+    ],
+    "together": "Practise reading a thermometer and graduated cylinder meniscus, convert two SI metric units (mL to L, cm to m), and read a line graph together to estimate a middle value.",
+    "solo": "Lessons 5–6 workbooks and Project 1 (Alberta weather and home energy dataset)."
+   },
+   {
+    "lessons": [
+     7,
+     8,
+     9
+    ],
+    "together": "Walk through one pulse-rate data table, one boreal food-web shift, and one physical-vs-chemical change example. Ask the learner to point to the exact clue in the passage before picking an answer.",
+    "solo": "Lessons 7–9 workbooks and lesson quizzes."
+   },
+   {
+    "lessons": [
+     10,
+     11,
+     12
+    ],
+    "together": "Review home heat transfer, weather vs. climate, and one STSE risk-benefit question. Build a calm 90-minute pacing plan (about 2.5 minutes per question) and talk through Project 2.",
+    "solo": "Lessons 10–12 workbooks, Project 2 (fair-test evaluation), and the 30-question final review."
+   }
+  ],
+  "prompts": [
+   "Which science inquiry skill feels clearest now — spotting variables, reading graphs, or checking if a study is fair?",
+   "How did reading the chart or table before reading the four choices change your speed and confidence?",
+   "What is your next goal after passing CAEC Science — another CAEC subject, a trade, college, or a new job?"
+  ],
+  "aloudTask": "The learner picks one graph or lab scenario from today's lesson, reads the title and axis labels aloud, states what changed and what was measured, and points to the evidence before choosing an answer.",
+  "stuck": [
+   {
+    "text": "The learner mixes up observations and inferences or is unsure what makes a question testable.",
+    "links": [
+     [
+      "../lesson-1/",
+      "Lesson 1"
+     ],
+     [
+      "../../../practice/caec-science-practice/lesson-01-practice.xlsx",
+      "Lesson 1 workbook"
+     ]
+    ],
+    "action": "Ask 'Can you see, hear, or measure that directly?' If yes, it is an observation; if it explains why, it is an inference."
+   },
+   {
+    "text": "Independent, dependent, and controlled variables feel easy to confuse.",
+    "links": [
+     [
+      "../lesson-2/",
+      "Lesson 2"
+     ],
+     [
+      "../../../practice/caec-science-practice/lesson-02-answers.xlsx",
+      "Lesson 2 answers"
+     ]
+    ],
+    "action": "Use the plain prompt: 'I change the Independent, I measure the Dependent, and I keep Controlled variables the same.'"
+   },
+   {
+    "text": "WHMIS 2015 and household hazard symbols look similar.",
+    "links": [
+     [
+      "../lesson-4/",
+      "Lesson 4"
+     ],
+     [
+      "../../../practice/caec-science-practice/lesson-04-answers.xlsx",
+      "Lesson 4 answers"
+     ]
+    ],
+    "action": "Separate workplace red-bordered diamonds (WHMIS 2015) from home border shapes (octagon = Danger, diamond = Warning, triangle = Caution)."
+   },
+   {
+    "text": "SI metric conversions or graph axes slow the learner down.",
+    "links": [
+     [
+      "../lesson-5/",
+      "Lesson 5"
+     ],
+     [
+      "../lesson-6/",
+      "Lesson 6"
+     ]
+    ],
+    "action": "Read the title, both axes, and units aloud first, and keep the base-10 metric ladder (kilo = 1,000, centi = 1/100, milli = 1/1,000) beside the sheet."
+   },
+   {
+    "text": "The learner gets bogged down in long science passages or cannot open .xlsx files.",
+    "links": [
+     [
+      "../lesson-12/",
+      "Lesson 12"
+     ],
+     [
+      "../#what-you-need",
+      "What you need"
+     ]
+    ],
+    "action": "Read the question first, scan the table or diagram for the exact numbers, and use LibreOffice Calc, Google Sheets, or printed sheets if Excel is missing."
+   }
+  ]
+ }
+}
