@@ -26036,8 +26036,8 @@ window.LEARNHERE = {
         "requireAllLessons": true,
         "exam": true,
         "attemptLimit": 2,
-        "statedHours": 9.5,
-        "hoursLabel": "About 9.5 hours in total: 12 lessons of about 39 minutes each, 2 longer projects (about 60 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "statedHours": 9.4,
+        "hoursLabel": "About 9.4 hours in total: 12 lessons of about 38 minutes each, 2 longer projects (about 60 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
         "lessons": [
           {
             "n": 1,
@@ -26140,11 +26140,11 @@ window.LEARNHERE = {
           },
           {
             "n": 4,
-            "title": "MyHealth Records & 811 Health Link",
+            "title": "MyHealth Alberta Account & 811 Health Link",
             "sections": [
               {
                 "id": "myhealth-records",
-                "title": "What is inside MyHealth Records?",
+                "title": "What is inside MyHealth Alberta Account?",
                 "optional": false
               },
               {
