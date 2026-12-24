@@ -1333,6 +1333,7 @@ const CATALOG_CATEGORY = {
   "caec-prep-support": "math",
   "caec-math-practice": "math",
   "caec-social-studies-practice": "math",
+  "caec-science-practice": "math",
   "learners-licence-reading-prep": "math",
   "everyday-computers-smartphones": "computers",
   "excel-basics-canada": "computers",

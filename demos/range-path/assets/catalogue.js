@@ -25603,6 +25603,423 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "caec-science-practice",
+      "title": "CAEC Science Practice",
+      "shortTitle": "CAEC Science Practice",
+      "navLabel": "CAEC Science",
+      "lessons": 12,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "Finish all 12 lessons, pass the 30-question final review at 70% or higher, and print a Range Road Technologies completion certificate. Note that LearnHere sets a 70% mark for this completion certificate, while the official CAEC pass mark is 55%. This certificate is not the CAEC credential and is not connected to the CAEC program, its test provider, or Alberta Education. Passing this course does not mean you will pass the CAEC.",
+      "plan": {
+        "id": "caec-science-practice",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 9.2,
+        "hoursLabel": "About 9.2 hours in total: 12 lessons of about 36 minutes each, 2 longer projects (about 80 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "How the CAEC Science Test Works and Observations vs. Inferences",
+            "sections": [
+              {
+                "id": "test-format",
+                "title": "Know the CAEC Science test",
+                "optional": false
+              },
+              {
+                "id": "obs-infer",
+                "title": "Observations vs. inferences",
+                "optional": false
+              },
+              {
+                "id": "testable-q",
+                "title": "Testable vs. non-scientific questions",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort clues on an Alberta farm",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Scientific Method, Testable Questions, Hypotheses and Variables",
+            "sections": [
+              {
+                "id": "hypotheses",
+                "title": "Questions and hypotheses",
+                "optional": false
+              },
+              {
+                "id": "variables",
+                "title": "Independent, dependent and controlled variables",
+                "optional": false
+              },
+              {
+                "id": "control-group",
+                "title": "Why a control group matters",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Design a fair road-deicer test",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Reliability, Validity, Bias and Fair Studies",
+            "sections": [
+              {
+                "id": "reliability-validity",
+                "title": "What makes a study trustworthy",
+                "optional": false
+              },
+              {
+                "id": "placebo-blind",
+                "title": "Placebos and double-blind studies",
+                "optional": false
+              },
+              {
+                "id": "spotting-bias",
+                "title": "How bias creeps into science",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Judge two winter-boot grip studies",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Lab Safety, WHMIS 2015 and Consumer Hazard Symbols",
+            "sections": [
+              {
+                "id": "whmis-2015",
+                "title": "WHMIS 2015 workplace signs",
+                "optional": false
+              },
+              {
+                "id": "consumer-symbols",
+                "title": "Canadian home hazard borders",
+                "optional": false
+              },
+              {
+                "id": "safe-disposal",
+                "title": "Safe storage, use and disposal",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Handle a leaking cleaner jug in a shop",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Scientific Tools and Canadian SI Metric Measurement",
+            "sections": [
+              {
+                "id": "lab-tools",
+                "title": "Choosing and reading scientific tools",
+                "optional": false
+              },
+              {
+                "id": "si-units",
+                "title": "Canadian SI metric units and prefixes",
+                "optional": false
+              },
+              {
+                "id": "scale-checks",
+                "title": "Picking sensible units and checking scale",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Convert water samples for a creek test",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Reading Science Tables, Charts, Graphs and Spreadsheets",
+            "sections": [
+              {
+                "id": "graph-types",
+                "title": "Choosing the right graph",
+                "optional": false
+              },
+              {
+                "id": "reading-trends",
+                "title": "Spotting patterns and relationships",
+                "optional": false
+              },
+              {
+                "id": "estimating-data",
+                "title": "Interpolation and extrapolation",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Estimate water heating time from a table",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Life Science — Cells, Body Systems and Everyday Health Studies",
+            "sections": [
+              {
+                "id": "cells-basics",
+                "title": "Cells are the building blocks of life",
+                "optional": false
+              },
+              {
+                "id": "body-systems",
+                "title": "How body systems work together",
+                "optional": false
+              },
+              {
+                "id": "health-data",
+                "title": "Reading pulse and nutrition data",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spot an error in a pulse-rate test",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Canadian Ecosystems, Food Webs, Biodiversity and Adaptation",
+            "sections": [
+              {
+                "id": "food-webs",
+                "title": "Energy flow in Canadian food webs",
+                "optional": false
+              },
+              {
+                "id": "population-shifts",
+                "title": "Shifts in numbers and invasive species",
+                "optional": false
+              },
+              {
+                "id": "adaptation",
+                "title": "Inherited traits and adaptation",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Predict a pond food-web change",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Matter, States, Mixtures and Chemical Changes",
+            "sections": [
+              {
+                "id": "states-mixtures",
+                "title": "States of matter and mixtures",
+                "optional": false
+              },
+              {
+                "id": "phys-chem",
+                "title": "Physical vs. chemical changes",
+                "optional": false
+              },
+              {
+                "id": "acids-bases",
+                "title": "Acids, bases and the pH scale",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Test soil pH for a prairie garden",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Heat, Energy Transfer, Electricity and Forces at Home",
+            "sections": [
+              {
+                "id": "heat-transfer",
+                "title": "How heat moves in an Alberta home",
+                "optional": false
+              },
+              {
+                "id": "forces-machines",
+                "title": "Forces, friction and simple machines",
+                "optional": false
+              },
+              {
+                "id": "circuits-power",
+                "title": "Series vs. parallel circuits and home kWh",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check an attic insulation upgrade",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Earth Systems, Alberta Weather, Climate, Space and STSE",
+            "sections": [
+              {
+                "id": "weather-water",
+                "title": "Weather, climate and the water cycle",
+                "optional": false
+              },
+              {
+                "id": "seasons-resources",
+                "title": "Why Canada has seasons and resources",
+                "optional": false
+              },
+              {
+                "id": "stse-decisions",
+                "title": "Science, tech, society and nature (STSE)",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Weigh pros and cons of a town solar lot",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Evaluating Error, Transferring Conclusions and Exam Strategy",
+            "sections": [
+              {
+                "id": "sources-error",
+                "title": "Spotting sources of error in investigations",
+                "optional": false
+              },
+              {
+                "id": "transfer-conclusions",
+                "title": "Transferring conclusions to everyday life",
+                "optional": false
+              },
+              {
+                "id": "exam-strategy",
+                "title": "Your 90-minute CAEC Science pacing plan",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Walk through a mixed CAEC-style science item",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };
