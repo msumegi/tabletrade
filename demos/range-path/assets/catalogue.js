@@ -22745,6 +22745,559 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "workplace-culture-canada",
+      "title": "Workplace Culture in Canada",
+      "shortTitle": "Workplace Culture",
+      "navLabel": "Workplace Culture",
+      "lessons": 14,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "Pass all 14 lesson quizzes and the server-graded final exam (70% pass mark) with council enrolment to earn a verifiable completion certificate.",
+      "plan": {
+        "id": "workplace-culture-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 10.5,
+        "hoursLabel": "About 10.5 hours in total: 14 lessons, 2 longer projects (about 90 minutes), the study plan, and the final exam. This is a calculated estimate. A person has not timed the full course yet.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Day-one expectations in Canadian workplaces",
+            "sections": [
+              {
+                "id": "what-is-culture",
+                "title": "What workplace culture means",
+                "optional": false
+              },
+              {
+                "id": "first-day-routine",
+                "title": "What to expect on your first day",
+                "optional": false
+              },
+              {
+                "id": "observing-norms",
+                "title": "Watching and learning the unwritten rules",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Greeting your supervisor on day one",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Checking where gear belongs",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Time, punctuality, and shift habits",
+            "sections": [
+              {
+                "id": "on-time-meaning",
+                "title": "What 'on time' means in Canada",
+                "optional": false
+              },
+              {
+                "id": "breaks-and-clocks",
+                "title": "Breaks, time clocks, and shift handoffs",
+                "optional": false
+              },
+              {
+                "id": "running-late",
+                "title": "What to do if you are delayed",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Calling ahead on a snowy morning",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Clean 2-minute shift handoff",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Asking questions and clarifying instructions",
+            "sections": [
+              {
+                "id": "why-questions-help",
+                "title": "Why Canadian supervisors want you to ask",
+                "optional": false
+              },
+              {
+                "id": "three-step-loop",
+                "title": "The 3-step clarify loop",
+                "optional": false
+              },
+              {
+                "id": "asking-for-help",
+                "title": "Good phrases for acronyms, speed, and priorities",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Repeating back a warehouse task",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Asking about priorities",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Speaking up and polite disagreement",
+            "sections": [
+              {
+                "id": "canadian-politeness",
+                "title": "Direct ideas, polite tone",
+                "optional": false
+              },
+              {
+                "id": "useful-softeners",
+                "title": "Four easy openers for polite disagreement",
+                "optional": false
+              },
+              {
+                "id": "right-time-place",
+                "title": "Picking the right time and place",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Suggesting a smoother routine",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Raising a concern in a meeting",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Giving and receiving feedback",
+            "sections": [
+              {
+                "id": "receiving-feedback",
+                "title": "Receiving feedback without feeling attacked",
+                "optional": false
+              },
+              {
+                "id": "asking-for-feedback",
+                "title": "Asking for feedback early",
+                "optional": false
+              },
+              {
+                "id": "giving-peer-feedback",
+                "title": "Giving helpful feedback to a coworker",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Clarifying vague feedback",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Sharing a brief peer tip",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Teamwork and workplace meetings",
+            "sections": [
+              {
+                "id": "teamwork-everyday",
+                "title": "Everyday teamwork habits in Canada",
+                "optional": false
+              },
+              {
+                "id": "meeting-norms",
+                "title": "Unwritten rules for workplace meetings",
+                "optional": false
+              },
+              {
+                "id": "speaking-once",
+                "title": "Speaking up at least once",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Giving a 20-second huddle update",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Sharing credit after a busy shift",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Workplace hierarchy, managers, and initiative",
+            "sections": [
+              {
+                "id": "flat-hierarchy",
+                "title": "Friendly tone, real authority",
+                "optional": false
+              },
+              {
+                "id": "initiative-zones",
+                "title": "Taking initiative safely: Green, Yellow, Red",
+                "optional": false
+              },
+              {
+                "id": "finishing-early",
+                "title": "What to say when you finish early",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pitching a Yellow-zone improvement",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Working with a first-name manager",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Norms across shifts, trades, retail, and offices",
+            "sections": [
+              {
+                "id": "why-norms-shift",
+                "title": "Why habits change from job to job",
+                "optional": false
+              },
+              {
+                "id": "four-settings",
+                "title": "Four common workplace settings",
+                "optional": false
+              },
+              {
+                "id": "shared-spaces",
+                "title": "Shared spaces and phone rules",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Returning shared tools in a shop",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Interrupting politely in an office",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Work emails, texts, and sick-day calls",
+            "sections": [
+              {
+                "id": "right-channel",
+                "title": "Phone call, text, or email?",
+                "optional": false
+              },
+              {
+                "id": "sick-day-norms",
+                "title": "Calling in sick: brief, early, and private",
+                "optional": false
+              },
+              {
+                "id": "email-tone",
+                "title": "Clear, polite work email habits",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Advance time-off email",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Short weather delay text",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Break-room small talk and personal boundaries",
+            "sections": [
+              {
+                "id": "why-small-talk",
+                "title": "Why small talk matters in Canada",
+                "optional": false
+              },
+              {
+                "id": "safe-vs-private",
+                "title": "Safe topics vs private boundaries",
+                "optional": false
+              },
+              {
+                "id": "polite-redirects",
+                "title": "Polite ways to redirect a private question",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Easy Monday opener",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Redirecting a personal question calmly",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Workplace safety and reporting concerns politely",
+            "sections": [
+              {
+                "id": "safety-is-shared",
+                "title": "Speaking up about safety is expected, not complaining",
+                "optional": false
+              },
+              {
+                "id": "four-fact-report",
+                "title": "The 4-fact safety report",
+                "optional": false
+              },
+              {
+                "id": "official-rights-link",
+                "title": "Knowing where to check your official rights",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Asking for chemical training first",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Tagging a broken step ladder",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Reading performance check-ins and reviews",
+            "sections": [
+              {
+                "id": "soft-phrasing",
+                "title": "Decoding polite Canadian check-in language",
+                "optional": false
+              },
+              {
+                "id": "prep-3-1-1",
+                "title": "How to prepare: the 3-1-1 check-in note",
+                "optional": false
+              },
+              {
+                "id": "during-review",
+                "title": "During and after the check-in",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Bringing a 3-1-1 note to a 60-day check-in",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Clarifying a check-in goal",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          },
+          {
+            "n": 13,
+            "title": "Cultural misunderstandings and graceful recovery",
+            "sections": [
+              {
+                "id": "common-mixups",
+                "title": "Common cross-cultural mix-ups at work",
+                "optional": false
+              },
+              {
+                "id": "three-step-bridge",
+                "title": "The 3-step recovery bridge",
+                "optional": false
+              },
+              {
+                "id": "curiosity-over-judgment",
+                "title": "Staying steady and curious",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Recovering after a polite 'yes'",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Clearing up quiet focus",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l13-tryit",
+            "quiz": true
+          },
+          {
+            "n": 14,
+            "title": "Building your 90-day workplace action plan",
+            "sections": [
+              {
+                "id": "three-phases",
+                "title": "Your first 90 days in three simple phases",
+                "optional": false
+              },
+              {
+                "id": "weekly-review",
+                "title": "A 5-minute Friday self-check",
+                "optional": false
+              },
+              {
+                "id": "local-support",
+                "title": "Where to get free local support in Alberta",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sam's Friday 5-minute check",
+                "optional": false
+              },
+              {
+                "id": "worked-example-2",
+                "title": "Worked example 2. Requesting a 60-day check-in",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l14-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };
