@@ -23820,6 +23820,538 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "listening-english-canada",
+      "title": "Listening to English in Daily Life (Canada)",
+      "shortTitle": "Listening in English",
+      "navLabel": "Listening in English",
+      "lessons": 12,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "It is not a language test, CLB assessment, IELTS or CELPIP score, college credit, or immigration document.",
+      "plan": {
+        "id": "listening-english-canada",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 9.7,
+        "hoursLabel": "About 9.7 hours in total: 12 lessons of about 37 minutes each, 2 longer projects (about 90 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Why listening is hard and how to practise",
+            "sections": [
+              {
+                "id": "why-hard",
+                "title": "Why real-life English sounds so fast",
+                "optional": false
+              },
+              {
+                "id": "browser-voice",
+                "title": "How to use the Listen button on this site",
+                "optional": false
+              },
+              {
+                "id": "routine",
+                "title": "The four-step listen-first routine",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: A quick store pickup message",
+                "optional": false
+              },
+              {
+                "id": "course-fit",
+                "title": "How this course works with Everyday English",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Catching key words in fast speech",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Listening for numbers, prices, postal codes, and times",
+            "sections": [
+              {
+                "id": "teens-tens",
+                "title": "Hearing the difference between teen and -ty",
+                "optional": false
+              },
+              {
+                "id": "prices-times",
+                "title": "Canadian prices, 12-hour vs 24-hour times, and dates",
+                "optional": false
+              },
+              {
+                "id": "postal-codes",
+                "title": "Catching Canadian postal code rhythm",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Store total and delivery postal code",
+                "optional": false
+              },
+              {
+                "id": "date-practice",
+                "title": "Listening for spoken dates and years",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking a fast price and time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Listening for names, spelling, and email addresses",
+            "sections": [
+              {
+                "id": "letter-pairs",
+                "title": "Why certain letters get mixed up on the phone",
+                "optional": false
+              },
+              {
+                "id": "plain-words",
+                "title": "Plain example words and double letters",
+                "optional": false
+              },
+              {
+                "id": "email-symbols",
+                "title": "Listening for spoken email addresses",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Spelling a contact name and email",
+                "optional": false
+              },
+              {
+                "id": "practice-pairs",
+                "title": "How to practise spelling at home",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Catching a fast spelled email",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Phone menus and voicemail messages",
+            "sections": [
+              {
+                "id": "why-phones-hard",
+                "title": "Why phone calls feel harder than talking in person",
+                "optional": false
+              },
+              {
+                "id": "phone-menus",
+                "title": "How phone menus work",
+                "optional": false
+              },
+              {
+                "id": "voicemails",
+                "title": "Catching callback numbers and extensions",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Clinic phone menu and voicemail",
+                "optional": false
+              },
+              {
+                "id": "leaving-callback",
+                "title": "What to listen for when you call back",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Using a drugstore phone menu",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "Everyday announcements (bus, store, clinic, and gate)",
+            "sections": [
+              {
+                "id": "noisy-places",
+                "title": "Why public announcements sound muffled",
+                "optional": false
+              },
+              {
+                "id": "four-places",
+                "title": "What to listen for in four Canadian public places",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Transit and clinic waiting room calls",
+                "optional": false
+              },
+              {
+                "id": "confirm-public",
+                "title": "Confirming when an announcement is unclear",
+                "optional": false
+              },
+              {
+                "id": "quiet-focus",
+                "title": "Stay calm when a speaker echoes",
+                "optional": false
+              },
+              {
+                "id": "repeat-calls",
+                "title": "Most public calls repeat twice",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Catching a bus stop announcement",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Following multi-step spoken instructions",
+            "sections": [
+              {
+                "id": "order-words",
+                "title": "Listening for order signal words",
+                "optional": false
+              },
+              {
+                "id": "warnings",
+                "title": "Catching \"Do not\" and stop warnings",
+                "optional": false
+              },
+              {
+                "id": "count-confirm",
+                "title": "Counting steps and checking the order",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Four-step service counter instructions",
+                "optional": false
+              },
+              {
+                "id": "daily-steps",
+                "title": "Where you hear multi-step instructions every week",
+                "optional": false
+              },
+              {
+                "id": "ask-step",
+                "title": "When you only miss one middle step",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Following spoken hallway directions",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Appointments and front desks (clinic, library, school, and counter)",
+            "sections": [
+              {
+                "id": "predict-questions",
+                "title": "Why thinking ahead makes front desks easier",
+                "optional": false
+              },
+              {
+                "id": "four-desks",
+                "title": "What to listen for at four Canadian desks",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Walk-in clinic check-in desk",
+                "optional": false
+              },
+              {
+                "id": "desk-docs",
+                "title": "Keep your common cards ready before you listen",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Checking in at a public library desk",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Workplace messages and short shift updates",
+            "sections": [
+              {
+                "id": "shift-updates",
+                "title": "Why short work updates matter",
+                "optional": false
+              },
+              {
+                "id": "handoff-habits",
+                "title": "Four habits for clear shift handoffs",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Short afternoon shift handoff",
+                "optional": false
+              },
+              {
+                "id": "shift-notes",
+                "title": "Keeping a small shift pad in your pocket",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Catching a busy shift change",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Asking someone to repeat, slow down, or spell it",
+            "sections": [
+              {
+                "id": "why-check",
+                "title": "Why asking again is smart, not rude",
+                "optional": false
+              },
+              {
+                "id": "four-phrases",
+                "title": "Four short check-back tools",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Catching a missed detail and checking back",
+                "optional": false
+              },
+              {
+                "id": "body-tone",
+                "title": "Keep your voice warm and calm",
+                "optional": false
+              },
+              {
+                "id": "phone-vs-desk",
+                "title": "Checking back on the phone vs at a desk",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Confirming a tricky day and time",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Listening for key words (who, what, when, where, how much)",
+            "sections": [
+              {
+                "id": "filler-words",
+                "title": "Ignoring filler words in real Canadian speech",
+                "optional": false
+              },
+              {
+                "id": "five-anchors",
+                "title": "The five listening anchors",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Filtering a casual community message",
+                "optional": false
+              },
+              {
+                "id": "self-fixes",
+                "title": "Catching when a speaker changes their mind",
+                "optional": false
+              },
+              {
+                "id": "real-talk",
+                "title": "Practising the five anchors with daily life",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Shrinking a rambling voicemail into five anchors",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Listening and writing short notes",
+            "sections": [
+              {
+                "id": "why-short",
+                "title": "Why full sentences fail while you listen",
+                "optional": false
+              },
+              {
+                "id": "short-forms",
+                "title": "Plain short forms and the blank-line trick",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Taking fast notes from a clinic call",
+                "optional": false
+              },
+              {
+                "id": "after-call",
+                "title": "Two minutes after the call: clean up your note",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Turning a fast call into one line of notes",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Your daily listening practice plan",
+            "sections": [
+              {
+                "id": "ten-minutes",
+                "title": "Why 10 minutes a day beats 2 hours once a month",
+                "optional": false
+              },
+              {
+                "id": "free-canadian",
+                "title": "Free Canadian listening sources you can use today",
+                "optional": false
+              },
+              {
+                "id": "error-log",
+                "title": "Keep a simple 3-line error log",
+                "optional": false
+              },
+              {
+                "id": "listen-clip",
+                "title": "Listening clip: Local library Conversation Cafe invite",
+                "optional": false
+              },
+              {
+                "id": "track-wins",
+                "title": "Notice your weekly listening wins",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Setting up a calm weekly plan",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };

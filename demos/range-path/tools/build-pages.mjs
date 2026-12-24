@@ -1343,6 +1343,7 @@ const CATALOG_CATEGORY = {
   "ai-everyday-life-work": "computers",
   "how-to-learn-online": "computers",
   "microsoft-teams-online-meetings": "computers",
+  "listening-english-canada": "literacy",
   "job-search-canada": "work",
   "customer-service-teamwork-canada": "work",
   "project-management-basics": "work",

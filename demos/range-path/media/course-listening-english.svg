@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Listening to English in Daily Life (Canada)">
+  <rect width="800" height="450" fill="#f7f4ee"/>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="#ffffff" stroke="#2c4f43" stroke-width="2"/>
+  <rect x="24" y="24" width="752" height="72" rx="18" fill="#e6f0ea"/>
+  <rect x="24" y="72" width="752" height="24" fill="#e6f0ea"/>
+  <line x1="24" y1="96" x2="776" y2="96" stroke="#2c4f43" stroke-width="1.5"/>
+  <text x="52" y="69" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700">Listening to English in Daily Life (Canada)</text>
+
+  <!-- Headphones icon -->
+  <g transform="translate(88, 126)">
+    <path d="M 32 108 C 32 36, 158 36, 158 108" fill="none" stroke="#123c2e" stroke-width="12" stroke-linecap="round"/>
+    <rect x="16" y="96" width="34" height="66" rx="14" fill="#2c4f43"/>
+    <rect x="140" y="96" width="34" height="66" rx="14" fill="#2c4f43"/>
+    <rect x="24" y="106" width="16" height="46" rx="7" fill="#e6f0ea"/>
+    <rect x="150" y="106" width="16" height="46" rx="7" fill="#e6f0ea"/>
+    <!-- Sound waves -->
+    <path d="M 196 106 Q 214 128 196 150" fill="none" stroke="#1b5e3b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 212 92 Q 238 128 212 164" fill="none" stroke="#1b5e3b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 228 78 Q 262 128 228 178" fill="none" stroke="#6e4e0a" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 5"/>
+  </g>
+
+  <!-- Speech bubble & short notepad card -->
+  <g transform="translate(390, 114)">
+    <rect x="0" y="0" width="345" height="90" rx="14" fill="#fbf2dc" stroke="#6e4e0a" stroke-width="1.8"/>
+    <text x="20" y="32" fill="#6e4e0a" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">SPOKEN CLIP (SAMPLE)</text>
+    <text x="20" y="57" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="17">"Maple Clinic — Thu at 2:15 p.m.,</text>
+    <text x="20" y="78" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="17">Room 4. Call 555-0142 ext. 3."</text>
+
+    <rect x="0" y="108" width="345" height="142" rx="12" fill="#e6f0ea" stroke="#2c4f43" stroke-width="1.8"/>
+    <text x="20" y="136" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700">SHORT LISTENING NOTES</text>
+    <line x1="20" y1="148" x2="325" y2="148" stroke="#2c4f43" stroke-width="1"/>
+    <text x="20" y="174" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="16"><tspan font-weight="700">When:</tspan> Thu 2:15 p.m.</text>
+    <text x="20" y="200" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="16"><tspan font-weight="700">Where:</tspan> Maple Clinic, Rm 4</text>
+    <text x="20" y="226" fill="#123c2e" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="16"><tspan font-weight="700">Call back:</tspan> 555-0142 ext. 3</text>
+  </g>
+
+  <text x="52" y="404" fill="#4d5f58" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="16">12 plain-language lessons · Numbers, phone menus, announcements, desks &amp; short notes</text>
+</svg>
