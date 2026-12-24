@@ -1345,6 +1345,7 @@ const CATALOG_CATEGORY = {
   "learners-licence-reading-prep": "math",
   "everyday-computers-smartphones": "computers",
   "excel-basics-canada": "computers",
+  "online-government-services-alberta": "computers",
   "excel-level-2-canada": "computers",
   "word-basics-canada": "computers",
   "outlook-workplace-email": "computers",

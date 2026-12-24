@@ -26020,6 +26020,423 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "online-government-services-alberta",
+      "title": "Online Government & Services in Alberta",
+      "shortTitle": "Online Gov & Services (AB)",
+      "navLabel": "Online Gov (AB)",
+      "lessons": 12,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "Finish all 12 lessons, pass the 30-question final review at 70% or higher, and print a Range Road Technologies completion certificate. This course is general digital literacy for adult learners in Alberta. It is not tax, legal, medical, financial, or immigration advice, and it is not connected to the Government of Alberta or the Government of Canada.",
+      "plan": {
+        "id": "online-government-services-alberta",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 9.5,
+        "hoursLabel": "About 9.5 hours in total: 12 lessons of about 39 minutes each, 2 longer projects (about 60 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "Why Online Government Services Matter (and When In-Person Is Better)",
+            "sections": [
+              {
+                "id": "why-online",
+                "title": "Why use online government services?",
+                "optional": false
+              },
+              {
+                "id": "when-in-person",
+                "title": "When is in-person or phone help better?",
+                "optional": false
+              },
+              {
+                "id": "what-course-covers",
+                "title": "What this course does (and does not) do",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Pick online vs. in-person in Castor",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Spotting Real Government Websites vs. Scam Ads & Lookalikes",
+            "sections": [
+              {
+                "id": "real-domains",
+                "title": "How to read a real government web address",
+                "optional": false
+              },
+              {
+                "id": "skip-ads",
+                "title": "Skip paid ads at the top of search results",
+                "optional": false
+              },
+              {
+                "id": "padlock-myth",
+                "title": "Why the padlock icon is not enough",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check three links before clicking",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Creating & Using an Alberta.ca Account Safely",
+            "sections": [
+              {
+                "id": "what-is-ab-account",
+                "title": "What is an Alberta.ca Account?",
+                "optional": false
+              },
+              {
+                "id": "basic-vs-verified",
+                "title": "Basic account vs. verified account",
+                "optional": false
+              },
+              {
+                "id": "keep-it-safe",
+                "title": "Safe habits when setting up your account",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Plan a smooth Alberta.ca Account setup",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "MyHealth Records & 811 Health Link",
+            "sections": [
+              {
+                "id": "myhealth-records",
+                "title": "What is inside MyHealth Records?",
+                "optional": false
+              },
+              {
+                "id": "health-link-811",
+                "title": "When to call Health Link 811",
+                "optional": false
+              },
+              {
+                "id": "when-911",
+                "title": "When to call 911 instead of 811",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Match three health questions to the right tool",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "My Service Canada Account (MSCA)",
+            "sections": [
+              {
+                "id": "what-is-msca",
+                "title": "What is inside My Service Canada Account?",
+                "optional": false
+              },
+              {
+                "id": "sign-in-options",
+                "title": "How sign-in works on Canada.ca",
+                "optional": false
+              },
+              {
+                "id": "msca-vs-cra",
+                "title": "Do not mix up Service Canada and CRA",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort four federal questions in Brooks",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "CRA My Account (General Navigation Only)",
+            "sections": [
+              {
+                "id": "what-is-cra",
+                "title": "What is inside CRA My Account?",
+                "optional": false
+              },
+              {
+                "id": "cra-security",
+                "title": "How CRA protects your account",
+                "optional": false
+              },
+              {
+                "id": "free-tax-help",
+                "title": "Where to get real tax help (not from a course)",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Find a Notice of Assessment for a rental application",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Filling Out Online Applications & Uploading Documents",
+            "sections": [
+              {
+                "id": "before-you-start",
+                "title": "Get ready before you open the form",
+                "optional": false
+              },
+              {
+                "id": "clean-uploads",
+                "title": "Making clear PDF and photo uploads",
+                "optional": false
+              },
+              {
+                "id": "review-before-submit",
+                "title": "Check every line before clicking Submit",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Fix a rejected upload in Drumheller",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Saving Confirmation Numbers, Receipts & PDF Copies",
+            "sections": [
+              {
+                "id": "save-proof",
+                "title": "Always save your confirmation screen",
+                "optional": false
+              },
+              {
+                "id": "clear-names",
+                "title": "Name files so you can find them months later",
+                "optional": false
+              },
+              {
+                "id": "tidy-folders",
+                "title": "Keep one private folder and a backup",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Rename three messy downloads in Stettler",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Passwords, Passkeys & Multi-Factor Codes",
+            "sections": [
+              {
+                "id": "strong-passphrases",
+                "title": "Use a unique passphrase for every government account",
+                "optional": false
+              },
+              {
+                "id": "passkeys-and-mfa",
+                "title": "Passkeys and multi-factor authentication (MFA)",
+                "optional": false
+              },
+              {
+                "id": "never-share-otp",
+                "title": "Never share one-time codes — and save backup codes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Set up safer sign-in habits in Camrose",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Using Library & Public Computers Safely",
+            "sections": [
+              {
+                "id": "private-window",
+                "title": "Start with a Private or Incognito window",
+                "optional": false
+              },
+              {
+                "id": "during-session",
+                "title": "Stay safe while you work",
+                "optional": false
+              },
+              {
+                "id": "clean-exit",
+                "title": "The four-step clean exit routine",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Print a receipt safely at the Castor library",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "Reading Official Messages & Avoiding Government Scams",
+            "sections": [
+              {
+                "id": "real-vs-scam-messages",
+                "title": "How real government messages actually work",
+                "optional": false
+              },
+              {
+                "id": "urgency-traps",
+                "title": "Four classic scam red flags",
+                "optional": false
+              },
+              {
+                "id": "verify-and-report",
+                "title": "How to verify safely and report scams",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Test a scary text in Hanna",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Getting Real Help: 211 Alberta, Service Canada, Registries & CALP Tutors",
+            "sections": [
+              {
+                "id": "who-helps",
+                "title": "Four trusted places for real help in Alberta",
+                "optional": false
+              },
+              {
+                "id": "what-tutors-do",
+                "title": "How a CALP tutor or library staff can help",
+                "optional": false
+              },
+              {
+                "id": "practice-plan",
+                "title": "Your calm five-step habit for every online service",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Build a local help card in Castor",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };
