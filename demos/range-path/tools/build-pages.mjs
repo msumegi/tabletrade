@@ -191,16 +191,24 @@ function imageTag(media, prefix, eager) {
 
 function sourceList(sources) {
   if (!sources || !sources.length) return "";
+  const isExternal = (source) => /^https?:\/\//i.test(source.url);
+  // LearnHere companion lessons are stored as relative links (../../other-course/lesson-N/).
+  // Keep them in the list, opening in the same tab, instead of dropping them.
+  const isInternal = (source) => /^\.\.\/[\w./#-]*$/.test(source.url);
   const items = sources
-    .filter((source) => /^https?:\/\//i.test(source.url))
+    .filter((source) => isExternal(source) || isInternal(source))
     .map(
-      (source) =>
-        `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${md(source.label)} <span>(opens in a new tab)</span></a></li>`
+      (source) => isExternal(source)
+        ? `<li><a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${md(source.label)} <span>(opens in a new tab)</span></a></li>`
+        : `<li><a href="${esc(source.url)}">${md(source.label)}</a></li>`
     )
     .join("\n");
   if (!items) return "";
+  const intro = sources.some((source) => isExternal(source))
+    ? "These links open official sites in a new tab."
+    : "Links to other LearnHere lessons open in the same tab.";
   return `<h2>Official sources</h2>
-<p>These links open official sites in a new tab.</p>
+<p>${intro}</p>
 <ul class="sources">
 ${items}
 </ul>`;

@@ -319,6 +319,14 @@
     // Read everything a learner can see in the section, except buttons, form controls and scripts.
     var copy = section.cloneNode(true);
     copy.querySelectorAll("button, input, select, textarea, script, style, [hidden], .visually-hidden, svg, .tryit-mark, .listen-status").forEach(function (node) { node.remove(); });
+    // A closed "Show script to check your answer" box hides the listening clip and its
+    // "Key details to catch" answers. Don't read those aloud until the learner opens the box.
+    // Open boxes, and every other closed box (for example "Show a sample answer"), are read as before.
+    copy.querySelectorAll("details:not([open])").forEach(function (box) {
+      var summary = box.querySelector("summary");
+      var label = summary ? summary.textContent.replace(/\s+/g, " ").trim() : "";
+      if (/^show script to check your answer\.?$/i.test(label)) box.remove();
+    });
     copy.querySelectorAll("img[alt]").forEach(function (img) {
       img.replaceWith(document.createTextNode(" Picture: " + img.getAttribute("alt") + ". "));
     });
