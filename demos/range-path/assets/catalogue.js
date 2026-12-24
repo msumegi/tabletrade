@@ -25186,6 +25186,423 @@ window.LEARNHERE = {
           }
         ]
       }
+    },
+    {
+      "id": "caec-social-studies-practice",
+      "title": "CAEC Social Studies Practice",
+      "shortTitle": "CAEC Social Studies",
+      "navLabel": "CAEC Social Studies",
+      "lessons": 12,
+      "featured": false,
+      "extra": false,
+      "shortGuide": false,
+      "certificateNote": "Finish all 12 lessons, pass the 30-question final review at 70% or higher, and print a Range Road Technologies completion certificate. This certificate is not the CAEC credential and is not connected to the CAEC program, its test provider, or Alberta Education. Passing this course does not mean you will pass the CAEC.",
+      "plan": {
+        "id": "caec-social-studies-practice",
+        "requireAllLessons": true,
+        "exam": true,
+        "attemptLimit": 2,
+        "statedHours": 9.1,
+        "hoursLabel": "About 9.1 hours in total: 12 lessons of about 35 minutes each, 2 longer projects (about 75 minutes), plus about 45 minutes for the final exam. Worked out from the words you read (150 words a minute) and a time for each practice task. A person has not timed a full lesson yet, so this is a calculated estimate.",
+        "lessons": [
+          {
+            "n": 1,
+            "title": "How the CAEC Social Studies Test Works and Reading Sources",
+            "sections": [
+              {
+                "id": "test-format",
+                "title": "Know the test format",
+                "optional": false
+              },
+              {
+                "id": "source-routine",
+                "title": "Read the source, not your memory",
+                "optional": false
+              },
+              {
+                "id": "calm-pacing",
+                "title": "Pace your 90 minutes",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Use the three-step routine on a short table",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l1-tryit",
+            "quiz": true
+          },
+          {
+            "n": 2,
+            "title": "Primary vs Secondary Sources, Bias, and Fact vs Opinion",
+            "sections": [
+              {
+                "id": "primary-secondary",
+                "title": "Primary vs secondary sources",
+                "optional": false
+              },
+              {
+                "id": "fact-opinion",
+                "title": "Separate facts from opinions",
+                "optional": false
+              },
+              {
+                "id": "bias-perspective",
+                "title": "Spot perspective and bias",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Test two sentences from a SAMPLE town letter",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l2-tryit",
+            "quiz": true
+          },
+          {
+            "n": 3,
+            "title": "Reading Maps, Legends, Scale, and Canadian Regions",
+            "sections": [
+              {
+                "id": "map-tools",
+                "title": "Four tools on every map",
+                "optional": false
+              },
+              {
+                "id": "canada-regions",
+                "title": "Canada's major physical regions",
+                "optional": false
+              },
+              {
+                "id": "map-mistakes",
+                "title": "Avoid common map traps",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Use compass direction and scale together",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l3-tryit",
+            "quiz": true
+          },
+          {
+            "n": 4,
+            "title": "Reading Timelines, Cause and Effect, and Change Over Time",
+            "sections": [
+              {
+                "id": "timeline-basics",
+                "title": "How timelines show order and spans",
+                "optional": false
+              },
+              {
+                "id": "cause-vs-sequence",
+                "title": "Cause and effect vs simple order",
+                "optional": false
+              },
+              {
+                "id": "continuity-change",
+                "title": "What changed and what stayed the same",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spot cause-and-effect on a short timeline",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l4-tryit",
+            "quiz": true
+          },
+          {
+            "n": 5,
+            "title": "First Nations, Métis, and Inuit Peoples, Treaties, and Reconciliation",
+            "sections": [
+              {
+                "id": "three-groups",
+                "title": "Three distinct Indigenous peoples",
+                "optional": false
+              },
+              {
+                "id": "numbered-treaties",
+                "title": "Treaties and group rights",
+                "optional": false
+              },
+              {
+                "id": "reconciliation",
+                "title": "Residential schools and healing",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Compare two perspectives on a historical treaty",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l5-tryit",
+            "quiz": true
+          },
+          {
+            "n": 6,
+            "title": "Confederation, Francophone Heritage, and Shaping Modern Canada",
+            "sections": [
+              {
+                "id": "confederation",
+                "title": "From four provinces to ten and three",
+                "optional": false
+              },
+              {
+                "id": "francophone-diversity",
+                "title": "French roots and many cultures",
+                "optional": false
+              },
+              {
+                "id": "cooperation-conflict",
+                "title": "Working with the world and fixing past wrongs",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Spot continuity and change in Canadian citizenship",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l6-tryit",
+            "quiz": true
+          },
+          {
+            "n": 7,
+            "title": "Federal, Provincial, and Municipal Governments in Canada",
+            "sections": [
+              {
+                "id": "three-levels",
+                "title": "Three levels of government",
+                "optional": false
+              },
+              {
+                "id": "three-branches",
+                "title": "Three branches that share power",
+                "optional": false
+              },
+              {
+                "id": "shared-areas",
+                "title": "Jobs that two levels share",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Sort three everyday Alberta requests",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l7-tryit",
+            "quiz": true
+          },
+          {
+            "n": 8,
+            "title": "Elections, Voting, Courts, and the Charter of Rights and Freedoms",
+            "sections": [
+              {
+                "id": "elections",
+                "title": "How voting works in Canada",
+                "optional": false
+              },
+              {
+                "id": "charter-rights",
+                "title": "The Charter of Rights and Freedoms",
+                "optional": false
+              },
+              {
+                "id": "civic-action",
+                "title": "Rule of law and taking part",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Read a SAMPLE voter turnout table",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l8-tryit",
+            "quiz": true
+          },
+          {
+            "n": 9,
+            "title": "Needs, Wants, Supply, Demand, and Economic Systems",
+            "sections": [
+              {
+                "id": "scarcity",
+                "title": "Scarcity, needs, and wants",
+                "optional": false
+              },
+              {
+                "id": "supply-demand",
+                "title": "How supply and demand move prices",
+                "optional": false
+              },
+              {
+                "id": "systems",
+                "title": "Types of economic systems",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Identify opportunity cost in a town budget",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l9-tryit",
+            "quiz": true
+          },
+          {
+            "n": 10,
+            "title": "Budgets, Inflation, Trade, and Quality of Life",
+            "sections": [
+              {
+                "id": "budgets-inflation",
+                "title": "Budgets, banks, and rising prices",
+                "optional": false
+              },
+              {
+                "id": "trade-interdependence",
+                "title": "Trade across borders",
+                "optional": false
+              },
+              {
+                "id": "quality-life",
+                "title": "Income gaps and quality of life",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Check purchasing power during inflation",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l10-tryit",
+            "quiz": true
+          },
+          {
+            "n": 11,
+            "title": "People, Land, Resources, and Environmental Stewardship",
+            "sections": [
+              {
+                "id": "resources",
+                "title": "Two kinds of natural resources",
+                "optional": false
+              },
+              {
+                "id": "demographics",
+                "title": "Where people live and why they move",
+                "optional": false
+              },
+              {
+                "id": "stewardship",
+                "title": "Caring for land and weighing trade-offs",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Weigh a neutral community resource trade-off",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l11-tryit",
+            "quiz": true
+          },
+          {
+            "n": 12,
+            "title": "Global Connections, Media Literacy, and Full Exam-Day Strategy",
+            "sections": [
+              {
+                "id": "global-media",
+                "title": "Global connections and media literacy",
+                "optional": false
+              },
+              {
+                "id": "elimination",
+                "title": "How to handle tough source questions",
+                "optional": false
+              },
+              {
+                "id": "exam-day",
+                "title": "Know your pass marks and next steps",
+                "optional": false
+              },
+              {
+                "id": "worked-example-1",
+                "title": "Worked example 1. Eliminate extreme choices on a media claim",
+                "optional": false
+              },
+              {
+                "id": "self-check",
+                "title": "Self-check",
+                "optional": false
+              }
+            ],
+            "assignment": "l12-tryit",
+            "quiz": true
+          }
+        ]
+      }
     }
   ]
 };
