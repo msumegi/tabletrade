@@ -376,7 +376,7 @@ function sectionedLesson(course, lesson, number) {
     ? renderBlocks([Object.assign({ type: "assignment" }, lesson.assignment)], { lessonNumber: number, slug: course.slug }).html
     : "";
   return `${sectionNav(timed)}
-<p>This lesson is split into short sections. Read a section, then tap Next section. Your place is saved on this device.</p>
+<p>This lesson is split into short sections. Read a section, then choose Next section. Your place is saved on this device.</p>
 ${sections}
 ${filesBlock(lesson.files, course)}
 ${assignment}
@@ -1318,12 +1318,15 @@ function homeCard(course) {
 }
 
 
-// UX quick wins 2026-12-23: catalogue filter categories (one per course, all 31 listed).
+// UX quick wins 2026-12-23: catalogue filter categories (one per course). Every catalogue course must be listed here;
+// the build stops with the missing slug if one is not (QA M1, 2026-12-23).
 const CATALOG_CATEGORY = {
   "adult-literacy-canada": "literacy",
   "everyday-english-daily-life-canada": "literacy",
   "everyday-work-english": "literacy",
   "workplace-writing-grammar-canada": "literacy",
+  "citizenship-test-reading-study-prep": "literacy",
+  "forms-documents-canada": "literacy",
   "health-care-words-canada": "literacy",
   "everyday-math-numeracy": "math",
   "caec-prep-support": "math",
@@ -1348,6 +1351,7 @@ const CATALOG_CATEGORY = {
   "sin-cra-getting-paid": "work",
   "alberta-workplace-rights": "work",
   "writing-simple-grant-application-canada": "work",
+  "workplace-culture-canada": "work",
   "alberta-renting-tenant-rights": "alberta",
   "alberta-health-care-basics": "alberta",
   "winter-safety-rural-alberta": "alberta"
@@ -1366,12 +1370,17 @@ function shortBlurb(course) {
   return short;
 }
 
+const CATALOG_CATEGORIES = ["literacy", "math", "computers", "work", "alberta"];
+
 function catalogueCard(course) {
   const image = imageTag(course.media, "../", false);
   const priceTag = !course.shortGuide
     ? ''
     : '<p class="p1-price-row"><span class="p1-badge p1-badge-warm">Free short guide</span></p>';
-  const cat = CATALOG_CATEGORY[course.slug] || "";
+  const cat = CATALOG_CATEGORY[course.slug];
+  if (!cat || !CATALOG_CATEGORIES.includes(cat)) {
+    throw new Error("CATALOG_CATEGORY: course \"" + course.slug + "\" has " + (cat ? "an unknown category \"" + cat + "\"" : "no category") + ". Add it to CATALOG_CATEGORY in tools/build-pages.mjs.");
+  }
   const short = shortBlurb(course);
   return `<article class="card catalog-card"${cat ? ` data-category="${esc(cat)}"` : ""}>
   ${priceTag}
