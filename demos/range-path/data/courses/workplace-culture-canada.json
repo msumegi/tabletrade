@@ -5046,5 +5046,134 @@
         ]
       }
     ]
+  },
+  "tutorGuide": {
+    "calpCategory": "ccb",
+    "category": "CCB · Workplace and software skills (learner fees may apply)",
+    "note": "This course teaches everyday workplace habits in Canadian jobs: being ready on time, asking questions, feedback, teamwork, sick-day messages and safety reports. It is not employer policy or legal advice. Placement: workplace readiness fits CCB. If your council runs it mainly as English practice for learners building English, it may record it under LFL English Language Learning.",
+    "sessions": [
+      {
+        "lessons": [
+          1,
+          2,
+          3
+        ],
+        "together": "Practise a day-one greeting and arriving ready to work, then role-play the 3-step clarify loop: listen and note, repeat back, confirm timing.",
+        "solo": "Lessons 1–3 practice files and lesson quizzes."
+      },
+      {
+        "lessons": [
+          4,
+          5,
+          6
+        ],
+        "together": "Try the four polite-disagreement openers, practise the 4-step response to feedback, and give a 20-second huddle update aloud.",
+        "solo": "Lessons 4–6 practice files. Write one polite line that raises a small concern."
+      },
+      {
+        "lessons": [
+          7,
+          8,
+          9
+        ],
+        "together": "Sort sample tasks into Green, Yellow and Red initiative zones, then role-play a short sick-day call and draft a time-off email.",
+        "solo": "Lessons 7–9 practice files. Write one sick-day message on paper."
+      },
+      {
+        "lessons": [
+          10,
+          11,
+          12
+        ],
+        "together": "Practise a small-talk opener and a calm redirect for a private question, give a 4-fact safety report, and fill in a 3-1-1 check-in note.",
+        "solo": "Lessons 10–12 practice files. Prepare a 3-1-1 note for a sample check-in."
+      },
+      {
+        "lessons": [
+          13,
+          14
+        ],
+        "together": "Role-play the 3-step recovery bridge after a mix-up, then plan the learner's first 90 days and the Friday 5-minute self-check.",
+        "solo": "Lessons 13–14 practice files and the two longer projects."
+      }
+    ],
+    "prompts": [
+      "Which workplace habit in Canada felt most different from what you expected: timing, speaking up, feedback or small talk?",
+      "What short phrase helps you ask a supervisor to repeat or explain an instruction?",
+      "Which situation from this course do you want to rehearse aloud before it happens at work?"
+    ],
+    "aloudTask": "The tutor plays a supervisor giving fast instructions; the learner practises repeating the task back and confirming which job comes first, then swaps roles.",
+    "stuck": [
+      {
+        "text": "The learner says 'yes' out of politeness even when the instructions are unclear.",
+        "action": "Practise the 3-step clarify loop aloud, then the 3-step recovery bridge if a polite 'yes' caused a mix-up.",
+        "links": [
+          [
+            "../lesson-3/",
+            "Lesson 3"
+          ],
+          [
+            "../lesson-13/#section-three-step-bridge",
+            "Lesson 13, recovery bridge"
+          ]
+        ]
+      },
+      {
+        "text": "The learner hears only the praise in soft check-in language and misses the coaching point.",
+        "action": "Read the sample check-in phrases together and have the learner say in plain words what each one asks them to change.",
+        "links": [
+          [
+            "../lesson-12/#section-soft-phrasing",
+            "Lesson 12, check-in language"
+          ],
+          [
+            "../../../practice/workplace-culture-canada/lesson-12-answers.xlsx",
+            "Lesson 12 answer file"
+          ]
+        ]
+      },
+      {
+        "text": "Feedback or a correction feels like a personal attack.",
+        "action": "Practise the 4-step response: listen, thank, clarify, follow through. Point out that regular feedback is normal in many Canadian workplaces.",
+        "links": [
+          [
+            "../lesson-5/#section-receiving-feedback",
+            "Lesson 5, receiving feedback"
+          ],
+          [
+            "../../../practice/workplace-culture-canada/lesson-05-answers.docx",
+            "Lesson 5 answer file"
+          ]
+        ]
+      },
+      {
+        "text": "The learner thinks reporting a safety hazard is complaining or getting someone in trouble.",
+        "action": "Write one 4-fact safety report together (what, where, when, action taken) that focuses on the hazard, not on blame.",
+        "links": [
+          [
+            "../lesson-11/#section-four-fact-report",
+            "Lesson 11, 4-fact report"
+          ],
+          [
+            "../cheat-sheet/",
+            "cheat sheet"
+          ]
+        ]
+      },
+      {
+        "text": "The learner cannot open the .docx or .xlsx practice files.",
+        "action": "Use Word or Excel, LibreOffice, or Google Docs or Sheets to open them. If none is available, the learner can do the practice on paper.",
+        "links": [
+          [
+            "../",
+            "course overview"
+          ],
+          [
+            "../study-plan/",
+            "study plan"
+          ]
+        ]
+      }
+    ]
   }
 }
