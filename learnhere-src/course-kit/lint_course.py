@@ -1,3 +1,4 @@
+from pathlib import Path
 #!/usr/bin/env python3
 """LearnHere course lint. Fails loudly (exit 1) on any error.
 
@@ -589,6 +590,19 @@ def main(argv):
         print("WARN", w)
     for e in errors:
         print("ERROR", e)
+    if "--outcomes" in rest or "--all" in rest:
+        import subprocess
+        guard = Path(__file__).with_name("outcome_guard.py")
+        cmd = [sys.executable, str(guard), root]
+        if "--all" in rest and "--outcomes" not in rest:
+            cmd.append("--unpublished-only")
+        proc = subprocess.run(cmd, text=True, capture_output=True)
+        print(proc.stdout, end="")
+        if proc.returncode:
+            if "--all" in rest and "--outcomes" not in rest:
+                errors.append("outcome guard failed on unpublished courses")
+            else:
+                errors.append("outcome guard failed")
     print(f"lint: {len(errors)} error(s) across {len(slugs)} course(s)")
     return 1 if errors else 0
 
